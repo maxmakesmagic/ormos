@@ -83,188 +83,99 @@ I talked to Jacob van Lunen and Chris Lachmann as they built their decks. They u
 
 When asked if they were concerned about the opposition getting harder as the weekend went on and cream sifted to the top, van Lunen joked, "Yesterday we faced Jon Finkel and Dave Humpherys… how much worse could it get?" They were happy about how the draft went and anticipated going 2-0.
 
-#### Jacob van Lunen
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Mire Boa](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BBoa%5D) 3 [Frenzy Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzy%5D+%5BSliver%5D) 1 [Spinneret Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpinneret%5D+%5BSliver%5D) 1 [Homing Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 1 [Gathan Raiders](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGathan%5D+%5BRaiders%5D) 1 [Urborg Syphon-Mage](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BSyphon-Mage%5D) 1 [Vampiric Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BSliver%5D) 2 [Reflex Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflex%5D+%5BSliver%5D) 2 [Spitting Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BSliver%5D) 2 [Venser's Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BSliver%5D) 
-
-##### Sorcery (4)
-
-1 [Search for Tomorrow](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 1 [Edge of Autumn](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5BAutumn%5D) 1 [Disintegrate](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 1 [Molten Disaster](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 
-
-##### Instant (4)
-
-2 [Ghostfire](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostfire%5D) 1 [Slaughter Pact](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BPact%5D) 1 [Strangling Soot](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangling%5D+%5BSoot%5D) 
-
-##### Land (17)
-
-8 [Island](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### Black (9)
-
-3 [Frenzy Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzy%5D+%5BSliver%5D) 1 [Urborg Syphon-Mage](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BSyphon-Mage%5D) 1 [Vampiric Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BSliver%5D) 2 [Spitting Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BSliver%5D) 1 [Slaughter Pact](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BPact%5D) 1 [Strangling Soot](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangling%5D+%5BSoot%5D) 
-
-##### Red (4)
-
-1 [Homing Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 1 [Gathan Raiders](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGathan%5D+%5BRaiders%5D) 1 [Disintegrate](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 1 [Molten Disaster](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 
-
-##### Green (6)
-
-1 [Mire Boa](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BBoa%5D) 1 [Spinneret Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpinneret%5D+%5BSliver%5D) 2 [Reflex Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflex%5D+%5BSliver%5D) 1 [Search for Tomorrow](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 1 [Edge of Autumn](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5BAutumn%5D) 
-
-##### Colorless (21)
-
-8 [Island](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Venser's Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BSliver%5D) 2 [Ghostfire](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostfire%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Disintegrate](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 
-
-##### 2 (7)
-
-1 [Mire Boa](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BBoa%5D) 3 [Frenzy Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzy%5D+%5BSliver%5D) 1 [Spinneret Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpinneret%5D+%5BSliver%5D) 1 [Edge of Autumn](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5BAutumn%5D) 1 [Molten Disaster](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 
-
-##### 3 (6)
-
-1 [Homing Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 1 [Urborg Syphon-Mage](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BSyphon-Mage%5D) 1 [Search for Tomorrow](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 2 [Ghostfire](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostfire%5D) 1 [Strangling Soot](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangling%5D+%5BSoot%5D) 
-
-##### 4 (3)
-
-1 [Vampiric Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BSliver%5D) 2 [Reflex Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflex%5D+%5BSliver%5D) 
-
-##### 5 (5)
-
-1 [Gathan Raiders](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGathan%5D+%5BRaiders%5D) 2 [Spitting Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BSliver%5D) 2 [Venser's Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BSliver%5D) 
-
-22 Cards 
-
-##### Common (36)
-
-8 [Island](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Frenzy Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzy%5D+%5BSliver%5D) 1 [Spinneret Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpinneret%5D+%5BSliver%5D) 1 [Homing Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 1 [Gathan Raiders](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGathan%5D+%5BRaiders%5D) 1 [Urborg Syphon-Mage](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BSyphon-Mage%5D) 2 [Reflex Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflex%5D+%5BSliver%5D) 2 [Spitting Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BSliver%5D) 2 [Venser's Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BSliver%5D) 1 [Search for Tomorrow](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 1 [Edge of Autumn](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5BAutumn%5D) 2 [Ghostfire](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostfire%5D) 1 [Strangling Soot](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangling%5D+%5BSoot%5D) 1 [Disintegrate](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 
-
-##### Uncommon (2)
-
-1 [Mire Boa](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BBoa%5D) 1 [Vampiric Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BSliver%5D) 
-
-##### Rare (2)
-
-1 [Slaughter Pact](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BPact%5D) 1 [Molten Disaster](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20070630000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frenzy+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mire+Boa)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frenzy+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gathan+Raiders)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mire Boa";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Frenzy Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spinneret Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Homing Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gathan Raiders";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Urborg Syphon-Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vampiric Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Reflex Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Spitting Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Venser's Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Search for Tomorrow";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Edge of Autumn";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Ghostfire";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Slaughter Pact";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Strangling Soot";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Disintegrate";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Molten Disaster";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-
-#### Chris Lachmann
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Dreamscape Artist](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamscape%5D+%5BArtist%5D) 2 [Quilled Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuilled%5D+%5BSliver%5D) 3 [Poultice Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPoultice%5D+%5BSliver%5D) 1 [Stonecloaker](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonecloaker%5D) 1 [Shadow Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BSliver%5D) 1 [Mesmeric Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BSliver%5D) 1 [Mistform Ultimus](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BUltimus%5D) 1 [Watcher Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5BSliver%5D) 2 [Synchronous Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynchronous%5D+%5BSliver%5D) 1 [Venser's Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BSliver%5D) 
-
-##### Instant (7)
-
-1 [Mana Tithe](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BTithe%5D) 1 [Judge Unworthy](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5BUnworthy%5D) 1 [Snapback](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 1 [Venser's Diffusion](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BDiffusion%5D) 2 [Erratic Mutation](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BMutation%5D) 1 [Pact of Negation](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5BNegation%5D) 
-
-##### Land (18)
-
-7 [Forest](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-39 Cards 
-
-##### White (9)
-
-2 [Quilled Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuilled%5D+%5BSliver%5D) 3 [Poultice Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPoultice%5D+%5BSliver%5D) 1 [Stonecloaker](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonecloaker%5D) 1 [Watcher Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5BSliver%5D) 1 [Mana Tithe](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BTithe%5D) 1 [Judge Unworthy](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5BUnworthy%5D) 
-
-##### Blue (11)
-
-1 [Dreamscape Artist](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamscape%5D+%5BArtist%5D) 1 [Shadow Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BSliver%5D) 1 [Mesmeric Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BSliver%5D) 1 [Mistform Ultimus](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BUltimus%5D) 2 [Synchronous Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynchronous%5D+%5BSliver%5D) 1 [Snapback](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 1 [Venser's Diffusion](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BDiffusion%5D) 2 [Erratic Mutation](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BMutation%5D) 1 [Pact of Negation](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5BNegation%5D) 
-
-##### Colorless (19)
-
-7 [Forest](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Venser's Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BSliver%5D) 
-
-39 Cards 
-
-##### 1 (1)
-
-1 [Mana Tithe](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BTithe%5D) 
-
-##### 2 (5)
-
-1 [Dreamscape Artist](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamscape%5D+%5BArtist%5D) 2 [Quilled Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuilled%5D+%5BSliver%5D) 1 [Judge Unworthy](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5BUnworthy%5D) 1 [Snapback](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 
-
-##### 3 (8)
-
-3 [Poultice Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPoultice%5D+%5BSliver%5D) 1 [Stonecloaker](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonecloaker%5D) 1 [Shadow Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BSliver%5D) 1 [Venser's Diffusion](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BDiffusion%5D) 2 [Erratic Mutation](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BMutation%5D) 
-
-##### 4 (3)
-
-1 [Mesmeric Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BSliver%5D) 1 [Mistform Ultimus](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BUltimus%5D) 1 [Watcher Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5BSliver%5D) 
-
-##### 5 (3)
-
-2 [Synchronous Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynchronous%5D+%5BSliver%5D) 1 [Venser's Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BSliver%5D) 
-
-20 Cards 
-
-##### Common (31)
-
-7 [Forest](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Dreamscape Artist](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamscape%5D+%5BArtist%5D) 1 [Shadow Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BSliver%5D) 1 [Mesmeric Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BSliver%5D) 1 [Mistform Ultimus](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BUltimus%5D) 1 [Watcher Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5BSliver%5D) 2 [Synchronous Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynchronous%5D+%5BSliver%5D) 1 [Venser's Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BSliver%5D) 1 [Judge Unworthy](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5BUnworthy%5D) 1 [Snapback](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 1 [Venser's Diffusion](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BDiffusion%5D) 2 [Erratic Mutation](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BMutation%5D) 
-
-##### Uncommon (6)
-
-2 [Quilled Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuilled%5D+%5BSliver%5D) 3 [Poultice Sliver](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPoultice%5D+%5BSliver%5D) 1 [Stonecloaker](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonecloaker%5D) 
-
-##### Rare (2)
-
-1 [Mana Tithe](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BTithe%5D) 1 [Pact of Negation](https://web.archive.org/web/20070630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5BNegation%5D) 
-
-39 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070630000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadow+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quilled+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dreamscape Artist";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Quilled Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Poultice Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Stonecloaker";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shadow Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mesmeric Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mistform Ultimus";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Watcher Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Synchronous Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Venser's Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Tithe";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Judge Unworthy";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Snapback";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Venser's Diffusion";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Erratic Mutation";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Pact of Negation";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="jacob_van_lunen">
+<h2>Jacob van Lunen</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BBoa%5D">Mire Boa</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzy%5D+%5BSliver%5D">Frenzy Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpinneret%5D+%5BSliver%5D">Spinneret Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D">Homing Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGathan%5D+%5BRaiders%5D">Gathan Raiders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BSyphon-Mage%5D">Urborg Syphon-Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BSliver%5D">Vampiric Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflex%5D+%5BSliver%5D">Reflex Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BSliver%5D">Spitting Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BSliver%5D">Venser's Sliver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D">Search for Tomorrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5BAutumn%5D">Edge of Autumn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D">Disintegrate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D">Molten Disaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostfire%5D">Ghostfire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BPact%5D">Slaughter Pact</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangling%5D+%5BSoot%5D">Strangling Soot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="chris_lachmann">
+<h2>Chris Lachmann</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamscape%5D+%5BArtist%5D">Dreamscape Artist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuilled%5D+%5BSliver%5D">Quilled Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPoultice%5D+%5BSliver%5D">Poultice Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonecloaker%5D">Stonecloaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BSliver%5D">Shadow Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BSliver%5D">Mesmeric Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BUltimus%5D">Mistform Ultimus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5BSliver%5D">Watcher Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynchronous%5D+%5BSliver%5D">Synchronous Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BSliver%5D">Venser's Sliver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BTithe%5D">Mana Tithe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5BUnworthy%5D">Judge Unworthy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D">Snapback</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BDiffusion%5D">Venser's Diffusion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BMutation%5D">Erratic Mutation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5BNegation%5D">Pact of Negation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

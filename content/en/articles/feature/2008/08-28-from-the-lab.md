@@ -88,113 +88,54 @@ Greg regaled me with tales of being at 800 life, cackling all the while. That mu
 
 Obviously, there are lots of cards that could fit into this deck ([Oracle of Nectars](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Nectars), [Beacon of Immortality](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Immortality), [Heroes Remembered](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heroes+Remembered), etc.). Borrowing a little from my evil twin, who built a similar deck but didn't talk much about it, here's a revamped version of Greg's deck:
 
-#### Vermin Tank
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Kitchen Finks](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 2 [Roiling Horror](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 1 [Indrik Stomphowler](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 
-
-##### Sorcery (16)
-
-4 [Dawnglow Infusion](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnglow%5D+%5BInfusion%5D) 4 [Kodama's Reach](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Harmonize](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 2 [Austere Command](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 2 [Plague of Vermin](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5Bof%5D+%5BVermin%5D) 
-
-##### Enchantment (10)
-
-4 [Boon Reflection](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BReflection%5D) 1 [Mana Reflection](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BReflection%5D) 1 [Holistic Wisdom](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHolistic%5D+%5BWisdom%5D) 4 [Faith's Fetters](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Land (24)
-
-11 [Forest](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Murmuring Bosk](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BBosk%5D) 4 [Plains](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Swamp](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 
-
-60 Cards 
-
-##### White (10)
-
-4 [Boon Reflection](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BReflection%5D) 4 [Faith's Fetters](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 2 [Austere Command](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 
-
-##### Black (4)
-
-2 [Roiling Horror](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 2 [Plague of Vermin](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5Bof%5D+%5BVermin%5D) 
-
-##### Green (15)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Indrik Stomphowler](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 1 [Mana Reflection](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BReflection%5D) 4 [Kodama's Reach](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Holistic Wisdom](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHolistic%5D+%5BWisdom%5D) 4 [Harmonize](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### Multi colored (7)
-
-3 [Kitchen Finks](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Dawnglow Infusion](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnglow%5D+%5BInfusion%5D) 
-
-##### Colorless (24)
-
-11 [Forest](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Murmuring Bosk](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BBosk%5D) 4 [Plains](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Swamp](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Dawnglow Infusion](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnglow%5D+%5BInfusion%5D) 
-
-##### 2 (4)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### 3 (8)
-
-3 [Kitchen Finks](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Kodama's Reach](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Holistic Wisdom](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHolistic%5D+%5BWisdom%5D) 
-
-##### 4 (8)
-
-4 [Harmonize](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Faith's Fetters](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### 5 (7)
-
-2 [Roiling Horror](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 1 [Indrik Stomphowler](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Boon Reflection](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BReflection%5D) 
-
-##### 6 (3)
-
-1 [Mana Reflection](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BReflection%5D) 2 [Austere Command](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 
-
-##### 7 (2)
-
-2 [Plague of Vermin](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5Bof%5D+%5BVermin%5D) 
-
-36 Cards 
-
-##### Common (27)
-
-11 [Forest](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Plains](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Swamp](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Kodama's Reach](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Uncommon (12)
-
-3 [Kitchen Finks](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 1 [Indrik Stomphowler](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Dawnglow Infusion](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnglow%5D+%5BInfusion%5D) 4 [Faith's Fetters](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Rare (21)
-
-4 [Murmuring Bosk](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BBosk%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 2 [Roiling Horror](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 4 [Boon Reflection](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BReflection%5D) 1 [Mana Reflection](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BReflection%5D) 1 [Holistic Wisdom](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHolistic%5D+%5BWisdom%5D) 4 [Harmonize](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 2 [Austere Command](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 2 [Plague of Vermin](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5Bof%5D+%5BVermin%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20080828000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boon+Reflection)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Austere+Command)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Austere+Command)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Murmuring Bosk";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Miren, the Moaning Well";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kitchen Finks";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Roiling Horror";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Indrik Stomphowler";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dawnglow Infusion";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Boon Reflection";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mana Reflection";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Holistic Wisdom";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Harmonize";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Austere Command";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Plague of Vermin";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="vermin_tank">
+<h2>Vermin Tank</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D">Kitchen Finks</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D">Roiling Horror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D">Indrik Stomphowler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnglow%5D+%5BInfusion%5D">Dawnglow Infusion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D">Harmonize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D">Austere Command</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5Bof%5D+%5BVermin%5D">Plague of Vermin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BReflection%5D">Boon Reflection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BReflection%5D">Mana Reflection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHolistic%5D+%5BWisdom%5D">Holistic Wisdom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BBosk%5D">Murmuring Bosk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D">Miren, the Moaning Well</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -231,113 +172,72 @@ The answer, in short, is [Reaper King](https://web.archive.org/web/2008082800000
 
 To pull off this unlikely feat, I figured that [Retether](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retether) would be necessary, as Monty Ashley suggested. Without it or something similar, you would have to put the shroud-granting [Clout of the Dominus](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clout+of+the+Dominus) on last. I also thought that I would use cards like [Thirst for Knowledge](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) and Urzatron-powered [Read the Runes](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Runes) to fill the graveyard. The Urza lands ([Urza's Power Plant](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Power+Plant), [Urza's Mine](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Mine), and [Urza's Tower](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)) are probably unnecessary here, but they do allow you to do everything in one turn. With nine mana, you can play a [Body Double](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Body+Double) (copying a binned [Reaper King](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King)) and [Retether](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retether) back-to-back. As long as one of those auras is [Clout of the Dominus](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clout+of+the+Dominus), you can win right then and there with a hasty [Reaper King](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King). Here's the deck I built, which, keep in mind, is focused on getting all ten auras on [Reaper King](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King) and nothing more:
 
-#### Harsh Reapercussions
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-3 [Body Double](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 4 [Reaper King](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5BKing%5D) 
-
-##### Sorcery (5)
-
-4 [Retether](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetether%5D) 1 [Three Dreams](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThree%5D+%5BDreams%5D) 
-
-##### Instant (8)
-
-4 [Read the Runes](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BRunes%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Artifact (3)
-
-3 [Coalition Relic](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 
-
-##### Enchantment (14)
-
-4 [Faith's Fetters](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Gift of the Deity](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5Bthe%5D+%5BDeity%5D) 1 [Scourge of the Nobilis](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5Bthe%5D+%5BNobilis%5D) 1 [Clout of the Dominus](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClout%5D+%5Bof%5D+%5Bthe%5D+%5BDominus%5D) 1 [Favor of the Overbeing](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFavor%5D+%5Bof%5D+%5Bthe%5D+%5BOverbeing%5D) 1 [Edge of the Divinity](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5Bthe%5D+%5BDivinity%5D) 1 [Runes of the Deus](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunes%5D+%5Bof%5D+%5Bthe%5D+%5BDeus%5D) 1 [Steel of the Godhead](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5Bof%5D+%5Bthe%5D+%5BGodhead%5D) 1 [Shield of the Oversoul](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 1 [Fists of the Demigod](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5Bthe%5D+%5BDemigod%5D) 1 [Helm of the Ghastlord](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGhastlord%5D) 
-
-##### Land (23)
-
-4 [Urza's Power Plant](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 4 [Urza's Tower](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 4 [Urza's Mine](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 3 [Tolaria West](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D) 1 [Crystal Quarry](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BQuarry%5D) 1 [Academy Ruins](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 2 [Skycloud Expanse](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkycloud%5D+%5BExpanse%5D) 4 [Hallowed Fountain](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 
-
-60 Cards 
-
-##### White (9)
-
-4 [Faith's Fetters](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 4 [Retether](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetether%5D) 1 [Three Dreams](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThree%5D+%5BDreams%5D) 
-
-##### Blue (11)
-
-3 [Body Double](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 4 [Read the Runes](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BRunes%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Multi colored (14)
-
-4 [Reaper King](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5BKing%5D) 1 [Gift of the Deity](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5Bthe%5D+%5BDeity%5D) 1 [Scourge of the Nobilis](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5Bthe%5D+%5BNobilis%5D) 1 [Clout of the Dominus](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClout%5D+%5Bof%5D+%5Bthe%5D+%5BDominus%5D) 1 [Favor of the Overbeing](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFavor%5D+%5Bof%5D+%5Bthe%5D+%5BOverbeing%5D) 1 [Edge of the Divinity](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5Bthe%5D+%5BDivinity%5D) 1 [Runes of the Deus](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunes%5D+%5Bof%5D+%5Bthe%5D+%5BDeus%5D) 1 [Steel of the Godhead](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5Bof%5D+%5Bthe%5D+%5BGodhead%5D) 1 [Shield of the Oversoul](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 1 [Fists of the Demigod](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5Bthe%5D+%5BDemigod%5D) 1 [Helm of the Ghastlord](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGhastlord%5D) 
-
-##### Colorless (26)
-
-4 [Urza's Power Plant](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 4 [Urza's Tower](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 4 [Urza's Mine](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 3 [Tolaria West](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D) 1 [Crystal Quarry](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BQuarry%5D) 1 [Academy Ruins](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 2 [Skycloud Expanse](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkycloud%5D+%5BExpanse%5D) 4 [Hallowed Fountain](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 3 [Coalition Relic](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Read the Runes](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BRunes%5D) 1 [Clout of the Dominus](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClout%5D+%5Bof%5D+%5Bthe%5D+%5BDominus%5D) 1 [Edge of the Divinity](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5Bthe%5D+%5BDivinity%5D) 
-
-##### 2 (2)
-
-1 [Favor of the Overbeing](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFavor%5D+%5Bof%5D+%5Bthe%5D+%5BOverbeing%5D) 1 [Fists of the Demigod](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5Bthe%5D+%5BDemigod%5D) 
-
-##### 3 (10)
-
-4 [Thirst for Knowledge](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 3 [Coalition Relic](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 1 [Scourge of the Nobilis](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5Bthe%5D+%5BNobilis%5D) 1 [Steel of the Godhead](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5Bof%5D+%5Bthe%5D+%5BGodhead%5D) 1 [Shield of the Oversoul](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 
-
-##### 4 (9)
-
-4 [Faith's Fetters](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 4 [Retether](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetether%5D) 1 [Helm of the Ghastlord](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGhastlord%5D) 
-
-##### 5 (6)
-
-3 [Body Double](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 1 [Three Dreams](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThree%5D+%5BDreams%5D) 1 [Gift of the Deity](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5Bthe%5D+%5BDeity%5D) 1 [Runes of the Deus](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunes%5D+%5Bof%5D+%5Bthe%5D+%5BDeus%5D) 
-
-##### 10 (4)
-
-4 [Reaper King](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5BKing%5D) 
-
-37 Cards 
-
-##### Common (22)
-
-4 [Urza's Power Plant](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 4 [Urza's Tower](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 4 [Urza's Mine](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 1 [Gift of the Deity](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5Bthe%5D+%5BDeity%5D) 1 [Scourge of the Nobilis](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5Bthe%5D+%5BNobilis%5D) 1 [Clout of the Dominus](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClout%5D+%5Bof%5D+%5Bthe%5D+%5BDominus%5D) 1 [Favor of the Overbeing](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFavor%5D+%5Bof%5D+%5Bthe%5D+%5BOverbeing%5D) 1 [Edge of the Divinity](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5Bthe%5D+%5BDivinity%5D) 1 [Runes of the Deus](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunes%5D+%5Bof%5D+%5Bthe%5D+%5BDeus%5D) 1 [Steel of the Godhead](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5Bof%5D+%5Bthe%5D+%5BGodhead%5D) 1 [Shield of the Oversoul](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 1 [Fists of the Demigod](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5Bthe%5D+%5BDemigod%5D) 1 [Helm of the Ghastlord](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGhastlord%5D) 
-
-##### Uncommon (8)
-
-4 [Thirst for Knowledge](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 4 [Faith's Fetters](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Rare (30)
-
-3 [Tolaria West](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D) 1 [Crystal Quarry](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BQuarry%5D) 1 [Academy Ruins](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 2 [Skycloud Expanse](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkycloud%5D+%5BExpanse%5D) 4 [Hallowed Fountain](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 3 [Body Double](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 4 [Reaper King](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5BKing%5D) 4 [Read the Runes](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BRunes%5D) 3 [Coalition Relic](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 4 [Retether](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetether%5D) 1 [Three Dreams](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThree%5D+%5BDreams%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Power+Plant)
-
-[Deal Another Hand](https://web.archive.org/web/20080828000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Mine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Retether)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steel+of+the+Godhead)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Read+the+Runes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Body+Double)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Favor+of+the+Overbeing)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Urza's Power Plant";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Urza's Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Urza's Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tolaria West";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Crystal Quarry";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Academy Ruins";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skycloud Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hallowed Fountain";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Body Double";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Reaper King";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Read the Runes";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Coalition Relic";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Retether";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Three Dreams";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gift of the Deity";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Scourge of the Nobilis";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Clout of the Dominus";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Favor of the Overbeing";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Edge of the Divinity";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Runes of the Deus";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Steel of the Godhead";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Shield of the Oversoul";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Fists of the Demigod";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Helm of the Ghastlord";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="harsh_reapercussions">
+<h2>Harsh Reapercussions</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D">Body Double</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5BKing%5D">Reaper King</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetether%5D">Retether</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThree%5D+%5BDreams%5D">Three Dreams</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BRunes%5D">Read the Runes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D">Thirst for Knowledge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D">Coalition Relic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5Bthe%5D+%5BDeity%5D">Gift of the Deity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5Bthe%5D+%5BNobilis%5D">Scourge of the Nobilis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClout%5D+%5Bof%5D+%5Bthe%5D+%5BDominus%5D">Clout of the Dominus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFavor%5D+%5Bof%5D+%5Bthe%5D+%5BOverbeing%5D">Favor of the Overbeing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5Bthe%5D+%5BDivinity%5D">Edge of the Divinity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunes%5D+%5Bof%5D+%5Bthe%5D+%5BDeus%5D">Runes of the Deus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5Bof%5D+%5Bthe%5D+%5BGodhead%5D">Steel of the Godhead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D">Shield of the Oversoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5Bthe%5D+%5BDemigod%5D">Fists of the Demigod</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGhastlord%5D">Helm of the Ghastlord</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D">Urza's Power Plant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D">Urza's Tower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D">Urza's Mine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D">Tolaria West</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BQuarry%5D">Crystal Quarry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D">Academy Ruins</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkycloud%5D+%5BExpanse%5D">Skycloud Expanse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D">Hallowed Fountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

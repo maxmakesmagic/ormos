@@ -183,18 +183,61 @@ Voice of Resurgence gets to replace Ethereal Armor in post-boarded games against
 
 Here's what the deck would look like!
 
-Jacob Van Lunen's Bantchantments! 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20140417000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/pr/295&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20140417000000/http://www.wizards.com/magic/mtgdailypr295x1.dek?x=mtg/daily/pr/295&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>Breeding Pool</a><br>2 &#10;&#10;		<a>Forest</a><br>2 &#10;&#10;		<a>Hallowed Fountain</a><br>2 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Temple Garden</a><br>4 &#10;&#10;		<a>Temple of Enlightenment</a><br>4 &#10;&#10;		<a>Temple of Mystery</a><br>4 &#10;&#10;		<a>Temple of Plenty</a><br><hr>25 lands<br><br>4 &#10;&#10;		<a>Courser of Kruphix</a><br>4 &#10;&#10;		Eidolon of Blossoms<br>4 &#10;&#10;		<a>Elvish Mystic</a><br>4 &#10;&#10;		<a>Fiendslayer Paladin</a><br><hr>16 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		Banishing Light<br>4 &#10;&#10;		<a>Detention Sphere</a><br>4 &#10;&#10;		<a>Ethereal Armor</a><br>4 &#10;&#10;		Kruphix's Insight<br>3 &#10;&#10;		<a>Primeval Bounty</a><br><hr>19 other spells<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Primeval Bounty</a><br>4 &#10;&#10;		<a>Skylasher</a><br>2 &#10;&#10;		<a>Sphere of Safety</a><br>4 &#10;&#10;		<a>Unflinching Courage</a><br>4 &#10;&#10;		<a>Voice of Resurgence</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Jacob Van Lunen's Bantchantments!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breeding+Pool">Breeding Pool</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Enlightenment">Temple of Enlightenment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Mystery">Temple of Mystery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Plenty">Temple of Plenty</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Courser+of+Kruphix">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eidolon+of+Blossoms">Eidolon of Blossoms</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Mystic">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiendslayer+Paladin">Fiendslayer Paladin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>19 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Banishing+Light">Banishing Light</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Detention+Sphere">Detention Sphere</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ethereal+Armor">Ethereal Armor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kruphix%27s+Insight">Kruphix's Insight</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Primeval+Bounty">Primeval Bounty</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Primeval+Bounty">Primeval Bounty</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skylasher">Skylasher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sphere+of+Safety">Sphere of Safety</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unflinching+Courage">Unflinching Courage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voice+of+Resurgence">Voice of Resurgence</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailypr295x1.dek?x=mtg/daily/pr/295&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -211,20 +254,70 @@ With Banishing Light, we no longer need to play red in our Hexproof deck. Instea
 
 Luckily, there's already been a great deal of work put into the Hexproof strategy. This list, played to the [Top 8 of Grand Prix Cincinnati](/en/events/2014/gpcin14/boggemes-breaks-through-in-bearcat-country#1) by Jacob Maynard, has been doing well on **Magic Online** for the last few months: 
 
-Jacob Maynard 
-
-Grand Prix Cincinnati 2014 – Standard - Top 8
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20140417000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/pr/295&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20140417000000/http://www.wizards.com/magic/mtgdailypr295x2.dek?x=mtg/daily/pr/295&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>1 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Sacred Foundry</a><br>4 &#10;&#10;		<a>Stomping Ground</a><br>4 &#10;&#10;		<a>Temple Garden</a><br>3 &#10;&#10;		<a>Temple of Abandon</a><br>4 &#10;&#10;		<a>Temple of Plenty</a><br>2 &#10;&#10;		<a>Temple of Triumph</a><br><hr>22 lands<br><br>2 &#10;&#10;		<a>Fiendslayer Paladin</a><br>4 &#10;&#10;		<a>Gladecover Scout</a><br>4 &#10;&#10;		<a>Voice of Resurgence</a><br>4 &#10;&#10;		<a>Witchstalker</a><br><hr>14 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Boros Charm</a><br>4 &#10;&#10;		<a>Chained to the Rocks</a><br>4 &#10;&#10;		<a>Ethereal Armor</a><br>4 &#10;&#10;		<a>Madcap Skills</a><br>2 &#10;&#10;		<a>Selesnya Charm</a><br>4 &#10;&#10;		<a>Unflinching Courage</a><br><hr>22 other spells<br><br>2 &#10;&#10;		<a>Ajani, Caller of the Pride</a><br><hr>2 planeswalkers<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Fiendslayer Paladin</a><br>2 &#10;&#10;		<a>Gift of Orzhova</a><br>2 &#10;&#10;		<a>Mending Touch</a><br>3 &#10;&#10;		<a>Mizzium Mortars</a><br>1 &#10;&#10;		<a>Revoke Existence</a><br>2 &#10;&#10;		<a>Selesnya Charm</a><br>4 &#10;&#10;		<a>Skylasher</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Jacob Maynard</h2>
+<p class="archive-deck-subtitle">Grand Prix Cincinnati 2014 – Standard - Top 8</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Foundry">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Abandon">Temple of Abandon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Plenty">Temple of Plenty</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Triumph">Temple of Triumph</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiendslayer+Paladin">Fiendslayer Paladin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gladecover+Scout">Gladecover Scout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voice+of+Resurgence">Voice of Resurgence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Witchstalker">Witchstalker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Charm">Boros Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chained+to+the+Rocks">Chained to the Rocks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ethereal+Armor">Ethereal Armor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Madcap+Skills">Madcap Skills</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Charm">Selesnya Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unflinching+Courage">Unflinching Courage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>2 planeswalkers</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ajani%2C+Caller+of+the+Pride">Ajani, Caller of the Pride</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiendslayer+Paladin">Fiendslayer Paladin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gift+of+Orzhova">Gift of Orzhova</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mending+Touch">Mending Touch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mizzium+Mortars">Mizzium Mortars</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Revoke+Existence">Revoke Existence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Charm">Selesnya Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skylasher">Skylasher</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailypr295x2.dek?x=mtg/daily/pr/295&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -243,18 +336,71 @@ Ajani's Presence serves as a way to save hexproof creatures from spells like Sup
 
 Here's how the deck would look:
 
-Jacob Van Lunen's GW Hexproof 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20140417000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/pr/295&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20140417000000/http://www.wizards.com/magic/mtgdailypr295x3.dek?x=mtg/daily/pr/295&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>6 &#10;&#10;		<a>Forest</a><br>1 &#10;&#10;		<a>Mutavault</a><br>6 &#10;&#10;		<a>Plains</a><br>2 &#10;&#10;		<a>Selesnya Guildgate</a><br>4 &#10;&#10;		<a>Temple Garden</a><br>4 &#10;&#10;		<a>Temple of Plenty</a><br><hr>23 lands<br><br>2 &#10;&#10;		<a>Boon Satyr</a><br>3 &#10;&#10;		<a>Fiendslayer Paladin</a><br>4 &#10;&#10;		<a>Gladecover Scout</a><br>4 &#10;&#10;		<a>Voice of Resurgence</a><br>4 &#10;&#10;		<a>Witchstalker</a><br><hr>17 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		Ajani's Presence<br>4 &#10;&#10;		Banishing Light<br>4 &#10;&#10;		<a>Ethereal Armor</a><br>3 &#10;&#10;		<a>Selesnya Charm</a><br>1 &#10;&#10;		<a>Trollhide</a><br>4 &#10;&#10;		<a>Unflinching Courage</a><br><hr>18 other spells<br><br>2 &#10;&#10;		<a>Ajani, Caller of the Pride</a><br><hr>2 planeswalkers<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Ajani, Caller of the Pride</a><br>2 &#10;&#10;		Ajani's Presence<br>1 &#10;&#10;		<a>Fiendslayer Paladin</a><br>2 &#10;&#10;		<a>Gift of Orzhova</a><br>1 &#10;&#10;		Godsend<br>1 &#10;&#10;		<a>Mending Touch</a><br>1 &#10;&#10;		<a>Mutavault</a><br>4 &#10;&#10;		<a>Skylasher</a><br>2 &#10;&#10;		<a>Trollhide</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Jacob Van Lunen's GW Hexproof</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Guildgate">Selesnya Guildgate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Plenty">Temple of Plenty</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boon+Satyr">Boon Satyr</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiendslayer+Paladin">Fiendslayer Paladin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gladecover+Scout">Gladecover Scout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voice+of+Resurgence">Voice of Resurgence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Witchstalker">Witchstalker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ajani%27s+Presence">Ajani's Presence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Banishing+Light">Banishing Light</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ethereal+Armor">Ethereal Armor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Charm">Selesnya Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trollhide">Trollhide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unflinching+Courage">Unflinching Courage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>2 planeswalkers</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ajani%2C+Caller+of+the+Pride">Ajani, Caller of the Pride</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ajani%2C+Caller+of+the+Pride">Ajani, Caller of the Pride</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ajani%27s+Presence">Ajani's Presence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiendslayer+Paladin">Fiendslayer Paladin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gift+of+Orzhova">Gift of Orzhova</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godsend">Godsend</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mending+Touch">Mending Touch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skylasher">Skylasher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trollhide">Trollhide</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailypr295x3.dek?x=mtg/daily/pr/295&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
   
  

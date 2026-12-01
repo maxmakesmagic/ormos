@@ -429,28 +429,124 @@ One of the juicier stories once Antoine reached the Top 8 was the debate over hi
 
 “It is the deck I played with my friends in Sydney three or four years ago in Standard – almost exactly with Mental Notes and Logics. When I saw all these fetch lands and all these new dual lands I wanted to play a Psychatog deck that could kill my opponent – something that could kill them in one turn."
 
-Antoine Ruel 
+<section class="archive-deck" data-deck>
+<h2>Antoine Ruel</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cephalid+Coliseum">Cephalid Coliseum</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Underground+River">Underground River</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Psychatog">Psychatog</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>32 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Burst">Aether Burst</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circular+Logic">Circular Logic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterspell">Counterspell</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deep+Analysis">Deep Analysis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fact+or+Fiction">Fact or Fiction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Force+Spike">Force Spike</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Memory+Lapse">Memory Lapse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mental+Note">Mental Note</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Repulse">Repulse</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gainsay">Gainsay</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghastly+Demise">Ghastly Demise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lobotomy">Lobotomy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skeletal+Scrying">Skeletal Scrying</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slay">Slay</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604163723/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bd200&decknum=1) 
 
-  
- 
 
-<table>&#10;        <tbody><tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                    </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>4 &#10;                      <a>Cephalid Coliseum</a><br>12 &#10;                      <a>Island</a><br>4 &#10;                      <a>Swamp</a><br>4 &#10;                      <a>Underground River</a><br><hr>24 lands<br><br><br>4 &#10;                      <a>Psychatog</a><br><hr>4 creatures</td>&#10;                <td>4 &#10;                      <a>Aether Burst</a><br>4 &#10;                      <a>Circular Logic</a><br>4 &#10;                      <a>Counterspell</a><br>2 &#10;                      <a>Deep Analysis</a><br>4 &#10;                      <a>Fact or Fiction</a><br>4 &#10;                      <a>Force Spike</a><br>3 &#10;                      <a>Memory Lapse</a><br>4 &#10;                      <a>Mental Note</a><br>3 &#10;                      <a>Repulse</a><br><hr>32 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>4 &#10;                            <a>Duress</a><br>2 &#10;                            <a>Gainsay</a><br>4 &#10;                            <a>Ghastly Demise</a><br>1 &#10;                            <a>Lobotomy</a><br>2 &#10;                            <a>Skeletal Scrying</a><br>2 &#10;                            <a>Slay</a><br><hr>15 sideboard cards</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>
-
-  
- 
-
-  
-
-Antoine Ruel – Psychatog 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604163723/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bd200&decknum=2) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                    </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>2 &#10;                      <a>Cephalid Coliseum</a><br>7 &#10;                      <a>Island</a><br>1 &#10;                      <a>Oboro, Palace in the Clouds</a><br>4 &#10;                      <a>Polluted Delta</a><br>2 &#10;                      <a>Seat of the Synod</a><br>2 &#10;                      <a>Stalking Stones</a><br>1 &#10;                      <a>Swamp</a><br>1 &#10;                      <a>Vault of Whispers</a><br>3 &#10;                      <a>Watery Grave</a><br><hr>23 lands<br><br><br>4 &#10;                      <a>Psychatog</a><br>1 &#10;                      <a>Wonder</a><br><hr>5 creatures</td>&#10;                <td>3 &#10;                      <a>Boomerang</a><br>4 &#10;                      <a>Circular Logic</a><br>4 &#10;                      <a>Counterspell</a><br>1 &#10;                      <a>Deep Analysis</a><br>3 &#10;                      <a>Fact or Fiction</a><br>4 &#10;                      <a>Force Spike</a><br>1 &#10;                      <a>Gifts Ungiven</a><br>2 &#10;                      <a>Mana Leak</a><br>4 &#10;                      <a>Mental Note</a><br>2 &#10;                      <a>Opt</a><br>2 &#10;                      <a>Smother</a><br>2 &#10;                      <a>Thirst for Knowledge</a><br><hr>32 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>2 &#10;                            <a>Darkblast</a><br>4 &#10;                            <a>Duress</a><br>3 &#10;                            <a>Ghastly Demise</a><br>1 &#10;                            <a>Meloku the Clouded Mirror</a><br>2 &#10;                            <a>Razormane Masticore</a><br>1 &#10;                            <a>Skeletal Scrying</a><br>1 &#10;                            <a>Smother</a><br>1 &#10;                            <a>Stalking Stones</a><br><hr>15 sideboard cards</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Antoine Ruel – Psychatog</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cephalid+Coliseum">Cephalid Coliseum</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oboro%2C+Palace+in+the+Clouds">Oboro, Palace in the Clouds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Polluted+Delta">Polluted Delta</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seat+of+the+Synod">Seat of the Synod</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stalking+Stones">Stalking Stones</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vault+of+Whispers">Vault of Whispers</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Watery+Grave">Watery Grave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>5 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Psychatog">Psychatog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wonder">Wonder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>32 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boomerang">Boomerang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circular+Logic">Circular Logic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterspell">Counterspell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deep+Analysis">Deep Analysis</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fact+or+Fiction">Fact or Fiction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Force+Spike">Force Spike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gifts+Ungiven">Gifts Ungiven</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mental+Note">Mental Note</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Opt">Opt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smother">Smother</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thirst+for+Knowledge">Thirst for Knowledge</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darkblast">Darkblast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghastly+Demise">Ghastly Demise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Meloku+the+Clouded+Mirror">Meloku the Clouded Mirror</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razormane+Masticore">Razormane Masticore</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skeletal+Scrying">Skeletal Scrying</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smother">Smother</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stalking+Stones">Stalking Stones</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
  

@@ -441,4 +441,55 @@ Gary was pretty hard on himself about his draft but there did not seem to be muc
 
 Gary was at a tough table with a middle of the road deck. The card pool did not look terribly impressive and I don't know if anyone at the table has a very exciting deck. My prediction is that Gary will go 1-2 with this deck with an outside shot at 2-1 if things break right for him in the form of early Bats backed up by his decent pool of removal cards. 
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>Gary Wise</b><br>Draft 2 Deck</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b><br>40 cards&#10;</td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>5 &#10;	<a>Mountain</a><br>9 &#10;	<a>Swamp</a><br>1 &#10;	<a>Ancient Den</a><br>1 &#10;	<a>Darksteel Citadel</a><br><hr>16 land<br><br>1 &#10;	<a>Dross Prowler</a><br>1 &#10;	<a>Nim Shrieker</a><br>1 &#10;	<a>Atog</a><br>1 &#10;	<a>Elf Replica</a><br>1 &#10;	<a>Frogmite</a><br>1 &#10;	<a>Goblin Replica</a><br>1 &#10;	<a>Needlebug</a><br>2 &#10;	<a>Grimclaw Bats</a><br>1 &#10;	<a>Arcbound Stinger</a><br><hr>10 creatures</td>&#10;<td>2 &#10;	<a>Irradiate</a><br>1 &#10;	<a>Terror</a><br>1 &#10;	<a>Shatter</a><br>1 &#10;	<a>Bonesplitter</a><br>1 &#10;	<a>Chromatic Sphere</a><br>1 &#10;	<a>Gilded Lotus</a><br>1 &#10;	<a>Necrogen Spellbomb</a><br>1 &#10;	<a>Skeleton Shard</a><br>1 &#10;	<a>Talisman of Impulse</a><br>1 &#10;	<a>Echoing Decay</a><br>1 &#10;	<a>Barbed Lightning</a><br>1 &#10;	<a>Darksteel Ingot</a><br>1 &#10;	<a>Wirefly Hive</a><br><hr>14 other spells</td>&#10;<td>&#10;<hr>0 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Gary Wise</h2>
+<p class="archive-deck-subtitle">Draft 2 Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>16 land</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Den">Ancient Den</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darksteel+Citadel">Darksteel Citadel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dross+Prowler">Dross Prowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nim+Shrieker">Nim Shrieker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Atog">Atog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elf+Replica">Elf Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frogmite">Frogmite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Replica">Goblin Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Needlebug">Needlebug</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grimclaw+Bats">Grimclaw Bats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Stinger">Arcbound Stinger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Irradiate">Irradiate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terror">Terror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shatter">Shatter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bonesplitter">Bonesplitter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chromatic+Sphere">Chromatic Sphere</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gilded+Lotus">Gilded Lotus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necrogen+Spellbomb">Necrogen Spellbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skeleton+Shard">Skeleton Shard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Talisman+of+Impulse">Talisman of Impulse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Echoing+Decay">Echoing Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barbed+Lightning">Barbed Lightning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darksteel+Ingot">Darksteel Ingot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wirefly+Hive">Wirefly Hive</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

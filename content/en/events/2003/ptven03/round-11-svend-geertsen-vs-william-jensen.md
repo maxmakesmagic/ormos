@@ -159,35 +159,114 @@ Svend cycled for cards but could come up with nothing better than leave Baltoth 
 
 **Final Result:** Svend –1 Huey – 2
 
-Svend Geertsen 
+<section class="archive-deck" data-deck>
+<h2>Svend Geertsen</h2>
+<p class="archive-deck-subtitle">G/W Vegetables</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>26 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Secluded+Steppe">Secluded Steppe</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tranquil+Thicket">Tranquil Thicket</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windswept+Heath">Windswept Heath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>23 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akroma%2C+Angel+of+Wrath">Akroma, Angel of Wrath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Daru+Sanctifier">Daru Sanctifier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exalted+Angel">Exalted Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Tusker">Krosan Tusker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ravenous+Baloth">Ravenous Baloth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silvos%2C+Rogue+Elemental">Silvos, Rogue Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Mulch">Wall of Mulch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akroma%27a+Vengeance">Akroma'a Vengeance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Explosive+Vegetation">Explosive Vegetation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pacifism">Pacifism</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Broodhatch+Nantuko">Broodhatch Nantuko</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Centaur+Glade">Centaur Glade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demistify">Demistify</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gigapede">Gigapede</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silklash+Splash">Silklash Splash</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Hope">Wall of Hope</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/sideboardptven03fm11ax1.dek?x=sideboard/ptven03/fm11a&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
-G/W Vegetables
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604064125/https://www.wizards.com/magic/samplehand.asp?x=sideboard/ptven03/fm11a&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130702070306/http://www.wizards.com/magic/sideboardptven03fm11ax1.dek?x=sideboard/ptven03/fm11a&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>61 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>8 &#10;&#10;		<a>Forest</a><br>8 &#10;&#10;		<a>Plains</a><br>3 &#10;&#10;		<a>Secluded Steppe</a><br>3 &#10;&#10;		<a>Tranquil Thicket</a><br>4 &#10;&#10;		<a>Windswept Heath</a><br><hr>26 lands<br><br>3 &#10;&#10;		<a>Akroma, Angel of Wrath</a><br>2 &#10;&#10;		<a>Daru Sanctifier</a><br>4 &#10;&#10;		<a>Exalted Angel</a><br>4 &#10;&#10;		<a>Krosan Tusker</a><br>4 &#10;&#10;		<a>Ravenous Baloth</a><br>2 &#10;&#10;		<a>Silvos, Rogue Elemental</a><br>4 &#10;&#10;		<a>Wall of Mulch</a><br><hr>23 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Akroma'a Vengeance</a><br>4 &#10;&#10;		<a>Explosive Vegetation</a><br>4 &#10;&#10;		<a>Pacifism</a><br><hr>12 other spells<br><br><div><b><i>Sideboard</i></b></div>4 &#10;&#10;		<a>Broodhatch Nantuko</a><br>2 &#10;&#10;		<a>Centaur Glade</a><br>3 &#10;&#10;		<a>Demistify</a><br>1 &#10;&#10;		<a>Gigapede</a><br>2 &#10;&#10;		<a>Silklash Splash</a><br>3 &#10;&#10;		<a>Wall of Hope</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-William Jensen 
-
-Green-White Vegetation
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604064126/https://www.wizards.com/magic/samplehand.asp?x=sideboard/ptven03/fm11a&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130702070306/http://www.wizards.com/magic/sideboardptven03fm11ax2.dek?x=sideboard/ptven03/fm11a&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>7 &#10;&#10;		<a>Forest</a><br>7 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Secluded Steppe</a><br>4 &#10;&#10;		<a>Tranquil thicket</a><br>4 &#10;&#10;		<a>Windswept Heath</a><br><hr>26 lands<br><br>2 &#10;&#10;		<a>Akroma, Angel of Wrath</a><br>2 &#10;&#10;		<a>Daru Sanctifier</a><br>4 &#10;&#10;		<a>Exalted Angel</a><br>4 &#10;&#10;		<a>Ravenous Baloth</a><br>3 &#10;&#10;		<a>Silvos, Rogue Elemental</a><br>4 &#10;&#10;		<a>Wall of Mulch</a><br>3 &#10;&#10;		<a>Windborn Muse</a><br>4 &#10;&#10;		<a>Wirewood Elf</a><br><hr>26 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Akroma's Vengeance</a><br>4 &#10;&#10;		<a>Explosive Vegetation</a><br><hr>8 other spells<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Akroma, Angel of Wrath</a><br>4 &#10;&#10;		<a>Broodhatch Nantuko</a><br>3 &#10;&#10;		<a>Demystify</a><br>2 &#10;&#10;		<a>Gigapede</a><br>2 &#10;&#10;		<a>Oblation</a><br>3 &#10;&#10;		<a>Pacifism</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>William Jensen</h2>
+<p class="archive-deck-subtitle">Green-White Vegetation</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>26 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Secluded+Steppe">Secluded Steppe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tranquil+thicket">Tranquil thicket</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windswept+Heath">Windswept Heath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>26 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akroma%2C+Angel+of+Wrath">Akroma, Angel of Wrath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Daru+Sanctifier">Daru Sanctifier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exalted+Angel">Exalted Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ravenous+Baloth">Ravenous Baloth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silvos%2C+Rogue+Elemental">Silvos, Rogue Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Mulch">Wall of Mulch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windborn+Muse">Windborn Muse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wirewood+Elf">Wirewood Elf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akroma%27s+Vengeance">Akroma's Vengeance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Explosive+Vegetation">Explosive Vegetation</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akroma%2C+Angel+of+Wrath">Akroma, Angel of Wrath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Broodhatch+Nantuko">Broodhatch Nantuko</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demystify">Demystify</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gigapede">Gigapede</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oblation">Oblation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pacifism">Pacifism</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/sideboardptven03fm11ax2.dek?x=sideboard/ptven03/fm11a&amp;decknum=2">Download Magic Online deck</a></p>
+</section>

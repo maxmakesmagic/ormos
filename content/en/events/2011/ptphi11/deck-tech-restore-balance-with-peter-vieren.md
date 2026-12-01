@@ -136,17 +136,66 @@ Finally, what changes would you suggest for the deck after the Pro Tour?
   
   
 
-Peter Vieren's Restore Balance 
-
-Pro Tour Philadelphia 2011 (Modern)
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20110903000000/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/ptphi11/dtVieren&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20110903000000/https://www.wizards.com/magic/mtgdailyeventcoverageptphi11dtVierenx1.dek?x=mtg/daily/eventcoverage/ptphi11/dtVieren&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Evolving Wilds</a><br>1 &#10;&#10;		<a>Forest</a><br>1 &#10;&#10;		<a>Island</a><br>1 &#10;&#10;		<a>Mountain</a><br>2 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Terramorphic Expanse</a><br><hr>13 lands<br><br>4 &#10;&#10;		<a>Greater Gargadon</a><br>4 &#10;&#10;		<a>Simian Spirit Guide</a><br><hr>8 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Ardent Plea</a><br>1 &#10;&#10;		<a>Blood Moon</a><br>4 &#10;&#10;		<a>Fieldmist Borderpost</a><br>4 &#10;&#10;		<a>Firewild Borderpost</a><br>2 &#10;&#10;		<a>Gideon Jura</a><br>4 &#10;&#10;		<a>Idyllic Tutor</a><br>1 &#10;&#10;		<a>March of the Machines</a><br>3 &#10;&#10;		<a>Mistvein Borderpost</a><br>1 &#10;&#10;		<a>Oblivion Ring</a><br>4 &#10;&#10;		<a>Restore Balance</a><br>2 &#10;&#10;		<a>Thieves' Fortune</a><br>1 &#10;&#10;		<a>Veinfire Borderpost</a><br>4 &#10;&#10;		<a>Violent Outburst</a><br>4 &#10;&#10;		<a>Wildfield Borderpost</a><br><hr>39 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;                <div>&#10;                  <b>&#10;                    <i>Sideboard</i>&#10;                  </b>&#10;                </div>2 &#10;&#10;		<a>Dismember</a><br>2 &#10;&#10;		<a>Firespout</a><br>3 &#10;&#10;		<a>Ingot Chewer</a><br>2 &#10;&#10;		<a>Krosan Grip</a><br>2 &#10;&#10;		<a>Leyline of Sanctity</a><br>2 &#10;&#10;		<a>Leyline of Singularity</a><br>2 &#10;&#10;		<a>Mindbreak Trap</a><br><hr>15 sideboard cards<br><br></div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Peter Vieren's Restore Balance</h2>
+<p class="archive-deck-subtitle">Pro Tour Philadelphia 2011 (Modern)</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>13 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evolving+Wilds">Evolving Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Greater+Gargadon">Greater Gargadon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Simian+Spirit+Guide">Simian Spirit Guide</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>39 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ardent+Plea">Ardent Plea</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Moon">Blood Moon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fieldmist+Borderpost">Fieldmist Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firewild+Borderpost">Firewild Borderpost</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gideon+Jura">Gideon Jura</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Idyllic+Tutor">Idyllic Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=March+of+the+Machines">March of the Machines</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mistvein+Borderpost">Mistvein Borderpost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oblivion+Ring">Oblivion Ring</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Restore+Balance">Restore Balance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thieves%27+Fortune">Thieves' Fortune</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veinfire+Borderpost">Veinfire Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Violent+Outburst">Violent Outburst</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wildfield+Borderpost">Wildfield Borderpost</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firespout">Firespout</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ingot+Chewer">Ingot Chewer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Grip">Krosan Grip</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leyline+of+Sanctity">Leyline of Sanctity</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leyline+of+Singularity">Leyline of Singularity</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mindbreak+Trap">Mindbreak Trap</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoverageptphi11dtVierenx1.dek?x=mtg/daily/eventcoverage/ptphi11/dtVieren&amp;decknum=1">Download Magic Online deck</a></p>
+</section>

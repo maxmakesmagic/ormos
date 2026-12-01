@@ -44,18 +44,406 @@ archive_source:
   sha256: 96077dfd92d66e9d578c124c3d1094c42f833f07801d3a92a9536350d8d64d0e
 render_recovery: []
 ---
-<table><tbody><tr><td colspan="2"> &#10;	<p><b></b></p><h3><b>Sean Fitzgerald </b></h3><br>&#10;Champion&#10;<p></p>&#10;    </td>&#10;    <td> &#10;      <p> </p>&#10;    </td>&#10;  </tr><tr><td colspan="2">       <div><b>Main Deck</b></div>&#10;    </td>&#10;    <td> &#10;      <div><b>Sideboard</b></div>&#10;    </td>&#10;  </tr><tr><td> &#10;      <pre>4 Flood Plains&#10;4 City of Brass&#10;2 Gemstone Mine&#10;4 Tundra&#10;1 Tropical Island&#10;1 Savannah&#10;4 Underground Sea&#10;1 Volcanic Island&#10;1 Scrubland&#10;1 Undiscovered Paradise&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>4 Muscle Sliver&#10;4 Crystalline Sliver&#10;4 Hibernation Sliver&#10;3 Acidic Sliver&#10;4 Force of Will&#10;3 Demonic Consultation&#10;3 Swords to Plowshares&#10;3 Seal of Cleansing&#10;3 Winged Sliver&#10;3 Counterspell&#10;2 Duress&#10;1 Misdirection&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>4 Pyroblast&#10;2 Volrath's Stronghold&#10;3 Honorable Passage&#10;2 Misdirection&#10;1 Swords to Plowshares&#10;1 Seal of Cleansing&#10;2 Erase&#10;</pre>&#10;</td>&#10;</tr></tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Sean Fitzgerald</h2>
+<p class="archive-deck-subtitle">Champion</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flood+Plains">Flood Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=City+of+Brass">City of Brass</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gemstone+Mine">Gemstone Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tundra">Tundra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tropical+Island">Tropical Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savannah">Savannah</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Underground+Sea">Underground Sea</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Island">Volcanic Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scrubland">Scrubland</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Undiscovered+Paradise">Undiscovered Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Muscle+Sliver">Muscle Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crystalline+Sliver">Crystalline Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hibernation+Sliver">Hibernation Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Acidic+Sliver">Acidic Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Force+of+Will">Force of Will</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demonic+Consultation">Demonic Consultation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swords+to+Plowshares">Swords to Plowshares</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seal+of+Cleansing">Seal of Cleansing</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Winged+Sliver">Winged Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterspell">Counterspell</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misdirection">Misdirection</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroblast">Pyroblast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volrath%27s+Stronghold">Volrath's Stronghold</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Honorable+Passage">Honorable Passage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misdirection">Misdirection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swords+to+Plowshares">Swords to Plowshares</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seal+of+Cleansing">Seal of Cleansing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Erase">Erase</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-<table><tbody><tr><td colspan="2"> &#10;	<p><b></b></p><h3><b>Sean Smith&#10;</b></h3><br>&#10;Finalist&#10;<p></p>&#10;    </td>&#10;    <td> &#10;      <p> </p>&#10;    </td>&#10;  </tr><tr><td colspan="2">       <div><b>Main Deck</b></div>&#10;    </td>&#10;    <td> &#10;      <div><b>Sideboard</b></div>&#10;    </td>&#10;  </tr><tr><td> &#10;      <pre>1 Fact or Fiction&#10;4 Brainstorm&#10;4 Force of Will&#10;1 Forbid&#10;4 Counterspell&#10;3 Mana Leak&#10;3 Oath of Druids&#10;2 Gaea's Blessing&#10;1 Slyvan Library&#10;1 Abundance&#10;2 Swords to Plowshares&#10;1 Ivory Mask&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>1 Seal of Cleansing&#10;1 Sterling Grove&#10;3 Enlightened Tutor&#10;1 Morphling&#10;1 Spike Feeder&#10;1 Spike Weaver&#10;1 Annul&#10;2 Treetop Village&#10;1 Faerie Conclave&#10;4 Wasteland&#10;4 Flood Plains&#10;1 Undiscovered Paradise&#10;3 Volcanic Island&#10;4 Tundra&#10;1 Savannah &#10;4 Tropical Island&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>1 Crater Hellion&#10;2 Wrath of God&#10;1 COP Red&#10;1 Aura of Silence&#10;1 Seal of Cleansing&#10;1 Null rod&#10;1 Powder Keg&#10;3 Annul&#10;3 PyroBlast&#10;1 Phyrexian Furnace&#10;</pre>&#10;</td>&#10;</tr></tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Sean Smith</h2>
+<p class="archive-deck-subtitle">Finalist</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fact+or+Fiction">Fact or Fiction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brainstorm">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Force+of+Will">Force of Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forbid">Forbid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterspell">Counterspell</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oath+of+Druids">Oath of Druids</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gaea%27s+Blessing">Gaea's Blessing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slyvan+Library">Slyvan Library</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abundance">Abundance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swords+to+Plowshares">Swords to Plowshares</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ivory+Mask">Ivory Mask</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seal+of+Cleansing">Seal of Cleansing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sterling+Grove">Sterling Grove</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Enlightened+Tutor">Enlightened Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Morphling">Morphling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spike+Feeder">Spike Feeder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spike+Weaver">Spike Weaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Annul">Annul</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Treetop+Village">Treetop Village</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Conclave">Faerie Conclave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wasteland">Wasteland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flood+Plains">Flood Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Undiscovered+Paradise">Undiscovered Paradise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Island">Volcanic Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tundra">Tundra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savannah">Savannah</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tropical+Island">Tropical Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crater+Hellion">Crater Hellion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=COP+Red">COP Red</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aura+of+Silence">Aura of Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seal+of+Cleansing">Seal of Cleansing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Null+rod">Null rod</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Powder+Keg">Powder Keg</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Annul">Annul</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=PyroBlast">PyroBlast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phyrexian+Furnace">Phyrexian Furnace</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-<table><tbody><tr><td colspan="2"> &#10;	<p><b></b></p><h3><b>Thomas Keller&#10;</b></h3><br>&#10;Third-Place Finisher&#10;<p></p>&#10;    </td>&#10;    <td> &#10;      <p> </p>&#10;    </td>&#10;  </tr><tr><td colspan="2">       <div><b>Main Deck</b></div>&#10;    </td>&#10;    <td> &#10;      <div><b>Sideboard</b></div>&#10;    </td>&#10;  </tr><tr><td> &#10;      <pre>4 Crystalline Sliver&#10;4 Hibernation Sliver&#10;4 Muscle Sliver&#10;4 Winged Sliver&#10;1 Acidic Sliver&#10;4 Force of Will&#10;4 Duress&#10;3 Demonic Consultation&#10;2 Counterspell&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>3 Seal of Cleansing&#10;2 Swords to Plowshares&#10;2 Annul&#10;4 Tundra&#10;4 Underground Sea&#10;4 City of Brass&#10;4 Flood Plain&#10;1 Volcanic Island&#10;1 Tropical Island&#10;2 Scrubland&#10;1 Undiscovered Paradise&#10;2 Gemstone Mine&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>2 Swords to Plowshares&#10;2 Perish&#10;4 Pyroblast&#10;3 Erase&#10;2 Worship&#10;2 Hydroblast&#10;</pre>&#10;</td>&#10;</tr></tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Thomas Keller</h2>
+<p class="archive-deck-subtitle">Third-Place Finisher</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crystalline+Sliver">Crystalline Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hibernation+Sliver">Hibernation Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Muscle+Sliver">Muscle Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Winged+Sliver">Winged Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Acidic+Sliver">Acidic Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Force+of+Will">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demonic+Consultation">Demonic Consultation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterspell">Counterspell</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seal+of+Cleansing">Seal of Cleansing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swords+to+Plowshares">Swords to Plowshares</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Annul">Annul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tundra">Tundra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Underground+Sea">Underground Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=City+of+Brass">City of Brass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flood+Plain">Flood Plain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Island">Volcanic Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tropical+Island">Tropical Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scrubland">Scrubland</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Undiscovered+Paradise">Undiscovered Paradise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gemstone+Mine">Gemstone Mine</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swords+to+Plowshares">Swords to Plowshares</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Perish">Perish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroblast">Pyroblast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Erase">Erase</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Worship">Worship</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hydroblast">Hydroblast</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-<table><tbody><tr><td colspan="2"> &#10;	<p><b></b></p><h3><b>Scott Johns&#10;</b></h3><br>&#10;Fourth-Place Finisher&#10;<p></p>&#10;    </td>&#10;    <td> &#10;      <p> </p>&#10;    </td>&#10;  </tr><tr><td colspan="2">       <div><b>Main Deck</b></div>&#10;    </td>&#10;    <td> &#10;      <div><b>Sideboard</b></div>&#10;    </td>&#10;  </tr><tr><td> &#10;      <pre>2 Mana Leak&#10;4 Wall of Roots&#10;4 Birds of Paradise&#10;1 Squee Goblin Nabob&#10;2 Quirion Ranger&#10;1 Uktabi Orangutan&#10;1 Spike Weaver&#10;1 Gilded Drake&#10;1 Monk Realist&#10;1 Deranged Hermit&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>2 Impulse&#10;4 Brainstorm&#10;1 Morphling&#10;4 Counterspell&#10;4 Tradewind Rider&#10;4 Survival of the Fittest&#10;4 Land Grant&#10;4 Force of Will&#10;1 Savannah&#10;5 Islands&#10;6 Forests&#10;4 Tropical Islands&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>3 Emerald Charm&#10;1 Aura Shards&#10;1 Spike Feeder&#10;1 Bottle Gnomes&#10;1 Monk Idealist&#10;1 Quirion Ranger&#10;1 Peacekeeper&#10;1 Masticore&#10;1 Uktabi Orangutan&#10;4 Back to Basics&#10;</pre>&#10;</td>&#10;</tr></tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Scott Johns</h2>
+<p class="archive-deck-subtitle">Fourth-Place Finisher</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Roots">Wall of Roots</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squee+Goblin+Nabob">Squee Goblin Nabob</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quirion+Ranger">Quirion Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Uktabi+Orangutan">Uktabi Orangutan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spike+Weaver">Spike Weaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gilded+Drake">Gilded Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Monk+Realist">Monk Realist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deranged+Hermit">Deranged Hermit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Impulse">Impulse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brainstorm">Brainstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Morphling">Morphling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterspell">Counterspell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tradewind+Rider">Tradewind Rider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Survival+of+the+Fittest">Survival of the Fittest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Land+Grant">Land Grant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Force+of+Will">Force of Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savannah">Savannah</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Islands">Islands</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forests">Forests</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tropical+Islands">Tropical Islands</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Emerald+Charm">Emerald Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aura+Shards">Aura Shards</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spike+Feeder">Spike Feeder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bottle+Gnomes">Bottle Gnomes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Monk+Idealist">Monk Idealist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quirion+Ranger">Quirion Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Peacekeeper">Peacekeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Masticore">Masticore</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Uktabi+Orangutan">Uktabi Orangutan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Back+to+Basics">Back to Basics</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-<table><tbody><tr><td colspan="2"> &#10;	<p><b></b></p><h3><b>Robert Swarowski&#10;</b></h3><br>&#10;Fifth-Place Finisher&#10;<p></p>&#10;    </td>&#10;    <td> &#10;      <p> </p>&#10;    </td>&#10;  </tr><tr><td colspan="2">       <div><b>Main Deck</b></div>&#10;    </td>&#10;    <td> &#10;      <div><b>Sideboard</b></div>&#10;    </td>&#10;  </tr><tr><td> &#10;      <pre>4 Jackal Pup&#10;4 Mogg Fanatic&#10;4 Goblin Patrol&#10;3 Fireslinger&#10;4 Ball Lightning&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>4 Cursed Scroll&#10;4 Shock&#10;4 Incinerate&#10;4 Fireblast&#10;3 Hammer of Bogardan&#10;18 Mountain&#10;4 Wasteland&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>4 Pyroblast&#10;4 Chaos Charm&#10;3 Anarchy&#10;2 Bottle Gnomes&#10;2 Shattering Pulse &#10;</pre>&#10;</td>&#10;</tr></tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Robert Swarowski</h2>
+<p class="archive-deck-subtitle">Fifth-Place Finisher</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jackal+Pup">Jackal Pup</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mogg+Fanatic">Mogg Fanatic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Patrol">Goblin Patrol</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fireslinger">Fireslinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ball+Lightning">Ball Lightning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cursed+Scroll">Cursed Scroll</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shock">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fireblast">Fireblast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hammer+of+Bogardan">Hammer of Bogardan</a></li>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wasteland">Wasteland</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroblast">Pyroblast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chaos+Charm">Chaos Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anarchy">Anarchy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bottle+Gnomes">Bottle Gnomes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shattering+Pulse">Shattering Pulse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-<table><tbody><tr><td colspan="2"> &#10;	<p><b></b></p><h3><b>Joel Frank&#10;</b></h3><br>&#10;Sixth-Place Finisher&#10;<p></p>&#10;    </td>&#10;    <td> &#10;      <p> </p>&#10;    </td>&#10;  </tr><tr><td colspan="2">       <div><b>Main Deck</b></div>&#10;    </td>&#10;    <td> &#10;      <div><b>Sideboard</b></div>&#10;    </td>&#10;  </tr><tr><td> &#10;      <pre>4 Crystalline Sliver&#10;4 Hibernation Sliver&#10;4 Muscle Sliver&#10;4 Winged Sliver&#10;2 Acidic Sliver&#10;4 Force of Will&#10;3 Counterspell&#10;3 Seal of Cleansing&#10;3 Duress&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>3 Swords to Plowshares&#10;3 Demonic Consultation&#10;4 Flood Plain&#10;4 Tundra&#10;4 Underground Sea&#10;4 City of Brass&#10;2 Gemstone Mine&#10;1 Undiscovered Paradise&#10;1 Volcanic Island&#10;1 Scrubland&#10;1 Tropical Island&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>4 Pyroblast&#10;3 Worship&#10;3 Cursed Totem&#10;2 Volrath's Stronghold&#10;2 Erase&#10;1 Seal of Cleansing&#10;</pre>&#10;</td>&#10;</tr></tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Joel Frank</h2>
+<p class="archive-deck-subtitle">Sixth-Place Finisher</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (59)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crystalline+Sliver">Crystalline Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hibernation+Sliver">Hibernation Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Muscle+Sliver">Muscle Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Winged+Sliver">Winged Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Acidic+Sliver">Acidic Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Force+of+Will">Force of Will</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterspell">Counterspell</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seal+of+Cleansing">Seal of Cleansing</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swords+to+Plowshares">Swords to Plowshares</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demonic+Consultation">Demonic Consultation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flood+Plain">Flood Plain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tundra">Tundra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Underground+Sea">Underground Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=City+of+Brass">City of Brass</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gemstone+Mine">Gemstone Mine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Undiscovered+Paradise">Undiscovered Paradise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Island">Volcanic Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scrubland">Scrubland</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tropical+Island">Tropical Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroblast">Pyroblast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Worship">Worship</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cursed+Totem">Cursed Totem</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volrath%27s+Stronghold">Volrath's Stronghold</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Erase">Erase</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seal+of+Cleansing">Seal of Cleansing</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-<table><tbody><tr><td colspan="2"> &#10;	<p><b></b></p><h3><b>Terry Welty&#10;</b></h3><br>&#10;Seventh-Place Finisher&#10;<p></p>&#10;    </td>&#10;    <td> &#10;      <p> </p>&#10;    </td>&#10;  </tr><tr><td colspan="2">       <div><b>Main Deck</b></div>&#10;    </td>&#10;    <td> &#10;      <div><b>Sideboard</b></div>&#10;    </td>&#10;  </tr><tr><td> &#10;      <pre>4 Wasteland&#10;4 Flood Plain&#10;2 Undiscovered Paradise&#10;2 Faerie Conclave&#10;2 Treetop Village&#10;4 Tundra&#10;3 Tropical Island&#10;3 Volcanic Island&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>1 Savannah&#10;3 Morphling&#10;4 Ophidian&#10;4 Force of Will&#10;2 Forbid&#10;4 Counterspell&#10;4 Mana Leak&#10;4 Impulse&#10;2 Wrath of God&#10;3 Swords to Plowshares&#10;3 Disenchant&#10;2 Gaea's Blessing&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>4 Annul&#10;3 Hydroblast&#10;4 Pyroblast&#10;2 Phyrexian Furnace&#10;1 Wrath of God&#10;1 Seal of Cleansing&#10;</pre>&#10;</td>&#10;</tr></tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Terry Welty</h2>
+<p class="archive-deck-subtitle">Seventh-Place Finisher</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wasteland">Wasteland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flood+Plain">Flood Plain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Undiscovered+Paradise">Undiscovered Paradise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Conclave">Faerie Conclave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Treetop+Village">Treetop Village</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tundra">Tundra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tropical+Island">Tropical Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Island">Volcanic Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savannah">Savannah</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Morphling">Morphling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ophidian">Ophidian</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Force+of+Will">Force of Will</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forbid">Forbid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterspell">Counterspell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Impulse">Impulse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swords+to+Plowshares">Swords to Plowshares</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disenchant">Disenchant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gaea%27s+Blessing">Gaea's Blessing</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Annul">Annul</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hydroblast">Hydroblast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroblast">Pyroblast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phyrexian+Furnace">Phyrexian Furnace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seal+of+Cleansing">Seal of Cleansing</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-<table><tbody><tr><td colspan="2"> &#10;	<p><b></b></p><h3><b>Chris Demaci&#10;</b></h3><br>&#10;Eighth-Place Finisher&#10;<p></p>&#10;    </td>&#10;    <td> &#10;      <p> </p>&#10;    </td>&#10;  </tr><tr><td colspan="2">       <div><b>Main Deck</b></div>&#10;    </td>&#10;    <td> &#10;      <div><b>Sideboard</b></div>&#10;    </td>&#10;  </tr><tr><td> &#10;      <pre>3 Swords to Plowshares&#10;3 Wrath of God&#10;3 Seal of Cleansing&#10;4 Impulse&#10;3 Forbid&#10;4 Force of Will&#10;4 Counterspell&#10;4 Mana Leak&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>4 Pyroblast&#10;3 Morphling&#10;4 Flood Plain&#10;1 Faerie Conclave&#10;3 Treetop Village&#10;4 Wasteland&#10;4 Tundra&#10;3 Tropical Island&#10;4 Volcanic Island&#10;2 Savannah&#10;</pre>&#10;    </td>&#10;    <td> &#10;      <pre>4 Annul&#10;2 Disenchant&#10;4 Hydroblast&#10;1 Swords to Plowshares&#10;1 Wrath of God&#10;2 Misdirection&#10;1 Phyrexian Furnace&#10;</pre>&#10;</td>&#10;</tr></tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Chris Demaci</h2>
+<p class="archive-deck-subtitle">Eighth-Place Finisher</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swords+to+Plowshares">Swords to Plowshares</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seal+of+Cleansing">Seal of Cleansing</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Impulse">Impulse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forbid">Forbid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Force+of+Will">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterspell">Counterspell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroblast">Pyroblast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Morphling">Morphling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flood+Plain">Flood Plain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Conclave">Faerie Conclave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Treetop+Village">Treetop Village</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wasteland">Wasteland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tundra">Tundra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tropical+Island">Tropical Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Island">Volcanic Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savannah">Savannah</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Annul">Annul</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disenchant">Disenchant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hydroblast">Hydroblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swords+to+Plowshares">Swords to Plowshares</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misdirection">Misdirection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phyrexian+Furnace">Phyrexian Furnace</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

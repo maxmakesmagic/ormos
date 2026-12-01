@@ -127,197 +127,111 @@ I wanted some removal spells to help us survive into the late game. [Executioner
 
 I thought about the deck a lot and eventually settled on the following list:
 
-#### Foundry KCI
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (12)
-
-4 [Thoughtcast](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 4 [Ponder](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Duress](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Instant (6)
-
-4 [Muddle the Mixture](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 1 [Echoing Decay](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 1 [Doom Blade](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Artifact (24)
-
-4 [Thopter Foundry](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BFoundry%5D) 4 [Sword of the Meek](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 3 [Krark-Clan Ironworks](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BIronworks%5D) 1 [Time Sieve](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 4 [Pentad Prism](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentad%5D+%5BPrism%5D) 4 [Dimir Signet](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 3 [Executioner's Capsule](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 
-
-##### Land (18)
-
-2 [Academy Ruins](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 4 [Seat of the Synod](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Vault of Whispers](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Underground River](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Island](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Blue (12)
-
-4 [Muddle the Mixture](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 4 [Thoughtcast](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 4 [Ponder](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### Black (9)
-
-3 [Executioner's Capsule](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 4 [Duress](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Echoing Decay](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 1 [Doom Blade](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Multi colored (5)
-
-4 [Thopter Foundry](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BFoundry%5D) 1 [Time Sieve](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 
-
-##### Colorless (34)
-
-2 [Academy Ruins](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 4 [Seat of the Synod](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Vault of Whispers](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Underground River](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Island](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Sword of the Meek](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 3 [Krark-Clan Ironworks](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BIronworks%5D) 4 [Pentad Prism](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentad%5D+%5BPrism%5D) 4 [Dimir Signet](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-4 [Ponder](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 3 [Executioner's Capsule](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 4 [Duress](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### 2 (24)
-
-4 [Thopter Foundry](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BFoundry%5D) 4 [Sword of the Meek](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 1 [Time Sieve](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 4 [Muddle the Mixture](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 4 [Pentad Prism](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentad%5D+%5BPrism%5D) 4 [Dimir Signet](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 1 [Echoing Decay](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 1 [Doom Blade](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### 4 (3)
-
-3 [Krark-Clan Ironworks](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BIronworks%5D) 
-
-##### 5 (4)
-
-4 [Thoughtcast](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 
-
-42 Cards 
-
-##### Common (40)
-
-4 [Seat of the Synod](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Vault of Whispers](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 2 [Island](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Muddle the Mixture](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 4 [Thoughtcast](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 4 [Ponder](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Pentad Prism](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentad%5D+%5BPrism%5D) 4 [Dimir Signet](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 3 [Executioner's Capsule](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 4 [Duress](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Echoing Decay](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 
-
-##### Uncommon (12)
-
-4 [Thopter Foundry](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BFoundry%5D) 4 [Sword of the Meek](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 3 [Krark-Clan Ironworks](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BIronworks%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-##### Rare (8)
-
-2 [Academy Ruins](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 4 [Underground River](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 1 [Time Sieve](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 1 [Doom Blade](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Academy+Ruins)
-
-[Deal Another Hand](https://web.archive.org/web/20091118000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Signet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krark-Clan+Ironworks)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pentad+Prism)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seat+of+the+Synod)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Academy Ruins";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seat of the Synod";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vault of Whispers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underground River";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Thopter Foundry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sword of the Meek";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Krark-Clan Ironworks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Time Sieve";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Muddle the Mixture";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Thoughtcast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Pentad Prism";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dimir Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talisman of Dominance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Executioner's Capsule";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Decay";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="foundry_kci">
+<h2>Foundry KCI</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D">Thoughtcast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D">Muddle the Mixture</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D">Echoing Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BFoundry%5D">Thopter Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D">Sword of the Meek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BIronworks%5D">Krark-Clan Ironworks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D">Time Sieve</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentad%5D+%5BPrism%5D">Pentad Prism</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D">Dimir Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D">Talisman of Dominance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D">Executioner's Capsule</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D">Academy Ruins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D">Seat of the Synod</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D">Vault of Whispers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
 Last week's deck looked like a masterpiece on paper, but this did not really do it for me. The deck is pure combo in its essence, so I decided to goldfish a few games with it and see what happened. The deck seemed pretty powerful and relatively consistent. I noticed that a lot of the games would probably be won without ever having to cast the [Krark-Clan Ironworks](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks) or [Time Sieve](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Sieve). Having KCI in the deck makes some draws unbeatable, which is obviously a plus. I don't really want to touch the combo pieces or disruption because the packages seem pretty well put together right now. The big glaring weakness of the deck seemed to be [Pentad Prism](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentad+Prism). I thought the card would provide a good boost to the deck's acceleration into the KCI combo. [Pentad Prism](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentad+Prism) does not accelerate the deck enough to jump the turn-four hurdle, and a land does just as well in getting us to that turn-four kill. The land is better in the spots where we have to win with our [Thopter Foundry](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry) and [Sword of the Meek](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Meek) alone. The deck also seemed to have little to no mana problems, so I decided it could do without so much. This is the new list I worked out.
 
-#### Foundry KCI (version 2)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (12)
-
-4 [Thoughtcast](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 4 [Ponder](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Duress](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Instant (8)
-
-4 [Muddle the Mixture](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 1 [Echoing Decay](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 1 [Doom Blade](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 2 [Thirst for Knowledge](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Artifact (22)
-
-4 [Thopter Foundry](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BFoundry%5D) 4 [Sword of the Meek](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 3 [Krark-Clan Ironworks](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BIronworks%5D) 1 [Time Sieve](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 4 [Dimir Signet](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 4 [Executioner's Capsule](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 2 [Talisman of Dominance](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-##### Land (18)
-
-2 [Academy Ruins](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 4 [Seat of the Synod](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Vault of Whispers](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Underground River](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Island](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Blue (14)
-
-4 [Muddle the Mixture](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 4 [Thoughtcast](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 4 [Ponder](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Thirst for Knowledge](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Black (10)
-
-4 [Executioner's Capsule](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 4 [Duress](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Echoing Decay](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 1 [Doom Blade](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Multi colored (5)
-
-4 [Thopter Foundry](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BFoundry%5D) 1 [Time Sieve](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 
-
-##### Colorless (31)
-
-2 [Academy Ruins](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 4 [Seat of the Synod](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Vault of Whispers](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Underground River](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Island](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Sword of the Meek](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 3 [Krark-Clan Ironworks](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BIronworks%5D) 4 [Dimir Signet](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 2 [Talisman of Dominance](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Ponder](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Executioner's Capsule](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 4 [Duress](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### 2 (21)
-
-4 [Thopter Foundry](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BFoundry%5D) 4 [Sword of the Meek](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 1 [Time Sieve](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 4 [Muddle the Mixture](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 4 [Dimir Signet](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 2 [Talisman of Dominance](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 1 [Echoing Decay](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 1 [Doom Blade](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### 3 (2)
-
-2 [Thirst for Knowledge](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### 4 (3)
-
-3 [Krark-Clan Ironworks](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BIronworks%5D) 
-
-##### 5 (4)
-
-4 [Thoughtcast](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 
-
-42 Cards 
-
-##### Common (37)
-
-4 [Seat of the Synod](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Vault of Whispers](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 2 [Island](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Muddle the Mixture](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 4 [Thoughtcast](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 4 [Ponder](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Dimir Signet](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 4 [Executioner's Capsule](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 4 [Duress](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Echoing Decay](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 
-
-##### Uncommon (15)
-
-4 [Thopter Foundry](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BFoundry%5D) 4 [Sword of the Meek](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 3 [Krark-Clan Ironworks](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BIronworks%5D) 2 [Talisman of Dominance](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 2 [Thirst for Knowledge](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Rare (8)
-
-2 [Academy Ruins](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 4 [Underground River](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 1 [Time Sieve](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 1 [Doom Blade](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Academy+Ruins)
-
-[Deal Another Hand](https://web.archive.org/web/20091118000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krark-Clan+Ironworks)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+River)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtcast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+River)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thopter+Foundry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Executioner%27s+Capsule)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Academy Ruins";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seat of the Synod";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vault of Whispers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underground River";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Thopter Foundry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sword of the Meek";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Krark-Clan Ironworks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Time Sieve";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Muddle the Mixture";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Thoughtcast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dimir Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Executioner's Capsule";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talisman of Dominance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Decay";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="foundry_kci_version_">
+<h2>Foundry KCI (version 2)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D">Thoughtcast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D">Muddle the Mixture</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D">Echoing Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D">Thirst for Knowledge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BFoundry%5D">Thopter Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D">Sword of the Meek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BIronworks%5D">Krark-Clan Ironworks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D">Time Sieve</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D">Dimir Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D">Executioner's Capsule</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D">Talisman of Dominance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D">Academy Ruins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D">Seat of the Synod</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D">Vault of Whispers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -345,98 +259,55 @@ Happy brewing!
 
 A lot of people asked what a non-budget list for last week's deck might look like. Here's what I would suggest:
 
-#### Martyr Foundry (Non-Budget)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-4 [Martyr of Sands](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BSands%5D) 3 [Ranger of Eos](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5Bof%5D+%5BEos%5D) 
-
-##### Sorcery (2)
-
-2 [Proclamation of Rebirth](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProclamation%5D+%5Bof%5D+%5BRebirth%5D) 
-
-##### Instant (18)
-
-4 [Muddle the Mixture](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 4 [Condemn](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 1 [Echoing Truth](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 1 [Repeal](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 4 [Path to Exile](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### Artifact (11)
-
-4 [Thopter Foundry](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BFoundry%5D) 4 [Sword of the Meek](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 3 [Chrome Mox](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-##### Land (22)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 4 [Marsh Flats](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 3 [Arid Mesa](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 2 [Emeria, the Sky Ruin](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmeria,%5D+%5Bthe%5D+%5BSky%5D+%5BRuin%5D) 9 [Plains](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (17)
-
-4 [Martyr of Sands](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BSands%5D) 3 [Ranger of Eos](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5Bof%5D+%5BEos%5D) 2 [Proclamation of Rebirth](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProclamation%5D+%5Bof%5D+%5BRebirth%5D) 4 [Condemn](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 4 [Path to Exile](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### Blue (10)
-
-4 [Muddle the Mixture](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 1 [Echoing Truth](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 1 [Repeal](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 
-
-##### Multi colored (4)
-
-4 [Thopter Foundry](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BFoundry%5D) 
-
-##### Colorless (29)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 4 [Marsh Flats](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 3 [Arid Mesa](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 2 [Emeria, the Sky Ruin](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmeria,%5D+%5Bthe%5D+%5BSky%5D+%5BRuin%5D) 9 [Plains](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Sword of the Meek](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 3 [Chrome Mox](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-60 Cards 
-
-##### 1 (13)
-
-4 [Martyr of Sands](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BSands%5D) 4 [Condemn](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 1 [Repeal](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 4 [Path to Exile](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### 2 (13)
-
-4 [Muddle the Mixture](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 4 [Thopter Foundry](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BFoundry%5D) 4 [Sword of the Meek](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 1 [Echoing Truth](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 
-
-##### 3 (6)
-
-2 [Proclamation of Rebirth](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProclamation%5D+%5Bof%5D+%5BRebirth%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### 4 (3)
-
-3 [Ranger of Eos](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5Bof%5D+%5BEos%5D) 
-
-35 Cards 
-
-##### Common (19)
-
-9 [Plains](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Martyr of Sands](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BSands%5D) 4 [Muddle the Mixture](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 1 [Echoing Truth](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 1 [Repeal](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 
-
-##### Uncommon (20)
-
-4 [Thopter Foundry](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BFoundry%5D) 4 [Sword of the Meek](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 4 [Condemn](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 4 [Path to Exile](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### Rare (21)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 4 [Marsh Flats](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 3 [Arid Mesa](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 2 [Emeria, the Sky Ruin](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmeria,%5D+%5Bthe%5D+%5BSky%5D+%5BRuin%5D) 3 [Ranger of Eos](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5Bof%5D+%5BEos%5D) 2 [Proclamation of Rebirth](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProclamation%5D+%5Bof%5D+%5BRebirth%5D) 3 [Chrome Mox](https://web.archive.org/web/20091118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-
-[Deal Another Hand](https://web.archive.org/web/20091118000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Martyr+of+Sands)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thopter+Foundry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thirst+for+Knowledge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Condemn)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sword+of+the+Meek)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hallowed Fountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Marsh Flats";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arid Mesa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Emeria, the Sky Ruin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Martyr of Sands";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ranger of Eos";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Muddle the Mixture";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Proclamation of Rebirth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Thopter Foundry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sword of the Meek";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Condemn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Truth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Repeal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Path to Exile";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Chrome Mox";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}}
+<section class="archive-deck" data-deck id="martyr_foundry_non-budget">
+<h2>Martyr Foundry (Non-Budget)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BSands%5D">Martyr of Sands</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5Bof%5D+%5BEos%5D">Ranger of Eos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProclamation%5D+%5Bof%5D+%5BRebirth%5D">Proclamation of Rebirth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D">Muddle the Mixture</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D">Thirst for Knowledge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D">Condemn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D">Echoing Truth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D">Repeal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D">Path to Exile</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BFoundry%5D">Thopter Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D">Sword of the Meek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D">Chrome Mox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D">Hallowed Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D">Marsh Flats</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D">Arid Mesa</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmeria,%5D+%5Bthe%5D+%5BSky%5D+%5BRuin%5D">Emeria, the Sky Ruin</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

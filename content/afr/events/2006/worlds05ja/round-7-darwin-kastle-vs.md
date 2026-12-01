@@ -463,29 +463,102 @@ Boros Deck Wins。
 
 **Darwin Kastle 2-0 森田 雅彦** 
 
-Darwin Kastle 
+<section class="archive-deck" data-deck>
+<h2>Darwin Kastle</h2>
+<p class="archive-deck-subtitle">1st Draft – Pod 16 / Worlds 2005</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Guildmage">Boros Guildmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Recruit">Boros Recruit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Courier+Hawk">Courier Hawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sabertooth+Alley+Cat">Sabertooth Alley Cat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Screeching+Griffin">Screeching Griffin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sparkmage+Apprentice">Sparkmage Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thundersong+Trumpeter">Thundersong Trumpeter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veteran+Armorer">Veteran Armorer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Viashino+Fangtail">Viashino Fangtail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=War-Torch+Goblin">War-Torch Goblin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wojek+Embermage">Wojek Embermage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Fury-Shield">Boros Fury-Shield</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiery+Conclusion">Fiery Conclusion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flash+Conscription">Flash Conscription</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Galvanic+Arc">Galvanic Arc</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunforger">Sunforger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wojek+Siren">Wojek Siren</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
-1st Draft – Pod 16 / Worlds 2005
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604031757/http://www.wizards.com/magic/samplehand.asp?x=mtgevent/worlds05ja/r7&decknum=1) 
 
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td colspan="3">&#10;            <p>Main Deck</p>&#10;            <p>40 cards&#10;                    </p>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>9 &#10;                      <a>Mountain</a><br>8 &#10;                      <a>Plains</a><br><hr>17 lands</td>&#10;          <td>1 &#10;                      <a>Boros Guildmage</a><br>2 &#10;                      <a>Boros Recruit</a><br>1 &#10;                      <a>Courier Hawk</a><br>1 &#10;                      <a>Sabertooth Alley Cat</a><br>1 &#10;                      <a>Screeching Griffin</a><br>2 &#10;                      <a>Sparkmage Apprentice</a><br>1 &#10;                      <a>Thundersong Trumpeter</a><br>1 &#10;                      <a>Veteran Armorer</a><br>2 &#10;                      <a>Viashino Fangtail</a><br>1 &#10;                      <a>War-Torch Goblin</a><br>2 &#10;                      <a>Wojek Embermage</a><br><hr>15 creatures</td>&#10;          <td>2 &#10;                      <a>Boros Fury-Shield</a><br>1 &#10;                      <a>Fiery Conclusion</a><br>1 &#10;                      <a>Flash Conscription</a><br>2 &#10;                      <a>Galvanic Arc</a><br>1 &#10;                      <a>Sunforger</a><br>1 &#10;                      <a>Wojek Siren</a><br><hr>8 other spells</td>&#10;        </tr>&#10;      </tbody></table>
-
-  
- 
-
-  
-
-Masahiko Morita 
-
-1st Draft - Pod 16 / Worlds 2005
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604031757/http://www.wizards.com/magic/samplehand.asp?x=mtgevent/worlds05ja/r7&decknum=2) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td colspan="3">&#10;            <p>Main Deck</p>&#10;            <p>40 cards&#10;                    </p>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>5 &#10;                      <a>Forest</a><br>2 &#10;                      <a>Golgari Rot Farm</a><br>1 &#10;                      <a>Island</a><br>7 &#10;                      <a>Plains</a><br>1 &#10;                      <a>Swamp</a><br>1 &#10;                      <a>Vitu-Ghazi, the City-Tree</a><br><hr>17 lands</td>&#10;          <td>1 &#10;                      <a>Benevolent Ancestor</a><br>1 &#10;                      <a>Civic Wayfinder</a><br>1 &#10;                      <a>Dromad Purebred</a><br>1 &#10;                      <a>Elvish Skysweeper</a><br>1 &#10;                      <a>Glass Golem</a><br>1 &#10;                      <a>Guardian of Vitu-Ghazi</a><br>1 &#10;                      <a>Ivy Dancer</a><br>1 &#10;                      <a>Lurking Informant</a><br>1 &#10;                      <a>Screeching Griffin</a><br>3 &#10;                      <a>Selesnya Evangel</a><br>1 &#10;                      <a>Transluminant</a><br><hr>13 creatures</td>&#10;          <td>1 &#10;                      <a>Compulsive Research</a><br>1 &#10;                      <a>Farseek</a><br>1 &#10;                      <a>Fists of Ironwood</a><br>1 &#10;                      <a>Last Gasp</a><br>1 &#10;                      <a>Overwhelm</a><br>3 &#10;                      <a>Seeds of Strength</a><br>1 &#10;                      <a>Selesnya Signet</a><br>1 &#10;                      <a>Sundering Vitae</a><br><hr>10 other spells</td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Masahiko Morita</h2>
+<p class="archive-deck-subtitle">1st Draft - Pod 16 / Worlds 2005</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golgari+Rot+Farm">Golgari Rot Farm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vitu-Ghazi%2C+the+City-Tree">Vitu-Ghazi, the City-Tree</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Benevolent+Ancestor">Benevolent Ancestor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Civic+Wayfinder">Civic Wayfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dromad+Purebred">Dromad Purebred</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Skysweeper">Elvish Skysweeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glass+Golem">Glass Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Guardian+of+Vitu-Ghazi">Guardian of Vitu-Ghazi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ivy+Dancer">Ivy Dancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lurking+Informant">Lurking Informant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Screeching+Griffin">Screeching Griffin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Evangel">Selesnya Evangel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Transluminant">Transluminant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compulsive+Research">Compulsive Research</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Farseek">Farseek</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fists+of+Ironwood">Fists of Ironwood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Last+Gasp">Last Gasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overwhelm">Overwhelm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seeds+of+Strength">Seeds of Strength</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Signet">Selesnya Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sundering+Vitae">Sundering Vitae</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

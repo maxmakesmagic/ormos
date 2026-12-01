@@ -108,14 +108,24 @@ render_recovery:
   - Fireball
   occurrences: 1
 ---
-The Original 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20101122101130/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/583&decknum=1) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>&#10;                  <hr>&#10;                  0 lands&#10;                  <br>&#10;                  <br>&#10;                  <br>&#10;                  <hr>&#10;                  0 creatures&#10;                </td>&#10;                <td>20 &#10;                            <a>Black Lotus</a><br>20 &#10;                            <a>Channel</a><br>20 &#10;                            <a>Fireball</a><br><hr>60 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <img id="bigcard_1" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;multiverseid=10100000&amp;type=card">&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>The Original</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>60 other spells</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Black+Lotus">Black Lotus</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Channel">Channel</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fireball">Fireball</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  

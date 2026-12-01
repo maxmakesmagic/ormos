@@ -713,35 +713,467 @@ render_recovery:
 
 ### Kentucky
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>U/G Madness</b><br>Derek Glenn, Kentucky State Champion</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b></td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>1 &#10;	<a>Plains</a><br>1 &#10;	<a>Windswept Heath</a><br>2 &#10;	<a>Flooded Strand</a><br>3 &#10;	<a>City of Brass</a><br>7 &#10;	<a>Forest</a><br>8 &#10;	<a>Island</a><br><hr>22 land<br><br>4 &#10;	<a>Basking Rootwalla</a><br>4 &#10;	<a>Wild Mongrel</a><br>4 &#10;	<a>Arrogant Wurm</a><br>1 &#10;	<a>Aquamoeba</a><br>3 &#10;	<a>Wonder</a><br>4 &#10;	<a>Merfolk Looter</a><br><hr>20 creatures</td>&#10;<td>2 &#10;	<a>Ray of Revelation</a><br>3 &#10;	<a>Roar of the Wurm</a><br>4 &#10;	<a>Careful Study</a><br>4 &#10;	<a>Circular Logic</a><br>4 &#10;	<a>Counterspell</a><br><hr>17 other spells<br><b>(59 cards)</b></td>&#10;<td>3 &#10;	<a>Unsummon</a><br>3 &#10;	<a>Worship</a><br>2 &#10;	<a>Naturalize</a><br>1 &#10;	<a>Ray of Revelation</a><br>2 &#10;	<a>Compost</a><br>1 &#10;	<a>Bearscape</a><br>1 &#10;	<a>Phantom Centaur</a><br>1 &#10;	<a>Ravenous Baloth</a><br>1 &#10;	<a>Krosan Reclamation</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>U/G Madness</h2>
+<p class="archive-deck-subtitle">Derek Glenn, Kentucky State Champion</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (59)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 land</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windswept+Heath">Windswept Heath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flooded+Strand">Flooded Strand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=City+of+Brass">City of Brass</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basking+Rootwalla">Basking Rootwalla</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Mongrel">Wild Mongrel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arrogant+Wurm">Arrogant Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aquamoeba">Aquamoeba</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wonder">Wonder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merfolk+Looter">Merfolk Looter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 other spells(59 cards)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ray+of+Revelation">Ray of Revelation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roar+of+the+Wurm">Roar of the Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Careful+Study">Careful Study</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circular+Logic">Circular Logic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterspell">Counterspell</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unsummon">Unsummon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Worship">Worship</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naturalize">Naturalize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ray+of+Revelation">Ray of Revelation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compost">Compost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bearscape">Bearscape</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantom+Centaur">Phantom Centaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ravenous+Baloth">Ravenous Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Reclamation">Krosan Reclamation</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>U/G Opposition</b><br>William Lutes, Kentucky Finalist</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b></td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>2 &#10;	<a>City of Brass</a><br>11 &#10;	<a>Forest</a><br>9 &#10;	<a>Island</a><br><hr>22 land<br><br>2 &#10;	<a>Phantom Centaur</a><br>4 &#10;	<a>Wild Mongrel</a><br>4 &#10;	<a>Basking Rootwalla</a><br>4 &#10;	<a>Birds of Paradise</a><br>3 &#10;	<a>Wonder</a><br>4 &#10;	<a>Merfolk Looter</a><br><hr>21 creatures</td>&#10;<td>3 &#10;	<a>Squirrel Nest</a><br>3 &#10;	<a>Roar of the Wurm</a><br>3 &#10;	<a>Opposition</a><br>2 &#10;	<a>Deep Analysis</a><br>2 &#10;	<a>Memory Lapse</a><br>4 &#10;	<a>Circular Logic</a><br><hr>17 other spells</td>&#10;<td>3 &#10;	<a>Spellbane Centaur</a><br>3 &#10;	<a>Naturalize</a><br>2 &#10;	<a>Moment's Peace</a><br>3 &#10;	<a>Arrogant Wurm</a><br>4 &#10;	<a>Careful Study</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
-  
+<section class="archive-deck" data-deck>
+<h2>U/G Opposition</h2>
+<p class="archive-deck-subtitle">William Lutes, Kentucky Finalist</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 land</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=City+of+Brass">City of Brass</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>21 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantom+Centaur">Phantom Centaur</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Mongrel">Wild Mongrel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basking+Rootwalla">Basking Rootwalla</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wonder">Wonder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merfolk+Looter">Merfolk Looter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squirrel+Nest">Squirrel Nest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roar+of+the+Wurm">Roar of the Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Opposition">Opposition</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deep+Analysis">Deep Analysis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Memory+Lapse">Memory Lapse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circular+Logic">Circular Logic</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellbane+Centaur">Spellbane Centaur</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naturalize">Naturalize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moment%27s+Peace">Moment's Peace</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arrogant+Wurm">Arrogant Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Careful+Study">Careful Study</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>Sligh</b><br>Ricky Atwood, Kentucky Semi-Finalist</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b></td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>1 &#10;	<a>Goblin Burrows</a><br>2 &#10;	<a>Barbarian Ring</a><br>4 &#10;	<a>Wooded Foothills</a><br>4 &#10;	<a>Bloodstained Mire</a><br>10 &#10;	<a>Mountain</a><br><hr>21 land<br><br>4 &#10;	<a>Grim Lavamancer</a><br>4 &#10;	<a>Goblin Taskmaster</a><br>4 &#10;	<a>Goblin Sledder</a><br>4 &#10;	<a>Sparksmith</a><br>4 &#10;	<a>Goblin Piledriver</a><br>4 &#10;	<a>Blistering Firecat</a><br><hr>24 creatures</td>&#10;<td>3 &#10;	<a>Lava Dart</a><br>4 &#10;	<a>Firebolt</a><br>4 &#10;	<a>Reckless Charge</a><br>4 &#10;	<a>Volcanic Hammer</a><br><hr>15 other spells</td>&#10;<td>2 &#10;	<a>Savage Firecat</a><br>1 &#10;	<a>Goblin King</a><br>3 &#10;	<a>Lightning Rift</a><br>3 &#10;	<a>Flash of Defiance</a><br>3 &#10;	<a>Threaten</a><br>3 &#10;	<a>Pillage</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
-  
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>Burning Bridge</b><br>Glenn Wallace, Kentucky Semi-Finalist</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b></td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>3 &#10;	<a>Bloodstained Mire</a><br>3 &#10;	<a>Wooded Foothills</a><br>4 &#10;	<a>Forgotten Cave</a><br>4 &#10;	<a>Barbarian Ring</a><br>10 &#10;	<a>Mountain</a><br><hr>24 land<br><br>4 &#10;	<a>Grim Lavamancer</a><br><hr>4 creatures</td>&#10;<td>4 &#10;	<a>Violent Eruption</a><br>3 &#10;	<a>Grafted Skullcap</a><br>4 &#10;	<a>Firebolt</a><br>4 &#10;	<a>Ensnaring Bridge</a><br>4 &#10;	<a>Shock</a><br>4 &#10;	<a>Volcanic Hammer</a><br>4 &#10;	<a>Breaking Point</a><br>4 &#10;	<a>Chain of Plasma</a><br>2 &#10;	<a>Words of War</a><br><hr>33 other spells<br><b>(61 cards)</b></td>&#10;<td>3 &#10;	<a>Flaring Pain</a><br>4 &#10;	<a>Steamclaw</a><br>4 &#10;	<a>Lava Dart</a><br>4 &#10;	<a>Pillage</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Sligh</h2>
+<p class="archive-deck-subtitle">Ricky Atwood, Kentucky Semi-Finalist</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>21 land</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Burrows">Goblin Burrows</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barbarian+Ring">Barbarian Ring</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wooded+Foothills">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodstained+Mire">Bloodstained Mire</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Lavamancer">Grim Lavamancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Taskmaster">Goblin Taskmaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Sledder">Goblin Sledder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sparksmith">Sparksmith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Piledriver">Goblin Piledriver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blistering+Firecat">Blistering Firecat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lava+Dart">Lava Dart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firebolt">Firebolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Charge">Reckless Charge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Hammer">Volcanic Hammer</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savage+Firecat">Savage Firecat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+King">Goblin King</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Rift">Lightning Rift</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flash+of+Defiance">Flash of Defiance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Threaten">Threaten</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pillage">Pillage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>B/U/G Opposition</b><br>Seth Stair, Kentucky Quarter-Finalist</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b></td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>3 &#10;	<a>Underground River</a><br>2 &#10;	<a>City of Brass</a><br>6 &#10;	<a>Island</a><br>11 &#10;	<a>Forest</a><br><hr>22 land<br><br>3 &#10;	<a>Merfolk Looter</a><br>4 &#10;	<a>Birds of Paradise</a><br>3 &#10;	<a>Llanowar Elves</a><br>4 &#10;	<a>Wild Mongrel</a><br>2 &#10;	<a>Phantom Centaur</a><br><hr>16 creatures</td>&#10;<td>1 &#10;	<a>Ray of Revelation</a><br>2 &#10;	<a>Deep Analysis</a><br>3 &#10;	<a>Opposition</a><br>3 &#10;	<a>Circular Logic</a><br>4 &#10;	<a>Smother</a><br>4 &#10;	<a>Call of the Herd</a><br>3 &#10;	<a>Squirrel Nest</a><br>2 &#10;	<a>Roar of the Wurm</a><br>1 &#10;	<a>Quiet Speculation</a><br><hr>23 other spells<br><b>(61 cards)</b></td>&#10;<td>2 &#10;	<a>Beast Attack</a><br>1 &#10;	<a>Deep Analysis</a><br>3 &#10;	<a>Compost</a><br>2 &#10;	<a>Quiet Speculation</a><br>2 &#10;	<a>Roar of the Wurm</a><br>2 &#10;	<a>Ray of Revelation</a><br>3 &#10;	<a>Engineered Plague</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
-  
+<section class="archive-deck" data-deck>
+<h2>Burning Bridge</h2>
+<p class="archive-deck-subtitle">Glenn Wallace, Kentucky Semi-Finalist</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 land</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodstained+Mire">Bloodstained Mire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wooded+Foothills">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forgotten+Cave">Forgotten Cave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barbarian+Ring">Barbarian Ring</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Lavamancer">Grim Lavamancer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>33 other spells(61 cards)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Violent+Eruption">Violent Eruption</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grafted+Skullcap">Grafted Skullcap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firebolt">Firebolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ensnaring+Bridge">Ensnaring Bridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shock">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Hammer">Volcanic Hammer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breaking+Point">Breaking Point</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chain+of+Plasma">Chain of Plasma</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Words+of+War">Words of War</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flaring+Pain">Flaring Pain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steamclaw">Steamclaw</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lava+Dart">Lava Dart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pillage">Pillage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>U/G Opposition</b><br>Derek Lynch, Kentucky Quarter-Finalist</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b></td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>2 &#10;	<a>Grand Coliseum</a><br>4 &#10;	<a>City of Brass</a><br>10 &#10;	<a>Island</a><br>7 &#10;	<a>Forest</a><br><hr>23 land<br><br>4 &#10;	<a>Birds of Paradise</a><br>4 &#10;	<a>Wild Mongrel</a><br>4 &#10;	<a>Basking Rootwalla</a><br>4 &#10;	<a>Arrogant Wurm</a><br>4 &#10;	<a>Merfolk Looter</a><br><hr>20 creatures</td>&#10;<td>4 &#10;	<a>Squirrel Nest</a><br>4 &#10;	<a>Careful Study</a><br>1 &#10;	<a>Deep Analysis</a><br>4 &#10;	<a>Opposition</a><br>4 &#10;	<a>Circular Logic</a><br><hr>17 other spells</td>&#10;<td>4 &#10;	<a>Naturalize</a><br>3 &#10;	<a>Spellbane Centaur</a><br>4 &#10;	<a>Call of the Herd</a><br>4 &#10;	<a>Roar of the Wurm</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
-  
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>U/G Opposition</b><br>Cody Damm, Kentucky Quarter-Finalist</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b></td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>10 &#10;	<a>Forest</a><br>10 &#10;	<a>Island</a><br>2 &#10;	<a>City of Brass</a><br><hr>22 land<br><br>4 &#10;	<a>Birds of Paradise</a><br>4 &#10;	<a>Wild Mongrel</a><br>4 &#10;	<a>Merfolk Looter</a><br>2 &#10;	<a>Aquamoeba</a><br>4 &#10;	<a>Arrogant Wurm</a><br>1 &#10;	<a>Wonder</a><br><hr>19 creatures</td>&#10;<td>4 &#10;	<a>Opposition</a><br>4 &#10;	<a>Roar of the Wurm</a><br>1 &#10;	<a>Ray of Revelation</a><br>4 &#10;	<a>Circular Logic</a><br>3 &#10;	<a>Quiet Speculation</a><br>1 &#10;	<a>Grizzly Fate</a><br>2 &#10;	<a>Deep Analysis</a><br><hr>19 other spells</td>&#10;<td>1 &#10;	<a>Moment's Peace</a><br>1 &#10;	<a>Krosan Reclamation</a><br>1 &#10;	<a>Ray of Revelation</a><br>3 &#10;	<a>Aether Burst</a><br>3 &#10;	<a>Naturalize</a><br>3 &#10;	<a>Delusions of Mediocrity</a><br>3 &#10;	<a>Wonder</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>B/U/G Opposition</h2>
+<p class="archive-deck-subtitle">Seth Stair, Kentucky Quarter-Finalist</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 land</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Underground+River">Underground River</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=City+of+Brass">City of Brass</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merfolk+Looter">Merfolk Looter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Mongrel">Wild Mongrel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantom+Centaur">Phantom Centaur</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>23 other spells(61 cards)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ray+of+Revelation">Ray of Revelation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deep+Analysis">Deep Analysis</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Opposition">Opposition</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circular+Logic">Circular Logic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smother">Smother</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squirrel+Nest">Squirrel Nest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roar+of+the+Wurm">Roar of the Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quiet+Speculation">Quiet Speculation</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beast+Attack">Beast Attack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deep+Analysis">Deep Analysis</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compost">Compost</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quiet+Speculation">Quiet Speculation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roar+of+the+Wurm">Roar of the Wurm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ray+of+Revelation">Ray of Revelation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Engineered+Plague">Engineered Plague</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>U/G Threshold</b><br>Hunter Brown, Kentucky Quarter-Finalist</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b></td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>1 &#10;	<a>Centaur Garden</a><br>1 &#10;	<a>Cephalid Coliseum</a><br>11 &#10;	<a>Island</a><br>10 &#10;	<a>Forest</a><br><hr>23 land<br><br>3 &#10;	<a>Wonder</a><br>3 &#10;	<a>Werebear</a><br>4 &#10;	<a>Wild Mongrel</a><br>4 &#10;	<a>Basking Rootwalla</a><br><hr>14 creatures</td>&#10;<td>4 &#10;	<a>Quiet Speculation</a><br>4 &#10;	<a>Roar of the Wurm</a><br>3 &#10;	<a>Grizzly Fate</a><br>4 &#10;	<a>Mental Note</a><br>4 &#10;	<a>Careful Study</a><br>3 &#10;	<a>Catalyst Stone</a><br>1 &#10;	<a>Moment's Peace</a><br><hr>23 other spells</td>&#10;<td>4 &#10;	<a>Aether Burst</a><br>2 &#10;	<a>Envelop</a><br>1 &#10;	<a>Aboshan, Cephalid Emperor</a><br>1 &#10;	<a>Deep Analysis</a><br>1 &#10;	<a>Krosan Reclamation</a><br>1 &#10;	<a>Howling Gale</a><br>2 &#10;	<a>Compost</a><br>2 &#10;	<a>Nimble Mongoose</a><br>1 &#10;	<a>Ray of Revelation</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+
+<section class="archive-deck" data-deck>
+<h2>U/G Opposition</h2>
+<p class="archive-deck-subtitle">Derek Lynch, Kentucky Quarter-Finalist</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 land</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grand+Coliseum">Grand Coliseum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=City+of+Brass">City of Brass</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Mongrel">Wild Mongrel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basking+Rootwalla">Basking Rootwalla</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arrogant+Wurm">Arrogant Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merfolk+Looter">Merfolk Looter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squirrel+Nest">Squirrel Nest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Careful+Study">Careful Study</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deep+Analysis">Deep Analysis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Opposition">Opposition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circular+Logic">Circular Logic</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naturalize">Naturalize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellbane+Centaur">Spellbane Centaur</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roar+of+the+Wurm">Roar of the Wurm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>U/G Opposition</h2>
+<p class="archive-deck-subtitle">Cody Damm, Kentucky Quarter-Finalist</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 land</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=City+of+Brass">City of Brass</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>19 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Mongrel">Wild Mongrel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merfolk+Looter">Merfolk Looter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aquamoeba">Aquamoeba</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arrogant+Wurm">Arrogant Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wonder">Wonder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>19 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Opposition">Opposition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roar+of+the+Wurm">Roar of the Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ray+of+Revelation">Ray of Revelation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circular+Logic">Circular Logic</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quiet+Speculation">Quiet Speculation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grizzly+Fate">Grizzly Fate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deep+Analysis">Deep Analysis</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moment%27s+Peace">Moment's Peace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Reclamation">Krosan Reclamation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ray+of+Revelation">Ray of Revelation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Burst">Aether Burst</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naturalize">Naturalize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Delusions+of+Mediocrity">Delusions of Mediocrity</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wonder">Wonder</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>U/G Threshold</h2>
+<p class="archive-deck-subtitle">Hunter Brown, Kentucky Quarter-Finalist</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 land</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Centaur+Garden">Centaur Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cephalid+Coliseum">Cephalid Coliseum</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wonder">Wonder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Werebear">Werebear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Mongrel">Wild Mongrel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basking+Rootwalla">Basking Rootwalla</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>23 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quiet+Speculation">Quiet Speculation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roar+of+the+Wurm">Roar of the Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grizzly+Fate">Grizzly Fate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mental+Note">Mental Note</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Careful+Study">Careful Study</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Catalyst+Stone">Catalyst Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moment%27s+Peace">Moment's Peace</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Burst">Aether Burst</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Envelop">Envelop</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aboshan%2C+Cephalid+Emperor">Aboshan, Cephalid Emperor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deep+Analysis">Deep Analysis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Reclamation">Krosan Reclamation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Howling+Gale">Howling Gale</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compost">Compost</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nimble+Mongoose">Nimble Mongoose</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ray+of+Revelation">Ray of Revelation</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

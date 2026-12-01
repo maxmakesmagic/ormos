@@ -63,110 +63,74 @@ render_recovery:
 
 ## Decklists
 
-#### Egget (5-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-4 [Delver of Secrets](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Nimble Mongoose](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BMongoose%5D) 2 [Tarmogoyf](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 
-
-##### Sorcery (4)
-
-4 [Ponder](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### Instant (27)
-
-4 [Brainstorm](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Counterspell](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Daze](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 2 [Dismember](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 4 [Force of Will](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Lightning Bolt](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 1 [Spell Pierce](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 3 [Spell Snare](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BSnare%5D) 4 [Stifle](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStifle%5D) 
-
-##### Artifact (1)
-
-1 [Winter Orb](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D) 
-
-##### Land (18)
-
-4 [Flooded Strand](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Polluted Delta](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 3 [Tropical Island](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 3 [Volcanic Island](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 4 [Wasteland](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Tarmogoyf](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 1 [Spell Pierce](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 2 [Winter Orb](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D) 2 [Ancient Grudge](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 1 [Grafdigger's Cage](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 2 [Pyroblast](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 1 [Seal of Fire](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 2 [Submerge](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerge%5D) 2 [True-Name Nemesis](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue-Name%5D+%5BNemesis%5D) 
-
-##### Blue (34)
-
-4 [Delver of Secrets](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Brainstorm](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Counterspell](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Daze](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 4 [Force of Will](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Ponder](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Spell Pierce](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 3 [Spell Snare](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BSnare%5D) 4 [Stifle](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStifle%5D) 2 [Submerge](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerge%5D) 2 [True-Name Nemesis](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue-Name%5D+%5BNemesis%5D) 
-
-##### Black (2)
-
-2 [Dismember](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-##### Red (10)
-
-4 [Lightning Bolt](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Ancient Grudge](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 2 [Pyroblast](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 1 [Seal of Fire](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Green (7)
-
-4 [Nimble Mongoose](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BMongoose%5D) 3 [Tarmogoyf](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 
-
-##### Colorless (22)
-
-4 [Flooded Strand](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Polluted Delta](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 3 [Tropical Island](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 3 [Volcanic Island](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 4 [Wasteland](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 3 [Winter Orb](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D) 1 [Grafdigger's Cage](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 
-
-75 Cards 
-
-##### 1 (34)
-
-4 [Delver of Secrets](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Nimble Mongoose](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BMongoose%5D) 4 [Brainstorm](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Lightning Bolt](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Ponder](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Spell Pierce](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 3 [Spell Snare](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BSnare%5D) 4 [Stifle](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStifle%5D) 1 [Grafdigger's Cage](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 2 [Pyroblast](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 1 [Seal of Fire](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### 2 (13)
-
-3 [Tarmogoyf](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 1 [Counterspell](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Daze](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 3 [Winter Orb](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D) 2 [Ancient Grudge](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 
-
-##### 3 (4)
-
-2 [Dismember](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 2 [True-Name Nemesis](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue-Name%5D+%5BNemesis%5D) 
-
-##### 5 (6)
-
-4 [Force of Will](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 2 [Submerge](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerge%5D) 
-
-57 Cards 
-
-##### Common (31)
-
-4 [Nimble Mongoose](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BMongoose%5D) 4 [Brainstorm](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Daze](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 2 [Dismember](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 4 [Force of Will](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Ponder](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Spell Pierce](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 2 [Ancient Grudge](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 2 [Pyroblast](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Seal of Fire](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 2 [True-Name Nemesis](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue-Name%5D+%5BNemesis%5D) 
-
-##### Uncommon (15)
-
-4 [Delver of Secrets](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 1 [Counterspell](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Lightning Bolt](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 3 [Spell Snare](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BSnare%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 2 [Submerge](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerge%5D) 
-
-##### Rare (14)
-
-3 [Tropical Island](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 3 [Volcanic Island](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 4 [Stifle](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStifle%5D) 3 [Winter Orb](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D) 1 [Grafdigger's Cage](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 
-
-##### Mythic (15)
-
-4 [Flooded Strand](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Polluted Delta](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Wasteland](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 3 [Tarmogoyf](https://web.archive.org/web/20161028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)
-
-[Deal Another Hand](https://web.archive.org/web/20161028000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nimble+Mongoose)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daze)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Winter+Orb)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spell+Snare)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daze)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spell+Snare)
-
-a:26:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tropical Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wasteland";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Delver of Secrets";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nimble Mongoose";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Tarmogoyf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Daze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dismember";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spell Pierce";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Spell Snare";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Stifle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Winter Orb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ancient Grudge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Grafdigger's Cage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroblast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Red Elemental Blast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seal of Fire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Submerge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"True-Name Nemesis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}}
+<section class="archive-deck" data-deck id="egget_-">
+<h2>Egget (5-0)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D">Delver of Secrets</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BMongoose%5D">Nimble Mongoose</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D">Tarmogoyf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D">Daze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D">Dismember</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D">Spell Pierce</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BSnare%5D">Spell Snare</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStifle%5D">Stifle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D">Winter Orb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D">Tropical Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D">Volcanic Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D">Wasteland</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D">Tarmogoyf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D">Spell Pierce</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D">Winter Orb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D">Ancient Grudge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D">Grafdigger's Cage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D">Pyroblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D">Red Elemental Blast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D">Seal of Fire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerge%5D">Submerge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue-Name%5D+%5BNemesis%5D">True-Name Nemesis</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

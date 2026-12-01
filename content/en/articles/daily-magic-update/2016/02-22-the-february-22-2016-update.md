@@ -146,110 +146,81 @@ Eldrazi and Affinity, yada, yada, yada. While the robots and the aliens will con
 
 That said, it's fun to see a deck like this do well—unless you're the one who has to type it in. Thankfully, I'm on strictly copy-paste duty for the Daily *Magic* Update decklists, so I can whole heartedly endorse this fun-of festival.
 
-#### Jeff Hoogland's Kiki-Chord—Top 8, StarCityGames.com Modern Open
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (31)
-
-2 [Pia and Kiran Nalaar](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 2 [Courser of Kruphix](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 3 [Voice of Resurgence](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5BResurgence%5D) 3 [Restoration Angel](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestoration%5D+%5BAngel%5D) 1 [Scavenging Ooze](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenging%5D+%5BOoze%5D) 1 [Spellskite](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 1 [Obstinate Baloth](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObstinate%5D+%5BBaloth%5D) 1 [Lone Missionary](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLone%5D+%5BMissionary%5D) 3 [Wall of Omens](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BOmens%5D) 1 [Qasali Pridemage](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 1 [Reveillark](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReveillark%5D) 1 [Big Game Hunter](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBig%5D+%5BGame%5D+%5BHunter%5D) 1 [Orzhov Pontiff](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BPontiff%5D) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 2 [Eternal Witness](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Birds of Paradise](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Wall of Roots](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 
-
-##### Instant (8)
-
-4 [Path to Exile](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 4 [Chord of Calling](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 
-
-##### Land (23)
-
-2 [Razorverge Thicket](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorverge%5D+%5BThicket%5D) 1 [Raging Ravine](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D) 1 [Fire-Lit Thicket](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=146753) 1 [Horizon Canopy](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=130574) 1 [Ghost Quarter](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 2 [Stomping Ground](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=366232) 1 [Overgrown Tomb](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253680) 1 [Sacred Foundry](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=366439) 1 [Temple Garden](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253681) 4 [Wooded Foothills](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386729) 4 [Windswept Heath](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386725) 1 [Plains](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Forest](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-62 Cards 
-
-##### Sideboard (15)
-
-1 [Scavenging Ooze](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenging%5D+%5BOoze%5D) 1 [Spellskite](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 1 [Eidolon of Rhetoric](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BRhetoric%5D) 1 [Sin Collector](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BCollector%5D) 2 [Stony Silence](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStony%5D+%5BSilence%5D) 2 [Dismember](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 1 [Phyrexian Revoker](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRevoker%5D) 2 [Fulminator Mage](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFulminator%5D+%5BMage%5D) 1 [Shriekmaw](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 2 [Lightning Helix](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 1 [Reclamation Sage](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 
-
-##### White (15)
-
-3 [Restoration Angel](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestoration%5D+%5BAngel%5D) 1 [Lone Missionary](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLone%5D+%5BMissionary%5D) 3 [Wall of Omens](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BOmens%5D) 4 [Path to Exile](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 1 [Reveillark](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReveillark%5D) 1 [Eidolon of Rhetoric](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BRhetoric%5D) 2 [Stony Silence](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStony%5D+%5BSilence%5D) 
-
-##### Black (4)
-
-1 [Big Game Hunter](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBig%5D+%5BGame%5D+%5BHunter%5D) 2 [Dismember](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 1 [Shriekmaw](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 
-
-##### Red (3)
-
-2 [Pia and Kiran Nalaar](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 
-
-##### Green (19)
-
-2 [Courser of Kruphix](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 2 [Scavenging Ooze](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenging%5D+%5BOoze%5D) 1 [Obstinate Baloth](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObstinate%5D+%5BBaloth%5D) 4 [Chord of Calling](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 2 [Eternal Witness](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Birds of Paradise](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Wall of Roots](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 1 [Reclamation Sage](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 
-
-##### Multi colored (10)
-
-3 [Voice of Resurgence](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5BResurgence%5D) 1 [Qasali Pridemage](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 1 [Orzhov Pontiff](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BPontiff%5D) 1 [Sin Collector](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BCollector%5D) 2 [Fulminator Mage](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFulminator%5D+%5BMage%5D) 2 [Lightning Helix](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 
-
-##### Colorless (26)
-
-2 [Spellskite](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 2 [Razorverge Thicket](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorverge%5D+%5BThicket%5D) 1 [Raging Ravine](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D) 1 [Fire-Lit Thicket](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=146753) 1 [Horizon Canopy](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=130574) 1 [Ghost Quarter](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 2 [Stomping Ground](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=366232) 1 [Overgrown Tomb](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253680) 1 [Sacred Foundry](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=366439) 1 [Temple Garden](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253681) 4 [Wooded Foothills](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386729) 4 [Windswept Heath](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386725) 1 [Plains](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Forest](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Phyrexian Revoker](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRevoker%5D) 
-
-77 Cards 
-
-##### 1 (8)
-
-4 [Path to Exile](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 4 [Birds of Paradise](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 
-
-##### 2 (20)
-
-3 [Voice of Resurgence](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5BResurgence%5D) 2 [Scavenging Ooze](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenging%5D+%5BOoze%5D) 2 [Spellskite](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 1 [Lone Missionary](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLone%5D+%5BMissionary%5D) 3 [Wall of Omens](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BOmens%5D) 1 [Qasali Pridemage](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 3 [Wall of Roots](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 2 [Stony Silence](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStony%5D+%5BSilence%5D) 1 [Phyrexian Revoker](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRevoker%5D) 2 [Lightning Helix](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 
-
-##### 3 (17)
-
-2 [Courser of Kruphix](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 1 [Big Game Hunter](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBig%5D+%5BGame%5D+%5BHunter%5D) 1 [Orzhov Pontiff](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BPontiff%5D) 4 [Chord of Calling](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 2 [Eternal Witness](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 1 [Eidolon of Rhetoric](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BRhetoric%5D) 1 [Sin Collector](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BCollector%5D) 2 [Dismember](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 2 [Fulminator Mage](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFulminator%5D+%5BMage%5D) 1 [Reclamation Sage](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 
-
-##### 4 (6)
-
-2 [Pia and Kiran Nalaar](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 3 [Restoration Angel](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestoration%5D+%5BAngel%5D) 1 [Obstinate Baloth](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObstinate%5D+%5BBaloth%5D) 
-
-##### 5 (3)
-
-1 [Reveillark](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReveillark%5D) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 1 [Shriekmaw](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 
-
-54 Cards 
-
-##### Common (9)
-
-1 [Lone Missionary](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLone%5D+%5BMissionary%5D) 1 [Qasali Pridemage](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 1 [Plains](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Forest](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Wall of Roots](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 
-
-##### Uncommon (19)
-
-3 [Wall of Omens](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BOmens%5D) 4 [Path to Exile](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 1 [Big Game Hunter](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBig%5D+%5BGame%5D+%5BHunter%5D) 1 [Ghost Quarter](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 2 [Eternal Witness](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 1 [Eidolon of Rhetoric](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BRhetoric%5D) 1 [Sin Collector](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BCollector%5D) 2 [Dismember](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 1 [Shriekmaw](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 2 [Lightning Helix](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 1 [Reclamation Sage](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 
-
-##### Rare (30)
-
-2 [Pia and Kiran Nalaar](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 2 [Courser of Kruphix](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 3 [Restoration Angel](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestoration%5D+%5BAngel%5D) 2 [Scavenging Ooze](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenging%5D+%5BOoze%5D) 2 [Spellskite](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 2 [Razorverge Thicket](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorverge%5D+%5BThicket%5D) 1 [Obstinate Baloth](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObstinate%5D+%5BBaloth%5D) 1 [Raging Ravine](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D) 1 [Reveillark](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReveillark%5D) 1 [Orzhov Pontiff](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BPontiff%5D) 4 [Chord of Calling](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 4 [Birds of Paradise](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 2 [Stony Silence](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStony%5D+%5BSilence%5D) 1 [Phyrexian Revoker](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRevoker%5D) 2 [Fulminator Mage](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFulminator%5D+%5BMage%5D) 
-
-##### Mythic (19)
-
-3 [Voice of Resurgence](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5BResurgence%5D) 1 [Fire-Lit Thicket](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=146753) 1 [Horizon Canopy](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=130574) 2 [Stomping Ground](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=366232) 1 [Overgrown Tomb](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253680) 1 [Sacred Foundry](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=366439) 1 [Temple Garden](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253681) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 4 [Wooded Foothills](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386729) 4 [Windswept Heath](https://web.archive.org/web/20160222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386725) 
-
-77 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pia+and+Kiran+Nalaar)
-
-[Deal Another Hand](https://web.archive.org/web/20160222000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Restoration+Angel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raging+Ravine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Restoration+Angel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Courser+of+Kruphix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voice+of+Resurgence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
+<section class="archive-deck" data-deck id="jeff_hooglands_kiki-chordtop__starcitygamescom_modern_open">
+<h2>Jeff Hoogland's Kiki-Chord—Top 8, StarCityGames.com Modern Open</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (62)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D">Pia and Kiran Nalaar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5BResurgence%5D">Voice of Resurgence</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestoration%5D+%5BAngel%5D">Restoration Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenging%5D+%5BOoze%5D">Scavenging Ooze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D">Spellskite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObstinate%5D+%5BBaloth%5D">Obstinate Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLone%5D+%5BMissionary%5D">Lone Missionary</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BOmens%5D">Wall of Omens</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D">Qasali Pridemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReveillark%5D">Reveillark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBig%5D+%5BGame%5D+%5BHunter%5D">Big Game Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BPontiff%5D">Orzhov Pontiff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D">Kiki-Jiki, Mirror Breaker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D">Wall of Roots</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D">Path to Exile</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D">Chord of Calling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorverge%5D+%5BThicket%5D">Razorverge Thicket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D">Raging Ravine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=146753">Fire-Lit Thicket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=130574">Horizon Canopy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D">Ghost Quarter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=366232">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253680">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=366439">Sacred Foundry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253681">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386729">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386725">Windswept Heath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenging%5D+%5BOoze%5D">Scavenging Ooze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D">Spellskite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BRhetoric%5D">Eidolon of Rhetoric</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BCollector%5D">Sin Collector</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStony%5D+%5BSilence%5D">Stony Silence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D">Dismember</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRevoker%5D">Phyrexian Revoker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFulminator%5D+%5BMage%5D">Fulminator Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D">Shriekmaw</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D">Lightning Helix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D">Reclamation Sage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  

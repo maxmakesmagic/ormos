@@ -105,112 +105,70 @@ The always-fantastic Usman Jamil talks *Shadows over Innistrad* and Cube. Spoile
 
 Here it is, your Pro Tour *Shadows over Innistrad* Champion! Steve Rubin's token list takes full advantage of the power of [Archangel Avacyn](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) to protect an array of token creatures—including tokens generated from planeswalkers like [Gideon, Ally of Zendikar](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) and [Nissa, Voice of Zendikar](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar). Congrats again to Rubin and all of our Pro Tour competitors!
 
-#### Steve Rubin's Green-White Tokens—Winner, Pro Tour Shadows over Innistrad
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (8)
-
-4 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 4 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### Creature (16)
-
-4 [Archangel Avacyn](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 4 [Hangarback Walker](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 4 [Sylvan Advocate](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 4 [Thraben Inspector](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 
-
-##### Instant (6)
-
-4 [Dromoka's Command](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 2 [Secure the Wastes](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 
-
-##### Enchantment (5)
-
-1 [Evolutionary Leap](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D) 3 [Oath of Nissa](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 1 [Stasis Snare](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### Land (25)
-
-4 [Canopy Vista](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 7 [Forest](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Fortified Village](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BVillage%5D) 7 [Plains](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Westvale Abbey](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Secure the Wastes](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 1 [Evolutionary Leap](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D) 2 [Lambholt Pacifist](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLambholt%5D+%5BPacifist%5D) 1 [Linvala, the Preserver](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLinvala,%5D+%5Bthe%5D+%5BPreserver%5D) 1 [Sigarda, Heron's Grace](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigarda,%5D+%5BHeron%5D+%5BGrace%5D) 2 [Clip Wings](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClip%5D+%5BWings%5D) 3 [Declaration in Stone](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 1 [Quarantine Field](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarantine%5D+%5BField%5D) 3 [Tragic Arrogance](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BArrogance%5D) 
-
-##### White (24)
-
-4 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 4 [Archangel Avacyn](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 4 [Thraben Inspector](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 3 [Secure the Wastes](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 1 [Stasis Snare](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 1 [Linvala, the Preserver](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLinvala,%5D+%5Bthe%5D+%5BPreserver%5D) 3 [Declaration in Stone](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 1 [Quarantine Field](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarantine%5D+%5BField%5D) 3 [Tragic Arrogance](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BArrogance%5D) 
-
-##### Green (17)
-
-4 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 4 [Sylvan Advocate](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 2 [Evolutionary Leap](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D) 3 [Oath of Nissa](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 2 [Lambholt Pacifist](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLambholt%5D+%5BPacifist%5D) 2 [Clip Wings](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClip%5D+%5BWings%5D) 
-
-##### Multi colored (5)
-
-4 [Dromoka's Command](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 1 [Sigarda, Heron's Grace](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigarda,%5D+%5BHeron%5D+%5BGrace%5D) 
-
-##### Colorless (29)
-
-4 [Hangarback Walker](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 4 [Canopy Vista](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 7 [Forest](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Fortified Village](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BVillage%5D) 7 [Plains](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Westvale Abbey](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 
-
-75 Cards 
-
-##### 1 (10)
-
-4 [Thraben Inspector](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 3 [Secure the Wastes](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 3 [Oath of Nissa](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 
-
-##### 2 (18)
-
-4 [Sylvan Advocate](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 4 [Dromoka's Command](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 2 [Evolutionary Leap](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D) 2 [Lambholt Pacifist](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLambholt%5D+%5BPacifist%5D) 2 [Clip Wings](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClip%5D+%5BWings%5D) 3 [Declaration in Stone](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 1 [Quarantine Field](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarantine%5D+%5BField%5D) 
-
-##### 3 (5)
-
-4 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 1 [Stasis Snare](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### 4 (4)
-
-4 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### 5 (8)
-
-4 [Archangel Avacyn](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 1 [Sigarda, Heron's Grace](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigarda,%5D+%5BHeron%5D+%5BGrace%5D) 3 [Tragic Arrogance](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BArrogance%5D) 
-
-##### 6 (1)
-
-1 [Linvala, the Preserver](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLinvala,%5D+%5Bthe%5D+%5BPreserver%5D) 
-
-46 Cards 
-
-##### Common (20)
-
-4 [Thraben Inspector](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 7 [Forest](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Clip Wings](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClip%5D+%5BWings%5D) 
-
-##### Uncommon (3)
-
-1 [Stasis Snare](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 2 [Lambholt Pacifist](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLambholt%5D+%5BPacifist%5D) 
-
-##### Rare (33)
-
-4 [Hangarback Walker](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 4 [Sylvan Advocate](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 4 [Dromoka's Command](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 3 [Secure the Wastes](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 2 [Evolutionary Leap](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D) 3 [Oath of Nissa](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 4 [Fortified Village](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BVillage%5D) 3 [Westvale Abbey](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 3 [Declaration in Stone](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 3 [Tragic Arrogance](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BArrogance%5D) 
-
-##### Mythic (19)
-
-4 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 4 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 4 [Archangel Avacyn](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 4 [Canopy Vista](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 1 [Linvala, the Preserver](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLinvala,%5D+%5Bthe%5D+%5BPreserver%5D) 1 [Sigarda, Heron's Grace](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigarda,%5D+%5BHeron%5D+%5BGrace%5D) 1 [Quarantine Field](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarantine%5D+%5BField%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gideon%2C+Ally+of+Zendikar)
-
-[Deal Another Hand](https://web.archive.org/web/20160425000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Westvale+Abbey)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Archangel+Avacyn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Canopy+Vista)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hangarback+Walker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oath+of+Nissa)
+<section class="archive-deck" data-deck id="steve_rubins_green-white_tokenswinner_pro_tour_shadows_over_innistrad">
+<h2>Steve Rubin's Green-White Tokens—Winner, Pro Tour Shadows over Innistrad</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D">Gideon, Ally of Zendikar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D">Nissa, Voice of Zendikar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D">Archangel Avacyn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D">Hangarback Walker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D">Sylvan Advocate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D">Thraben Inspector</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D">Dromoka's Command</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D">Secure the Wastes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D">Evolutionary Leap</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D">Oath of Nissa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D">Stasis Snare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D">Canopy Vista</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BVillage%5D">Fortified Village</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D">Westvale Abbey</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D">Secure the Wastes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D">Evolutionary Leap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLambholt%5D+%5BPacifist%5D">Lambholt Pacifist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLinvala,%5D+%5Bthe%5D+%5BPreserver%5D">Linvala, the Preserver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigarda,%5D+%5BHeron%5D+%5BGrace%5D">Sigarda, Heron's Grace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClip%5D+%5BWings%5D">Clip Wings</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D">Declaration in Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarantine%5D+%5BField%5D">Quarantine Field</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BArrogance%5D">Tragic Arrogance</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

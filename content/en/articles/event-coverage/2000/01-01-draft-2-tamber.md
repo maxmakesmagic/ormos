@@ -78,108 +78,69 @@ Manacles of Decay, Squee's Revenge, Diversionary Tactics, Shimmering Mirage, Liv
 
 Tobey's final deck looked like this:
 
-#### Tobey Tamber
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Obsidian Acolyte](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BAcolyte%5D) 1 [Crimson Acolyte](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BAcolyte%5D) 1 [Crusading Knight](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusading%5D+%5BKnight%5D) 1 [Coalition Honor Guard](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BHonor%5D+%5BGuard%5D) 1 [Samite Pilgrim](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BPilgrim%5D) 1 [Benalish Heralds](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BHeralds%5D) 1 [Dega Disciple](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDega%5D+%5BDisciple%5D) 1 [Disciple of Kangee](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BKangee%5D) 2 [Stormscape Apprentice](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BApprentice%5D) 1 [Tower Drake](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDrake%5D) 1 [Living Airship](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BAirship%5D) 1 [Nightscape Battlemage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BBattlemage%5D) 1 [Sawtooth Loon](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSawtooth%5D+%5BLoon%5D) 1 [Marsh Crocodile](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BCrocodile%5D) 
-
-##### Sorcery (1)
-
-1 [Barrin's Spite](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarrin%5D+%5BSpite%5D) 
-
-##### Artifact (1)
-
-1 [Chromatic Sphere](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 
-
-##### Enchantment (6)
-
-1 [Sisay's Ingenuity](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSisay%5D+%5BIngenuity%5D) 1 [Lashknife Barrier](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLashknife%5D+%5BBarrier%5D) 1 [Diversionary Tactics](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiversionary%5D+%5BTactics%5D) 1 [Hobble](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHobble%5D) 2 [Manacles of Decay](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManacles%5D+%5Bof%5D+%5BDecay%5D) 
-
-##### Land (8)
-
-8 [Plains](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Other (9)
-
-3 Swamps 6 Islands 
-
-40 Cards 
-
-##### White (13)
-
-1 [Obsidian Acolyte](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BAcolyte%5D) 1 [Crimson Acolyte](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BAcolyte%5D) 1 [Crusading Knight](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusading%5D+%5BKnight%5D) 1 [Coalition Honor Guard](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BHonor%5D+%5BGuard%5D) 1 [Samite Pilgrim](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BPilgrim%5D) 1 [Benalish Heralds](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BHeralds%5D) 1 [Dega Disciple](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDega%5D+%5BDisciple%5D) 1 [Disciple of Kangee](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BKangee%5D) 1 [Lashknife Barrier](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLashknife%5D+%5BBarrier%5D) 1 [Diversionary Tactics](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiversionary%5D+%5BTactics%5D) 1 [Hobble](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHobble%5D) 2 [Manacles of Decay](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManacles%5D+%5Bof%5D+%5BDecay%5D) 
-
-##### Blue (5)
-
-2 [Stormscape Apprentice](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BApprentice%5D) 1 [Tower Drake](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDrake%5D) 1 [Living Airship](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BAirship%5D) 1 [Sisay's Ingenuity](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSisay%5D+%5BIngenuity%5D) 
-
-##### Black (1)
-
-1 [Nightscape Battlemage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BBattlemage%5D) 
-
-##### Multi colored (3)
-
-1 [Sawtooth Loon](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSawtooth%5D+%5BLoon%5D) 1 [Marsh Crocodile](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BCrocodile%5D) 1 [Barrin's Spite](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarrin%5D+%5BSpite%5D) 
-
-##### Colorless (18)
-
-3 Swamps 6 Islands 8 [Plains](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Chromatic Sphere](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 
-
-40 Cards 
-
-##### 1 (5)
-
-1 [Dega Disciple](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDega%5D+%5BDisciple%5D) 2 [Stormscape Apprentice](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BApprentice%5D) 1 [Chromatic Sphere](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 1 [Sisay's Ingenuity](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSisay%5D+%5BIngenuity%5D) 
-
-##### 2 (5)
-
-1 [Obsidian Acolyte](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BAcolyte%5D) 1 [Crimson Acolyte](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BAcolyte%5D) 1 [Samite Pilgrim](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BPilgrim%5D) 2 [Manacles of Decay](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManacles%5D+%5Bof%5D+%5BDecay%5D) 
-
-##### 3 (5)
-
-1 [Disciple of Kangee](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BKangee%5D) 1 [Tower Drake](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDrake%5D) 1 [Nightscape Battlemage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BBattlemage%5D) 1 [Lashknife Barrier](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLashknife%5D+%5BBarrier%5D) 1 [Hobble](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHobble%5D) 
-
-##### 4 (8)
-
-1 [Crusading Knight](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusading%5D+%5BKnight%5D) 1 [Coalition Honor Guard](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BHonor%5D+%5BGuard%5D) 1 [Benalish Heralds](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BHeralds%5D) 1 [Living Airship](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BAirship%5D) 1 [Sawtooth Loon](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSawtooth%5D+%5BLoon%5D) 1 [Marsh Crocodile](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BCrocodile%5D) 1 [Barrin's Spite](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarrin%5D+%5BSpite%5D) 1 [Diversionary Tactics](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiversionary%5D+%5BTactics%5D) 
-
-23 Cards 
-
-##### Common (32)
-
-3 Swamps 6 Islands 8 [Plains](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Obsidian Acolyte](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BAcolyte%5D) 1 [Crimson Acolyte](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BAcolyte%5D) 1 [Coalition Honor Guard](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BHonor%5D+%5BGuard%5D) 1 [Samite Pilgrim](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BPilgrim%5D) 1 [Dega Disciple](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDega%5D+%5BDisciple%5D) 1 [Disciple of Kangee](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BKangee%5D) 2 [Stormscape Apprentice](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BApprentice%5D) 1 [Tower Drake](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDrake%5D) 1 [Living Airship](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BAirship%5D) 1 [Chromatic Sphere](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 1 [Sisay's Ingenuity](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSisay%5D+%5BIngenuity%5D) 1 [Hobble](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHobble%5D) 2 [Manacles of Decay](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManacles%5D+%5Bof%5D+%5BDecay%5D) 
-
-##### Uncommon (6)
-
-1 [Benalish Heralds](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BHeralds%5D) 1 [Nightscape Battlemage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BBattlemage%5D) 1 [Sawtooth Loon](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSawtooth%5D+%5BLoon%5D) 1 [Marsh Crocodile](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BCrocodile%5D) 1 [Lashknife Barrier](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLashknife%5D+%5BBarrier%5D) 1 [Diversionary Tactics](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiversionary%5D+%5BTactics%5D) 
-
-##### Rare (2)
-
-1 [Crusading Knight](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusading%5D+%5BKnight%5D) 1 [Barrin's Spite](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarrin%5D+%5BSpite%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamps)
-
-[Deal Another Hand](https://web.archive.org/web/20000101000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Manacles+of+Decay)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hobble)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crusading+Knight)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stormscape+Apprentice)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Living+Airship)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disciple+of+Kangee)
-
-a:24:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Obsidian Acolyte";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crimson Acolyte";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Crusading Knight";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Coalition Honor Guard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Samite Pilgrim";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Benalish Heralds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dega Disciple";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Disciple of Kangee";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Stormscape Apprentice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tower Drake";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Living Airship";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Nightscape Battlemage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sawtooth Loon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Marsh Crocodile";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chromatic Sphere";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:1;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sisay's Ingenuity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:1;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Barrin's Spite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lashknife Barrier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:1;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Diversionary Tactics";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:1;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Hobble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:1;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Manacles of Decay";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="tobey_tamber">
+<h2>Tobey Tamber</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BAcolyte%5D">Obsidian Acolyte</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BAcolyte%5D">Crimson Acolyte</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusading%5D+%5BKnight%5D">Crusading Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BHonor%5D+%5BGuard%5D">Coalition Honor Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BPilgrim%5D">Samite Pilgrim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BHeralds%5D">Benalish Heralds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDega%5D+%5BDisciple%5D">Dega Disciple</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BKangee%5D">Disciple of Kangee</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BApprentice%5D">Stormscape Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDrake%5D">Tower Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BAirship%5D">Living Airship</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BBattlemage%5D">Nightscape Battlemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSawtooth%5D+%5BLoon%5D">Sawtooth Loon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BCrocodile%5D">Marsh Crocodile</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarrin%5D+%5BSpite%5D">Barrin's Spite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D">Chromatic Sphere</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSisay%5D+%5BIngenuity%5D">Sisay's Ingenuity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLashknife%5D+%5BBarrier%5D">Lashknife Barrier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiversionary%5D+%5BTactics%5D">Diversionary Tactics</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHobble%5D">Hobble</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManacles%5D+%5Bof%5D+%5BDecay%5D">Manacles of Decay</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (8)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamps">Swamps</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Islands">Islands</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Tobey remarked that he thought he did well, even though it was not a color combination he really wanted to be playing, since he received a lot of gifts with the players around him, either not playing his colors or picking the less powerful card of a pair, such as passing him a Lashknife Barrier while drafting a Samite Pilgrim. Tobey really wanted to be in blue-white-red, but the cards came as they did and he never had a reason to try and 'escape' the color combination he had settled into, or the mana-fixers with which to try.

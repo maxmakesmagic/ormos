@@ -866,7 +866,73 @@ In an even more stunning turn of events, four of the five triply crowned champio
 
 **Brett:** I chose to play Solar Pox.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Brett McCleaf</div>&#10;<div>1st Place - Kansas</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20061103000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bd252&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20061103000000/http://www.wizards.com/magic/decks/2006ChampsKansas_1.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>1 &#10;                            <a>Dimir Aqueduct</a><br>4 &#10;                            <a>Flagstones of Trokair</a><br>2 &#10;                            <a>Gemstone Mine</a><br>2 &#10;                            <a>Ghost Quarter</a><br>4 &#10;                            <a>Godless Shrine</a><br>2 &#10;                            <a>Hallowed Fountain</a><br>1 &#10;                            <a>Island</a><br>1 &#10;                            <a>Orzhov Basilica</a><br>1 &#10;                            <a>Plains</a><br>2 &#10;                            <a>Swamp</a><br>4 &#10;                            <a>Watery Grave</a><br><hr>24 lands<br><br><br>2 &#10;                            <a>Akroma, Angel of Wrath</a><br>2 &#10;                            <a>Angel of Despair</a><br>4 &#10;                            <a>Court Hussar</a><br>2 &#10;                            <a>Haakon, Stromgald Scourge</a><br>1 &#10;                            <a>Skeletal Vampire</a><br><hr>11 creatures</td>&#10;<td>3 &#10;                            <a>Compulsive Research</a><br>1 &#10;                            <a>Condemn</a><br>2 &#10;                            <a>Darkblast</a><br>3 &#10;                            <a>Dread Return</a><br>3 &#10;                            <a>Mortify</a><br>3 &#10;                            <a>Orzhov Signet</a><br>1 &#10;                            <a>Peace of Mind</a><br>1 &#10;                            <a>Phyrexian Totem</a><br>4 &#10;                            <a>Smallpox</a><br>4 &#10;                            <a>Wrath of God</a><br><hr>25 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>3 &#10;                            <a>Circle of Protection: Red</a><br>1 &#10;                            <a>Condemn</a><br>2 &#10;                            <a>Deathmark</a><br>2 &#10;                            <a>Faith's Fetters</a><br>1 &#10;                            <a>Haakon, Stromgald Scourge</a><br>2 &#10;                            <a>Nightmare Void</a><br>1 &#10;                            <a>Peace of Mind</a><br>3 &#10;                            <a>Shadow of Doubt</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Brett McCleaf</h2>
+<p class="archive-deck-subtitle">1st Place - Kansas</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dimir+Aqueduct">Dimir Aqueduct</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flagstones+of+Trokair">Flagstones of Trokair</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gemstone+Mine">Gemstone Mine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghost+Quarter">Ghost Quarter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godless+Shrine">Godless Shrine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Basilica">Orzhov Basilica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Watery+Grave">Watery Grave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akroma%2C+Angel+of+Wrath">Akroma, Angel of Wrath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Angel+of+Despair">Angel of Despair</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Court+Hussar">Court Hussar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Haakon%2C+Stromgald+Scourge">Haakon, Stromgald Scourge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skeletal+Vampire">Skeletal Vampire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>25 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compulsive+Research">Compulsive Research</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Condemn">Condemn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darkblast">Darkblast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dread+Return">Dread Return</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mortify">Mortify</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Signet">Orzhov Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Peace+of+Mind">Peace of Mind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phyrexian+Totem">Phyrexian Totem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smallpox">Smallpox</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circle+of+Protection%3A+Red">Circle of Protection: Red</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Condemn">Condemn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathmark">Deathmark</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faith%27s+Fetters">Faith's Fetters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Haakon%2C+Stromgald+Scourge">Haakon, Stromgald Scourge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nightmare+Void">Nightmare Void</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Peace+of+Mind">Peace of Mind</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shadow+of+Doubt">Shadow of Doubt</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 **Tommy:** I played a blue/red control deck, similar to the one from last season. I ran a bunch of counterspells, maindeck Volcanic Hammer and Electrolyze, and killed with two Niv-Mizzet, the Firemind, two Teferi, Mage of Zhalfir, two Demonfire, and one Bogardan Hellkite. The build is largely influenced by a decklist Mike McGee piloted to Top 4 at Regionals this past year, minus Keiga. Teferi was by far the MVP of the day, creating an end-of-turn threat that would put myself into such an advantageous position. I mean, any time you get to say, “End-of-turn Niv-Mizzet” has to be good, right?”
 
@@ -874,13 +940,125 @@ In an even more stunning turn of events, four of the five triply crowned champio
 
 **Wilbert:** I played a blue/white control deck, splashing red for Firemane Angels and Lightning Helixes. Essentially the plan was to win through Sacred Mesa, and occasionally a Firemane Angel brought back from the graveyard. Some interesting features of the deck included running Calciform Pools main, since these are great for pumping out Pegasus tokens, returning Firemane to play, or in the blue/white mirror match where it's easy to get into a counter battle. Also, the board featured 4x Flashfreeze, which proved to be decisive in many matches. There were 3x Teferi in the board also, since these are nuts in the blue-white mirror.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Wilbert Yeung</div>&#10;<div>1st Place - Rhode Island</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20061103000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bd252&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20061103000000/http://www.wizards.com/magic/decks/2006Champsrhodeisland_1.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>3 &#10;                            <a>Calciform Pools</a><br>2 &#10;                            <a>Flagstones of Trokair</a><br>4 &#10;                            <a>Hallowed Fountain</a><br>5 &#10;                            <a>Island</a><br>3 &#10;                            <a>Plains</a><br>4 &#10;                            <a>Sacred Foundry</a><br>4 &#10;                            <a>Steam Vents</a><br><hr>25 lands<br><br><br>3 &#10;                            <a>Firemane Angel</a><br><hr>3 creatures</td>&#10;<td>4 &#10;                            <a>Cancel</a><br>4 &#10;                            <a>Careful Consideration</a><br>4 &#10;                            <a>Condemn</a><br>2 &#10;                            <a>Lightning Helix</a><br>3 &#10;                            <a>Mana Leak</a><br>4 &#10;                            <a>Remand</a><br>2 &#10;                            <a>Rewind</a><br>2 &#10;                            <a>Sacred Mesa</a><br>4 &#10;                            <a>Think Twice</a><br>3 &#10;                            <a>Wrath of God</a><br><hr>32 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>3 &#10;                            <a>Disenchant</a><br>4 &#10;                            <a>Flashfreeze</a><br>2 &#10;                            <a>Ghost Quarter</a><br>3 &#10;                            <a>Teferi, Mage of Zhalfir</a><br>3 &#10;                            <a>Trickbind</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Wilbert Yeung</h2>
+<p class="archive-deck-subtitle">1st Place - Rhode Island</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Calciform+Pools">Calciform Pools</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flagstones+of+Trokair">Flagstones of Trokair</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Foundry">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>3 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firemane+Angel">Firemane Angel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>32 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cancel">Cancel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Careful+Consideration">Careful Consideration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Condemn">Condemn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Helix">Lightning Helix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rewind">Rewind</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Mesa">Sacred Mesa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Think+Twice">Think Twice</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disenchant">Disenchant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flashfreeze">Flashfreeze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghost+Quarter">Ghost Quarter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teferi%2C+Mage+of+Zhalfir">Teferi, Mage of Zhalfir</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trickbind">Trickbind</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 
 **Robert:** I played Solar Pox in the tournament. 
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Robert Kadlec</div>&#10;<div>1st Place - Indiana</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20061103000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bd252&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20061103000000/http://www.wizards.com/magic/decks/2006ChampsIndiana_1.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>1 &#10;                            <a>Dimir Aqueduct</a><br>4 &#10;                            <a>Flagstones of Trokair</a><br>3 &#10;                            <a>Godless Shrine</a><br>2 &#10;                            <a>Hallowed Fountain</a><br>1 &#10;                            <a>Orzhov Basilica</a><br>1 &#10;                            <a>Plains</a><br>2 &#10;                            <a>Swamp</a><br>4 &#10;                            <a>Underground River</a><br>2 &#10;                            <a>Urza's Factory</a><br>4 &#10;                            <a>Watery Grave</a><br><hr>24 lands<br><br><br>4 &#10;                            <a>Angel of Despair</a><br>4 &#10;                            <a>Court Hussar</a><br>3 &#10;                            <a>Haakon, Stromgald Scourge</a><br><hr>11 creatures</td>&#10;<td>4 &#10;                            <a>Castigate</a><br>4 &#10;                            <a>Compulsive Research</a><br>3 &#10;                            <a>Condemn</a><br>2 &#10;                            <a>Dread Return</a><br>4 &#10;                            <a>Orzhov Signet</a><br>4 &#10;                            <a>Smallpox</a><br>4 &#10;                            <a>Wrath of God</a><br><hr>25 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>3 &#10;                            <a>Circle of Protection: Red</a><br>2 &#10;                            <a>Disenchant</a><br>3 &#10;                            <a>Mortify</a><br>4 &#10;                            <a>Persecute</a><br>3 &#10;                            <a>Sacred Mesa</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Robert Kadlec</h2>
+<p class="archive-deck-subtitle">1st Place - Indiana</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dimir+Aqueduct">Dimir Aqueduct</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flagstones+of+Trokair">Flagstones of Trokair</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godless+Shrine">Godless Shrine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Basilica">Orzhov Basilica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Underground+River">Underground River</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Factory">Urza's Factory</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Watery+Grave">Watery Grave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Angel+of+Despair">Angel of Despair</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Court+Hussar">Court Hussar</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Haakon%2C+Stromgald+Scourge">Haakon, Stromgald Scourge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>25 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Castigate">Castigate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compulsive+Research">Compulsive Research</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Condemn">Condemn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dread+Return">Dread Return</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Signet">Orzhov Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smallpox">Smallpox</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circle+of+Protection%3A+Red">Circle of Protection: Red</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disenchant">Disenchant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mortify">Mortify</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Persecute">Persecute</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Mesa">Sacred Mesa</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 ***BDM:** How did you prepare and who did you work with?*
 
@@ -1011,15 +1189,207 @@ First round of the Top 8 had me paired against my friend Paul Lyons playing his 
 
   
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Doug Potter</div>&#10;<div>2nd Place - Alberta</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20061103000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bd252&amp;decknum=4"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20061103000000/http://www.wizards.com/magic/decks/2006ChampsAlberta_2.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>1 &#10;                            <a>Azorius Chancery</a><br>1 &#10;                            <a>Dimir Aqueduct</a><br>4 &#10;                            <a>Flagstones of Trokair</a><br>2 &#10;                            <a>Gemstone Mine</a><br>4 &#10;                            <a>Godless Shrine</a><br>2 &#10;                            <a>Hallowed Fountain</a><br>1 &#10;                            <a>Orzhov Basilica</a><br>1 &#10;                            <a>Snow-Covered Island</a><br>1 &#10;                            <a>Snow-Covered Plains</a><br>2 &#10;                            <a>Snow-Covered Swamp</a><br>1 &#10;                            <a>Underground River</a><br>4 &#10;                            <a>Watery Grave</a><br><hr>24 lands<br><br><br>2 &#10;                            <a>Akroma, Angel of Wrath</a><br>2 &#10;                            <a>Angel of Despair</a><br>4 &#10;                            <a>Court Hussar</a><br>2 &#10;                            <a>Haakon, Stromgald Scourge</a><br>1 &#10;                            <a>Skeletal Vampire</a><br><hr>11 creatures</td>&#10;<td>1 &#10;                            <a>Azorius Signet</a><br>4 &#10;                            <a>Compulsive Research</a><br>3 &#10;                            <a>Condemn</a><br>3 &#10;                            <a>Dread Return</a><br>2 &#10;                            <a>Mortify</a><br>1 &#10;                            <a>Nightmare Void</a><br>3 &#10;                            <a>Orzhov Signet</a><br>4 &#10;                            <a>Smallpox</a><br>4 &#10;                            <a>Wrath of God</a><br><hr>25 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>3 &#10;                            <a>Circle of Protection: Red</a><br>2 &#10;                            <a>Deathmark</a><br>1 &#10;                            <a>Disenchant</a><br>2 &#10;                            <a>Evangelize</a><br>1 &#10;                            <a>Faith's Fetters</a><br>1 &#10;                            <a>Haakon, Stromgald Scourge</a><br>2 &#10;                            <a>Muse Vessel</a><br>1 &#10;                            <a>Nightmare Void</a><br>1 &#10;                            <a>Ribbons of Night</a><br>1 &#10;                            <a>Squire</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Doug Potter</h2>
+<p class="archive-deck-subtitle">2nd Place - Alberta</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Chancery">Azorius Chancery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dimir+Aqueduct">Dimir Aqueduct</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flagstones+of+Trokair">Flagstones of Trokair</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gemstone+Mine">Gemstone Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godless+Shrine">Godless Shrine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Basilica">Orzhov Basilica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snow-Covered+Island">Snow-Covered Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snow-Covered+Plains">Snow-Covered Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snow-Covered+Swamp">Snow-Covered Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Underground+River">Underground River</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Watery+Grave">Watery Grave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akroma%2C+Angel+of+Wrath">Akroma, Angel of Wrath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Angel+of+Despair">Angel of Despair</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Court+Hussar">Court Hussar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Haakon%2C+Stromgald+Scourge">Haakon, Stromgald Scourge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skeletal+Vampire">Skeletal Vampire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>25 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Signet">Azorius Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compulsive+Research">Compulsive Research</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Condemn">Condemn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dread+Return">Dread Return</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mortify">Mortify</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nightmare+Void">Nightmare Void</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Signet">Orzhov Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smallpox">Smallpox</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circle+of+Protection%3A+Red">Circle of Protection: Red</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathmark">Deathmark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disenchant">Disenchant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evangelize">Evangelize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faith%27s+Fetters">Faith's Fetters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Haakon%2C+Stromgald+Scourge">Haakon, Stromgald Scourge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Muse+Vessel">Muse Vessel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nightmare+Void">Nightmare Void</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ribbons+of+Night">Ribbons of Night</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squire">Squire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 *   Kenji Tsumura finished second at Hiroshima Champs with his Solar Fire deck. This deck eschews the black component of the Solar Flare and Solar Pox decks in favor of Bogardan Hellkite and Mike Flores' favorite X-spell, Demonfire. Here is Kenji's list and, perhaps more importantly, the deck that defeated him.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Yuuichi Kishimoto</div>&#10;<div>2006 Hiroshima Standard Champs Winner</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20061103000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bd252&amp;decknum=5"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>2 &#10;                            <a>Adarkar Wastes</a><br>4 &#10;                            <a>Azorius Chancery</a><br>1 &#10;                            <a>Battlefield Forge</a><br>1 &#10;                            <a>Flagstones of Trokair</a><br>1 &#10;                            <a>Gemstone Caverns</a><br>2 &#10;                            <a>Hallowed Fountain</a><br>2 &#10;                            <a>Sacred Foundry</a><br>4 &#10;                            <a>Shivan Reef</a><br>2 &#10;                            <a>Snow-Covered Plains</a><br>4 &#10;                            <a>Steam Vents</a><br><hr>23 lands<br><br><br>2 &#10;                            <a>Akroma, Angel of Wrath</a><br>4 &#10;                            <a>Bogardan Hellkite</a><br>4 &#10;                            <a>Firemane Angel</a><br><hr>10 creatures</td>&#10;<td>4 &#10;                            <a>Azorius Signet</a><br>2 &#10;                            <a>Careful Consideration</a><br>4 &#10;                            <a>Compulsive Research</a><br>4 &#10;                            <a>Condemn</a><br>2 &#10;                            <a>Izzet Signet</a><br>4 &#10;                            <a>Remand</a><br>3 &#10;                            <a>Resurrection</a><br>4 &#10;                            <a>Wrath of God</a><br><hr>27 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>2 &#10;                            <a>Disenchant</a><br>1 &#10;                            <a>Evangelize</a><br>4 &#10;                            <a>Lightning Helix</a><br>2 &#10;                            <a>Plagiarize</a><br>2 &#10;                            <a>Teferi's Moat</a><br>2 &#10;                            <a>Willbender</a><br>2 &#10;                            <a>Zur's Weirding</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Yuuichi Kishimoto</h2>
+<p class="archive-deck-subtitle">2006 Hiroshima Standard Champs Winner</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adarkar+Wastes">Adarkar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Chancery">Azorius Chancery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battlefield+Forge">Battlefield Forge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flagstones+of+Trokair">Flagstones of Trokair</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gemstone+Caverns">Gemstone Caverns</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Foundry">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Reef">Shivan Reef</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snow-Covered+Plains">Snow-Covered Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akroma%2C+Angel+of+Wrath">Akroma, Angel of Wrath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bogardan+Hellkite">Bogardan Hellkite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firemane+Angel">Firemane Angel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>27 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Signet">Azorius Signet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Careful+Consideration">Careful Consideration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compulsive+Research">Compulsive Research</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Condemn">Condemn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Signet">Izzet Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Resurrection">Resurrection</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disenchant">Disenchant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evangelize">Evangelize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Helix">Lightning Helix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plagiarize">Plagiarize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teferi%27s+Moat">Teferi's Moat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Willbender">Willbender</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zur%27s+Weirding">Zur's Weirding</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Kenji Tsumura</div>&#10;<div>2006 Hiroshima Standard Champs, 2nd place</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20061103000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bd252&amp;decknum=6"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>3 &#10;                            <a>Adarkar Wastes</a><br>2 &#10;                            <a>Azorius Chancery</a><br>2 &#10;                            <a>Boros Garrison</a><br>1 &#10;                            <a>Flagstones of Trokair</a><br>3 &#10;                            <a>Hallowed Fountain</a><br>2 &#10;                            <a>Island</a><br>2 &#10;                            <a>Plains</a><br>1 &#10;                            <a>Sacred Foundry</a><br>2 &#10;                            <a>Shivan Reef</a><br>4 &#10;                            <a>Steam Vents</a><br>1 &#10;                            <a>Urza's Factory</a><br><hr>23 lands<br><br><br>1 &#10;                            <a>Akroma, Angel of Wrath</a><br>3 &#10;                            <a>Bogardan Hellkite</a><br>3 &#10;                            <a>Court Hussar</a><br>4 &#10;                            <a>Lightning Angel</a><br><hr>11 creatures</td>&#10;<td>2 &#10;                            <a>Azorius Signet</a><br>2 &#10;                            <a>Boros Signet</a><br>2 &#10;                            <a>Careful Consideration</a><br>4 &#10;                            <a>Compulsive Research</a><br>1 &#10;                            <a>Demonfire</a><br>2 &#10;                            <a>Izzet Signet</a><br>3 &#10;                            <a>Lightning Helix</a><br>3 &#10;                            <a>Remand</a><br>2 &#10;                            <a>Resurrection</a><br>1 &#10;                            <a>Sacred Mesa</a><br>4 &#10;                            <a>Wrath of God</a><br><hr>26 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Annex</a><br>2 &#10;                            <a>Circle of Protection: Red</a><br>3 &#10;                            <a>Condemn</a><br>3 &#10;                            <a>Disenchant</a><br>1 &#10;                            <a>Sacred Mesa</a><br>2 &#10;                            <a>Wildfire</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+
+<section class="archive-deck" data-deck>
+<h2>Kenji Tsumura</h2>
+<p class="archive-deck-subtitle">2006 Hiroshima Standard Champs, 2nd place</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adarkar+Wastes">Adarkar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Chancery">Azorius Chancery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Garrison">Boros Garrison</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flagstones+of+Trokair">Flagstones of Trokair</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Foundry">Sacred Foundry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Reef">Shivan Reef</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Factory">Urza's Factory</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akroma%2C+Angel+of+Wrath">Akroma, Angel of Wrath</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bogardan+Hellkite">Bogardan Hellkite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Court+Hussar">Court Hussar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Angel">Lightning Angel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>26 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Signet">Azorius Signet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Signet">Boros Signet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Careful+Consideration">Careful Consideration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compulsive+Research">Compulsive Research</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demonfire">Demonfire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Signet">Izzet Signet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Helix">Lightning Helix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Resurrection">Resurrection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Mesa">Sacred Mesa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Annex">Annex</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circle+of+Protection%3A+Red">Circle of Protection: Red</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Condemn">Condemn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disenchant">Disenchant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Mesa">Sacred Mesa</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wildfire">Wildfire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 *   If you checked this website on Wednesday and are 18 or younger, you may have [caught the item](https://web.archive.org/web/20070219101300/http://www.wizards.com/default.asp?x=dci/announce/dci20061101a) about some pretty exciting changes to the Junior Super Series. The long-running program has been rechristened as the **Magic: The Gathering** Scholarship Series (or MSS) and is now open to all amateur players 18 years of age and younger. It is important to remember the changes that have been made to the tournament invitation policy. As long as a player has never played in a Pro Tour or Worlds, they are considered an amateurs. Players with Pro Points from Grand Prix finishes do not lose their amateur status, and those who had previously "lost" their amateur status due to earning Pro Points at Grand Prix will have that status re-instated. Look for more information later this month.
 *   Extended Season is coming … reanimation spells are more popular than ever … sounds like a good time to go win your local [Friday Night **Magic**](https://web.archive.org/web/20080503034047/http://www.wizards.com/default.asp?x=events/magic/fnm) tournament. It is a matter of Life // Death.

@@ -68,100 +68,69 @@ Once you have this core, you want to fill your deck with the right balance of ad
 
 You have many options to build a Merfolk deck, even in Mono-Blue.
 
-#### SzULeR's Merfolk
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140717000000/http://magic.wizards.com/en/decklist/deck-list-db2b1875d5507940eb367fa5ea5455b4.txt?n=SzULeR%27s%20Merfolk)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Cursecatcher](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cursecatcher)2 [Kira, Great Glass-Spinner](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kira%252C%2BGreat%2BGlass-Spinner)4 [Lord of Atlantis](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lord%2Bof%2BAtlantis)4 [Master of the Pearl Trident](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2Bthe%2BPearl%2BTrident)4 [Master of Waves](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2BWaves)2 [Merrow Reejerey](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Merrow%2BReejerey)4 [Silvergill Adept](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silvergill%2BAdept)
-
-##### Instant (6)
-
-2 [Dismember](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember)1 [Remand](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Remand)1 [Spell Pierce](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce)2 [Vapor Snag](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vapor%2BSnag)
-
-##### Artifact (6)
-
-4 [Æther Vial](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=%25C3%2586ther%2BVial)2 [Relic of Progenitus](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Relic%2Bof%2BProgenitus)
-
-##### Enchantment (4)
-
-4 [Spreading Seas](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spreading%2BSeas)
-
-##### Land (20)
-
-16 [Island](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)4 [Mutavault](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Kira, Great Glass-Spinner](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kira%252C%2BGreat%2BGlass-Spinner)2 [Dismember](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember)2 [Spell Pierce](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce)2 [Hurkyl's Recall](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hurkyl%2527s%2BRecall)1 [Steel Sabotage](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steel%2BSabotage)1 [Swan Song](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swan%2BSong)3 [Tectonic Edge](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tectonic%2BEdge)3 [Tidebinder Mage](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tidebinder%2BMage)
-
-##### Blue (42)
-
-4 [Cursecatcher](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cursecatcher)3 [Kira, Great Glass-Spinner](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kira%252C%2BGreat%2BGlass-Spinner)4 [Lord of Atlantis](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lord%2Bof%2BAtlantis)4 [Master of the Pearl Trident](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2Bthe%2BPearl%2BTrident)4 [Master of Waves](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2BWaves)2 [Merrow Reejerey](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Merrow%2BReejerey)4 [Silvergill Adept](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silvergill%2BAdept)1 [Remand](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Remand)3 [Spell Pierce](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce)4 [Spreading Seas](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spreading%2BSeas)2 [Vapor Snag](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vapor%2BSnag)2 [Hurkyl's Recall](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hurkyl%2527s%2BRecall)1 [Steel Sabotage](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steel%2BSabotage)1 [Swan Song](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swan%2BSong)3 [Tidebinder Mage](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tidebinder%2BMage)
-
-##### Black (4)
-
-4 [Dismember](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember)
-
-##### Colorless (29)
-
-16 [Island](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)4 [Mutavault](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)4 [Æther Vial](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=%25C3%2586ther%2BVial)2 [Relic of Progenitus](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Relic%2Bof%2BProgenitus)3 [Tectonic Edge](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tectonic%2BEdge)
-
-75 Cards
-
-##### 1 (17)
-
-4 [Cursecatcher](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cursecatcher)4 [Æther Vial](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=%25C3%2586ther%2BVial)2 [Relic of Progenitus](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Relic%2Bof%2BProgenitus)3 [Spell Pierce](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce)2 [Vapor Snag](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vapor%2BSnag)1 [Steel Sabotage](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steel%2BSabotage)1 [Swan Song](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swan%2BSong)
-
-##### 2 (22)
-
-4 [Lord of Atlantis](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lord%2Bof%2BAtlantis)4 [Master of the Pearl Trident](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2Bthe%2BPearl%2BTrident)4 [Silvergill Adept](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silvergill%2BAdept)1 [Remand](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Remand)4 [Spreading Seas](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spreading%2BSeas)2 [Hurkyl's Recall](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hurkyl%2527s%2BRecall)3 [Tidebinder Mage](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tidebinder%2BMage)
-
-##### 3 (9)
-
-3 [Kira, Great Glass-Spinner](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kira%252C%2BGreat%2BGlass-Spinner)2 [Merrow Reejerey](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Merrow%2BReejerey)4 [Dismember](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember)
-
-##### 4 (4)
-
-4 [Master of Waves](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2BWaves)
-
-52 Cards
-
-##### Common (30)
-
-16 [Island](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)4 [Lord of Atlantis](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lord%2Bof%2BAtlantis)3 [Spell Pierce](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce)4 [Spreading Seas](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spreading%2BSeas)2 [Vapor Snag](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vapor%2BSnag)1 [Steel Sabotage](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steel%2BSabotage)
-
-##### Uncommon (20)
-
-4 [Cursecatcher](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cursecatcher)2 [Merrow Reejerey](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Merrow%2BReejerey)4 [Silvergill Adept](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silvergill%2BAdept)4 [Dismember](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember)2 [Relic of Progenitus](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Relic%2Bof%2BProgenitus)1 [Remand](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Remand)3 [Tectonic Edge](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tectonic%2BEdge)
-
-##### Rare (21)
-
-4 [Mutavault](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)3 [Kira, Great Glass-Spinner](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kira%252C%2BGreat%2BGlass-Spinner)4 [Master of the Pearl Trident](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2Bthe%2BPearl%2BTrident)4 [Æther Vial](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=%25C3%2586ther%2BVial)2 [Hurkyl's Recall](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hurkyl%2527s%2BRecall)1 [Swan Song](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swan%2BSong)3 [Tidebinder Mage](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tidebinder%2BMage)
-
-##### Mythic (4)
-
-4 [Master of Waves](https://web.archive.org/web/20140717000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2BWaves)
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20140717000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silvergill+Adept)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cursecatcher)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spreading+Seas)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
+<section class="archive-deck" data-deck id="szulers_merfolk">
+<h2>SzULeR's Merfolk</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cursecatcher">Cursecatcher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kira%252C%2BGreat%2BGlass-Spinner">Kira, Great Glass-Spinner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lord%2Bof%2BAtlantis">Lord of Atlantis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Master%2Bof%2Bthe%2BPearl%2BTrident">Master of the Pearl Trident</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Master%2Bof%2BWaves">Master of Waves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Merrow%2BReejerey">Merrow Reejerey</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Silvergill%2BAdept">Silvergill Adept</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dismember">Dismember</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Remand">Remand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spell%2BPierce">Spell Pierce</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Vapor%2BSnag">Vapor Snag</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=%25C3%2586ther%2BVial">Æther Vial</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Relic%2Bof%2BProgenitus">Relic of Progenitus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spreading%2BSeas">Spreading Seas</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mutavault">Mutavault</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kira%252C%2BGreat%2BGlass-Spinner">Kira, Great Glass-Spinner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dismember">Dismember</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spell%2BPierce">Spell Pierce</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hurkyl%2527s%2BRecall">Hurkyl's Recall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Steel%2BSabotage">Steel Sabotage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swan%2BSong">Swan Song</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tectonic%2BEdge">Tectonic Edge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tidebinder%2BMage">Tidebinder Mage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

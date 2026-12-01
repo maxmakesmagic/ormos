@@ -205,18 +205,53 @@ Consecrated Sphinx is a riff off this idea, one where instead of picking up a fe
 
 While Howling Mine, Font of Mythos, and Temple Bell are all fine ways to draw extra cards, there's one little catch about them: your opponent(s) get to draw too. That's the first thing that hit me right out of the gate: Consecrated Sphinx provides me with more cards when there are more opponents and *everyone* is getting in on the action.
 
-Ring My Bell 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20110118000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/sf/126&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20110118000000/http://www.wizards.com/magic/mtgdailysf126x1.dek?x=mtg/daily/sf/126&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>1 &#10;&#10;		<a>Academy Ruins</a><br>2 &#10;&#10;		<a>Halimar Depths</a><br>16 &#10;&#10;		<a>Island</a><br>3 &#10;&#10;		<a>Reliquary Tower</a><br>1 &#10;&#10;		<a>Seat of the Synod</a><br>1 &#10;&#10;		<a>Shelldock Isle</a><br><hr>24 lands<br><br>4 &#10;&#10;		Consecrated Sphinx<br>4 &#10;&#10;		<a>Fog Bank</a><br>3 &#10;&#10;		<a>Plated Seastrider</a><br>4 &#10;&#10;		<a>Runed Servitor</a><br>1 &#10;&#10;		<a>Steel Wall</a><br>4 &#10;&#10;		<a>Trinket Mage</a><br><hr>20 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Arcane Denial</a><br>1 &#10;&#10;		<a>Darksteel Axe</a><br>1 &#10;&#10;		<a>Feldon's Cane</a><br>1 &#10;&#10;		<a>Golden Urn</a><br>2 &#10;&#10;		<a>Oona's Grace</a><br>4 &#10;&#10;		<a>Preordain</a><br>2 &#10;&#10;		<a>Propaganda</a><br>1 &#10;&#10;		<a>Sigil of Distinction</a><br>2 &#10;&#10;		<a>Temple Bell</a><br><hr>16 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Ring My Bell</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Academy+Ruins">Academy Ruins</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Halimar+Depths">Halimar Depths</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reliquary+Tower">Reliquary Tower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seat+of+the+Synod">Seat of the Synod</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shelldock+Isle">Shelldock Isle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Consecrated+Sphinx">Consecrated Sphinx</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fog+Bank">Fog Bank</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plated+Seastrider">Plated Seastrider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Runed+Servitor">Runed Servitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steel+Wall">Steel Wall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trinket+Mage">Trinket Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcane+Denial">Arcane Denial</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darksteel+Axe">Darksteel Axe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Feldon%27s+Cane">Feldon's Cane</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golden+Urn">Golden Urn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oona%27s+Grace">Oona's Grace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Preordain">Preordain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Propaganda">Propaganda</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sigil+of+Distinction">Sigil of Distinction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Bell">Temple Bell</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailysf126x1.dek?x=mtg/daily/sf/126&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -247,18 +282,47 @@ Remember: Consecrated Sphinx has a "may" clause so we can stop anytime we want (
 
 Yes.
 
-Take a Draw 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20110118000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/sf/126&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20110118000000/http://www.wizards.com/magic/mtgdailysf126x2.dek?x=mtg/daily/sf/126&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>Cephalid Coliseum</a><br>2 &#10;&#10;		<a>Halimar Depths</a><br>16 &#10;&#10;		<a>Island</a><br>1 &#10;&#10;		<a>Mikokoro, Center of the Sea</a><br>4 &#10;&#10;		<a>Reliquary Tower</a><br><hr>26 lands<br><br>4 &#10;&#10;		<a>Cephalid Looter</a><br>4 &#10;&#10;		Consecrated Sphinx<br>4 &#10;&#10;		<a>Dimir Guildmage</a><br>2 &#10;&#10;		<a>Grand Architect</a><br>4 &#10;&#10;		<a>Reckless Scholar</a><br>4 &#10;&#10;		<a>Vexing Sphinx</a><br><hr>22 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Howling Mine</a><br>2 &#10;&#10;		<a>Jace Beleren</a><br>2 &#10;&#10;		<a>Mnemonic Nexus</a><br>4 &#10;&#10;		<a>Vision Skeins</a><br><hr>12 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Take a Draw</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>26 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cephalid+Coliseum">Cephalid Coliseum</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Halimar+Depths">Halimar Depths</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mikokoro%2C+Center+of+the+Sea">Mikokoro, Center of the Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reliquary+Tower">Reliquary Tower</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cephalid+Looter">Cephalid Looter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Consecrated+Sphinx">Consecrated Sphinx</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dimir+Guildmage">Dimir Guildmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grand+Architect">Grand Architect</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Scholar">Reckless Scholar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vexing+Sphinx">Vexing Sphinx</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Howling+Mine">Howling Mine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace+Beleren">Jace Beleren</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mnemonic+Nexus">Mnemonic Nexus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vision+Skeins">Vision Skeins</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailysf126x2.dek?x=mtg/daily/sf/126&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -285,18 +349,47 @@ I have two groups of friends: lovers of Browbeat, and haters of Browbeat. I'm pr
 
 Consecrated Sphinx will probably help make this choice easier.
 
-Angry Brows 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20110118000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/sf/126&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20110118000000/http://www.wizards.com/magic/mtgdailysf126x3.dek?x=mtg/daily/sf/126&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Cascade Bluffs</a><br>6 &#10;&#10;		<a>Island</a><br>4 &#10;&#10;		<a>Izzet Boilerworks</a><br>10 &#10;&#10;		<a>Mountain</a><br><hr>24 lands<br><br>4 &#10;&#10;		Consecrated Sphinx<br>4 &#10;&#10;		<a>Noggle Ransacker</a><br>4 &#10;&#10;		<a>Reckless Wurm</a><br><hr>12 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Browbeat</a><br>4 &#10;&#10;		<a>Burning Inquiry</a><br>2 &#10;&#10;		<a>Careful Consideration</a><br>4 &#10;&#10;		<a>Fiery Temper</a><br>2 &#10;&#10;		<a>Gamble</a><br>2 &#10;&#10;		<a>Prosperity</a><br>4 &#10;&#10;		<a>Seething Song</a><br>2 &#10;&#10;		<a>Violent Eruption</a><br><hr>24 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Angry Brows</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cascade+Bluffs">Cascade Bluffs</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Boilerworks">Izzet Boilerworks</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Consecrated+Sphinx">Consecrated Sphinx</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Noggle+Ransacker">Noggle Ransacker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Wurm">Reckless Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Browbeat">Browbeat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burning+Inquiry">Burning Inquiry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Careful+Consideration">Careful Consideration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiery+Temper">Fiery Temper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gamble">Gamble</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prosperity">Prosperity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seething+Song">Seething Song</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Violent+Eruption">Violent Eruption</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailysf126x3.dek?x=mtg/daily/sf/126&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
   
  

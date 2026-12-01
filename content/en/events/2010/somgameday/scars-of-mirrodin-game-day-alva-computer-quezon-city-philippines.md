@@ -194,237 +194,699 @@ render_recovery:
 ---
 *Thanks to tournament organizer Christopher O. Moquete for the deck lists. For more Scars of Mirrodin Game Day deck lists, [click here](/en/events/2010/somgameday/scars-of-mirrodin-game-day-deck-lists).* 
 
-Mark Anthony Pablo 
-
-1st Place - Quezon City - Philippines - Alva Computer
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x1.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>Arid Mesa</a><br>12 &#10;&#10;		<a>Mountain</a><br>3 &#10;&#10;		<a>Scalding Tarn</a><br>2 &#10;&#10;		<a>Smoldering Spires</a><br><hr>20 lands<br><br>4 &#10;&#10;		<a>Goblin Bushwhacker</a><br>4 &#10;&#10;		<a>Goblin Chieftain</a><br>4 &#10;&#10;		<a>Goblin Guide</a><br>4 &#10;&#10;		<a>Memnite</a><br>2 &#10;&#10;		<a>Molten-Tail Masticore</a><br>4 &#10;&#10;		<a>Spikeshot Elder</a><br><hr>22 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Devastating Summons</a><br>1 &#10;&#10;		<a>Infiltration Lens</a><br>4 &#10;&#10;		<a>Kuldotha Rebirth</a><br>4 &#10;&#10;		<a>Lightning Bolt</a><br>3 &#10;&#10;		<a>Mox Opal</a><br>4 &#10;&#10;		<a>Panic Spellbomb</a><br><hr>18 other spells<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Act of Treason</a><br>4 &#10;&#10;		<a>Arc Trail</a><br>4 &#10;&#10;		<a>Brittle Effigy</a><br>4 &#10;&#10;		<a>Jinxed Idol</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Kasraj Singayao 
-
-2nd Place - Quezon City - Philippines - Alva Computer
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x2.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>Halimar Depths</a><br>7 &#10;&#10;		<a>Island</a><br>6 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Scalding Tarn</a><br>2 &#10;&#10;		<a>Tectonic Edge</a><br><hr>22 lands<br><br><hr>0 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Burst Lightning</a><br>2 &#10;&#10;		<a>Call to Mind</a><br>2 &#10;&#10;		<a>Deprive</a><br>2 &#10;&#10;		<a>Foresee</a><br>4 &#10;&#10;		<a>Into the Roil</a><br>2 &#10;&#10;		<a>Jace Beleren</a><br>4 &#10;&#10;		<a>Lightning Bolt</a><br>4 &#10;&#10;		<a>Mana Leak</a><br>4 &#10;&#10;		<a>Preordain</a><br>2 &#10;&#10;		<a>Pyroclasm</a><br>4 &#10;&#10;		<a>Pyromancer Ascension</a><br>4 &#10;&#10;		<a>See Beyond</a><br><hr>38 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;                <div>&#10;                  <b>&#10;                    <i>Sideboard</i>&#10;                  </b>&#10;                </div>4 &#10;&#10;		<a>Assault Strobe</a><br>2 &#10;&#10;		<a>Dispel</a><br>1 &#10;&#10;		<a>Jace Beleren</a><br>4 &#10;&#10;		<a>Kiln Fiend</a><br>1 &#10;&#10;		<a>Mindbreak Trap</a><br>2 &#10;&#10;		<a>Spell Pierce</a><br>1 &#10;&#10;		<a>Volition Reins</a><br><hr>15 sideboard cards<br><br></div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Jose Gabriel Cardenas 
-
-3rd Place - Quezon City - Philippines - Alva Computer
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x3.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Eldrazi Temple</a><br>1 &#10;&#10;		<a>Eye of Ugin</a><br>13 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Khalni Garden</a><br>2 &#10;&#10;		<a>Mystifying Maze</a><br>2 &#10;&#10;		<a>Tectonic Edge</a><br><hr>26 lands<br><br>1 &#10;&#10;		<a>Emrakul, the Aeons Torn</a><br>4 &#10;&#10;		<a>Joraga Treespeaker</a><br>1 &#10;&#10;		<a>Kozilek, Butcher of Truth</a><br>4 &#10;&#10;		<a>Overgrown Battlement</a><br>4 &#10;&#10;		<a>Primeval Titan</a><br>1 &#10;&#10;		<a>Ulamog, the Infinite Gyre</a><br>2 &#10;&#10;		<a>Wurmcoil Engine</a><br><hr>17 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>All Is Dust</a><br>2 &#10;&#10;		<a>Cultivate</a><br>2 &#10;&#10;		<a>Everflowing Chalice</a><br>4 &#10;&#10;		<a>Explore</a><br>3 &#10;&#10;		<a>Growth Spasm</a><br>4 &#10;&#10;		<a>Summoning Trap</a><br><hr>17 other spells<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Mimic Vat</a><br>3 &#10;&#10;		<a>Nature's Claim</a><br>4 &#10;&#10;		<a>Obstinate Baloth</a><br>1 &#10;&#10;		<a>Platinum Emperion</a><br>2 &#10;&#10;		<a>Ratchet Bomb</a><br>3 &#10;&#10;		<a>Terastodon</a><br>1 &#10;&#10;		<a>Wurmcoil Engine</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Rexel Allan Tenorio 
-
-4th Place - Quezon City - Philippines - Alva Computer
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=4) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x4.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=4) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Creeping Tar Pit</a><br>3 &#10;&#10;		<a>Darkslick Shores</a><br>4 &#10;&#10;		<a>Drowned Catacomb</a><br>5 &#10;&#10;		<a>Island</a><br>2 &#10;&#10;		<a>Scalding Tarn</a><br>3 &#10;&#10;		<a>Swamp</a><br>3 &#10;&#10;		<a>Tectonic Edge</a><br>1 &#10;&#10;		<a>Verdant Catacombs</a><br><hr>25 lands<br><br>3 &#10;&#10;		<a>Frost Titan</a><br>3 &#10;&#10;		<a>Trinket Mage</a><br><hr>6 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Brittle Effigy</a><br>1 &#10;&#10;		<a>Consume the Meek</a><br>1 &#10;&#10;		<a>Consuming Vapors</a><br>4 &#10;&#10;		<a>Doom Blade</a><br>1 &#10;&#10;		<a>Duress</a><br>1 &#10;&#10;		<a>Elixir of Immortality</a><br>2 &#10;&#10;		<a>Everflowing Chalice</a><br>2 &#10;&#10;		<a>Into the Roil</a><br>2 &#10;&#10;		<a>Jace Beleren</a><br>4 &#10;&#10;		<a>Jace, the Mind Sculptor</a><br>4 &#10;&#10;		<a>Mana Leak</a><br>1 &#10;&#10;		<a>Negate</a><br>4 &#10;&#10;		<a>Preordain</a><br>1 &#10;&#10;		<a>Stoic Rebuttal</a><br><hr>29 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;                <div>&#10;                  <b>&#10;                    <i>Sideboard</i>&#10;                  </b>&#10;                </div>4 &#10;&#10;		<a>Disfigure</a><br>3 &#10;&#10;		<a>Duress</a><br>3 &#10;&#10;		<a>Flashfreeze</a><br>3 &#10;&#10;		<a>Memoricide</a><br>2 &#10;&#10;		<a>Negate</a><br><hr>15 sideboard cards<br><br></div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Johann Sy 
-
-5th Place - Quezon City - Philippines - Alva Computer
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=5) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x5.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=5) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>15 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Oran-Rief, the Vastwood</a><br><hr>19 lands<br><br>4 &#10;&#10;		<a>Arbor Elf</a><br>4 &#10;&#10;		<a>Copperhorn Scout</a><br>4 &#10;&#10;		<a>Elvish Archdruid</a><br>3 &#10;&#10;		<a>Ezuri, Renegade Leader</a><br>2 &#10;&#10;		<a>Ezuri's Archers</a><br>2 &#10;&#10;		<a>Joraga Warcaller</a><br>4 &#10;&#10;		<a>Llanowar Elves</a><br>3 &#10;&#10;		<a>Nissa's Chosen</a><br>3 &#10;&#10;		<a>Sylvan Ranger</a><br><hr>29 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Eldrazi Monument</a><br>3 &#10;&#10;		<a>Garruk Wildspeaker</a><br>3 &#10;&#10;		<a>Genesis Wave</a><br>3 &#10;&#10;		<a>Nissa Revane</a><br><hr>12 other spells<br><br><div><b><i>Sideboard</i></b></div>4 &#10;&#10;		<a>Acidic Slime</a><br>3 &#10;&#10;		<a>Fog</a><br>3 &#10;&#10;		<a>Naturalize</a><br>3 &#10;&#10;		<a>Plummet</a><br>2 &#10;&#10;		<a>Tajuru Preserver</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Manuel Ian Cabillos 
-
-6th Place - Quezon City - Philippines - Alva Computer
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=6) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x6.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=6) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Arid Mesa</a><br>2 &#10;&#10;		<a>Evolving Wilds</a><br>4 &#10;&#10;		<a>Marsh Flats</a><br>6 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Scalding Tarn</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Goblin Guide</a><br>4 &#10;&#10;		<a>Kor Skyfisher</a><br>4 &#10;&#10;		<a>Plated Geopede</a><br>3 &#10;&#10;		<a>Spikeshot Elder</a><br>4 &#10;&#10;		<a>Steppe Lynx</a><br>3 &#10;&#10;		<a>Stoneforge Mystic</a><br><hr>22 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Adventuring Gear</a><br>1 &#10;&#10;		<a>Basilisk Collar</a><br>4 &#10;&#10;		<a>Burst Lightning</a><br>2 &#10;&#10;		<a>Journey to Nowhere</a><br>4 &#10;&#10;		<a>Lightning Bolt</a><br><hr>14 other spells<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Cunning Sparkmage</a><br>2 &#10;&#10;		<a>Journey to Nowhere</a><br>3 &#10;&#10;		<a>Kor Firewalker</a><br>3 &#10;&#10;		<a>Mark of Mutiny</a><br>4 &#10;&#10;		<a>Tunnel Ignus</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Adan Mate 
-
-7th Place - Quezon City - Philippines - Alva Computer
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=7) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x7.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=7) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Arid Mesa</a><br>10 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Scalding Tarn</a><br>4 &#10;&#10;		<a>Smoldering Spires</a><br>2 &#10;&#10;		<a>Teetering Peaks</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Goblin Bushwhacker</a><br>4 &#10;&#10;		<a>Goblin Guide</a><br>4 &#10;&#10;		<a>Kiln Fiend</a><br>4 &#10;&#10;		<a>Plated Geopede</a><br>4 &#10;&#10;		<a>Tunnel Ignus</a><br><hr>20 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Devastating Summons</a><br>4 &#10;&#10;		<a>Forked Bolt</a><br>4 &#10;&#10;		<a>Lightning Bolt</a><br>4 &#10;&#10;		<a>Searing Blaze</a><br><hr>16 other spells<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Act of Treason</a><br>4 &#10;&#10;		<a>Arc Trail</a><br>4 &#10;&#10;		<a>Jinxed Idol</a><br>4 &#10;&#10;		<a>Ratchet Bomb</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Ramon dela Cruz Jr. 
-
-8th Place - Quezon City - Philippines - Alva Computer
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=8) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x8.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=8) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Arid Mesa</a><br>13 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Scalding Tarn</a><br>4 &#10;&#10;		<a>Teetering Peaks</a><br><hr>25 lands<br><br>2 &#10;&#10;		<a>Ember Hauler</a><br>4 &#10;&#10;		<a>Goblin Guide</a><br>4 &#10;&#10;		<a>Kargan Dragonlord</a><br>4 &#10;&#10;		<a>Molten-Tail Masticore</a><br>4 &#10;&#10;		<a>Plated Geopede</a><br>4 &#10;&#10;		<a>Spikeshot Elder</a><br><hr>22 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Arc Trail</a><br>3 &#10;&#10;		<a>Burst Lightning</a><br>4 &#10;&#10;		<a>Koth of the Hammer</a><br>4 &#10;&#10;		<a>Lightning Bolt</a><br><hr>13 other spells<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Brittle Effigy</a><br>3 &#10;&#10;		<a>Flame Slash</a><br>4 &#10;&#10;		<a>Goblin Ruinblaster</a><br>3 &#10;&#10;		<a>Mark of Mutiny</a><br>3 &#10;&#10;		<a>Ratchet Bomb</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Mark Anthony Pablo</h2>
+<p class="archive-deck-subtitle">1st Place - Quezon City - Philippines - Alva Computer</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>20 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arid+Mesa">Arid Mesa</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smoldering+Spires">Smoldering Spires</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Bushwhacker">Goblin Bushwhacker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Chieftain">Goblin Chieftain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Guide">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Memnite">Memnite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molten-Tail+Masticore">Molten-Tail Masticore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spikeshot+Elder">Spikeshot Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Devastating+Summons">Devastating Summons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Infiltration+Lens">Infiltration Lens</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kuldotha+Rebirth">Kuldotha Rebirth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mox+Opal">Mox Opal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Panic+Spellbomb">Panic Spellbomb</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Act+of+Treason">Act of Treason</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arc+Trail">Arc Trail</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brittle+Effigy">Brittle Effigy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jinxed+Idol">Jinxed Idol</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x1.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Kasraj Singayao</h2>
+<p class="archive-deck-subtitle">2nd Place - Quezon City - Philippines - Alva Computer</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Halimar+Depths">Halimar Depths</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tectonic+Edge">Tectonic Edge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>38 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burst+Lightning">Burst Lightning</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+to+Mind">Call to Mind</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deprive">Deprive</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Foresee">Foresee</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Into+the+Roil">Into the Roil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace+Beleren">Jace Beleren</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Preordain">Preordain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroclasm">Pyroclasm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyromancer+Ascension">Pyromancer Ascension</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=See+Beyond">See Beyond</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Assault+Strobe">Assault Strobe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dispel">Dispel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace+Beleren">Jace Beleren</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kiln+Fiend">Kiln Fiend</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mindbreak+Trap">Mindbreak Trap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Pierce">Spell Pierce</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volition+Reins">Volition Reins</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x2.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Jose Gabriel Cardenas</h2>
+<p class="archive-deck-subtitle">3rd Place - Quezon City - Philippines - Alva Computer</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>26 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eldrazi+Temple">Eldrazi Temple</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eye+of+Ugin">Eye of Ugin</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Garden">Khalni Garden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mystifying+Maze">Mystifying Maze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tectonic+Edge">Tectonic Edge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Emrakul%2C+the+Aeons+Torn">Emrakul, the Aeons Torn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Joraga+Treespeaker">Joraga Treespeaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kozilek%2C+Butcher+of+Truth">Kozilek, Butcher of Truth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Battlement">Overgrown Battlement</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Primeval+Titan">Primeval Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ulamog%2C+the+Infinite+Gyre">Ulamog, the Infinite Gyre</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wurmcoil+Engine">Wurmcoil Engine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=All+Is+Dust">All Is Dust</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cultivate">Cultivate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Everflowing+Chalice">Everflowing Chalice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Explore">Explore</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Growth+Spasm">Growth Spasm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Summoning+Trap">Summoning Trap</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mimic+Vat">Mimic Vat</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nature%27s+Claim">Nature's Claim</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Obstinate+Baloth">Obstinate Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Platinum+Emperion">Platinum Emperion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ratchet+Bomb">Ratchet Bomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terastodon">Terastodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wurmcoil+Engine">Wurmcoil Engine</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x3.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Rexel Allan Tenorio</h2>
+<p class="archive-deck-subtitle">4th Place - Quezon City - Philippines - Alva Computer</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Creeping+Tar+Pit">Creeping Tar Pit</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darkslick+Shores">Darkslick Shores</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drowned+Catacomb">Drowned Catacomb</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tectonic+Edge">Tectonic Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frost+Titan">Frost Titan</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trinket+Mage">Trinket Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>29 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brittle+Effigy">Brittle Effigy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Consume+the+Meek">Consume the Meek</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Consuming+Vapors">Consuming Vapors</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Doom+Blade">Doom Blade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elixir+of+Immortality">Elixir of Immortality</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Everflowing+Chalice">Everflowing Chalice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Into+the+Roil">Into the Roil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace+Beleren">Jace Beleren</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+the+Mind+Sculptor">Jace, the Mind Sculptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Preordain">Preordain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stoic+Rebuttal">Stoic Rebuttal</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disfigure">Disfigure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flashfreeze">Flashfreeze</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Memoricide">Memoricide</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x4.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&amp;decknum=4">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Johann Sy</h2>
+<p class="archive-deck-subtitle">5th Place - Quezon City - Philippines - Alva Computer</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>19 lands</h4>
+<ul>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oran-Rief%2C+the+Vastwood">Oran-Rief, the Vastwood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>29 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arbor+Elf">Arbor Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Copperhorn+Scout">Copperhorn Scout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Archdruid">Elvish Archdruid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ezuri%2C+Renegade+Leader">Ezuri, Renegade Leader</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ezuri%27s+Archers">Ezuri's Archers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Joraga+Warcaller">Joraga Warcaller</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nissa%27s+Chosen">Nissa's Chosen</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sylvan+Ranger">Sylvan Ranger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eldrazi+Monument">Eldrazi Monument</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Garruk+Wildspeaker">Garruk Wildspeaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Genesis+Wave">Genesis Wave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nissa+Revane">Nissa Revane</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Acidic+Slime">Acidic Slime</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fog">Fog</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naturalize">Naturalize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plummet">Plummet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tajuru+Preserver">Tajuru Preserver</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x5.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&amp;decknum=5">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Manuel Ian Cabillos</h2>
+<p class="archive-deck-subtitle">6th Place - Quezon City - Philippines - Alva Computer</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arid+Mesa">Arid Mesa</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evolving+Wilds">Evolving Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flats">Marsh Flats</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Guide">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Skyfisher">Kor Skyfisher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plated+Geopede">Plated Geopede</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spikeshot+Elder">Spikeshot Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steppe+Lynx">Steppe Lynx</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stoneforge+Mystic">Stoneforge Mystic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adventuring+Gear">Adventuring Gear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basilisk+Collar">Basilisk Collar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burst+Lightning">Burst Lightning</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Journey+to+Nowhere">Journey to Nowhere</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cunning+Sparkmage">Cunning Sparkmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Journey+to+Nowhere">Journey to Nowhere</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Firewalker">Kor Firewalker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mark+of+Mutiny">Mark of Mutiny</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tunnel+Ignus">Tunnel Ignus</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x6.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&amp;decknum=6">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Adan Mate</h2>
+<p class="archive-deck-subtitle">7th Place - Quezon City - Philippines - Alva Computer</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arid+Mesa">Arid Mesa</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smoldering+Spires">Smoldering Spires</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teetering+Peaks">Teetering Peaks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Bushwhacker">Goblin Bushwhacker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Guide">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kiln+Fiend">Kiln Fiend</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plated+Geopede">Plated Geopede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tunnel+Ignus">Tunnel Ignus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Devastating+Summons">Devastating Summons</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forked+Bolt">Forked Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Searing+Blaze">Searing Blaze</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Act+of+Treason">Act of Treason</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arc+Trail">Arc Trail</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jinxed+Idol">Jinxed Idol</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ratchet+Bomb">Ratchet Bomb</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x7.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&amp;decknum=7">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Ramon dela Cruz Jr.</h2>
+<p class="archive-deck-subtitle">8th Place - Quezon City - Philippines - Alva Computer</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arid+Mesa">Arid Mesa</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teetering+Peaks">Teetering Peaks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ember+Hauler">Ember Hauler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Guide">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kargan+Dragonlord">Kargan Dragonlord</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molten-Tail+Masticore">Molten-Tail Masticore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plated+Geopede">Plated Geopede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spikeshot+Elder">Spikeshot Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arc+Trail">Arc Trail</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burst+Lightning">Burst Lightning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Koth+of+the+Hammer">Koth of the Hammer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brittle+Effigy">Brittle Effigy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Slash">Flame Slash</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Ruinblaster">Goblin Ruinblaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mark+of+Mutiny">Mark of Mutiny</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ratchet+Bomb">Ratchet Bomb</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x8.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&amp;decknum=8">Download Magic Online deck</a></p>
+</section>
 
   
  
 
 ### Affiliated Decks
 
-Mark Anthony Pablo 
+<section class="archive-deck" data-deck>
+<h2>Mark Anthony Pablo</h2>
+<p class="archive-deck-subtitle">Mirran-affiliated, 1st Place - Quezon City - Philippines - Alva Computer</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>20 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arid+Mesa">Arid Mesa</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smoldering+Spires">Smoldering Spires</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Bushwhacker">Goblin Bushwhacker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Chieftain">Goblin Chieftain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Guide">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Memnite">Memnite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molten-Tail+Masticore">Molten-Tail Masticore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spikeshot+Elder">Spikeshot Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Devastating+Summons">Devastating Summons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Infiltration+Lens">Infiltration Lens</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kuldotha+Rebirth">Kuldotha Rebirth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mox+Opal">Mox Opal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Panic+Spellbomb">Panic Spellbomb</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Act+of+Treason">Act of Treason</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arc+Trail">Arc Trail</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brittle+Effigy">Brittle Effigy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jinxed+Idol">Jinxed Idol</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x9.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&amp;decknum=9">Download Magic Online deck</a></p>
+</section>
 
-Mirran-affiliated, 1st Place - Quezon City - Philippines - Alva Computer
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=9) 
 
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x9.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=9) 
+<section class="archive-deck" data-deck>
+<h2>Ramon dela Cruz Jr.</h2>
+<p class="archive-deck-subtitle">Mirran-affiliated, 2nd Place - Quezon City - Philippines - Alva Computer</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arid+Mesa">Arid Mesa</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teetering+Peaks">Teetering Peaks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ember+Hauler">Ember Hauler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Guide">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kargan+Dragonlord">Kargan Dragonlord</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molten-Tail+Masticore">Molten-Tail Masticore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plated+Geopede">Plated Geopede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spikeshot+Elder">Spikeshot Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arc+Trail">Arc Trail</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burst+Lightning">Burst Lightning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Koth+of+the+Hammer">Koth of the Hammer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brittle+Effigy">Brittle Effigy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Slash">Flame Slash</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Ruinblaster">Goblin Ruinblaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mark+of+Mutiny">Mark of Mutiny</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ratchet+Bomb">Ratchet Bomb</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x10.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&amp;decknum=10">Download Magic Online deck</a></p>
+</section>
 
-  
- 
 
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>Arid Mesa</a><br>12 &#10;&#10;		<a>Mountain</a><br>3 &#10;&#10;		<a>Scalding Tarn</a><br>2 &#10;&#10;		<a>Smoldering Spires</a><br><hr>20 lands<br><br>4 &#10;&#10;		<a>Goblin Bushwhacker</a><br>4 &#10;&#10;		<a>Goblin Chieftain</a><br>4 &#10;&#10;		<a>Goblin Guide</a><br>4 &#10;&#10;		<a>Memnite</a><br>2 &#10;&#10;		<a>Molten-Tail Masticore</a><br>4 &#10;&#10;		<a>Spikeshot Elder</a><br><hr>22 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Devastating Summons</a><br>1 &#10;&#10;		<a>Infiltration Lens</a><br>4 &#10;&#10;		<a>Kuldotha Rebirth</a><br>4 &#10;&#10;		<a>Lightning Bolt</a><br>3 &#10;&#10;		<a>Mox Opal</a><br>4 &#10;&#10;		<a>Panic Spellbomb</a><br><hr>18 other spells<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Act of Treason</a><br>4 &#10;&#10;		<a>Arc Trail</a><br>4 &#10;&#10;		<a>Brittle Effigy</a><br>4 &#10;&#10;		<a>Jinxed Idol</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Paul John Natividad</h2>
+<p class="archive-deck-subtitle">Phyrexian-affiliated, 1st Place - Quezon City - Philippines - Alva Computer</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flats">Marsh Flats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blight+Mamba">Blight Mamba</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hand+of+the+Praetors">Hand of the Praetors</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ichor+Rats">Ichor Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ichorclaw+Myr">Ichorclaw Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necropede">Necropede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plague+Stinger">Plague Stinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Putrefax">Putrefax</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adventuring+Gear">Adventuring Gear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Groundswell">Groundswell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vines+of+Vastwood">Vines of Vastwood</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Contagion+Clasp">Contagion Clasp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Doom+Blade">Doom Blade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Obstinate+Baloth">Obstinate Baloth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Putrefax">Putrefax</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x11.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&amp;decknum=11">Download Magic Online deck</a></p>
+</section>
 
-  
- 
 
-  
 
-Ramon dela Cruz Jr. 
-
-Mirran-affiliated, 2nd Place - Quezon City - Philippines - Alva Computer
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=10) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x10.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=10) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Arid Mesa</a><br>13 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Scalding Tarn</a><br>4 &#10;&#10;		<a>Teetering Peaks</a><br><hr>25 lands<br><br>2 &#10;&#10;		<a>Ember Hauler</a><br>4 &#10;&#10;		<a>Goblin Guide</a><br>4 &#10;&#10;		<a>Kargan Dragonlord</a><br>4 &#10;&#10;		<a>Molten-Tail Masticore</a><br>4 &#10;&#10;		<a>Plated Geopede</a><br>4 &#10;&#10;		<a>Spikeshot Elder</a><br><hr>22 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Arc Trail</a><br>3 &#10;&#10;		<a>Burst Lightning</a><br>4 &#10;&#10;		<a>Koth of the Hammer</a><br>4 &#10;&#10;		<a>Lightning Bolt</a><br><hr>13 other spells<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Brittle Effigy</a><br>3 &#10;&#10;		<a>Flame Slash</a><br>4 &#10;&#10;		<a>Goblin Ruinblaster</a><br>3 &#10;&#10;		<a>Mark of Mutiny</a><br>3 &#10;&#10;		<a>Ratchet Bomb</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Paul John Natividad 
-
-Phyrexian-affiliated, 1st Place - Quezon City - Philippines - Alva Computer
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=11) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x11.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=11) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>7 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Marsh Flats</a><br>4 &#10;&#10;		<a>Misty Rainforest</a><br>5 &#10;&#10;		<a>Swamp</a><br>4 &#10;&#10;		<a>Verdant Catacombs</a><br><hr>24 lands<br><br>3 &#10;&#10;		<a>Blight Mamba</a><br>4 &#10;&#10;		<a>Hand of the Praetors</a><br>4 &#10;&#10;		<a>Ichor Rats</a><br>4 &#10;&#10;		<a>Ichorclaw Myr</a><br>4 &#10;&#10;		<a>Necropede</a><br>4 &#10;&#10;		<a>Plague Stinger</a><br>1 &#10;&#10;		<a>Putrefax</a><br><hr>24 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Adventuring Gear</a><br>4 &#10;&#10;		<a>Groundswell</a><br>4 &#10;&#10;		<a>Vines of Vastwood</a><br><hr>12 other spells<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Contagion Clasp</a><br>4 &#10;&#10;		<a>Doom Blade</a><br>4 &#10;&#10;		<a>Duress</a><br>3 &#10;&#10;		<a>Obstinate Baloth</a><br>2 &#10;&#10;		<a>Putrefax</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Pao Lorica 
-
-Phyrexian-affiliated, 2nd Place - Quezon City - Philippines - Alva Computer
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=12) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130707122037/https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x12.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&decknum=12) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>17 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Island</a><br>3 &#10;&#10;		<a>Misty Rainforest</a><br><hr>24 lands<br><br>3 &#10;&#10;		<a>Blight Mamba</a><br>2 &#10;&#10;		<a>Cystbearer</a><br>3 &#10;&#10;		<a>Ichorclaw Myr</a><br>4 &#10;&#10;		<a>Llanowar Elves</a><br>4 &#10;&#10;		<a>Necropede</a><br>4 &#10;&#10;		<a>Putrefax</a><br><hr>20 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Distortion Strike</a><br>4 &#10;&#10;		<a>Giant Growth</a><br>3 &#10;&#10;		<a>Groundswell</a><br>1 &#10;&#10;		<a>Prey's Vengeance</a><br>2 &#10;&#10;		<a>Primal Bellow</a><br>3 &#10;&#10;		<a>Vines of Vastwood</a><br><hr>16 other spells<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Autumn's Veil</a><br>4 &#10;&#10;		<a>Corpse Cur</a><br>1 &#10;&#10;		<a>Distortion Strike</a><br>4 &#10;&#10;		<a>Fog</a><br>4 &#10;&#10;		<a>Naturalize</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Pao Lorica</h2>
+<p class="archive-deck-subtitle">Phyrexian-affiliated, 2nd Place - Quezon City - Philippines - Alva Computer</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blight+Mamba">Blight Mamba</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cystbearer">Cystbearer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ichorclaw+Myr">Ichorclaw Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necropede">Necropede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Putrefax">Putrefax</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Distortion+Strike">Distortion Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Growth">Giant Growth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Groundswell">Groundswell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prey%27s+Vengeance">Prey's Vengeance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Primal+Bellow">Primal Bellow</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vines+of+Vastwood">Vines of Vastwood</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Autumn%27s+Veil">Autumn's Veil</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Corpse+Cur">Corpse Cur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Distortion+Strike">Distortion Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fog">Fog</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naturalize">Naturalize</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragesomgamedayquezoncity1x12.dek?x=mtg/daily/eventcoverage/somgameday/quezoncity1&amp;decknum=12">Download Magic Online deck</a></p>
+</section>

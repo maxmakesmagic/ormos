@@ -547,7 +547,46 @@ render_recovery:
 > 
 > *Hello! My name is Ben, and I've been playing a lot of **Magic** Online lately. I've been trying to build a budget Extended deck around Beacon of Immortality, but I just can't get it to work. The goal of the deck is to buy a lot of time with the Beacon, and then kill your opponent with Goblin Charbelcher or False Cure. Here's the deck:*
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Double Life 4</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604161629/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb78&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060925000000/http://www.wizards.com/magic/decks/bb78_DoubleLife4.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Mountain</a><br>14 &#10;                            <a>Plains</a><br>6 &#10;                            <a>Swamp</a><br><hr>24 lands</td>&#10;<td>3 &#10;                            <a>Descendant of Kiyomaro</a><br><hr>3 creatures</td>&#10;<td>2 &#10;                            <a>Beacon of Immortality</a><br>4 &#10;                            <a>Coldsteel Heart</a><br>4 &#10;                            <a>Duress</a><br>1 &#10;                            <a>False Cure</a><br>3 &#10;                            <a>Hide // Seek</a><br>3 &#10;                            <a>Journeyer's Kite</a><br>2 &#10;                            <a>Pulse of the Fields</a><br>4 &#10;                            <a>Pyroclasm</a><br>2 &#10;                            <a>Reito Lantern</a><br>4 &#10;                            <a>Sensei's Divining Top</a><br>4 &#10;                            <a>Wayfarer's Bauble</a><br><hr>33 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Double Life 4</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>3 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Descendant+of+Kiyomaro">Descendant of Kiyomaro</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>33 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beacon+of+Immortality">Beacon of Immortality</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coldsteel+Heart">Coldsteel Heart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=False+Cure">False Cure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hide+%2F%2F+Seek">Hide // Seek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Journeyer%27s+Kite">Journeyer's Kite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pulse+of+the+Fields">Pulse of the Fields</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroclasm">Pyroclasm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reito+Lantern">Reito Lantern</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wayfarer%27s+Bauble">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 > *I thought this deck should be a powerhouse, but I keep getting destroyed. I had [a 1-7 record with this deck](/en/articles/buildingonabudget/2006/09-18-living-a-double-life-part-1-of-2), and I think the record should be 7-1! Where am I going wrong? Help me Deck Doctor!*
 
@@ -628,7 +667,38 @@ I took a look through the list of Extended-legal black, white, artifact and land
 
 Here's where the choices for the deck get very complicated. Here's the deck as it stands at this point, with fifty cards:
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Double Life 5 (Base)</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604161631/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb78&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060925000000/http://www.wizards.com/magic/decks/bb78_DoubleLife5.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>50 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Orzhov Basilica</a><br>2 &#10;                            <a>Orzhova, the Church of Deals</a><br>8 &#10;                            <a>Plains</a><br>8 &#10;                            <a>Swamp</a><br><hr>22 lands</td>&#10;<td>&#10;<hr>0 creatures</td>&#10;<td>3 &#10;                            <a>Beacon of Immortality</a><br>4 &#10;                            <a>Duress</a><br>3 &#10;                            <a>False Cure</a><br>3 &#10;                            <a>Journeyer's Kite</a><br>4 &#10;                            <a>Orzhov Signet</a><br>3 &#10;                            <a>Pulse of the Fields</a><br>4 &#10;                            <a>Sensei's Divining Top</a><br>4 &#10;                            <a>Wayfarer's Bauble</a><br><hr>28 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Double Life 5 (Base)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (50)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Basilica">Orzhov Basilica</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhova%2C+the+Church+of+Deals">Orzhova, the Church of Deals</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beacon+of+Immortality">Beacon of Immortality</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=False+Cure">False Cure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Journeyer%27s+Kite">Journeyer's Kite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Signet">Orzhov Signet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pulse+of+the+Fields">Pulse of the Fields</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wayfarer%27s+Bauble">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 As I see it, there are three distinct possible builds to this deck:
 
@@ -664,21 +734,128 @@ We're still working off of the fifty-card base of Double Life, but there's one c
 
 Let me throw out the base decklist for each of the three builds. 
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Double Life 5 (Build 1 – Test of Endurance)</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604161628/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb78&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060925000000/http://www.wizards.com/magic/decks/bb78_DoubleLife5_Build1.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Orzhov Basilica</a><br>10 &#10;                            <a>Plains</a><br>8 &#10;                            <a>Swamp</a><br><hr>22 lands</td>&#10;<td>&#10;<hr>0 creatures</td>&#10;<td>3 &#10;                            <a>Beacon of Immortality</a><br>4 &#10;                            <a>Castigate</a><br>3 &#10;                            <a>False Cure</a><br>4 &#10;                            <a>Genju of the Fields</a><br>3 &#10;                            <a>Infest</a><br>3 &#10;                            <a>Journeyer's Kite</a><br>4 &#10;                            <a>Orzhov Signet</a><br>4 &#10;                            <a>Sensei's Divining Top</a><br>3 &#10;                            <a>Test of Endurance</a><br>3 &#10;                            <a>Tower of Eons</a><br>4 &#10;                            <a>Wayfarer's Bauble</a><br><hr>38 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Double Life 5 (Build 1 – Test of Endurance)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Basilica">Orzhov Basilica</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>38 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beacon+of+Immortality">Beacon of Immortality</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Castigate">Castigate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=False+Cure">False Cure</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Genju+of+the+Fields">Genju of the Fields</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Infest">Infest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Journeyer%27s+Kite">Journeyer's Kite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Signet">Orzhov Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Test+of+Endurance">Test of Endurance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tower+of+Eons">Tower of Eons</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wayfarer%27s+Bauble">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **In**: 3 Test of Endurance, 4 Genju of the Fields, 2 Plains, 3 Tower of Eons, 4 Castigate, 3 Infest  
 **Out**: 2 Orzhova, 3 Pulse of the Fields, 4 Duress
 
 In the Test of Endurance build, I concentrated on effects that allow for large gains of life at a time. I jettisoned eight tickets worth of cards, and added eight (3 Test of Endurance at 2 tickets each, 3 Tower of Eons at .33 tickets each, and 4 Genju/ 3 Infest at 8 for a ticket). I also shifted out the Orzhova in favor of more Plains, as Genju of the Fields requires Plains, and a ping a turn is not going to get me to fifty life.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Double Life 5 (Build 2 – Wall of Shards)</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604161630/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb78&amp;decknum=4"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060925000000/http://www.wizards.com/magic/decks/bb78_DoubleLife5_Build2.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Orzhov Basilica</a><br>2 &#10;                            <a>Orzhova, the Church of Deals</a><br>8 &#10;                            <a>Plains</a><br>8 &#10;                            <a>Swamp</a><br><hr>22 lands</td>&#10;<td>4 &#10;                            <a>Wall of Shards</a><br><hr>4 creatures</td>&#10;<td>3 &#10;                            <a>Beacon of Immortality</a><br>4 &#10;                            <a>Duress</a><br>4 &#10;                            <a>Faith's Fetters</a><br>3 &#10;                            <a>False Cure</a><br>3 &#10;                            <a>Hideous Laughter</a><br>3 &#10;                            <a>Journeyer's Kite</a><br>4 &#10;                            <a>Orzhov Signet</a><br>3 &#10;                            <a>Pulse of the Fields</a><br>4 &#10;                            <a>Sensei's Divining Top</a><br>3 &#10;                            <a>Terashi's Grasp</a><br><hr>34 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Double Life 5 (Build 2 – Wall of Shards)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Basilica">Orzhov Basilica</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhova%2C+the+Church+of+Deals">Orzhova, the Church of Deals</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Shards">Wall of Shards</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>34 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beacon+of+Immortality">Beacon of Immortality</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faith%27s+Fetters">Faith's Fetters</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=False+Cure">False Cure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hideous+Laughter">Hideous Laughter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Journeyer%27s+Kite">Journeyer's Kite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Signet">Orzhov Signet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pulse+of+the+Fields">Pulse of the Fields</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terashi%27s+Grasp">Terashi's Grasp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **In**: 4 Wall of Shards, 3 Terashi's Grasp, 4 Faith's Fetters, 3 Hideous Laughter  
 **Out**: 4 Wayfarer's Bauble
 
 This build takes out the Bauble, as it doesn't need to get combo pieces as much as the other versions of this deck, and it doesn't need a third color of mana. I chose Hideous Laughter over Infest on the off-chance that you might splice the Laughter onto Terashi's Grasp – plus Hideous Laughter is an instant, whereas Infest is a sorcery.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Double Life 5 (Build 3 – Control)</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604161636/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb78&amp;decknum=5"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060925000000/http://www.wizards.com/magic/decks/bb78_DoubleLife5_Build3.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Island</a><br>4 &#10;                            <a>Orzhov Basilica</a><br>2 &#10;                            <a>Orzhova, the Church of Deals</a><br>7 &#10;                            <a>Plains</a><br>5 &#10;                            <a>Swamp</a><br><hr>22 lands</td>&#10;<td>&#10;<hr>0 creatures</td>&#10;<td>3 &#10;                            <a>Beacon of Immortality</a><br>3 &#10;                            <a>False Cure</a><br>3 &#10;                            <a>Journeyer's Kite</a><br>4 &#10;                            <a>Kirtar's Wrath</a><br>4 &#10;                            <a>Orzhov Signet</a><br>3 &#10;                            <a>Ribbons of Night</a><br>4 &#10;                            <a>Sensei's Divining Top</a><br>4 &#10;                            <a>Sun Droplet</a><br>3 &#10;                            <a>Terashi's Grasp</a><br>3 &#10;                            <a>Vanish into Memory</a><br>4 &#10;                            <a>Wayfarer's Bauble</a><br><hr>38 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Double Life 5 (Build 3 – Control)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Basilica">Orzhov Basilica</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhova%2C+the+Church+of+Deals">Orzhova, the Church of Deals</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>38 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beacon+of+Immortality">Beacon of Immortality</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=False+Cure">False Cure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Journeyer%27s+Kite">Journeyer's Kite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kirtar%27s+Wrath">Kirtar's Wrath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Signet">Orzhov Signet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ribbons+of+Night">Ribbons of Night</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sun+Droplet">Sun Droplet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terashi%27s+Grasp">Terashi's Grasp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vanish+into+Memory">Vanish into Memory</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wayfarer%27s+Bauble">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **In**: 4 Kirtar's Wrath, 3 Ribbons of Night, 4 Island, 4 Sun Droplet, 3 Terashi's Grasp, 3 Vanish into Memory  
 **Out**: 4 Duress, 3 Pulse of the Fields, 3 Swamp, 1 Plains

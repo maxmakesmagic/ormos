@@ -90,89 +90,47 @@ I have to cast the spell, not just get an enchantment to enter the battlefield u
 
 Rather than try and work out ways for Heliod and Pharika to do their thing using only the new constellation cards (I'm confident many of you can come up with all sorts of disturbing combinations!), I thought of Josh. Josh and I used to play together all the time, and he would torment me with a deck that followed a plan similar to the enchantresses. He ran a deck without any Angels, that could make you hate Angels nonetheless.
 
-#### The Flickering Throne
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Angelic Wall](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 4 [Perimeter Captain](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerimeter%5D+%5BCaptain%5D) 
-
-##### Sorcery (11)
-
-4 [Idyllic Tutor](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 3 [Mine Excavation](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMine%5D+%5BExcavation%5D) 4 [Winds of Rath](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinds%5D+%5Bof%5D+%5BRath%5D) 
-
-##### Enchantment (18)
-
-3 [Aura of Silence](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 4 [Flickering Ward](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlickering%5D+%5BWard%5D) 3 [Greater Auramancy](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BAuramancy%5D) 4 [Sigil of the Empty Throne](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5Bthe%5D+%5BEmpty%5D+%5BThrone%5D) 4 [Spirit Loop](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLoop%5D) 
-
-##### Land (23)
-
-23 [Plains](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (37)
-
-4 [Angelic Wall](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 4 [Perimeter Captain](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerimeter%5D+%5BCaptain%5D) 3 [Aura of Silence](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 4 [Flickering Ward](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlickering%5D+%5BWard%5D) 3 [Greater Auramancy](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BAuramancy%5D) 4 [Idyllic Tutor](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 3 [Mine Excavation](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMine%5D+%5BExcavation%5D) 4 [Sigil of the Empty Throne](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5Bthe%5D+%5BEmpty%5D+%5BThrone%5D) 4 [Spirit Loop](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLoop%5D) 4 [Winds of Rath](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinds%5D+%5Bof%5D+%5BRath%5D) 
-
-##### Colorless (23)
-
-23 [Plains](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Perimeter Captain](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerimeter%5D+%5BCaptain%5D) 4 [Flickering Ward](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlickering%5D+%5BWard%5D) 
-
-##### 2 (14)
-
-4 [Angelic Wall](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 3 [Greater Auramancy](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BAuramancy%5D) 3 [Mine Excavation](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMine%5D+%5BExcavation%5D) 4 [Spirit Loop](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLoop%5D) 
-
-##### 3 (7)
-
-3 [Aura of Silence](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 4 [Idyllic Tutor](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 
-
-##### 5 (8)
-
-4 [Sigil of the Empty Throne](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5Bthe%5D+%5BEmpty%5D+%5BThrone%5D) 4 [Winds of Rath](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinds%5D+%5Bof%5D+%5BRath%5D) 
-
-37 Cards 
-
-##### Common (30)
-
-23 [Plains](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Angelic Wall](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 3 [Mine Excavation](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMine%5D+%5BExcavation%5D) 
-
-##### Uncommon (15)
-
-4 [Perimeter Captain](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerimeter%5D+%5BCaptain%5D) 3 [Aura of Silence](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 4 [Flickering Ward](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlickering%5D+%5BWard%5D) 4 [Spirit Loop](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLoop%5D) 
-
-##### Rare (15)
-
-3 [Greater Auramancy](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BAuramancy%5D) 4 [Idyllic Tutor](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 4 [Sigil of the Empty Throne](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5Bthe%5D+%5BEmpty%5D+%5BThrone%5D) 4 [Winds of Rath](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinds%5D+%5Bof%5D+%5BRath%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20140429000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Auramancy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Auramancy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Idyllic+Tutor)
-
-a:11:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"23";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Angelic Wall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Perimeter Captain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aura of Silence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Flickering Ward";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Greater Auramancy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Idyllic Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mine Excavation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Sigil of the Empty Throne";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Spirit Loop";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Winds of Rath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="the_flickering_throne">
+<h2>The Flickering Throne</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D">Angelic Wall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerimeter%5D+%5BCaptain%5D">Perimeter Captain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D">Idyllic Tutor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMine%5D+%5BExcavation%5D">Mine Excavation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinds%5D+%5Bof%5D+%5BRath%5D">Winds of Rath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (18)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D">Aura of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlickering%5D+%5BWard%5D">Flickering Ward</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BAuramancy%5D">Greater Auramancy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5Bthe%5D+%5BEmpty%5D+%5BThrone%5D">Sigil of the Empty Throne</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLoop%5D">Spirit Loop</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The deck is a treat. Start with an [Angelic Wall](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Wall) or [Perimeter Captain](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perimeter+Captain). They are there as a way to discourage early attacks. They are cheap to cast early and are strong enough to stop most of the creatures that could be coming at you in the first few turns. This gives you time to get [Sigil of the Empty Throne](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+the+Empty+Throne) on to the battlefield. The Sigil is your quasi-constellation card, giving you a 4/4 Angel token every time you cast an enchantment. This deck offers [Flickering Ward](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flickering+Ward) as the recastable enchantment. For one white mana you can play an Aura that gives one of your creatures (probably an [Angelic Wall](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Wall) or [Perimeter Captain](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perimeter+Captain), initially) protection from the most dangerous color on the board. For one more mana, you can bounce it back to your hand. [Flickering Ward](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flickering+Ward), with the [Sigil of the Empty Throne](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+the+Empty+Throne) in play, gives you a 4/4 Angel for only two white mana. 
 
@@ -220,97 +178,52 @@ So while Heliod and Pharika won't work to get the [Sigil of the Empty Throne](ht
 
 So, perhaps a Wb deck?
 
-#### The Price of the Empty Throne
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-4 [Angelic Wall](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 3 [Grim Guardian](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BGuardian%5D) 3 [Underworld Coinsmith](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BCoinsmith%5D) 
-
-##### Sorcery (9)
-
-3 [Idyllic Tutor](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 3 [Mine Excavation](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMine%5D+%5BExcavation%5D) 3 [Winds of Rath](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinds%5D+%5Bof%5D+%5BRath%5D) 
-
-##### Enchantment (18)
-
-3 [Aura of Silence](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 4 [Flickering Ward](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlickering%5D+%5BWard%5D) 3 [Greater Auramancy](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BAuramancy%5D) 4 [Sigil of the Empty Throne](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5Bthe%5D+%5BEmpty%5D+%5BThrone%5D) 4 [Spirit Loop](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLoop%5D) 
-
-##### Land (23)
-
-4 [Fetid Heath](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BHeath%5D) 4 [Godless Shrine](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 2 [Mistveil Plains](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistveil%5D+%5BPlains%5D) 9 [Plains](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Temple of Silence](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 
-
-60 Cards 
-
-##### White (31)
-
-4 [Angelic Wall](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 3 [Aura of Silence](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 4 [Flickering Ward](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlickering%5D+%5BWard%5D) 3 [Greater Auramancy](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BAuramancy%5D) 3 [Idyllic Tutor](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 3 [Mine Excavation](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMine%5D+%5BExcavation%5D) 4 [Sigil of the Empty Throne](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5Bthe%5D+%5BEmpty%5D+%5BThrone%5D) 4 [Spirit Loop](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLoop%5D) 3 [Winds of Rath](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinds%5D+%5Bof%5D+%5BRath%5D) 
-
-##### Black (3)
-
-3 [Grim Guardian](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BGuardian%5D) 
-
-##### Multi colored (3)
-
-3 [Underworld Coinsmith](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BCoinsmith%5D) 
-
-##### Colorless (23)
-
-4 [Fetid Heath](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BHeath%5D) 4 [Godless Shrine](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 2 [Mistveil Plains](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistveil%5D+%5BPlains%5D) 9 [Plains](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Temple of Silence](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Flickering Ward](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlickering%5D+%5BWard%5D) 
-
-##### 2 (17)
-
-4 [Angelic Wall](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 3 [Underworld Coinsmith](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BCoinsmith%5D) 3 [Greater Auramancy](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BAuramancy%5D) 3 [Mine Excavation](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMine%5D+%5BExcavation%5D) 4 [Spirit Loop](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLoop%5D) 
-
-##### 3 (9)
-
-3 [Grim Guardian](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BGuardian%5D) 3 [Aura of Silence](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 3 [Idyllic Tutor](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 
-
-##### 5 (7)
-
-4 [Sigil of the Empty Throne](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5Bthe%5D+%5BEmpty%5D+%5BThrone%5D) 3 [Winds of Rath](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinds%5D+%5Bof%5D+%5BRath%5D) 
-
-37 Cards 
-
-##### Common (19)
-
-9 [Plains](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Angelic Wall](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 3 [Grim Guardian](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BGuardian%5D) 3 [Mine Excavation](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMine%5D+%5BExcavation%5D) 
-
-##### Uncommon (16)
-
-2 [Mistveil Plains](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistveil%5D+%5BPlains%5D) 3 [Underworld Coinsmith](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BCoinsmith%5D) 3 [Aura of Silence](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 4 [Flickering Ward](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlickering%5D+%5BWard%5D) 4 [Spirit Loop](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLoop%5D) 
-
-##### Rare (25)
-
-4 [Fetid Heath](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BHeath%5D) 4 [Godless Shrine](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 4 [Temple of Silence](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 3 [Greater Auramancy](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BAuramancy%5D) 3 [Idyllic Tutor](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 4 [Sigil of the Empty Throne](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5Bthe%5D+%5BEmpty%5D+%5BThrone%5D) 3 [Winds of Rath](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinds%5D+%5Bof%5D+%5BRath%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fetid+Heath)
-
-[Deal Another Hand](https://web.archive.org/web/20140429000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Silence)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angelic+Wall)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sigil+of+the+Empty+Throne)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Idyllic+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistveil+Plains)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fetid Heath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Godless Shrine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mistveil Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Temple of Silence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Angelic Wall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grim Guardian";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Underworld Coinsmith";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aura of Silence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Flickering Ward";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Greater Auramancy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Idyllic Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mine Excavation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Sigil of the Empty Throne";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Spirit Loop";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Winds of Rath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="the_price_of_the_empty_throne">
+<h2>The Price of the Empty Throne</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D">Angelic Wall</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BGuardian%5D">Grim Guardian</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BCoinsmith%5D">Underworld Coinsmith</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D">Idyllic Tutor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMine%5D+%5BExcavation%5D">Mine Excavation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinds%5D+%5Bof%5D+%5BRath%5D">Winds of Rath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (18)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D">Aura of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlickering%5D+%5BWard%5D">Flickering Ward</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BAuramancy%5D">Greater Auramancy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5Bthe%5D+%5BEmpty%5D+%5BThrone%5D">Sigil of the Empty Throne</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLoop%5D">Spirit Loop</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BHeath%5D">Fetid Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D">Godless Shrine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistveil%5D+%5BPlains%5D">Mistveil Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D">Temple of Silence</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The [Grim Guardian](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Guardian) and [Underworld Coinsmith](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Coinsmith) offer some bizarre version of ramp for the deck, likely speeding up the deck's ability to win by a turn—or even two. This version of the deck doesn't offer near as much early protection of the early version, but should allow for more damage even more quickly than the previous deck. The deck still relies heavily on the [Sigil of the Empty Throne](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+the+Empty+Throne) and [Flickering Ward](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flickering+Ward), but with the additions, every time the Ward is cast, your opponents should be just that much more miserable. 
 

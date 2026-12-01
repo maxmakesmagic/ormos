@@ -92,17 +92,67 @@ From San Diego, Brian David-Marshall talks to Floridian Chris Fennell about his 
   
   
 
-San Diego Zoo 
-
-By: Chris Fennell
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130518000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/ptdgm13/video8&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130518000000/http://www.wizards.com/magic/mtgdailyeventcoverageptdgm13video8x1.dek?x=mtg/daily/eventcoverage/ptdgm13/video8&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>73 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>2 &#10;&#10;		<a>Boros Guildgate</a><br>4 &#10;&#10;		<a>Forest</a><br>2 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Sacred Foundry</a><br>2 &#10;&#10;		<a>Selesnya Guildgate</a><br>4 &#10;&#10;		<a>Stomping Ground</a><br>4 &#10;&#10;		<a>Temple Garden</a><br><hr>22 lands<br><br>1 &#10;&#10;		<a>Brushstrider</a><br>4 &#10;&#10;		<a>Burning-Tree Emissary</a><br>4 &#10;&#10;		<a>Dryad Militant</a><br>4 &#10;&#10;		<a>Experiment One</a><br>4 &#10;&#10;		<a>Firefist Striker</a><br>4 &#10;&#10;		<a>Ghor-Clan Rampager</a><br>3 &#10;&#10;		<a>Gore-House Chainwalker</a><br>4 &#10;&#10;		<a>Loxodon Smiter</a><br>4 &#10;&#10;		<a>Voice of Resurgence</a><br><hr>32 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Aerial Predation</a><br>2 &#10;&#10;		<a>Assemble the Legion</a><br>4 &#10;&#10;		<a>Boros Charm</a><br>2 &#10;&#10;		<a>Gruul War Chant</a><br>3 &#10;&#10;		<a>Selesnya Charm</a><br>3 &#10;&#10;		<a>Unflinching Courage</a><br><hr>15 other spells<br><br>3 &#10;&#10;		<a>Domri Rade</a><br>1 &#10;&#10;		<a>Domri Rade</a><br><hr>4 planeswalkers<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Mizzium Mortars</a><br><hr>3 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>San Diego Zoo</h2>
+<p class="archive-deck-subtitle">By: Chris Fennell</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (73)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Guildgate">Boros Guildgate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Foundry">Sacred Foundry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Guildgate">Selesnya Guildgate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>32 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brushstrider">Brushstrider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burning-Tree+Emissary">Burning-Tree Emissary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dryad+Militant">Dryad Militant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Experiment+One">Experiment One</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firefist+Striker">Firefist Striker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghor-Clan+Rampager">Ghor-Clan Rampager</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gore-House+Chainwalker">Gore-House Chainwalker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Smiter">Loxodon Smiter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voice+of+Resurgence">Voice of Resurgence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aerial+Predation">Aerial Predation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Assemble+the+Legion">Assemble the Legion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Charm">Boros Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gruul+War+Chant">Gruul War Chant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Charm">Selesnya Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unflinching+Courage">Unflinching Courage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 planeswalkers</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Domri+Rade">Domri Rade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Domri+Rade">Domri Rade</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (3)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mizzium+Mortars">Mizzium Mortars</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoverageptdgm13video8x1.dek?x=mtg/daily/eventcoverage/ptdgm13/video8&amp;decknum=1">Download Magic Online deck</a></p>
+</section>

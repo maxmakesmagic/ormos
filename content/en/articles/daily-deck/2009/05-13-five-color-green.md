@@ -252,16 +252,63 @@ render_recovery:
   - Tranquil Domain
   occurrences: 1
 ---
-Alex Shvartsman's 5cGreen 
-
-Standard
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604074841/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/188&decknum=1) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                    </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>3 &#10;                      <a>City of Brass</a><br>9 &#10;                      <a>Forest</a><br>4 &#10;                      <a>Gemstone Mine</a><br>3 &#10;                      <a>Undiscovered Paradise</a><br><hr>19 lands<br><br><br>4 &#10;                      <a>Birds of Paradise</a><br>2 &#10;                      <a>Derelor</a><br>4 &#10;                      <a>Granger Guildmage</a><br>3 &#10;                      <a>Jolrael's Centaur</a><br>1 &#10;                      <a>Maro</a><br>2 &#10;                      <a>Quirion Ranger</a><br>4 &#10;                      <a>Tradewind Rider</a><br>4 &#10;                      <a>Uktabi Orangutan</a><br>4 &#10;                      <a>Wall of Roots</a><br><hr>28 creatures</td>&#10;                <td>4 &#10;                      <a>Armageddon</a><br>2 &#10;                      <a>Diabolic Edict</a><br>4 &#10;                      <a>Incinerate</a><br>3 &#10;                      <a>Mana Leak</a><br><hr>13 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>2 &#10;                            <a>Disenchant</a><br>2 &#10;                            <a>Honorable Passage</a><br>1 &#10;                            <a>Living Death</a><br>2 &#10;                            <a>Mangara's Blessing</a><br>3 &#10;                            <a>Propaganda</a><br>3 &#10;                            <a>Pyroblast</a><br>2 &#10;                            <a>Tranquil Domain</a><br><hr>15 sideboard cards</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Alex Shvartsman's 5cGreen</h2>
+<p class="archive-deck-subtitle">Standard</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>19 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=City+of+Brass">City of Brass</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gemstone+Mine">Gemstone Mine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Undiscovered+Paradise">Undiscovered Paradise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Derelor">Derelor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Granger+Guildmage">Granger Guildmage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jolrael%27s+Centaur">Jolrael's Centaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Maro">Maro</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quirion+Ranger">Quirion Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tradewind+Rider">Tradewind Rider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Uktabi+Orangutan">Uktabi Orangutan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Roots">Wall of Roots</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Armageddon">Armageddon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Diabolic+Edict">Diabolic Edict</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disenchant">Disenchant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Honorable+Passage">Honorable Passage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Living+Death">Living Death</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mangara%27s+Blessing">Mangara's Blessing</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Propaganda">Propaganda</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroblast">Pyroblast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tranquil+Domain">Tranquil Domain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
  

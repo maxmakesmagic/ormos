@@ -133,210 +133,124 @@ Jackson just kept turning all his creatures sideways, and the green beats advanc
 
 **Paul Jackson defeats Stephen Berrios 2-1 and advances to the semifinals!** 
 
-#### Stephen Berrios's Blue-Red Ensoul Artifact - Pro Tour Magic Origins
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[套牌列表](#none) [统计](#none) [示范手牌](#none) 
-
-排序依据： 
-
-##### 生物 (24)
-
-4 [Chief of the Foundry](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BFoundry%5D) 4 [Hangarback Walker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 4 [Ornithopter](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 3 [Phyrexian Revoker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRevoker%5D) 3 [Pia and Kiran Nalaar](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 4 [Thopter Engineer](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BEngineer%5D) 2 [Whirler Rogue](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 
-
-##### 瞬间 (4)
-
-4 [Shrapnel Blast](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 
-
-##### 神器 (8)
-
-4 [Ghostfire Blade](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostfire%5D+%5BBlade%5D) 4 [Springleaf Drum](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 
-
-##### 结界 (4)
-
-4 [Ensoul Artifact](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsoul%5D+%5BArtifact%5D) 
-
-##### 地 (20)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 3 [Island](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mana Confluence](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 3 [Mountain](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Shivan Reef](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 1 [Swiftwater Cliffs](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 4 [Temple of Epiphany](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 
-
-60 牌张 
-
-##### 备牌 (15)
-
-2 [Profaner of the Dead](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProfaner%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 3 [Disdainful Stroke](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Negate](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 3 [Thopter Spy Network](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BSpy%5D+%5BNetwork%5D) 3 [Wild Slash](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BSlash%5D) 2 [Tomb of the Spirit Dragon](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-##### 蓝 (16)
-
-2 [Whirler Rogue](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 4 [Ensoul Artifact](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsoul%5D+%5BArtifact%5D) 2 [Profaner of the Dead](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProfaner%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 3 [Disdainful Stroke](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Negate](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 3 [Thopter Spy Network](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BSpy%5D+%5BNetwork%5D) 
-
-##### 红 (14)
-
-3 [Pia and Kiran Nalaar](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 4 [Thopter Engineer](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BEngineer%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 3 [Wild Slash](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BSlash%5D) 
-
-##### 无色 (45)
-
-4 [Chief of the Foundry](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BFoundry%5D) 4 [Hangarback Walker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 4 [Ornithopter](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 3 [Phyrexian Revoker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRevoker%5D) 4 [Ghostfire Blade](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostfire%5D+%5BBlade%5D) 4 [Springleaf Drum](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 4 [Darksteel Citadel](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 3 [Island](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mana Confluence](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 3 [Mountain](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Shivan Reef](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 1 [Swiftwater Cliffs](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 4 [Temple of Epiphany](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 2 [Tomb of the Spirit Dragon](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-75 牌张 
-
-##### 1 (11)
-
-4 [Ghostfire Blade](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostfire%5D+%5BBlade%5D) 4 [Springleaf Drum](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 3 [Wild Slash](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BSlash%5D) 
-
-##### 2 (16)
-
-3 [Phyrexian Revoker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRevoker%5D) 4 [Ensoul Artifact](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsoul%5D+%5BArtifact%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 3 [Disdainful Stroke](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Negate](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### 3 (8)
-
-4 [Chief of the Foundry](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BFoundry%5D) 4 [Thopter Engineer](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BEngineer%5D) 
-
-##### 4 (10)
-
-3 [Pia and Kiran Nalaar](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 2 [Whirler Rogue](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 2 [Profaner of the Dead](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProfaner%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 3 [Thopter Spy Network](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BSpy%5D+%5BNetwork%5D) 
-
-45 牌张 
-
-##### 普通 (20)
-
-4 [Ornithopter](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 4 [Springleaf Drum](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 3 [Island](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Swiftwater Cliffs](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 3 [Disdainful Stroke](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Negate](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### 非普通 (27)
-
-4 [Chief of the Foundry](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BFoundry%5D) 4 [Thopter Engineer](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BEngineer%5D) 2 [Whirler Rogue](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 4 [Ensoul Artifact](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsoul%5D+%5BArtifact%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 4 [Darksteel Citadel](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 3 [Wild Slash](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BSlash%5D) 2 [Tomb of the Spirit Dragon](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-##### 稀有 (27)
-
-4 [Hangarback Walker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 3 [Phyrexian Revoker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRevoker%5D) 3 [Pia and Kiran Nalaar](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 4 [Ghostfire Blade](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostfire%5D+%5BBlade%5D) 4 [Shivan Reef](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Temple of Epiphany](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 2 [Profaner of the Dead](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProfaner%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 3 [Thopter Spy Network](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BSpy%5D+%5BNetwork%5D) 
-
-##### 秘稀 (1)
-
-1 [Mana Confluence](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 
-
-75 牌张 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chief+of+the+Foundry)
-
-[重抓手牌](https://web.archive.org/web/20150802000000/https://magic.wizards.com/zh-hans)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Springleaf+Drum)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whirler+Rogue)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ornithopter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Epiphany)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chief+of+the+Foundry)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Chief of the Foundry";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hangarback Walker";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ornithopter";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Phyrexian Revoker";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Pia and Kiran Nalaar";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thopter Engineer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Whirler Rogue";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ensoul Artifact";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ghostfire Blade";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Shrapnel Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Springleaf Drum";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Darksteel Citadel";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mana Confluence";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Reef";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Swiftwater Cliffs";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Temple of Epiphany";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Profaner of the Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Disdainful Stroke";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Negate";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thopter Spy Network";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Wild Slash";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Tomb of the Spirit Dragon";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### Paul Jackson's Green-red Devotion - Pro Tour Magic Origins
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[套牌列表](#none) [统计](#none) [示范手牌](#none) 
-
-排序依据： 
-
-##### Planeswalker (4)
-
-4 [Xenagos, the Reveler](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BXenagos,%5D+%5Bthe%5D+%5BReveler%5D) 
-
-##### 生物 (32)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Dragonlord Atarka](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 3 [Genesis Hydra](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 2 [Nissa, Vastwood Seer](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 3 [Polukranos, World Eater](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 4 [Rattleclaw Mystic](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Whisperwood Elemental](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 
-
-##### 地 (24)
-
-10 [Forest](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 1 [Rugged Highlands](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 4 [Temple of Abandon](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 4 [Wooded Foothills](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 
-
-60 牌张 
-
-##### 备牌 (15)
-
-2 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 2 [Arbor Colossus](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 2 [Gaea's Revenge](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BRevenge%5D) 3 [Mistcutter Hydra](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistcutter%5D+%5BHydra%5D) 3 [Nylea's Disciple](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 3 [Seismic Rupture](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BRupture%5D) 
-
-##### 红 (3)
-
-3 [Seismic Rupture](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BRupture%5D) 
-
-##### 绿 (38)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 3 [Genesis Hydra](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 2 [Nissa, Vastwood Seer](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 3 [Polukranos, World Eater](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 4 [Rattleclaw Mystic](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Whisperwood Elemental](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 2 [Arbor Colossus](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 2 [Gaea's Revenge](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BRevenge%5D) 3 [Mistcutter Hydra](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistcutter%5D+%5BHydra%5D) 3 [Nylea's Disciple](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 
-
-##### 多色 (8)
-
-4 [Xenagos, the Reveler](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BXenagos,%5D+%5Bthe%5D+%5BReveler%5D) 4 [Dragonlord Atarka](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D) 
-
-##### 无色 (26)
-
-10 [Forest](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 1 [Rugged Highlands](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 4 [Temple of Abandon](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 4 [Wooded Foothills](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 2 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-75 牌张 
-
-##### 1 (7)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 3 [Mistcutter Hydra](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistcutter%5D+%5BHydra%5D) 
-
-##### 2 (11)
-
-3 [Genesis Hydra](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 4 [Rattleclaw Mystic](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 
-
-##### 3 (9)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 2 [Nissa, Vastwood Seer](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 3 [Seismic Rupture](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BRupture%5D) 
-
-##### 4 (10)
-
-4 [Xenagos, the Reveler](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BXenagos,%5D+%5Bthe%5D+%5BReveler%5D) 3 [Polukranos, World Eater](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 3 [Nylea's Disciple](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 
-
-##### 5 (6)
-
-4 [Whisperwood Elemental](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 2 [Arbor Colossus](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 
-
-##### 7 (6)
-
-4 [Dragonlord Atarka](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D) 2 [Gaea's Revenge](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BRevenge%5D) 
-
-##### 8 (2)
-
-2 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-51 牌张 
-
-##### 普通 (19)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 10 [Forest](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Rugged Highlands](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 3 [Nylea's Disciple](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 
-
-##### 非普通 (3)
-
-3 [Seismic Rupture](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BRupture%5D) 
-
-##### 稀有 (30)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 3 [Genesis Hydra](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 4 [Rattleclaw Mystic](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 4 [Temple of Abandon](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 2 [Arbor Colossus](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 2 [Gaea's Revenge](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BRevenge%5D) 3 [Mistcutter Hydra](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistcutter%5D+%5BHydra%5D) 
-
-##### 秘稀 (23)
-
-4 [Xenagos, the Reveler](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BXenagos,%5D+%5Bthe%5D+%5BReveler%5D) 4 [Dragonlord Atarka](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D) 2 [Nissa, Vastwood Seer](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 3 [Polukranos, World Eater](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 4 [Whisperwood Elemental](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 4 [Wooded Foothills](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 2 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-75 牌张 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Xenagos%2C+the+Reveler)
-
-[重抓手牌](https://web.archive.org/web/20150802000000/https://magic.wizards.com/zh-hans)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whisperwood+Elemental)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Abandon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rattleclaw+Mystic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nykthos%2C+Shrine+to+Nyx)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whisperwood+Elemental)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Xenagos, the Reveler";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Courser of Kruphix";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dragonlord Atarka";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Elvish Mystic";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Genesis Hydra";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Nissa, Vastwood Seer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Polukranos, World Eater";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rattleclaw Mystic";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sylvan Caryatid";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Whisperwood Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Nykthos, Shrine to Nyx";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rugged Highlands";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Temple of Abandon";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wooded Foothills";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Ugin, the Spirit Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Arbor Colossus";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gaea's Revenge";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mistcutter Hydra";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nylea's Disciple";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Seismic Rupture";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="stephen_berrioss_blue-red_ensoul_artifact_-_pro_tour_magic_origins">
+<h2>Stephen Berrios's Blue-Red Ensoul Artifact - Pro Tour Magic Origins</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>生物 (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BFoundry%5D">Chief of the Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D">Hangarback Walker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D">Ornithopter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRevoker%5D">Phyrexian Revoker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D">Pia and Kiran Nalaar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BEngineer%5D">Thopter Engineer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D">Whirler Rogue</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>瞬间 (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D">Shrapnel Blast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>神器 (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostfire%5D+%5BBlade%5D">Ghostfire Blade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D">Springleaf Drum</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>结界 (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsoul%5D+%5BArtifact%5D">Ensoul Artifact</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>地 (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D">Darksteel Citadel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D">Mana Confluence</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D">Swiftwater Cliffs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D">Temple of Epiphany</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProfaner%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D">Profaner of the Dead</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D">Disdainful Stroke</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BSpy%5D+%5BNetwork%5D">Thopter Spy Network</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BSlash%5D">Wild Slash</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D">Tomb of the Spirit Dragon</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="paul_jacksons_green-red_devotion_-_pro_tour_magic_origins">
+<h2>Paul Jackson's Green-red Devotion - Pro Tour Magic Origins</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BXenagos,%5D+%5Bthe%5D+%5BReveler%5D">Xenagos, the Reveler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>生物 (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D">Dragonlord Atarka</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D">Genesis Hydra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D">Nissa, Vastwood Seer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D">Polukranos, World Eater</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D">Rattleclaw Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D">Whisperwood Elemental</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>地 (24)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D">Rugged Highlands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D">Temple of Abandon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D">Ugin, the Spirit Dragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D">Arbor Colossus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BRevenge%5D">Gaea's Revenge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistcutter%5D+%5BHydra%5D">Mistcutter Hydra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D">Nylea's Disciple</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BRupture%5D">Seismic Rupture</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

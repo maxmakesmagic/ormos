@@ -79,123 +79,90 @@ He pushed the aggression up to 10 with the next pack, valuing [Expedition Envoy]
 
 The final deck is a lesson in attacking, not to mention laser focus in drafting. When presented with the option, Stark opted for the more aggressive card every time, even if it wasn't the most objectively powerful card in the pack.
 
-#### Ben Stark’s Red-White Allies — Grand Prix Atlanta
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Resolute Blademaster](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResolute%5D+%5BBlademaster%5D) 1 [Angel of Renewal](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BRenewal%5D) 1 [Cliffside Lookout](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCliffside%5D+%5BLookout%5D) 1 [Courier Griffin](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BGriffin%5D) 2 [Expedition Envoy](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 1 [Kor Bladewhirl](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 1 [Makindi Patrol](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BPatrol%5D) 1 [Serene Steward](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerene%5D+%5BSteward%5D) 1 [Akoum Stonewaker](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BStonewaker%5D) 1 [Chasm Guide](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChasm%5D+%5BGuide%5D) 1 [Ondu Champion](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BChampion%5D) 1 [Reckless Cohort](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCohort%5D) 1 [Valakut Invoker](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut%5D+%5BInvoker%5D) 
-
-##### Sorcery (3)
-
-3 [Touch of the Void](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 
-
-##### Instant (3)
-
-1 [Outnumber](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutnumber%5D) 2 [Stonefury](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonefury%5D) 
-
-##### Enchantment (2)
-
-1 [Angelic Gift](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BGift%5D) 1 [Retreat to Emeria](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetreat%5D+%5Bto%5D+%5BEmeria%5D) 
-
-##### Land (17)
-
-1 [Looming Spires](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooming%5D+%5BSpires%5D) 9 [Plains](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Other (1)
-
-1 Gideon’s Reproach 
-
-40 Cards 
-
-##### Sideboard (17)
-
-1 [Angelic Gift](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BGift%5D) 2 [Cliffside Lookout](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCliffside%5D+%5BLookout%5D) 2 [Makindi Patrol](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BPatrol%5D) 1 [Tandem Tactics](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTandem%5D+%5BTactics%5D) 1 [Dutiful Return](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDutiful%5D+%5BReturn%5D) 1 [Kalastria Healer](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHealer%5D) 1 [Rising Miasma](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRising%5D+%5BMiasma%5D) 1 [Belligerent Whiptail](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelligerent%5D+%5BWhiptail%5D) 1 [Retreat to Valakut](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetreat%5D+%5Bto%5D+%5BValakut%5D) 1 [Sure Strike](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSure%5D+%5BStrike%5D) 1 [Volcanic Upheaval](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BUpheaval%5D) 1 [Infuse with the Elements](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfuse%5D+%5Bwith%5D+%5Bthe%5D+%5BElements%5D) 1 [Seek the Wilds](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeek%5D+%5Bthe%5D+%5BWilds%5D) 1 [Mortuary Mire](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D+%5BMire%5D) 1 [Sandstone Bridge](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BBridge%5D) 
-
-##### White (16)
-
-1 [Angel of Renewal](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BRenewal%5D) 2 [Angelic Gift](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BGift%5D) 3 [Cliffside Lookout](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCliffside%5D+%5BLookout%5D) 1 [Courier Griffin](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BGriffin%5D) 2 [Expedition Envoy](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 1 [Kor Bladewhirl](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 3 [Makindi Patrol](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BPatrol%5D) 1 [Retreat to Emeria](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetreat%5D+%5Bto%5D+%5BEmeria%5D) 1 [Serene Steward](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerene%5D+%5BSteward%5D) 1 [Tandem Tactics](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTandem%5D+%5BTactics%5D) 
-
-##### Black (3)
-
-1 [Dutiful Return](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDutiful%5D+%5BReturn%5D) 1 [Kalastria Healer](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHealer%5D) 1 [Rising Miasma](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRising%5D+%5BMiasma%5D) 
-
-##### Red (12)
-
-1 [Akoum Stonewaker](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BStonewaker%5D) 1 [Chasm Guide](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChasm%5D+%5BGuide%5D) 1 [Ondu Champion](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BChampion%5D) 1 [Outnumber](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutnumber%5D) 1 [Reckless Cohort](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCohort%5D) 2 [Stonefury](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonefury%5D) 1 [Valakut Invoker](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut%5D+%5BInvoker%5D) 1 [Belligerent Whiptail](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelligerent%5D+%5BWhiptail%5D) 1 [Retreat to Valakut](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetreat%5D+%5Bto%5D+%5BValakut%5D) 1 [Sure Strike](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSure%5D+%5BStrike%5D) 1 [Volcanic Upheaval](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BUpheaval%5D) 
-
-##### Green (2)
-
-1 [Infuse with the Elements](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfuse%5D+%5Bwith%5D+%5Bthe%5D+%5BElements%5D) 1 [Seek the Wilds](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeek%5D+%5Bthe%5D+%5BWilds%5D) 
-
-##### Multi colored (1)
-
-1 [Resolute Blademaster](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResolute%5D+%5BBlademaster%5D) 
-
-##### Colorless (23)
-
-1 Gideon’s Reproach 3 [Touch of the Void](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 1 [Looming Spires](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooming%5D+%5BSpires%5D) 9 [Plains](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Mortuary Mire](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D+%5BMire%5D) 1 [Sandstone Bridge](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BBridge%5D) 
-
-57 Cards 
-
-##### (1)
-
-1 Gideon’s Reproach 
-
-##### 1 (6)
-
-3 [Cliffside Lookout](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCliffside%5D+%5BLookout%5D) 2 [Expedition Envoy](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 1 [Outnumber](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutnumber%5D) 
-
-##### 2 (10)
-
-2 [Angelic Gift](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BGift%5D) 1 [Kor Bladewhirl](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 1 [Serene Steward](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerene%5D+%5BSteward%5D) 1 [Akoum Stonewaker](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BStonewaker%5D) 1 [Reckless Cohort](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCohort%5D) 1 [Tandem Tactics](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTandem%5D+%5BTactics%5D) 1 [Kalastria Healer](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHealer%5D) 1 [Sure Strike](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSure%5D+%5BStrike%5D) 1 [Seek the Wilds](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeek%5D+%5Bthe%5D+%5BWilds%5D) 
-
-##### 3 (8)
-
-3 [Makindi Patrol](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BPatrol%5D) 3 [Touch of the Void](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 1 [Valakut Invoker](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut%5D+%5BInvoker%5D) 1 [Retreat to Valakut](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetreat%5D+%5Bto%5D+%5BValakut%5D) 
-
-##### 4 (9)
-
-1 [Courier Griffin](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BGriffin%5D) 1 [Retreat to Emeria](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetreat%5D+%5Bto%5D+%5BEmeria%5D) 1 [Chasm Guide](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChasm%5D+%5BGuide%5D) 1 [Ondu Champion](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BChampion%5D) 1 [Dutiful Return](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDutiful%5D+%5BReturn%5D) 1 [Rising Miasma](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRising%5D+%5BMiasma%5D) 1 [Belligerent Whiptail](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelligerent%5D+%5BWhiptail%5D) 1 [Volcanic Upheaval](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BUpheaval%5D) 1 [Infuse with the Elements](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfuse%5D+%5Bwith%5D+%5Bthe%5D+%5BElements%5D) 
-
-##### 5 (3)
-
-1 [Resolute Blademaster](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResolute%5D+%5BBlademaster%5D) 2 [Stonefury](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonefury%5D) 
-
-##### 6 (1)
-
-1 [Angel of Renewal](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BRenewal%5D) 
-
-38 Cards 
-
-##### Common (45)
-
-2 [Angelic Gift](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BGift%5D) 3 [Cliffside Lookout](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCliffside%5D+%5BLookout%5D) 1 [Courier Griffin](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BGriffin%5D) 1 Gideon’s Reproach 3 [Makindi Patrol](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BPatrol%5D) 1 [Ondu Champion](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BChampion%5D) 1 [Outnumber](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutnumber%5D) 1 [Reckless Cohort](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCohort%5D) 2 [Stonefury](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonefury%5D) 3 [Touch of the Void](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 1 [Valakut Invoker](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut%5D+%5BInvoker%5D) 1 [Looming Spires](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooming%5D+%5BSpires%5D) 9 [Plains](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Tandem Tactics](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTandem%5D+%5BTactics%5D) 1 [Dutiful Return](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDutiful%5D+%5BReturn%5D) 1 [Kalastria Healer](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHealer%5D) 1 [Belligerent Whiptail](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelligerent%5D+%5BWhiptail%5D) 1 [Sure Strike](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSure%5D+%5BStrike%5D) 1 [Volcanic Upheaval](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BUpheaval%5D) 1 [Seek the Wilds](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeek%5D+%5Bthe%5D+%5BWilds%5D) 1 [Mortuary Mire](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D+%5BMire%5D) 1 [Sandstone Bridge](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BBridge%5D) 
-
-##### Uncommon (12)
-
-1 [Resolute Blademaster](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResolute%5D+%5BBlademaster%5D) 1 [Angel of Renewal](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BRenewal%5D) 2 [Expedition Envoy](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 1 [Kor Bladewhirl](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 1 [Retreat to Emeria](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetreat%5D+%5Bto%5D+%5BEmeria%5D) 1 [Serene Steward](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerene%5D+%5BSteward%5D) 1 [Akoum Stonewaker](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BStonewaker%5D) 1 [Chasm Guide](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChasm%5D+%5BGuide%5D) 1 [Rising Miasma](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRising%5D+%5BMiasma%5D) 1 [Retreat to Valakut](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetreat%5D+%5Bto%5D+%5BValakut%5D) 1 [Infuse with the Elements](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfuse%5D+%5Bwith%5D+%5Bthe%5D+%5BElements%5D) 
-
-57 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Resolute+Blademaster)
-
-[Deal Another Hand](https://web.archive.org/web/20151115000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Outnumber)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ondu+Champion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Expedition+Envoy)
+<section class="archive-deck" data-deck id="ben_starks_red-white_allies__grand_prix_atlanta">
+<h2>Ben Stark’s Red-White Allies — Grand Prix Atlanta</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResolute%5D+%5BBlademaster%5D">Resolute Blademaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BRenewal%5D">Angel of Renewal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCliffside%5D+%5BLookout%5D">Cliffside Lookout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BGriffin%5D">Courier Griffin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D">Expedition Envoy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D">Kor Bladewhirl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BPatrol%5D">Makindi Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerene%5D+%5BSteward%5D">Serene Steward</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BStonewaker%5D">Akoum Stonewaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChasm%5D+%5BGuide%5D">Chasm Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BChampion%5D">Ondu Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCohort%5D">Reckless Cohort</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut%5D+%5BInvoker%5D">Valakut Invoker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D">Touch of the Void</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutnumber%5D">Outnumber</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonefury%5D">Stonefury</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BGift%5D">Angelic Gift</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetreat%5D+%5Bto%5D+%5BEmeria%5D">Retreat to Emeria</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooming%5D+%5BSpires%5D">Looming Spires</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gideon%E2%80%99s+Reproach">Gideon’s Reproach</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (17)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BGift%5D">Angelic Gift</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCliffside%5D+%5BLookout%5D">Cliffside Lookout</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BPatrol%5D">Makindi Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTandem%5D+%5BTactics%5D">Tandem Tactics</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDutiful%5D+%5BReturn%5D">Dutiful Return</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHealer%5D">Kalastria Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRising%5D+%5BMiasma%5D">Rising Miasma</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelligerent%5D+%5BWhiptail%5D">Belligerent Whiptail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetreat%5D+%5Bto%5D+%5BValakut%5D">Retreat to Valakut</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSure%5D+%5BStrike%5D">Sure Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BUpheaval%5D">Volcanic Upheaval</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfuse%5D+%5Bwith%5D+%5Bthe%5D+%5BElements%5D">Infuse with the Elements</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeek%5D+%5Bthe%5D+%5BWilds%5D">Seek the Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D+%5BMire%5D">Mortuary Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BBridge%5D">Sandstone Bridge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 *![](http://media.wizards.com/2015/events/gpatl15/gpatl15_draft-stark.jpg)  
  Ben Stark’s aggressive Red-White Allies deck had the hall of famer off to a 10-1 start, and helped him set his eyes on a possible Top 8 appearance.*

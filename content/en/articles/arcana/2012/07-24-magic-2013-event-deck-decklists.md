@@ -145,20 +145,68 @@ If your opponent has a lot of spot removal for your creatures, bring Cloudshift 
 
 When you're ready to customize your deck, start by deciding what your focus will be. Do you want to attack early and often with efficient creatures? Wolfir Silverheart from the *Avacyn* *Restored* set can turn any of your creatures into a game-winning threat. Do you want to have all the answers in your Primadox-powered toolbox? Look for the planeswalker Garruk Relentless in the *Innistrad* set. One of his abilities lets you sacrifice a creature to search your library for a creature card and put it into your hand.
 
-Repeat Performance 
-
-Magic 2013 Event Deck
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130412012918/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/arcana/1022&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120724000000/http://www.wizards.com/magic/mtgdailyarcana1022x1.dek?x=mtg/daily/arcana/1022&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>12 &#10;&#10;		<a>Forest</a><br>8 &#10;&#10;		<a>Plains</a><br>2 &#10;&#10;		<a>Razorverge Thicket</a><br><hr>22 lands<br><br>1 &#10;&#10;		<a>Acidic Slime</a><br>2 &#10;&#10;		<a>Arbor Elf</a><br>3 &#10;&#10;		<a>Attended Knight</a><br>4 &#10;&#10;		<a>Avacyn's Pilgrim</a><br>1 &#10;&#10;		<a>Blade Splicer</a><br>3 &#10;&#10;		<a>Borderland Ranger</a><br>1 &#10;&#10;		<a>Brutalizer Exarch</a><br>2 &#10;&#10;		<a>Elvish Visionary</a><br>1 &#10;&#10;		<a>Fiend Hunter</a><br>1 &#10;&#10;		<a>Geist-Honored Monk</a><br>1 &#10;&#10;		<a>Glimmerpoint Stag</a><br>4 &#10;&#10;		<a>Llanowar Elves</a><br>1 &#10;&#10;		<a>Mwonvuli Beast Tracker</a><br>4 &#10;&#10;		<a>Roaring Primadox</a><br>1 &#10;&#10;		<a>Stingerfling Spider</a><br>1 &#10;&#10;		<a>Stonehorn Dignitary</a><br>1 &#10;&#10;		<a>Sunblast Angel</a><br>1 &#10;&#10;		<a>Thragtusk</a><br><hr>33 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Green Sun's Zenith</a><br>4 &#10;&#10;		<a>Lead the Stampede</a><br><hr>5 other spells<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Cloudshift</a><br>2 &#10;&#10;		<a>Dismember</a><br>3 &#10;&#10;		<a>Kemba's Skyguard</a><br>4 &#10;&#10;		<a>Oblivion Ring</a><br>3 &#10;&#10;		<a>War Priest of Thune</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Repeat Performance</h2>
+<p class="archive-deck-subtitle">Magic 2013 Event Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razorverge+Thicket">Razorverge Thicket</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>33 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Acidic+Slime">Acidic Slime</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arbor+Elf">Arbor Elf</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Attended+Knight">Attended Knight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avacyn%27s+Pilgrim">Avacyn's Pilgrim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blade+Splicer">Blade Splicer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Borderland+Ranger">Borderland Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brutalizer+Exarch">Brutalizer Exarch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Visionary">Elvish Visionary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiend+Hunter">Fiend Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geist-Honored+Monk">Geist-Honored Monk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glimmerpoint+Stag">Glimmerpoint Stag</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mwonvuli+Beast+Tracker">Mwonvuli Beast Tracker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roaring+Primadox">Roaring Primadox</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stingerfling+Spider">Stingerfling Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stonehorn+Dignitary">Stonehorn Dignitary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunblast+Angel">Sunblast Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thragtusk">Thragtusk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>5 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Green+Sun%27s+Zenith">Green Sun's Zenith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lead+the+Stampede">Lead the Stampede</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudshift">Cloudshift</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kemba%27s+Skyguard">Kemba's Skyguard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oblivion+Ring">Oblivion Ring</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=War+Priest+of+Thune">War Priest of Thune</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyarcana1022x1.dek?x=mtg/daily/arcana/1022&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -181,17 +229,63 @@ Sideboarding with this deck is straightforward. Do you need to kill more things 
 
 If you're looking to make the deck even more controlling, the ***Magic** 2013* card Magmaquake can deal with creatures and planeswalkers at the same time. Thundermaw Hellkite is a hasty Dragon that hits like a truck. It could give the deck a different, more proactive angle of attack that mixes well with the Burning Vengeance game plan. If you like everything about the deck but want to try winning with something besides Burning Vengeance, take a look at Talrand, Sky Summoner. With this legendary blue creature, every instant and sorcery you cast comes with a 2/2 flying Drake token.
 
-Sweet Revenge 
-
-Magic 2013 Event Deck
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130411234651/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/arcana/1022&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120724000000/http://www.wizards.com/magic/mtgdailyarcana1022x2.dek?x=mtg/daily/arcana/1022&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>1 &#10;&#10;		<a>Darkslick Shores</a><br>1 &#10;&#10;		<a>Desolate Lighthouse</a><br>4 &#10;&#10;		<a>Evolving Wilds</a><br>7 &#10;&#10;		<a>Island</a><br>9 &#10;&#10;		<a>Mountain</a><br>1 &#10;&#10;		<a>Sulfur Falls</a><br>1 &#10;&#10;		<a>Swamp</a><br><hr>24 lands<br><br>2 &#10;&#10;		<a>Armored Skaab</a><br>4 &#10;&#10;		<a>Fettergeist</a><br>1 &#10;&#10;		<a>Firewing Phoenix</a><br><hr>7 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Burning Vengeance</a><br>4 &#10;&#10;		<a>Desperate Ravings</a><br>4 &#10;&#10;		<a>Faithless Looting</a><br>3 &#10;&#10;		<a>Forbidden Alchemy</a><br>2 &#10;&#10;		<a>Geistflame</a><br>3 &#10;&#10;		<a>Pillar of Flame</a><br>1 &#10;&#10;		<a>Red Sun's Zenith</a><br>1 &#10;&#10;		<a>Rolling Temblor</a><br>1 &#10;&#10;		<a>Silent Departure</a><br>2 &#10;&#10;		<a>Slagstorm</a><br>4 &#10;&#10;		<a>Think Twice</a><br><hr>29 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;                <div>&#10;                  <b>&#10;                    <i>Sideboard</i>&#10;                  </b>&#10;                </div>2 &#10;&#10;		<a>Arc Trail</a><br>4 &#10;&#10;		<a>Bloodcrazed Neonate</a><br>2 &#10;&#10;		<a>Dismember</a><br>4 &#10;&#10;		<a>Screeching Skaab</a><br>3 &#10;&#10;		<a>Secrets of the Dead</a><br><hr>15 sideboard cards<br><br></div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Sweet Revenge</h2>
+<p class="archive-deck-subtitle">Magic 2013 Event Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darkslick+Shores">Darkslick Shores</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Desolate+Lighthouse">Desolate Lighthouse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evolving+Wilds">Evolving Wilds</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Falls">Sulfur Falls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Armored+Skaab">Armored Skaab</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fettergeist">Fettergeist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firewing+Phoenix">Firewing Phoenix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>29 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burning+Vengeance">Burning Vengeance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Desperate+Ravings">Desperate Ravings</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faithless+Looting">Faithless Looting</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forbidden+Alchemy">Forbidden Alchemy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geistflame">Geistflame</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pillar+of+Flame">Pillar of Flame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Red+Sun%27s+Zenith">Red Sun's Zenith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rolling+Temblor">Rolling Temblor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silent+Departure">Silent Departure</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slagstorm">Slagstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Think+Twice">Think Twice</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arc+Trail">Arc Trail</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodcrazed+Neonate">Bloodcrazed Neonate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Screeching+Skaab">Screeching Skaab</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Secrets+of+the+Dead">Secrets of the Dead</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyarcana1022x2.dek?x=mtg/daily/arcana/1022&amp;decknum=2">Download Magic Online deck</a></p>
+</section>

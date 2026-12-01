@@ -79,92 +79,58 @@ Now it has the dash option. By playing dash creatures, Mono-Red can strand [Drow
 
 Taking 3 points of damage is always a threat from a deck that can switch into a burn strategy.
 
-#### Ryan Grodzinski's Mono-Red Aggro—Top8, GP Miami
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-3 [Mardu Scout](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BScout%5D) 4 [Monastery Swiftspear](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D) 4 [Foundry Street Denizen](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 4 [Firedrinker Satyr](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D) 2 [Goblin Heelcutter](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BHeelcutter%5D) 2 [Goblin Rabblemaster](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 
-
-##### Sorcery (4)
-
-4 [Hordeling Outburst](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D) 
-
-##### Instant (16)
-
-4 [Stoke the Flames](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 4 [Wild Slash](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BSlash%5D) 4 [Lightning Strike](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Searing Blood](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 
-
-##### Land (21)
-
-21 [Mountain](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Peak Eruption](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeak%5D+%5BEruption%5D) 3 [Arc Lightning](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BLightning%5D) 2 [Harness by Force](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarness%5D+%5Bby%5D+%5BForce%5D) 3 [Eidolon of the Great Revel](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 3 [Collateral Damage](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollateral%5D+%5BDamage%5D) 1 [Purphoros, God of the Forge](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurphoros,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 
-
-##### Red (54)
-
-3 [Mardu Scout](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BScout%5D) 4 [Monastery Swiftspear](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D) 4 [Foundry Street Denizen](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 4 [Firedrinker Satyr](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D) 2 [Goblin Heelcutter](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BHeelcutter%5D) 2 [Goblin Rabblemaster](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 4 [Stoke the Flames](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 4 [Wild Slash](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BSlash%5D) 4 [Lightning Strike](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Hordeling Outburst](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D) 4 [Searing Blood](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 3 [Peak Eruption](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeak%5D+%5BEruption%5D) 3 [Arc Lightning](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BLightning%5D) 2 [Harness by Force](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarness%5D+%5Bby%5D+%5BForce%5D) 3 [Eidolon of the Great Revel](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 3 [Collateral Damage](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollateral%5D+%5BDamage%5D) 1 [Purphoros, God of the Forge](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurphoros,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 
-
-##### Colorless (21)
-
-21 [Mountain](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-75 Cards 
-
-##### 1 (19)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D) 4 [Foundry Street Denizen](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 4 [Firedrinker Satyr](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D) 4 [Wild Slash](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BSlash%5D) 3 [Collateral Damage](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollateral%5D+%5BDamage%5D) 
-
-##### 2 (14)
-
-3 [Mardu Scout](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BScout%5D) 4 [Lightning Strike](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Searing Blood](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 3 [Eidolon of the Great Revel](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 
-
-##### 3 (14)
-
-2 [Goblin Rabblemaster](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 4 [Hordeling Outburst](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D) 3 [Peak Eruption](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeak%5D+%5BEruption%5D) 3 [Arc Lightning](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BLightning%5D) 2 [Harness by Force](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarness%5D+%5Bby%5D+%5BForce%5D) 
-
-##### 4 (7)
-
-2 [Goblin Heelcutter](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BHeelcutter%5D) 4 [Stoke the Flames](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 1 [Purphoros, God of the Forge](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurphoros,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 
-
-54 Cards 
-
-##### Common (37)
-
-3 [Mardu Scout](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BScout%5D) 4 [Foundry Street Denizen](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 2 [Goblin Heelcutter](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BHeelcutter%5D) 4 [Lightning Strike](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 21 [Mountain](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Collateral Damage](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollateral%5D+%5BDamage%5D) 
-
-##### Uncommon (26)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D) 4 [Stoke the Flames](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 4 [Wild Slash](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BSlash%5D) 4 [Hordeling Outburst](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D) 4 [Searing Blood](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 3 [Peak Eruption](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeak%5D+%5BEruption%5D) 3 [Arc Lightning](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BLightning%5D) 
-
-##### Rare (11)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D) 2 [Goblin Rabblemaster](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 2 [Harness by Force](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarness%5D+%5Bby%5D+%5BForce%5D) 3 [Eidolon of the Great Revel](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 
-
-##### Mythic (1)
-
-1 [Purphoros, God of the Forge](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurphoros,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mardu+Scout)
-
-[Deal Another Hand](https://web.archive.org/web/20150318000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Slash)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Monastery+Swiftspear)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Searing+Blood)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hordeling+Outburst)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="ryan_grodzinskis_mono-red_aggrotop_gp_miami">
+<h2>Ryan Grodzinski's Mono-Red Aggro—Top8, GP Miami</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BScout%5D">Mardu Scout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D">Monastery Swiftspear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D">Foundry Street Denizen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D">Firedrinker Satyr</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BHeelcutter%5D">Goblin Heelcutter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D">Goblin Rabblemaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D">Hordeling Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D">Stoke the Flames</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BSlash%5D">Wild Slash</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D">Searing Blood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="21"><span class="archive-deck-quantity">21</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeak%5D+%5BEruption%5D">Peak Eruption</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BLightning%5D">Arc Lightning</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarness%5D+%5Bby%5D+%5BForce%5D">Harness by Force</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D">Eidolon of the Great Revel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollateral%5D+%5BDamage%5D">Collateral Damage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurphoros,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D">Purphoros, God of the Forge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

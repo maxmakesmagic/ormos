@@ -94,17 +94,65 @@ render_recovery:
 ---
 Delver of Secrets has made a huge splash recently in Standard and Legacy, but those aren't the only formats the *Innistrad* common has been slowly taking over. It's also legal in Pauper, a format where only common cards are legal! In a recent **Magic Online** Premier Event, a deck featuring the Human Insect buzzed all the way to 2nd place. Take a look for yourself, and give this fun, unique **Magic Online** format a try!
 
-Mikeman29's Mono-Blue 
-
-Standard – Pauper – 2nd place in a Premier Event on MagicWinner, StarCityGames.com Open in St. Louis
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120111051859/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/858&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20111207000000/http://www.wizards.com/magic/mtgdailydeck858x1.dek?x=mtg/daily/deck/858&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>15 &#10;&#10;		<a>Island</a><br><hr>15 lands<br><br>3 &#10;&#10;		<a>Cloud of Faeries</a><br>4 &#10;&#10;		<a>Delver of Secrets</a><br><a>Insectile Aberration</a><br>4 &#10;&#10;		<a>Ninja of the Deep Hours</a><br>4 &#10;&#10;		<a>Phantasmal Bear</a><br>4 &#10;&#10;		<a>Spellstutter Sprite</a><br>2 &#10;&#10;		<a>Stitched Drake</a><br><hr>21 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Brainstorm</a><br>4 &#10;&#10;		<a>Counterspell</a><br>1 &#10;&#10;		<a>Curfew</a><br>1 &#10;&#10;		<a>Deprive</a><br>1 &#10;&#10;		<a>Echoing Truth</a><br>1 &#10;&#10;		<a>Exclude</a><br>1 &#10;&#10;		<a>Force Spike</a><br>4 &#10;&#10;		<a>Gitaxian Probe</a><br>2 &#10;&#10;		<a>Gush</a><br>1 &#10;&#10;		<a>Intervene</a><br>1 &#10;&#10;		<a>Negate</a><br>1 &#10;&#10;		<a>Piracy Charm</a><br>2 &#10;&#10;		<a>Preordain</a><br>2 &#10;&#10;		<a>Snap</a><br><hr>24 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;                <div>&#10;                  <b>&#10;                    <i>Sideboard</i>&#10;                  </b>&#10;                </div>2 &#10;&#10;		<a>Disrupt</a><br>3 &#10;&#10;		<a>Echoing Truth</a><br>3 &#10;&#10;		<a>Hydroblast</a><br>1 &#10;&#10;		<a>Negate</a><br>1 &#10;&#10;		<a>Piracy Charm</a><br>2 &#10;&#10;		<a>Serrated Arrows</a><br>3 &#10;&#10;		<a>Weatherseed Faeries</a><br><hr>15 sideboard cards<br><br></div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Mikeman29's Mono-Blue</h2>
+<p class="archive-deck-subtitle">Standard – Pauper – 2nd place in a Premier Event on MagicWinner, StarCityGames.com Open in St. Louis</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>15 lands</h4>
+<ul>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>21 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloud+of+Faeries">Cloud of Faeries</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Delver+of+Secrets+%2F%2F+Insectile+Aberration">Delver of Secrets // Insectile Aberration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ninja+of+the+Deep+Hours">Ninja of the Deep Hours</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantasmal+Bear">Phantasmal Bear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellstutter+Sprite">Spellstutter Sprite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stitched+Drake">Stitched Drake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brainstorm">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterspell">Counterspell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Curfew">Curfew</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deprive">Deprive</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Echoing+Truth">Echoing Truth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exclude">Exclude</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Force+Spike">Force Spike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gitaxian+Probe">Gitaxian Probe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gush">Gush</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Intervene">Intervene</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Piracy+Charm">Piracy Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Preordain">Preordain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snap">Snap</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disrupt">Disrupt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Echoing+Truth">Echoing Truth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hydroblast">Hydroblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Piracy+Charm">Piracy Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serrated+Arrows">Serrated Arrows</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Weatherseed+Faeries">Weatherseed Faeries</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailydeck858x1.dek?x=mtg/daily/deck/858&amp;decknum=1">Download Magic Online deck</a></p>
+</section>

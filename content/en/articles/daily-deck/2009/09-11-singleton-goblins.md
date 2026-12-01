@@ -740,16 +740,124 @@ render_recovery:
   - Sulfuric Vortex
   occurrences: 1
 ---
-sMann2.0's Goblins 
-
-100 Card Singleton
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090923162401/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/275&decknum=1) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>100 cards&#10;                    </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>1 &#10;                      <a>Bloodstained Mire</a><br>1 &#10;                      <a>Boros Garrison</a><br>1 &#10;                      <a>Fire-Lit Thicket</a><br>1 &#10;                      <a>Ghitu Encampment</a><br>1 &#10;                      <a>Gruul Turf</a><br>1 &#10;                      <a>Izzet Boilerworks</a><br>31 &#10;                      <a>Mountain</a><br>1 &#10;                      <a>Rakdos Carnarium</a><br>1 &#10;                      <a>Rootbound Crag</a><br>1 &#10;                      <a>Stomping Ground</a><br>1 &#10;                      <a>Wooded Foothills</a><br><hr>41 lands<br><br><br>1 &#10;                      <a>Arc-Slogger</a><br>1 &#10;                      <a>Ball Lightning</a><br>1 &#10;                      <a>Boartusk Liege</a><br>1 &#10;                      <a>Boggart Ram-Gang</a><br>1 &#10;                      <a>Clickslither</a><br>1 &#10;                      <a>Demigod of Revenge</a><br>1 &#10;                      <a>Dwarven Blastminer</a><br>1 &#10;                      <a>Figure of Destiny</a><br>1 &#10;                      <a>Flametongue Kavu</a><br>1 &#10;                      <a>Frenzied Goblin</a><br>1 &#10;                      <a>Fulminator Mage</a><br>1 &#10;                      <a>Gempalm Incinerator</a><br>1 &#10;                      <a>Giant Solifuge</a><br>1 &#10;                      <a>Goblin Chieftain</a><br>1 &#10;                      <a>Goblin Goon</a><br>1 &#10;                      <a>Goblin Grappler</a><br>1 &#10;                      <a>Goblin King</a><br>1 &#10;                      <a>Goblin Matron</a><br>1 &#10;                      <a>Goblin Piledriver</a><br>1 &#10;                      <a>Goblin Recruiter</a><br>1 &#10;                      <a>Goblin Ringleader</a><br>1 &#10;                      <a>Goblin Sharpshooter</a><br>1 &#10;                      <a>Goblin Sledder</a><br>1 &#10;                      <a>Goblin Warchief</a><br>1 &#10;                      <a>Greater Gargadon</a><br>1 &#10;                      <a>Grim Lavamancer</a><br>1 &#10;                      <a>Keldon Marauders</a><br>1 &#10;                      <a>Kiki-Jiki, Mirror Breaker</a><br>1 &#10;                      <a>Magus of the Scroll</a><br>1 &#10;                      <a>Mogg Fanatic</a><br>1 &#10;                      <a>Mogg War Marshal</a><br>1 &#10;                      <a>Mudbrawler Cohort</a><br>1 &#10;                      <a>Murderous Redcap</a><br>1 &#10;                      <a>Predator Dragon</a><br>1 &#10;                      <a>Rakka Mar</a><br>1 &#10;                      <a>Rorix Bladewing</a><br>1 &#10;                      <a>Siege-Gang Commander</a><br>1 &#10;                      <a>Skirk Marauder</a><br>1 &#10;                      <a>Skirk Prospector</a><br>1 &#10;                      <a>Sparksmith</a><br>1 &#10;                      <a>Tattermunge Maniac</a><br>1 &#10;                      <a>Tin Street Hooligan</a><br>1 &#10;                      <a>Voracious Dragon</a><br>1 &#10;                      <a>Zo-Zu the Punisher</a><br><hr>44 creatures</td>&#10;                <td>1 &#10;                      <a>Banefire</a><br>1 &#10;                      <a>Char</a><br>1 &#10;                      <a>Demonfire</a><br>1 &#10;                      <a>Earthquake</a><br>1 &#10;                      <a>Fireblast</a><br>1 &#10;                      <a>Firebolt</a><br>1 &#10;                      <a>Flame Javelin</a><br>1 &#10;                      <a>Goblin Assault</a><br>1 &#10;                      <a>Incinerate</a><br>1 &#10;                      <a>Lightning Bolt</a><br>1 &#10;                      <a>Loxodon Warhammer</a><br>1 &#10;                      <a>Rift Bolt</a><br>1 &#10;                      <a>Seal of Fire</a><br>1 &#10;                      <a>Sword of Fire and Ice</a><br>1 &#10;                      <a>Violent Eruption</a><br><hr>15 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>1 &#10;                            <a>Boil</a><br>1 &#10;                            <a>Boiling Seas</a><br>1 &#10;                            <a>Caldera Hellion</a><br>1 &#10;                            <a>Cryoclasm</a><br>1 &#10;                            <a>Dwarven Miner</a><br>1 &#10;                            <a>Firespout</a><br>1 &#10;                            <a>Flashfires</a><br>1 &#10;                            <a>Goblin Charbelcher</a><br>1 &#10;                            <a>Jinxed Choker</a><br>1 &#10;                            <a>Manabarbs</a><br>1 &#10;                            <a>Martyr of Ashes</a><br>1 &#10;                            <a>Pillage</a><br>1 &#10;                            <a>Pithing Needle</a><br>1 &#10;                            <a>Pyrostatic Pillar</a><br>1 &#10;                            <a>Sulfuric Vortex</a><br><hr>15 sideboard cards</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>sMann2.0's Goblins</h2>
+<p class="archive-deck-subtitle">100 Card Singleton</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (100)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>41 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodstained+Mire">Bloodstained Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Garrison">Boros Garrison</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire-Lit+Thicket">Fire-Lit Thicket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghitu+Encampment">Ghitu Encampment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gruul+Turf">Gruul Turf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Boilerworks">Izzet Boilerworks</a></li>
+<li data-quantity="31"><span class="archive-deck-quantity">31</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rakdos+Carnarium">Rakdos Carnarium</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rootbound+Crag">Rootbound Crag</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wooded+Foothills">Wooded Foothills</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>44 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arc-Slogger">Arc-Slogger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ball+Lightning">Ball Lightning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boartusk+Liege">Boartusk Liege</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boggart+Ram-Gang">Boggart Ram-Gang</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Clickslither">Clickslither</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demigod+of+Revenge">Demigod of Revenge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dwarven+Blastminer">Dwarven Blastminer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Figure+of+Destiny">Figure of Destiny</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flametongue+Kavu">Flametongue Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frenzied+Goblin">Frenzied Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fulminator+Mage">Fulminator Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gempalm+Incinerator">Gempalm Incinerator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Solifuge">Giant Solifuge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Chieftain">Goblin Chieftain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Goon">Goblin Goon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Grappler">Goblin Grappler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+King">Goblin King</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Matron">Goblin Matron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Piledriver">Goblin Piledriver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Recruiter">Goblin Recruiter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Ringleader">Goblin Ringleader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Sharpshooter">Goblin Sharpshooter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Sledder">Goblin Sledder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Warchief">Goblin Warchief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Greater+Gargadon">Greater Gargadon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Lavamancer">Grim Lavamancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Keldon+Marauders">Keldon Marauders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kiki-Jiki%2C+Mirror+Breaker">Kiki-Jiki, Mirror Breaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Scroll">Magus of the Scroll</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mogg+Fanatic">Mogg Fanatic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mogg+War+Marshal">Mogg War Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mudbrawler+Cohort">Mudbrawler Cohort</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murderous+Redcap">Murderous Redcap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Predator+Dragon">Predator Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rakka+Mar">Rakka Mar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rorix+Bladewing">Rorix Bladewing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Siege-Gang+Commander">Siege-Gang Commander</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skirk+Marauder">Skirk Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skirk+Prospector">Skirk Prospector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sparksmith">Sparksmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tattermunge+Maniac">Tattermunge Maniac</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tin+Street+Hooligan">Tin Street Hooligan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voracious+Dragon">Voracious Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zo-Zu+the+Punisher">Zo-Zu the Punisher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Banefire">Banefire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Char">Char</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demonfire">Demonfire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Earthquake">Earthquake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fireblast">Fireblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firebolt">Firebolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Javelin">Flame Javelin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Assault">Goblin Assault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Warhammer">Loxodon Warhammer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seal+of+Fire">Seal of Fire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Fire+and+Ice">Sword of Fire and Ice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Violent+Eruption">Violent Eruption</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boil">Boil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boiling+Seas">Boiling Seas</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Caldera+Hellion">Caldera Hellion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cryoclasm">Cryoclasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dwarven+Miner">Dwarven Miner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firespout">Firespout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flashfires">Flashfires</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Charbelcher">Goblin Charbelcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jinxed+Choker">Jinxed Choker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manabarbs">Manabarbs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Martyr+of+Ashes">Martyr of Ashes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pillage">Pillage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pithing+Needle">Pithing Needle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyrostatic+Pillar">Pyrostatic Pillar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfuric+Vortex">Sulfuric Vortex</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
  

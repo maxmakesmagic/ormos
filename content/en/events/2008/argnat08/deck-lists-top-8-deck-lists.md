@@ -989,32 +989,464 @@ render_recovery:
   - Sudden Death
   occurrences: 1
 ---
-<table class="deck">&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;      <table class="deckcontent">&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              Adrian Saredo&#10;            </div>&#10;            <div>Top 8 - Argentina Nationals 2008</div>&#10;          </td>&#10;          <td>&#10;            <a href="https://web.archive.org/web/20080921220822/http://www.wizards.com/magic/samplehand.asp?x=mtgevent/argnat08/top8dl&amp;decknum=1">&#10;              <img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif">&#10;            </a>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>3 &#10;                            <a>Mutavault</a><br>4 &#10;                            <a>Rustic Clachan</a><br>14 &#10;                            <a>Snow-Covered Plains</a><br>4 &#10;                            <a>Windbrisk Heights</a><br><hr>25 lands<br><br><br>4 &#10;                            <a>Burrenton Forge-Tender</a><br>4 &#10;                            <a>Cloudgoat Ranger</a><br>4 &#10;                            <a>Figure of Destiny</a><br>1 &#10;                            <a>Goldmeadow Stalwart</a><br>3 &#10;                            <a>Kinsbaile Borderguard</a><br>4 &#10;                            <a>Knight of Meadowgrain</a><br>4 &#10;                            <a>Wizened Cenn</a><br><hr>24 creatures</td>&#10;                <td>3 &#10;                            <a>Glorious Anthem</a><br>2 &#10;                            <a>Mirrorweave</a><br>2 &#10;                            <a>Oblivion Ring</a><br>4 &#10;                            <a>Spectral Procession</a><br><hr>11 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>1 &#10;                            <a>Ajani Goldmane</a><br>3 &#10;                            <a>Faerie Macabre</a><br>4 &#10;                            <a>Gelid Shackles</a><br>1 &#10;                            <a>Kinsbaile Borderguard</a><br>4 &#10;                            <a>Mana Tithe</a><br>2 &#10;                            <a>Oversoul of Dusk</a><br><hr>15 sideboard cards</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Adrian Saredo</h2>
+<p class="archive-deck-subtitle">Top 8 - Argentina Nationals 2008</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rustic+Clachan">Rustic Clachan</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snow-Covered+Plains">Snow-Covered Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windbrisk+Heights">Windbrisk Heights</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burrenton+Forge-Tender">Burrenton Forge-Tender</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudgoat+Ranger">Cloudgoat Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Figure+of+Destiny">Figure of Destiny</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goldmeadow+Stalwart">Goldmeadow Stalwart</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kinsbaile+Borderguard">Kinsbaile Borderguard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Knight+of+Meadowgrain">Knight of Meadowgrain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wizened+Cenn">Wizened Cenn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glorious+Anthem">Glorious Anthem</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mirrorweave">Mirrorweave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oblivion+Ring">Oblivion Ring</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spectral+Procession">Spectral Procession</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ajani+Goldmane">Ajani Goldmane</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Macabre">Faerie Macabre</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gelid+Shackles">Gelid Shackles</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kinsbaile+Borderguard">Kinsbaile Borderguard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Tithe">Mana Tithe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oversoul+of+Dusk">Oversoul of Dusk</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  
 
-<table class="deck">&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;      <table class="deckcontent">&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              Matias Rodriguez&#10;            </div>&#10;            <div>Top 8 - Argentina Nationals 2008</div>&#10;          </td>&#10;          <td>&#10;            <a href="https://web.archive.org/web/20080921220822/http://www.wizards.com/magic/samplehand.asp?x=mtgevent/argnat08/top8dl&amp;decknum=2">&#10;              <img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif">&#10;            </a>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>2 &#10;                            <a>Mutavault</a><br>14 &#10;                            <a>Plains</a><br>4 &#10;                            <a>Rustic Clachan</a><br>4 &#10;                            <a>Windbrisk Heights</a><br><hr>24 lands<br><br><br>4 &#10;                            <a>Burrenton Forge-Tender</a><br>4 &#10;                            <a>Cloudgoat Ranger</a><br>4 &#10;                            <a>Figure of Destiny</a><br>4 &#10;                            <a>Goldmeadow Stalwart</a><br>4 &#10;                            <a>Knight of Meadowgrain</a><br>4 &#10;                            <a>Wizened Cenn</a><br><hr>24 creatures</td>&#10;                <td>3 &#10;                            <a>Glorious Anthem</a><br>2 &#10;                            <a>Mirrorweave</a><br>3 &#10;                            <a>Oblivion Ring</a><br>4 &#10;                            <a>Spectral Procession</a><br><hr>12 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>3 &#10;                            <a>Faerie Macabre</a><br>4 &#10;                            <a>Mana Tithe</a><br>4 &#10;                            <a>Sunlance</a><br>2 &#10;                            <a>Wheel of Sun and Moon</a><br>2 &#10;                            <a>Wispmare</a><br><hr>15 sideboard cards</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
 
-  
+<section class="archive-deck" data-deck>
+<h2>Matias Rodriguez</h2>
+<p class="archive-deck-subtitle">Top 8 - Argentina Nationals 2008</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rustic+Clachan">Rustic Clachan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windbrisk+Heights">Windbrisk Heights</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burrenton+Forge-Tender">Burrenton Forge-Tender</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudgoat+Ranger">Cloudgoat Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Figure+of+Destiny">Figure of Destiny</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goldmeadow+Stalwart">Goldmeadow Stalwart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Knight+of+Meadowgrain">Knight of Meadowgrain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wizened+Cenn">Wizened Cenn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glorious+Anthem">Glorious Anthem</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mirrorweave">Mirrorweave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oblivion+Ring">Oblivion Ring</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spectral+Procession">Spectral Procession</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Macabre">Faerie Macabre</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Tithe">Mana Tithe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunlance">Sunlance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wheel+of+Sun+and+Moon">Wheel of Sun and Moon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wispmare">Wispmare</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-<table class="deck">&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;      <table class="deckcontent">&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              Joaqun Alvarez Rivera&#10;            </div>&#10;            <div>Top 8 - Argentina Nationals 2008</div>&#10;          </td>&#10;          <td>&#10;            <a href="https://web.archive.org/web/20080921220822/http://www.wizards.com/magic/samplehand.asp?x=mtgevent/argnat08/top8dl&amp;decknum=3">&#10;              <img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif">&#10;            </a>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>2 &#10;                            <a>Keldon Megaliths</a><br>22 &#10;                            <a>Snow-Covered Mountain</a><br><hr>24 lands<br><br><br>4 &#10;                            <a>Ashenmoor Gouger</a><br>4 &#10;                            <a>Blood Knight</a><br>4 &#10;                            <a>Demigod of Revenge</a><br>4 &#10;                            <a>Figure of Destiny</a><br>4 &#10;                            <a>Magus of the Moon</a><br>4 &#10;                            <a>Magus of the Scroll</a><br><hr>24 creatures</td>&#10;                <td>4 &#10;                            <a>Flame Javelin</a><br>4 &#10;                            <a>Incinerate</a><br>4 &#10;                            <a>Skred</a><br><hr>12 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>3 &#10;                            <a>Everlasting Torment</a><br>3 &#10;                            <a>Faerie Macabre</a><br>2 &#10;                            <a>Murderous Redcap</a><br>1 &#10;                            <a>Puncture Blast</a><br>3 &#10;                            <a>Sulfur Elemental</a><br>3 &#10;                            <a>Unwilling Recruit</a><br><hr>15 sideboard cards</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
 
-  
 
-<table class="deck">&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;      <table class="deckcontent">&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              Santiago Guzzetti&#10;            </div>&#10;            <div>Top 8 - Argentina Nationals 2008</div>&#10;          </td>&#10;          <td>&#10;            <a href="https://web.archive.org/web/20080921220822/http://www.wizards.com/magic/samplehand.asp?x=mtgevent/argnat08/top8dl&amp;decknum=4">&#10;              <img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif">&#10;            </a>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>4 &#10;                            <a>Forest</a><br>4 &#10;                            <a>Gilt-Leaf Palace</a><br>3 &#10;                            <a>Llanowar Wastes</a><br>3 &#10;                            <a>Mutavault</a><br>1 &#10;                            <a>Pendelhaven</a><br>4 &#10;                            <a>Swamp</a><br>4 &#10;                            <a>Treetop Village</a><br><hr>23 lands<br><br><br>2 &#10;                            <a>Chameleon Colossus</a><br>3 &#10;                            <a>Civic Wayfinder</a><br>3 &#10;                            <a>Kitchen Finks</a><br>4 &#10;                            <a>Llanowar Elves</a><br>4 &#10;                            <a>Tarmogoyf</a><br>4 &#10;                            <a>Wren's Run Vanquisher</a><br><hr>20 creatures</td>&#10;                <td>3 &#10;                            <a>Bitterblossom</a><br>3 &#10;                            <a>Eyeblight's Ending</a><br>2 &#10;                            <a>Garruk Wildspeaker</a><br>2 &#10;                            <a>Nameless Inversion</a><br>4 &#10;                            <a>Profane Command</a><br>3 &#10;                            <a>Thoughtseize</a><br><hr>17 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>1 &#10;                            <a>Cloudthresher</a><br>2 &#10;                            <a>Extirpate</a><br>1 &#10;                            <a>Faerie Macabre</a><br>2 &#10;                            <a>Murderous Redcap</a><br>3 &#10;                            <a>Primal Command</a><br>2 &#10;                            <a>Slaughter Pact</a><br>1 &#10;                            <a>Squall Line</a><br>2 &#10;                            <a>Sudden Spoiling</a><br>1 &#10;                            <a>Thoughtseize</a><br><hr>15 sideboard cards</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Joaqun Alvarez Rivera</h2>
+<p class="archive-deck-subtitle">Top 8 - Argentina Nationals 2008</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Keldon+Megaliths">Keldon Megaliths</a></li>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snow-Covered+Mountain">Snow-Covered Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ashenmoor+Gouger">Ashenmoor Gouger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Knight">Blood Knight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demigod+of+Revenge">Demigod of Revenge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Figure+of+Destiny">Figure of Destiny</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Moon">Magus of the Moon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Scroll">Magus of the Scroll</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Javelin">Flame Javelin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skred">Skred</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Everlasting+Torment">Everlasting Torment</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Macabre">Faerie Macabre</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murderous+Redcap">Murderous Redcap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Puncture+Blast">Puncture Blast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Elemental">Sulfur Elemental</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unwilling+Recruit">Unwilling Recruit</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  
 
-<table class="deck">&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;      <table class="deckcontent">&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              Sebastian Pozzo&#10;            </div>&#10;            <div>Top 8 - Argentina Nationals 2008</div>&#10;          </td>&#10;          <td>&#10;            <a href="https://web.archive.org/web/20080921220822/http://www.wizards.com/magic/samplehand.asp?x=mtgevent/argnat08/top8dl&amp;decknum=5">&#10;              <img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif">&#10;            </a>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>6 &#10;                            <a>Island</a><br>3 &#10;                            <a>Mystic Gate</a><br>7 &#10;                            <a>Plains</a><br>4 &#10;                            <a>Shivan Reef</a><br>3 &#10;                            <a>Vivid Creek</a><br><hr>23 lands<br><br><br>3 &#10;                            <a>Aven Riftwatcher</a><br>3 &#10;                            <a>Body Double</a><br>2 &#10;                            <a>Bonded Fetch</a><br>3 &#10;                            <a>Greater Gargadon</a><br>4 &#10;                            <a>Mulldrifter</a><br>4 &#10;                            <a>Reveillark</a><br>3 &#10;                            <a>Sower of Temptation</a><br>2 &#10;                            <a>Venser, Shaper Savant</a><br><hr>24 creatures</td>&#10;                <td>2 &#10;                            <a>Careful Consideration</a><br>1 &#10;                            <a>Coldsteel Heart</a><br>3 &#10;                            <a>Pact of Negation</a><br>4 &#10;                            <a>Prismatic Lens</a><br>3 &#10;                            <a>Wrath of God</a><br><hr>13 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>1 &#10;                            <a>Bonded Fetch</a><br>2 &#10;                            <a>Crovax, Ascendant Hero</a><br>1 &#10;                            <a>Faerie Macabre</a><br>1 &#10;                            <a>Glen Elendra Archmage</a><br>4 &#10;                            <a>Runed Halo</a><br>3 &#10;                            <a>Teferi, Mage of Zhalfir</a><br>3 &#10;                            <a>Vendilion Clique</a><br><hr>15 sideboard cards</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
 
-  
+<section class="archive-deck" data-deck>
+<h2>Santiago Guzzetti</h2>
+<p class="archive-deck-subtitle">Top 8 - Argentina Nationals 2008</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gilt-Leaf+Palace">Gilt-Leaf Palace</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Wastes">Llanowar Wastes</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven">Pendelhaven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Treetop+Village">Treetop Village</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chameleon+Colossus">Chameleon Colossus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Civic+Wayfinder">Civic Wayfinder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kitchen+Finks">Kitchen Finks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarmogoyf">Tarmogoyf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wren%27s+Run+Vanquisher">Wren's Run Vanquisher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bitterblossom">Bitterblossom</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eyeblight%27s+Ending">Eyeblight's Ending</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Garruk+Wildspeaker">Garruk Wildspeaker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nameless+Inversion">Nameless Inversion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Profane+Command">Profane Command</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudthresher">Cloudthresher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Extirpate">Extirpate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Macabre">Faerie Macabre</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murderous+Redcap">Murderous Redcap</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Primal+Command">Primal Command</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slaughter+Pact">Slaughter Pact</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squall+Line">Squall Line</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sudden+Spoiling">Sudden Spoiling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-<table class="deck">&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;      <table class="deckcontent">&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              Gonzalo Spampinato&#10;            </div>&#10;            <div>Top 8 - Argentina Nationals 2008</div>&#10;          </td>&#10;          <td>&#10;            <a href="https://web.archive.org/web/20080921220822/http://www.wizards.com/magic/samplehand.asp?x=mtgevent/argnat08/top8dl&amp;decknum=6">&#10;              <img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif">&#10;            </a>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>2 &#10;                            <a>Keldon Megaliths</a><br>22 &#10;                            <a>Snow-Covered Mountain</a><br><hr>24 lands<br><br><br>4 &#10;                            <a>Ashenmoor Gouger</a><br>4 &#10;                            <a>Blood Knight</a><br>3 &#10;                            <a>Boggart Ram-Gang</a><br>4 &#10;                            <a>Demigod of Revenge</a><br>4 &#10;                            <a>Figure of Destiny</a><br>1 &#10;                            <a>Magus of the Moon</a><br>3 &#10;                            <a>Magus of the Scroll</a><br>1 &#10;                            <a>Stigma Lasher</a><br><hr>24 creatures</td>&#10;                <td>4 &#10;                            <a>Flame Javelin</a><br>4 &#10;                            <a>Incinerate</a><br>4 &#10;                            <a>Skred</a><br><hr>12 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>3 &#10;                            <a>Everlasting Torment</a><br>2 &#10;                            <a>Faerie Macabre</a><br>3 &#10;                            <a>Greater Gargadon</a><br>2 &#10;                            <a>Magus of the Moon</a><br>2 &#10;                            <a>Sulfurous Blast</a><br>3 &#10;                            <a>Unwilling Recruit</a><br><hr>15 sideboard cards</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
 
-  
 
-<table class="deck">&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;      <table class="deckcontent">&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              Damian Buckley&#10;            </div>&#10;            <div>Top 8 - Argentina Nationals 2008</div>&#10;          </td>&#10;          <td>&#10;            <a href="https://web.archive.org/web/20080921220822/http://www.wizards.com/magic/samplehand.asp?x=mtgevent/argnat08/top8dl&amp;decknum=7">&#10;              <img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif">&#10;            </a>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>6 &#10;                            <a>Island</a><br>4 &#10;                            <a>Mutavault</a><br>2 &#10;                            <a>Pendelhaven</a><br>2 &#10;                            <a>River of Tears</a><br>4 &#10;                            <a>Secluded Glen</a><br>1 &#10;                            <a>Sunken Ruins</a><br>2 &#10;                            <a>Swamp</a><br>4 &#10;                            <a>Underground River</a><br><hr>25 lands<br><br><br>4 &#10;                            <a>Mistbind Clique</a><br>2 &#10;                            <a>Murderous Redcap</a><br>4 &#10;                            <a>Scion of Oona</a><br>4 &#10;                            <a>Spellstutter Sprite</a><br><hr>14 creatures</td>&#10;                <td>4 &#10;                            <a>Ancestral Vision</a><br>4 &#10;                            <a>Bitterblossom</a><br>4 &#10;                            <a>Cryptic Command</a><br>2 &#10;                            <a>Eyeblight's Ending</a><br>4 &#10;                            <a>Rune Snag</a><br>3 &#10;                            <a>Terror</a><br><hr>21 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>3 &#10;                            <a>Damnation</a><br>1 &#10;                            <a>Eyeblight's Ending</a><br>3 &#10;                            <a>Flashfreeze</a><br>1 &#10;                            <a>Murderous Redcap</a><br>1 &#10;                            <a>Razormane Masticore</a><br>4 &#10;                            <a>Thoughtseize</a><br>2 &#10;                            <a>Vendilion Clique</a><br><hr>15 sideboard cards</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Sebastian Pozzo</h2>
+<p class="archive-deck-subtitle">Top 8 - Argentina Nationals 2008</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mystic+Gate">Mystic Gate</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Reef">Shivan Reef</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivid+Creek">Vivid Creek</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aven+Riftwatcher">Aven Riftwatcher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Body+Double">Body Double</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bonded+Fetch">Bonded Fetch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Greater+Gargadon">Greater Gargadon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mulldrifter">Mulldrifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reveillark">Reveillark</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sower+of+Temptation">Sower of Temptation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Venser%2C+Shaper+Savant">Venser, Shaper Savant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Careful+Consideration">Careful Consideration</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coldsteel+Heart">Coldsteel Heart</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pact+of+Negation">Pact of Negation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prismatic+Lens">Prismatic Lens</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bonded+Fetch">Bonded Fetch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crovax%2C+Ascendant+Hero">Crovax, Ascendant Hero</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Macabre">Faerie Macabre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glen+Elendra+Archmage">Glen Elendra Archmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Runed+Halo">Runed Halo</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teferi%2C+Mage+of+Zhalfir">Teferi, Mage of Zhalfir</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vendilion+Clique">Vendilion Clique</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  
 
-<table class="deck">&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;      <table class="deckcontent">&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              Pablo Olejavetzsky&#10;            </div>&#10;            <div>Top 8 - Argentina Nationals 2008</div>&#10;          </td>&#10;          <td>&#10;            <a href="https://web.archive.org/web/20080921220822/http://www.wizards.com/magic/samplehand.asp?x=mtgevent/argnat08/top8dl&amp;decknum=8">&#10;              <img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif">&#10;            </a>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>3 &#10;                            <a>Auntie's Hovel</a><br>4 &#10;                            <a>Graven Cairns</a><br>1 &#10;                            <a>Kher Keep</a><br>4 &#10;                            <a>Mountain</a><br>1 &#10;                            <a>Pendelhaven</a><br>4 &#10;                            <a>Sulfurous Springs</a><br>7 &#10;                            <a>Swamp</a><br><hr>24 lands<br><br><br>4 &#10;                            <a>Magus of the Moon</a><br>3 &#10;                            <a>Marsh Flitter</a><br>3 &#10;                            <a>Mogg Fanatic</a><br>4 &#10;                            <a>Mogg War Marshal</a><br>4 &#10;                            <a>Nantuko Husk</a><br>4 &#10;                            <a>Shadow Guildmage</a><br>2 &#10;                            <a>Shriekmaw</a><br><hr>24 creatures</td>&#10;                <td>4 &#10;                            <a>Bitterblossom</a><br>4 &#10;                            <a>Thoughtseize</a><br>4 &#10;                            <a>Torrent of Souls</a><br><hr>12 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>4 &#10;                            <a>Avalanche Riders</a><br>4 &#10;                            <a>Fulminator Mage</a><br>3 &#10;                            <a>Grave Pact</a><br>1 &#10;                            <a>Shriekmaw</a><br>3 &#10;                            <a>Sudden Death</a><br><hr>15 sideboard cards</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
+
+<section class="archive-deck" data-deck>
+<h2>Gonzalo Spampinato</h2>
+<p class="archive-deck-subtitle">Top 8 - Argentina Nationals 2008</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Keldon+Megaliths">Keldon Megaliths</a></li>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snow-Covered+Mountain">Snow-Covered Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ashenmoor+Gouger">Ashenmoor Gouger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Knight">Blood Knight</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boggart+Ram-Gang">Boggart Ram-Gang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demigod+of+Revenge">Demigod of Revenge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Figure+of+Destiny">Figure of Destiny</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Moon">Magus of the Moon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Scroll">Magus of the Scroll</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stigma+Lasher">Stigma Lasher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Javelin">Flame Javelin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skred">Skred</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Everlasting+Torment">Everlasting Torment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Macabre">Faerie Macabre</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Greater+Gargadon">Greater Gargadon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Moon">Magus of the Moon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfurous+Blast">Sulfurous Blast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unwilling+Recruit">Unwilling Recruit</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Damian Buckley</h2>
+<p class="archive-deck-subtitle">Top 8 - Argentina Nationals 2008</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven">Pendelhaven</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=River+of+Tears">River of Tears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Secluded+Glen">Secluded Glen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunken+Ruins">Sunken Ruins</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Underground+River">Underground River</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mistbind+Clique">Mistbind Clique</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murderous+Redcap">Murderous Redcap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scion+of+Oona">Scion of Oona</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellstutter+Sprite">Spellstutter Sprite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>21 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancestral+Vision">Ancestral Vision</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bitterblossom">Bitterblossom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cryptic+Command">Cryptic Command</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eyeblight%27s+Ending">Eyeblight's Ending</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rune+Snag">Rune Snag</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terror">Terror</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Damnation">Damnation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eyeblight%27s+Ending">Eyeblight's Ending</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flashfreeze">Flashfreeze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murderous+Redcap">Murderous Redcap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razormane+Masticore">Razormane Masticore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vendilion+Clique">Vendilion Clique</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Pablo Olejavetzsky</h2>
+<p class="archive-deck-subtitle">Top 8 - Argentina Nationals 2008</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Auntie%27s+Hovel">Auntie's Hovel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Graven+Cairns">Graven Cairns</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kher+Keep">Kher Keep</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven">Pendelhaven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfurous+Springs">Sulfurous Springs</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Moon">Magus of the Moon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flitter">Marsh Flitter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mogg+Fanatic">Mogg Fanatic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mogg+War+Marshal">Mogg War Marshal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nantuko+Husk">Nantuko Husk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shadow+Guildmage">Shadow Guildmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shriekmaw">Shriekmaw</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bitterblossom">Bitterblossom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Torrent+of+Souls">Torrent of Souls</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avalanche+Riders">Avalanche Riders</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fulminator+Mage">Fulminator Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grave+Pact">Grave Pact</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shriekmaw">Shriekmaw</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sudden+Death">Sudden Death</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -106,19 +106,58 @@ From there red dried up immediately however, so Sam settled comfortably into a v
 
 During the build phase Sam tried several builds to see if he could play one or both of the red cards, but in the end the deck looked too good to risk that kind of mana trouble. 
 
-Sam Gomersall
-
-Pro Tour-London Draft 2
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603182317/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/ptlon05/feat8&decknum=1)
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130628214649/https://www.wizards.com/magic/mtgeventptlon05feat8x1.dek?x=mtgevent/ptlon05/feat8&decknum=1)
-
-  
-
-<table><tbody><tr><td colspan="2"><p>Main Deck</p><p>40 cards&#10;									</p></td><td></td></tr><tr><td>9 &#10;&#10;		<a>Forest</a><br>8 &#10;&#10;		<a>Island</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Callous Deceiver</a><br>1 &#10;&#10;		<a>Descendant of Soramaro</a><br>1 &#10;&#10;		<a>Dreamcatcher</a><br>1 &#10;&#10;		<a>Forked-Branch Garami</a><br>1 &#10;&#10;		<a>Gnarled Mass</a><br>1 &#10;&#10;		<a>Kiri-Onna</a><br>1 &#10;&#10;		<a>Matsu-Tribe Sniper</a><br>1 &#10;&#10;		<a>Meloku the Clouded Mirror</a><br>1 &#10;&#10;		<a>Mistblade Shinobi</a><br>1 &#10;&#10;		<a>Moonbow Illusionist</a><br>1 &#10;&#10;		<a>Moss Kami</a><br>1 &#10;&#10;		<a>Ninja of the Deep Hours</a><br>1 &#10;&#10;		<a>Okina Nightwatch</a><br>1 &#10;&#10;		<a>Orochi Sustainer</a><br>1 &#10;&#10;		<a>Petalmane Baku</a><br>1 &#10;&#10;		<a>Sakura-Tribe Springcaller</a><br>1 &#10;&#10;		<a>Soratami Rainshaper</a><br>1 &#10;&#10;		<a>Teardrop Kami</a><br><hr>18 creatures<br><br></td><td>1 &#10;&#10;		<a>Inner Calm, Outer Strength</a><br>1 &#10;&#10;		<a>Kodama's Reach</a><br>1 &#10;&#10;		<a>Phantom Wings</a><br>1 &#10;&#10;		<a>Serpent Skin</a><br>1 &#10;&#10;		<a>Time of Need</a><br><hr>5 other spells<br><br></td><td><div></div></td></tr></tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Sam Gomersall</h2>
+<p class="archive-deck-subtitle">Pro Tour-London Draft 2</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Callous+Deceiver">Callous Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Descendant+of+Soramaro">Descendant of Soramaro</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dreamcatcher">Dreamcatcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forked-Branch+Garami">Forked-Branch Garami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gnarled+Mass">Gnarled Mass</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kiri-Onna">Kiri-Onna</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Matsu-Tribe+Sniper">Matsu-Tribe Sniper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Meloku+the+Clouded+Mirror">Meloku the Clouded Mirror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mistblade+Shinobi">Mistblade Shinobi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moonbow+Illusionist">Moonbow Illusionist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moss+Kami">Moss Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ninja+of+the+Deep+Hours">Ninja of the Deep Hours</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Okina+Nightwatch">Okina Nightwatch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orochi+Sustainer">Orochi Sustainer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Petalmane+Baku">Petalmane Baku</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sakura-Tribe+Springcaller">Sakura-Tribe Springcaller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soratami+Rainshaper">Soratami Rainshaper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teardrop+Kami">Teardrop Kami</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>5 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inner+Calm%2C+Outer+Strength">Inner Calm, Outer Strength</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kodama%27s+Reach">Kodama's Reach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantom+Wings">Phantom Wings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serpent+Skin">Serpent Skin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Time+of+Need">Time of Need</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgeventptlon05feat8x1.dek?x=mtgevent/ptlon05/feat8&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
 

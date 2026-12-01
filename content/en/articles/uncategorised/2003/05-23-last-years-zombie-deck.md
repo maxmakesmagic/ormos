@@ -86,105 +86,70 @@ Anyway, here’s my post from June 14, 2002:
 > 
 > Randy"
 
-#### Decklist
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20030523000000/http://magic.wizards.com/en/decklist/deck-list-111ec1bc7d604c43e9c7bcf8b17fcb59.txt?n=Decklist)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-COMMANDER: None 
-
-##### Creature (15)
-
-4 [Festering Goblin](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Festering]+[Goblin]) 4 [Carrion Feeder](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carrion]+[Feeder]) 1 [Gravedigger](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravedigger]) 2 [Graveborn Muse](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graveborn]+[Muse]) 4 [Guiltfeeder](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Guiltfeeder]) 
-
-##### Sorcery (4)
-
-4 [Duress](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### Instant (4)
-
-4 [Smother](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smother]) 
-
-##### Enchantment (3)
-
-3 [Engineered Plague](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Plague]) 
-
-##### Land (24)
-
-4 [Unholy Grotto](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unholy]+[Grotto]) 20 [Swamp](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Other (22)
-
-4 Morph Graveyard Hoser (sic) 4 Caustic Corpse 4 Shaft 4 Zombie Raptor 3 Demonic Abyss 3 Cabal Psion 
-
-72 Cards 
-
-##### Black (26)
-
-4 [Festering Goblin](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Festering]+[Goblin]) 4 [Carrion Feeder](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carrion]+[Feeder]) 1 [Gravedigger](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravedigger]) 2 [Graveborn Muse](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graveborn]+[Muse]) 4 [Smother](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smother]) 3 [Engineered Plague](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Plague]) 4 [Duress](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 4 [Guiltfeeder](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Guiltfeeder]) 
-
-##### Colorless (46)
-
-4 Morph Graveyard Hoser (sic) 4 Caustic Corpse 4 Shaft 4 Zombie Raptor 3 Demonic Abyss 4 [Unholy Grotto](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unholy]+[Grotto]) 20 [Swamp](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 Cabal Psion 
-
-72 Cards 
-
-##### (22)
-
-4 Morph Graveyard Hoser (sic) 4 Caustic Corpse 4 Shaft 4 Zombie Raptor 3 Demonic Abyss 3 Cabal Psion 
-
-##### 1 (12)
-
-4 [Festering Goblin](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Festering]+[Goblin]) 4 [Carrion Feeder](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carrion]+[Feeder]) 4 [Duress](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### 2 (4)
-
-4 [Smother](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smother]) 
-
-##### 3 (3)
-
-3 [Engineered Plague](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Plague]) 
-
-##### 4 (3)
-
-1 [Gravedigger](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravedigger]) 2 [Graveborn Muse](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graveborn]+[Muse]) 
-
-##### 5 (4)
-
-4 [Guiltfeeder](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Guiltfeeder]) 
-
-48 Cards 
-
-##### Common (55)
-
-4 [Festering Goblin](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Festering]+[Goblin]) 4 [Carrion Feeder](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carrion]+[Feeder]) 4 Morph Graveyard Hoser (sic) 4 Caustic Corpse 4 Shaft 4 Zombie Raptor 1 [Gravedigger](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravedigger]) 3 Demonic Abyss 20 [Swamp](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 Cabal Psion 4 [Duress](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### Uncommon (7)
-
-4 [Smother](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smother]) 3 [Engineered Plague](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Plague]) 
-
-##### Rare (10)
-
-2 [Graveborn Muse](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graveborn]+[Muse]) 4 [Unholy Grotto](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unholy]+[Grotto]) 4 [Guiltfeeder](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Guiltfeeder]) 
-
-72 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=None) 
-
-[Deal Another Hand](https://web.archive.org/web/20030523000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smother)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="decklist">
+<h2>Decklist</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (72)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Festering]+[Goblin]">Festering Goblin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carrion]+[Feeder]">Carrion Feeder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravedigger]">Gravedigger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graveborn]+[Muse]">Graveborn Muse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Guiltfeeder]">Guiltfeeder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smother]">Smother</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Plague]">Engineered Plague</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unholy]+[Grotto]">Unholy Grotto</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Morph+Graveyard+Hoser+%28sic%29">Morph Graveyard Hoser (sic)</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Caustic+Corpse">Caustic Corpse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shaft">Shaft</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zombie+Raptor">Zombie Raptor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demonic+Abyss">Demonic Abyss</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cabal+Psion">Cabal Psion</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Commander</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=None">None</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 After I wrote this post we did keep testing the Zombie deck and we eventually concluded that having a 3-mana creature that gave all Zombies +2 power was simply too much. We added a mana to [Undead Warchief](https://web.archive.org/web/20030523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Warchief) two weeks later so we could slow this deck down a bit, but we also gave him +1/+1 (so he winds up as a 3/2 instead of a 2/1) because we still wanted him to be good.
 

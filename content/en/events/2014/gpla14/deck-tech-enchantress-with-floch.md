@@ -69,127 +69,86 @@ No. 5 Ivan Floch from the Slovak Republic piloted a U/B Control deck to the Top 
 
 Is it a devotion deck? Is it a constellation deck? Is it a graveyard deck? Honestly, it's a little bit of everything, but Floch and No. 10 Stanislav Cifka (who is also playing the deck today) described it as "G/B Enchantress." Here, take a look:
 
-#### Ivan Floch – G/B Enchantress, Grand Prix Los Angeles 2014
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Satyr Wayfinder](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 4 [Elvish Mystic](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 1 [Nyx Weaver](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx%5D+%5BWeaver%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 2 [Doomwake Giant](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomwake%5D+%5BGiant%5D) 2 [Brain Maggot](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BMaggot%5D) 2 [Hornet Queen](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Eidolon of Blossoms](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BBlossoms%5D) 
-
-##### Sorcery (4)
-
-4 [Commune with the Gods](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 
-
-##### Instant (4)
-
-4 [Murderous Cut](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 
-
-##### Artifact (2)
-
-2 [Whip of Erebos](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 
-
-##### Enchantment (1)
-
-1 [Strength from the Fallen](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bfrom%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### Land (21)
-
-4 [Temple of Malady](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 2 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 7 [Forest](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Swamp](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Windswept Heath](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 
-
-##### Other (1)
-
-1 Urborg, Tomb of Yawghmoth 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Doomwake Giant](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomwake%5D+%5BGiant%5D) 3 [Thoughtseize](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 3 [Arbor Colossus](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 2 [Stain the Mind](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStain%5D+%5Bthe%5D+%5BMind%5D) 2 [Pharika, God of Affliction](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika,%5D+%5BGod%5D+%5Bof%5D+%5BAffliction%5D) 1 [Reclamation Sage](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 1 [Nissa, Worldwaker](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 1 [Hero's Downfall](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Black (18)
-
-2 [Whip of Erebos](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 4 [Doomwake Giant](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomwake%5D+%5BGiant%5D) 2 [Brain Maggot](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BMaggot%5D) 4 [Murderous Cut](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 3 [Thoughtseize](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 2 [Stain the Mind](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStain%5D+%5Bthe%5D+%5BMind%5D) 1 [Hero's Downfall](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Green (32)
-
-4 [Commune with the Gods](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 4 [Satyr Wayfinder](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 4 [Elvish Mystic](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 2 [Hornet Queen](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Eidolon of Blossoms](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BBlossoms%5D) 1 [Strength from the Fallen](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bfrom%5D+%5Bthe%5D+%5BFallen%5D) 3 [Arbor Colossus](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 1 [Reclamation Sage](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 1 [Nissa, Worldwaker](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 
-
-##### Multi colored (3)
-
-1 [Nyx Weaver](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx%5D+%5BWeaver%5D) 2 [Pharika, God of Affliction](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika,%5D+%5BGod%5D+%5Bof%5D+%5BAffliction%5D) 
-
-##### Colorless (22)
-
-4 [Temple of Malady](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 1 Urborg, Tomb of Yawghmoth 4 [Llanowar Wastes](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 2 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 7 [Forest](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Swamp](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Windswept Heath](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 
-
-75 Cards 
-
-##### (1)
-
-1 Urborg, Tomb of Yawghmoth 
-
-##### 1 (7)
-
-4 [Elvish Mystic](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 3 [Thoughtseize](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### 2 (15)
-
-4 [Commune with the Gods](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 4 [Satyr Wayfinder](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 2 [Brain Maggot](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BMaggot%5D) 1 [Strength from the Fallen](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bfrom%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### 3 (9)
-
-1 [Nyx Weaver](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx%5D+%5BWeaver%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 2 [Pharika, God of Affliction](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika,%5D+%5BGod%5D+%5Bof%5D+%5BAffliction%5D) 1 [Reclamation Sage](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 1 [Hero's Downfall](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### 4 (6)
-
-2 [Whip of Erebos](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 4 [Eidolon of Blossoms](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BBlossoms%5D) 
-
-##### 5 (14)
-
-4 [Doomwake Giant](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomwake%5D+%5BGiant%5D) 4 [Murderous Cut](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 3 [Arbor Colossus](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 2 [Stain the Mind](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStain%5D+%5Bthe%5D+%5BMind%5D) 1 [Nissa, Worldwaker](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 
-
-##### 7 (2)
-
-2 [Hornet Queen](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 
-
-54 Cards 
-
-##### Common (22)
-
-4 [Commune with the Gods](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 4 [Satyr Wayfinder](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 4 [Elvish Mystic](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 1 Urborg, Tomb of Yawghmoth 7 [Forest](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Swamp](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (9)
-
-1 [Nyx Weaver](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx%5D+%5BWeaver%5D) 2 [Brain Maggot](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BMaggot%5D) 4 [Murderous Cut](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 1 [Strength from the Fallen](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bfrom%5D+%5Bthe%5D+%5BFallen%5D) 1 [Reclamation Sage](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 
-
-##### Rare (39)
-
-2 [Whip of Erebos](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Doomwake Giant](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomwake%5D+%5BGiant%5D) 2 [Hornet Queen](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Eidolon of Blossoms](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BBlossoms%5D) 4 [Temple of Malady](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 2 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 3 [Thoughtseize](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 3 [Arbor Colossus](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 2 [Stain the Mind](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStain%5D+%5Bthe%5D+%5BMind%5D) 1 [Hero's Downfall](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Mythic (5)
-
-2 [Windswept Heath](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 2 [Pharika, God of Affliction](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika,%5D+%5BGod%5D+%5Bof%5D+%5BAffliction%5D) 1 [Nissa, Worldwaker](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Commune+with+the+Gods)
-
-[Deal Another Hand](https://web.archive.org/web/20141019000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Commune+with+the+Gods)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murderous+Cut)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Malady)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nykthos%2C+Shrine+to+Nyx)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Malady)
+<section class="archive-deck" data-deck id="ivan_floch__gb_enchantress_grand_prix_los_angeles_">
+<h2>Ivan Floch – G/B Enchantress, Grand Prix Los Angeles 2014</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D">Satyr Wayfinder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D">Sylvan Caryatid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx%5D+%5BWeaver%5D">Nyx Weaver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomwake%5D+%5BGiant%5D">Doomwake Giant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BMaggot%5D">Brain Maggot</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D">Hornet Queen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BBlossoms%5D">Eidolon of Blossoms</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D">Commune with the Gods</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D">Murderous Cut</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D">Whip of Erebos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bfrom%5D+%5Bthe%5D+%5BFallen%5D">Strength from the Fallen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D">Temple of Malady</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urborg%2C+Tomb+of+Yawghmoth">Urborg, Tomb of Yawghmoth</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomwake%5D+%5BGiant%5D">Doomwake Giant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D">Arbor Colossus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStain%5D+%5Bthe%5D+%5BMind%5D">Stain the Mind</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika,%5D+%5BGod%5D+%5Bof%5D+%5BAffliction%5D">Pharika, God of Affliction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D">Reclamation Sage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D">Nissa, Worldwaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

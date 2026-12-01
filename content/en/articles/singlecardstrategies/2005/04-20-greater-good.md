@@ -542,7 +542,48 @@ Finally, some guys work best dead. False Prophet, Saprazzan Bailiff, Academy Rec
 
 I'm going to leave you with an Extended deck intended for casual play. The deck has a lot of really big guys to mop an opponent off, using Greater Good to held refill the deck as it goes. Too speed it up, it also includes Birds of Paradise and a fun trick with City of Traitors and one of the Lairs from *Planeshift*.
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20050420000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/as63&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><p><b>Trigger Happy Black/Green</b><br><br>61 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;	<a>City of Traitors</a><br>3 &#10;	<a>Darigaaz's Caldera</a><br>3 &#10;	<a>Tendo Ice Bridge</a><br>2 &#10;	<a>Forest</a><br>4 &#10;	<a>Wasteland</a><br>4 &#10;	<a>Llanowar Wastes</a><br><hr>20 land&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Phyrexian Negator</a><br>4 &#10;	<a>Birds of Paradise</a><br>4 &#10;	<a>Blastoderm</a><br>3 &#10;	<a>Argothian Wurm</a><br>4 &#10;	<a>Mindslicer</a><br><hr>19 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Greater Good</a><br>4 &#10;	<a>Call of the Herd</a><br>4 &#10;	<a>Ronin Warclub</a><br>4 &#10;	<a>Chainer's Edict</a><br>2 &#10;	<a>Mox Diamond</a><br>4 &#10;	<a>Chrome Mox</a><br><hr>22 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Trigger Happy Black/Green</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>20 land</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=City+of+Traitors">City of Traitors</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darigaaz%27s+Caldera">Darigaaz's Caldera</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tendo+Ice+Bridge">Tendo Ice Bridge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wasteland">Wasteland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Wastes">Llanowar Wastes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>19 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phyrexian+Negator">Phyrexian Negator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blastoderm">Blastoderm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Argothian+Wurm">Argothian Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mindslicer">Mindslicer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Greater+Good">Greater Good</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ronin+Warclub">Ronin Warclub</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chainer%27s+Edict">Chainer's Edict</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mox+Diamond">Mox Diamond</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chrome+Mox">Chrome Mox</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I know I should cut a card, but I really like the numbers anyway. The Warclub is really cool in this deck, making even the Birds something worthwhile to lose to Greater Good and since its triggered ability doesn't target, it manages to even attach to a Blastoderm! The other trigger that is pretty cool is Caldera/City of Traitors. You can stack the two triggered ability to return the City of Traitors before it would destroy itself. Mindslicer is another nice card, allowing you to clear out your opponent's hand when you sacrifice it to Greater Good, but still allowing you to keep the best however many of the top cards as you see fit. There are a lot of Moxes in the deck, but this deck can really get rolling in cards, so having more ways to create mana is a good thing.
 

@@ -912,7 +912,56 @@ All of these concepts need to be carefully juggled to draft and build a good dec
 
   
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20090603202125/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/qm16&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20070626000000/http://www.wizards.com/magic/decks/limitedinformation/qm16_Deck1.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a><p><b>Deck 1</b><br>Time Spiral-Planar Chaos-Future Sight Draft Deck<br>40 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>8 &#10;	<a>Mountain</a><br>8 &#10;	<a>Swamp</a><br>1 &#10;	<a>Urza's Factory</a><br><hr>17 land&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Ridged Kusite</a><br>1 &#10;	<a>Pit Keeper</a><br>1 &#10;	<a>Skirk Ridge Exhumer</a><br>1 &#10;	<a>Blazing Blade Askari</a><br>1 &#10;	<a>Skirk Shaman</a><br>1 &#10;	<a>Trespasser il-Vec</a><br>1 &#10;	<a>Soul Collector</a><br>1 &#10;	<a>Gathan Raiders</a><br>2 &#10;	<a>Brain Gorgers</a><br>1 &#10;	<a>Grave Scrabbler</a><br>1 &#10;	<a>Stingscourger</a><br>1 &#10;	<a>Fomori Nomad</a><br>1 &#10;	<a>Reckless Wurm</a><br><hr>14 creatures&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Shivan Meteor</a><br>1 &#10;	<a>Lightning Axe</a><br>1 &#10;	<a>Dead // Gone</a><br>2 &#10;	<a>Flowstone Embrace</a><br>1 &#10;	<a>Assassinate</a><br>1 &#10;	<a>Ghostfire</a><br>1 &#10;	<a>Ichor Slick</a><br>1 &#10;	<a>Mindstab</a><br><hr>9 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Deck 1</h2>
+<p class="archive-deck-subtitle">Time Spiral-Planar Chaos-Future Sight Draft Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 land</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Factory">Urza's Factory</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ridged+Kusite">Ridged Kusite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pit+Keeper">Pit Keeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skirk+Ridge+Exhumer">Skirk Ridge Exhumer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blazing+Blade+Askari">Blazing Blade Askari</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skirk+Shaman">Skirk Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trespasser+il-Vec">Trespasser il-Vec</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soul+Collector">Soul Collector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gathan+Raiders">Gathan Raiders</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brain+Gorgers">Brain Gorgers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grave+Scrabbler">Grave Scrabbler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stingscourger">Stingscourger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fomori+Nomad">Fomori Nomad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Wurm">Reckless Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Meteor">Shivan Meteor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Axe">Lightning Axe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dead+%2F%2F+Gone">Dead // Gone</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flowstone+Embrace">Flowstone Embrace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Assassinate">Assassinate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghostfire">Ghostfire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ichor+Slick">Ichor Slick</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mindstab">Mindstab</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This is a great example of a focussed, aggressive deck. It is classic for the red-black archetype, filled with just men and removal. It is lacking a little in quality two-drops, but the nearly endless removal means that, as an exception to the rule, it doesn't begrudge using them on the opponent's early men. Its curve ends early, because it wants to be racing and will spend the last few turns killing men rather than asking questions with its own fatties. The Urza's Factory is worth a special mention. This is one of the times where running it with sixteen other land is great because the deck's mana is so good; it helps to provide a late game without taking up a slot.
 
@@ -922,7 +971,54 @@ This is a great example of a focussed, aggressive deck. It is classic for the re
 
   
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20070904151141/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/qm16&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20070626000000/http://www.wizards.com/magic/decks/limitedinformation/qm16_Deck2.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a><p><b>Deck 2</b><br>Time Spiral-Planar Chaos-Future Sight Draft Deck<br>40 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>10 &#10;	<a>Island</a><br>8 &#10;	<a>Mountain</a><br><hr>18 land&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Viscerid Deepwalker</a><br>1 &#10;	<a>Coral Trickster</a><br>1 &#10;	<a>Prodigal Pyromancer</a><br>2 &#10;	<a>Shaper Parasite</a><br>1 &#10;	<a>Fledgling Mawcor</a><br>1 &#10;	<a>Aquamorph Entity</a><br>1 &#10;	<a>Slipstream Serpent</a><br>1 &#10;	<a>Chronozoa</a><br>1 &#10;	<a>Linessa, Zephyr Mage</a><br>1 &#10;	<a>Tolarian Sentinel</a><br>1 &#10;	<a>Whip-Spine Drake</a><br>1 &#10;	<a>Bogardan Hellkite</a><br>1 &#10;	<a>Dream Stalker</a><br><hr>14 creatures&#10;&#10; &#10;            </td>&#10;<td>2 &#10;	<a>Brute Force</a><br>1 &#10;	<a>Ancestral Vision</a><br>1 &#10;	<a>Snapback</a><br>1 &#10;	<a>Flowstone Embrace</a><br>1 &#10;	<a>Ghostfire</a><br>1 &#10;	<a>Leaden Fists</a><br>1 &#10;	<a>Riddle of Lightning</a><br><hr>8 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Deck 2</h2>
+<p class="archive-deck-subtitle">Time Spiral-Planar Chaos-Future Sight Draft Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 land</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Viscerid+Deepwalker">Viscerid Deepwalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coral+Trickster">Coral Trickster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prodigal+Pyromancer">Prodigal Pyromancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shaper+Parasite">Shaper Parasite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fledgling+Mawcor">Fledgling Mawcor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aquamorph+Entity">Aquamorph Entity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slipstream+Serpent">Slipstream Serpent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chronozoa">Chronozoa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Linessa%2C+Zephyr+Mage">Linessa, Zephyr Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tolarian+Sentinel">Tolarian Sentinel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whip-Spine+Drake">Whip-Spine Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bogardan+Hellkite">Bogardan Hellkite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dream+Stalker">Dream Stalker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brute+Force">Brute Force</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancestral+Vision">Ancestral Vision</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snapback">Snapback</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flowstone+Embrace">Flowstone Embrace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghostfire">Ghostfire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leaden+Fists">Leaden Fists</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Riddle+of+Lightning">Riddle of Lightning</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Not all my examples will be of awesomely powerful decks, but this one illustrates the importance of a mana curve. This deck is chock-a-block with bombs and removal but is distinctly lacking in both early drops and defence-I would've killed for a Mogg War Marshal! As a result, almost every game I played with it, especially those where I was going second, had me on the back foot, forced to make bad trades and failing to get maximum use out of cards as I had to waste good removal on poor targets just to stay alive until the raw power kicked in. This is also a great example of a deck which has no mana issues and yet has to play eighteen land, because it will lose if it stumbles on mana due to the lack of defence and it has enough power to compensate for most flooding that might occur. It wants to make a land for the first seven turns, so much so that I almost cut the Slipstream Serpent for a nineteenth land.
 
@@ -932,7 +1028,54 @@ Not all my examples will be of awesomely powerful decks, but this one illustrate
 
   
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20070903073957/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/qm16&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20070626000000/http://www.wizards.com/magic/decks/limitedinformation/qm16_Deck3.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a><p><b>Deck 3</b><br>Time Spiral-Planar Chaos-Future Sight Draft Deck<br>40 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>9 &#10;	<a>Forest</a><br>8 &#10;	<a>Plains</a><br><hr>17 land&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Durkwood Baloth</a><br>1 &#10;	<a>Errant Doomsayers</a><br>1 &#10;	<a>Mire Boa</a><br>1 &#10;	<a>Giant Dustwasp</a><br>1 &#10;	<a>Duskrider Peregrine</a><br>1 &#10;	<a>Nessian Courser</a><br>1 &#10;	<a>Saltfield Recluse</a><br>1 &#10;	<a>Whip-Spine Drake</a><br>1 &#10;	<a>Cavalry Master</a><br>1 &#10;	<a>Kavu Primarch</a><br>1 &#10;	<a>Mystic Enforcer</a><br>1 &#10;	<a>Pallid Mycoderm</a><br>2 &#10;	<a>Uktabi Drake</a><br>1 &#10;	<a>Sporoloth Ancient</a><br><hr>15 creatures&#10;&#10; &#10;            </td>&#10;<td>2 &#10;	<a>Lumithread Field</a><br>1 &#10;	<a>Sunlance</a><br>2 &#10;	<a>Edge of Autumn</a><br>1 &#10;	<a>Fortify</a><br>1 &#10;	<a>Wrap in Vigor</a><br>1 &#10;	<a>Utopia Vow</a><br><hr>8 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Deck 3</h2>
+<p class="archive-deck-subtitle">Time Spiral-Planar Chaos-Future Sight Draft Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 land</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Durkwood+Baloth">Durkwood Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Errant+Doomsayers">Errant Doomsayers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mire+Boa">Mire Boa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Dustwasp">Giant Dustwasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duskrider+Peregrine">Duskrider Peregrine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nessian+Courser">Nessian Courser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Saltfield+Recluse">Saltfield Recluse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whip-Spine+Drake">Whip-Spine Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cavalry+Master">Cavalry Master</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kavu+Primarch">Kavu Primarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mystic+Enforcer">Mystic Enforcer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pallid+Mycoderm">Pallid Mycoderm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Uktabi+Drake">Uktabi Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sporoloth+Ancient">Sporoloth Ancient</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lumithread+Field">Lumithread Field</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunlance">Sunlance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Edge+of+Autumn">Edge of Autumn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fortify">Fortify</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrap+in+Vigor">Wrap in Vigor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Utopia+Vow">Utopia Vow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 White-green is often an archetype which struggles to map out well. This is because evasion, removal, and pump are hard to find, meaning you will often end up with a deck that looks like this. There are several things that you can do about it, though. This kind of deck needs to be very tempo-oriented, meaning it wants lots of early drops and acceleration. Uktabi Drake is also an ace up your sleeve as you play it whenever you have a spare mana and it swings the tempo massively in your favour whilst also providing some much-needed evasion. This deck needed some help, as can be seen by the poor Lumithread Fields trying to help a bad mana curve-there are too many four-drops and not enough early threats, which places a lot of premium on the Edge of Autumns. 
 
@@ -942,7 +1085,57 @@ White-green is often an archetype which struggles to map out well. This is becau
 
   
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20070904231541/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/qm16&amp;decknum=4"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20070626000000/http://www.wizards.com/magic/decks/limitedinformation/qm16_Deck4.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a><p><b>Deck 4</b><br>Time Spiral-Planar Chaos-Future Sight Draft Deck<br>40 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>9 &#10;	<a>Forest</a><br>7 &#10;	<a>Swamp</a><br>1 &#10;	<a>Island</a><br><hr>17 land&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Greenseeker</a><br>2 &#10;	<a>Augur of Skulls</a><br>1 &#10;	<a>Mire Boa</a><br>1 &#10;	<a>Thornweald Archer</a><br>1 &#10;	<a>Wormwood Dryad</a><br>1 &#10;	<a>Yavimaya Dryad</a><br>1 &#10;	<a>Imperiosaur</a><br>1 &#10;	<a>Llanowar Empath</a><br>1 &#10;	<a>Penumbra Spider</a><br>1 &#10;	<a>Uktabi Drake</a><br>1 &#10;	<a>Nantuko Shaman</a><br>1 &#10;	<a>Sporoloth Ancient</a><br>1 &#10;	<a>Havenwood Wurm</a><br>1 &#10;	<a>Tombstalker</a><br>1 &#10;	<a>Vorosh, the Hunter</a><br><hr>16 creatures&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Cradle to Grave</a><br>1 &#10;	<a>Prismatic Lens</a><br>1 &#10;	<a>Melancholy</a><br>1 &#10;	<a>Erratic Mutation</a><br>1 &#10;	<a>Squall Line</a><br>1 &#10;	<a>Haunting Hymn</a><br>1 &#10;	<a>Null Profusion</a><br><hr>7 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Deck 4</h2>
+<p class="archive-deck-subtitle">Time Spiral-Planar Chaos-Future Sight Draft Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 land</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Greenseeker">Greenseeker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Augur+of+Skulls">Augur of Skulls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mire+Boa">Mire Boa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thornweald+Archer">Thornweald Archer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wormwood+Dryad">Wormwood Dryad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yavimaya+Dryad">Yavimaya Dryad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Imperiosaur">Imperiosaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Empath">Llanowar Empath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Penumbra+Spider">Penumbra Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Uktabi+Drake">Uktabi Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nantuko+Shaman">Nantuko Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sporoloth+Ancient">Sporoloth Ancient</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Havenwood+Wurm">Havenwood Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tombstalker">Tombstalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vorosh%2C+the+Hunter">Vorosh, the Hunter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cradle+to+Grave">Cradle to Grave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prismatic+Lens">Prismatic Lens</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Melancholy">Melancholy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Erratic+Mutation">Erratic Mutation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squall+Line">Squall Line</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Haunting+Hymn">Haunting Hymn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Null+Profusion">Null Profusion</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Here is a deck where it all went wrong. The curve is horrible; there are almost no two-drops, far too many 6+ cards, and no acceleration to get there. On top of all that, there's a third colour thrown in for good measure and the deck lacks both card advantage and removal. What the deck does have is bombs. Lots of them. I seem to spend my life explaining to non-players and rookies alike that Limited is a skilled game, despite the fact that you randomly open packs. People place too much emphasis on opening bombs. This deck did that, but it is an awful deck. Bombs do not make a deck-consistency, removal, and a curve do. Sure, this deck won games thanks to it having bombs, but it is definitely a 1-2 deck at best.
 

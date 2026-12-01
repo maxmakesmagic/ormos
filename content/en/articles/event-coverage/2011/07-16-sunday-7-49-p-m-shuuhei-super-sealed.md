@@ -65,110 +65,65 @@ Perhaps you're wanting to build a big green fatties deck. Or maybe blue-white fl
 
 Have a go yourself at building from this pool, and then take a look at what Shuuhei ended up playing:
 
-#### Shuuhei Nakamura
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20110716000000/http://magic.wizards.com/en/decklist/deck-list-bb9d77e2b9c8fe8f7578caeb5dc50f71?n=Shuuhei%20Nakamura)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Gideon Jura](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon]+[Jura]) 
-
-##### Creature (10)
-
-1 [Alabaster Mage](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alabaster]+[Mage]) 1 [Archon of Justice](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archon]+[of]+[Justice]) 1 [Azure Mage](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azure]+[Mage]) 2 [Belltower Sphinx](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Belltower]+[Sphinx]) 1 [Gideon's Lawkeeper](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon]+[Lawkeeper]) 1 [Griffin Sentinel](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griffin]+[Sentinel]) 2 [Merfolk Looter](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merfolk]+[Looter]) 1 [Serra Angel](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serra]+[Angel]) 
-
-##### Sorcery (3)
-
-1 [Day of Judgment](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Day]+[of]+[Judgment]) 1 [Divination](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 1 [Ponder](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 
-
-##### Instant (5)
-
-2 [Cancel](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cancel]) 1 [Mana Leak](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 1 [Negate](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Stave Off](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stave]+[Off]) 
-
-##### Enchantment (4)
-
-1 [Mind Control](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Control]) 1 [Oblivion Ring](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oblivion]+[Ring]) 2 [Pacifism](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pacifism]) 
-
-##### Other (1)
-
-1 Aether Adept 
-
-24 Cards 
-
-##### White (11)
-
-1 [Alabaster Mage](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alabaster]+[Mage]) 1 [Archon of Justice](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archon]+[of]+[Justice]) 1 [Gideon's Lawkeeper](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon]+[Lawkeeper]) 1 [Griffin Sentinel](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griffin]+[Sentinel]) 1 [Serra Angel](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serra]+[Angel]) 1 [Day of Judgment](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Day]+[of]+[Judgment]) 1 [Gideon Jura](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon]+[Jura]) 1 [Oblivion Ring](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oblivion]+[Ring]) 2 [Pacifism](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pacifism]) 1 [Stave Off](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stave]+[Off]) 
-
-##### Blue (12)
-
-1 [Azure Mage](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azure]+[Mage]) 2 [Belltower Sphinx](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Belltower]+[Sphinx]) 2 [Merfolk Looter](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merfolk]+[Looter]) 2 [Cancel](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cancel]) 1 [Divination](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 1 [Mana Leak](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 1 [Mind Control](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Control]) 1 [Negate](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Ponder](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 
-
-##### Colorless (1)
-
-1 Aether Adept 
-
-24 Cards 
-
-##### (1)
-
-1 Aether Adept 
-
-##### 1 (3)
-
-1 [Gideon's Lawkeeper](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon]+[Lawkeeper]) 1 [Ponder](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 1 [Stave Off](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stave]+[Off]) 
-
-##### 2 (8)
-
-1 [Alabaster Mage](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alabaster]+[Mage]) 1 [Azure Mage](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azure]+[Mage]) 2 [Merfolk Looter](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merfolk]+[Looter]) 1 [Mana Leak](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 1 [Negate](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Pacifism](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pacifism]) 
-
-##### 3 (5)
-
-1 [Griffin Sentinel](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griffin]+[Sentinel]) 2 [Cancel](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cancel]) 1 [Divination](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 1 [Oblivion Ring](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oblivion]+[Ring]) 
-
-##### 4 (1)
-
-1 [Day of Judgment](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Day]+[of]+[Judgment]) 
-
-##### 5 (6)
-
-1 [Archon of Justice](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archon]+[of]+[Justice]) 2 [Belltower Sphinx](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Belltower]+[Sphinx]) 1 [Serra Angel](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serra]+[Angel]) 1 [Gideon Jura](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon]+[Jura]) 1 [Mind Control](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Control]) 
-
-24 Cards 
-
-##### Common (12)
-
-1 Aether Adept 1 [Gideon's Lawkeeper](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon]+[Lawkeeper]) 1 [Griffin Sentinel](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griffin]+[Sentinel]) 2 [Merfolk Looter](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merfolk]+[Looter]) 2 [Cancel](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cancel]) 1 [Divination](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 1 [Mana Leak](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 1 [Negate](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Ponder](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 1 [Stave Off](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stave]+[Off]) 
-
-##### Uncommon (9)
-
-1 [Alabaster Mage](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alabaster]+[Mage]) 1 [Azure Mage](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azure]+[Mage]) 2 [Belltower Sphinx](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Belltower]+[Sphinx]) 1 [Serra Angel](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serra]+[Angel]) 1 [Mind Control](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Control]) 1 [Oblivion Ring](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oblivion]+[Ring]) 2 [Pacifism](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pacifism]) 
-
-##### Rare (2)
-
-1 [Archon of Justice](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archon]+[of]+[Justice]) 1 [Day of Judgment](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Day]+[of]+[Judgment]) 
-
-##### Mythic (1)
-
-1 [Gideon Jura](https://web.archive.org/web/20110716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon]+[Jura]) 
-
-24 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aether+Adept) 
-
-[Deal Another Hand](https://web.archive.org/web/20110716000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Looter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Control)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cancel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azure+Mage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gideon+Jura)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Looter)
+<section class="archive-deck" data-deck id="shuuhei_nakamura">
+<h2>Shuuhei Nakamura</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (24)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon]+[Jura]">Gideon Jura</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alabaster]+[Mage]">Alabaster Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archon]+[of]+[Justice]">Archon of Justice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azure]+[Mage]">Azure Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Belltower]+[Sphinx]">Belltower Sphinx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon]+[Lawkeeper]">Gideon's Lawkeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griffin]+[Sentinel]">Griffin Sentinel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merfolk]+[Looter]">Merfolk Looter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serra]+[Angel]">Serra Angel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Day]+[of]+[Judgment]">Day of Judgment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]">Divination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]">Ponder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cancel]">Cancel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]">Mana Leak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stave]+[Off]">Stave Off</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Control]">Mind Control</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oblivion]+[Ring]">Oblivion Ring</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pacifism]">Pacifism</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Adept">Aether Adept</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 At the time of writing Shuuhei is 2-0 with the deck, needing at least one more win tonight to reach the final. If he does, he'll get a brand new Super Sealed pool to play with tomorrow in the final match in the Battle of Champions, and you'll read all about it on magicthegathering.com

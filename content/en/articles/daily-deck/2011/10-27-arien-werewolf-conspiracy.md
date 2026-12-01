@@ -169,17 +169,124 @@ render_recovery:
 ---
 Over on TCGPlayer.com, **Magic** writer Cassidy Silver [brewed up](http://magic.tcgplayer.com/db/article.asp?ID=10078) a red-black-green Commander deck designed to show off the Werewolves and other monsters that populate *Innistrad*. And who better to lead the masquerade than costume-loving commander Xira Arien?
 
-Cassidy Silver's Arien's Werewolf Conspiracy 
-
-Commander
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20111027000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/829&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20111027000000/http://www.wizards.com/magic/mtgdailydeck829x1.dek?x=mtg/daily/deck/829&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>99 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;              <b>Commander</b>&#10;            </td>&#10;          </tr>&#10;          <tr>&#10;            <td>1 &#10;&#10;		<a>Badlands</a><br>1 &#10;&#10;		<a>Bayou</a><br>1 &#10;&#10;		<a>Blood Crypt</a><br>1 &#10;&#10;		<a>Bloodstained Mire</a><br>1 &#10;&#10;		<a>Bojuka Bog</a><br>1 &#10;&#10;		<a>Cabal Coffers</a><br>1 &#10;&#10;		<a>Command Tower</a><br>1 &#10;&#10;		<a>Dragonskull Summit</a><br>1 &#10;&#10;		<a>Fire-Lit Thicket</a><br>3 &#10;&#10;		<a>Forest</a><br>1 &#10;&#10;		<a>Gaea's Cradle</a><br>1 &#10;&#10;		<a>Ghost Quarter</a><br>1 &#10;&#10;		<a>Golgari Rot Farm</a><br>1 &#10;&#10;		<a>Graven Cairns</a><br>1 &#10;&#10;		<a>Gruul Turf</a><br>1 &#10;&#10;		<a>Kessig Wolf Run</a><br>1 &#10;&#10;		<a>Maze of Ith</a><br>2 &#10;&#10;		<a>Mountain</a><br>1 &#10;&#10;		<a>Mystifying Maze</a><br>1 &#10;&#10;		<a>Overgrown Tomb</a><br>1 &#10;&#10;		<a>Phyrexian Tower</a><br>1 &#10;&#10;		<a>Raging Ravine</a><br>1 &#10;&#10;		<a>Rakdos Carnarium</a><br>1 &#10;&#10;		<a>Rootbound Crag</a><br>1 &#10;&#10;		<a>Skarrg, the Rage Pits</a><br>1 &#10;&#10;		<a>Stensia Bloodhall</a><br>1 &#10;&#10;		<a>Stomping Ground</a><br>3 &#10;&#10;		<a>Swamp</a><br>1 &#10;&#10;		<a>Taiga</a><br>1 &#10;&#10;		<a>Twilight Mire</a><br>1 &#10;&#10;		<a>Urborg, Tomb of Yawgmoth</a><br>1 &#10;&#10;		<a>Verdant Catacombs</a><br>1 &#10;&#10;		<a>Volrath's Stronghold</a><br>1 &#10;&#10;		<a>Wooded Foothills</a><br>1 &#10;&#10;		<a>Woodland Cemetery</a><br><hr>40 lands<br><br>1 &#10;&#10;		<a>Bloodline Keeper</a><br><a>Lord of Lineage</a><br>1 &#10;&#10;		<a>Cosmic Horror</a><br>1 &#10;&#10;		<a>Creakwood Liege</a><br>1 &#10;&#10;		<a>Creepy Doll</a><br>1 &#10;&#10;		<a>Daybreak Ranger</a><br><a>Nightfall Predator</a><br>1 &#10;&#10;		<a>Doomed Necromancer</a><br>1 &#10;&#10;		<a>Entrails Feaster</a><br>1 &#10;&#10;		<a>Frankenstein's Monster</a><br>1 &#10;&#10;		<a>Garruk Relentless</a><br><a>Garruk, the Veil-Cursed</a><br>1 &#10;&#10;		<a>Grave Titan</a><br>1 &#10;&#10;		<a>Greater Werewolf</a><br>1 &#10;&#10;		<a>Headless Horseman</a><br>1 &#10;&#10;		<a>Instigator Gang</a><br><a>Wildblood Pack</a><br>1 &#10;&#10;		<a>Kessig Cagebreakers</a><br>1 &#10;&#10;		<a>Kruin Outlaw</a><br><a>Terror of Kruin Pass</a><br>1 &#10;&#10;		<a>Lesser Werewolf</a><br>1 &#10;&#10;		<a>Living Wall</a><br>1 &#10;&#10;		<a>Master of the Hunt</a><br>1 &#10;&#10;		<a>Master of the Wild Hunt</a><br>1 &#10;&#10;		<a>Mayor of Avabruck</a><br><a>Howlpack Alpha</a><br>1 &#10;&#10;		<a>Plaguebearer</a><br>1 &#10;&#10;		<a>Scavenging Ooze</a><br>1 &#10;&#10;		<a>Splinterfright</a><br>1 &#10;&#10;		<a>Stigma Lasher</a><br>1 &#10;&#10;		<a>Tattermunge Witch</a><br>1 &#10;&#10;		<a>The Fallen</a><br>1 &#10;&#10;		<a>Withered Wretch</a><br>1 &#10;&#10;		<a>Wolfbriar Elemental</a><br>1 &#10;&#10;		<a>Wort, the Raidmother</a><br><hr>29 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>All Hallow's Eve</a><br>1 &#10;&#10;		<a>Bad Moon</a><br>1 &#10;&#10;		<a>Beast Within</a><br>1 &#10;&#10;		<a>Berserk</a><br>1 &#10;&#10;		<a>Conspiracy</a><br>1 &#10;&#10;		<a>Demonic Collusion</a><br>1 &#10;&#10;		<a>Doubling Season</a><br>1 &#10;&#10;		<a>Full Moon's Rise</a><br>1 &#10;&#10;		<a>Grave Pact</a><br>1 &#10;&#10;		<a>Gravestorm</a><br>1 &#10;&#10;		<a>Grim Feast</a><br>1 &#10;&#10;		<a>Grimoire of the Dead</a><br>1 &#10;&#10;		<a>Howl from Beyond</a><br>1 &#10;&#10;		<a>Life from the Loam</a><br>1 &#10;&#10;		<a>Liliana Vess</a><br>1 &#10;&#10;		<a>Living Death</a><br>1 &#10;&#10;		<a>Macabre Waltz</a><br>1 &#10;&#10;		<a>Moonmist</a><br>1 &#10;&#10;		<a>Oversold Cemetery</a><br>1 &#10;&#10;		<a>Parallel Lives</a><br>1 &#10;&#10;		<a>Phyrexian Reclamation</a><br>1 &#10;&#10;		<a>Rings of Brighthearth</a><br>1 &#10;&#10;		<a>Spider Spawning</a><br>1 &#10;&#10;		<a>Terror</a><br>1 &#10;&#10;		<a>Thousand-Year Elixir</a><br>1 &#10;&#10;		<a>Twilight's Call</a><br>1 &#10;&#10;		<a>Umbral Mantle</a><br>1 &#10;&#10;		<a>Underworld Dreams</a><br>1 &#10;&#10;		<a>Worm Harvest</a><br>1 &#10;&#10;		<a>Wound Reflection</a><br><hr>30 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                <img alt="Xira Arien" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Xira%20Arien&amp;options=">&#10;              </div>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;            </div></td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Cassidy Silver's Arien's Werewolf Conspiracy</h2>
+<p class="archive-deck-subtitle">Commander</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (99)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>40 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Badlands">Badlands</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bayou">Bayou</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Crypt">Blood Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodstained+Mire">Bloodstained Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bojuka+Bog">Bojuka Bog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cabal+Coffers">Cabal Coffers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Command+Tower">Command Tower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragonskull+Summit">Dragonskull Summit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire-Lit+Thicket">Fire-Lit Thicket</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gaea%27s+Cradle">Gaea's Cradle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghost+Quarter">Ghost Quarter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golgari+Rot+Farm">Golgari Rot Farm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Graven+Cairns">Graven Cairns</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gruul+Turf">Gruul Turf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kessig+Wolf+Run">Kessig Wolf Run</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Maze+of+Ith">Maze of Ith</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mystifying+Maze">Mystifying Maze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phyrexian+Tower">Phyrexian Tower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raging+Ravine">Raging Ravine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rakdos+Carnarium">Rakdos Carnarium</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rootbound+Crag">Rootbound Crag</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skarrg%2C+the+Rage+Pits">Skarrg, the Rage Pits</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stensia+Bloodhall">Stensia Bloodhall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Taiga">Taiga</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twilight+Mire">Twilight Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urborg%2C+Tomb+of+Yawgmoth">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volrath%27s+Stronghold">Volrath's Stronghold</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wooded+Foothills">Wooded Foothills</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Woodland+Cemetery">Woodland Cemetery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>29 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodline+Keeper+%2F%2F+Lord+of+Lineage">Bloodline Keeper // Lord of Lineage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cosmic+Horror">Cosmic Horror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Creakwood+Liege">Creakwood Liege</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Creepy+Doll">Creepy Doll</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Daybreak+Ranger+%2F%2F+Nightfall+Predator">Daybreak Ranger // Nightfall Predator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Doomed+Necromancer">Doomed Necromancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Entrails+Feaster">Entrails Feaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frankenstein%27s+Monster">Frankenstein's Monster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Garruk+Relentless+%2F%2F+Garruk%2C+the+Veil-Cursed">Garruk Relentless // Garruk, the Veil-Cursed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grave+Titan">Grave Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Greater+Werewolf">Greater Werewolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Headless+Horseman">Headless Horseman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Instigator+Gang+%2F%2F+Wildblood+Pack">Instigator Gang // Wildblood Pack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kessig+Cagebreakers">Kessig Cagebreakers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kruin+Outlaw+%2F%2F+Terror+of+Kruin+Pass">Kruin Outlaw // Terror of Kruin Pass</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lesser+Werewolf">Lesser Werewolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Living+Wall">Living Wall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Master+of+the+Hunt">Master of the Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Master+of+the+Wild+Hunt">Master of the Wild Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mayor+of+Avabruck+%2F%2F+Howlpack+Alpha">Mayor of Avabruck // Howlpack Alpha</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plaguebearer">Plaguebearer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scavenging+Ooze">Scavenging Ooze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Splinterfright">Splinterfright</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stigma+Lasher">Stigma Lasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tattermunge+Witch">Tattermunge Witch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=The+Fallen">The Fallen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Withered+Wretch">Withered Wretch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wolfbriar+Elemental">Wolfbriar Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wort%2C+the+Raidmother">Wort, the Raidmother</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>30 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=All+Hallow%27s+Eve">All Hallow's Eve</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bad+Moon">Bad Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beast+Within">Beast Within</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Berserk">Berserk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Conspiracy">Conspiracy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demonic+Collusion">Demonic Collusion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Doubling+Season">Doubling Season</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Full+Moon%27s+Rise">Full Moon's Rise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grave+Pact">Grave Pact</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gravestorm">Gravestorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Feast">Grim Feast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grimoire+of+the+Dead">Grimoire of the Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Howl+from+Beyond">Howl from Beyond</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Life+from+the+Loam">Life from the Loam</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Liliana+Vess">Liliana Vess</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Living+Death">Living Death</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Macabre+Waltz">Macabre Waltz</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moonmist">Moonmist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oversold+Cemetery">Oversold Cemetery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Parallel+Lives">Parallel Lives</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phyrexian+Reclamation">Phyrexian Reclamation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rings+of+Brighthearth">Rings of Brighthearth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spider+Spawning">Spider Spawning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terror">Terror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thousand-Year+Elixir">Thousand-Year Elixir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twilight%27s+Call">Twilight's Call</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umbral+Mantle">Umbral Mantle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Underworld+Dreams">Underworld Dreams</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Worm+Harvest">Worm Harvest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wound+Reflection">Wound Reflection</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailydeck829x1.dek?x=mtg/daily/deck/829&amp;decknum=1">Download Magic Online deck</a></p>
+</section>

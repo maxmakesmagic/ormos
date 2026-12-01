@@ -219,16 +219,56 @@ Let's start over. With one card.
 
 Putting that card into a complicated machine labelled "Twitter", @[rtassicker](http://twitter.com/rtassicker) got the following deck.
 
-Djinn Snowball 
-
-Designed by Twitter
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20100413212503/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/activity/425&decknum=1) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>4 &#10;                            <a>Crumbling Necropolis</a><br>4 &#10;                            <a>Halimar Depths</a><br>10 &#10;                            <a>Island</a><br>3 &#10;                            <a>Mountain</a><br>4 &#10;                            <a>Scalding Tarn</a><br><hr>25 lands<br><br><br>4 &#10;                            <a>Djinn of Wishes</a><br>1 &#10;                            <a>Emrakul, the Aeons Torn</a><br>1 &#10;                            <a>Kozilek, Butcher of Truth</a><br>4 &#10;                            <a>Sage Owl</a><br>1 &#10;                            <a>Ulamog, the Infinite Gyre</a><br><hr>11 creatures</td>&#10;                <td>3 &#10;                            <a>Cruel Ultimatum</a><br>1 &#10;                            <a>Darksteel Colossus</a><br>3 &#10;                            <a>Dreamstone Hedron</a><br>4 &#10;                            <a>Fabricate</a><br>1 &#10;                            <a>Mirror of Fate</a><br>4 &#10;                            <a>Ponder</a><br>2 &#10;                            <a>Selective Memory</a><br>2 &#10;                            <a>Splinter Twin</a><br><hr>20 other spells<br><br><br>4 &#10;                              <a>Jace, the Mind Sculptor</a><br><hr>4 planeswalkers</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <img id="bigcard_1" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;multiverseid=10100000&amp;type=card">&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Djinn Snowball</h2>
+<p class="archive-deck-subtitle">Designed by Twitter</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crumbling+Necropolis">Crumbling Necropolis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Halimar+Depths">Halimar Depths</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Djinn+of+Wishes">Djinn of Wishes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Emrakul%2C+the+Aeons+Torn">Emrakul, the Aeons Torn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kozilek%2C+Butcher+of+Truth">Kozilek, Butcher of Truth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sage+Owl">Sage Owl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ulamog%2C+the+Infinite+Gyre">Ulamog, the Infinite Gyre</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cruel+Ultimatum">Cruel Ultimatum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darksteel+Colossus">Darksteel Colossus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dreamstone+Hedron">Dreamstone Hedron</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fabricate">Fabricate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mirror+of+Fate">Mirror of Fate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ponder">Ponder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selective+Memory">Selective Memory</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Splinter+Twin">Splinter Twin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 planeswalkers</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+the+Mind+Sculptor">Jace, the Mind Sculptor</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  

@@ -217,230 +217,119 @@ Hill 2, Kibler 1
 
 After the match, Kibler was disappointed with the second game, which he said he “didn’t play well on a number of levels.” Of course, he’s still in great position with only one loss in nine rounds. Meanwhile, Hill is now the only undefeated player in the room.
 
-#### Zac Hill
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Bull Cerodon](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBull%5D+%5BCerodon%5D) 1 [Prince of Thralls](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrince%5D+%5Bof%5D+%5BThralls%5D) 1 [Wild Nacatl](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BNacatl%5D) 1 [Faerie Mechanist](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMechanist%5D) 1 [Esper Cormorants](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCormorants%5D) 1 [Worldheart Phoenix](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldheart%5D+%5BPhoenix%5D) 1 [Kathari Remnant](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BRemnant%5D) 1 [Pale Recluse](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPale%5D+%5BRecluse%5D) 1 [Skyclaw Thrash](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyclaw%5D+%5BThrash%5D) 1 [Spellbound Dragon](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbound%5D+%5BDragon%5D) 1 [Putrid Leech](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BLeech%5D) 1 [Stun Sniper](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStun%5D+%5BSniper%5D) 1 [Jund Sojourners](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BSojourners%5D) 
-
-##### Sorcery (3)
-
-1 [Covenant of Minds](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovenant%5D+%5Bof%5D+%5BMinds%5D) 1 [Conflux](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflux%5D) 1 [Wretched Banquet](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### Instant (2)
-
-1 [Resounding Silence](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BSilence%5D) 1 [Path to Exile](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### Artifact (5)
-
-1 [Obelisk of Jund](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BJund%5D) 2 [Armillary Sphere](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmillary%5D+%5BSphere%5D) 2 [Cumber Stone](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCumber%5D+%5BStone%5D) 
-
-##### Land (19)
-
-1 [Forest](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Swamp](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Arcane Sanctum](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BSanctum%5D) 1 [Rupture Spire](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D) 
-
-42 Cards 
-
-##### White (2)
-
-1 [Resounding Silence](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BSilence%5D) 1 [Path to Exile](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### Blue (4)
-
-1 [Faerie Mechanist](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMechanist%5D) 1 [Covenant of Minds](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovenant%5D+%5Bof%5D+%5BMinds%5D) 2 [Cumber Stone](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCumber%5D+%5BStone%5D) 
-
-##### Black (1)
-
-1 [Wretched Banquet](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### Red (1)
-
-1 [Worldheart Phoenix](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldheart%5D+%5BPhoenix%5D) 
-
-##### Green (1)
-
-1 [Wild Nacatl](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BNacatl%5D) 
-
-##### Multi colored (11)
-
-1 [Bull Cerodon](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBull%5D+%5BCerodon%5D) 1 [Prince of Thralls](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrince%5D+%5Bof%5D+%5BThralls%5D) 1 [Esper Cormorants](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCormorants%5D) 1 [Kathari Remnant](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BRemnant%5D) 1 [Pale Recluse](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPale%5D+%5BRecluse%5D) 1 [Skyclaw Thrash](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyclaw%5D+%5BThrash%5D) 1 [Spellbound Dragon](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbound%5D+%5BDragon%5D) 1 [Putrid Leech](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BLeech%5D) 1 [Stun Sniper](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStun%5D+%5BSniper%5D) 1 [Jund Sojourners](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BSojourners%5D) 1 [Conflux](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflux%5D) 
-
-##### Colorless (22)
-
-1 [Forest](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Swamp](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Arcane Sanctum](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BSanctum%5D) 1 [Rupture Spire](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D) 1 [Obelisk of Jund](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BJund%5D) 2 [Armillary Sphere](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmillary%5D+%5BSphere%5D) 
-
-42 Cards 
-
-##### 1 (3)
-
-1 [Wild Nacatl](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BNacatl%5D) 1 [Path to Exile](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 1 [Wretched Banquet](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### 2 (4)
-
-1 [Putrid Leech](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BLeech%5D) 1 [Stun Sniper](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStun%5D+%5BSniper%5D) 2 [Armillary Sphere](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmillary%5D+%5BSphere%5D) 
-
-##### 3 (2)
-
-1 [Jund Sojourners](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BSojourners%5D) 1 [Obelisk of Jund](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BJund%5D) 
-
-##### 4 (7)
-
-1 [Faerie Mechanist](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMechanist%5D) 1 [Esper Cormorants](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCormorants%5D) 1 [Worldheart Phoenix](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldheart%5D+%5BPhoenix%5D) 1 [Kathari Remnant](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BRemnant%5D) 1 [Resounding Silence](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BSilence%5D) 2 [Cumber Stone](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCumber%5D+%5BStone%5D) 
-
-##### 5 (3)
-
-1 [Skyclaw Thrash](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyclaw%5D+%5BThrash%5D) 1 [Spellbound Dragon](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbound%5D+%5BDragon%5D) 1 [Covenant of Minds](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovenant%5D+%5Bof%5D+%5BMinds%5D) 
-
-##### 6 (2)
-
-1 [Bull Cerodon](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBull%5D+%5BCerodon%5D) 1 [Pale Recluse](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPale%5D+%5BRecluse%5D) 
-
-##### 8 (2)
-
-1 [Prince of Thralls](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrince%5D+%5Bof%5D+%5BThralls%5D) 1 [Conflux](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflux%5D) 
-
-23 Cards 
-
-##### Common (30)
-
-1 [Forest](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Swamp](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Rupture Spire](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D) 1 [Wild Nacatl](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BNacatl%5D) 1 [Faerie Mechanist](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMechanist%5D) 1 [Esper Cormorants](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCormorants%5D) 1 [Pale Recluse](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPale%5D+%5BRecluse%5D) 1 [Putrid Leech](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BLeech%5D) 1 [Jund Sojourners](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BSojourners%5D) 1 [Obelisk of Jund](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BJund%5D) 1 [Resounding Silence](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BSilence%5D) 2 [Armillary Sphere](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmillary%5D+%5BSphere%5D) 1 [Path to Exile](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 1 [Wretched Banquet](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### Uncommon (8)
-
-1 [Arcane Sanctum](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BSanctum%5D) 1 [Bull Cerodon](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBull%5D+%5BCerodon%5D) 1 [Worldheart Phoenix](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldheart%5D+%5BPhoenix%5D) 1 [Kathari Remnant](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BRemnant%5D) 1 [Skyclaw Thrash](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyclaw%5D+%5BThrash%5D) 1 [Stun Sniper](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStun%5D+%5BSniper%5D) 2 [Cumber Stone](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCumber%5D+%5BStone%5D) 
-
-##### Rare (3)
-
-1 [Spellbound Dragon](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbound%5D+%5BDragon%5D) 1 [Covenant of Minds](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovenant%5D+%5Bof%5D+%5BMinds%5D) 1 [Conflux](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflux%5D) 
-
-##### Mythic (1)
-
-1 [Prince of Thralls](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrince%5D+%5Bof%5D+%5BThralls%5D) 
-
-42 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20090606000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcane+Sanctum)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Path+to+Exile)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conflux)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:28:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Arcane Sanctum";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rupture Spire";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Bull Cerodon";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Prince of Thralls";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Wild Nacatl";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Faerie Mechanist";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Esper Cormorants";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Worldheart Phoenix";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kathari Remnant";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Pale Recluse";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Skyclaw Thrash";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Spellbound Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Putrid Leech";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Stun Sniper";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Jund Sojourners";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Obelisk of Jund";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Resounding Silence";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Covenant of Minds";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Armillary Sphere";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Path to Exile";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cumber Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Conflux";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wretched Banquet";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### Brian Kibler
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Grixis Battlemage](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BBattlemage%5D) 1 [Goblin Deathraiders](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDeathraiders%5D) 1 [Kresh the Bloodbraided](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKresh%5D+%5Bthe%5D+%5BBloodbraided%5D) 2 [Pestilent Kathari](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestilent%5D+%5BKathari%5D) 2 [Canyon Minotaur](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BMinotaur%5D) 1 [Igneous Pouncer](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgneous%5D+%5BPouncer%5D) 2 [Kathari Bomber](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BBomber%5D) 1 [Singe-Mind Ogre](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinge-Mind%5D+%5BOgre%5D) 2 [Sewn-Eye Drake](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewn-Eye%5D+%5BDrake%5D) 1 [Giant Ambush Beetle](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BAmbush%5D+%5BBeetle%5D) 1 [Jund Sojourners](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BSojourners%5D) 
-
-##### Sorcery (4)
-
-1 [Bone Splinters](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 1 [Absorb Vis](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D+%5BVis%5D) 2 [Wretched Banquet](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### Instant (4)
-
-1 [Branching Bolt](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranching%5D+%5BBolt%5D) 2 [Jund Charm](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BCharm%5D) 1 [Dark Temper](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 
-
-##### Land (17)
-
-3 [Forest](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Grixis Panorama](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BPanorama%5D) 1 [Rupture Spire](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D) 
-
-40 Cards 
-
-##### Black (7)
-
-1 [Grixis Battlemage](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BBattlemage%5D) 2 [Pestilent Kathari](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestilent%5D+%5BKathari%5D) 1 [Bone Splinters](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 1 [Absorb Vis](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D+%5BVis%5D) 2 [Wretched Banquet](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### Red (3)
-
-2 [Canyon Minotaur](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BMinotaur%5D) 1 [Dark Temper](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 
-
-##### Multi colored (13)
-
-1 [Goblin Deathraiders](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDeathraiders%5D) 1 [Kresh the Bloodbraided](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKresh%5D+%5Bthe%5D+%5BBloodbraided%5D) 1 [Igneous Pouncer](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgneous%5D+%5BPouncer%5D) 2 [Kathari Bomber](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BBomber%5D) 1 [Singe-Mind Ogre](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinge-Mind%5D+%5BOgre%5D) 2 [Sewn-Eye Drake](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewn-Eye%5D+%5BDrake%5D) 1 [Giant Ambush Beetle](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BAmbush%5D+%5BBeetle%5D) 1 [Jund Sojourners](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BSojourners%5D) 1 [Branching Bolt](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranching%5D+%5BBolt%5D) 2 [Jund Charm](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BCharm%5D) 
-
-##### Colorless (17)
-
-3 [Forest](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Grixis Panorama](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BPanorama%5D) 1 [Rupture Spire](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Bone Splinters](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 2 [Wretched Banquet](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### 2 (1)
-
-1 [Goblin Deathraiders](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDeathraiders%5D) 
-
-##### 3 (10)
-
-1 [Grixis Battlemage](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BBattlemage%5D) 2 [Pestilent Kathari](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestilent%5D+%5BKathari%5D) 2 [Kathari Bomber](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BBomber%5D) 1 [Jund Sojourners](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BSojourners%5D) 1 [Branching Bolt](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranching%5D+%5BBolt%5D) 2 [Jund Charm](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BCharm%5D) 1 [Dark Temper](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 
-
-##### 4 (5)
-
-2 [Canyon Minotaur](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BMinotaur%5D) 1 [Singe-Mind Ogre](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinge-Mind%5D+%5BOgre%5D) 2 [Sewn-Eye Drake](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewn-Eye%5D+%5BDrake%5D) 
-
-##### 5 (2)
-
-1 [Kresh the Bloodbraided](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKresh%5D+%5Bthe%5D+%5BBloodbraided%5D) 1 [Giant Ambush Beetle](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BAmbush%5D+%5BBeetle%5D) 
-
-##### 6 (1)
-
-1 [Igneous Pouncer](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgneous%5D+%5BPouncer%5D) 
-
-##### 7 (1)
-
-1 [Absorb Vis](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D+%5BVis%5D) 
-
-23 Cards 
-
-##### Common (35)
-
-3 [Forest](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Grixis Panorama](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BPanorama%5D) 1 [Rupture Spire](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D) 1 [Goblin Deathraiders](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDeathraiders%5D) 2 [Pestilent Kathari](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestilent%5D+%5BKathari%5D) 2 [Canyon Minotaur](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BMinotaur%5D) 1 [Igneous Pouncer](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgneous%5D+%5BPouncer%5D) 2 [Kathari Bomber](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BBomber%5D) 1 [Singe-Mind Ogre](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinge-Mind%5D+%5BOgre%5D) 2 [Sewn-Eye Drake](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewn-Eye%5D+%5BDrake%5D) 1 [Jund Sojourners](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BSojourners%5D) 1 [Bone Splinters](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 1 [Branching Bolt](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranching%5D+%5BBolt%5D) 1 [Absorb Vis](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D+%5BVis%5D) 2 [Wretched Banquet](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 1 [Dark Temper](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 
-
-##### Uncommon (4)
-
-1 [Grixis Battlemage](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BBattlemage%5D) 1 [Giant Ambush Beetle](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BAmbush%5D+%5BBeetle%5D) 2 [Jund Charm](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BCharm%5D) 
-
-##### Mythic (1)
-
-1 [Kresh the Bloodbraided](https://web.archive.org/web/20090606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKresh%5D+%5Bthe%5D+%5BBloodbraided%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20090606000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Ambush+Beetle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Absorb+Vis)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rupture+Spire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Canyon+Minotaur)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jund+Charm)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Grixis Panorama";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rupture Spire";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Grixis Battlemage";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Goblin Deathraiders";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Kresh the Bloodbraided";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Pestilent Kathari";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Canyon Minotaur";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Igneous Pouncer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kathari Bomber";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Singe-Mind Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sewn-Eye Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Giant Ambush Beetle";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Jund Sojourners";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bone Splinters";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Branching Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Jund Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Absorb Vis";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wretched Banquet";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Temper";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="zac_hill">
+<h2>Zac Hill</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (42)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBull%5D+%5BCerodon%5D">Bull Cerodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrince%5D+%5Bof%5D+%5BThralls%5D">Prince of Thralls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BNacatl%5D">Wild Nacatl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMechanist%5D">Faerie Mechanist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCormorants%5D">Esper Cormorants</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldheart%5D+%5BPhoenix%5D">Worldheart Phoenix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BRemnant%5D">Kathari Remnant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPale%5D+%5BRecluse%5D">Pale Recluse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyclaw%5D+%5BThrash%5D">Skyclaw Thrash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbound%5D+%5BDragon%5D">Spellbound Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BLeech%5D">Putrid Leech</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStun%5D+%5BSniper%5D">Stun Sniper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BSojourners%5D">Jund Sojourners</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovenant%5D+%5Bof%5D+%5BMinds%5D">Covenant of Minds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflux%5D">Conflux</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D">Wretched Banquet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BSilence%5D">Resounding Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D">Path to Exile</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BJund%5D">Obelisk of Jund</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmillary%5D+%5BSphere%5D">Armillary Sphere</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCumber%5D+%5BStone%5D">Cumber Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (19)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BSanctum%5D">Arcane Sanctum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D">Rupture Spire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="brian_kibler">
+<h2>Brian Kibler</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BBattlemage%5D">Grixis Battlemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDeathraiders%5D">Goblin Deathraiders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKresh%5D+%5Bthe%5D+%5BBloodbraided%5D">Kresh the Bloodbraided</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestilent%5D+%5BKathari%5D">Pestilent Kathari</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BMinotaur%5D">Canyon Minotaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgneous%5D+%5BPouncer%5D">Igneous Pouncer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BBomber%5D">Kathari Bomber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinge-Mind%5D+%5BOgre%5D">Singe-Mind Ogre</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewn-Eye%5D+%5BDrake%5D">Sewn-Eye Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BAmbush%5D+%5BBeetle%5D">Giant Ambush Beetle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BSojourners%5D">Jund Sojourners</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D">Bone Splinters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D+%5BVis%5D">Absorb Vis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D">Wretched Banquet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranching%5D+%5BBolt%5D">Branching Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BCharm%5D">Jund Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D">Dark Temper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BPanorama%5D">Grixis Panorama</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D">Rupture Spire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

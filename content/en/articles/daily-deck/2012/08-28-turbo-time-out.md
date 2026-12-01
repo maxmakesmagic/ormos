@@ -105,17 +105,67 @@ The strategy I am speaking of has developed the more common label of "TurboFog."
 
 This particular list has all three of those elements and turns the draw into its win condition, saving space in the list. You see, early on, this list just wants to sit back, cast Ponder, and play mana. At some point, a Howling Mine effect gets played, like Rites of Flourishing, and the deck's card-advantage engine is online. At this point, the deck just wants to mitigate damage for the rest of the game while deploying more Howling Mine effects. After turns of casting Fogs and drawing cards, the deck ends the game by casting a big Blue Sun's Zenith at its opponent, decking him or her in the process. The deck certainly attracts a specific crowd, but whether you fall in that crowd or not, some practice against this before your next Friday Night **Magic** might not be a bad idea.
 
-Tonett's Turbo Fog 
-
-Standard – 4–0, Magic Online Daily, Week of August 6
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120828000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/1047&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120828000000/http://www.wizards.com/magic/mtgdailydeck1047x1.dek?x=mtg/daily/deck/1047&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Copperline Gorge</a><br>1 &#10;&#10;		<a>Desolate Lighthouse</a><br>3 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Hinterland Harbor</a><br>7 &#10;&#10;		<a>Island</a><br>1 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Sulfur Falls</a><br><hr>24 lands<br><br>1 &#10;&#10;		<a>Snapcaster Mage</a><br><hr>1 creature<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Beast Within</a><br>2 &#10;&#10;		<a>Blasphemous Act</a><br>2 &#10;&#10;		<a>Blue Sun's Zenith</a><br>2 &#10;&#10;		<a>Blunt the Assault</a><br>1 &#10;&#10;		<a>Clinging Mists</a><br>1 &#10;&#10;		<a>Dissipate</a><br>4 &#10;&#10;		<a>Fog</a><br>2 &#10;&#10;		<a>Moonmist</a><br>2 &#10;&#10;		<a>Mystic Retrieval</a><br>2 &#10;&#10;		<a>Otherworld Atlas</a><br>4 &#10;&#10;		<a>Ponder</a><br>3 &#10;&#10;		<a>Pristine Talisman</a><br>4 &#10;&#10;		<a>Rites of Flourishing</a><br>4 &#10;&#10;		<a>Think Twice</a><br><hr>35 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;                <div>&#10;                  <b>&#10;                    <i>Sideboard</i>&#10;                  </b>&#10;                </div>2 &#10;&#10;		<a>Ancient Grudge</a><br>1 &#10;&#10;		<a>Blunt the Assault</a><br>1 &#10;&#10;		<a>Dissipate</a><br>2 &#10;&#10;		<a>Jace, Memory Adept</a><br>1 &#10;&#10;		<a>Moonmist</a><br>2 &#10;&#10;		<a>Negate</a><br>4 &#10;&#10;		<a>Whipflare</a><br>2 &#10;&#10;		<a>Witchbane Orb</a><br><hr>15 sideboard cards<br><br></div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Tonett's Turbo Fog</h2>
+<p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily, Week of August 6</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Copperline+Gorge">Copperline Gorge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Desolate+Lighthouse">Desolate Lighthouse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hinterland+Harbor">Hinterland Harbor</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Falls">Sulfur Falls</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>1 creature</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snapcaster+Mage">Snapcaster Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>35 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beast+Within">Beast Within</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blasphemous+Act">Blasphemous Act</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blue+Sun%27s+Zenith">Blue Sun's Zenith</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blunt+the+Assault">Blunt the Assault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Clinging+Mists">Clinging Mists</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dissipate">Dissipate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fog">Fog</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moonmist">Moonmist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mystic+Retrieval">Mystic Retrieval</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Otherworld+Atlas">Otherworld Atlas</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ponder">Ponder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pristine+Talisman">Pristine Talisman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rites+of+Flourishing">Rites of Flourishing</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Think+Twice">Think Twice</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Grudge">Ancient Grudge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blunt+the+Assault">Blunt the Assault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dissipate">Dissipate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+Memory+Adept">Jace, Memory Adept</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moonmist">Moonmist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whipflare">Whipflare</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Witchbane+Orb">Witchbane Orb</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailydeck1047x1.dek?x=mtg/daily/deck/1047&amp;decknum=1">Download Magic Online deck</a></p>
+</section>

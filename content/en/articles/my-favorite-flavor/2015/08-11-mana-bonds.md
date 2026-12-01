@@ -121,115 +121,66 @@ These four Nissa-related cards provide some much-needed support and give us anot
 
 Here's a draft of the deck, tweaked for maximum Nissa shenanigans:
 
-#### Mana Bonds
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Nissa, Worldwaker](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 
-
-##### Creature (11)
-
-1 [Nissa, Vastwood Seer](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 1 [Kamahl, Fist of Krosa](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 1 [Jolrael, Empress of Beasts](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael,%5D+%5BEmpress%5D+%5Bof%5D+%5BBeasts%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 2 [Rampaging Baloths](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BBaloths%5D) 1 [Zendikar Incarnate](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZendikar%5D+%5BIncarnate%5D) 1 [Soul of Zendikar](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### Sorcery (14)
-
-1 [Boundless Realms](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoundless%5D+%5BRealms%5D) 4 [Animist's Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimist%5D+%5BAwakening%5D) 4 [Nissa's Pilgrimage](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BPilgrimage%5D) 2 [Rude Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 3 [Nissa's Expedition](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BExpedition%5D) 
-
-##### Artifact (2)
-
-1 [Sword of the Animist](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BAnimist%5D) 1 [Sensei's Divining Top](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Enchantment (6)
-
-2 [Zendikar's Roil](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZendikar%5D+%5BRoil%5D) 2 [Elemental Bond](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BBond%5D) 2 [Earth Surge](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarth%5D+%5BSurge%5D) 
-
-##### Land (26)
-
-24 [Forest](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Green (31)
-
-1 [Nissa, Vastwood Seer](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 1 [Nissa, Worldwaker](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 1 [Kamahl, Fist of Krosa](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 1 [Jolrael, Empress of Beasts](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael,%5D+%5BEmpress%5D+%5Bof%5D+%5BBeasts%5D) 1 [Boundless Realms](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoundless%5D+%5BRealms%5D) 4 [Animist's Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimist%5D+%5BAwakening%5D) 4 [Nissa's Pilgrimage](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BPilgrimage%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 2 [Rude Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 2 [Zendikar's Roil](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZendikar%5D+%5BRoil%5D) 3 [Nissa's Expedition](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BExpedition%5D) 2 [Elemental Bond](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BBond%5D) 2 [Earth Surge](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarth%5D+%5BSurge%5D) 2 [Rampaging Baloths](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BBaloths%5D) 1 [Soul of Zendikar](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### Multi colored (1)
-
-1 [Zendikar Incarnate](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZendikar%5D+%5BIncarnate%5D) 
-
-##### Colorless (28)
-
-1 [Sword of the Animist](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BAnimist%5D) 1 [Sensei's Divining Top](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 24 [Forest](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (9)
-
-4 [Animist's Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimist%5D+%5BAwakening%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 1 [Sensei's Divining Top](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (1)
-
-1 [Sword of the Animist](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BAnimist%5D) 
-
-##### 3 (7)
-
-1 [Nissa, Vastwood Seer](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 4 [Nissa's Pilgrimage](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BPilgrimage%5D) 2 [Elemental Bond](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BBond%5D) 
-
-##### 4 (3)
-
-2 [Earth Surge](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarth%5D+%5BSurge%5D) 1 [Zendikar Incarnate](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZendikar%5D+%5BIncarnate%5D) 
-
-##### 5 (9)
-
-1 [Nissa, Worldwaker](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 1 [Jolrael, Empress of Beasts](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael,%5D+%5BEmpress%5D+%5Bof%5D+%5BBeasts%5D) 2 [Rude Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 2 [Zendikar's Roil](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZendikar%5D+%5BRoil%5D) 3 [Nissa's Expedition](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BExpedition%5D) 
-
-##### 6 (4)
-
-1 [Kamahl, Fist of Krosa](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 2 [Rampaging Baloths](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BBaloths%5D) 1 [Soul of Zendikar](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### 7 (1)
-
-1 [Boundless Realms](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoundless%5D+%5BRealms%5D) 
-
-34 Cards 
-
-##### Common (35)
-
-1 [Jolrael, Empress of Beasts](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael,%5D+%5BEmpress%5D+%5Bof%5D+%5BBeasts%5D) 4 [Nissa's Pilgrimage](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BPilgrimage%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 24 [Forest](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (8)
-
-2 [Zendikar's Roil](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZendikar%5D+%5BRoil%5D) 3 [Nissa's Expedition](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BExpedition%5D) 2 [Elemental Bond](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BBond%5D) 1 [Zendikar Incarnate](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZendikar%5D+%5BIncarnate%5D) 
-
-##### Rare (11)
-
-1 [Kamahl, Fist of Krosa](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 1 [Sword of the Animist](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BAnimist%5D) 1 [Boundless Realms](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoundless%5D+%5BRealms%5D) 4 [Animist's Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimist%5D+%5BAwakening%5D) 2 [Rude Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 2 [Earth Surge](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarth%5D+%5BSurge%5D) 
-
-##### Mythic (6)
-
-1 [Nissa, Vastwood Seer](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 1 [Nissa, Worldwaker](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 2 [Rampaging Baloths](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BBaloths%5D) 1 [Soul of Zendikar](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BZendikar%5D) 1 [Sensei's Divining Top](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Vastwood+Seer)
-
-[Deal Another Hand](https://web.archive.org/web/20150811000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zendikar+Incarnate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elemental+Bond)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Animist%27s+Awakening)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
+<section class="archive-deck" data-deck id="mana_bonds">
+<h2>Mana Bonds</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D">Nissa, Worldwaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D">Nissa, Vastwood Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D">Kamahl, Fist of Krosa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael,%5D+%5BEmpress%5D+%5Bof%5D+%5BBeasts%5D">Jolrael, Empress of Beasts</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BBaloths%5D">Rampaging Baloths</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZendikar%5D+%5BIncarnate%5D">Zendikar Incarnate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BZendikar%5D">Soul of Zendikar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoundless%5D+%5BRealms%5D">Boundless Realms</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimist%5D+%5BAwakening%5D">Animist's Awakening</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BPilgrimage%5D">Nissa's Pilgrimage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D">Rude Awakening</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BExpedition%5D">Nissa's Expedition</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5Bthe%5D+%5BAnimist%5D">Sword of the Animist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZendikar%5D+%5BRoil%5D">Zendikar's Roil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BBond%5D">Elemental Bond</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarth%5D+%5BSurge%5D">Earth Surge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 With the right draw, this deck can kill very quickly. [Rude Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rude+Awakening) is going to be your go-to win condition most of the time, but Kamahl, Jolrael, and both versions of Nissa can do it as well. While these three legends never had the chance to meet up in the story, I like to think they would have gotten along. Both Kamahl and Jolrael spent large sections of their lives living alone in the deep woods, and Nissa would certainly relate to that choice.
 
@@ -239,103 +190,62 @@ Many of the best stories that this deck can tell play out when [Sword of the Ani
 
 Prefer more of a combo approach instead? Check this list out:
 
-#### Turbo Nissa
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-1 [Nissa, Worldwaker](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 1 [Garruk Wildspeaker](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-##### Creature (9)
-
-1 [Nissa, Vastwood Seer](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 1 [Oracle of Mul Daya](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOracle%5D+%5Bof%5D+%5BMul%5D+%5BDaya%5D) 1 [Kamahl, Fist of Krosa](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 
-
-##### Sorcery (12)
-
-4 [Animist's Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimist%5D+%5BAwakening%5D) 4 [Nissa's Pilgrimage](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BPilgrimage%5D) 4 [Rude Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 
-
-##### Artifact (4)
-
-4 [Horn of Greed](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BGreed%5D) 
-
-##### Enchantment (8)
-
-4 [Exploration](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 4 [Lifegift](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifegift%5D) 
-
-##### Land (25)
-
-3 [Island](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 22 [Forest](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Blue (1)
-
-1 [Meloku the Clouded Mirror](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 
-
-##### Green (30)
-
-1 [Nissa, Vastwood Seer](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 1 [Nissa, Worldwaker](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 1 [Oracle of Mul Daya](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOracle%5D+%5Bof%5D+%5BMul%5D+%5BDaya%5D) 1 [Kamahl, Fist of Krosa](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 1 [Garruk Wildspeaker](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 4 [Exploration](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 4 [Lifegift](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifegift%5D) 4 [Animist's Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimist%5D+%5BAwakening%5D) 4 [Nissa's Pilgrimage](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BPilgrimage%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Rude Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 
-
-##### Colorless (29)
-
-4 [Horn of Greed](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BGreed%5D) 3 [Island](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 22 [Forest](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Exploration](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 4 [Animist's Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimist%5D+%5BAwakening%5D) 
-
-##### 3 (18)
-
-1 [Nissa, Vastwood Seer](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 4 [Horn of Greed](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BGreed%5D) 4 [Lifegift](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifegift%5D) 4 [Nissa's Pilgrimage](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BPilgrimage%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 
-
-##### 4 (2)
-
-1 [Oracle of Mul Daya](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOracle%5D+%5Bof%5D+%5BMul%5D+%5BDaya%5D) 1 [Garruk Wildspeaker](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-##### 5 (6)
-
-1 [Nissa, Worldwaker](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 4 [Rude Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 
-
-##### 6 (1)
-
-1 [Kamahl, Fist of Krosa](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 
-
-35 Cards 
-
-##### Common (29)
-
-4 [Nissa's Pilgrimage](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BPilgrimage%5D) 3 [Island](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 22 [Forest](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Rare (28)
-
-1 [Meloku the Clouded Mirror](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 1 [Oracle of Mul Daya](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOracle%5D+%5Bof%5D+%5BMul%5D+%5BDaya%5D) 1 [Kamahl, Fist of Krosa](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 4 [Horn of Greed](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BGreed%5D) 4 [Exploration](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 4 [Lifegift](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifegift%5D) 4 [Animist's Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimist%5D+%5BAwakening%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Rude Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 
-
-##### Mythic (3)
-
-1 [Nissa, Vastwood Seer](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 1 [Nissa, Worldwaker](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 1 [Garruk Wildspeaker](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Vastwood+Seer)
-
-[Deal Another Hand](https://web.archive.org/web/20150811000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Animist%27s+Awakening)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Animist%27s+Awakening)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horn+of+Greed)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
+<section class="archive-deck" data-deck id="turbo_nissa">
+<h2>Turbo Nissa</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D">Nissa, Worldwaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D">Garruk Wildspeaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D">Nissa, Vastwood Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D">Meloku the Clouded Mirror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D">Azusa, Lost but Seeking</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOracle%5D+%5Bof%5D+%5BMul%5D+%5BDaya%5D">Oracle of Mul Daya</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D">Kamahl, Fist of Krosa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimist%5D+%5BAwakening%5D">Animist's Awakening</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BPilgrimage%5D">Nissa's Pilgrimage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D">Rude Awakening</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BGreed%5D">Horn of Greed</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D">Exploration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifegift%5D">Lifegift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The key card in this deck is [Horn of Greed](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horn+of+Greed). If you can get a couple of those going along with [Exploration](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploration) and [Oracle of Mul Daya](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Mul+Daya) or [Azusa, Lost but Seeking](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azusa%2C+Lost+but+Seeking), you'll be able to draw and play several lands each turn. Couple that with a [Lifegift](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifegift) or two and you can start to pull away even before you get them with [Rude Awakening](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rude+Awakening).
 

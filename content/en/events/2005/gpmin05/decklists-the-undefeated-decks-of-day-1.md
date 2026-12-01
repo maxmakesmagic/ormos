@@ -86,37 +86,134 @@ render_recovery:
   - Rending Vines
   occurrences: 60
 ---
-James Beltz 
+<section class="archive-deck" data-deck>
+<h2>James Beltz</h2>
+<p class="archive-deck-subtitle">GP Minneapolis Undefeated Day 1 Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Okina%2C+Temple+to+the+Grandfathers">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shizo%2C+Death%27s+Storehouse">Shizo, Death's Storehouse</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tendo+Ice+Bridge">Tendo Ice Bridge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ink-Eyes%2C+Servant+of+Oni">Ink-Eyes, Servant of Oni</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kagemaro%2C+First+to+Suffer">Kagemaro, First to Suffer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kokusho%2C+the+Evening+Star">Kokusho, the Evening Star</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Meloku+the+Clouded+Mirror">Meloku the Clouded Mirror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sakura-Tribe+Elder">Sakura-Tribe Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>23 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cranial+Extraction">Cranial Extraction</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Final+Judgment">Final Judgment</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gifts+Ungiven">Gifts Ungiven</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hideous+Laughter">Hideous Laughter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Horobi%27s+Whisper">Horobi's Whisper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kodama%27s+Reach">Kodama's Reach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sickening+Shoal">Sickening Shoal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wear+Away">Wear Away</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Choice+of+Damnations">Choice of Damnations</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cranial+Extraction">Cranial Extraction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hero%27s+Demise">Hero's Demise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Horobi%27s+Whisper">Horobi's Whisper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kodama+of+the+North+Tree">Kodama of the North Tree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Meloku+the+Clouded+Mirror">Meloku the Clouded Mirror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nezumi+Graverobber">Nezumi Graverobber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wear+Away">Wear Away</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgeventgpmin05d1decksx1.dek?x=mtgevent/gpmin05/d1decks&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
-GP Minneapolis Undefeated Day 1 Deck
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604135551/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/gpmin05/d1decks&decknum=1) 
 
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130630014507/https://www.wizards.com/magic/mtgeventgpmin05d1decksx1.dek?x=mtgevent/gpmin05/d1decks&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>8 &#10;&#10;		<a>Forest</a><br>1 &#10;&#10;		<a>Island</a><br>1 &#10;&#10;		<a>Okina, Temple to the Grandfathers</a><br>3 &#10;&#10;		<a>Plains</a><br>1 &#10;&#10;		<a>Shizo, Death's Storehouse</a><br>6 &#10;&#10;		<a>Swamp</a><br>4 &#10;&#10;		<a>Tendo Ice Bridge</a><br><hr>24 lands<br><br>2 &#10;&#10;		<a>Ink-Eyes, Servant of Oni</a><br>4 &#10;&#10;		<a>Kagemaro, First to Suffer</a><br>2 &#10;&#10;		<a>Kokusho, the Evening Star</a><br>1 &#10;&#10;		<a>Meloku the Clouded Mirror</a><br>4 &#10;&#10;		<a>Sakura-Tribe Elder</a><br><hr>13 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Cranial Extraction</a><br>3 &#10;&#10;		<a>Final Judgment</a><br>3 &#10;&#10;		<a>Gifts Ungiven</a><br>2 &#10;&#10;		<a>Hideous Laughter</a><br>1 &#10;&#10;		<a>Horobi's Whisper</a><br>4 &#10;&#10;		<a>Kodama's Reach</a><br>4 &#10;&#10;		<a>Sensei's Divining Top</a><br>4 &#10;&#10;		<a>Sickening Shoal</a><br>1 &#10;&#10;		<a>Wear Away</a><br><hr>23 other spells<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Choice of Damnations</a><br>1 &#10;&#10;		<a>Cranial Extraction</a><br>1 &#10;&#10;		<a>Forest</a><br>1 &#10;&#10;		<a>Hero's Demise</a><br>2 &#10;&#10;		<a>Horobi's Whisper</a><br>3 &#10;&#10;		<a>Kodama of the North Tree</a><br>1 &#10;&#10;		<a>Meloku the Clouded Mirror</a><br>4 &#10;&#10;		<a>Nezumi Graverobber</a><br>1 &#10;&#10;		<a>Wear Away</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Eugene Levin 
-
-GP Minneapolis Undefeated Day 1 Deck
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604135550/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/gpmin05/d1decks&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130630014507/https://www.wizards.com/magic/mtgeventgpmin05d1decksx2.dek?x=mtgevent/gpmin05/d1decks&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>11 &#10;&#10;		<a>Forest</a><br>1 &#10;&#10;		<a>Island</a><br>1 &#10;&#10;		<a>Okina, Temple to the Grandfathers</a><br>9 &#10;&#10;		<a>Swamp</a><br>3 &#10;&#10;		<a>Tendo Ice Bridge</a><br><hr>25 lands<br><br>1 &#10;&#10;		<a>Hana Kami</a><br>4 &#10;&#10;		<a>Kagemaro, First to Suffer</a><br>1 &#10;&#10;		<a>Meloku the Clouded Mirror</a><br>1 &#10;&#10;		<a>Myojin of Night's Reach</a><br>4 &#10;&#10;		<a>Sakura-Tribe Elder</a><br><hr>11 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Cranial Extraction</a><br>1 &#10;&#10;		<a>Exile into Darkness</a><br>4 &#10;&#10;		<a>Gifts Ungiven</a><br>1 &#10;&#10;		<a>Goryo's Vengeance</a><br>2 &#10;&#10;		<a>Hideous Laughter</a><br>4 &#10;&#10;		<a>Kodama's Reach</a><br>4 &#10;&#10;		<a>Sensei's Divining Top</a><br>4 &#10;&#10;		<a>Sickening Shoal</a><br>1 &#10;&#10;		<a>Soulless Revival</a><br>1 &#10;&#10;		<a>Stir the Grave</a><br>1 &#10;&#10;		<a>Wear Away</a><br><hr>24 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;                <div>&#10;                  <b>&#10;                    <i>Sideboard</i>&#10;                  </b>&#10;                </div>2 &#10;&#10;		<a>Cranial Extraction</a><br>1 &#10;&#10;		<a>Death Denied</a><br>1 &#10;&#10;		<a>Hero's Demise</a><br>2 &#10;&#10;		<a>Ink-Eyes, Servant of Oni</a><br>1 &#10;&#10;		<a>Kiku's Shadow</a><br>2 &#10;&#10;		<a>Kodama of the North Tree</a><br>4 &#10;&#10;		<a>Nezumi Graverobber</a><br>1 &#10;&#10;		<a>Rend Flesh</a><br>1 &#10;&#10;		<a>Rending Vines</a><br><hr>15 sideboard cards<br><br></div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Eugene Levin</h2>
+<p class="archive-deck-subtitle">GP Minneapolis Undefeated Day 1 Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Okina%2C+Temple+to+the+Grandfathers">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tendo+Ice+Bridge">Tendo Ice Bridge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hana+Kami">Hana Kami</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kagemaro%2C+First+to+Suffer">Kagemaro, First to Suffer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Meloku+the+Clouded+Mirror">Meloku the Clouded Mirror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Myojin+of+Night%27s+Reach">Myojin of Night's Reach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sakura-Tribe+Elder">Sakura-Tribe Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cranial+Extraction">Cranial Extraction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exile+into+Darkness">Exile into Darkness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gifts+Ungiven">Gifts Ungiven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goryo%27s+Vengeance">Goryo's Vengeance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hideous+Laughter">Hideous Laughter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kodama%27s+Reach">Kodama's Reach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sickening+Shoal">Sickening Shoal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soulless+Revival">Soulless Revival</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stir+the+Grave">Stir the Grave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wear+Away">Wear Away</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cranial+Extraction">Cranial Extraction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Death+Denied">Death Denied</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hero%27s+Demise">Hero's Demise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ink-Eyes%2C+Servant+of+Oni">Ink-Eyes, Servant of Oni</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kiku%27s+Shadow">Kiku's Shadow</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kodama+of+the+North+Tree">Kodama of the North Tree</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nezumi+Graverobber">Nezumi Graverobber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rend+Flesh">Rend Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rending+Vines">Rending Vines</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgeventgpmin05d1decksx2.dek?x=mtgevent/gpmin05/d1decks&amp;decknum=2">Download Magic Online deck</a></p>
+</section>

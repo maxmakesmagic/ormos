@@ -85,104 +85,59 @@ Adam piloted Blue-Green Threshold back in 2002 and finished in the Top 8 of Ohio
 
 Thanks for sharing your story, Adam!
 
-#### Adam Prosak’s Blue-Green Threshold
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-3 [Merfolk Looter](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 2 [Mystic Snake](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 4 [Nimble Mongoose](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BMongoose%5D) 4 [Werebear](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 
-
-##### Sorcery (2)
-
-2 [Upheaval](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpheaval%5D) 
-
-##### Instant (23)
-
-4 [Counterspell](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Fact or Fiction](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 3 [Force Spike](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5BSpike%5D) 4 [Memory Lapse](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D) 4 [Opt](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 4 [Repulse](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 
-
-##### Land (22)
-
-6 [Forest](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Island](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Compost](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompost%5D) 2 [Delusions of Mediocrity](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelusions%5D+%5Bof%5D+%5BMediocrity%5D) 3 [Gainsay](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGainsay%5D) 4 [Krosan Beast](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BBeast%5D) 2 [Stupefying Touch](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupefying%5D+%5BTouch%5D) 
-
-##### Blue (35)
-
-3 [Merfolk Looter](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 4 [Counterspell](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Fact or Fiction](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 3 [Force Spike](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5BSpike%5D) 4 [Memory Lapse](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D) 4 [Opt](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 4 [Repulse](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 2 [Upheaval](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpheaval%5D) 2 [Delusions of Mediocrity](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelusions%5D+%5Bof%5D+%5BMediocrity%5D) 3 [Gainsay](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGainsay%5D) 2 [Stupefying Touch](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupefying%5D+%5BTouch%5D) 
-
-##### Green (16)
-
-4 [Nimble Mongoose](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BMongoose%5D) 4 [Werebear](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Compost](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompost%5D) 4 [Krosan Beast](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BBeast%5D) 
-
-##### Multi colored (2)
-
-2 [Mystic Snake](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 
-
-##### Colorless (22)
-
-6 [Forest](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Island](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 
-
-75 Cards 
-
-##### 1 (11)
-
-4 [Nimble Mongoose](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BMongoose%5D) 3 [Force Spike](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5BSpike%5D) 4 [Opt](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 
-
-##### 2 (24)
-
-3 [Merfolk Looter](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 4 [Werebear](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Counterspell](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Memory Lapse](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D) 4 [Compost](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompost%5D) 3 [Gainsay](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGainsay%5D) 2 [Stupefying Touch](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupefying%5D+%5BTouch%5D) 
-
-##### 3 (4)
-
-4 [Repulse](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 
-
-##### 4 (12)
-
-2 [Mystic Snake](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 4 [Fact or Fiction](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 2 [Delusions of Mediocrity](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelusions%5D+%5Bof%5D+%5BMediocrity%5D) 4 [Krosan Beast](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BBeast%5D) 
-
-##### 6 (2)
-
-2 [Upheaval](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpheaval%5D) 
-
-53 Cards 
-
-##### Common (40)
-
-3 [Merfolk Looter](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 4 [Werebear](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 3 [Force Spike](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5BSpike%5D) 4 [Memory Lapse](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D) 4 [Opt](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 4 [Repulse](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 6 [Forest](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Island](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (21)
-
-4 [Nimble Mongoose](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BMongoose%5D) 4 [Counterspell](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Fact or Fiction](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 4 [Compost](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompost%5D) 3 [Gainsay](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGainsay%5D) 2 [Stupefying Touch](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupefying%5D+%5BTouch%5D) 
-
-##### Rare (12)
-
-2 [Mystic Snake](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 2 [Delusions of Mediocrity](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelusions%5D+%5Bof%5D+%5BMediocrity%5D) 4 [Krosan Beast](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BBeast%5D) 
-
-##### Mythic (2)
-
-2 [Upheaval](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpheaval%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Looter)
-
-[Deal Another Hand](https://web.archive.org/web/20150626000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Werebear)
+<section class="archive-deck" data-deck id="adam_prosaks_blue-green_threshold">
+<h2>Adam Prosak’s Blue-Green Threshold</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D">Merfolk Looter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D">Mystic Snake</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BMongoose%5D">Nimble Mongoose</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D">Werebear</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpheaval%5D">Upheaval</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D">Fact or Fiction</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5BSpike%5D">Force Spike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D">Memory Lapse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D">Opt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D">Repulse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompost%5D">Compost</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelusions%5D+%5Bof%5D+%5BMediocrity%5D">Delusions of Mediocrity</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGainsay%5D">Gainsay</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BBeast%5D">Krosan Beast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupefying%5D+%5BTouch%5D">Stupefying Touch</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

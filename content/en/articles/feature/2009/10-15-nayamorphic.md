@@ -68,105 +68,53 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### Alexander Shearer's Nayamorphic
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Elspeth, Knight-Errant](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BKnight-Errant%5D) 
-
-##### Creature (20)
-
-4 [Steppe Lynx](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteppe%5D+%5BLynx%5D) 4 [Wild Nacatl](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BNacatl%5D) 4 [Qasali Pridemage](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 4 [Knight of the Reliquary](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BReliquary%5D) 4 [Bloodbraid Elf](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodbraid%5D+%5BElf%5D) 
-
-##### Instant (14)
-
-4 [Path to Exile](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 4 [Burst Lightning](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 4 [Lightning Bolt](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Naya Charm](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BCharm%5D) 
-
-##### Land (24)
-
-4 [Arid Mesa](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Plains](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Forest](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Rootbound Crag](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 2 [Sunpetal Grove](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 
-
-60 Cards 
-
-##### White (10)
-
-4 [Steppe Lynx](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteppe%5D+%5BLynx%5D) 4 [Path to Exile](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 2 [Elspeth, Knight-Errant](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BKnight-Errant%5D) 
-
-##### Red (8)
-
-4 [Burst Lightning](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 4 [Lightning Bolt](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Green (4)
-
-4 [Wild Nacatl](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BNacatl%5D) 
-
-##### Multi colored (14)
-
-4 [Qasali Pridemage](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 4 [Knight of the Reliquary](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BReliquary%5D) 4 [Bloodbraid Elf](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodbraid%5D+%5BElf%5D) 2 [Naya Charm](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BCharm%5D) 
-
-##### Colorless (24)
-
-4 [Arid Mesa](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Plains](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Forest](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Rootbound Crag](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 2 [Sunpetal Grove](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 
-
-60 Cards 
-
-##### 1 (20)
-
-4 [Steppe Lynx](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteppe%5D+%5BLynx%5D) 4 [Wild Nacatl](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BNacatl%5D) 4 [Path to Exile](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 4 [Burst Lightning](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 4 [Lightning Bolt](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### 2 (4)
-
-4 [Qasali Pridemage](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 
-
-##### 3 (6)
-
-4 [Knight of the Reliquary](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BReliquary%5D) 2 [Naya Charm](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BCharm%5D) 
-
-##### 4 (6)
-
-4 [Bloodbraid Elf](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodbraid%5D+%5BElf%5D) 2 [Elspeth, Knight-Errant](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BKnight-Errant%5D) 
-
-36 Cards 
-
-##### Common (40)
-
-4 [Terramorphic Expanse](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Plains](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Forest](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Steppe Lynx](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteppe%5D+%5BLynx%5D) 4 [Wild Nacatl](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BNacatl%5D) 4 [Qasali Pridemage](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 4 [Bloodbraid Elf](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodbraid%5D+%5BElf%5D) 4 [Path to Exile](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 4 [Burst Lightning](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 
-
-##### Uncommon (2)
-
-2 [Naya Charm](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BCharm%5D) 
-
-##### Rare (16)
-
-4 [Arid Mesa](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 2 [Rootbound Crag](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 2 [Sunpetal Grove](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 4 [Knight of the Reliquary](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BReliquary%5D) 4 [Lightning Bolt](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Mythic (2)
-
-2 [Elspeth, Knight-Errant](https://web.archive.org/web/20091015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BKnight-Errant%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arid+Mesa)
-
-[Deal Another Hand](https://web.archive.org/web/20091015000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodbraid+Elf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steppe+Lynx)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elspeth%2C+Knight-Errant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steppe+Lynx)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arid Mesa";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rootbound Crag";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sunpetal Grove";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Steppe Lynx";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Wild Nacatl";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Qasali Pridemage";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Knight of the Reliquary";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bloodbraid Elf";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Path to Exile";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Burst Lightning";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naya Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Elspeth, Knight-Errant";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="alexander_shearers_nayamorphic">
+<h2>Alexander Shearer's Nayamorphic</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BKnight-Errant%5D">Elspeth, Knight-Errant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteppe%5D+%5BLynx%5D">Steppe Lynx</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BNacatl%5D">Wild Nacatl</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D">Qasali Pridemage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BReliquary%5D">Knight of the Reliquary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodbraid%5D+%5BElf%5D">Bloodbraid Elf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D">Path to Exile</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D">Burst Lightning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BCharm%5D">Naya Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D">Arid Mesa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D">Rootbound Crag</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D">Sunpetal Grove</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

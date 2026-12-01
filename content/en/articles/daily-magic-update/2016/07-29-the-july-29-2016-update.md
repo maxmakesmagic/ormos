@@ -133,102 +133,69 @@ Plus, the deck gets to play a ton of utility lands. [Spawning Bed](https://web.a
 
 And the cool part? After a certain threshold, all of your business spells are [Spell Queller](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller)-proof.
 
-#### Travis Morton's Colorless Eldrazi Ramp—Winner, SCG Invitational Qualifier
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-1 [Emrakul, the Promised End](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BPromised%5D+%5BEnd%5D) 4 [Hedron Crawler](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrawler%5D) 1 [Kozilek's Channeler](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BChanneler%5D) 4 [Matter Reshaper](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatter%5D+%5BReshaper%5D) 4 [Oblivion Sower](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BSower%5D) 1 [Warden of Geometries](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarden%5D+%5Bof%5D+%5BGeometries%5D) 1 [Kozilek, the Great Distortion](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek,%5D+%5Bthe%5D+%5BGreat%5D+%5BDistortion%5D) 4 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 
-
-##### Instant (8)
-
-3 [Spatial Contortion](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpatial%5D+%5BContortion%5D) 2 [Titan's Presence](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BPresence%5D) 3 [Warping Wail](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarping%5D+%5BWail%5D) 
-
-##### Artifact (4)
-
-4 [Hedron Archive](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BArchive%5D) 
-
-##### Land (28)
-
-1 [Wastes](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWastes%5D) 4 [Foundry of the Consuls](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5Bof%5D+%5Bthe%5D+%5BConsuls%5D) 4 [Mage-Ring Network](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage-Ring%5D+%5BNetwork%5D) 1 [Nephalia Academy](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNephalia%5D+%5BAcademy%5D) 4 [Sanctum of Ugin](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5Bof%5D+%5BUgin%5D) 1 [Sea Gate Wreckage](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BWreckage%5D) 4 [Shrine of the Forsaken Gods](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5Bthe%5D+%5BForsaken%5D+%5BGods%5D) 4 [Spawning Bed](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BBed%5D) 4 [Westvale Abbey](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 1 [Geier Reach Sanitarium](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeier%5D+%5BReach%5D+%5BSanitarium%5D) 
-
-60 Cards 
-
-##### Sideboard (14)
-
-1 [Spatial Contortion](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpatial%5D+%5BContortion%5D) 1 [Titan's Presence](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BPresence%5D) 1 [Warping Wail](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarping%5D+%5BWail%5D) 2 [Hangarback Walker](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 1 [Endbringer](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndbringer%5D) 4 [Reality Smasher](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D) 4 [Thought-Knot Seer](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 
-
-##### Colorless (74)
-
-1 [Emrakul, the Promised End](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BPromised%5D+%5BEnd%5D) 4 [Hedron Crawler](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrawler%5D) 1 [Kozilek's Channeler](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BChanneler%5D) 4 [Matter Reshaper](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatter%5D+%5BReshaper%5D) 4 [Oblivion Sower](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BSower%5D) 1 [Warden of Geometries](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarden%5D+%5Bof%5D+%5BGeometries%5D) 1 [Kozilek, the Great Distortion](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek,%5D+%5Bthe%5D+%5BGreat%5D+%5BDistortion%5D) 4 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 1 [Wastes](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWastes%5D) 4 [Foundry of the Consuls](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5Bof%5D+%5Bthe%5D+%5BConsuls%5D) 4 [Mage-Ring Network](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage-Ring%5D+%5BNetwork%5D) 1 [Nephalia Academy](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNephalia%5D+%5BAcademy%5D) 4 [Sanctum of Ugin](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5Bof%5D+%5BUgin%5D) 1 [Sea Gate Wreckage](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BWreckage%5D) 4 [Shrine of the Forsaken Gods](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5Bthe%5D+%5BForsaken%5D+%5BGods%5D) 4 [Spawning Bed](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BBed%5D) 4 [Westvale Abbey](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 1 [Geier Reach Sanitarium](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeier%5D+%5BReach%5D+%5BSanitarium%5D) 4 [Hedron Archive](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BArchive%5D) 4 [Spatial Contortion](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpatial%5D+%5BContortion%5D) 3 [Titan's Presence](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BPresence%5D) 4 [Warping Wail](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarping%5D+%5BWail%5D) 2 [Hangarback Walker](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 1 [Endbringer](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndbringer%5D) 4 [Reality Smasher](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D) 4 [Thought-Knot Seer](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 
-
-74 Cards 
-
-##### 2 (12)
-
-4 [Hedron Crawler](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrawler%5D) 4 [Spatial Contortion](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpatial%5D+%5BContortion%5D) 4 [Warping Wail](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarping%5D+%5BWail%5D) 
-
-##### 3 (7)
-
-4 [Matter Reshaper](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatter%5D+%5BReshaper%5D) 3 [Titan's Presence](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BPresence%5D) 
-
-##### 4 (9)
-
-1 [Warden of Geometries](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarden%5D+%5Bof%5D+%5BGeometries%5D) 4 [Hedron Archive](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BArchive%5D) 4 [Thought-Knot Seer](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 
-
-##### 5 (5)
-
-1 [Kozilek's Channeler](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BChanneler%5D) 4 [Reality Smasher](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D) 
-
-##### 6 (5)
-
-4 [Oblivion Sower](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BSower%5D) 1 [Endbringer](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndbringer%5D) 
-
-##### 10 (5)
-
-1 [Kozilek, the Great Distortion](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek,%5D+%5Bthe%5D+%5BGreat%5D+%5BDistortion%5D) 4 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 
-
-##### 13 (1)
-
-1 [Emrakul, the Promised End](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BPromised%5D+%5BEnd%5D) 
-
-44 Cards 
-
-##### Common (7)
-
-4 [Hedron Crawler](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrawler%5D) 1 [Kozilek's Channeler](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BChanneler%5D) 1 [Warden of Geometries](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarden%5D+%5Bof%5D+%5BGeometries%5D) 1 [Wastes](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWastes%5D) 
-
-##### Uncommon (28)
-
-4 [Foundry of the Consuls](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5Bof%5D+%5Bthe%5D+%5BConsuls%5D) 4 [Mage-Ring Network](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage-Ring%5D+%5BNetwork%5D) 1 [Nephalia Academy](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNephalia%5D+%5BAcademy%5D) 4 [Spawning Bed](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BBed%5D) 4 [Hedron Archive](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BArchive%5D) 4 [Spatial Contortion](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpatial%5D+%5BContortion%5D) 3 [Titan's Presence](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BPresence%5D) 4 [Warping Wail](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarping%5D+%5BWail%5D) 
-
-##### Rare (29)
-
-4 [Matter Reshaper](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatter%5D+%5BReshaper%5D) 4 [Sanctum of Ugin](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5Bof%5D+%5BUgin%5D) 1 [Sea Gate Wreckage](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BWreckage%5D) 4 [Shrine of the Forsaken Gods](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5Bthe%5D+%5BForsaken%5D+%5BGods%5D) 4 [Westvale Abbey](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 1 [Geier Reach Sanitarium](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeier%5D+%5BReach%5D+%5BSanitarium%5D) 2 [Hangarback Walker](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 1 [Endbringer](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndbringer%5D) 4 [Reality Smasher](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D) 4 [Thought-Knot Seer](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 
-
-##### Mythic (10)
-
-1 [Emrakul, the Promised End](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BPromised%5D+%5BEnd%5D) 4 [Oblivion Sower](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BSower%5D) 1 [Kozilek, the Great Distortion](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek,%5D+%5Bthe%5D+%5BGreat%5D+%5BDistortion%5D) 4 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 
-
-74 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emrakul%2C+the+Promised+End)
-
-[Deal Another Hand](https://web.archive.org/web/20160729000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sanctum+of+Ugin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Matter+Reshaper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Foundry+of+the+Consuls)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spawning+Bed)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sanctum+of+Ugin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Matter+Reshaper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Sower)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Emrakul, the Promised End";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hedron Crawler";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kozilek's Channeler";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Matter Reshaper";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Oblivion Sower";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Warden of Geometries";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:29:"Kozilek, the Great Distortion";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Ulamog, the Ceaseless Hunger";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Foundry of the Consuls";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mage-Ring Network";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nephalia Academy";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sanctum of Ugin";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sea Gate Wreckage";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Shrine of the Forsaken Gods";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spawning Bed";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Westvale Abbey";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Geier Reach Sanitarium";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hedron Archive";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Spatial Contortion";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Titan's Presence";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Warping Wail";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hangarback Walker";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Endbringer";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reality Smasher";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thought-Knot Seer";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="travis_mortons_colorless_eldrazi_rampwinner_scg_invitational_qualifier">
+<h2>Travis Morton's Colorless Eldrazi Ramp—Winner, SCG Invitational Qualifier</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BPromised%5D+%5BEnd%5D">Emrakul, the Promised End</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrawler%5D">Hedron Crawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BChanneler%5D">Kozilek's Channeler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatter%5D+%5BReshaper%5D">Matter Reshaper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BSower%5D">Oblivion Sower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarden%5D+%5Bof%5D+%5BGeometries%5D">Warden of Geometries</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek,%5D+%5Bthe%5D+%5BGreat%5D+%5BDistortion%5D">Kozilek, the Great Distortion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D">Ulamog, the Ceaseless Hunger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpatial%5D+%5BContortion%5D">Spatial Contortion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BPresence%5D">Titan's Presence</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarping%5D+%5BWail%5D">Warping Wail</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BArchive%5D">Hedron Archive</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (28)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWastes%5D">Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5Bof%5D+%5Bthe%5D+%5BConsuls%5D">Foundry of the Consuls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage-Ring%5D+%5BNetwork%5D">Mage-Ring Network</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNephalia%5D+%5BAcademy%5D">Nephalia Academy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5Bof%5D+%5BUgin%5D">Sanctum of Ugin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BWreckage%5D">Sea Gate Wreckage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5Bthe%5D+%5BForsaken%5D+%5BGods%5D">Shrine of the Forsaken Gods</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BBed%5D">Spawning Bed</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D">Westvale Abbey</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeier%5D+%5BReach%5D+%5BSanitarium%5D">Geier Reach Sanitarium</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (14)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpatial%5D+%5BContortion%5D">Spatial Contortion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BPresence%5D">Titan's Presence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarping%5D+%5BWail%5D">Warping Wail</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D">Hangarback Walker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndbringer%5D">Endbringer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D">Reality Smasher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D">Thought-Knot Seer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

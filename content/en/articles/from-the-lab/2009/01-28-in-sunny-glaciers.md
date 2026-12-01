@@ -176,20 +176,47 @@ Keeping with the *Conflux* spirit, I'm using [Fiery Fall](/en/articles/feature/2
 
 Wall of Blossoms is classic green defense, as it draws cards and Pack Hunting for them is fun. An armada of Walls just ups the creature count for a big Mirrorweave, which (if you have ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) left) means some definite Sunsinging.
 
-Pack-Sun 
-
-Legacy
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603201139/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/ftl/23&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20090128000000/https://www.wizards.com/magic/mtgdailyftl23x1.dek?x=mtg/daily/ftl/23&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>12 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Jungle Shrine</a><br>4 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Plains</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Baru, Fist of Krosa</a><br>4 &#10;&#10;		Cylian Sunsinger<br>4 &#10;&#10;		<a>Farhaven Elf</a><br>4 &#10;&#10;		Noble Hierarch<br>4 &#10;&#10;		<a>Spawnwrithe</a><br>4 &#10;&#10;		<a>Wall of Blossoms</a><br><hr>24 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		Fiery Fall<br>3 &#10;&#10;		<a>Mirrorweave</a><br>3 &#10;&#10;		<a>Naya Charm</a><br>4 &#10;&#10;		<a>Pack Hunt</a><br><hr>12 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Pack-Sun</h2>
+<p class="archive-deck-subtitle">Legacy</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jungle+Shrine">Jungle Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Baru%2C+Fist+of+Krosa">Baru, Fist of Krosa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cylian+Sunsinger">Cylian Sunsinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Farhaven+Elf">Farhaven Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Noble+Hierarch">Noble Hierarch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spawnwrithe">Spawnwrithe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Blossoms">Wall of Blossoms</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiery+Fall">Fiery Fall</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mirrorweave">Mirrorweave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naya+Charm">Naya Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pack+Hunt">Pack Hunt</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyftl23x1.dek?x=mtg/daily/ftl/23&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -216,20 +243,51 @@ Maelstrom Archangel seems to be at its best when it punches through your opponen
 
 Another Sunsinger copier that I included is Spitting Image. It's the same speed for more mana, but it's not as vulnerable to disruption as Soul Foundry is. Plus, you can make copies of your opponent's creatures in a pinch.
 
-Founding Farther 
-
-Extended
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603201140/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/ftl/23&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20090128000000/https://www.wizards.com/magic/mtgdailyftl23x2.dek?x=mtg/daily/ftl/23&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>6 &#10;&#10;		<a>Forest</a><br>2 &#10;&#10;		<a>Island</a><br>4 &#10;&#10;		<a>Jungle Shrine</a><br>3 &#10;&#10;		<a>Mountain</a><br>3 &#10;&#10;		<a>Plains</a><br>2 &#10;&#10;		<a>Swamp</a><br>4 &#10;&#10;		<a>Vivid Grove</a><br><hr>24 lands<br><br>4 &#10;&#10;		Cylian Sunsinger<br>3 &#10;&#10;		Fusion Elemental<br>3 &#10;&#10;		Maelstrom Archangel<br>1 &#10;&#10;		Maelstrom Archangel<br>4 &#10;&#10;		Matca Rioters<br>4 &#10;&#10;		<a>Sakura-Tribe Elder</a><br><hr>19 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		Exploding Borders<br>3 &#10;&#10;		<a>Faith's Fetters</a><br>4 &#10;&#10;		<a>Search for Tomorrow</a><br>4 &#10;&#10;		<a>Soul Foundry</a><br>2 &#10;&#10;		<a>Spitting Image</a><br><hr>17 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Founding Farther</h2>
+<p class="archive-deck-subtitle">Extended</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jungle+Shrine">Jungle Shrine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivid+Grove">Vivid Grove</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>19 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cylian+Sunsinger">Cylian Sunsinger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fusion+Elemental">Fusion Elemental</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Maelstrom+Archangel">Maelstrom Archangel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Maelstrom+Archangel">Maelstrom Archangel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Matca+Rioters">Matca Rioters</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sakura-Tribe+Elder">Sakura-Tribe Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exploding+Borders">Exploding Borders</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faith%27s+Fetters">Faith's Fetters</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Search+for+Tomorrow">Search for Tomorrow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soul+Foundry">Soul Foundry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spitting+Image">Spitting Image</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyftl23x2.dek?x=mtg/daily/ftl/23&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -262,20 +320,49 @@ Here's how this works. Pay ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d
 
 Support cards are rampant. Weird Harvest can find all of your pieces. Remand and Moment's Peace combine to keep you alive. Skyshroud Elf (who can help you traditionally win with Cylian Sunsinger) and Noble Hierarch are all-star mana producers. Stinging Barrier and Banishing Knack are just fun Quicksilver tricks that double as more defense until you get your "combo" out. Finally, Forbidden Orchard gives your opponent some creatures for the Nacatl War-Pride.
 
-?????????? 
-
-Casual
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603201136/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/ftl/23&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20090128000000/https://www.wizards.com/magic/mtgdailyftl23x3.dek?x=mtg/daily/ftl/23&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>61 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Breeding Pool</a><br>4 &#10;&#10;		<a>Flooded Grove</a><br>4 &#10;&#10;		<a>Forbidden Orchard</a><br>8 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Tropical Island</a><br><hr>24 lands<br><br>3 &#10;&#10;		<a>_____</a><br>3 &#10;&#10;		Cylian Sunsinger<br>3 &#10;&#10;		<a>Nacatl War-Pride</a><br>4 &#10;&#10;		Noble Hierarch<br>3 &#10;&#10;		<a>Quicksilver Elemental</a><br>4 &#10;&#10;		<a>Skyshroud Elf</a><br>3 &#10;&#10;		<a>Stinging Barrier</a><br><hr>23 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Banishing Knack</a><br>4 &#10;&#10;		<a>Moment's Peace</a><br>4 &#10;&#10;		<a>Remand</a><br>4 &#10;&#10;		<a>Weird Harvest</a><br><hr>14 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>??????????</h2>
+<p class="archive-deck-subtitle">Casual</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breeding+Pool">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flooded+Grove">Flooded Grove</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forbidden+Orchard">Forbidden Orchard</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tropical+Island">Tropical Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>23 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=_____">_____</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cylian+Sunsinger">Cylian Sunsinger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nacatl+War-Pride">Nacatl War-Pride</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Noble+Hierarch">Noble Hierarch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quicksilver+Elemental">Quicksilver Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyshroud+Elf">Skyshroud Elf</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stinging+Barrier">Stinging Barrier</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Banishing+Knack">Banishing Knack</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moment%27s+Peace">Moment's Peace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Weird+Harvest">Weird Harvest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyftl23x3.dek?x=mtg/daily/ftl/23&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
   
  

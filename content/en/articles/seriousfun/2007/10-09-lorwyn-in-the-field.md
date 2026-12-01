@@ -107,203 +107,108 @@ So. I'll need to put in enough Elves for a solid mana development and subtheme..
 
 Now, my group tends to use older cards that are more powerful—at one point, there were four players with old-school dual lands on the table—so I cheated. I wanted the boost that [Priest of Titania](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Priest+of+Titania), one of the ultimate Elf cards, could bring. Thus, my deck used a few more older cards than it should have, like so: 
 
-#### Green-White with Lorwyn
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (33)
-
-3 [Purity](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 4 [Gaddock Teeg](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 2 [Selesnya Guildmage](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 2 [Cloudthresher](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 4 [Wren's Run Packmaster](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 3 [Vigor](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 4 [Priest of Titania](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 3 [Multani's Acolyte](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani%5D+%5BAcolyte%5D) 4 [Elvish Harbinger](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 3 [Nullmage Shepherd](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 
-
-##### Instant (2)
-
-2 [Heal the Scars](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeal%5D+%5Bthe%5D+%5BScars%5D) 
-
-##### Artifact (1)
-
-1 [Sol Ring](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 
-
-##### Land (22)
-
-4 [Savannah](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 4 [Selesnya Sanctuary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 10 [Forest](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Plains](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Tribal instant (3)
-
-3 [Crib Swap](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-61 Cards 
-
-##### White (6)
-
-3 [Purity](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 3 [Crib Swap](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-##### Green (26)
-
-2 [Cloudthresher](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 4 [Wren's Run Packmaster](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 3 [Vigor](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 4 [Priest of Titania](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 3 [Multani's Acolyte](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani%5D+%5BAcolyte%5D) 4 [Elvish Harbinger](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 3 [Nullmage Shepherd](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 2 [Heal the Scars](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeal%5D+%5Bthe%5D+%5BScars%5D) 
-
-##### Multi colored (6)
-
-4 [Gaddock Teeg](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 2 [Selesnya Guildmage](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 
-
-##### Colorless (23)
-
-4 [Savannah](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 4 [Selesnya Sanctuary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 10 [Forest](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Plains](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Sol Ring](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 
-
-61 Cards 
-
-##### 1 (1)
-
-1 [Sol Ring](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 
-
-##### 2 (14)
-
-4 [Gaddock Teeg](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 2 [Selesnya Guildmage](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 4 [Priest of Titania](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 3 [Multani's Acolyte](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani%5D+%5BAcolyte%5D) 1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 
-
-##### 3 (7)
-
-4 [Elvish Harbinger](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 3 [Crib Swap](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-##### 4 (9)
-
-4 [Wren's Run Packmaster](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 3 [Nullmage Shepherd](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 2 [Heal the Scars](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeal%5D+%5Bthe%5D+%5BScars%5D) 
-
-##### 6 (8)
-
-3 [Purity](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 2 [Cloudthresher](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 3 [Vigor](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 
-
-39 Cards 
-
-##### Common (23)
-
-10 [Forest](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Plains](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Priest of Titania](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 3 [Multani's Acolyte](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani%5D+%5BAcolyte%5D) 2 [Heal the Scars](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeal%5D+%5Bthe%5D+%5BScars%5D) 
-
-##### Uncommon (17)
-
-4 [Selesnya Sanctuary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 2 [Selesnya Guildmage](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 4 [Elvish Harbinger](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 3 [Nullmage Shepherd](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 3 [Crib Swap](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 1 [Sol Ring](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 
-
-##### Rare (21)
-
-4 [Savannah](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 3 [Purity](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 4 [Gaddock Teeg](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 2 [Cloudthresher](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 4 [Wren's Run Packmaster](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 3 [Vigor](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savannah)
-
-[Deal Another Hand](https://web.archive.org/web/20071009000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Harbinger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Priest+of+Titania)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nullmage+Shepherd)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudthresher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savannah)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Savannah";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Purity";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gaddock Teeg";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cloudthresher";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Wren's Run Packmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Vigor";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Priest of Titania";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Multani's Acolyte";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Harbinger";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Nullmage Shepherd";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Rofellos, Llanowar Emissary";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Crib Swap";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Heal the Scars";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sol Ring";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="green-white_with_lorwyn">
+<h2>Green-White with Lorwyn</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (33)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D">Purity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D">Gaddock Teeg</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D">Selesnya Guildmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D">Cloudthresher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D">Wren's Run Packmaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D">Vigor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D">Priest of Titania</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani%5D+%5BAcolyte%5D">Multani's Acolyte</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D">Elvish Harbinger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D">Nullmage Shepherd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D">Rofellos, Llanowar Emissary</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeal%5D+%5Bthe%5D+%5BScars%5D">Heal the Scars</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D">Sol Ring</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D">Savannah</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D">Crib Swap</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The good news is that this deck is easily changed up for more recent play—it becomes a little slower, but it's also arguably more stable and much better at thinning your deck of land. As witness!
 
-#### Green-White with Lorwyn
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (33)
-
-3 [Purity](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 4 [Gaddock Teeg](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 2 [Selesnya Guildmage](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 2 [Cloudthresher](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 4 [Wren's Run Packmaster](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 3 [Vigor](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 4 [Civic Wayfinder](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 4 [Llanowar Elves](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Elvish Harbinger](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 3 [Nullmage Shepherd](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 
-
-##### Instant (2)
-
-2 [Heal the Scars](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeal%5D+%5Bthe%5D+%5BScars%5D) 
-
-##### Land (23)
-
-4 [Temple Garden](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Selesnya Sanctuary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 10 [Forest](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Tribal instant (3)
-
-3 [Crib Swap](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-61 Cards 
-
-##### White (6)
-
-3 [Purity](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 3 [Crib Swap](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-##### Green (26)
-
-2 [Cloudthresher](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 4 [Wren's Run Packmaster](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 3 [Vigor](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 4 [Civic Wayfinder](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 4 [Llanowar Elves](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Elvish Harbinger](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 3 [Nullmage Shepherd](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 2 [Heal the Scars](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeal%5D+%5Bthe%5D+%5BScars%5D) 
-
-##### Multi colored (6)
-
-4 [Gaddock Teeg](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 2 [Selesnya Guildmage](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 
-
-##### Colorless (23)
-
-4 [Temple Garden](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Selesnya Sanctuary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 10 [Forest](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-61 Cards 
-
-##### 1 (4)
-
-4 [Llanowar Elves](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 
-
-##### 2 (6)
-
-4 [Gaddock Teeg](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 2 [Selesnya Guildmage](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 
-
-##### 3 (11)
-
-4 [Civic Wayfinder](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 4 [Elvish Harbinger](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 3 [Crib Swap](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-##### 4 (9)
-
-4 [Wren's Run Packmaster](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 3 [Nullmage Shepherd](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 2 [Heal the Scars](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeal%5D+%5Bthe%5D+%5BScars%5D) 
-
-##### 6 (8)
-
-3 [Purity](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 2 [Cloudthresher](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 3 [Vigor](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 
-
-38 Cards 
-
-##### Common (25)
-
-10 [Forest](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Civic Wayfinder](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 4 [Llanowar Elves](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Heal the Scars](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeal%5D+%5Bthe%5D+%5BScars%5D) 
-
-##### Uncommon (16)
-
-4 [Selesnya Sanctuary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 2 [Selesnya Guildmage](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 4 [Elvish Harbinger](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 3 [Nullmage Shepherd](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 3 [Crib Swap](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-##### Rare (20)
-
-4 [Temple Garden](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 3 [Purity](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 4 [Gaddock Teeg](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 2 [Cloudthresher](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 4 [Wren's Run Packmaster](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 3 [Vigor](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-
-[Deal Another Hand](https://web.archive.org/web/20071009000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Harbinger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudthresher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaddock+Teeg)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Guildmage)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Purity";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gaddock Teeg";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cloudthresher";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Wren's Run Packmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Vigor";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Civic Wayfinder";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Harbinger";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Nullmage Shepherd";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Crib Swap";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Heal the Scars";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="green-white_with_lorwyn">
+<h2>Green-White with Lorwyn</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (33)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D">Purity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D">Gaddock Teeg</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D">Selesnya Guildmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D">Cloudthresher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D">Wren's Run Packmaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D">Vigor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D">Civic Wayfinder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D">Elvish Harbinger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D">Nullmage Shepherd</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeal%5D+%5Bthe%5D+%5BScars%5D">Heal the Scars</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D">Crib Swap</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 So I took this deck out for a spin around the block, playing four games on our usual Tuesday shenanigans, and here's what I learned about the cards: 
 
@@ -468,101 +373,53 @@ Also, I'm not sure about [Vigor](https://web.archive.org/web/20071009000000/http
 
 A newer deck might look something like this (with the [Loxodon Hierarch](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch)s replaced with [Aven Riftwatcher](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Riftwatcher)s, at your preference): 
 
-#### Green-White with Lorwyn, Take 2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-4 [Purity](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 4 [Loxodon Hierarch](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 3 [Cloudthresher](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 2 [Caller of the Claw](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 4 [Wren's Run Packmaster](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 4 [Priest of Titania](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 3 [Civic Wayfinder](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Elvish Harbinger](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 2 [Nullmage Shepherd](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 1 [Viridian Shaman](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 
-
-##### Artifact (1)
-
-1 [Sol Ring](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 
-
-##### Land (23)
-
-4 [Savannah](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 4 [Selesnya Sanctuary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 11 [Forest](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Plains](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Tribal instant (4)
-
-4 [Crib Swap](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Purity](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 4 [Crib Swap](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-##### Green (24)
-
-3 [Cloudthresher](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 2 [Caller of the Claw](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 4 [Wren's Run Packmaster](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 4 [Priest of Titania](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 3 [Civic Wayfinder](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Elvish Harbinger](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 2 [Nullmage Shepherd](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 1 [Viridian Shaman](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 
-
-##### Multi colored (4)
-
-4 [Loxodon Hierarch](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 
-
-##### Colorless (24)
-
-4 [Savannah](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 4 [Selesnya Sanctuary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 11 [Forest](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Plains](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Sol Ring](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 
-
-60 Cards 
-
-##### 1 (1)
-
-1 [Sol Ring](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 
-
-##### 2 (5)
-
-4 [Priest of Titania](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 
-
-##### 3 (14)
-
-2 [Caller of the Claw](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 3 [Civic Wayfinder](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 4 [Elvish Harbinger](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 1 [Viridian Shaman](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Crib Swap](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-##### 4 (10)
-
-4 [Loxodon Hierarch](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 4 [Wren's Run Packmaster](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 2 [Nullmage Shepherd](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 
-
-##### 6 (7)
-
-4 [Purity](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 3 [Cloudthresher](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 
-
-37 Cards 
-
-##### Common (22)
-
-11 [Forest](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Plains](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Priest of Titania](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 3 [Civic Wayfinder](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 
-
-##### Uncommon (16)
-
-4 [Selesnya Sanctuary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Elvish Harbinger](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 2 [Nullmage Shepherd](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 1 [Viridian Shaman](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Crib Swap](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 1 [Sol Ring](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 
-
-##### Rare (22)
-
-4 [Savannah](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 4 [Purity](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 4 [Loxodon Hierarch](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 3 [Cloudthresher](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 2 [Caller of the Claw](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 4 [Wren's Run Packmaster](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savannah)
-
-[Deal Another Hand](https://web.archive.org/web/20071009000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wren%27s+Run+Packmaster)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savannah)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Purity)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caller+of+the+Claw)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caller+of+the+Claw)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crib+Swap)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Viridian+Shaman)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Savannah";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Purity";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Loxodon Hierarch";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cloudthresher";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Caller of the Claw";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Wren's Run Packmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Priest of Titania";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Civic Wayfinder";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Rofellos, Llanowar Emissary";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Harbinger";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Nullmage Shepherd";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Crib Swap";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sol Ring";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="green-white_with_lorwyn_take_">
+<h2>Green-White with Lorwyn, Take 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D">Purity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D">Loxodon Hierarch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D">Cloudthresher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D">Caller of the Claw</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D">Wren's Run Packmaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D">Priest of Titania</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D">Civic Wayfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D">Rofellos, Llanowar Emissary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D">Elvish Harbinger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D">Nullmage Shepherd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D">Viridian Shaman</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D">Sol Ring</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D">Savannah</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D">Crib Swap</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 That might still not be as resilient as we'd like it, but it's definitely a start... and again, it's easily adaptable for more recent cards. But what do you think? Sound off in the forums!
 

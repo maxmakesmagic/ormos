@@ -976,14 +976,54 @@ Specter's Shroud Specter's Shroud Razor Golem Loxodon Mystic Tangle Spider Drill
 
 From the above pool I built the following deck:
 
-Limited Information 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603202503/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/sw10&decknum=1) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td colspan="3">&#10;            <p>Main Deck</p>&#10;            <p>40 cards&#10;                    </p>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>9 &#10;                      <a>Forest</a><br>8 &#10;                      <a>Plains</a><br><hr>17 lands</td>&#10;          <td>1 &#10;                      <a>Auriok Bladewarden</a><br>1 &#10;                      <a>Auriok Transfixer</a><br>1 &#10;                      <a>Cathodion</a><br>1 &#10;                      <a>Elf Replica</a><br>1 &#10;                      <a>Fangren Hunter</a><br>1 &#10;                      <a>Leonin Den-Guard</a><br>1 &#10;                      <a>Molder Slug</a><br>1 &#10;                      <a>Skyhunter Cub</a><br>1 &#10;                      <a>Tel-Jilad Chosen</a><br>1 &#10;                      <a>Viridian Joiner</a><br><hr>10 creatures</td>&#10;          <td>2 &#10;                      <a>Arrest</a><br>1 &#10;                      <a>Awe Strike</a><br>1 &#10;                      <a>Battlegrowth</a><br>1 &#10;                      <a>Drill-Skimmer</a><br>1 &#10;                      <a>Echoing Courage</a><br>1 &#10;                      <a>Loxodon Mystic</a><br>1 &#10;                      <a>One Dozen Eyes</a><br>1 &#10;                      <a>Raise the Alarm</a><br>1 &#10;                      <a>Razor Golem</a><br>2 &#10;                      <a>Specter's Shroud</a><br>1 &#10;                      <a>Tangle Spider</a><br><hr>13 other spells</td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Limited Information</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Auriok+Bladewarden">Auriok Bladewarden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Auriok+Transfixer">Auriok Transfixer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cathodion">Cathodion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elf+Replica">Elf Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fangren+Hunter">Fangren Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Den-Guard">Leonin Den-Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molder+Slug">Molder Slug</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyhunter+Cub">Skyhunter Cub</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tel-Jilad+Chosen">Tel-Jilad Chosen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Viridian+Joiner">Viridian Joiner</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arrest">Arrest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Awe+Strike">Awe Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battlegrowth">Battlegrowth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drill-Skimmer">Drill-Skimmer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Echoing+Courage">Echoing Courage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Mystic">Loxodon Mystic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=One+Dozen+Eyes">One Dozen Eyes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raise+the+Alarm">Raise the Alarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razor+Golem">Razor Golem</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Specter%27s+Shroud">Specter's Shroud</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tangle+Spider">Tangle Spider</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  

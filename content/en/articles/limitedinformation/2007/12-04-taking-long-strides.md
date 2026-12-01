@@ -1783,7 +1783,48 @@ I think the reason why Giants are almost always so successful is because their g
 
 Here's the decklist:
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Red-White Giants - <i>Lorwyn</i> Draft Deck</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090603201548/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/qm38&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20071204000000/http://www.wizards.com/magic/decks/limitedinformation/qm38_RWGiants.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>40 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>9 &#10;                            <a>Mountain</a><br>9 &#10;                            <a>Plains</a><br><hr>18 lands</td>&#10;<td>1 &#10;                            <a>Arbiter of Knollridge</a><br>2 &#10;                            <a>Avian Changeling</a><br>2 &#10;                            <a>Axegrinder Giant</a><br>2 &#10;                            <a>Blind-Spot Giant</a><br>1 &#10;                            <a>Giant Harbinger</a><br>1 &#10;                            <a>Kinsbaile Balloonist</a><br>1 &#10;                            <a>Kithkin Greatheart</a><br>1 &#10;                            <a>Knight of Meadowgrain</a><br>1 &#10;                            <a>Lowland Oaf</a><br>1 &#10;                            <a>Mudbutton Torchrunner</a><br>1 &#10;                            <a>Plover Knights</a><br>2 &#10;                            <a>Stinkdrinker Daredevil</a><br>1 &#10;                            <a>Thundercloud Shaman</a><br><hr>17 creatures</td>&#10;<td>2 &#10;                            <a>Oblivion Ring</a><br>3 &#10;                            <a>Tarfire</a><br><hr>5 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Red-White Giants - Lorwyn Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arbiter+of+Knollridge">Arbiter of Knollridge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avian+Changeling">Avian Changeling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Axegrinder+Giant">Axegrinder Giant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blind-Spot+Giant">Blind-Spot Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Harbinger">Giant Harbinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kinsbaile+Balloonist">Kinsbaile Balloonist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kithkin+Greatheart">Kithkin Greatheart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Knight+of+Meadowgrain">Knight of Meadowgrain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lowland+Oaf">Lowland Oaf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mudbutton+Torchrunner">Mudbutton Torchrunner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plover+Knights">Plover Knights</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stinkdrinker+Daredevil">Stinkdrinker Daredevil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thundercloud+Shaman">Thundercloud Shaman</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>5 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oblivion+Ring">Oblivion Ring</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarfire">Tarfire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Giants have had a higher win ratio for me than any other tribe. It's true that I don't wind up Giants too often, maybe one in six drafts, but I've almost never failed to 2-1 or 3-0. This powerhouse unsurprisingly mauled its way through all my opponents and was great fun to play. That's probably the best thing about Giants—they cater to the kid inside of all of us.
 

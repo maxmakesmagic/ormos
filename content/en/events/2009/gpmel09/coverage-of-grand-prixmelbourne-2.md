@@ -206,200 +206,517 @@ This is what Australia’s biggest deck registration looks like:
 
 Despite being a record Australian and New Zealand turn out, there will only be 8 rounds on day one of Grand Prix Melbourne. Having over a third of those rounds chalked up as wins before you even crack open your sealed deck is an incredible advantage, and the players know it. Those who missed out on winning byes at their local Grand Prix Trials were queuing up on Friday for a Last Chance to win a set of byes for themselves. A total of ten trials fired yesterday, which kept me busy, I can tell you. But I’m nothing if not dedicated, so here are the ten winning Grand Prix Trial decklists for your viewing pleasure. 
 
-Luke Mulcahy 
-
-Winner - LCQ Grand Prix Melbourne #1
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091016052709/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20091011000000/http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x1.dek?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>8 &#10;&#10;		<a>Mountain</a><br>10 &#10;&#10;		<a>Swamp</a><br><hr>18 lands<br><br>1 &#10;&#10;		<a>Bladetusk Boar</a><br>1 &#10;&#10;		<a>Crypt Ripper</a><br>1 &#10;&#10;		<a>Gatekeeper of Malakir</a><br>1 &#10;&#10;		<a>Goblin Ruinblaster</a><br>2 &#10;&#10;		<a>Goblin Shortcutter</a><br>1 &#10;&#10;		<a>Guul Draz Vampire</a><br>1 &#10;&#10;		<a>Heartstabber Mosquito</a><br>1 &#10;&#10;		<a>Kazuul Warlord</a><br>2 &#10;&#10;		<a>Nimana Sell-Sword</a><br>1 &#10;&#10;		<a>Plated Geopede</a><br>1 &#10;&#10;		<a>Shatterskull Giant</a><br>1 &#10;&#10;		<a>Surrakar Marauder</a><br>2 &#10;&#10;		<a>Tuktuk Grunts</a><br>1 &#10;&#10;		<a>Vampire Nighthawk</a><br><hr>17 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Grim Discovery</a><br>1 &#10;&#10;		<a>Hideous End</a><br>1 &#10;&#10;		<a>Inferno Trap</a><br>2 &#10;&#10;		<a>Magma Rift</a><br><hr>5 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Allan Barclay 
-
-Winner - LCQ Grand Prix Melbourne #2
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091016154701/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20091011000000/http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x2.dek?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>8 &#10;&#10;		<a>Plains</a><br>9 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br>2 &#10;&#10;		<a>Crypt Ripper</a><br>2 &#10;&#10;		<a>Hagra Diabolist</a><br>1 &#10;&#10;		<a>Heartstabber Mosquito</a><br>2 &#10;&#10;		<a>Kor Sanctifiers</a><br>1 &#10;&#10;		<a>Kor Skyfisher</a><br>2 &#10;&#10;		<a>Makindi Shieldmate</a><br>2 &#10;&#10;		<a>Nimana Sell-Sword</a><br>1 &#10;&#10;		<a>Ondu Cleric</a><br>1 &#10;&#10;		<a>Surrakar Marauder</a><br>1 &#10;&#10;		<a>World Queller</a><br><hr>15 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Hideous End</a><br>1 &#10;&#10;		<a>Marsh Casualties</a><br>1 &#10;&#10;		<a>Mind Sludge</a><br>1 &#10;&#10;		<a>Nimbus Wings</a><br>1 &#10;&#10;		<a>Pitfall Trap</a><br>3 &#10;&#10;		<a>Soul Stair Expedition</a><br><hr>8 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Steven Aplin 
-
-Winner - LCQ Grand Prix Melbourne #3
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091016154706/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20091011000000/http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x3.dek?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>39 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>8 &#10;&#10;		<a>Forest</a><br>1 &#10;&#10;		<a>Kazandu Refuge</a><br>8 &#10;&#10;		<a>Mountain</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Geyser Glider</a><br>1 &#10;&#10;		<a>Goblin Shortcutter</a><br>1 &#10;&#10;		<a>Grazing Gladehart</a><br>1 &#10;&#10;		<a>Greenweaver Druid</a><br>1 &#10;&#10;		<a>Mold Shambler</a><br>1 &#10;&#10;		<a>Nissa's Chosen</a><br>1 &#10;&#10;		<a>Oracle of Mul Daya</a><br>1 &#10;&#10;		<a>Oran-Rief Recluse</a><br>2 &#10;&#10;		<a>Plated Geopede</a><br>1 &#10;&#10;		<a>Rampaging Baloths</a><br>1 &#10;&#10;		<a>Ruinous Minotaur</a><br>1 &#10;&#10;		<a>Shatterskull Giant</a><br>1 &#10;&#10;		<a>Territorial Baloth</a><br>2 &#10;&#10;		<a>Torch Slinger</a><br><hr>16 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Baloth Cage Trap</a><br>3 &#10;&#10;		<a>Burst Lightning</a><br>1 &#10;&#10;		<a>Slaughter Cry</a><br>1 &#10;&#10;		<a>Zektar Shrine Expedition</a><br><hr>6 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Dean Villanueva 
-
-Winner - LCQ Grand Prix Melbourne #4
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091016154711/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=4) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20091011000000/http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x4.dek?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=4) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>41 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>8 &#10;&#10;		<a>Forest</a><br>1 &#10;&#10;		<a>Kabira Crossroads</a><br>7 &#10;&#10;		<a>Plains</a><br>1 &#10;&#10;		<a>Verdant Catacombs</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Grazing Gladehart</a><br>1 &#10;&#10;		<a>Kor Aeronaut</a><br>1 &#10;&#10;		<a>Kor Cartographer</a><br>2 &#10;&#10;		<a>Kor Hookmaster</a><br>1 &#10;&#10;		<a>Kor Outfitter</a><br>1 &#10;&#10;		<a>Kor Sanctifiers</a><br>1 &#10;&#10;		<a>Makindi Shieldmate</a><br>1 &#10;&#10;		<a>Mold Shambler</a><br>1 &#10;&#10;		<a>Nissa's Chosen</a><br>1 &#10;&#10;		<a>Oran-Rief Recluse</a><br>2 &#10;&#10;		<a>Oran-Rief Survivalist</a><br>1 &#10;&#10;		<a>Stonework Puma</a><br>1 &#10;&#10;		<a>Territorial Baloth</a><br>1 &#10;&#10;		<a>Turntimber Basilisk</a><br>1 &#10;&#10;		<a>Turntimber Ranger</a><br><hr>17 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Arrow Volley Trap</a><br>1 &#10;&#10;		<a>Harrow</a><br>1 &#10;&#10;		<a>Journey to Nowhere</a><br>1 &#10;&#10;		<a>Spidersilk Net</a><br>1 &#10;&#10;		<a>Tanglesap</a><br>1 &#10;&#10;		<a>Trusty Machete</a><br>1 &#10;&#10;		<a>Windborne Charge</a><br><hr>7 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Dan Caley 
-
-Winner - LCQ Grand Prix Melbourne #5
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091016154716/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=5) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20091011000000/http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x5.dek?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=5) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>10 &#10;&#10;		<a>Forest</a><br>7 &#10;&#10;		<a>Plains</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Kor Aeronaut</a><br>1 &#10;&#10;		<a>Kor Cartographer</a><br>1 &#10;&#10;		<a>Kor Sanctifiers</a><br>2 &#10;&#10;		<a>Kor Skyfisher</a><br>1 &#10;&#10;		<a>Mold Shambler</a><br>1 &#10;&#10;		<a>Nissa's Chosen</a><br>1 &#10;&#10;		<a>Oran-Rief Recluse</a><br>2 &#10;&#10;		<a>Oran-Rief Survivalist</a><br>1 &#10;&#10;		<a>Terra Stomper</a><br>1 &#10;&#10;		<a>Territorial Baloth</a><br>1 &#10;&#10;		<a>Timbermaw Larva</a><br><hr>13 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Adventuring Gear</a><br>1 &#10;&#10;		<a>Arrow Volley Trap</a><br>2 &#10;&#10;		<a>Baloth Cage Trap</a><br>1 &#10;&#10;		<a>Blazing Torch</a><br>1 &#10;&#10;		<a>Day of Judgment</a><br>1 &#10;&#10;		<a>Luminarch Ascension</a><br>1 &#10;&#10;		<a>Pitfall Trap</a><br>1 &#10;&#10;		<a>Savage Silhouette</a><br>1 &#10;&#10;		<a>Vines of Vastwood</a><br><hr>10 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Matthew “Wedges” Hare 
-
-Winner - LCQ Grand Prix Melbourne #6
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091016052720/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=6) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20091011000000/http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x6.dek?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=6) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>2 &#10;&#10;		<a>Island</a><br>2 &#10;&#10;		<a>Plains</a><br>14 &#10;&#10;		<a>Swamp</a><br><hr>18 lands<br><br>1 &#10;&#10;		<a>Bala Ged Thief</a><br>1 &#10;&#10;		<a>Blood Seeker</a><br>1 &#10;&#10;		<a>Bog Tatters</a><br>1 &#10;&#10;		<a>Crypt Ripper</a><br>2 &#10;&#10;		<a>Gatekeeper of Malakir</a><br>1 &#10;&#10;		<a>Giant Scorpion</a><br>1 &#10;&#10;		<a>Guul Draz Vampire</a><br>3 &#10;&#10;		<a>Heartstabber Mosquito</a><br>2 &#10;&#10;		<a>Nimana Sell-Sword</a><br>1 &#10;&#10;		<a>Sea Gate Loremaster</a><br>1 &#10;&#10;		<a>Vampire Nighthawk</a><br><hr>15 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Blade of the Bloodchief</a><br>1 &#10;&#10;		<a>Explorer's Scope</a><br>1 &#10;&#10;		<a>Hideous End</a><br>1 &#10;&#10;		<a>Journey to Nowhere</a><br>1 &#10;&#10;		<a>Khalni Gem</a><br>1 &#10;&#10;		<a>Quest for the Gravelord</a><br>1 &#10;&#10;		<a>Soul Stair Expedition</a><br><hr>7 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Max Botkov 
-
-Winner - LCQ Grand Prix Melbourne #7
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091016052725/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=7) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20091011000000/http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x7.dek?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=7) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>7 &#10;&#10;		<a>Island</a><br>1 &#10;&#10;		<a>Misty Rainforest</a><br>9 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Bloodghast</a><br>1 &#10;&#10;		<a>Gatekeeper of Malakir</a><br>1 &#10;&#10;		<a>Halo Hunter</a><br>1 &#10;&#10;		<a>Heartstabber Mosquito</a><br>1 &#10;&#10;		<a>Living Tsunami</a><br>1 &#10;&#10;		<a>Nimana Sell-Sword</a><br>1 &#10;&#10;		<a>Reckless Scholar</a><br>1 &#10;&#10;		<a>Umara Raptor</a><br>1 &#10;&#10;		<a>Vampire Hexmage</a><br>2 &#10;&#10;		<a>Vampire Lacerator</a><br>1 &#10;&#10;		<a>Vampire Nighthawk</a><br>2 &#10;&#10;		<a>Windrider Eel</a><br><hr>14 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Blazing Torch</a><br>1 &#10;&#10;		<a>Cancel</a><br>2 &#10;&#10;		<a>Disfigure</a><br>1 &#10;&#10;		<a>Grim Discovery</a><br>1 &#10;&#10;		<a>Ior Ruin Expedition</a><br>1 &#10;&#10;		<a>Lethargy Trap</a><br>1 &#10;&#10;		<a>Paralyzing Grasp</a><br>1 &#10;&#10;		<a>Whiplash Trap</a><br><hr>9 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Andrew Plinston 
-
-Winner - LCQ Grand Prix Melbourne #8
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091016052730/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=8) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20091011000000/http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x8.dek?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=8) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>7 &#10;&#10;		<a>Island</a><br>10 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Crypt Ripper</a><br>2 &#10;&#10;		<a>Gatekeeper of Malakir</a><br>1 &#10;&#10;		<a>Giant Scorpion</a><br>1 &#10;&#10;		<a>Guul Draz Vampire</a><br>1 &#10;&#10;		<a>Hagra Crocodile</a><br>1 &#10;&#10;		<a>Heartstabber Mosquito</a><br>1 &#10;&#10;		<a>Living Tsunami</a><br>3 &#10;&#10;		<a>Reckless Scholar</a><br>2 &#10;&#10;		<a>Umara Raptor</a><br>1 &#10;&#10;		<a>Vampire Lacerator</a><br>1 &#10;&#10;		<a>Vampire Nighthawk</a><br>1 &#10;&#10;		<a>Welkin Tern</a><br><hr>16 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Eldrazi Monument</a><br>1 &#10;&#10;		<a>Grim Discovery</a><br>2 &#10;&#10;		<a>Hideous End</a><br>2 &#10;&#10;		<a>Mind Sludge</a><br>1 &#10;&#10;		<a>Rite of Replication</a><br><hr>7 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Luke Hampton 
-
-Winner - LCQ Grand Prix Melbourne #9
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091016052735/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=9) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20091011000000/http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x9.dek?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=9) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>6 &#10;&#10;		<a>Island</a><br>1 &#10;&#10;		<a>Jwar Isle Refuge</a><br>10 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Bala Ged Thief</a><br>1 &#10;&#10;		<a>Crypt Ripper</a><br>1 &#10;&#10;		<a>Gatekeeper of Malakir</a><br>1 &#10;&#10;		<a>Giant Scorpion</a><br>2 &#10;&#10;		<a>Guul Draz Vampire</a><br>1 &#10;&#10;		<a>Malakir Bloodwitch</a><br>1 &#10;&#10;		<a>Reckless Scholar</a><br>1 &#10;&#10;		<a>Roil Elemental</a><br>1 &#10;&#10;		<a>Sky Ruin Drake</a><br>1 &#10;&#10;		<a>Surrakar Marauder</a><br>1 &#10;&#10;		<a>Tempest Owl</a><br>1 &#10;&#10;		<a>Umara Raptor</a><br>1 &#10;&#10;		<a>Vampire Hexmage</a><br>1 &#10;&#10;		<a>Vampire Lacerator</a><br>1 &#10;&#10;		<a>Welkin Tern</a><br><hr>16 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Adventuring Gear</a><br>1 &#10;&#10;		<a>Hideous End</a><br>1 &#10;&#10;		<a>Into the Roil</a><br>1 &#10;&#10;		<a>Ior Ruin Expedition</a><br>1 &#10;&#10;		<a>Khalni Gem</a><br>1 &#10;&#10;		<a>Lethargy Trap</a><br>1 &#10;&#10;		<a>Soul Stair Expedition</a><br><hr>7 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Isaac Egan 
-
-Winner - LCQ Grand Prix Melbourne #10
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091016052714/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=10) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20091011000000/http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x10.dek?x=mtg/daily/eventcoverage/gpmel09/day1&decknum=10) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>8 &#10;&#10;		<a>Forest</a><br>10 &#10;&#10;		<a>Swamp</a><br><hr>18 lands<br><br>1 &#10;&#10;		<a>Blood Seeker</a><br>1 &#10;&#10;		<a>Gatekeeper of Malakir</a><br>1 &#10;&#10;		<a>Halo Hunter</a><br>2 &#10;&#10;		<a>Nimana Sell-Sword</a><br>1 &#10;&#10;		<a>Nissa's Chosen</a><br>2 &#10;&#10;		<a>Oran-Rief Survivalist</a><br>1 &#10;&#10;		<a>Stonework Puma</a><br>2 &#10;&#10;		<a>Surrakar Marauder</a><br>1 &#10;&#10;		<a>Vampire Lacerator</a><br>1 &#10;&#10;		<a>Vampire Nighthawk</a><br>1 &#10;&#10;		<a>Vastwood Gorger</a><br><hr>14 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Blazing Torch</a><br>1 &#10;&#10;		<a>Harrow</a><br>1 &#10;&#10;		<a>Mind Sludge</a><br>1 &#10;&#10;		<a>Primal Bellow</a><br>1 &#10;&#10;		<a>Vampire's Bite</a><br>3 &#10;&#10;		<a>Vines of Vastwood</a><br><hr>8 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Luke Mulcahy</h2>
+<p class="archive-deck-subtitle">Winner - LCQ Grand Prix Melbourne #1</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bladetusk+Boar">Bladetusk Boar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crypt+Ripper">Crypt Ripper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gatekeeper+of+Malakir">Gatekeeper of Malakir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Ruinblaster">Goblin Ruinblaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Shortcutter">Goblin Shortcutter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Guul+Draz+Vampire">Guul Draz Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heartstabber+Mosquito">Heartstabber Mosquito</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kazuul+Warlord">Kazuul Warlord</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nimana+Sell-Sword">Nimana Sell-Sword</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plated+Geopede">Plated Geopede</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shatterskull+Giant">Shatterskull Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surrakar+Marauder">Surrakar Marauder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tuktuk+Grunts">Tuktuk Grunts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Nighthawk">Vampire Nighthawk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>5 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Discovery">Grim Discovery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hideous+End">Hideous End</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inferno+Trap">Inferno Trap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magma+Rift">Magma Rift</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x1.dek?x=mtg/daily/eventcoverage/gpmel09/day1&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Allan Barclay</h2>
+<p class="archive-deck-subtitle">Winner - LCQ Grand Prix Melbourne #2</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crypt+Ripper">Crypt Ripper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hagra+Diabolist">Hagra Diabolist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heartstabber+Mosquito">Heartstabber Mosquito</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Sanctifiers">Kor Sanctifiers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Skyfisher">Kor Skyfisher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Makindi+Shieldmate">Makindi Shieldmate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nimana+Sell-Sword">Nimana Sell-Sword</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ondu+Cleric">Ondu Cleric</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surrakar+Marauder">Surrakar Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=World+Queller">World Queller</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hideous+End">Hideous End</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Casualties">Marsh Casualties</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Sludge">Mind Sludge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nimbus+Wings">Nimbus Wings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pitfall+Trap">Pitfall Trap</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soul+Stair+Expedition">Soul Stair Expedition</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x2.dek?x=mtg/daily/eventcoverage/gpmel09/day1&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Steven Aplin</h2>
+<p class="archive-deck-subtitle">Winner - LCQ Grand Prix Melbourne #3</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kazandu+Refuge">Kazandu Refuge</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geyser+Glider">Geyser Glider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Shortcutter">Goblin Shortcutter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grazing+Gladehart">Grazing Gladehart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Greenweaver+Druid">Greenweaver Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mold+Shambler">Mold Shambler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nissa%27s+Chosen">Nissa's Chosen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oracle+of+Mul+Daya">Oracle of Mul Daya</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oran-Rief+Recluse">Oran-Rief Recluse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plated+Geopede">Plated Geopede</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rampaging+Baloths">Rampaging Baloths</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ruinous+Minotaur">Ruinous Minotaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shatterskull+Giant">Shatterskull Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Territorial+Baloth">Territorial Baloth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Torch+Slinger">Torch Slinger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Baloth+Cage+Trap">Baloth Cage Trap</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burst+Lightning">Burst Lightning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slaughter+Cry">Slaughter Cry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zektar+Shrine+Expedition">Zektar Shrine Expedition</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x3.dek?x=mtg/daily/eventcoverage/gpmel09/day1&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Dean Villanueva</h2>
+<p class="archive-deck-subtitle">Winner - LCQ Grand Prix Melbourne #4</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (41)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kabira+Crossroads">Kabira Crossroads</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grazing+Gladehart">Grazing Gladehart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Aeronaut">Kor Aeronaut</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Cartographer">Kor Cartographer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Hookmaster">Kor Hookmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Outfitter">Kor Outfitter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Sanctifiers">Kor Sanctifiers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Makindi+Shieldmate">Makindi Shieldmate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mold+Shambler">Mold Shambler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nissa%27s+Chosen">Nissa's Chosen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oran-Rief+Recluse">Oran-Rief Recluse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oran-Rief+Survivalist">Oran-Rief Survivalist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stonework+Puma">Stonework Puma</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Territorial+Baloth">Territorial Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Turntimber+Basilisk">Turntimber Basilisk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Turntimber+Ranger">Turntimber Ranger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arrow+Volley+Trap">Arrow Volley Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harrow">Harrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Journey+to+Nowhere">Journey to Nowhere</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spidersilk+Net">Spidersilk Net</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tanglesap">Tanglesap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trusty+Machete">Trusty Machete</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windborne+Charge">Windborne Charge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x4.dek?x=mtg/daily/eventcoverage/gpmel09/day1&amp;decknum=4">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Dan Caley</h2>
+<p class="archive-deck-subtitle">Winner - LCQ Grand Prix Melbourne #5</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Aeronaut">Kor Aeronaut</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Cartographer">Kor Cartographer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Sanctifiers">Kor Sanctifiers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Skyfisher">Kor Skyfisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mold+Shambler">Mold Shambler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nissa%27s+Chosen">Nissa's Chosen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oran-Rief+Recluse">Oran-Rief Recluse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oran-Rief+Survivalist">Oran-Rief Survivalist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terra+Stomper">Terra Stomper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Territorial+Baloth">Territorial Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Timbermaw+Larva">Timbermaw Larva</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adventuring+Gear">Adventuring Gear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arrow+Volley+Trap">Arrow Volley Trap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Baloth+Cage+Trap">Baloth Cage Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blazing+Torch">Blazing Torch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Day+of+Judgment">Day of Judgment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Luminarch+Ascension">Luminarch Ascension</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pitfall+Trap">Pitfall Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savage+Silhouette">Savage Silhouette</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vines+of+Vastwood">Vines of Vastwood</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x5.dek?x=mtg/daily/eventcoverage/gpmel09/day1&amp;decknum=5">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Matthew “Wedges” Hare</h2>
+<p class="archive-deck-subtitle">Winner - LCQ Grand Prix Melbourne #6</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bala+Ged+Thief">Bala Ged Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Seeker">Blood Seeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bog+Tatters">Bog Tatters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crypt+Ripper">Crypt Ripper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gatekeeper+of+Malakir">Gatekeeper of Malakir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Scorpion">Giant Scorpion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Guul+Draz+Vampire">Guul Draz Vampire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heartstabber+Mosquito">Heartstabber Mosquito</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nimana+Sell-Sword">Nimana Sell-Sword</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sea+Gate+Loremaster">Sea Gate Loremaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Nighthawk">Vampire Nighthawk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blade+of+the+Bloodchief">Blade of the Bloodchief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Explorer%27s+Scope">Explorer's Scope</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hideous+End">Hideous End</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Journey+to+Nowhere">Journey to Nowhere</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Gem">Khalni Gem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quest+for+the+Gravelord">Quest for the Gravelord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soul+Stair+Expedition">Soul Stair Expedition</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x6.dek?x=mtg/daily/eventcoverage/gpmel09/day1&amp;decknum=6">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Max Botkov</h2>
+<p class="archive-deck-subtitle">Winner - LCQ Grand Prix Melbourne #7</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodghast">Bloodghast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gatekeeper+of+Malakir">Gatekeeper of Malakir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Halo+Hunter">Halo Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heartstabber+Mosquito">Heartstabber Mosquito</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Living+Tsunami">Living Tsunami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nimana+Sell-Sword">Nimana Sell-Sword</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Scholar">Reckless Scholar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umara+Raptor">Umara Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Hexmage">Vampire Hexmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Lacerator">Vampire Lacerator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Nighthawk">Vampire Nighthawk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windrider+Eel">Windrider Eel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blazing+Torch">Blazing Torch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cancel">Cancel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disfigure">Disfigure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Discovery">Grim Discovery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ior+Ruin+Expedition">Ior Ruin Expedition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lethargy+Trap">Lethargy Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Paralyzing+Grasp">Paralyzing Grasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whiplash+Trap">Whiplash Trap</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x7.dek?x=mtg/daily/eventcoverage/gpmel09/day1&amp;decknum=7">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Andrew Plinston</h2>
+<p class="archive-deck-subtitle">Winner - LCQ Grand Prix Melbourne #8</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crypt+Ripper">Crypt Ripper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gatekeeper+of+Malakir">Gatekeeper of Malakir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Scorpion">Giant Scorpion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Guul+Draz+Vampire">Guul Draz Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hagra+Crocodile">Hagra Crocodile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heartstabber+Mosquito">Heartstabber Mosquito</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Living+Tsunami">Living Tsunami</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Scholar">Reckless Scholar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umara+Raptor">Umara Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Lacerator">Vampire Lacerator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Nighthawk">Vampire Nighthawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Welkin+Tern">Welkin Tern</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eldrazi+Monument">Eldrazi Monument</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Discovery">Grim Discovery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hideous+End">Hideous End</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Sludge">Mind Sludge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rite+of+Replication">Rite of Replication</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x8.dek?x=mtg/daily/eventcoverage/gpmel09/day1&amp;decknum=8">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Luke Hampton</h2>
+<p class="archive-deck-subtitle">Winner - LCQ Grand Prix Melbourne #9</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jwar+Isle+Refuge">Jwar Isle Refuge</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bala+Ged+Thief">Bala Ged Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crypt+Ripper">Crypt Ripper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gatekeeper+of+Malakir">Gatekeeper of Malakir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Scorpion">Giant Scorpion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Guul+Draz+Vampire">Guul Draz Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Malakir+Bloodwitch">Malakir Bloodwitch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Scholar">Reckless Scholar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roil+Elemental">Roil Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sky+Ruin+Drake">Sky Ruin Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surrakar+Marauder">Surrakar Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tempest+Owl">Tempest Owl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umara+Raptor">Umara Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Hexmage">Vampire Hexmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Lacerator">Vampire Lacerator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Welkin+Tern">Welkin Tern</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adventuring+Gear">Adventuring Gear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hideous+End">Hideous End</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Into+the+Roil">Into the Roil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ior+Ruin+Expedition">Ior Ruin Expedition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Gem">Khalni Gem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lethargy+Trap">Lethargy Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soul+Stair+Expedition">Soul Stair Expedition</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x9.dek?x=mtg/daily/eventcoverage/gpmel09/day1&amp;decknum=9">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Isaac Egan</h2>
+<p class="archive-deck-subtitle">Winner - LCQ Grand Prix Melbourne #10</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Seeker">Blood Seeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gatekeeper+of+Malakir">Gatekeeper of Malakir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Halo+Hunter">Halo Hunter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nimana+Sell-Sword">Nimana Sell-Sword</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nissa%27s+Chosen">Nissa's Chosen</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oran-Rief+Survivalist">Oran-Rief Survivalist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stonework+Puma">Stonework Puma</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surrakar+Marauder">Surrakar Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Lacerator">Vampire Lacerator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Nighthawk">Vampire Nighthawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vastwood+Gorger">Vastwood Gorger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blazing+Torch">Blazing Torch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harrow">Harrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Sludge">Mind Sludge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Primal+Bellow">Primal Bellow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire%27s+Bite">Vampire's Bite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vines+of+Vastwood">Vines of Vastwood</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoveragegpmel09day1x10.dek?x=mtg/daily/eventcoverage/gpmel09/day1&amp;decknum=10">Download Magic Online deck</a></p>
+</section>
 
   
  

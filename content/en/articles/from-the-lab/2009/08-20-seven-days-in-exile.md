@@ -238,20 +238,52 @@ Dan's version of the deck included 2 of each of the cascade cards and Mass Hyste
 
 Here's Dan's deck plus the Cities. I also changed his 4 Fabricates to 4 Brainspoils, since his board-sweeping method of choice was the five-cost Hallowed Burial. Might as well have flexibility! I also added Thought Lashes and Path to Exiles for some thematic defense. The Paths are straight removal, but Thought Lash plays curiously with Mirror of Fate. If you have a Mirror on the board, you won't need to worry about mass exiling, meaning you can reduce more damage than you would normally. Plus, it's another way to exile your library. Just decline to pay the cumulative upkeep while you have at least seven lands in play, then activate the Mirror before drawing. Stack it as above, play Enigma Sphinx, and go to town!
 
-Cascade of Fate 
-
-Legacy
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091227184142/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/ftl/52&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20090820000000/https://www.wizards.com/magic/mtgdailyftl52x1.dek?x=mtg/daily/ftl/52&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>2 &#10;&#10;		<a>Drowned Catacomb</a><br>4 &#10;&#10;		<a>Forsaken City</a><br>2 &#10;&#10;		<a>Glacial Fortress</a><br>4 &#10;&#10;		<a>Island</a><br>4 &#10;&#10;		<a>Mutavault</a><br>5 &#10;&#10;		<a>Plains</a><br>5 &#10;&#10;		<a>Swamp</a><br><hr>26 lands<br><br>2 &#10;&#10;		<a>Bloodbraid Elf</a><br>2 &#10;&#10;		<a>Enigma Sphinx</a><br>2 &#10;&#10;		<a>Enlisted Wurm</a><br>4 &#10;&#10;		<a>Leveler</a><br><hr>10 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Bituminous Blast</a><br>4 &#10;&#10;		<a>Brainspoil</a><br>2 &#10;&#10;		<a>Demonic Dread</a><br>4 &#10;&#10;		<a>Hallowed Burial</a><br>2 &#10;&#10;		<a>Mass Hysteria</a><br>4 &#10;&#10;		<a>Mirror of Fate</a><br>4 &#10;&#10;		<a>Path to Exile</a><br>2 &#10;&#10;		<a>Thought Lash</a><br><hr>24 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Cascade of Fate</h2>
+<p class="archive-deck-subtitle">Legacy</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>26 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drowned+Catacomb">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forsaken+City">Forsaken City</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glacial+Fortress">Glacial Fortress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodbraid+Elf">Bloodbraid Elf</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Enigma+Sphinx">Enigma Sphinx</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Enlisted+Wurm">Enlisted Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leveler">Leveler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bituminous+Blast">Bituminous Blast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brainspoil">Brainspoil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demonic+Dread">Demonic Dread</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Burial">Hallowed Burial</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mass+Hysteria">Mass Hysteria</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mirror+of+Fate">Mirror of Fate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Path+to+Exile">Path to Exile</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thought+Lash">Thought Lash</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyftl52x1.dek?x=mtg/daily/ftl/52&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -274,20 +306,51 @@ While I sort out reality from imagination, here's a cool Shelldock Isle deck sen
 
 Cool! We've already seen the Relentless Rats + Cranial Extraction combo in [From the Lab](https://web.archive.org/web/20130618050917/http://www.wizards.com/magic/magazine/archive.aspx?tag=fromthelab&description=from%20the%20lab) history (astute readers will remember Mark Gottlieb discussing a similar idea) but the creation of Shelldock Isle gives us an easy out for a win condition. Fortunately, Will's deck was chock full of bombs. Here's his deck, unchanged due to smarts and vast open-endedness.
 
-Pied Piper 
-
-Extended
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091227184147/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/ftl/52&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20090820000000/https://www.wizards.com/magic/mtgdailyftl52x2.dek?x=mtg/daily/ftl/52&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Dimir Aqueduct</a><br>4 &#10;&#10;		<a>Shelldock Isle</a><br>4 &#10;&#10;		<a>Tolaria West</a><br>4 &#10;&#10;		<a>Vivid Creek</a><br>4 &#10;&#10;		<a>Vivid Marsh</a><br><hr>20 lands<br><br>2 &#10;&#10;		<a>Maelstrom Archangel</a><br>2 &#10;&#10;		<a>Magus of the Bazaar</a><br>1 &#10;&#10;		<a>Magus of the Future</a><br>1 &#10;&#10;		<a>Progenitus</a><br>23 &#10;&#10;		<a>Relentless Rats</a><br><hr>29 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Brainspoil</a><br>1 &#10;&#10;		<a>Coalition Victory</a><br>2 &#10;&#10;		<a>Extirpate</a><br>1 &#10;&#10;		<a>Haunting Echoes</a><br>1 &#10;&#10;		<a>Liliana Vess</a><br>1 &#10;&#10;		<a>Mystic Speculation</a><br>1 &#10;&#10;		<a>Prismatic Omen</a><br>1 &#10;&#10;		<a>Thrumming Stone</a><br><hr>11 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Pied Piper</h2>
+<p class="archive-deck-subtitle">Extended</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>20 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dimir+Aqueduct">Dimir Aqueduct</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shelldock+Isle">Shelldock Isle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tolaria+West">Tolaria West</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivid+Creek">Vivid Creek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivid+Marsh">Vivid Marsh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>29 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Maelstrom+Archangel">Maelstrom Archangel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Bazaar">Magus of the Bazaar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Future">Magus of the Future</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Progenitus">Progenitus</a></li>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relentless+Rats">Relentless Rats</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brainspoil">Brainspoil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coalition+Victory">Coalition Victory</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Extirpate">Extirpate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Haunting+Echoes">Haunting Echoes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Liliana+Vess">Liliana Vess</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mystic+Speculation">Mystic Speculation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prismatic+Omen">Prismatic Omen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thrumming+Stone">Thrumming Stone</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyftl52x2.dek?x=mtg/daily/ftl/52&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -328,20 +391,48 @@ I met Rhys the Exiled today. He was in the fields that I was traveling through o
 
 Rhys also suggested his partner in chime, Wellwisher, and Elvish Eulogist. I happily obliged, though he was curious on why I was filming it.
 
-Exile into Elfblood 
-
-Extended
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091227173517/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/ftl/52&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20090820000000/https://www.wizards.com/magic/mtgdailyftl52x3.dek?x=mtg/daily/ftl/52&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>10 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Gilt-Leaf Palace</a><br>4 &#10;&#10;		<a>Overgrown Tomb</a><br>4 &#10;&#10;		<a>Twilight Mire</a><br><hr>22 lands<br><br>3 &#10;&#10;		<a>Elves of Deep Shadow</a><br>4 &#10;&#10;		<a>Elvish Eulogist</a><br>3 &#10;&#10;		<a>Elvish Harbinger</a><br>3 &#10;&#10;		<a>Llanowar Elves</a><br>4 &#10;&#10;		<a>Oracle of Nectars</a><br>3 &#10;&#10;		<a>Rhys the Exiled</a><br>4 &#10;&#10;		<a>Wellwisher</a><br><hr>24 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Elvish Promenade</a><br>4 &#10;&#10;		<a>Gilt-Leaf Ambush</a><br>4 &#10;&#10;		<a>Hunting Triad</a><br>4 &#10;&#10;		<a>Sanguine Bond</a><br><hr>14 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Exile into Elfblood</h2>
+<p class="archive-deck-subtitle">Extended</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gilt-Leaf+Palace">Gilt-Leaf Palace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twilight+Mire">Twilight Mire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elves+of+Deep+Shadow">Elves of Deep Shadow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Eulogist">Elvish Eulogist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Harbinger">Elvish Harbinger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oracle+of+Nectars">Oracle of Nectars</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rhys+the+Exiled">Rhys the Exiled</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wellwisher">Wellwisher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Promenade">Elvish Promenade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gilt-Leaf+Ambush">Gilt-Leaf Ambush</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hunting+Triad">Hunting Triad</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sanguine+Bond">Sanguine Bond</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyftl52x3.dek?x=mtg/daily/ftl/52&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
   
  

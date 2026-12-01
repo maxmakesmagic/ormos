@@ -703,22 +703,207 @@ With Steve making the move into white some red cards like Mudbrawler Cohort made
 
 By the time he got to the end of *Shadowmoor* Gerry had three copies of Silkbind Faerie, multiple Briarberry Cohorts, and a pair of the blue-white Duos. In *Eventide* he added two more tappers and ended up with what looked like a sure 4-0 deck. 
 
-<table class="deck">&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;      <table class="deckcontent">&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              Gerry Thompson&#10;            </div>&#10;            <div></div>&#10;          </td>&#10;          <td>&#10;            <a href="https://web.archive.org/web/20090604125527/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/usnat08/teamdrafting&amp;decknum=1">&#10;              <img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif">&#10;            </a>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="2">&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="3">&#10;                  <p>Main Deck</p>&#10;                  <p>40 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>6 &#10;                            <a>Island</a><br>11 &#10;                            <a>Plains</a><br><hr>17 lands</td>&#10;                <td>2 &#10;                            <a>Ballynock Trapper</a><br>2 &#10;                            <a>Briarberry Cohort</a><br>2 &#10;                            <a>Harvest Gwyllion</a><br>1 &#10;                            <a>Kithkin Shielddare</a><br>1 &#10;                            <a>Mistmeadow Skulk</a><br>1 &#10;                            <a>Parapet Watchers</a><br>1 &#10;                            <a>Rune-Cervin Rider</a><br>3 &#10;                            <a>Silkbind Faerie</a><br>2 &#10;                            <a>Thistledown Duo</a><br>1 &#10;                            <a>Wingrattle Scarecrow</a><br>1 &#10;                            <a>Zealous Guardian</a><br><hr>17 creatures</td>&#10;                <td>1 &#10;                            <a>Biting Tether</a><br>1 &#10;                            <a>Fire at Will</a><br>1 &#10;                            <a>Flame Javelin</a><br>1 &#10;                            <a>Recumbent Bliss</a><br>1 &#10;                            <a>Steel of the Godhead</a><br>1 &#10;                            <a>Torpor Dust</a><br><hr>6 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Gerry Thompson</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ballynock+Trapper">Ballynock Trapper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Briarberry+Cohort">Briarberry Cohort</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harvest+Gwyllion">Harvest Gwyllion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kithkin+Shielddare">Kithkin Shielddare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mistmeadow+Skulk">Mistmeadow Skulk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Parapet+Watchers">Parapet Watchers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rune-Cervin+Rider">Rune-Cervin Rider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silkbind+Faerie">Silkbind Faerie</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thistledown+Duo">Thistledown Duo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wingrattle+Scarecrow">Wingrattle Scarecrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zealous+Guardian">Zealous Guardian</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Biting+Tether">Biting Tether</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire+at+Will">Fire at Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Javelin">Flame Javelin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Recumbent+Bliss">Recumbent Bliss</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steel+of+the+Godhead">Steel of the Godhead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Torpor+Dust">Torpor Dust</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
 A wave of third pack removal that included two Soul Reap and the blowout inducing Cankerous Thirst kept Brandon in black and in the end he was solidly in all three colors that Gerry had eschewed with Manamorphose and two Graven Cairns to help smooth it all out.
 
-<table class="deck">&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;      <table class="deckcontent">&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              Brandon Scheel&#10;            </div>&#10;            <div></div>&#10;          </td>&#10;          <td>&#10;            <a href="https://web.archive.org/web/20090604125523/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/usnat08/teamdrafting&amp;decknum=2">&#10;              <img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif">&#10;            </a>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="2">&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="3">&#10;                  <p>Main Deck</p>&#10;                  <p>40 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>5 &#10;                            <a>Forest</a><br>2 &#10;                            <a>Graven Cairns</a><br>4 &#10;                            <a>Mountain</a><br>5 &#10;                            <a>Swamp</a><br><hr>16 lands</td>&#10;                <td>1 &#10;                            <a>Boggart Ram-Gang</a><br>1 &#10;                            <a>Cinderbones</a><br>1 &#10;                            <a>Crabapple Cohort</a><br>1 &#10;                            <a>Creakwood Ghoul</a><br>1 &#10;                            <a>Cultbrand Cinder</a><br>1 &#10;                            <a>Hoof Skulkin</a><br>1 &#10;                            <a>Merrow Grimeblotter</a><br>1 &#10;                            <a>Morselhoarder</a><br>1 &#10;                            <a>Sickle Ripper</a><br>1 &#10;                            <a>Spiteflame Witch</a><br>1 &#10;                            <a>Spitemare</a><br>1 &#10;                            <a>Wickerbough Elder</a><br>1 &#10;                            <a>Wildslayer Elves</a><br><hr>13 creatures</td>&#10;                <td>1 &#10;                            <a>Aphotic Wisps</a><br>1 &#10;                            <a>Burn Trail</a><br>1 &#10;                            <a>Cankerous Thirst</a><br>1 &#10;                            <a>Crimson Wisps</a><br>1 &#10;                            <a>Din of the Fireherd</a><br>1 &#10;                            <a>Flame Jab</a><br>1 &#10;                            <a>Gloomlance</a><br>1 &#10;                            <a>Manamorphose</a><br>1 &#10;                            <a>Power of Fire</a><br>2 &#10;                            <a>Soul Reap</a><br><hr>11 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Brandon Scheel</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>16 lands</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Graven+Cairns">Graven Cairns</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boggart+Ram-Gang">Boggart Ram-Gang</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cinderbones">Cinderbones</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crabapple+Cohort">Crabapple Cohort</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Creakwood+Ghoul">Creakwood Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cultbrand+Cinder">Cultbrand Cinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hoof+Skulkin">Hoof Skulkin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merrow+Grimeblotter">Merrow Grimeblotter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Morselhoarder">Morselhoarder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sickle+Ripper">Sickle Ripper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spiteflame+Witch">Spiteflame Witch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spitemare">Spitemare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wickerbough+Elder">Wickerbough Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wildslayer+Elves">Wildslayer Elves</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aphotic+Wisps">Aphotic Wisps</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burn+Trail">Burn Trail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cankerous+Thirst">Cankerous Thirst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crimson+Wisps">Crimson Wisps</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Din+of+the+Fireherd">Din of the Fireherd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Jab">Flame Jab</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gloomlance">Gloomlance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manamorphose">Manamorphose</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Power+of+Fire">Power of Fire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soul+Reap">Soul Reap</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
 Steve had opened Hallowed Burial in the last pack and while he did not have the tight little beatdown package that everyone wanted coming into the draft felt that the raw power of his cards was enough to carry him to where he wanted to be going into Day 2. 
 
-<table class="deck">&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;      <table class="deckcontent">&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              Steve Sadin&#10;            </div>&#10;            <div></div>&#10;          </td>&#10;          <td>&#10;            <a href="https://web.archive.org/web/20090604125522/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/usnat08/teamdrafting&amp;decknum=3">&#10;              <img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif">&#10;            </a>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="2">&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="3">&#10;                  <p>Main Deck</p>&#10;                  <p>40 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>7 &#10;                            <a>Island</a><br>4 &#10;                            <a>Mountain</a><br>7 &#10;                            <a>Plains</a><br><hr>18 lands</td>&#10;                <td>1 &#10;                            <a>Barrenton Medic</a><br>2 &#10;                            <a>Belligerent Hatchling</a><br>1 &#10;                            <a>Dream Thief</a><br>1 &#10;                            <a>Duergar Assailant</a><br>1 &#10;                            <a>Duergar Hedge-Mage</a><br>1 &#10;                            <a>Old Ghastbark</a><br>1 &#10;                            <a>Oona, Queen of the Fae</a><br>1 &#10;                            <a>Oona's Gatewarden</a><br>1 &#10;                            <a>Puresight Merrow</a><br>1 &#10;                            <a>Riverfall Mimic</a><br>1 &#10;                            <a>Thistledown Duo</a><br><hr>12 creatures</td>&#10;                <td>2 &#10;                            <a>Aethertow</a><br>1 &#10;                            <a>Beckon Apparition</a><br>1 &#10;                            <a>Curse of Chains</a><br>1 &#10;                            <a>Hallowed Burial</a><br>2 &#10;                            <a>Last Breath</a><br>1 &#10;                            <a>Puncture Blast</a><br>2 &#10;                            <a>Puncture Bolt</a><br><hr>10 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Steve Sadin</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barrenton+Medic">Barrenton Medic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Belligerent+Hatchling">Belligerent Hatchling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dream+Thief">Dream Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duergar+Assailant">Duergar Assailant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duergar+Hedge-Mage">Duergar Hedge-Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Old+Ghastbark">Old Ghastbark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oona%2C+Queen+of+the+Fae">Oona, Queen of the Fae</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oona%27s+Gatewarden">Oona's Gatewarden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Puresight+Merrow">Puresight Merrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Riverfall+Mimic">Riverfall Mimic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thistledown+Duo">Thistledown Duo</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethertow">Aethertow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beckon+Apparition">Beckon Apparition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Curse+of+Chains">Curse of Chains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Burial">Hallowed Burial</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Last+Breath">Last Breath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Puncture+Blast">Puncture Blast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Puncture+Bolt">Puncture Bolt</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
 Matt Hansen ended with monored but his deck clearly suffered from other people cherry picking cards early and his deck had an unsightly bulge around the four slot. It still led the promise of a blazing opening with Mudbrawler Cohort and Heartlash Cinders and a fiery finish with Jaws of Stone.
 
-<table class="deck">&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;      <table class="deckcontent">&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              Matt Hansen&#10;            </div>&#10;            <div></div>&#10;          </td>&#10;          <td>&#10;            <a href="https://web.archive.org/web/20090604125526/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/usnat08/teamdrafting&amp;decknum=4">&#10;              <img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif">&#10;            </a>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="2">&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="3">&#10;                  <p>Main Deck</p>&#10;                  <p>40 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>17 &#10;                            <a>Mountain</a><br><hr>17 lands</td>&#10;                <td>1 &#10;                            <a>Boggart Arsonists</a><br>1 &#10;                            <a>Boggart Ram-Gang</a><br>1 &#10;                            <a>Cinder Pyromancer</a><br>2 &#10;                            <a>Heartlash Cinder</a><br>1 &#10;                            <a>Mudbrawler Cohort</a><br>2 &#10;                            <a>Mudbrawler Raiders</a><br>1 &#10;                            <a>Noggle Bandit</a><br>1 &#10;                            <a>Noggle Bridgebreaker</a><br>1 &#10;                            <a>Nucklavee</a><br>1 &#10;                            <a>Riverfall Mimic</a><br>1 &#10;                            <a>Slinking Giant</a><br>1 &#10;                            <a>Sootstoke Kindler</a><br>1 &#10;                            <a>Sootwalkers</a><br>1 &#10;                            <a>Tattermunge Duo</a><br>1 &#10;                            <a>Vexing Shusher</a><br><hr>17 creatures</td>&#10;                <td>1 &#10;                            <a>Fire at Will</a><br>1 &#10;                            <a>Jaws of Stone</a><br>1 &#10;                            <a>Manamorphose</a><br>1 &#10;                            <a>Puncture Blast</a><br>1 &#10;                            <a>Scar</a><br>1 &#10;                            <a>Unwilling Recruit</a><br><hr>6 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Matt Hansen</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boggart+Arsonists">Boggart Arsonists</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boggart+Ram-Gang">Boggart Ram-Gang</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cinder+Pyromancer">Cinder Pyromancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heartlash+Cinder">Heartlash Cinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mudbrawler+Cohort">Mudbrawler Cohort</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mudbrawler+Raiders">Mudbrawler Raiders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Noggle+Bandit">Noggle Bandit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Noggle+Bridgebreaker">Noggle Bridgebreaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nucklavee">Nucklavee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Riverfall+Mimic">Riverfall Mimic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slinking+Giant">Slinking Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sootstoke+Kindler">Sootstoke Kindler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sootwalkers">Sootwalkers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tattermunge+Duo">Tattermunge Duo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vexing+Shusher">Vexing Shusher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire+at+Will">Fire at Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jaws+of+Stone">Jaws of Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manamorphose">Manamorphose</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Puncture+Blast">Puncture Blast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scar">Scar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unwilling+Recruit">Unwilling Recruit</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

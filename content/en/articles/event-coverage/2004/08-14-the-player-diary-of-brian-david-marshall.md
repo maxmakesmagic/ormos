@@ -119,101 +119,59 @@ The first draft I got into was MD5 and was a traditional eight-person affair. Th
 
 Here is how the deck turned out:
 
-#### Zane’s Birthday
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Trinket Mage](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 3 [Vulshok Sorcerer](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D) 2 [Thought Courier](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 2 [Krark-Clan Stoker](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BStoker%5D) 1 [Arcbound Bruiser](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BBruiser%5D) 1 [Oxidda Golem](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BGolem%5D) 1 [Goblin Dirigible](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDirigible%5D) 1 [Elf Replica](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElf%5D+%5BReplica%5D) 
-
-##### Instant (1)
-
-1 [Barbed Lightning](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BLightning%5D) 
-
-##### Artifact (7)
-
-2 [Leonin Bola](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 1 [Viridian Longbow](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 1 [Icy Manipulator](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 1 [Chromatic Sphere](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 1 [Wayfarer's Bauble](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Enchantment (1)
-
-1 [Fractured Loyalty](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFractured%5D+%5BLoyalty%5D) 
-
-##### Land (16)
-
-8 [Mountain](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Island](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### Blue (6)
-
-4 [Trinket Mage](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 2 [Thought Courier](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 
-
-##### Red (7)
-
-3 [Vulshok Sorcerer](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D) 2 [Krark-Clan Stoker](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BStoker%5D) 1 [Fractured Loyalty](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFractured%5D+%5BLoyalty%5D) 1 [Barbed Lightning](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BLightning%5D) 
-
-##### Colorless (27)
-
-8 [Mountain](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Island](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Arcbound Bruiser](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BBruiser%5D) 1 [Oxidda Golem](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BGolem%5D) 1 [Goblin Dirigible](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDirigible%5D) 1 [Elf Replica](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElf%5D+%5BReplica%5D) 2 [Leonin Bola](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 1 [Viridian Longbow](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 1 [Icy Manipulator](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 1 [Chromatic Sphere](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 1 [Wayfarer's Bauble](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-40 Cards 
-
-##### 1 (5)
-
-2 [Leonin Bola](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 1 [Viridian Longbow](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 1 [Chromatic Sphere](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 1 [Wayfarer's Bauble](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### 2 (4)
-
-2 [Thought Courier](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 1 [Fractured Loyalty](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFractured%5D+%5BLoyalty%5D) 
-
-##### 3 (11)
-
-4 [Trinket Mage](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 3 [Vulshok Sorcerer](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D) 2 [Krark-Clan Stoker](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BStoker%5D) 1 [Elf Replica](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElf%5D+%5BReplica%5D) 1 [Barbed Lightning](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BLightning%5D) 
-
-##### 4 (1)
-
-1 [Icy Manipulator](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 
-
-##### 5 (1)
-
-1 [Arcbound Bruiser](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BBruiser%5D) 
-
-##### 6 (2)
-
-1 [Oxidda Golem](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BGolem%5D) 1 [Goblin Dirigible](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDirigible%5D) 
-
-24 Cards 
-
-##### Common (34)
-
-8 [Mountain](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Island](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Trinket Mage](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 3 [Vulshok Sorcerer](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D) 2 [Krark-Clan Stoker](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BStoker%5D) 1 [Arcbound Bruiser](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BBruiser%5D) 1 [Oxidda Golem](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BGolem%5D) 1 [Elf Replica](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElf%5D+%5BReplica%5D) 2 [Leonin Bola](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 1 [Viridian Longbow](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 1 [Barbed Lightning](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BLightning%5D) 1 [Chromatic Sphere](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 1 [Wayfarer's Bauble](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Uncommon (6)
-
-2 [Thought Courier](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 1 [Goblin Dirigible](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDirigible%5D) 1 [Icy Manipulator](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 1 [Fractured Loyalty](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFractured%5D+%5BLoyalty%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20040814000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trinket+Mage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leonin+Bola)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elf+Replica)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Trinket Mage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Vulshok Sorcerer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Thought Courier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Krark-Clan Stoker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Arcbound Bruiser";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Oxidda Golem";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Goblin Dirigible";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Elf Replica";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Leonin Bola";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Viridian Longbow";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Icy Manipulator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talisman of Dominance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fractured Loyalty";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Barbed Lightning";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chromatic Sphere";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="zanes_birthday">
+<h2>Zane’s Birthday</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D">Trinket Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D">Vulshok Sorcerer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D">Thought Courier</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BStoker%5D">Krark-Clan Stoker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BBruiser%5D">Arcbound Bruiser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BGolem%5D">Oxidda Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDirigible%5D">Goblin Dirigible</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElf%5D+%5BReplica%5D">Elf Replica</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BLightning%5D">Barbed Lightning</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D">Leonin Bola</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D">Viridian Longbow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D">Icy Manipulator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D">Talisman of Dominance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D">Chromatic Sphere</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFractured%5D+%5BLoyalty%5D">Fractured Loyalty</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 My first round opponent was Steve Wilkie who drove up from Florida with a large group of players. I guess if they are evacuating you for Hurricane Charlie you might as well head north for the GP.
 
@@ -324,113 +282,67 @@ Oh wait. That's me this weekend. I was left to my own devices yesterday with way
 
 You have to understand. Historically I have never played the best deck. I played Chronotog/Smokestack when others were playing Trix. Five color Reclamation when others were playing Squirrel Opposition. I can't help myself. For most of this season I have been playing Ravager Affinity but I just can't do it anymore.
 
-#### Peyton’s Place
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Moriok Rigger](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoriok%5D+%5BRigger%5D) 4 [Auriok Salvagers](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BSalvagers%5D) 4 [Disciple of the Vault](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 4 [Leonin Elder](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BElder%5D) 
-
-##### Instant (2)
-
-2 [Pulse of the Fields](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 
-
-##### Artifact (19)
-
-4 [Wayfarer's Bauble](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 4 [Sunbeam Spellbomb](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunbeam%5D+%5BSpellbomb%5D) 3 [Engineered Explosives](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 3 [Necrogen Spellbomb](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 3 [Aether Spellbomb](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 2 [Chromatic Sphere](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 
-
-##### Enchantment (3)
-
-3 [March of the Machines](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Land (22)
-
-3 [Island](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Plains](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-62 Cards 
-
-##### Sideboard (13)
-
-4 [Purge](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurge%5D) 4 [Terror](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 3 [Echoing Decay](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 2 [Pristine Angel](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPristine%5D+%5BAngel%5D) 
-
-##### White (16)
-
-4 [Auriok Salvagers](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BSalvagers%5D) 4 [Leonin Elder](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BElder%5D) 2 [Pulse of the Fields](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 4 [Purge](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurge%5D) 2 [Pristine Angel](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPristine%5D+%5BAngel%5D) 
-
-##### Blue (3)
-
-3 [March of the Machines](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Black (15)
-
-4 [Moriok Rigger](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoriok%5D+%5BRigger%5D) 4 [Disciple of the Vault](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 4 [Terror](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 3 [Echoing Decay](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 
-
-##### Colorless (41)
-
-3 [Island](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Plains](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 4 [Sunbeam Spellbomb](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunbeam%5D+%5BSpellbomb%5D) 3 [Engineered Explosives](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 3 [Necrogen Spellbomb](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 3 [Aether Spellbomb](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 2 [Chromatic Sphere](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 
-
-75 Cards 
-
-##### 1 (24)
-
-4 [Disciple of the Vault](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 4 [Leonin Elder](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BElder%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 4 [Sunbeam Spellbomb](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunbeam%5D+%5BSpellbomb%5D) 3 [Necrogen Spellbomb](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 3 [Aether Spellbomb](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 2 [Chromatic Sphere](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 
-
-##### 2 (11)
-
-4 [Purge](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurge%5D) 4 [Terror](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 3 [Echoing Decay](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 
-
-##### 3 (6)
-
-4 [Moriok Rigger](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoriok%5D+%5BRigger%5D) 2 [Pulse of the Fields](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 
-
-##### 4 (7)
-
-4 [Auriok Salvagers](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BSalvagers%5D) 3 [March of the Machines](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### 6 (2)
-
-2 [Pristine Angel](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPristine%5D+%5BAngel%5D) 
-
-50 Cards 
-
-##### Common (53)
-
-3 [Island](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Plains](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Disciple of the Vault](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 4 [Leonin Elder](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BElder%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 4 [Sunbeam Spellbomb](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunbeam%5D+%5BSpellbomb%5D) 3 [Necrogen Spellbomb](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 3 [Aether Spellbomb](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 2 [Chromatic Sphere](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Terror](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 3 [Echoing Decay](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 
-
-##### Uncommon (4)
-
-4 [Purge](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurge%5D) 
-
-##### Rare (16)
-
-4 [Moriok Rigger](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoriok%5D+%5BRigger%5D) 4 [Auriok Salvagers](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BSalvagers%5D) 2 [Pulse of the Fields](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 3 [Engineered Explosives](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 3 [March of the Machines](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Mythic (2)
-
-2 [Pristine Angel](https://web.archive.org/web/20040814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPristine%5D+%5BAngel%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040814000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wayfarer%27s+Bauble)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leonin+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Auriok+Salvagers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necrogen+Spellbomb)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Auriok+Salvagers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necrogen+Spellbomb)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disciple+of+the+Vault)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Moriok Rigger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Auriok Salvagers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Disciple of the Vault";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Leonin Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Pulse of the Fields";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sunbeam Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Engineered Explosives";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Necrogen Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aether Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chromatic Sphere";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"March of the Machines";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Purge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Terror";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Decay";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pristine Angel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="peytons_place">
+<h2>Peyton’s Place</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (62)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoriok%5D+%5BRigger%5D">Moriok Rigger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BSalvagers%5D">Auriok Salvagers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D">Disciple of the Vault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BElder%5D">Leonin Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D">Pulse of the Fields</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunbeam%5D+%5BSpellbomb%5D">Sunbeam Spellbomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D">Engineered Explosives</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D">Necrogen Spellbomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D">Aether Spellbomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D">Chromatic Sphere</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D">March of the Machines</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (13)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurge%5D">Purge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D">Terror</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D">Echoing Decay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPristine%5D+%5BAngel%5D">Pristine Angel</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 What can I say? I like to draft and I should have ample opportunity after round three or four.
 

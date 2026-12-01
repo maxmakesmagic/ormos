@@ -87,17 +87,49 @@ render_recovery:
 ---
 Today marks the start of the Chinese New Year. 2012 is the year of the dragon, and we at Wizards of the Coast know a thing or two about dragons! Take, for example, this carnage-filled casual deck built by none other than R&D member Ken Nagle. Filled to the brim with dragon goodness, Ken has scorched many a planeswalker with this deck. And check out that on-theme Zodiac Dragon!
 
-Ken Nagle's Dragons! 
-
-Casual
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120123000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/891&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120123000000/http://www.wizards.com/magic/mtgdailydeck891x1.dek?x=mtg/daily/deck/891&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Blasted Landscape</a><br>4 &#10;&#10;		<a>Forgotten Cave</a><br>4 &#10;&#10;		<a>Great Furnace</a><br>4 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Smoldering Crater</a><br>4 &#10;&#10;		<a>Spinerock Knoll</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Dragon Whelp</a><br>1 &#10;&#10;		<a>Flameblast Dragon</a><br>4 &#10;&#10;		<a>Imperial Hellkite</a><br>4 &#10;&#10;		<a>Kilnmouth Dragon</a><br>1 &#10;&#10;		<a>Zodiac Dragon</a><br><hr>14 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Lightning Greaves</a><br>4 &#10;&#10;		<a>Magma Jet</a><br>4 &#10;&#10;		<a>Mind Stone</a><br>2 &#10;&#10;		<a>Serum Tank</a><br>1 &#10;&#10;		<a>Sol Ring</a><br>2 &#10;&#10;		<a>Starstorm</a><br>4 &#10;&#10;		<a>Thran Dynamo</a><br>3 &#10;&#10;		<a>Urza's Rage</a><br><hr>22 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Ken Nagle's Dragons!</h2>
+<p class="archive-deck-subtitle">Casual</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blasted+Landscape">Blasted Landscape</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forgotten+Cave">Forgotten Cave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Great+Furnace">Great Furnace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smoldering+Crater">Smoldering Crater</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spinerock+Knoll">Spinerock Knoll</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragon+Whelp">Dragon Whelp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flameblast+Dragon">Flameblast Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Imperial+Hellkite">Imperial Hellkite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kilnmouth+Dragon">Kilnmouth Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zodiac+Dragon">Zodiac Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Greaves">Lightning Greaves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magma+Jet">Magma Jet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Stone">Mind Stone</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serum+Tank">Serum Tank</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sol+Ring">Sol Ring</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Starstorm">Starstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thran+Dynamo">Thran Dynamo</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Rage">Urza's Rage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailydeck891x1.dek?x=mtg/daily/deck/891&amp;decknum=1">Download Magic Online deck</a></p>
+</section>

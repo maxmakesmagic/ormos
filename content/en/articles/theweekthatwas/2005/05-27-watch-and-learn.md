@@ -147,113 +147,54 @@ Antoine Ruel's deck was best suited to overcoming its starting hand limitations 
 
 During the auction, one of the biggest surprises was when Eugene Harvey won “Two” with a half-hearted bid of eight cards and 24 life. Most of the players still in the auction had obviously decided the deck was terrible, but Jeroen – who had actually tested most of the decks in preparing for the event – had to pick his jaw up off the floor to inform everyone that the deck was actually very good.
 
-#### Eugene Harvey (8/24) - 2-1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-3 [Abyssal Horror](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BHorror%5D) 3 [Hoverguard Sweepers](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoverguard%5D+%5BSweepers%5D) 
-
-##### Sorcery (23)
-
-4 [Acorn Harvest](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 4 [Careful Study](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 4 [Journey of Discovery](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bof%5D+%5BDiscovery%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Time Stretch](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 4 [Tooth and Nail](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Band%5D+%5BNail%5D) 
-
-##### Instant (4)
-
-4 [Fact or Fiction](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 
-
-##### Artifact (3)
-
-3 [Spellweaver Helix](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BHelix%5D) 
-
-##### Land (24)
-
-8 [Island](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 14 [Forest](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Blue (14)
-
-3 [Hoverguard Sweepers](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoverguard%5D+%5BSweepers%5D) 4 [Careful Study](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 4 [Fact or Fiction](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 3 [Time Stretch](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 
-
-##### Black (3)
-
-3 [Abyssal Horror](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BHorror%5D) 
-
-##### Green (16)
-
-4 [Acorn Harvest](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 4 [Journey of Discovery](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bof%5D+%5BDiscovery%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Tooth and Nail](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Band%5D+%5BNail%5D) 
-
-##### Colorless (27)
-
-8 [Island](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 14 [Forest](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Spellweaver Helix](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BHelix%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Careful Study](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 
-
-##### 3 (11)
-
-4 [Journey of Discovery](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bof%5D+%5BDiscovery%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Spellweaver Helix](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BHelix%5D) 
-
-##### 4 (8)
-
-4 [Acorn Harvest](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 4 [Fact or Fiction](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 
-
-##### 6 (3)
-
-3 [Abyssal Horror](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BHorror%5D) 
-
-##### 7 (4)
-
-4 [Tooth and Nail](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Band%5D+%5BNail%5D) 
-
-##### 8 (3)
-
-3 [Hoverguard Sweepers](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoverguard%5D+%5BSweepers%5D) 
-
-##### 10 (3)
-
-3 [Time Stretch](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 
-
-36 Cards 
-
-##### Common (40)
-
-8 [Island](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 14 [Forest](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Acorn Harvest](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 4 [Careful Study](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 4 [Journey of Discovery](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bof%5D+%5BDiscovery%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Uncommon (4)
-
-4 [Fact or Fiction](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 
-
-##### Rare (16)
-
-3 [Abyssal Horror](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BHorror%5D) 3 [Hoverguard Sweepers](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoverguard%5D+%5BSweepers%5D) 3 [Spellweaver Helix](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BHelix%5D) 3 [Time Stretch](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 4 [Tooth and Nail](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Band%5D+%5BNail%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20050527000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Journey+of+Discovery)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Careful+Study)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Careful+Study)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Acorn+Harvest)
-
-a:13:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Abyssal Horror";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Hoverguard Sweepers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Acorn Harvest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Careful Study";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Fact or Fiction";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Journey of Discovery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Spellweaver Helix";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time Stretch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tooth and Nail";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="eugene_harvey__-_-">
+<h2>Eugene Harvey (8/24) - 2-1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BHorror%5D">Abyssal Horror</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoverguard%5D+%5BSweepers%5D">Hoverguard Sweepers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D">Acorn Harvest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D">Careful Study</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bof%5D+%5BDiscovery%5D">Journey of Discovery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D">Time Stretch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Band%5D+%5BNail%5D">Tooth and Nail</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D">Fact or Fiction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BHelix%5D">Spellweaver Helix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

@@ -149,4 +149,75 @@ There were a lot of good cards and a lot of ways to build this deck. Personally,
 
 My prediction is that Fear will finish this draft pod with a 2-1 record. His deck is not perfect, but it is very solid and is capable of 3-0, but more likely to drop a match, winning the other two.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg">&#10;    </td>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td colspan="3">&#10;            <p>&#10;              <b>&#10;                &#10;                  Ed Fear&#10;                &#10;              </b>&#10;              <br></p>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;        </td></tr>&#10;        <tr>&#10;          <td colspan="2">&#10;            <b>Main Deck</b>&#10;          </td>&#10;          <td>&#10;            <b>Sideboard</b>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>&#10;            <pre>              &#10;                &#10;7 <a>Island</a>&#10;10 <a>Plains</a>&#10;                <br>&#10;                &#10;1 <a>Aquamoeba</a>&#10;1 <a>Aven Windreader</a>&#10;1 <a>Cephalid Looter</a>&#10;1 <a>Cephalid Sage</a>&#10;1 <a>Graceful Antelope</a>&#10;1 <a>Hallowed Healer</a>&#10;1 <a>Militant Monk</a>&#10;1 <a>Mystic Zealot</a>&#10;1 <a>Patrol Hound</a>&#10;1 <a>Phantatog</a>&#10;2 <a>Resilient Wanderer</a>&#10;1 <a>Skywing Aven</a>&#10;              &#10;            </pre>&#10;          </td>&#10;          <td>&#10;            <pre>              &#10;                &#10;1 <a>Compulsion</a>&#10;2 <a>Embolden</a>&#10;1 <a>Gallantry</a>&#10;1 <a>Kirtar’s Desire</a>&#10;1 <a>Obsessive Search</a>&#10;1 <a>Pilgrim of Virtue</a>&#10;1 <a>Psionic Gift</a>&#10;2 <a>Shelter</a>&#10;              &#10;            </pre>&#10;          </td>&#10;          <td>&#10;            <pre>              &#10;                &#10;1 <a>Abandoned Outpost</a>&#10;2 <a>Balshan Collaborator</a>&#10;1 <a>Carrion Rats</a>&#10;1 <a>Coffin Purge</a>&#10;1 <a>Deluge</a>&#10;1 <a>Enslaved Dwarf</a>&#10;1 <a>Filthy Cur</a>&#10;1 <a>Frantic Purification</a>&#10;1 <a>Immobilizing Link</a>&#10;1 <a>Kamahl’s Desire</a>&#10;1 <a>Morbid Hunger </a>&#10;2 <a>Pay No Heed</a>&#10;2 <a>Psychotic Haze</a>&#10;1 <a>Rites of Refusal</a>&#10;1 <a>Painbringer</a>&#10;1 <a>Simplify</a>&#10;1 <a>Tireless Tribe</a>&#10;1 <a>Tremble</a>&#10;              &#10;            </pre>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Ed Fear</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aquamoeba">Aquamoeba</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aven+Windreader">Aven Windreader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cephalid+Looter">Cephalid Looter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cephalid+Sage">Cephalid Sage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Graceful+Antelope">Graceful Antelope</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Healer">Hallowed Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Militant+Monk">Militant Monk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mystic+Zealot">Mystic Zealot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Patrol+Hound">Patrol Hound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantatog">Phantatog</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Resilient+Wanderer">Resilient Wanderer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skywing+Aven">Skywing Aven</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compulsion">Compulsion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Embolden">Embolden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gallantry">Gallantry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kirtar%E2%80%99s+Desire">Kirtar’s Desire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Obsessive+Search">Obsessive Search</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pilgrim+of+Virtue">Pilgrim of Virtue</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Psionic+Gift">Psionic Gift</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shelter">Shelter</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (21)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abandoned+Outpost">Abandoned Outpost</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Balshan+Collaborator">Balshan Collaborator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Carrion+Rats">Carrion Rats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coffin+Purge">Coffin Purge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deluge">Deluge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Enslaved+Dwarf">Enslaved Dwarf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Filthy+Cur">Filthy Cur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frantic+Purification">Frantic Purification</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Immobilizing+Link">Immobilizing Link</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kamahl%E2%80%99s+Desire">Kamahl’s Desire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Morbid+Hunger">Morbid Hunger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pay+No+Heed">Pay No Heed</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Psychotic+Haze">Psychotic Haze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rites+of+Refusal">Rites of Refusal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Painbringer">Painbringer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Simplify">Simplify</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tireless+Tribe">Tireless Tribe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tremble">Tremble</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

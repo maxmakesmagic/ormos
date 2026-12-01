@@ -80,114 +80,62 @@ The actual winning comes from two copies of [Rolling Thunder](https://web.archiv
 
 The sideboard is a work of art as well, and I can barely imagine a more eclectic mix of cards. How often do [Doom Blade](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade), [Circle of Protection: Green](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Green), and [Earth Rift](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earth+Rift) fight side by side, much less with [Pyroblast](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroblast) and [Rest for the Weary](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+for+the+Weary)? 
 
-#### DanielCHL's Five-Color Tron
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-4 [Fangren Marauder](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFangren%5D+%5BMarauder%5D) 4 [Mulldrifter](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 4 [Sea Gate Oracle](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BOracle%5D) 1 [Ulamog's Crusher](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BCrusher%5D) 
-
-##### Sorcery (10)
-
-4 [Ancient Stirrings](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BStirrings%5D) 4 [Firebolt](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 2 [Rolling Thunder](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BThunder%5D) 
-
-##### Artifact (20)
-
-4 [Chromatic Sphere](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Chromatic Star](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Expedition Map](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BMap%5D) 4 [Prismatic Lens](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 4 [Prophetic Prism](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 
-
-##### Land (17)
-
-4 [Haunted Fengraf](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BFengraf%5D) 1 [Shimmering Grotto](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 4 [Urza's Mine](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 4 [Urza's Tower](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Circle of Protection: Green](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BGreen%5D) 2 [Doom Blade](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 3 [Earth Rift](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarth%5D+%5BRift%5D) 3 [Pyroblast](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 4 [Rest for the Weary](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRest%5D+%5Bfor%5D+%5Bthe%5D+%5BWeary%5D) 
-
-##### White (7)
-
-3 [Circle of Protection: Green](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BGreen%5D) 4 [Rest for the Weary](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRest%5D+%5Bfor%5D+%5Bthe%5D+%5BWeary%5D) 
-
-##### Blue (8)
-
-4 [Mulldrifter](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 4 [Sea Gate Oracle](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BOracle%5D) 
-
-##### Black (2)
-
-2 [Doom Blade](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Red (12)
-
-4 [Firebolt](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 2 [Rolling Thunder](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BThunder%5D) 3 [Earth Rift](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarth%5D+%5BRift%5D) 3 [Pyroblast](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 
-
-##### Green (8)
-
-4 [Fangren Marauder](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFangren%5D+%5BMarauder%5D) 4 [Ancient Stirrings](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BStirrings%5D) 
-
-##### Colorless (38)
-
-4 [Haunted Fengraf](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BFengraf%5D) 1 [Shimmering Grotto](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 4 [Urza's Mine](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 4 [Urza's Tower](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 1 [Ulamog's Crusher](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BCrusher%5D) 4 [Chromatic Sphere](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Chromatic Star](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Expedition Map](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BMap%5D) 4 [Prismatic Lens](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 4 [Prophetic Prism](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 
-
-75 Cards 
-
-##### 1 (23)
-
-4 [Ancient Stirrings](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BStirrings%5D) 4 [Chromatic Sphere](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Chromatic Star](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Expedition Map](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BMap%5D) 4 [Firebolt](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 3 [Pyroblast](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 
-
-##### 2 (19)
-
-4 [Prismatic Lens](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 4 [Prophetic Prism](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 2 [Rolling Thunder](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BThunder%5D) 3 [Circle of Protection: Green](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BGreen%5D) 2 [Doom Blade](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 4 [Rest for the Weary](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRest%5D+%5Bfor%5D+%5Bthe%5D+%5BWeary%5D) 
-
-##### 3 (4)
-
-4 [Sea Gate Oracle](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BOracle%5D) 
-
-##### 4 (3)
-
-3 [Earth Rift](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarth%5D+%5BRift%5D) 
-
-##### 5 (4)
-
-4 [Mulldrifter](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 
-
-##### 6 (4)
-
-4 [Fangren Marauder](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFangren%5D+%5BMarauder%5D) 
-
-##### 8 (1)
-
-1 [Ulamog's Crusher](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BCrusher%5D) 
-
-58 Cards 
-
-##### Common (64)
-
-4 [Haunted Fengraf](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BFengraf%5D) 4 [Urza's Mine](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 4 [Urza's Tower](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 4 [Fangren Marauder](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFangren%5D+%5BMarauder%5D) 4 [Sea Gate Oracle](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BOracle%5D) 1 [Ulamog's Crusher](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BCrusher%5D) 4 [Ancient Stirrings](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BStirrings%5D) 4 [Chromatic Sphere](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Chromatic Star](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Firebolt](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Prismatic Lens](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 4 [Prophetic Prism](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 3 [Circle of Protection: Green](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BGreen%5D) 2 [Doom Blade](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 3 [Earth Rift](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarth%5D+%5BRift%5D) 3 [Pyroblast](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 4 [Rest for the Weary](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRest%5D+%5Bfor%5D+%5Bthe%5D+%5BWeary%5D) 
-
-##### Uncommon (11)
-
-1 [Shimmering Grotto](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 4 [Mulldrifter](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 4 [Expedition Map](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BMap%5D) 2 [Rolling Thunder](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BThunder%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Haunted+Fengraf)
-
-[Deal Another Hand](https://web.archive.org/web/20131206000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rolling+Thunder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Haunted+Fengraf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Expedition+Map)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prismatic+Lens)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromatic+Sphere)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Haunted+Fengraf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prophetic+Prism)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Haunted Fengraf";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shimmering Grotto";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Urza's Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Urza's Power Plant";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Urza's Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Fangren Marauder";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mulldrifter";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sea Gate Oracle";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ulamog's Crusher";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ancient Stirrings";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chromatic Sphere";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chromatic Star";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Expedition Map";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Firebolt";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Prismatic Lens";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Prophetic Prism";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rolling Thunder";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Circle of Protection: Green";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Earth Rift";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroblast";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rest for the Weary";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="danielchls_five-color_tron">
+<h2>DanielCHL's Five-Color Tron</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFangren%5D+%5BMarauder%5D">Fangren Marauder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D">Mulldrifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BOracle%5D">Sea Gate Oracle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BCrusher%5D">Ulamog's Crusher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BStirrings%5D">Ancient Stirrings</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D">Firebolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BThunder%5D">Rolling Thunder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D">Chromatic Sphere</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D">Chromatic Star</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BMap%5D">Expedition Map</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D">Prismatic Lens</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D">Prophetic Prism</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BFengraf%5D">Haunted Fengraf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D">Shimmering Grotto</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D">Urza's Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D">Urza's Power Plant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D">Urza's Tower</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BGreen%5D">Circle of Protection: Green</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarth%5D+%5BRift%5D">Earth Rift</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D">Pyroblast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRest%5D+%5Bfor%5D+%5Bthe%5D+%5BWeary%5D">Rest for the Weary</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

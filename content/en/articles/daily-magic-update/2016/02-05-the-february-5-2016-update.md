@@ -141,108 +141,79 @@ If, as many pros are predicting, [Abrupt Decay](https://web.archive.org/web/2016
 
 How does it work? With an Ascendancy in play, untapping either [Fatestitcher](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatestitcher) or an active [Faerie Conclave](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Conclave) with every spell nets you mana and cards every time, while growing that creature. That finds you more [Fatestitcher](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatestitcher)s, which nets more mana and more attackers. Eventually, you swing with a large enough creature and your opponent is dead in a flurry of cantrips.
 
-#### Parjona's Ascendancy—5-0 Modern League
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Fatestitcher](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 
-
-##### Sorcery (7)
-
-1 [Faithless Looting](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 2 [Gitaxian Probe](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Serum Visions](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 
-
-##### Instant (24)
-
-3 [Izzet Charm](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BCharm%5D) 4 [Lightning Bolt](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Path to Exile](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 1 [Peek](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 4 [Remand](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 1 [Think Twice](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 2 [Thirst for Knowledge](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 4 [Thought Scour](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 1 [Twisted Image](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BImage%5D) 2 [Visions of Beyond](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisions%5D+%5Bof%5D+%5BBeyond%5D) 
-
-##### Enchantment (4)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BAscendancy%5D) 
-
-##### Land (21)
-
-2 [Faerie Conclave](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BConclave%5D) 1 [Flooded Strand](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Glacial Fortress](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 2 [Hallowed Fountain](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 2 [Island](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Polluted Delta](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 3 [Scalding Tarn](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Seachrome Coast](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeachrome%5D+%5BCoast%5D) 2 [Steam Vents](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 2 [Sulfur Falls](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Anger of the Gods](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 2 [Dispel](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Izzet Staticaster](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BStaticaster%5D) 1 [Stone Rain](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BRain%5D) 1 [Swan Song](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwan%5D+%5BSong%5D) 3 [Timely Reinforcements](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BReinforcements%5D) 2 [Wear // Tear](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5B&%5D+%5BTear%5D) 3 [Young Pyromancer](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 
-
-##### White (5)
-
-2 [Path to Exile](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 3 [Timely Reinforcements](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BReinforcements%5D) 
-
-##### Blue (28)
-
-4 [Fatestitcher](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 2 [Gitaxian Probe](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Serum Visions](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 1 [Peek](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 4 [Remand](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 1 [Think Twice](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 2 [Thirst for Knowledge](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 4 [Thought Scour](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 1 [Twisted Image](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BImage%5D) 2 [Visions of Beyond](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisions%5D+%5Bof%5D+%5BBeyond%5D) 2 [Dispel](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 1 [Swan Song](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwan%5D+%5BSong%5D) 
-
-##### Red (12)
-
-1 [Faithless Looting](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 4 [Lightning Bolt](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 1 [Anger of the Gods](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 1 [Stone Rain](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BRain%5D) 2 [Wear // Tear](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5B&%5D+%5BTear%5D) 3 [Young Pyromancer](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 
-
-##### Multi colored (9)
-
-3 [Izzet Charm](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BCharm%5D) 4 [Jeskai Ascendancy](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BAscendancy%5D) 2 [Izzet Staticaster](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BStaticaster%5D) 
-
-##### Colorless (21)
-
-2 [Faerie Conclave](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BConclave%5D) 1 [Flooded Strand](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Glacial Fortress](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 2 [Hallowed Fountain](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 2 [Island](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Polluted Delta](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 3 [Scalding Tarn](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Seachrome Coast](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeachrome%5D+%5BCoast%5D) 2 [Steam Vents](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 2 [Sulfur Falls](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 
-
-75 Cards 
-
-##### 1 (24)
-
-1 [Faithless Looting](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 2 [Gitaxian Probe](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Serum Visions](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 4 [Lightning Bolt](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Path to Exile](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 1 [Peek](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 4 [Thought Scour](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 1 [Twisted Image](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BImage%5D) 2 [Visions of Beyond](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisions%5D+%5Bof%5D+%5BBeyond%5D) 2 [Dispel](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 1 [Swan Song](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwan%5D+%5BSong%5D) 
-
-##### 2 (13)
-
-3 [Izzet Charm](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BCharm%5D) 4 [Remand](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 1 [Think Twice](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 2 [Wear // Tear](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5B&%5D+%5BTear%5D) 3 [Young Pyromancer](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 
-
-##### 3 (13)
-
-2 [Thirst for Knowledge](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 4 [Jeskai Ascendancy](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BAscendancy%5D) 1 [Anger of the Gods](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 2 [Izzet Staticaster](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BStaticaster%5D) 1 [Stone Rain](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BRain%5D) 3 [Timely Reinforcements](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BReinforcements%5D) 
-
-##### 4 (4)
-
-4 [Fatestitcher](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 
-
-54 Cards 
-
-##### Common (19)
-
-1 [Faithless Looting](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 2 [Gitaxian Probe](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Serum Visions](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 1 [Peek](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 1 [Think Twice](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Thought Scour](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 2 [Island](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Dispel](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 1 [Stone Rain](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BRain%5D) 
-
-##### Uncommon (32)
-
-4 [Fatestitcher](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 3 [Izzet Charm](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BCharm%5D) 4 [Lightning Bolt](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Path to Exile](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 4 [Remand](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 2 [Thirst for Knowledge](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 1 [Twisted Image](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BImage%5D) 2 [Faerie Conclave](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BConclave%5D) 2 [Izzet Staticaster](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BStaticaster%5D) 3 [Timely Reinforcements](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BReinforcements%5D) 2 [Wear // Tear](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5B&%5D+%5BTear%5D) 3 [Young Pyromancer](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 
-
-##### Rare (12)
-
-2 [Visions of Beyond](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisions%5D+%5Bof%5D+%5BBeyond%5D) 4 [Jeskai Ascendancy](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BAscendancy%5D) 1 [Glacial Fortress](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 1 [Seachrome Coast](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeachrome%5D+%5BCoast%5D) 2 [Sulfur Falls](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 1 [Anger of the Gods](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 1 [Swan Song](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwan%5D+%5BSong%5D) 
-
-##### Mythic (12)
-
-1 [Flooded Strand](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 2 [Hallowed Fountain](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 4 [Polluted Delta](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 3 [Scalding Tarn](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 2 [Steam Vents](https://web.archive.org/web/20160205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fatestitcher)
-
-[Deal Another Hand](https://web.archive.org/web/20160205000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Izzet+Charm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought+Scour)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gitaxian+Probe)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faerie+Conclave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
+<section class="archive-deck" data-deck id="parjonas_ascendancy-_modern_league">
+<h2>Parjona's Ascendancy—5-0 Modern League</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D">Fatestitcher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D">Faithless Looting</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D">Gitaxian Probe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D">Serum Visions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BCharm%5D">Izzet Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D">Path to Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D">Peek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D">Remand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D">Think Twice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D">Thirst for Knowledge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D">Thought Scour</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BImage%5D">Twisted Image</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisions%5D+%5Bof%5D+%5BBeyond%5D">Visions of Beyond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BAscendancy%5D">Jeskai Ascendancy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BConclave%5D">Faerie Conclave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D">Glacial Fortress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D">Hallowed Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeachrome%5D+%5BCoast%5D">Seachrome Coast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D">Sulfur Falls</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D">Anger of the Gods</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BStaticaster%5D">Izzet Staticaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BRain%5D">Stone Rain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwan%5D+%5BSong%5D">Swan Song</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BReinforcements%5D">Timely Reinforcements</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5B&amp;%5D+%5BTear%5D">Wear // Tear</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D">Young Pyromancer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -77,129 +77,91 @@ First you start with mana acceleration in the form of [Black Lotus](https://web.
 
 Before I get started with the tournament recap, here's 2005 champion Roland Chang's decklist from the event.
 
-#### Roland Chang - ChangStax
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-1 [Karn, Silver Golem](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karn,]+[Silver]+[Golem]) 1 [Triskelion](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triskelion]) 1 [Sundering Titan](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundering]+[Titan]) 1 [Gorilla Shaman](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gorilla]+[Shaman]) 4 [Goblin Welder](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 
-
-##### Sorcery (4)
-
-1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Balance](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Balance]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 
-
-##### Instant (3)
-
-1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Crop Rotation](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crop]+[Rotation]) 
-
-##### Artifact (26)
-
-1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 3 [Sphere of Resistance](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphere]+[of]+[Resistance]) 1 [Trinisphere](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trinisphere]) 3 [Crucible of Worlds](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 4 [Tangle Wire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tangle]+[Wire]) 4 [Smokestack](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smokestack]) 1 [Memory Jar](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Jar]) 
-
-##### Land (19)
-
-1 [Barbarian Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barbarian]+[Ring]) 1 [Bazaar of Baghdad](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bazaar]+[of]+[Baghdad]) 1 [Strip Mine](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 3 [Gemstone Mine](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gemstone]+[Mine]) 4 [City of Brass](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[City]+[of]+[Brass]) 4 [Mishra's Workshop](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Workshop]) 4 [Wasteland](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 3 [Chalice of the Void](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]) 1 [Jester's Cap](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jester]+[Cap]) 2 [Choke](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Choke]) 2 [Rack and Ruin](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rack]+[and]+[Ruin]) 3 [Red Elemental Blast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 2 [Ray of Revelation](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ray]+[of]+[Revelation]) 
-
-##### White (3)
-
-1 [Balance](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Balance]) 2 [Ray of Revelation](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ray]+[of]+[Revelation]) 
-
-##### Blue (2)
-
-1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 
-
-##### Black (3)
-
-1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 
-
-##### Red (10)
-
-1 [Gorilla Shaman](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gorilla]+[Shaman]) 4 [Goblin Welder](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 2 [Rack and Ruin](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rack]+[and]+[Ruin]) 3 [Red Elemental Blast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 
-
-##### Green (3)
-
-1 [Crop Rotation](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crop]+[Rotation]) 2 [Choke](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Choke]) 
-
-##### Colorless (54)
-
-1 [Barbarian Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barbarian]+[Ring]) 1 [Bazaar of Baghdad](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bazaar]+[of]+[Baghdad]) 1 [Strip Mine](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 3 [Gemstone Mine](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gemstone]+[Mine]) 4 [City of Brass](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[City]+[of]+[Brass]) 4 [Mishra's Workshop](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Workshop]) 4 [Wasteland](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 1 [Karn, Silver Golem](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karn,]+[Silver]+[Golem]) 1 [Triskelion](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triskelion]) 1 [Sundering Titan](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundering]+[Titan]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 3 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 3 [Sphere of Resistance](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphere]+[of]+[Resistance]) 1 [Trinisphere](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trinisphere]) 3 [Crucible of Worlds](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 4 [Tangle Wire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tangle]+[Wire]) 4 [Smokestack](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smokestack]) 1 [Memory Jar](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Jar]) 3 [Chalice of the Void](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]) 1 [Jester's Cap](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jester]+[Cap]) 
-
-75 Cards 
-
-##### 1 (14)
-
-1 [Gorilla Shaman](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gorilla]+[Shaman]) 4 [Goblin Welder](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Crop Rotation](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crop]+[Rotation]) 3 [Red Elemental Blast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 
-
-##### 2 (7)
-
-3 [Sphere of Resistance](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphere]+[of]+[Resistance]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Balance](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Balance]) 2 [Ray of Revelation](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ray]+[of]+[Revelation]) 
-
-##### 3 (13)
-
-1 [Trinisphere](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trinisphere]) 3 [Crucible of Worlds](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 4 [Tangle Wire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tangle]+[Wire]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 2 [Choke](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Choke]) 2 [Rack and Ruin](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rack]+[and]+[Ruin]) 
-
-##### 4 (5)
-
-4 [Smokestack](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smokestack]) 1 [Jester's Cap](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jester]+[Cap]) 
-
-##### 5 (2)
-
-1 [Karn, Silver Golem](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karn,]+[Silver]+[Golem]) 1 [Memory Jar](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Jar]) 
-
-##### 6 (1)
-
-1 [Triskelion](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triskelion]) 
-
-##### 8 (1)
-
-1 [Sundering Titan](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundering]+[Titan]) 
-
-43 Cards 
-
-##### Common (18)
-
-3 [Gemstone Mine](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gemstone]+[Mine]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Crop Rotation](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crop]+[Rotation]) 3 [Chalice of the Void](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]) 2 [Choke](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Choke]) 2 [Ray of Revelation](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ray]+[of]+[Revelation]) 
-
-##### Uncommon (11)
-
-1 [Barbarian Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barbarian]+[Ring]) 1 [Gorilla Shaman](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gorilla]+[Shaman]) 3 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 2 [Rack and Ruin](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rack]+[and]+[Ruin]) 3 [Red Elemental Blast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 
-
-##### Rare (16)
-
-4 [City of Brass](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[City]+[of]+[Brass]) 1 [Karn, Silver Golem](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karn,]+[Silver]+[Golem]) 1 [Triskelion](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triskelion]) 1 [Sundering Titan](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundering]+[Titan]) 4 [Goblin Welder](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 3 [Sphere of Resistance](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphere]+[of]+[Resistance]) 1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 
-
-##### Mythic (30)
-
-1 [Bazaar of Baghdad](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bazaar]+[of]+[Baghdad]) 1 [Strip Mine](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 4 [Mishra's Workshop](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Workshop]) 4 [Wasteland](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Trinisphere](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trinisphere]) 3 [Crucible of Worlds](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 4 [Tangle Wire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tangle]+[Wire]) 4 [Smokestack](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smokestack]) 1 [Memory Jar](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Jar]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Balance](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Balance]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Jester's Cap](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jester]+[Cap]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barbarian+Ring) 
-
-[Deal Another Hand](https://web.archive.org/web/20220120213622/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Crypt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Vault)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memory+Jar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smokestack)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tangle+Wire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Welder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Welder)
-
-a:42:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Barbarian Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bazaar of Baghdad";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Strip Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tolarian Academy";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gemstone Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mishra's Workshop";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wasteland";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Karn, Silver Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Triskelion";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sundering Titan";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gorilla Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Goblin Welder";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Black Lotus";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mox Ruby";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mox Emerald";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Mox Jet";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mox Pearl";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mox Sapphire";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tormod's Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Vault";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sol Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Sphere of Resistance";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Trinisphere";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crucible of Worlds";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tangle Wire";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Smokestack";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Memory Jar";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Imperial Seal";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vampiric Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ancestral Recall";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Crop Rotation";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Balance";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Tinker";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Chalice of the Void";s:22:"field\_card\_image\_front";a:0:{}}}i:37;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Jester's Cap";s:22:"field\_card\_image\_front";a:0:{}}}i:38;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Choke";s:22:"field\_card\_image\_front";a:0:{}}}i:39;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rack and Ruin";s:22:"field\_card\_image\_front";a:0:{}}}i:40;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Red Elemental Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:41;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ray of Revelation";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="roland_chang_-_changstax">
+<h2>Roland Chang - ChangStax</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karn,]+[Silver]+[Golem]">Karn, Silver Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triskelion]">Triskelion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundering]+[Titan]">Sundering Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gorilla]+[Shaman]">Gorilla Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]">Goblin Welder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]">Imperial Seal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]">Demonic Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Balance]">Balance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]">Tinker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]">Vampiric Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]">Ancestral Recall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crop]+[Rotation]">Crop Rotation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (26)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]">Black Lotus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]">Mox Ruby</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]">Mox Emerald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]">Mox Jet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]">Mox Pearl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]">Mox Sapphire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]">Mana Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]">Tormod's Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]">Mana Vault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]">Sol Ring</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphere]+[of]+[Resistance]">Sphere of Resistance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trinisphere]">Trinisphere</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]">Crucible of Worlds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tangle]+[Wire]">Tangle Wire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smokestack]">Smokestack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Jar]">Memory Jar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (19)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barbarian]+[Ring]">Barbarian Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bazaar]+[of]+[Baghdad]">Bazaar of Baghdad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]">Strip Mine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]">Tolarian Academy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gemstone]+[Mine]">Gemstone Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[City]+[of]+[Brass]">City of Brass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Workshop]">Mishra's Workshop</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]">Wasteland</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]">Tormod's Crypt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]">Chalice of the Void</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jester]+[Cap]">Jester's Cap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Choke]">Choke</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rack]+[and]+[Ruin]">Rack and Ruin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]">Red Elemental Blast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ray]+[of]+[Revelation]">Ray of Revelation</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 ### Tournament Action
 
@@ -289,918 +251,704 @@ Davide Cohen (Dark Gifts)
 
  
 
-#### Arend Kraehling - Control Slaver
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-3 [Goblin Welder](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 1 [Gorilla Shaman](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gorilla]+[Shaman]) 1 [Sundering Titan](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundering]+[Titan]) 1 [Duplicant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 
-
-##### Sorcery (6)
-
-2 [Night's Whisper](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 
-
-##### Instant (22)
-
-4 [Thirst for Knowledge](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 4 [Mana Drain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Drain]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Impulse](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 2 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 1 [Echoing Truth](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echoing]+[Truth]) 
-
-##### Artifact (10)
-
-1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Mindslaver](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindslaver]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 
-
-##### Land (17)
-
-3 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 3 [Volcanic Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]) 1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 1 [Library of Alexandria](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Library]+[of]+[Alexandria]) 2 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 1 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Strip Mine](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 1 [Wasteland](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 
-
-61 Cards 
-
-##### Sideboard (15)
-
-3 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Lava Dart](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lava]+[Dart]) 2 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 2 [Rack and Ruin](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rack]+[and]+[Ruin]) 1 [Razormane Masticore](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razormane]+[Masticore]) 1 [Solemn Simulacrum](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 1 [Pyroblast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 1 [Ensnaring Bridge](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]) 2 [Red Elemental Blast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 
-
-##### Blue (24)
-
-4 [Thirst for Knowledge](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 4 [Mana Drain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Drain]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Impulse](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 2 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 1 [Echoing Truth](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echoing]+[Truth]) 
-
-##### Black (7)
-
-2 [Night's Whisper](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 3 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### Red (11)
-
-3 [Goblin Welder](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 1 [Gorilla Shaman](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gorilla]+[Shaman]) 2 [Lava Dart](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lava]+[Dart]) 2 [Rack and Ruin](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rack]+[and]+[Ruin]) 1 [Pyroblast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 2 [Red Elemental Blast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 
-
-##### Colorless (34)
-
-3 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 3 [Volcanic Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]) 1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 1 [Library of Alexandria](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Library]+[of]+[Alexandria]) 2 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 1 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Strip Mine](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 1 [Wasteland](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 1 [Sundering Titan](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundering]+[Titan]) 1 [Duplicant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Mindslaver](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindslaver]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 2 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 1 [Razormane Masticore](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razormane]+[Masticore]) 1 [Solemn Simulacrum](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 1 [Ensnaring Bridge](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]) 
-
-76 Cards 
-
-##### 1 (19)
-
-3 [Goblin Welder](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 1 [Gorilla Shaman](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gorilla]+[Shaman]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 3 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Lava Dart](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lava]+[Dart]) 1 [Pyroblast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 2 [Red Elemental Blast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 
-
-##### 2 (10)
-
-4 [Mana Drain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Drain]) 2 [Night's Whisper](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 1 [Impulse](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Echoing Truth](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echoing]+[Truth]) 
-
-##### 3 (9)
-
-4 [Thirst for Knowledge](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 2 [Rack and Ruin](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rack]+[and]+[Ruin]) 1 [Ensnaring Bridge](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]) 
-
-##### 4 (1)
-
-1 [Solemn Simulacrum](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 
-
-##### 5 (7)
-
-4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 2 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 1 [Razormane Masticore](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razormane]+[Masticore]) 
-
-##### 6 (2)
-
-1 [Duplicant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 1 [Mindslaver](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindslaver]) 
-
-##### 8 (1)
-
-1 [Sundering Titan](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundering]+[Titan]) 
-
-49 Cards 
-
-##### Common (29)
-
-3 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 2 [Night's Whisper](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Impulse](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 1 [Echoing Truth](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echoing]+[Truth]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 3 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Lava Dart](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lava]+[Dart]) 1 [Pyroblast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 
-
-##### Uncommon (13)
-
-1 [Gorilla Shaman](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gorilla]+[Shaman]) 1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 4 [Thirst for Knowledge](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 2 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 2 [Rack and Ruin](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rack]+[and]+[Ruin]) 2 [Red Elemental Blast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 
-
-##### Rare (14)
-
-3 [Volcanic Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]) 2 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 3 [Goblin Welder](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 1 [Sundering Titan](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundering]+[Titan]) 1 [Duplicant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 2 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 1 [Razormane Masticore](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razormane]+[Masticore]) 1 [Solemn Simulacrum](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 
-
-##### Mythic (20)
-
-4 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 1 [Library of Alexandria](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Library]+[of]+[Alexandria]) 1 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Strip Mine](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 1 [Wasteland](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 4 [Mana Drain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Drain]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Mindslaver](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindslaver]) 1 [Ensnaring Bridge](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]) 
-
-76 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island) 
-
-[Deal Another Hand](https://web.archive.org/web/20220120213622/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestral+Recall)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+Sea)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impulse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misdirection)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thirst+for+Knowledge)
-
-a:46:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tolarian Academy";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Library of Alexandria";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Strip Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wasteland";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Goblin Welder";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gorilla Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sundering Titan";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Duplicant";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lotus Petal";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Drain";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ancestral Recall";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Impulse";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Yawgmoth's Will";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mystical Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Tinker";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Time Walk";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Misdirection";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Truth";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Black Lotus";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mox Ruby";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sol Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mox Emerald";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mox Pearl";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mindslaver";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Mox Jet";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mox Sapphire";s:22:"field\_card\_image\_front";a:0:{}}}i:37;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}}i:38;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Lava Dart";s:22:"field\_card\_image\_front";a:0:{}}}i:39;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tormod's Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:40;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rack and Ruin";s:22:"field\_card\_image\_front";a:0:{}}}i:41;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Razormane Masticore";s:22:"field\_card\_image\_front";a:0:{}}}i:42;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Solemn Simulacrum";s:22:"field\_card\_image\_front";a:0:{}}}i:43;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroblast";s:22:"field\_card\_image\_front";a:0:{}}}i:44;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ensnaring Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:45;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Red Elemental Blast";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="arend_kraehling_-_control_slaver">
+<h2>Arend Kraehling - Control Slaver</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]">Goblin Welder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gorilla]+[Shaman]">Gorilla Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundering]+[Titan]">Sundering Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]">Duplicant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]">Night's Whisper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]">Yawgmoth's Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]">Tinker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]">Time Walk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]">Demonic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]">Thirst for Knowledge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Drain]">Mana Drain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]">Brainstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]">Ancestral Recall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]">Impulse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]">Mystical Tutor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]">Misdirection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echoing]+[Truth]">Echoing Truth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]">Lotus Petal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]">Black Lotus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]">Mana Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]">Mox Ruby</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]">Sol Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]">Mox Emerald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]">Mox Pearl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindslaver]">Mindslaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]">Mox Jet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]">Mox Sapphire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]">Volcanic Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]">Tolarian Academy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Library]+[of]+[Alexandria]">Library of Alexandria</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]">Underground Sea</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]">Strip Mine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]">Wasteland</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lava]+[Dart]">Lava Dart</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]">Tormod's Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rack]+[and]+[Ruin]">Rack and Ruin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razormane]+[Masticore]">Razormane Masticore</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]">Solemn Simulacrum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]">Pyroblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]">Ensnaring Bridge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]">Red Elemental Blast</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 **Deck Analysis:** What started as some funky German creation has become one of the staples of the Vintage metagame. The deck is designed so that you can play control in the early game, turning in really well-played turns so that you can then activate a [Mindslaver](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) and play very badly. With your opponent's cards, of course. The deck is powerful enough to generally compete with the format's best, but that particular "fun" card interarction is what keeps players coming back for more.
 
 ![](https://i.ormos.uk/ef/0e/ef0e64acf71cffb0d471b9c8e34cee5e5e926d39caa5fd225a1c98993b4b797b.jpg)*Arend Kraehling*
 
-#### Paul Nicolo - Blue-white-black Fish
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-3 [Kataki, War's Wage](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kataki,]+[War]+[Wage]) 3 [Stormscape Apprentice](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormscape]+[Apprentice]) 4 [Meddling Mage](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meddling]+[Mage]) 4 [Voidmage Prodigy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidmage]+[Prodigy]) 4 [Dark Confidant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 3 [Ninja of the Deep Hours](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ninja]+[of]+[the]+[Deep]+[Hours]) 
-
-##### Sorcery (1)
-
-1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 
-
-##### Instant (8)
-
-4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 3 [Swords to Plowshares](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 
-
-##### Artifact (10)
-
-4 [Aether Vial](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 4 [Chalice of the Void](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 
-
-##### Land (20)
-
-4 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Tundra](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]) 2 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 4 [Wasteland](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 1 [Strip Mine](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 3 [Mishra's Factory](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Factory]) 1 [Plains](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Crucible of Worlds](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 2 [Annul](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annul]) 2 [Disenchant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disenchant]) 4 [True Believer](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[True]+[Believer]) 2 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 1 [Enlightened Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 1 [Umezawa's Jitte](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 1 [Energy Flux](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Energy]+[Flux]) 
-
-##### White (13)
-
-3 [Kataki, War's Wage](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kataki,]+[War]+[Wage]) 3 [Swords to Plowshares](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 2 [Disenchant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disenchant]) 4 [True Believer](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[True]+[Believer]) 1 [Enlightened Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 
-
-##### Blue (19)
-
-3 [Stormscape Apprentice](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormscape]+[Apprentice]) 4 [Voidmage Prodigy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidmage]+[Prodigy]) 3 [Ninja of the Deep Hours](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ninja]+[of]+[the]+[Deep]+[Hours]) 4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 2 [Annul](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annul]) 1 [Energy Flux](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Energy]+[Flux]) 
-
-##### Black (4)
-
-4 [Dark Confidant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 
-
-##### Multi colored (4)
-
-4 [Meddling Mage](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meddling]+[Mage]) 
-
-##### Colorless (35)
-
-4 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Tundra](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]) 2 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 4 [Wasteland](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 1 [Strip Mine](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 3 [Mishra's Factory](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Factory]) 1 [Plains](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Aether Vial](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 4 [Chalice of the Void](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 2 [Crucible of Worlds](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 2 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 1 [Umezawa's Jitte](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 
-
-75 Cards 
-
-##### 1 (14)
-
-3 [Stormscape Apprentice](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormscape]+[Apprentice]) 4 [Aether Vial](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 3 [Swords to Plowshares](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 2 [Annul](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annul]) 1 [Enlightened Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 
-
-##### 2 (23)
-
-3 [Kataki, War's Wage](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kataki,]+[War]+[Wage]) 4 [Meddling Mage](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meddling]+[Mage]) 4 [Voidmage Prodigy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidmage]+[Prodigy]) 4 [Dark Confidant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 2 [Disenchant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disenchant]) 4 [True Believer](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[True]+[Believer]) 1 [Umezawa's Jitte](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 
-
-##### 3 (3)
-
-2 [Crucible of Worlds](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 1 [Energy Flux](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Energy]+[Flux]) 
-
-##### 4 (3)
-
-3 [Ninja of the Deep Hours](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ninja]+[of]+[the]+[Deep]+[Hours]) 
-
-##### 5 (4)
-
-4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 
-
-47 Cards 
-
-##### Common (28)
-
-1 [Plains](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 3 [Stormscape Apprentice](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormscape]+[Apprentice]) 4 [Voidmage Prodigy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidmage]+[Prodigy]) 3 [Ninja of the Deep Hours](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ninja]+[of]+[the]+[Deep]+[Hours]) 4 [Chalice of the Void](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]) 4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 2 [Annul](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annul]) 2 [Disenchant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disenchant]) 
-
-##### Uncommon (10)
-
-3 [Mishra's Factory](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Factory]) 3 [Swords to Plowshares](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 2 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 1 [Enlightened Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 1 [Energy Flux](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Energy]+[Flux]) 
-
-##### Rare (22)
-
-4 [Tundra](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]) 2 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 3 [Kataki, War's Wage](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kataki,]+[War]+[Wage]) 4 [Meddling Mage](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meddling]+[Mage]) 4 [Aether Vial](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 4 [True Believer](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[True]+[Believer]) 1 [Umezawa's Jitte](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 
-
-##### Mythic (15)
-
-4 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Wasteland](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 1 [Strip Mine](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 4 [Dark Confidant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 2 [Crucible of Worlds](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand) 
-
-[Deal Another Hand](https://web.archive.org/web/20220120213622/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kataki%2C+War%27s+Wage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stormscape+Apprentice)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ninja+of+the+Deep+Hours)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Strip+Mine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+Sea)
-
-a:30:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Tundra";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wasteland";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Strip Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mishra's Factory";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kataki, War's Wage";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Stormscape Apprentice";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Meddling Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Voidmage Prodigy";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dark Confidant";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Ninja of the Deep Hours";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Aether Vial";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Chalice of the Void";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Swords to Plowshares";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Black Lotus";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mox Sapphire";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ancestral Recall";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Time Walk";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crucible of Worlds";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Annul";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disenchant";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"True Believer";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tormod's Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Enlightened Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Umezawa's Jitte";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Energy Flux";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="paul_nicolo_-_blue-white-black_fish">
+<h2>Paul Nicolo - Blue-white-black Fish</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kataki,]+[War]+[Wage]">Kataki, War's Wage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormscape]+[Apprentice]">Stormscape Apprentice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meddling]+[Mage]">Meddling Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidmage]+[Prodigy]">Voidmage Prodigy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]">Dark Confidant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ninja]+[of]+[the]+[Deep]+[Hours]">Ninja of the Deep Hours</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]">Time Walk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]">Force of Will</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]">Swords to Plowshares</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]">Ancestral Recall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]">Aether Vial</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]">Chalice of the Void</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]">Black Lotus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]">Mox Sapphire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]">Tundra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]">Underground Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]">Wasteland</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]">Strip Mine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Factory]">Mishra's Factory</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]">Crucible of Worlds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annul]">Annul</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disenchant]">Disenchant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[True]+[Believer]">True Believer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]">Tormod's Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]">Enlightened Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]">Umezawa's Jitte</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Energy]+[Flux]">Energy Flux</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 **Deck Analysis:** Traditionally called EBA, this 3-color Fish archetype (yes, I know it doesn't have any merfolk in it - shhh) is designed to thoroughly disrupt opponents while laying a steady stream of two-power beaters. The addition of Bob helps this deck keep its hand stocked, an absolute necessity in order to overcome the flood of combo decks that were lurking at the top of the standings.
 
 ![](https://i.ormos.uk/cf/91/cf9161cbb313f4ebe4a381fb0b34da6fc1b02f8bc76604c11db3b84c2a00169c.jpg)*Paul Nicolo*
 
-#### Davide Cohen - Dark Gifts
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-1 [Darksteel Colossus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Colossus]) 3 [Dark Confidant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 
-
-##### Sorcery (9)
-
-2 [Merchant Scroll](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merchant]+[Scroll]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Recoup](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Recoup]) 1 [Burning Wish](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Wish]) 1 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 
-
-##### Instant (22)
-
-4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 4 [Mana Drain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Drain]) 3 [Gifts Ungiven](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gifts]+[Ungiven]) 2 [Repeal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repeal]) 1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 1 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 
-
-##### Artifact (10)
-
-1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 
-
-##### Land (15)
-
-1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 3 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 2 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 3 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 2 [Volcanic Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]) 4 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 2 [Pyroclasm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 3 [Energy Flux](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Energy]+[Flux]) 3 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 1 [Sundering Titan](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundering]+[Titan]) 1 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 4 [Leyline of the Void](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leyline]+[of]+[the]+[Void]) 
-
-##### Blue (29)
-
-4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 4 [Mana Drain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Drain]) 3 [Gifts Ungiven](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gifts]+[Ungiven]) 2 [Merchant Scroll](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merchant]+[Scroll]) 2 [Repeal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repeal]) 1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 1 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 3 [Energy Flux](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Energy]+[Flux]) 1 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 
-
-##### Black (15)
-
-3 [Dark Confidant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 2 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 3 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 4 [Leyline of the Void](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leyline]+[of]+[the]+[Void]) 
-
-##### Red (4)
-
-1 [Recoup](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Recoup]) 1 [Burning Wish](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Wish]) 2 [Pyroclasm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 
-
-##### Colorless (27)
-
-1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 3 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 2 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 3 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 2 [Volcanic Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]) 4 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Darksteel Colossus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Colossus]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 1 [Sundering Titan](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundering]+[Titan]) 
-
-75 Cards 
-
-##### 1 (15)
-
-2 [Repeal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repeal]) 1 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 3 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### 2 (16)
-
-3 [Dark Confidant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 4 [Mana Drain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Drain]) 2 [Merchant Scroll](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merchant]+[Scroll]) 1 [Recoup](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Recoup]) 1 [Burning Wish](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Wish]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 2 [Pyroclasm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 1 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 
-
-##### 3 (6)
-
-1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 3 [Energy Flux](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Energy]+[Flux]) 
-
-##### 4 (9)
-
-3 [Gifts Ungiven](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gifts]+[Ungiven]) 2 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 4 [Leyline of the Void](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leyline]+[of]+[the]+[Void]) 
-
-##### 5 (4)
-
-4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 
-
-##### 8 (1)
-
-1 [Sundering Titan](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundering]+[Titan]) 
-
-##### 11 (1)
-
-1 [Darksteel Colossus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Colossus]) 
-
-52 Cards 
-
-##### Common (29)
-
-4 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 2 [Repeal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repeal]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 3 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 4 [Leyline of the Void](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leyline]+[of]+[the]+[Void]) 
-
-##### Uncommon (12)
-
-2 [Merchant Scroll](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merchant]+[Scroll]) 1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 1 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 1 [Recoup](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Recoup]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 2 [Pyroclasm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 3 [Energy Flux](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Energy]+[Flux]) 
-
-##### Rare (14)
-
-3 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 2 [Volcanic Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]) 3 [Gifts Ungiven](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gifts]+[Ungiven]) 1 [Burning Wish](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Wish]) 2 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Sundering Titan](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundering]+[Titan]) 1 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 
-
-##### Mythic (20)
-
-1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 3 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 2 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Darksteel Colossus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Colossus]) 3 [Dark Confidant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 4 [Mana Drain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Drain]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tolarian+Academy) 
-
-[Deal Another Hand](https://web.archive.org/web/20220120213622/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Lotus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Repeal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burning+Wish)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Vault)
-
-a:42:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tolarian Academy";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Island";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Darksteel Colossus";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dark Confidant";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Drain";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gifts Ungiven";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Merchant Scroll";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Repeal";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Rebuild";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chain of Vapor";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Tinker";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Yawgmoth's Will";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Recoup";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Burning Wish";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tendrils of Agony";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Time Walk";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ancestral Recall";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vampiric Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mystical Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mox Emerald";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mox Sapphire";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mox Ruby";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Mox Jet";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mox Pearl";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Black Lotus";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sol Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Vault";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lotus Petal";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroclasm";s:22:"field\_card\_image\_front";a:0:{}}}i:37;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Energy Flux";s:22:"field\_card\_image\_front";a:0:{}}}i:38;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}}i:39;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sundering Titan";s:22:"field\_card\_image\_front";a:0:{}}}i:40;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hurkyl's Recall";s:22:"field\_card\_image\_front";a:0:{}}}i:41;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Leyline of the Void";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="davide_cohen_-_dark_gifts">
+<h2>Davide Cohen - Dark Gifts</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Colossus]">Darksteel Colossus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]">Dark Confidant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merchant]+[Scroll]">Merchant Scroll</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]">Tinker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]">Yawgmoth's Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Recoup]">Recoup</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Wish]">Burning Wish</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]">Tendrils of Agony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]">Time Walk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]">Demonic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Drain]">Mana Drain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gifts]+[Ungiven]">Gifts Ungiven</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repeal]">Repeal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]">Rebuild</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]">Chain of Vapor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]">Brainstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]">Ancestral Recall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]">Vampiric Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]">Mystical Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]">Mox Emerald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]">Mox Sapphire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]">Mox Ruby</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]">Mox Jet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]">Mox Pearl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]">Black Lotus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]">Sol Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]">Mana Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]">Mana Vault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]">Lotus Petal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]">Tolarian Academy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]">Underground Sea</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]">Volcanic Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]">Tendrils of Agony</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]">Pyroclasm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Energy]+[Flux]">Energy Flux</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundering]+[Titan]">Sundering Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]">Hurkyl's Recall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leyline]+[of]+[the]+[Void]">Leyline of the Void</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 **Deck Analysis:** Cohen made the trip to Gen Con all the way from Italy and was rewarded with a Top 8 appearance for his intriguing Gifts Control variation. While it features the traditional [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)-into-[Darksteel Colossus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus) kill, Cohen's deck can also deliver a kill via [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony) and uses [Dark Confidant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) as a card-drawing engine, while attacking with him to make his combo kill a bit easier. This is a clever bit of deckbuilding here and it will be interesting to see if it gains widespread acceptance in the community.
 
 ![](https://i.ormos.uk/29/f2/29f27533b53666e9b9819b091f11d26545a361edb0877397eeb90c30bccace0b.jpg)*Davide Cohen*
 
-#### Travis Spero - Meandeck Gifts
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (1)
-
-1 [Darksteel Colossus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Colossus]) 
-
-##### Sorcery (10)
-
-4 [Merchant Scroll](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merchant]+[Scroll]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Recoup](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Recoup]) 1 [Burning Wish](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Wish]) 
-
-##### Instant (24)
-
-4 [Mana Drain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Drain]) 4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 4 [Gifts Ungiven](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gifts]+[Ungiven]) 2 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Fact or Fiction](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 1 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 
-
-##### Artifact (10)
-
-1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 
-
-##### Land (15)
-
-1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 2 [Volcanic Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]) 2 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 2 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 3 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 5 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 3 [Pithing Needle](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Red Elemental Blast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 2 [Pyroblast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 2 [Fire // Ice](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fire]+[&]+[Ice]) 2 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 1 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 1 [Pyroclasm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 1 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 
-
-##### Blue (33)
-
-4 [Mana Drain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Drain]) 4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 4 [Merchant Scroll](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merchant]+[Scroll]) 4 [Gifts Ungiven](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gifts]+[Ungiven]) 2 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Fact or Fiction](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 2 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 2 [Fire // Ice](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fire]+[&]+[Ice]) 1 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 
-
-##### Black (4)
-
-1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 
-
-##### Red (7)
-
-1 [Recoup](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Recoup]) 1 [Burning Wish](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Wish]) 2 [Red Elemental Blast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 2 [Pyroblast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 1 [Pyroclasm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 
-
-##### Colorless (31)
-
-1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 2 [Volcanic Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]) 2 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 2 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 3 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 5 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Darksteel Colossus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Colossus]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 3 [Pithing Needle](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 
-
-75 Cards 
-
-##### 1 (18)
-
-1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 2 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 3 [Pithing Needle](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Red Elemental Blast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 2 [Pyroblast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 
-
-##### 2 (16)
-
-4 [Mana Drain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Drain]) 4 [Merchant Scroll](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merchant]+[Scroll]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 1 [Recoup](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Recoup]) 1 [Burning Wish](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Wish]) 2 [Fire // Ice](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fire]+[&]+[Ice]) 1 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 1 [Pyroclasm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 
-
-##### 3 (3)
-
-1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 
-
-##### 4 (6)
-
-4 [Gifts Ungiven](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gifts]+[Ungiven]) 1 [Fact or Fiction](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 1 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 
-
-##### 5 (6)
-
-4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 2 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 
-
-##### 11 (1)
-
-1 [Darksteel Colossus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Colossus]) 
-
-50 Cards 
-
-##### Common (23)
-
-5 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 2 [Pyroblast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 
-
-##### Uncommon (18)
-
-1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 4 [Merchant Scroll](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merchant]+[Scroll]) 1 [Fact or Fiction](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 1 [Recoup](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Recoup]) 1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 2 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 2 [Red Elemental Blast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 2 [Fire // Ice](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fire]+[&]+[Ice]) 2 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 1 [Pyroclasm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 
-
-##### Rare (17)
-
-2 [Volcanic Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]) 2 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 4 [Gifts Ungiven](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gifts]+[Ungiven]) 2 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 1 [Burning Wish](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Wish]) 3 [Pithing Needle](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 1 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 1 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 
-
-##### Mythic (17)
-
-1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 2 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 3 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 1 [Darksteel Colossus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Colossus]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 4 [Mana Drain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Drain]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tolarian+Academy) 
-
-[Deal Another Hand](https://web.archive.org/web/20220120213622/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Walk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Petal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rebuild)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tinker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merchant+Scroll)
-
-a:43:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tolarian Academy";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Darksteel Colossus";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Black Lotus";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lotus Petal";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sol Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Vault";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mox Emerald";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Mox Jet";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mox Pearl";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mox Ruby";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mox Sapphire";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Drain";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Merchant Scroll";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gifts Ungiven";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Misdirection";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vampiric Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mystical Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Yawgmoth's Will";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ancestral Recall";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Time Walk";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Tinker";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Fact or Fiction";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Recoup";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Rebuild";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chain of Vapor";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Burning Wish";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pithing Needle";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Red Elemental Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:37;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroblast";s:22:"field\_card\_image\_front";a:0:{}}}i:38;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fire // Ice";s:22:"field\_card\_image\_front";a:0:{}}}i:39;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tormod's Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:40;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hurkyl's Recall";s:22:"field\_card\_image\_front";a:0:{}}}i:41;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroclasm";s:22:"field\_card\_image\_front";a:0:{}}}i:42;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tendrils of Agony";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="travis_spero_-_meandeck_gifts">
+<h2>Travis Spero - Meandeck Gifts</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Colossus]">Darksteel Colossus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merchant]+[Scroll]">Merchant Scroll</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]">Demonic Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]">Yawgmoth's Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]">Time Walk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]">Tinker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Recoup]">Recoup</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Wish]">Burning Wish</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Drain]">Mana Drain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gifts]+[Ungiven]">Gifts Ungiven</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]">Misdirection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]">Vampiric Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]">Mystical Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]">Ancestral Recall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]">Fact or Fiction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]">Rebuild</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]">Chain of Vapor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]">Black Lotus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]">Lotus Petal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]">Sol Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]">Mana Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]">Mana Vault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]">Mox Emerald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]">Mox Jet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]">Mox Pearl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]">Mox Ruby</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]">Mox Sapphire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]">Tolarian Academy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]">Volcanic Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]">Underground Sea</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]">Chain of Vapor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]">Red Elemental Blast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]">Pyroblast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fire]+[&amp;]+[Ice]">Fire // Ice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]">Tormod's Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]">Hurkyl's Recall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]">Pyroclasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]">Tendrils of Agony</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 **Deck Analysis:** Another year, another Meandeck Gifts list. This is pretty standard stuff, with the deck playing the control role until it can blow and opponent out with counterspell backup. Spero's build also includes a Tendrils in the sideboard for matchups where he either a) needs to gain some life or b) needs it to provide an additional win condition against decks running [Extract](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extract) out of the sideboard.
 
 ![](https://i.ormos.uk/06/31/063115e7ba84ffc4fcdb51a2bc391de49664315d25ced825cac91101bab2f63e.jpg)*Travis Spero*
 
-#### Robert Vroman - Uba Stax
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-1 [Solemn Simulacrum](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 1 [Duplicant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 4 [Goblin Welder](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 
-
-##### Artifact (33)
-
-4 [Tangle Wire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tangle]+[Wire]) 4 [Chalice of the Void](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Trinisphere](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trinisphere]) 4 [Uba Mask](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Uba]+[Mask]) 4 [Smokestack](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smokestack]) 4 [Crucible of Worlds](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 3 [Null Rod](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Null]+[Rod]) 
-
-##### Land (21)
-
-4 [Mishra's Workshop](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Workshop]) 3 [Wasteland](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 3 [Mountain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Barbarian Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barbarian]+[Ring]) 2 [Rishadan Port](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]) 1 [Strip Mine](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 4 [Bazaar of Baghdad](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bazaar]+[of]+[Baghdad]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Duplicant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 4 [Granite Shard](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Granite]+[Shard]) 3 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 3 [Jester's Cap](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jester]+[Cap]) 3 [Viashino Heretic](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Heretic]) 
-
-##### Red (7)
-
-4 [Goblin Welder](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 3 [Viashino Heretic](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Heretic]) 
-
-##### Colorless (68)
-
-4 [Mishra's Workshop](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Workshop]) 3 [Wasteland](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 3 [Mountain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Barbarian Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barbarian]+[Ring]) 2 [Rishadan Port](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]) 1 [Strip Mine](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 4 [Bazaar of Baghdad](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bazaar]+[of]+[Baghdad]) 1 [Solemn Simulacrum](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 3 [Duplicant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 4 [Tangle Wire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tangle]+[Wire]) 4 [Chalice of the Void](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Trinisphere](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trinisphere]) 4 [Uba Mask](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Uba]+[Mask]) 4 [Smokestack](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smokestack]) 4 [Crucible of Worlds](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 3 [Null Rod](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Null]+[Rod]) 4 [Granite Shard](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Granite]+[Shard]) 3 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 3 [Jester's Cap](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jester]+[Cap]) 
-
-75 Cards 
-
-##### 1 (6)
-
-4 [Goblin Welder](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 
-
-##### 2 (3)
-
-3 [Null Rod](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Null]+[Rod]) 
-
-##### 3 (16)
-
-4 [Tangle Wire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tangle]+[Wire]) 1 [Trinisphere](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trinisphere]) 4 [Crucible of Worlds](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 4 [Granite Shard](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Granite]+[Shard]) 3 [Viashino Heretic](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Heretic]) 
-
-##### 4 (12)
-
-1 [Solemn Simulacrum](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 4 [Uba Mask](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Uba]+[Mask]) 4 [Smokestack](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smokestack]) 3 [Jester's Cap](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jester]+[Cap]) 
-
-##### 6 (3)
-
-3 [Duplicant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 
-
-40 Cards 
-
-##### Common (13)
-
-3 [Mountain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Chalice of the Void](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 
-
-##### Uncommon (14)
-
-3 [Barbarian Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barbarian]+[Ring]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 4 [Granite Shard](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Granite]+[Shard]) 3 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 3 [Viashino Heretic](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Heretic]) 
-
-##### Rare (18)
-
-2 [Rishadan Port](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]) 1 [Solemn Simulacrum](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 3 [Duplicant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 4 [Goblin Welder](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 4 [Uba Mask](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Uba]+[Mask]) 3 [Null Rod](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Null]+[Rod]) 
-
-##### Mythic (30)
-
-4 [Mishra's Workshop](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Workshop]) 3 [Wasteland](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 1 [Strip Mine](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 4 [Bazaar of Baghdad](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bazaar]+[of]+[Baghdad]) 4 [Tangle Wire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tangle]+[Wire]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Trinisphere](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trinisphere]) 4 [Smokestack](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smokestack]) 4 [Crucible of Worlds](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 3 [Jester's Cap](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jester]+[Cap]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%27s+Workshop) 
-
-[Deal Another Hand](https://web.archive.org/web/20220120213622/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Welder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Null+Rod)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Vault)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smokestack)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trinisphere)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uba+Mask)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uba+Mask)
-
-a:31:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mishra's Workshop";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wasteland";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Barbarian Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rishadan Port";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Strip Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tolarian Academy";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bazaar of Baghdad";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Solemn Simulacrum";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Duplicant";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Goblin Welder";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tangle Wire";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Chalice of the Void";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Black Lotus";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mox Emerald";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Mox Jet";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mox Pearl";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mox Ruby";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mox Sapphire";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sol Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Vault";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Trinisphere";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Uba Mask";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Smokestack";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crucible of Worlds";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Null Rod";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Granite Shard";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tormod's Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Jester's Cap";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Viashino Heretic";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="robert_vroman_-_uba_stax">
+<h2>Robert Vroman - Uba Stax</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]">Solemn Simulacrum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]">Duplicant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]">Goblin Welder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (33)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tangle]+[Wire]">Tangle Wire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]">Chalice of the Void</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]">Black Lotus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]">Mox Emerald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]">Mox Jet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]">Mox Pearl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]">Mox Ruby</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]">Mox Sapphire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]">Sol Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]">Mana Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]">Mana Vault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trinisphere]">Trinisphere</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Uba]+[Mask]">Uba Mask</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smokestack]">Smokestack</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]">Crucible of Worlds</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Null]+[Rod]">Null Rod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Workshop]">Mishra's Workshop</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]">Wasteland</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barbarian]+[Ring]">Barbarian Ring</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]">Rishadan Port</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]">Strip Mine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]">Tolarian Academy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bazaar]+[of]+[Baghdad]">Bazaar of Baghdad</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]">Duplicant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Granite]+[Shard]">Granite Shard</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]">Tormod's Crypt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jester]+[Cap]">Jester's Cap</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Heretic]">Viashino Heretic</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 **Deck Analysis:** St. Lou's finest Vintage Magician rarely deviates from the deck he made famous, and he doesn't need to. Vroman's an Uba Stax expert and he posts result after result with the deck, in spite of the fact that almost everyone knows what he's playing before he even sits down. I hate Stax decks just because of what they do to game play, but you have to respect consistent excellence like this.
 
 ![](https://i.ormos.uk/55/bd/55bd340cde5ebebe23ac1eb7576cc12d43a8cdc17cb31a6691991ad9928aa8de.jpg)*Robert Vroman*
 
-#### Nick Trudeau - BHWC Tendrils
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Dark Confidant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 
-
-##### Sorcery (14)
-
-4 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 4 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 1 [Timetwister](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timetwister]) 1 [Windfall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windfall]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 
-
-##### Instant (19)
-
-4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 2 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 1 [Repeal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repeal]) 1 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 4 [Dark Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 4 [Cabal Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 
-
-##### Artifact (10)
-
-1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 
-
-##### Enchantment (2)
-
-1 [Necropotence](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necropotence]) 1 [Yawgmoth's Bargain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Bargain]) 
-
-##### Land (11)
-
-1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 4 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 1 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 2 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 2 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Swamp](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 1 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 1 [Tropical Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]) 3 [Xantid Swarm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xantid]+[Swarm]) 4 [Extract](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Extract]) 2 [Darkblast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darkblast]) 3 [Massacre](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 
-
-##### Blue (19)
-
-4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 3 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 1 [Repeal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repeal]) 2 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 1 [Timetwister](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timetwister]) 1 [Windfall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windfall]) 4 [Extract](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Extract]) 
-
-##### Black (31)
-
-4 [Dark Confidant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 4 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 4 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 1 [Necropotence](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necropotence]) 1 [Yawgmoth's Bargain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Bargain]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 4 [Dark Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 4 [Cabal Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 2 [Darkblast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darkblast]) 3 [Massacre](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 
-
-##### Green (3)
-
-3 [Xantid Swarm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xantid]+[Swarm]) 
-
-##### Colorless (22)
-
-1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 4 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 1 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 2 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 2 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Swamp](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 1 [Tropical Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]) 
-
-75 Cards 
-
-##### 1 (30)
-
-4 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Repeal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repeal]) 2 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 4 [Dark Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 3 [Xantid Swarm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xantid]+[Swarm]) 4 [Extract](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Extract]) 2 [Darkblast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darkblast]) 
-
-##### 2 (10)
-
-4 [Dark Confidant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 4 [Cabal Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 
-
-##### 3 (7)
-
-3 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 1 [Timetwister](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timetwister]) 1 [Windfall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windfall]) 1 [Necropotence](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necropotence]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 
-
-##### 4 (7)
-
-4 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 3 [Massacre](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 
-
-##### 6 (1)
-
-1 [Yawgmoth's Bargain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Bargain]) 
-
-55 Cards 
-
-##### Common (21)
-
-2 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Swamp](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Repeal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repeal]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 1 [Timetwister](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timetwister]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 
-
-##### Uncommon (17)
-
-3 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 2 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 1 [Windfall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windfall]) 4 [Cabal Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 2 [Darkblast](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darkblast]) 3 [Massacre](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 
-
-##### Rare (20)
-
-2 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 4 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 4 [Dark Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Tropical Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]) 3 [Xantid Swarm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xantid]+[Swarm]) 4 [Extract](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Extract]) 
-
-##### Mythic (17)
-
-1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 4 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 1 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Dark Confidant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Necropotence](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necropotence]) 1 [Yawgmoth's Bargain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Bargain]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tolarian+Academy) 
-
-[Deal Another Hand](https://web.archive.org/web/20220120213622/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+Sea)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timetwister)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Ritual)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
-
-a:41:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tolarian Academy";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dark Confidant";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tendrils of Agony";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Rebuild";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Repeal";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chain of Vapor";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mystical Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vampiric Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Imperial Seal";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ancestral Recall";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Time Walk";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Timetwister";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Windfall";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Necropotence";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Yawgmoth's Bargain";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Yawgmoth's Will";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cabal Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mox Sapphire";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Mox Jet";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mox Ruby";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mox Emerald";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mox Pearl";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Black Lotus";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sol Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Vault";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lotus Petal";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tropical Island";s:22:"field\_card\_image\_front";a:0:{}}}i:37;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Xantid Swarm";s:22:"field\_card\_image\_front";a:0:{}}}i:38;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Extract";s:22:"field\_card\_image\_front";a:0:{}}}i:39;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Darkblast";s:22:"field\_card\_image\_front";a:0:{}}}i:40;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Massacre";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="nick_trudeau_-_bhwc_tendrils">
+<h2>Nick Trudeau - BHWC Tendrils</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]">Dark Confidant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]">Tendrils of Agony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]">Demonic Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]">Imperial Seal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]">Time Walk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timetwister]">Timetwister</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windfall]">Windfall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]">Yawgmoth's Will</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]">Brainstorm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]">Rebuild</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repeal]">Repeal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]">Chain of Vapor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]">Mystical Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]">Vampiric Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]">Ancestral Recall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]">Dark Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]">Cabal Ritual</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]">Mox Sapphire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]">Mox Jet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]">Mox Ruby</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]">Mox Emerald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]">Mox Pearl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]">Black Lotus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]">Sol Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]">Mana Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]">Mana Vault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]">Lotus Petal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necropotence]">Necropotence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Bargain]">Yawgmoth's Bargain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]">Tolarian Academy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]">Underground Sea</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]">Rebuild</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]">Chain of Vapor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]">Tropical Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xantid]+[Swarm]">Xantid Swarm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Extract]">Extract</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darkblast]">Darkblast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]">Massacre</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 **Deck Analysis:** Another Tendrils deck, and even better, another Tendrils deck sporting [Dark Confidant](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant). This felt like the most unique deck in the Top 8, with card drawing coming from an unexpected angle, a full boat of [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) in the maindeck, and redundant [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony) so that you don't have to scramble if your combo fizzles in the early turns. It lacks the counterspell suite of Pitch Long, but seems to make up for it in other areas. This deck is a spicy meatsaball.
 
 ![](https://i.ormos.uk/48/82/4882cbbab0cf2d1a20bf98714515acd052853911ae093762b5271fa64d0ecadb.jpg)*Nick Trudeau*
 
-#### Paul Mastriano - Pitch Long
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (12)
-
-3 [Grim Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Tutor]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Windfall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windfall]) 1 [Timetwister](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timetwister]) 1 [Mind's Desire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Desire]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 
-
-##### Instant (23)
-
-4 [Dark Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 3 [Cabal Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 3 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 1 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 1 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 
-
-##### Artifact (12)
-
-1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Lion's Eye Diamond](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lion]+[Eye]+[Diamond]) 1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Memory Jar](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Jar]) 
-
-##### Enchantment (2)
-
-1 [Yawgmoth's Bargain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Bargain]) 1 [Necropotence](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necropotence]) 
-
-##### Land (11)
-
-4 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 2 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 2 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 1 [Swamp](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Swamp](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 2 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 1 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Massacre](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 3 [Xantid Swarm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xantid]+[Swarm]) 1 [Tropical Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]) 3 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 
-
-##### Blue (24)
-
-4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 3 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 2 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 3 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Windfall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windfall]) 1 [Timetwister](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timetwister]) 1 [Mind's Desire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Desire]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 
-
-##### Black (22)
-
-4 [Dark Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 3 [Cabal Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 3 [Grim Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Tutor]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 1 [Yawgmoth's Bargain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Bargain]) 1 [Necropotence](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necropotence]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 2 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Massacre](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 3 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### Green (3)
-
-3 [Xantid Swarm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xantid]+[Swarm]) 
-
-##### Colorless (26)
-
-4 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 2 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 2 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 2 [Swamp](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Lion's Eye Diamond](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lion]+[Eye]+[Diamond]) 1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Memory Jar](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Jar]) 1 [Tropical Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]) 
-
-75 Cards 
-
-##### 1 (22)
-
-1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 4 [Dark Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 2 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 3 [Xantid Swarm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xantid]+[Swarm]) 3 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### 2 (8)
-
-3 [Cabal Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 3 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 
-
-##### 3 (9)
-
-3 [Grim Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Tutor]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Windfall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windfall]) 1 [Timetwister](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timetwister]) 1 [Necropotence](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necropotence]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 
-
-##### 4 (3)
-
-2 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Massacre](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 
-
-##### 5 (8)
-
-4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 3 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 1 [Memory Jar](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Jar]) 
-
-##### 6 (2)
-
-1 [Mind's Desire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Desire]) 1 [Yawgmoth's Bargain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Bargain]) 
-
-52 Cards 
-
-##### Common (24)
-
-2 [Swamp](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Timetwister](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timetwister]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 3 [Duress](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### Uncommon (10)
-
-1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 3 [Cabal Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 2 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 1 [Windfall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windfall]) 1 [Massacre](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 
-
-##### Rare (21)
-
-2 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 4 [Dark Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 3 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 3 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 1 [Mind's Desire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Desire]) 2 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 3 [Xantid Swarm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xantid]+[Swarm]) 1 [Tropical Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]) 
-
-##### Mythic (20)
-
-4 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 2 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Lion's Eye Diamond](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lion]+[Eye]+[Diamond]) 3 [Grim Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Tutor]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Memory Jar](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Jar]) 1 [Yawgmoth's Bargain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Bargain]) 1 [Necropotence](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necropotence]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta) 
-
-[Deal Another Hand](https://web.archive.org/web/20220120213622/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Vault)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystical+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Ritual)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demonic+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Ritual)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Ritual)
-
-a:45:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tolarian Academy";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mox Sapphire";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Mox Jet";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mox Ruby";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mox Emerald";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mox Pearl";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Black Lotus";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sol Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Lion's Eye Diamond";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lotus Petal";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Vault";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cabal Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Misdirection";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chain of Vapor";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hurkyl's Recall";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Grim Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vampiric Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mystical Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Imperial Seal";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ancestral Recall";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Tinker";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Memory Jar";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Windfall";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Timetwister";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mind's Desire";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Yawgmoth's Bargain";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Necropotence";s:22:"field\_card\_image\_front";a:0:{}}}i:37;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Yawgmoth's Will";s:22:"field\_card\_image\_front";a:0:{}}}i:38;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tendrils of Agony";s:22:"field\_card\_image\_front";a:0:{}}}i:39;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Time Walk";s:22:"field\_card\_image\_front";a:0:{}}}i:40;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Massacre";s:22:"field\_card\_image\_front";a:0:{}}}i:41;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Xantid Swarm";s:22:"field\_card\_image\_front";a:0:{}}}i:42;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tropical Island";s:22:"field\_card\_image\_front";a:0:{}}}i:43;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}}i:44;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Rebuild";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="paul_mastriano_-_pitch_long">
+<h2>Paul Mastriano - Pitch Long</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Tutor]">Grim Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]">Demonic Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]">Imperial Seal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]">Tinker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windfall]">Windfall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timetwister]">Timetwister</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Desire]">Mind's Desire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]">Yawgmoth's Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]">Tendrils of Agony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]">Time Walk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]">Dark Ritual</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]">Cabal Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]">Force of Will</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]">Misdirection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]">Chain of Vapor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]">Hurkyl's Recall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]">Brainstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]">Vampiric Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]">Mystical Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]">Ancestral Recall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]">Mox Sapphire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]">Mox Jet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]">Mox Ruby</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]">Mox Emerald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]">Mox Pearl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]">Black Lotus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]">Sol Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]">Mana Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lion]+[Eye]+[Diamond]">Lion's Eye Diamond</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]">Lotus Petal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]">Mana Vault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Jar]">Memory Jar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Bargain]">Yawgmoth's Bargain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necropotence]">Necropotence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]">Underground Sea</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]">Tolarian Academy</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]">Chain of Vapor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]">Hurkyl's Recall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]">Tendrils of Agony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]">Massacre</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xantid]+[Swarm]">Xantid Swarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]">Tropical Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]">Rebuild</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Tommy Kolowith - Pitch Long
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (13)
-
-1 [Timetwister](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timetwister]) 1 [Mind's Desire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Desire]) 3 [Grim Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Tutor]) 2 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Infernal Contract](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Infernal]+[Contract]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 
-
-##### Instant (23)
-
-4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 2 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 4 [Dark Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 4 [Cabal Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 1 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 
-
-##### Artifact (11)
-
-1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Memory Jar](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Jar]) 
-
-##### Enchantment (2)
-
-1 [Yawgmoth's Bargain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Bargain]) 1 [Necropotence](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necropotence]) 
-
-##### Land (11)
-
-3 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 1 [Swamp](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 1 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 3 [Stifle](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stifle]) 2 [Plague Spitter](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plague]+[Spitter]) 2 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 2 [Elvish Spirit Guide](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Spirit]+[Guide]) 2 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 1 [Darksteel Colossus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Colossus]) 1 [Massacre](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 
-
-##### Blue (25)
-
-1 [Timetwister](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timetwister]) 1 [Mind's Desire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Desire]) 4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 2 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 3 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 3 [Stifle](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stifle]) 2 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 
-
-##### Black (23)
-
-3 [Grim Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Tutor]) 2 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Infernal Contract](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Infernal]+[Contract]) 1 [Yawgmoth's Bargain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Bargain]) 1 [Necropotence](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necropotence]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 4 [Dark Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 4 [Cabal Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 2 [Plague Spitter](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plague]+[Spitter]) 1 [Massacre](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 
-
-##### Green (2)
-
-2 [Elvish Spirit Guide](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Spirit]+[Guide]) 
-
-##### Colorless (25)
-
-3 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 1 [Swamp](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 1 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Memory Jar](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Jar]) 2 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 1 [Darksteel Colossus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Colossus]) 
-
-75 Cards 
-
-##### 1 (20)
-
-1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 4 [Dark Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 3 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 3 [Stifle](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stifle]) 
-
-##### 2 (8)
-
-1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 4 [Cabal Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 2 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 
-
-##### 3 (13)
-
-1 [Timetwister](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timetwister]) 3 [Grim Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Tutor]) 1 [Infernal Contract](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Infernal]+[Contract]) 1 [Necropotence](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necropotence]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 2 [Plague Spitter](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plague]+[Spitter]) 2 [Elvish Spirit Guide](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Spirit]+[Guide]) 
-
-##### 4 (3)
-
-2 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Massacre](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 
-
-##### 5 (7)
-
-4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 2 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 1 [Memory Jar](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Jar]) 
-
-##### 6 (2)
-
-1 [Mind's Desire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Desire]) 1 [Yawgmoth's Bargain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Bargain]) 
-
-##### 11 (1)
-
-1 [Darksteel Colossus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Colossus]) 
-
-54 Cards 
-
-##### Common (19)
-
-1 [Swamp](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Island](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Timetwister](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timetwister]) 1 [Mox Emerald](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Sapphire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mox Ruby](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Mox Jet](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Black Lotus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 4 [Force of Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 4 [Brainstorm](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Ancestral Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Time Walk](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 
-
-##### Uncommon (17)
-
-1 [Lotus Petal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 1 [Sol Ring](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 4 [Cabal Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 3 [Chain of Vapor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]) 1 [Rebuild](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]) 2 [Plague Spitter](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plague]+[Spitter]) 2 [Elvish Spirit Guide](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Spirit]+[Guide]) 2 [Tormod's Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 1 [Massacre](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 
-
-##### Rare (20)
-
-3 [Underground Sea](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 1 [Mind's Desire](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Desire]) 1 [Mana Vault](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]) 2 [Misdirection](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]) 2 [Tendrils of Agony](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Infernal Contract](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Infernal]+[Contract]) 1 [Imperial Seal](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]) 4 [Dark Ritual](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 3 [Stifle](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stifle]) 2 [Hurkyl's Recall](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 
-
-##### Mythic (19)
-
-4 [Polluted Delta](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 1 [Flooded Strand](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Tolarian Academy](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]) 1 [Mana Crypt](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 3 [Grim Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Tutor]) 1 [Vampiric Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]) 1 [Mystical Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]) 1 [Demonic Tutor](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Yawgmoth's Bargain](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Bargain]) 1 [Necropotence](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necropotence]) 1 [Yawgmoth's Will](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]) 1 [Tinker](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 1 [Memory Jar](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Jar]) 1 [Darksteel Colossus](https://web.archive.org/web/20220120213622/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Colossus]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+Sea) 
-
-[Deal Another Hand](https://web.archive.org/web/20220120213622/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imperial+Seal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yawgmoth%27s+Will)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestral+Recall)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mox+Ruby)
-
-a:46:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tolarian Academy";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Timetwister";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mind's Desire";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mox Emerald";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mox Sapphire";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mox Ruby";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Mox Jet";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mox Pearl";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lotus Petal";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Black Lotus";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sol Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Vault";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Misdirection";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Grim Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tendrils of Agony";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vampiric Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mystical Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Infernal Contract";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Yawgmoth's Bargain";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Necropotence";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Yawgmoth's Will";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Tinker";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Memory Jar";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Imperial Seal";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cabal Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chain of Vapor";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Rebuild";s:22:"field\_card\_image\_front";a:0:{}}}i:37;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ancestral Recall";s:22:"field\_card\_image\_front";a:0:{}}}i:38;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Time Walk";s:22:"field\_card\_image\_front";a:0:{}}}i:39;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Stifle";s:22:"field\_card\_image\_front";a:0:{}}}i:40;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Plague Spitter";s:22:"field\_card\_image\_front";a:0:{}}}i:41;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hurkyl's Recall";s:22:"field\_card\_image\_front";a:0:{}}}i:42;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Elvish Spirit Guide";s:22:"field\_card\_image\_front";a:0:{}}}i:43;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tormod's Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:44;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Darksteel Colossus";s:22:"field\_card\_image\_front";a:0:{}}}i:45;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Massacre";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="tommy_kolowith_-_pitch_long">
+<h2>Tommy Kolowith - Pitch Long</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timetwister]">Timetwister</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Desire]">Mind's Desire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Tutor]">Grim Tutor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]">Tendrils of Agony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]">Demonic Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Infernal]+[Contract]">Infernal Contract</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Will]">Yawgmoth's Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]">Tinker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Seal]">Imperial Seal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]">Time Walk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]">Brainstorm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misdirection]">Misdirection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampiric]+[Tutor]">Vampiric Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystical]+[Tutor]">Mystical Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]">Dark Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]">Cabal Ritual</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]">Chain of Vapor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuild]">Rebuild</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]">Ancestral Recall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]">Mox Emerald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]">Mox Sapphire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]">Mox Ruby</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]">Mox Jet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]">Mox Pearl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]">Lotus Petal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]">Black Lotus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]">Sol Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Vault]">Mana Vault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]">Mana Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Jar]">Memory Jar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yawgmoth]+[Bargain]">Yawgmoth's Bargain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necropotence]">Necropotence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]">Underground Sea</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tolarian]+[Academy]">Tolarian Academy</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chain]+[of]+[Vapor]">Chain of Vapor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stifle]">Stifle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plague]+[Spitter]">Plague Spitter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]">Hurkyl's Recall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Spirit]+[Guide]">Elvish Spirit Guide</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]">Tormod's Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Colossus]">Darksteel Colossus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]">Massacre</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 **Deck Analysis:** A double dose of Pitch Long, which was covered above. The sideboards here are significantly different, but both were so good that they went undefeated in the Swiss rounds before drawing into the Top 8.

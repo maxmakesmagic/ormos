@@ -928,11 +928,123 @@ Me, I'm still having a good time with my [Sakashima Eater of Days deck](/en/arti
 
 For those that are interested, here are the two decks MarkusP won with.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Rats by MarkusP (Standard)</div>&#10;<div>Winner – Mirage Theme Deck Championship</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090603113746/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bs28&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20050929000000/http://www.wizards.com/magic/decks/bs28_rats.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Blinkmoth Nexus</a><br>1 &#10;                            <a>City of Brass</a><br>1 &#10;                            <a>Shizo, Death's Storehouse</a><br>12 &#10;                            <a>Swamp</a><br>4 &#10;                            <a>Tendo Ice Bridge</a><br>1 &#10;                            <a>Tomb of Urami</a><br><hr>23 lands<br><br><br>4 &#10;                            <a>Chittering Rats</a><br>2 &#10;                            <a>Ink-Eyes, Servant of Oni</a><br>3 &#10;                            <a>Nekrataal</a><br>4 &#10;                            <a>Nezumi Shortfang</a><br>4 &#10;                            <a>Ravenous Rats</a><br>4 &#10;                            <a>Viridian Shaman</a><br><hr>21 creatures</td>&#10;<td>4 &#10;                            <a>Aether Vial</a><br>3 &#10;                            <a>Night's Whisper</a><br>3 &#10;                            <a>Pithing Needle</a><br>3 &#10;                            <a>Rend Flesh</a><br>3 &#10;                            <a>Umezawa's Jitte</a><br><hr>16 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Cranial Extraction</a><br>3 &#10;                            <a>Distress</a><br>3 &#10;                            <a>Hideous Laughter</a><br>2 &#10;                            <a>Razormane Masticore</a><br>3 &#10;                            <a>Terror</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Rats by MarkusP (Standard)</h2>
+<p class="archive-deck-subtitle">Winner – Mirage Theme Deck Championship</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blinkmoth+Nexus">Blinkmoth Nexus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=City+of+Brass">City of Brass</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shizo%2C+Death%27s+Storehouse">Shizo, Death's Storehouse</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tendo+Ice+Bridge">Tendo Ice Bridge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tomb+of+Urami">Tomb of Urami</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>21 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chittering+Rats">Chittering Rats</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ink-Eyes%2C+Servant+of+Oni">Ink-Eyes, Servant of Oni</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nekrataal">Nekrataal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nezumi+Shortfang">Nezumi Shortfang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ravenous+Rats">Ravenous Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Viridian+Shaman">Viridian Shaman</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Vial">Aether Vial</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Night%27s+Whisper">Night's Whisper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pithing+Needle">Pithing Needle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rend+Flesh">Rend Flesh</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umezawa%27s+Jitte">Umezawa's Jitte</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cranial+Extraction">Cranial Extraction</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Distress">Distress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hideous+Laughter">Hideous Laughter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razormane+Masticore">Razormane Masticore</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terror">Terror</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Balancing Tings by MarkusP (Extended Vanguard) - Qualifying Tournament</div>&#10;<div>Avatar – Prodigal Sorceror</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090603113801/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bs28&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20050929000000/http://www.wizards.com/magic/decks/bs28_balancingthings.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Ancient Spring</a><br>3 &#10;                            <a>Archaeological Dig</a><br>4 &#10;                            <a>Geothermal Crevice</a><br>4 &#10;                            <a>Irrigation Ditch</a><br>3 &#10;                            <a>Seafloor Debris</a><br>2 &#10;                            <a>Sulfur Vent</a><br>4 &#10;                            <a>Timberland Ruins</a><br>4 &#10;                            <a>Tinder Farm</a><br><hr>28 lands<br><br><br>4 &#10;                            <a>Nimble Mongoose</a><br>4 &#10;                            <a>Terravore</a><br><hr>8 creatures</td>&#10;<td>3 &#10;                            <a>Balancing Act</a><br>4 &#10;                            <a>Burning Wish</a><br>4 &#10;                            <a>Chromatic Sphere</a><br>3 &#10;                            <a>Fire/Ice</a><br>3 &#10;                            <a>Gifts Ungiven</a><br>4 &#10;                            <a>Moment's Peace</a><br>3 &#10;                            <a>Obliterate</a><br><hr>24 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>1 &#10;                            <a>Balancing Act</a><br>3 &#10;                            <a>Blood Moon</a><br>3 &#10;                            <a>Condescend</a><br>3 &#10;                            <a>Kataki, War's Wage</a><br>1 &#10;                            <a>Obliterate</a><br>1 &#10;                            <a>Purify</a><br>1 &#10;                            <a>Pyroclasm</a><br>1 &#10;                            <a>Recoup</a><br>1 &#10;                            <a>Undying Flames</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+
+<section class="archive-deck" data-deck>
+<h2>Balancing Tings by MarkusP (Extended Vanguard) - Qualifying Tournament</h2>
+<p class="archive-deck-subtitle">Avatar – Prodigal Sorceror</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>28 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Spring">Ancient Spring</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Archaeological+Dig">Archaeological Dig</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geothermal+Crevice">Geothermal Crevice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Irrigation+Ditch">Irrigation Ditch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seafloor+Debris">Seafloor Debris</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Vent">Sulfur Vent</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Timberland+Ruins">Timberland Ruins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tinder+Farm">Tinder Farm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nimble+Mongoose">Nimble Mongoose</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terravore">Terravore</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Balancing+Act">Balancing Act</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burning+Wish">Burning Wish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chromatic+Sphere">Chromatic Sphere</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire%2FIce">Fire/Ice</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gifts+Ungiven">Gifts Ungiven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moment%27s+Peace">Moment's Peace</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Obliterate">Obliterate</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Balancing+Act">Balancing Act</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Moon">Blood Moon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Condescend">Condescend</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kataki%2C+War%27s+Wage">Kataki, War's Wage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Obliterate">Obliterate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Purify">Purify</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroclasm">Pyroclasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Recoup">Recoup</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Undying+Flames">Undying Flames</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 In case you missed it, there is another promotion for the *Mirage* precons [going on right now](/en/articles/buildingonabudget/2005/09-26-dead-aflame-death-sorceries-and-a-mirage) in Jay Moldenhaur-Salazar's column, where JMS gets to design his own theme deck with the help of the readers. The last deck will be built by Wizards R&D, so that leaves just one precon of the four still in question. How will that one get built? Stay tuned to **magicthegathering.com** and soon you'll know the answer!
 
@@ -972,7 +1084,51 @@ Scorponok wrote:
 **What do you think of Natural Selection so far? Seen any unique or interesting decks?** Ith is running the Natural Selection campaign really well. The banning of Goblins, Elves, and Zombies for this made it a lot easier for people to play whatever they want and still have a chance at it. During week 2, I was paired up against a Minion deck. I've seen a few people playing a Wall deck too.  
 **How did your deck come about?** I started the deck out as just a Standard-legal Kiki-Jiki/Witness deck. When I looked over the list, I noticed most of the creatures were Shamans already. I only had to change a few cards to make it a Tribal Wars-legal deck. I want to abuse Kiki-Jiki as much as possible with the deck. Since the format is a creature-oriented format, you'll need plenty of creature removal. Making Kiki-Jiki copy a Flametongue Kavu or Duplicant gives you an endless supply of removal that doubles as an attacker or blocker for the turn.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Sneaky-Jiki by Scorponok (Tribal Wars - Shaman)</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090603113751/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bs28&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20050929000000/http://www.wizards.com/magic/decks/bs28_sneakyjiki.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>7 &#10;                            <a>Forest</a><br>4 &#10;                            <a>Karplusan Forest</a><br>7 &#10;                            <a>Mountain</a><br>1 &#10;                            <a>Okina, Temple to the Grandfathers</a><br>1 &#10;                            <a>Shinka, the Bloodsoaked Keep</a><br>4 &#10;                            <a>Wooded Foothills</a><br><hr>24 lands</td>&#10;<td>1 &#10;                            <a>Duplicant</a><br>1 &#10;                            <a>Elvish Bard</a><br>4 &#10;                            <a>Eternal Witness</a><br>4 &#10;                            <a>Flametongue Kavu</a><br>3 &#10;                            <a>Kiki-Jiki, Mirror Breaker</a><br>2 &#10;                            <a>Kumano, Master Yamabushi</a><br>1 &#10;                            <a>Sachi, Daughter of Seshiro</a><br>4 &#10;                            <a>Sakura-Tribe Elder</a><br>4 &#10;                            <a>Troll Ascetic</a><br>2 &#10;                            <a>Viridian Shaman</a><br>1 &#10;                            <a>Viridian Zealot</a><br>4 &#10;                            <a>Vulshok Sorcerer</a><br><hr>31 creatures</td>&#10;<td>4 &#10;                            <a>Magma Jet</a><br>1 &#10;                            <a>Time of Need</a><br><hr>5 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Sneaky-Jiki by Scorponok (Tribal Wars - Shaman)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karplusan+Forest">Karplusan Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Okina%2C+Temple+to+the+Grandfathers">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shinka%2C+the+Bloodsoaked+Keep">Shinka, the Bloodsoaked Keep</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wooded+Foothills">Wooded Foothills</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>31 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duplicant">Duplicant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Bard">Elvish Bard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eternal+Witness">Eternal Witness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flametongue+Kavu">Flametongue Kavu</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kiki-Jiki%2C+Mirror+Breaker">Kiki-Jiki, Mirror Breaker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kumano%2C+Master+Yamabushi">Kumano, Master Yamabushi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sachi%2C+Daughter+of+Seshiro">Sachi, Daughter of Seshiro</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sakura-Tribe+Elder">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Troll+Ascetic">Troll Ascetic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Viridian+Shaman">Viridian Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Viridian+Zealot">Viridian Zealot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vulshok+Sorcerer">Vulshok Sorcerer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>5 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magma+Jet">Magma Jet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Time+of+Need">Time of Need</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **MTGO handle?** Seraya  
 **Real name?** Still Seraya Shadowharper. ;P  
@@ -991,7 +1147,44 @@ Scorponok wrote:
 **Share with the readers some thoughts you have on your deck: overall game plan you had when building it, cool combos and synergies, etc.**  
 It's a white weenie deck, through and through. It wants to pump out lil white creatures by the half-dozens, throw them at the opponent's head and draw more with Mask of Memory to keep on throwing. Handing a Jitte or Mask to Skirmisher is of course a great use of natural double strike. 4 Jitte counters or draw 4, discard 2 are both powerful effects. I've been getting some remarks from my opponents saying my deck is a little too cutthroat for just a casual format, but I have fun playing the deck.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>White Weenie by Seraya (Tribal Wars – Cats)</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090603113757/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bs28&amp;decknum=4"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20050929000000/http://www.wizards.com/magic/decks/bs28_whiteweenie.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>18 &#10;                            <a>Plains</a><br><hr>18 lands</td>&#10;<td>4 &#10;                            <a>Leonin Den-Guard</a><br>3 &#10;                            <a>Leonin Elder</a><br>4 &#10;                            <a>Leonin Skyhunter</a><br>1 &#10;                            <a>Savannah Lions</a><br>4 &#10;                            <a>Skyhunter Cub</a><br>4 &#10;                            <a>Skyhunter Skirmisher</a><br><hr>20 creatures</td>&#10;<td>4 &#10;                            <a>Arrest</a><br>4 &#10;                            <a>Bonesplitter</a><br>4 &#10;                            <a>Chrome Mox</a><br>3 &#10;                            <a>Mask of Memory</a><br>3 &#10;                            <a>Sensei's Divining Top</a><br>4 &#10;                            <a>Umezawa's Jitte</a><br><hr>22 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>White Weenie by Seraya (Tribal Wars – Cats)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Den-Guard">Leonin Den-Guard</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Elder">Leonin Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Skyhunter">Leonin Skyhunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savannah+Lions">Savannah Lions</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyhunter+Cub">Skyhunter Cub</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyhunter+Skirmisher">Skyhunter Skirmisher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arrest">Arrest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bonesplitter">Bonesplitter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chrome+Mox">Chrome Mox</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mask+of+Memory">Mask of Memory</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umezawa%27s+Jitte">Umezawa's Jitte</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This is v3.0 of my deck, v1.0 was really bad... I was using Angel's Feathers for Urza's sake. v2.0 introduced the Chrome Moxen and the Jittes, seriously upgrading the deck's overall power once I reduced it to a white weenie deck. (This, sadly, was also where I had to remove my kitty lord Raksha as he just cost way too much.) As I was doing that I realized I needed some way to keep filtering and filling my hand, so I brought in another piece of equipment: Mask of Memory.
 
@@ -1023,7 +1216,47 @@ v3.0 saw a couple other rare Cats leave along with fourth copies of Top and Elde
  The basic game plan of my Horror deck is to get some Ichorids, Ichorid chow, and a Wonder into the graveyard as soon as possible. I use Cephalid Vandal and Mesmeric Orb to do this, because if I can disrupt my opponent a little while filling my 'yard, then all the better. Carrion Feeder is there to manipulate the stack when horrors like Mesmeric Fiend or Faceless Butcher come into play. By sacrificing the Horror to the Carrion Feeder with the "remove a card/creature" ability still on the stack, you can essentially "return" the card before you take it, which is to say, take it and not ever give it back.  
 Carrion Feeder also likes to get fat munching on fresh Ichorid, seeing as the Ichorid are going back to the graveyard at the end of the turn anyway. The last Feeder trick involves Mindslicer. If I play a turn 1,2, or 3 Carrion Feeder and a turn 4 Mindslicer, then I can force my opponent to discard his hand and give the Feeder +1/+1 at the same time.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Heart of Darkness by graveltoungue (Tribal Wars – Horrors)</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090603113745/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bs28&amp;decknum=5"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20050929000000/http://www.wizards.com/magic/decks/bs28_heartofdarkness.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>1 &#10;                            <a>Cephalid Coliseum</a><br>4 &#10;                            <a>Island</a><br>4 &#10;                            <a>Polluted Delta</a><br>13 &#10;                            <a>Swamp</a><br>1 &#10;                            <a>Tainted Isle</a><br><hr>23 lands</td>&#10;<td>2 &#10;                            <a>Boneshard Slasher</a><br>4 &#10;                            <a>Carrion Feeder</a><br>4 &#10;                            <a>Cephalid Vandal</a><br>4 &#10;                            <a>Faceless Butcher</a><br>4 &#10;                            <a>Frightcrawler</a><br>4 &#10;                            <a>Ichorid</a><br>4 &#10;                            <a>Mesmeric Fiend</a><br>2 &#10;                            <a>Mindslicer</a><br>3 &#10;                            <a>Wonder</a><br><hr>31 creatures</td>&#10;<td>4 &#10;                            <a>Mesmeric Orb</a><br>2 &#10;                            <a>Smother</a><br><hr>6 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Heart of Darkness by graveltoungue (Tribal Wars – Horrors)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cephalid+Coliseum">Cephalid Coliseum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Polluted+Delta">Polluted Delta</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tainted+Isle">Tainted Isle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>31 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boneshard+Slasher">Boneshard Slasher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Carrion+Feeder">Carrion Feeder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cephalid+Vandal">Cephalid Vandal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faceless+Butcher">Faceless Butcher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frightcrawler">Frightcrawler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ichorid">Ichorid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mesmeric+Fiend">Mesmeric Fiend</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mindslicer">Mindslicer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wonder">Wonder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mesmeric+Orb">Mesmeric Orb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smother">Smother</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### In closing
 

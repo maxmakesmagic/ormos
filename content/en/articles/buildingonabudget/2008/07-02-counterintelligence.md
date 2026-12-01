@@ -141,93 +141,51 @@ Enter [Power Conduit](https://web.archive.org/web/20080702000000/https://gathere
 
 So I was like, hey man, this smells like a deck to me!
 
-#### Counterintelligence 1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-2 [Triskelion](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 3 [Etched Oracle](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 4 [Devoted Druid](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Safehold Elite](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafehold%5D+%5BElite%5D) 4 [Kitchen Finks](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Wall of Roots](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 
-
-##### Artifact (17)
-
-1 [Talisman of Unity](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BUnity%5D) 1 [Talisman of Impulse](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 1 [Talisman of Indulgence](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 1 [Talisman of Progress](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 1 [Clearwater Goblet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClearwater%5D+%5BGoblet%5D) 3 [Orochi Hatchery](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D) 4 [Power Conduit](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 4 [Sun Droplet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 
-
-##### Land (18)
-
-2 [Saltcrusted Steppe](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltcrusted%5D+%5BSteppe%5D) 8 [Forest](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Fungal Reaches](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D) 4 [Vivid Grove](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 
-
-56 Cards 
-
-##### Green (8)
-
-4 [Devoted Druid](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Wall of Roots](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 
-
-##### Multi colored (8)
-
-4 [Safehold Elite](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafehold%5D+%5BElite%5D) 4 [Kitchen Finks](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 
-
-##### Colorless (40)
-
-2 [Saltcrusted Steppe](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltcrusted%5D+%5BSteppe%5D) 8 [Forest](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Fungal Reaches](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D) 4 [Vivid Grove](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 2 [Triskelion](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 3 [Etched Oracle](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 1 [Talisman of Unity](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BUnity%5D) 1 [Talisman of Impulse](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 1 [Talisman of Indulgence](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 1 [Talisman of Progress](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 1 [Clearwater Goblet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClearwater%5D+%5BGoblet%5D) 3 [Orochi Hatchery](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D) 4 [Power Conduit](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 4 [Sun Droplet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 
-
-56 Cards 
-
-##### 2 (25)
-
-4 [Devoted Druid](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Safehold Elite](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafehold%5D+%5BElite%5D) 4 [Wall of Roots](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 1 [Talisman of Unity](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BUnity%5D) 1 [Talisman of Impulse](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 1 [Talisman of Indulgence](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 1 [Talisman of Progress](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 4 [Power Conduit](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 4 [Sun Droplet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 
-
-##### 3 (4)
-
-4 [Kitchen Finks](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 
-
-##### 4 (3)
-
-3 [Etched Oracle](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 
-
-##### 5 (1)
-
-1 [Clearwater Goblet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClearwater%5D+%5BGoblet%5D) 
-
-##### 6 (2)
-
-2 [Triskelion](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 
-
-35 Cards 
-
-##### Common (16)
-
-8 [Forest](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Safehold Elite](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafehold%5D+%5BElite%5D) 4 [Wall of Roots](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 
-
-##### Uncommon (34)
-
-2 [Saltcrusted Steppe](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltcrusted%5D+%5BSteppe%5D) 1 [Fungal Reaches](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D) 4 [Vivid Grove](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 3 [Etched Oracle](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 4 [Devoted Druid](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Kitchen Finks](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 1 [Talisman of Unity](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BUnity%5D) 1 [Talisman of Impulse](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 1 [Talisman of Indulgence](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 1 [Talisman of Progress](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 4 [Power Conduit](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 4 [Sun Droplet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 
-
-##### Rare (6)
-
-2 [Triskelion](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 1 [Clearwater Goblet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClearwater%5D+%5BGoblet%5D) 3 [Orochi Hatchery](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D) 
-
-56 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saltcrusted+Steppe)
-
-[Deal Another Hand](https://web.archive.org/web/20080702000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Roots)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sun+Droplet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Roots)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Power+Conduit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saltcrusted+Steppe)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Etched+Oracle)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Saltcrusted Steppe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fungal Reaches";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Grove";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Triskelion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Etched Oracle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Devoted Druid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Safehold Elite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kitchen Finks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Roots";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Talisman of Unity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Talisman of Impulse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Talisman of Indulgence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talisman of Dominance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Talisman of Progress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Clearwater Goblet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orochi Hatchery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Power Conduit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sun Droplet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="counterintelligence_">
+<h2>Counterintelligence 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D">Triskelion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D">Etched Oracle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D">Devoted Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafehold%5D+%5BElite%5D">Safehold Elite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D">Kitchen Finks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D">Wall of Roots</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BUnity%5D">Talisman of Unity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D">Talisman of Impulse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D">Talisman of Indulgence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D">Talisman of Dominance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D">Talisman of Progress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClearwater%5D+%5BGoblet%5D">Clearwater Goblet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D">Orochi Hatchery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D">Power Conduit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D">Sun Droplet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltcrusted%5D+%5BSteppe%5D">Saltcrusted Steppe</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D">Fungal Reaches</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D">Vivid Grove</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -309,89 +267,50 @@ So far, so bad! Well, at least I know what I'm losing to: creatures, creatures, 
 
 Yeah, those [Safehold Elite](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Safehold+Elite) weren't doing very much. I barely drew them, and I had so many other two-drops that I didn't really have a use for them (I almost always wanted to drop a mana accelerator instead). I bring in two more Trikes and an [Infused Arrows](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infused+Arrows) (reusable thanks to [Power Conduit](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit)) and get ready to off some critters.
 
-#### Counterintelligence 2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Devoted Druid](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Kitchen Finks](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Triskelion](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 4 [Wall of Roots](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 3 [Etched Oracle](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 
-
-##### Artifact (19)
-
-4 [Sun Droplet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 1 [Talisman of Unity](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BUnity%5D) 1 [Talisman of Impulse](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 3 [Orochi Hatchery](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D) 1 [Talisman of Indulgence](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 1 [Talisman of Progress](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 3 [Infused Arrows](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfused%5D+%5BArrows%5D) 4 [Power Conduit](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 
-
-##### Land (14)
-
-1 [Fungal Reaches](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D) 4 [Forest](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Vivid Grove](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 2 [Saltcrusted Steppe](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltcrusted%5D+%5BSteppe%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 
-
-52 Cards 
-
-##### Green (8)
-
-4 [Devoted Druid](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Wall of Roots](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 
-
-##### Multi colored (4)
-
-4 [Kitchen Finks](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 
-
-##### Colorless (40)
-
-1 [Fungal Reaches](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D) 4 [Forest](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Vivid Grove](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 2 [Saltcrusted Steppe](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltcrusted%5D+%5BSteppe%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Triskelion](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 3 [Etched Oracle](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 4 [Sun Droplet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 1 [Talisman of Unity](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BUnity%5D) 1 [Talisman of Impulse](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 3 [Orochi Hatchery](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D) 1 [Talisman of Indulgence](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 1 [Talisman of Progress](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 3 [Infused Arrows](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfused%5D+%5BArrows%5D) 4 [Power Conduit](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 
-
-52 Cards 
-
-##### 2 (21)
-
-4 [Devoted Druid](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Wall of Roots](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 4 [Sun Droplet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 1 [Talisman of Unity](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BUnity%5D) 1 [Talisman of Impulse](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 1 [Talisman of Indulgence](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 1 [Talisman of Progress](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 4 [Power Conduit](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 
-
-##### 3 (4)
-
-4 [Kitchen Finks](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 
-
-##### 4 (6)
-
-3 [Etched Oracle](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 3 [Infused Arrows](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfused%5D+%5BArrows%5D) 
-
-##### 6 (4)
-
-4 [Triskelion](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 
-
-35 Cards 
-
-##### Common (8)
-
-4 [Forest](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Wall of Roots](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 
-
-##### Uncommon (37)
-
-1 [Fungal Reaches](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D) 4 [Vivid Grove](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 2 [Saltcrusted Steppe](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltcrusted%5D+%5BSteppe%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Devoted Druid](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Kitchen Finks](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 3 [Etched Oracle](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 4 [Sun Droplet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 1 [Talisman of Unity](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BUnity%5D) 1 [Talisman of Impulse](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 1 [Talisman of Indulgence](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 1 [Talisman of Dominance](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 1 [Talisman of Progress](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 3 [Infused Arrows](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfused%5D+%5BArrows%5D) 4 [Power Conduit](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 
-
-##### Rare (7)
-
-4 [Triskelion](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 3 [Orochi Hatchery](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D) 
-
-52 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fungal+Reaches)
-
-[Deal Another Hand](https://web.archive.org/web/20080702000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Triskelion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Grove)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sun+Droplet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orochi+Hatchery)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saltcrusted+Steppe)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devoted+Druid)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fungal Reaches";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Grove";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Saltcrusted Steppe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Devoted Druid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kitchen Finks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Triskelion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Roots";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Etched Oracle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sun Droplet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Talisman of Unity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Talisman of Impulse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orochi Hatchery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Talisman of Indulgence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talisman of Dominance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Talisman of Progress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Infused Arrows";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Power Conduit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="counterintelligence_">
+<h2>Counterintelligence 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (52)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D">Devoted Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D">Kitchen Finks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D">Triskelion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D">Wall of Roots</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D">Etched Oracle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D">Sun Droplet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BUnity%5D">Talisman of Unity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D">Talisman of Impulse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D">Orochi Hatchery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D">Talisman of Indulgence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D">Talisman of Dominance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D">Talisman of Progress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfused%5D+%5BArrows%5D">Infused Arrows</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D">Power Conduit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D">Fungal Reaches</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D">Vivid Grove</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltcrusted%5D+%5BSteppe%5D">Saltcrusted Steppe</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -442,97 +361,52 @@ Since I'm going to two colors, I need more focus on getting my mana right, and l
 **Out:** 3 [Orochi Hatchery](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Hatchery), 3 [Etched Oracle](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Oracle), 2 [Vivid Grove](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivid+Grove), [Talisman of Dominance](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Dominance), [Talisman of Indulgence](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Indulgence), [Talisman of Unity](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Unity), [Talisman of Progress](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Progress), 2 [Saltcrusted Steppe](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saltcrusted+Steppe), 2 [Forest](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)  
 **In:** 3 [Ion Storm](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ion+Storm), 4 [Murderous Redcap](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap), 2 [Vivid Crag](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivid+Crag), 3 [Talisman of Impulse](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Impulse), 2 [Fungal Reaches](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungal+Reaches), 2 [Mountain](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)
 
-#### Counterintelligence 3
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Wall of Roots](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 4 [Triskelion](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 4 [Devoted Druid](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Murderous Redcap](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 4 [Kitchen Finks](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 
-
-##### Artifact (15)
-
-4 [Talisman of Impulse](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 3 [Infused Arrows](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfused%5D+%5BArrows%5D) 4 [Sun Droplet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 4 [Power Conduit](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 
-
-##### Enchantment (3)
-
-3 [Ion Storm](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIon%5D+%5BStorm%5D) 
-
-##### Land (16)
-
-2 [Vivid Crag](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D) 2 [Vivid Grove](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 3 [Fungal Reaches](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D) 4 [Forest](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-54 Cards 
-
-##### Red (3)
-
-3 [Ion Storm](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIon%5D+%5BStorm%5D) 
-
-##### Green (8)
-
-4 [Wall of Roots](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 4 [Devoted Druid](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 
-
-##### Multi colored (8)
-
-4 [Murderous Redcap](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 4 [Kitchen Finks](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 
-
-##### Colorless (35)
-
-2 [Vivid Crag](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D) 2 [Vivid Grove](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 3 [Fungal Reaches](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D) 4 [Forest](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Triskelion](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 4 [Talisman of Impulse](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 3 [Infused Arrows](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfused%5D+%5BArrows%5D) 4 [Sun Droplet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 4 [Power Conduit](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 
-
-54 Cards 
-
-##### 2 (20)
-
-4 [Wall of Roots](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 4 [Devoted Druid](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Talisman of Impulse](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 4 [Sun Droplet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 4 [Power Conduit](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 
-
-##### 3 (7)
-
-4 [Kitchen Finks](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 3 [Ion Storm](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIon%5D+%5BStorm%5D) 
-
-##### 4 (7)
-
-4 [Murderous Redcap](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 3 [Infused Arrows](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfused%5D+%5BArrows%5D) 
-
-##### 6 (4)
-
-4 [Triskelion](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 
-
-38 Cards 
-
-##### Common (10)
-
-4 [Forest](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Wall of Roots](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 
-
-##### Uncommon (37)
-
-2 [Vivid Crag](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D) 2 [Vivid Grove](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 3 [Fungal Reaches](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D) 4 [Devoted Druid](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Murderous Redcap](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 4 [Kitchen Finks](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Talisman of Impulse](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 3 [Infused Arrows](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfused%5D+%5BArrows%5D) 4 [Sun Droplet](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 4 [Power Conduit](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 
-
-##### Rare (7)
-
-4 [Triskelion](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 3 [Ion Storm](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIon%5D+%5BStorm%5D) 
-
-54 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Crag)
-
-[Deal Another Hand](https://web.archive.org/web/20080702000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sun+Droplet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Crag)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devoted+Druid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ion+Storm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Power+Conduit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murderous+Redcap)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Vivid Crag";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Grove";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fungal Reaches";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Roots";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Triskelion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Devoted Druid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Murderous Redcap";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kitchen Finks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Talisman of Impulse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Infused Arrows";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Ion Storm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sun Droplet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Power Conduit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="counterintelligence_">
+<h2>Counterintelligence 3</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (54)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D">Wall of Roots</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D">Triskelion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D">Devoted Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D">Murderous Redcap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D">Kitchen Finks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D">Talisman of Impulse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfused%5D+%5BArrows%5D">Infused Arrows</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D">Sun Droplet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D">Power Conduit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIon%5D+%5BStorm%5D">Ion Storm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D">Vivid Crag</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D">Vivid Grove</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D">Fungal Reaches</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

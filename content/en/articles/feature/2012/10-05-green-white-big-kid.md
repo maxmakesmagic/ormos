@@ -76,98 +76,53 @@ Over at GatheringMagic.com, [Mike Cannon has been working](http://www.gatheringm
 
 That leads us into the second key feature of this list: resilience. Typically, most aggro decks are really weak to a plethora of removal or sweepers, but Mike looks to avoid that with all kinds of protection elements. [Strangleroot Geist](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist) needs to be killed twice. [Deadbridge Goliath](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadbridge+Goliath) offers up a nice treat for the late game. [Loxodon Smiter](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter) laughs at countermagic and discard. And [Wolfir Avenger](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Avenger) just can't be killed. This mentality even shifts over into the spells section, where a card like [Rancor](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) just provides an endless nightmare for some deck. Despite this list not being the fastest aggro deck in the format, with so many tough creatures, Mike might just be onto something should control be taking measures to deal with aggro! As the Standard metagame forms over the next few weeks, we will have to keep our eyes on this list and others similar to it to see if Selesnya can stand the heat! 
 
-#### Mike Cannon's Green-White Aggro
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-1 [Avacyn's Pilgrim](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 4 [Arbor Elf](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 4 [Deadbridge Goliath](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BGoliath%5D) 4 [Loxodon Smiter](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BSmiter%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 4 [Wolfir Avenger](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfir%5D+%5BAvenger%5D) 
-
-##### Sorcery (4)
-
-4 [Call of the Conclave](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 
-
-##### Instant (4)
-
-4 [Selesnya Charm](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BCharm%5D) 
-
-##### Enchantment (7)
-
-3 [Oblivion Ring](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 4 [Rancor](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 
-
-##### Land (24)
-
-10 [Forest](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Plains](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Gavony Township](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 4 [Selesnya Guildgate](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildgate%5D) 4 [Sunpetal Grove](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 
-
-60 Cards 
-
-##### White (3)
-
-3 [Oblivion Ring](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### Green (21)
-
-1 [Avacyn's Pilgrim](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 4 [Arbor Elf](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 4 [Deadbridge Goliath](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BGoliath%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 4 [Wolfir Avenger](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfir%5D+%5BAvenger%5D) 4 [Rancor](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 
-
-##### Multi colored (12)
-
-4 [Loxodon Smiter](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BSmiter%5D) 4 [Selesnya Charm](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BCharm%5D) 4 [Call of the Conclave](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 
-
-##### Colorless (24)
-
-10 [Forest](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Plains](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Gavony Township](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 4 [Selesnya Guildgate](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildgate%5D) 4 [Sunpetal Grove](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 
-
-60 Cards 
-
-##### 1 (9)
-
-1 [Avacyn's Pilgrim](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 4 [Arbor Elf](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 4 [Rancor](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 
-
-##### 2 (12)
-
-4 [Strangleroot Geist](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 4 [Selesnya Charm](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BCharm%5D) 4 [Call of the Conclave](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 
-
-##### 3 (11)
-
-4 [Loxodon Smiter](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BSmiter%5D) 4 [Wolfir Avenger](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfir%5D+%5BAvenger%5D) 3 [Oblivion Ring](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### 4 (4)
-
-4 [Deadbridge Goliath](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BGoliath%5D) 
-
-36 Cards 
-
-##### Common (23)
-
-10 [Forest](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Plains](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Selesnya Guildgate](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildgate%5D) 1 [Avacyn's Pilgrim](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 4 [Arbor Elf](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 
-
-##### Uncommon (23)
-
-4 [Strangleroot Geist](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 4 [Wolfir Avenger](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfir%5D+%5BAvenger%5D) 4 [Selesnya Charm](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BCharm%5D) 4 [Call of the Conclave](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 3 [Oblivion Ring](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 4 [Rancor](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 
-
-##### Rare (14)
-
-2 [Gavony Township](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 4 [Sunpetal Grove](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 4 [Deadbridge Goliath](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BGoliath%5D) 4 [Loxodon Smiter](https://web.archive.org/web/20121005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BSmiter%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20121005000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Smiter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deadbridge+Goliath)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Charm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Strangleroot+Geist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arbor+Elf)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gavony Township";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Guildgate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sunpetal Grove";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Avacyn's Pilgrim";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arbor Elf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Deadbridge Goliath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Loxodon Smiter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Strangleroot Geist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wolfir Avenger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Selesnya Charm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Call of the Conclave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Oblivion Ring";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Rancor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}}
+<section class="archive-deck" data-deck id="mike_cannons_green-white_aggro">
+<h2>Mike Cannon's Green-White Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D">Avacyn's Pilgrim</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D">Arbor Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BGoliath%5D">Deadbridge Goliath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BSmiter%5D">Loxodon Smiter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D">Strangleroot Geist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfir%5D+%5BAvenger%5D">Wolfir Avenger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D">Call of the Conclave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BCharm%5D">Selesnya Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D">Oblivion Ring</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D">Rancor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D">Gavony Township</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildgate%5D">Selesnya Guildgate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D">Sunpetal Grove</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

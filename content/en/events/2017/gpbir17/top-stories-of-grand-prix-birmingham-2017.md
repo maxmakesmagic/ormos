@@ -98,117 +98,80 @@ But for all the talk of new trends and of the metagame coalescing around a few c
 
 One excellent example was the deck played by James Winward-Stuart. He had been in contention for a Top 8 berth at least up until Round 12. He also might have earned the inofficial award for the most brutal game shown on video all weekend when, in Round 10, he managed to cast two [Archive Trap](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archive+Trap)s on his opponent's very first turn, followed by [Surgical Extraction](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgical+Extraction) to exile [Lingering Souls](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls). Then, when he cast [Visions of Beyond](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visions+of+Beyond), his opponent tried to fetch a blue source to cast [Logic Knot](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Logic+Knot) and actually failed to find one! So [Visions of Beyond](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visions+of+Beyond) resolved and led to *another* [Archive Trap](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archive+Trap), heaping insult upon injury.
 
-#### James Winward-Stuart's Mill
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Lista de mazo](#none) [Estadísticas](#none) [Mano de muestra](#none) 
-
-Ordenar por 
-
-##### Criatura (12)
-
-4 [Hedron Crab](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrab%5D) 4 [Jace's Phantasm](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BPhantasm%5D) 4 [Manic Scribe](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManic%5D+%5BScribe%5D) 
-
-##### Conjuro (6)
-
-4 [Glimpse the Unthinkable](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BUnthinkable%5D) 2 [Mind Funeral](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BFuneral%5D) 
-
-##### Instantáneo (12)
-
-4 [Archive Trap](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchive%5D+%5BTrap%5D) 2 [Crypt Incursion](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D) 2 [Surgical Extraction](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 4 [Visions of Beyond](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisions%5D+%5Bof%5D+%5BBeyond%5D) 
-
-##### Artefacto (7)
-
-3 [Ensnaring Bridge](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 4 [Mesmeric Orb](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BOrb%5D) 
-
-##### Tierra (23)
-
-2 [Darkslick Shores](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkslick%5D+%5BShores%5D) 3 [Ghost Quarter](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 1 [Godless Shrine](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Hallowed Fountain](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 2 [Island](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Marsh Flats](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 1 [Oboro, Palace in the Clouds](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOboro,%5D+%5BPalace%5D+%5Bin%5D+%5Bthe%5D+%5BClouds%5D) 1 [Plains](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Polluted Delta](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 2 [Shelldock Isle](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelldock%5D+%5BIsle%5D) 1 [Swamp](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Watery Grave](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 
-
-60 Cartas 
-
-##### Sideboard (15)
-
-1 [Crypt Incursion](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D) 2 [Surgical Extraction](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 1 [Dispel](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 3 [Echoing Truth](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 1 [Extirpate](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 2 [Path to Exile](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 2 [Profane Memento](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProfane%5D+%5BMemento%5D) 1 [Set Adrift](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSet%5D+%5BAdrift%5D) 2 [Thought Scour](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### Blanco (2)
-
-2 [Path to Exile](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### Azul (27)
-
-4 [Hedron Crab](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrab%5D) 4 [Jace's Phantasm](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BPhantasm%5D) 4 [Manic Scribe](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManic%5D+%5BScribe%5D) 4 [Archive Trap](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchive%5D+%5BTrap%5D) 4 [Visions of Beyond](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisions%5D+%5Bof%5D+%5BBeyond%5D) 1 [Dispel](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 3 [Echoing Truth](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 1 [Set Adrift](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSet%5D+%5BAdrift%5D) 2 [Thought Scour](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### Negro (8)
-
-3 [Crypt Incursion](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D) 4 [Surgical Extraction](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 1 [Extirpate](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 
-
-##### Multicolor (6)
-
-4 [Glimpse the Unthinkable](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BUnthinkable%5D) 2 [Mind Funeral](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BFuneral%5D) 
-
-##### Incoloro (32)
-
-3 [Ensnaring Bridge](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 4 [Mesmeric Orb](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BOrb%5D) 2 [Darkslick Shores](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkslick%5D+%5BShores%5D) 3 [Ghost Quarter](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 1 [Godless Shrine](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Hallowed Fountain](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 2 [Island](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Marsh Flats](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 1 [Oboro, Palace in the Clouds](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOboro,%5D+%5BPalace%5D+%5Bin%5D+%5Bthe%5D+%5BClouds%5D) 1 [Plains](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Polluted Delta](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 2 [Shelldock Isle](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelldock%5D+%5BIsle%5D) 1 [Swamp](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Watery Grave](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 2 [Profane Memento](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProfane%5D+%5BMemento%5D) 
-
-75 Cartas 
-
-##### 1 (24)
-
-4 [Hedron Crab](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrab%5D) 4 [Jace's Phantasm](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BPhantasm%5D) 4 [Surgical Extraction](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 4 [Visions of Beyond](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisions%5D+%5Bof%5D+%5BBeyond%5D) 1 [Dispel](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 1 [Extirpate](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 2 [Path to Exile](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 2 [Profane Memento](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProfane%5D+%5BMemento%5D) 2 [Thought Scour](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### 2 (15)
-
-4 [Manic Scribe](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManic%5D+%5BScribe%5D) 4 [Glimpse the Unthinkable](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BUnthinkable%5D) 4 [Mesmeric Orb](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BOrb%5D) 3 [Echoing Truth](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 
-
-##### 3 (8)
-
-3 [Crypt Incursion](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D) 3 [Ensnaring Bridge](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 2 [Mind Funeral](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BFuneral%5D) 
-
-##### 5 (4)
-
-4 [Archive Trap](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchive%5D+%5BTrap%5D) 
-
-##### 6 (1)
-
-1 [Set Adrift](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSet%5D+%5BAdrift%5D) 
-
-52 Cartas 
-
-##### Común (13)
-
-3 [Crypt Incursion](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D) 2 [Island](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Swamp](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Dispel](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 3 [Echoing Truth](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 2 [Thought Scour](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### Poco común (22)
-
-4 [Hedron Crab](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrab%5D) 4 [Jace's Phantasm](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BPhantasm%5D) 4 [Manic Scribe](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManic%5D+%5BScribe%5D) 2 [Mind Funeral](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BFuneral%5D) 3 [Ghost Quarter](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 2 [Path to Exile](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 2 [Profane Memento](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProfane%5D+%5BMemento%5D) 1 [Set Adrift](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSet%5D+%5BAdrift%5D) 
-
-##### Rara (29)
-
-4 [Archive Trap](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchive%5D+%5BTrap%5D) 3 [Ensnaring Bridge](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 4 [Glimpse the Unthinkable](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BUnthinkable%5D) 4 [Mesmeric Orb](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BOrb%5D) 4 [Surgical Extraction](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 4 [Visions of Beyond](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisions%5D+%5Bof%5D+%5BBeyond%5D) 2 [Darkslick Shores](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkslick%5D+%5BShores%5D) 1 [Oboro, Palace in the Clouds](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOboro,%5D+%5BPalace%5D+%5Bin%5D+%5Bthe%5D+%5BClouds%5D) 2 [Shelldock Isle](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelldock%5D+%5BIsle%5D) 1 [Extirpate](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 
-
-##### Mítica (11)
-
-1 [Godless Shrine](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Hallowed Fountain](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 1 [Marsh Flats](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 4 [Polluted Delta](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Watery Grave](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 
-
-75 Cartas 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hedron+Crab)
-
-[Robar nueva mano](https://web.archive.org/web/20170813000000/https://magic.wizards.com/es)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%27s+Phantasm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Archive+Trap)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Visions+of+Beyond)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marsh+Flats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oboro%2C+Palace+in+the+Clouds)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hedron+Crab)
-
-a:30:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hedron Crab";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Jace's Phantasm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Manic Scribe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Archive Trap";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crypt Incursion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ensnaring Bridge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Glimpse the Unthinkable";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mesmeric Orb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mind Funeral";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Surgical Extraction";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Visions of Beyond";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Darkslick Shores";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ghost Quarter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Godless Shrine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hallowed Fountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Marsh Flats";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Oboro, Palace in the Clouds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Shelldock Isle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Watery Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Dispel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Truth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Extirpate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Path to Exile";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Profane Memento";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Set Adrift";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thought Scour";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="james_winward-stuarts_mill">
+<h2>James Winward-Stuart's Mill</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Criatura (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrab%5D">Hedron Crab</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BPhantasm%5D">Jace's Phantasm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManic%5D+%5BScribe%5D">Manic Scribe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Conjuro (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BUnthinkable%5D">Glimpse the Unthinkable</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BFuneral%5D">Mind Funeral</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instantáneo (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchive%5D+%5BTrap%5D">Archive Trap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D">Crypt Incursion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D">Surgical Extraction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisions%5D+%5Bof%5D+%5BBeyond%5D">Visions of Beyond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artefacto (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D">Ensnaring Bridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BOrb%5D">Mesmeric Orb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tierra (23)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkslick%5D+%5BShores%5D">Darkslick Shores</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D">Ghost Quarter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D">Godless Shrine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D">Hallowed Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D">Marsh Flats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOboro,%5D+%5BPalace%5D+%5Bin%5D+%5Bthe%5D+%5BClouds%5D">Oboro, Palace in the Clouds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelldock%5D+%5BIsle%5D">Shelldock Isle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D">Watery Grave</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D">Crypt Incursion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D">Surgical Extraction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D">Echoing Truth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D">Extirpate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D">Path to Exile</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProfane%5D+%5BMemento%5D">Profane Memento</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSet%5D+%5BAdrift%5D">Set Adrift</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D">Thought Scour</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 In fact, milling as a strategy may be deserving of another close look, now with all of these [Valakut, the Molten Pinnacle](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) decks around. Not only was surgically extracting all Valakuts a real thing—which helped against Urzatron too—[Archive Trap](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archive+Trap)s could quickly reduce the number of Mountains below the point where [Scapeshift](https://web.archive.org/web/20170813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) would work at all.
 

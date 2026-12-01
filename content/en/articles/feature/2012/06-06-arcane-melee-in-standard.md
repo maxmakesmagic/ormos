@@ -86,110 +86,76 @@ Grand Prix Anaheim was our second chance to see the *Innistrad* block on display
 > 
 > That's a Regrowth (well, [Call to Mind](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+Mind)) with buyback for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif). Establishing this game state quickly becomes a lock when you've got a few removal spells in hand. Without [Arcane Melee](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Melee)? The loop costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless7.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), and so you're spending all your mana each turn for a single Regrowth.
 
-#### Steve Guillerm's Arcane Melee
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (15)
-
-1 [Amass the Components](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmass%5D+%5Bthe%5D+%5BComponents%5D) 2 [Blasphemous Act](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 2 [Devil's Play](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 3 [Faithless Looting](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 3 [Mystic Retrieval](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRetrieval%5D) 1 [Runic Repetition](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunic%5D+%5BRepetition%5D) 1 [Sever the Bloodline](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5Bthe%5D+%5BBloodline%5D) 2 [Whipflare](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D) 
-
-##### Instant (13)
-
-2 [Doom Blade](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 4 [Forbidden Alchemy](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BAlchemy%5D) 4 [Galvanic Blast](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 3 [Think Twice](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 
-
-##### Artifact (3)
-
-3 [Sphere of the Suns](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5Bthe%5D+%5BSuns%5D) 
-
-##### Enchantment (5)
-
-3 [Arcane Melee](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BMelee%5D) 2 [Burning Vengeance](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BVengeance%5D) 
-
-##### Land (24)
-
-2 [Dragonskull Summit](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D) 2 [Drowned Catacomb](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D) 2 [Evolving Wilds](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 6 [Island](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Shimmering Grotto](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 1 [Swamp](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Blasphemous Act](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 1 [Runic Repetition](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunic%5D+%5BRepetition%5D) 1 [Sever the Bloodline](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5Bthe%5D+%5BBloodline%5D) 1 [Whipflare](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D) 3 [Ancient Grudge](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 3 [Dissipate](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Fettergeist](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFettergeist%5D) 1 [Increasing Confusion](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BConfusion%5D) 
-
-##### Blue (24)
-
-1 [Amass the Components](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmass%5D+%5Bthe%5D+%5BComponents%5D) 3 [Arcane Melee](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BMelee%5D) 4 [Forbidden Alchemy](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BAlchemy%5D) 3 [Mystic Retrieval](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRetrieval%5D) 2 [Runic Repetition](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunic%5D+%5BRepetition%5D) 3 [Think Twice](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 3 [Dissipate](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Fettergeist](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFettergeist%5D) 1 [Increasing Confusion](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BConfusion%5D) 
-
-##### Black (4)
-
-2 [Doom Blade](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 2 [Sever the Bloodline](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5Bthe%5D+%5BBloodline%5D) 
-
-##### Red (20)
-
-3 [Blasphemous Act](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 2 [Burning Vengeance](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BVengeance%5D) 2 [Devil's Play](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 3 [Faithless Looting](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 4 [Galvanic Blast](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 3 [Whipflare](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D) 3 [Ancient Grudge](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 
-
-##### Colorless (27)
-
-2 [Dragonskull Summit](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D) 2 [Drowned Catacomb](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D) 2 [Evolving Wilds](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 6 [Island](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Shimmering Grotto](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 1 [Swamp](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Sphere of the Suns](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5Bthe%5D+%5BSuns%5D) 
-
-75 Cards 
-
-##### 1 (10)
-
-2 [Devil's Play](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 3 [Faithless Looting](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 4 [Galvanic Blast](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 1 [Increasing Confusion](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BConfusion%5D) 
-
-##### 2 (14)
-
-2 [Doom Blade](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 3 [Sphere of the Suns](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5Bthe%5D+%5BSuns%5D) 3 [Think Twice](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 3 [Whipflare](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D) 3 [Ancient Grudge](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 
-
-##### 3 (15)
-
-2 [Burning Vengeance](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BVengeance%5D) 4 [Forbidden Alchemy](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BAlchemy%5D) 2 [Runic Repetition](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunic%5D+%5BRepetition%5D) 3 [Dissipate](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Fettergeist](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFettergeist%5D) 
-
-##### 4 (6)
-
-1 [Amass the Components](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmass%5D+%5Bthe%5D+%5BComponents%5D) 3 [Mystic Retrieval](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRetrieval%5D) 2 [Sever the Bloodline](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5Bthe%5D+%5BBloodline%5D) 
-
-##### 5 (3)
-
-3 [Arcane Melee](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BMelee%5D) 
-
-##### 9 (3)
-
-3 [Blasphemous Act](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 
-
-51 Cards 
-
-##### Common (33)
-
-2 [Evolving Wilds](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 6 [Island](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Shimmering Grotto](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 1 [Swamp](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Amass the Components](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmass%5D+%5Bthe%5D+%5BComponents%5D) 3 [Faithless Looting](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 4 [Galvanic Blast](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 3 [Sphere of the Suns](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5Bthe%5D+%5BSuns%5D) 3 [Think Twice](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 3 [Ancient Grudge](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 
-
-##### Uncommon (21)
-
-2 [Burning Vengeance](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BVengeance%5D) 4 [Forbidden Alchemy](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BAlchemy%5D) 3 [Mystic Retrieval](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRetrieval%5D) 2 [Runic Repetition](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunic%5D+%5BRepetition%5D) 3 [Whipflare](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D) 3 [Dissipate](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Fettergeist](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFettergeist%5D) 
-
-##### Rare (21)
-
-2 [Dragonskull Summit](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D) 2 [Drowned Catacomb](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 3 [Arcane Melee](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BMelee%5D) 3 [Blasphemous Act](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 2 [Devil's Play](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Doom Blade](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 2 [Sever the Bloodline](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5Bthe%5D+%5BBloodline%5D) 1 [Increasing Confusion](https://web.archive.org/web/20120606000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BConfusion%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragonskull+Summit)
-
-[Deal Another Hand](https://web.archive.org/web/20120606000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Galvanic+Blast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Think+Twice)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faithless+Looting)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Runic+Repetition)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dragonskull Summit";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Drowned Catacomb";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shimmering Grotto";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sulfur Falls";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Amass the Components";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Arcane Melee";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blasphemous Act";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Burning Vengeance";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Faithless Looting";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Forbidden Alchemy";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Galvanic Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mystic Retrieval";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Runic Repetition";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Sever the Bloodline";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sphere of the Suns";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Think Twice";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Whipflare";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ancient Grudge";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dissipate";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fettergeist";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Increasing Confusion";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="steve_guillerms_arcane_melee">
+<h2>Steve Guillerm's Arcane Melee</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmass%5D+%5Bthe%5D+%5BComponents%5D">Amass the Components</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D">Faithless Looting</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRetrieval%5D">Mystic Retrieval</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunic%5D+%5BRepetition%5D">Runic Repetition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5Bthe%5D+%5BBloodline%5D">Sever the Bloodline</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D">Whipflare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BAlchemy%5D">Forbidden Alchemy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D">Galvanic Blast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D">Think Twice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5Bthe%5D+%5BSuns%5D">Sphere of the Suns</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BMelee%5D">Arcane Melee</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BVengeance%5D">Burning Vengeance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D">Dragonskull Summit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D">Drowned Catacomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D">Shimmering Grotto</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D">Sulfur Falls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunic%5D+%5BRepetition%5D">Runic Repetition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5Bthe%5D+%5BBloodline%5D">Sever the Bloodline</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D">Whipflare</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D">Ancient Grudge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D">Dissipate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFettergeist%5D">Fettergeist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BConfusion%5D">Increasing Confusion</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

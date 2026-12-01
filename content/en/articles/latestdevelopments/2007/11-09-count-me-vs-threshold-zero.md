@@ -773,11 +773,96 @@ Compare these two hypothetical Elf tribal decks:
 
   
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Elf Tribal Deck A - Tons of Tokens</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080111213838/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/dl10&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>14 &#10;                            <a>Forest</a><br>2 &#10;                            <a>Horizon Canopy</a><br>2 &#10;                            <a>Pendelhaven</a><br>4 &#10;                            <a>Treetop Village</a><br><hr>22 lands</td>&#10;<td>4 &#10;                            <a>Boreal Druid</a><br>4 &#10;                            <a>Elvish Champion</a><br>4 &#10;                            <a>Immaculate Magistrate</a><br>4 &#10;                            <a>Imperious Perfect</a><br>4 &#10;                            <a>Jagged-Scar Archers</a><br>4 &#10;                            <a>Leaf Gilder</a><br>4 &#10;                            <a>Llanowar Elves</a><br>3 &#10;                            <a>Lys Alana Huntmaster</a><br>4 &#10;                            <a>Wren's Run Vanquisher</a><br><hr>35 creatures</td>&#10;<td>3 &#10;                            <a>Elvish Promenade</a><br><hr>3 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Elf Tribal Deck A - Tons of Tokens</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Horizon+Canopy">Horizon Canopy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven">Pendelhaven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Treetop+Village">Treetop Village</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>35 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boreal+Druid">Boreal Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Champion">Elvish Champion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Immaculate+Magistrate">Immaculate Magistrate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Imperious+Perfect">Imperious Perfect</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jagged-Scar+Archers">Jagged-Scar Archers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leaf+Gilder">Leaf Gilder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lys+Alana+Huntmaster">Lys Alana Huntmaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wren%27s+Run+Vanquisher">Wren's Run Vanquisher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>3 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Promenade">Elvish Promenade</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Deck A is definitely an Elf tribal deck. It wants to start by flooding the board with massive armies of Elf tokens and Elf cards. Then count the number of Elves it controls to pump up the impact of Jagged-Scar Archers, Imperious Perfect, Elvish Champion, Immaculate Magistrate and Elvish Promenade to monstrous proportions.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Elf Tribal Deck B - Tons of Tutor Targets</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080111213843/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/dl10&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>2 &#10;                            <a>Forest</a><br>4 &#10;                            <a>Gilt-Leaf Palace</a><br>2 &#10;                            <a>Horizon Canopy</a><br>4 &#10;                            <a>Llanowar Wastes</a><br>2 &#10;                            <a>Pendelhaven</a><br>4 &#10;                            <a>Swamp</a><br>4 &#10;                            <a>Treetop Village</a><br><hr>22 lands</td>&#10;<td>4 &#10;                            <a>Boreal Druid</a><br>4 &#10;                            <a>Elvish Harbinger</a><br>4 &#10;                            <a>Llanowar Elves</a><br>1 &#10;                            <a>Masked Admirers</a><br>1 &#10;                            <a>Nath of the Gilt-Leaf</a><br>1 &#10;                            <a>Riftsweeper</a><br>4 &#10;                            <a>Tarmogoyf</a><br>4 &#10;                            <a>Troll Ascetic</a><br>1 &#10;                            <a>Viridian Shaman</a><br>1 &#10;                            <a>Wren's Run Packmaster</a><br><hr>25 creatures</td>&#10;<td>2 &#10;                            <a>Call of the Herd</a><br>1 &#10;                            <a>Eyeblight's Ending</a><br>3 &#10;                            <a>Garruk Wildspeaker</a><br>2 &#10;                            <a>Loxodon Warhammer</a><br>1 &#10;                            <a>Nameless Inversion</a><br>4 &#10;                            <a>Thoughtseize</a><br><hr>13 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Elf Tribal Deck B - Tons of Tutor Targets</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gilt-Leaf+Palace">Gilt-Leaf Palace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Horizon+Canopy">Horizon Canopy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Wastes">Llanowar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven">Pendelhaven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Treetop+Village">Treetop Village</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>25 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boreal+Druid">Boreal Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Harbinger">Elvish Harbinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Masked+Admirers">Masked Admirers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nath+of+the+Gilt-Leaf">Nath of the Gilt-Leaf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Riftsweeper">Riftsweeper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarmogoyf">Tarmogoyf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Troll+Ascetic">Troll Ascetic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Viridian+Shaman">Viridian Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wren%27s+Run+Packmaster">Wren's Run Packmaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eyeblight%27s+Ending">Eyeblight's Ending</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Garruk+Wildspeaker">Garruk Wildspeaker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Warhammer">Loxodon Warhammer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nameless+Inversion">Nameless Inversion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Deck B is also definitely an Elf tribal deck. But this one is completely different from Deck A, with a different focus, a different plan, and almost completely different cards. Deck B doesn't try to count the number of elves it controls at all. It's not even trying to make the number of elves in play very large, since it plays Tarmogoyf, Troll Ascetic and Call of the Herd. Instead, it revolves around a different kind of "race matters" interaction. Deck B uses Elvish Harbinger to tutor up seven different singleton Elf cards, ranging from reactive cards (like Riftsweeper, Viridian Shaman, Nameless Inversion or Eyeblight's Ending) to threats (like Wren's Run Packmaster or Nath of the Gilt-Leaf), to backup plans (like Masked Admirers). It also uses its assorted elves to untap Gilt-Leaf Palace, and it needs to champion one with the Wren's Packmaster.
 

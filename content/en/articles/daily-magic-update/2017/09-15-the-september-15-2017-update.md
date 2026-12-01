@@ -129,122 +129,70 @@ Angrath's jaunt around the Multiverse has indeed run into a very crummy snag.
 
 Soon, the God-Pharaoh will be giving out a lot more Zombie Dinosaurs than he has in the past, which has recently surpassed laughter as the greatest gift one can give. Until then, this is one of the leading builds for the archetype, as it recently went 5-0 in a Competitive Standard League on *Magic Online*.
 
-#### BigPrads's God-Pharaoh's Gift
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Angel of Invention](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BInvention%5D) 4 [Champion of Wits](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5BWits%5D) 4 [Insolent Neonate](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 4 [Minister of Inquiries](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BInquiries%5D) 1 [Padeem, Consul of Innovation](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPadeem,%5D+%5BConsul%5D+%5Bof%5D+%5BInnovation%5D) 4 [Walking Ballista](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D) 4 [Wharf Infiltrator](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWharf%5D+%5BInfiltrator%5D) 
-
-##### Sorcery (4)
-
-2 [Avacyn's Judgment](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BJudgment%5D) 2 [Refurbish](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefurbish%5D) 
-
-##### Instant (2)
-
-2 [Just the Wind](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJust%5D+%5Bthe%5D+%5BWind%5D) 
-
-##### Artifact (6)
-
-2 [God-Pharaoh's Gift](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Pharaoh%5D+%5BGift%5D) 4 [Gate to the Afterlife](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5BAfterlife%5D) 
-
-##### Land (23)
-
-4 [Aether Hub](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Inspiring Vantage](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D) 4 [Ipnu Rivulet](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIpnu%5D+%5BRivulet%5D) 5 [Island](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Spirebluff Canal](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Bane of Bala Ged](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5BBala%5D+%5BGed%5D) 3 [Dispel](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 3 [Filigree Familiar](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BFamiliar%5D) 2 [Heaven // Earth](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeaven%5D+%5B&%5D+%5BEarth%5D) 2 [Kefnet's Last Word](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKefnet%5D+%5BLast%5D+%5BWord%5D) 2 [Nahiri, the Harbinger](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNahiri,%5D+%5Bthe%5D+%5BHarbinger%5D) 2 [Negate](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### White (6)
-
-4 [Angel of Invention](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BInvention%5D) 2 [Refurbish](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefurbish%5D) 
-
-##### Blue (22)
-
-4 [Champion of Wits](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5BWits%5D) 4 [Minister of Inquiries](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BInquiries%5D) 1 [Padeem, Consul of Innovation](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPadeem,%5D+%5BConsul%5D+%5Bof%5D+%5BInnovation%5D) 4 [Wharf Infiltrator](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWharf%5D+%5BInfiltrator%5D) 2 [Just the Wind](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJust%5D+%5Bthe%5D+%5BWind%5D) 3 [Dispel](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Kefnet's Last Word](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKefnet%5D+%5BLast%5D+%5BWord%5D) 2 [Negate](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Red (6)
-
-4 [Insolent Neonate](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 2 [Avacyn's Judgment](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BJudgment%5D) 
-
-##### Green (2)
-
-2 [Heaven // Earth](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeaven%5D+%5B&%5D+%5BEarth%5D) 
-
-##### Multi colored (2)
-
-2 [Nahiri, the Harbinger](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNahiri,%5D+%5Bthe%5D+%5BHarbinger%5D) 
-
-##### Colorless (37)
-
-2 [God-Pharaoh's Gift](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Pharaoh%5D+%5BGift%5D) 4 [Aether Hub](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Inspiring Vantage](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D) 4 [Ipnu Rivulet](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIpnu%5D+%5BRivulet%5D) 5 [Island](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Spirebluff Canal](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D) 4 [Walking Ballista](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D) 4 [Gate to the Afterlife](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5BAfterlife%5D) 1 [Bane of Bala Ged](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5BBala%5D+%5BGed%5D) 3 [Filigree Familiar](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BFamiliar%5D) 
-
-75 Cards 
-
-##### 1 (13)
-
-4 [Insolent Neonate](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 4 [Minister of Inquiries](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BInquiries%5D) 3 [Dispel](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Heaven // Earth](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeaven%5D+%5B&%5D+%5BEarth%5D) 
-
-##### 2 (10)
-
-4 [Wharf Infiltrator](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWharf%5D+%5BInfiltrator%5D) 2 [Avacyn's Judgment](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BJudgment%5D) 2 [Just the Wind](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJust%5D+%5Bthe%5D+%5BWind%5D) 2 [Negate](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### 3 (11)
-
-4 [Champion of Wits](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5BWits%5D) 4 [Gate to the Afterlife](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5BAfterlife%5D) 3 [Filigree Familiar](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BFamiliar%5D) 
-
-##### 4 (7)
-
-1 [Padeem, Consul of Innovation](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPadeem,%5D+%5BConsul%5D+%5Bof%5D+%5BInnovation%5D) 2 [Refurbish](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefurbish%5D) 2 [Kefnet's Last Word](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKefnet%5D+%5BLast%5D+%5BWord%5D) 2 [Nahiri, the Harbinger](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNahiri,%5D+%5Bthe%5D+%5BHarbinger%5D) 
-
-##### 5 (4)
-
-4 [Angel of Invention](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BInvention%5D) 
-
-##### 7 (3)
-
-2 [God-Pharaoh's Gift](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Pharaoh%5D+%5BGift%5D) 1 [Bane of Bala Ged](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5BBala%5D+%5BGed%5D) 
-
-48 Cards 
-
-##### Common (16)
-
-5 [Island](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Insolent Neonate](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 2 [Just the Wind](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJust%5D+%5Bthe%5D+%5BWind%5D) 3 [Dispel](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 
-
-##### Uncommon (24)
-
-4 [Aether Hub](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Ipnu Rivulet](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIpnu%5D+%5BRivulet%5D) 4 [Minister of Inquiries](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BInquiries%5D) 4 [Gate to the Afterlife](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5BAfterlife%5D) 2 [Refurbish](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefurbish%5D) 1 [Bane of Bala Ged](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5BBala%5D+%5BGed%5D) 3 [Filigree Familiar](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BFamiliar%5D) 2 [Negate](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Rare (29)
-
-2 [God-Pharaoh's Gift](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Pharaoh%5D+%5BGift%5D) 4 [Inspiring Vantage](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D) 4 [Spirebluff Canal](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D) 4 [Champion of Wits](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5BWits%5D) 1 [Padeem, Consul of Innovation](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPadeem,%5D+%5BConsul%5D+%5Bof%5D+%5BInnovation%5D) 4 [Walking Ballista](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D) 4 [Wharf Infiltrator](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWharf%5D+%5BInfiltrator%5D) 2 [Avacyn's Judgment](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BJudgment%5D) 2 [Heaven // Earth](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeaven%5D+%5B&%5D+%5BEarth%5D) 2 [Kefnet's Last Word](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKefnet%5D+%5BLast%5D+%5BWord%5D) 
-
-##### Mythic (6)
-
-4 [Angel of Invention](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BInvention%5D) 2 [Nahiri, the Harbinger](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNahiri,%5D+%5Bthe%5D+%5BHarbinger%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=God-Pharaoh%27s+Gift)
-
-[Deal Another Hand](https://web.archive.org/web/20170915000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Minister+of+Inquiries)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=God-Pharaoh%27s+Gift)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ipnu+Rivulet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spirebluff+Canal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wharf+Infiltrator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Champion+of+Wits)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"God-Pharaoh's Gift";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Aether Hub";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Inspiring Vantage";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ipnu Rivulet";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spirebluff Canal";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Angel of Invention";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Champion of Wits";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Insolent Neonate";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Minister of Inquiries";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Padeem, Consul of Innovation";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Walking Ballista";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wharf Infiltrator";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Avacyn's Judgment";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Gate to the Afterlife";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Just the Wind";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Refurbish";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bane of Bala Ged";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Dispel";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Filigree Familiar";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Heaven // Earth";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kefnet's Last Word";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Nahiri, the Harbinger";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Negate";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="bigpradss_god-pharaohs_gift">
+<h2>BigPrads's God-Pharaoh's Gift</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BInvention%5D">Angel of Invention</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5BWits%5D">Champion of Wits</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D">Insolent Neonate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BInquiries%5D">Minister of Inquiries</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPadeem,%5D+%5BConsul%5D+%5Bof%5D+%5BInnovation%5D">Padeem, Consul of Innovation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D">Walking Ballista</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWharf%5D+%5BInfiltrator%5D">Wharf Infiltrator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BJudgment%5D">Avacyn's Judgment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefurbish%5D">Refurbish</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJust%5D+%5Bthe%5D+%5BWind%5D">Just the Wind</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Pharaoh%5D+%5BGift%5D">God-Pharaoh's Gift</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5BAfterlife%5D">Gate to the Afterlife</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D">Aether Hub</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D">Inspiring Vantage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIpnu%5D+%5BRivulet%5D">Ipnu Rivulet</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D">Spirebluff Canal</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5BBala%5D+%5BGed%5D">Bane of Bala Ged</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BFamiliar%5D">Filigree Familiar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeaven%5D+%5B&amp;%5D+%5BEarth%5D">Heaven // Earth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKefnet%5D+%5BLast%5D+%5BWord%5D">Kefnet's Last Word</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNahiri,%5D+%5Bthe%5D+%5BHarbinger%5D">Nahiri, the Harbinger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

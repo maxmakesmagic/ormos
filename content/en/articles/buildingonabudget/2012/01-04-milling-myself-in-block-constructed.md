@@ -188,20 +188,64 @@ Unburial Rites is a great way to re-buy your Kessig Cagebreakers or Splinterfrig
 
 Here's the decklist once we put it all together.
 
-Green-Blue Splinterfright 
-
-Innistrad-Block Constructed
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120104000000/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/boab/176&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120104000000/https://www.wizards.com/magic/mtgdailyboab176x1.dek?x=mtg/daily/boab/176&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>6 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Hinterland Harbor</a><br>2 &#10;&#10;		<a>Island</a><br>4 &#10;&#10;		<a>Shimmering Grotto</a><br>4 &#10;&#10;		<a>Woodland Cemetery</a><br><hr>20 lands<br><br>4 &#10;&#10;		<a>Armored Skaab</a><br>4 &#10;&#10;		<a>Avacyn's Pilgrim</a><br>4 &#10;&#10;		<a>Boneyard Wurm</a><br>4 &#10;&#10;		<a>Deranged Assistant</a><br>4 &#10;&#10;		<a>Kessig Cagebreakers</a><br>4 &#10;&#10;		<a>Splinterfright</a><br><hr>24 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Dream Twist</a><br>2 &#10;&#10;		<a>Gnaw to the Bone</a><br>4 &#10;&#10;		<a>Mulch</a><br>1 &#10;&#10;		<a>Sever the Bloodline</a><br>3 &#10;&#10;		<a>Spider Spawning</a><br>2 &#10;&#10;		<a>Unburial Rites</a><br><hr>16 other spells<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Creeping Renaissance</a><br>2 &#10;&#10;		<a>Gnaw to the Bone</a><br>2 &#10;&#10;		<a>Laboratory Maniac</a><br>4 &#10;&#10;		<a>Naturalize</a><br>2 &#10;&#10;		<a>Ranger's Guile</a><br>3 &#10;&#10;		<a>Sever the Bloodline</a><br>1 &#10;&#10;		<a>Spider Spawning</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Green-Blue Splinterfright</h2>
+<p class="archive-deck-subtitle">Innistrad-Block Constructed</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>20 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hinterland+Harbor">Hinterland Harbor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shimmering+Grotto">Shimmering Grotto</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Woodland+Cemetery">Woodland Cemetery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Armored+Skaab">Armored Skaab</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avacyn%27s+Pilgrim">Avacyn's Pilgrim</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boneyard+Wurm">Boneyard Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deranged+Assistant">Deranged Assistant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kessig+Cagebreakers">Kessig Cagebreakers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Splinterfright">Splinterfright</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dream+Twist">Dream Twist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gnaw+to+the+Bone">Gnaw to the Bone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mulch">Mulch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sever+the+Bloodline">Sever the Bloodline</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spider+Spawning">Spider Spawning</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unburial+Rites">Unburial Rites</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Creeping+Renaissance">Creeping Renaissance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gnaw+to+the+Bone">Gnaw to the Bone</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Laboratory+Maniac">Laboratory Maniac</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naturalize">Naturalize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ranger%27s+Guile">Ranger's Guile</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sever+the+Bloodline">Sever the Bloodline</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spider+Spawning">Spider Spawning</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyboab176x1.dek?x=mtg/daily/boab/176&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  

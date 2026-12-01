@@ -137,16 +137,59 @@ During deck construction, Gabe mostly tried to figure out which of his excellent
 
 Here's what the final product looked like:
 
-Gabe Walls – Draft No. 1
-
-2006 U.S. Nationals, Ravnica Block
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604030502/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/usnat06/dr2&decknum=1)
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130702015829/https://www.wizards.com/magic/mtgeventusnat06dr2x1.dek?x=mtgevent/usnat06/dr2&decknum=1)
-
-  
-
-<table><tbody><tr><td colspan="2"><p>Main Deck</p><p>40 cards&#10;									</p></td><td></td></tr><tr><td>1 &#10;&#10;		<a>Azorius Chancery</a><br>3 &#10;&#10;		<a>Forest</a><br>1 &#10;&#10;		<a>Gruul Turf</a><br>2 &#10;&#10;		<a>Island</a><br>6 &#10;&#10;		<a>Mountain</a><br>1 &#10;&#10;		<a>Prahv, Spires of Order</a><br>1 &#10;&#10;		<a>Simic Growth Chamber</a><br><hr>15 lands<br><br>1 &#10;&#10;		<a>Boros Guildmage</a><br>1 &#10;&#10;		<a>Enigma Eidolon</a><br>1 &#10;&#10;		<a>Gelectrode</a><br>1 &#10;&#10;		<a>Izzet Chronarch</a><br>1 &#10;&#10;		<a>Living Inferno</a><br>1 &#10;&#10;		<a>Minister of Impediments</a><br>2 &#10;&#10;		<a>Scorched Rusalka</a><br>1 &#10;&#10;		<a>Selesnya Guildmage</a><br>2 &#10;&#10;		<a>Sell-Sword Brute</a><br>1 &#10;&#10;		<a>Tin Street Hooligan</a><br>1 &#10;&#10;		<a>Trygon Predator</a><br>1 &#10;&#10;		<a>Wee Dragonauts</a><br><hr>14 creatures<br><br></td><td>1 &#10;&#10;		<a>Boros Signet</a><br>1 &#10;&#10;		<a>Cleansing Beam</a><br>1 &#10;&#10;		<a>Electrolyze</a><br>1 &#10;&#10;		<a>Fists of Ironwood</a><br>1 &#10;&#10;		<a>Gather Courage</a><br>1 &#10;&#10;		<a>Izzet Signet</a><br>2 &#10;&#10;		<a>Might of the Nephilim</a><br>1 &#10;&#10;		<a>Pyromatics</a><br>1 &#10;&#10;		<a>Repeal</a><br>1 &#10;&#10;		<a>Simic Signet</a><br><hr>11 other spells<br><br></td><td><div></div></td></tr></tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Gabe Walls – Draft No. 1</h2>
+<p class="archive-deck-subtitle">2006 U.S. Nationals, Ravnica Block</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>15 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Chancery">Azorius Chancery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gruul+Turf">Gruul Turf</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prahv%2C+Spires+of+Order">Prahv, Spires of Order</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Simic+Growth+Chamber">Simic Growth Chamber</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Guildmage">Boros Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Enigma+Eidolon">Enigma Eidolon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gelectrode">Gelectrode</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Chronarch">Izzet Chronarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Living+Inferno">Living Inferno</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Minister+of+Impediments">Minister of Impediments</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scorched+Rusalka">Scorched Rusalka</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Guildmage">Selesnya Guildmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sell-Sword+Brute">Sell-Sword Brute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tin+Street+Hooligan">Tin Street Hooligan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trygon+Predator">Trygon Predator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wee+Dragonauts">Wee Dragonauts</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Signet">Boros Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cleansing+Beam">Cleansing Beam</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Electrolyze">Electrolyze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fists+of+Ironwood">Fists of Ironwood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gather+Courage">Gather Courage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Signet">Izzet Signet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Might+of+the+Nephilim">Might of the Nephilim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyromatics">Pyromatics</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Repeal">Repeal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Simic+Signet">Simic Signet</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgeventusnat06dr2x1.dek?x=mtgevent/usnat06/dr2&amp;decknum=1">Download Magic Online deck</a></p>
+</section>

@@ -146,101 +146,55 @@ Of course, there are a huge number of potential uses for [Meloku the Clouded Mir
 
 [Meloku the Clouded Mirror](https://web.archive.org/web/20041201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Meloku%2Bthe%2BClouded%2BMirror) naturally lends itself to creating my favorite color combination, Blue/Green. Generally, [Meloku the Clouded Mirror](https://web.archive.org/web/20041201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Meloku%2Bthe%2BClouded%2BMirror) ends up lending itself to a more controlling approach, and so here is an attempt at a Standard deck with that in mind.
 
-#### Standard-Legal Con-Troll
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-4 [Budoka Gardener](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBudoka%5D+%5BGardener%5D) 4 [Tel-Jilad Chosen](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BChosen%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Thought Courier](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 4 [Viridian Shaman](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Eternal Witness](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 3 [Meloku the Clouded Mirror](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 2 [Keiga, the Tide Star](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeiga,%5D+%5Bthe%5D+%5BTide%5D+%5BStar%5D) 
-
-##### Sorcery (2)
-
-2 [Time of Need](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Instant (4)
-
-4 [Condescend](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 
-
-##### Enchantment (1)
-
-1 [Intruder Alarm](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 
-
-##### Land (23)
-
-9 [Island](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 14 [Forest](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Blue (14)
-
-4 [Thought Courier](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 3 [Meloku the Clouded Mirror](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 2 [Keiga, the Tide Star](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeiga,%5D+%5Bthe%5D+%5BTide%5D+%5BStar%5D) 4 [Condescend](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 1 [Intruder Alarm](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 
-
-##### Green (23)
-
-4 [Budoka Gardener](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBudoka%5D+%5BGardener%5D) 4 [Tel-Jilad Chosen](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BChosen%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Viridian Shaman](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Eternal Witness](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 2 [Time of Need](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Colorless (23)
-
-9 [Island](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 14 [Forest](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Condescend](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 
-
-##### 2 (18)
-
-4 [Budoka Gardener](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBudoka%5D+%5BGardener%5D) 4 [Tel-Jilad Chosen](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BChosen%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Thought Courier](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 2 [Time of Need](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### 3 (10)
-
-4 [Viridian Shaman](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Eternal Witness](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 1 [Intruder Alarm](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 
-
-##### 5 (3)
-
-3 [Meloku the Clouded Mirror](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 
-
-##### 6 (2)
-
-2 [Keiga, the Tide Star](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeiga,%5D+%5Bthe%5D+%5BTide%5D+%5BStar%5D) 
-
-37 Cards 
-
-##### Common (33)
-
-9 [Island](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 14 [Forest](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Tel-Jilad Chosen](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BChosen%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 2 [Time of Need](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Uncommon (16)
-
-4 [Thought Courier](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 4 [Viridian Shaman](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Eternal Witness](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Condescend](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 
-
-##### Rare (11)
-
-4 [Budoka Gardener](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBudoka%5D+%5BGardener%5D) 3 [Meloku the Clouded Mirror](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 2 [Keiga, the Tide Star](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeiga,%5D+%5Bthe%5D+%5BTide%5D+%5BStar%5D) 1 [Intruder Alarm](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20041201000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Budoka Gardener";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tel-Jilad Chosen";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Thought Courier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Shaman";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eternal Witness";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Meloku the Clouded Mirror";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Azusa, Lost but Seeking";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Keiga, the Tide Star";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time of Need";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Condescend";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Intruder Alarm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="standard-legal_con-troll">
+<h2>Standard-Legal Con-Troll</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBudoka%5D+%5BGardener%5D">Budoka Gardener</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BChosen%5D">Tel-Jilad Chosen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D">Thought Courier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D">Viridian Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D">Meloku the Clouded Mirror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D">Azusa, Lost but Seeking</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeiga,%5D+%5Bthe%5D+%5BTide%5D+%5BStar%5D">Keiga, the Tide Star</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D">Time of Need</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D">Condescend</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D">Intruder Alarm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck uses a few decent early defenses (especially against Artifacts) with [Viridian Shaman](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman), the [Tel-Jilad Chosen](https://web.archive.org/web/20041201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tel-Jilad%2BChosen), and [Condescend](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend). It also helps speed itself up with [Budoka Gardener](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Budoka+Gardener), [Azusa](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azusa) (with [Time of Need](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) to find it), and the [Sakura-Tribe Elder](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder). [Time of Need](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) also made the inclusion of a second [Keiga, the Tide Star](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga%2C+the+Tide+Star) seem more reasonable (casting a second Keiga can be really mean against the right opponents). [Thought Courier](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Courier) and [Eternal Witness](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) help keep things running smoothly until a [Meloku the Clouded Mirror](https://web.archive.org/web/20041201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Meloku%2Bthe%2BClouded%2BMirror) can begin to take over. Other than [Azusa](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azusa) and the Gardener, the only real nod to trying to do anything specifically comborific with [Meloku the Clouded Mirror](https://web.archive.org/web/20041201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Meloku%2Bthe%2BClouded%2BMirror) is the single [Intruder Alarm](https://web.archive.org/web/20041201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm), just to enjoy the potentially abusive [Meloku the Clouded Mirror](https://web.archive.org/web/20041201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Meloku%2Bthe%2BClouded%2BMirror)/Alarm/Gardener combo that I brought up earlier.
 

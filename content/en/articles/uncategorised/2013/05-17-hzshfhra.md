@@ -111,106 +111,58 @@ render_recovery:
 
 (Tr. Tetsuya Yabuki)
 
-#### ガブリエル・ナシフのラクドス
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [ふいごトカゲ](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%B5%E3%81%84%E3%81%94%E3%83%88%E3%82%AB%E3%82%B2%5D) 1 [鋳造所通りの住人](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%8B%B3%E9%80%A0%E6%89%80%E9%80%9A%E3%82%8A%E3%81%AE%E4%BD%8F%E4%BA%BA%5D) 1 [灰の盲信者](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%B0%E3%81%AE%E7%9B%B2%E4%BF%A1%E8%80%85%5D) 2 [爆弾部隊](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%88%86%E5%BC%BE%E9%83%A8%E9%9A%8A%5D) 3 [暴動の長槍使い](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%9A%B4%E5%8B%95%E3%81%AE%E9%95%B7%E6%A7%8D%E4%BD%BF%E3%81%84%5D) 1 [とげの道化](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%A8%E3%81%92%E3%81%AE%E9%81%93%E5%8C%96%5D) 1 [くすぶり獣](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%8F%E3%81%99%E3%81%B6%E3%82%8A%E7%8D%A3%5D) 2 [石板通りの悪漢](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%9F%B3%E6%9D%BF%E9%80%9A%E3%82%8A%E3%81%AE%E6%82%AA%E6%BC%A2%5D) 2 [瓦礫帯のマーカ](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%93%A6%E7%A4%AB%E5%B8%AF%E3%81%AE%E3%83%9E%E3%83%BC%E3%82%AB%5D) 1 [乱打角](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E4%B9%B1%E6%89%93%E8%A7%92%5D) 
-
-##### Sorcery (1)
-
-1 [ラクドスの復活](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E5%BE%A9%E6%B4%BB%5D) 
-
-##### Instant (5)
-
-2 [武器への印加](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%AD%A6%E5%99%A8%E3%81%B8%E3%81%AE%E5%8D%B0%E5%8A%A0%5D) 1 [滅殺の火](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%BB%85%E6%AE%BA%E3%81%AE%E7%81%AB%5D) 1 [誘導稲妻](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%AA%98%E5%B0%8E%E7%A8%B2%E5%A6%BB%5D) 1 [打ち上げ](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%89%93%E3%81%A1%E4%B8%8A%E3%81%92%5D) 
-
-##### Enchantment (3)
-
-2 [逸脱者の歓び](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%80%B8%E8%84%B1%E8%80%85%E3%81%AE%E6%AD%93%E3%81%B3%5D) 1 [向こう見ずな技術](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%90%91%E3%81%93%E3%81%86%E8%A6%8B%E3%81%9A%E3%81%AA%E6%8A%80%E8%A1%93%5D) 
-
-##### Land (16)
-
-9 [山](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D) 6 [平地](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%B3%E5%9C%B0%5D) 1 [ならず者の道](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%AA%E3%82%89%E3%81%9A%E8%80%85%E3%81%AE%E9%81%93%5D) 
-
-40 Cards 
-
-##### Black (5)
-
-2 [石板通りの悪漢](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%9F%B3%E6%9D%BF%E9%80%9A%E3%82%8A%E3%81%AE%E6%82%AA%E6%BC%A2%5D) 2 [逸脱者の歓び](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%80%B8%E8%84%B1%E8%80%85%E3%81%AE%E6%AD%93%E3%81%B3%5D) 1 [打ち上げ](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%89%93%E3%81%A1%E4%B8%8A%E3%81%92%5D) 
-
-##### Red (17)
-
-1 [ふいごトカゲ](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%B5%E3%81%84%E3%81%94%E3%83%88%E3%82%AB%E3%82%B2%5D) 1 [鋳造所通りの住人](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%8B%B3%E9%80%A0%E6%89%80%E9%80%9A%E3%82%8A%E3%81%AE%E4%BD%8F%E4%BA%BA%5D) 1 [灰の盲信者](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%B0%E3%81%AE%E7%9B%B2%E4%BF%A1%E8%80%85%5D) 2 [爆弾部隊](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%88%86%E5%BC%BE%E9%83%A8%E9%9A%8A%5D) 3 [暴動の長槍使い](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%9A%B4%E5%8B%95%E3%81%AE%E9%95%B7%E6%A7%8D%E4%BD%BF%E3%81%84%5D) 1 [くすぶり獣](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%8F%E3%81%99%E3%81%B6%E3%82%8A%E7%8D%A3%5D) 2 [瓦礫帯のマーカ](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%93%A6%E7%A4%AB%E5%B8%AF%E3%81%AE%E3%83%9E%E3%83%BC%E3%82%AB%5D) 1 [乱打角](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E4%B9%B1%E6%89%93%E8%A7%92%5D) 2 [武器への印加](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%AD%A6%E5%99%A8%E3%81%B8%E3%81%AE%E5%8D%B0%E5%8A%A0%5D) 1 [向こう見ずな技術](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%90%91%E3%81%93%E3%81%86%E8%A6%8B%E3%81%9A%E3%81%AA%E6%8A%80%E8%A1%93%5D) 1 [滅殺の火](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%BB%85%E6%AE%BA%E3%81%AE%E7%81%AB%5D) 1 [誘導稲妻](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%AA%98%E5%B0%8E%E7%A8%B2%E5%A6%BB%5D) 
-
-##### Multi colored (2)
-
-1 [とげの道化](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%A8%E3%81%92%E3%81%AE%E9%81%93%E5%8C%96%5D) 1 [ラクドスの復活](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E5%BE%A9%E6%B4%BB%5D) 
-
-##### Colorless (16)
-
-9 [山](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D) 6 [平地](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%B3%E5%9C%B0%5D) 1 [ならず者の道](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%AA%E3%82%89%E3%81%9A%E8%80%85%E3%81%AE%E9%81%93%5D) 
-
-40 Cards 
-
-##### 1 (6)
-
-1 [ふいごトカゲ](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%B5%E3%81%84%E3%81%94%E3%83%88%E3%82%AB%E3%82%B2%5D) 1 [鋳造所通りの住人](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%8B%B3%E9%80%A0%E6%89%80%E9%80%9A%E3%82%8A%E3%81%AE%E4%BD%8F%E4%BA%BA%5D) 2 [逸脱者の歓び](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%80%B8%E8%84%B1%E8%80%85%E3%81%AE%E6%AD%93%E3%81%B3%5D) 2 [武器への印加](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%AD%A6%E5%99%A8%E3%81%B8%E3%81%AE%E5%8D%B0%E5%8A%A0%5D) 
-
-##### 2 (9)
-
-1 [灰の盲信者](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%B0%E3%81%AE%E7%9B%B2%E4%BF%A1%E8%80%85%5D) 2 [爆弾部隊](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%88%86%E5%BC%BE%E9%83%A8%E9%9A%8A%5D) 3 [暴動の長槍使い](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%9A%B4%E5%8B%95%E3%81%AE%E9%95%B7%E6%A7%8D%E4%BD%BF%E3%81%84%5D) 1 [とげの道化](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%A8%E3%81%92%E3%81%AE%E9%81%93%E5%8C%96%5D) 1 [向こう見ずな技術](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%90%91%E3%81%93%E3%81%86%E8%A6%8B%E3%81%9A%E3%81%AA%E6%8A%80%E8%A1%93%5D) 1 [ラクドスの復活](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E5%BE%A9%E6%B4%BB%5D) 
-
-##### 3 (4)
-
-1 [くすぶり獣](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%8F%E3%81%99%E3%81%B6%E3%82%8A%E7%8D%A3%5D) 2 [石板通りの悪漢](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%9F%B3%E6%9D%BF%E9%80%9A%E3%82%8A%E3%81%AE%E6%82%AA%E6%BC%A2%5D) 1 [滅殺の火](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%BB%85%E6%AE%BA%E3%81%AE%E7%81%AB%5D) 
-
-##### 4 (4)
-
-2 [瓦礫帯のマーカ](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%93%A6%E7%A4%AB%E5%B8%AF%E3%81%AE%E3%83%9E%E3%83%BC%E3%82%AB%5D) 1 [誘導稲妻](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%AA%98%E5%B0%8E%E7%A8%B2%E5%A6%BB%5D) 1 [打ち上げ](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%89%93%E3%81%A1%E4%B8%8A%E3%81%92%5D) 
-
-##### 5 (1)
-
-1 [乱打角](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E4%B9%B1%E6%89%93%E8%A7%92%5D) 
-
-24 Cards 
-
-##### Common (35)
-
-9 [山](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D) 6 [平地](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%B3%E5%9C%B0%5D) 1 [ふいごトカゲ](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%B5%E3%81%84%E3%81%94%E3%83%88%E3%82%AB%E3%82%B2%5D) 1 [鋳造所通りの住人](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%8B%B3%E9%80%A0%E6%89%80%E9%80%9A%E3%82%8A%E3%81%AE%E4%BD%8F%E4%BA%BA%5D) 2 [爆弾部隊](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%88%86%E5%BC%BE%E9%83%A8%E9%9A%8A%5D) 3 [暴動の長槍使い](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%9A%B4%E5%8B%95%E3%81%AE%E9%95%B7%E6%A7%8D%E4%BD%BF%E3%81%84%5D) 1 [くすぶり獣](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%8F%E3%81%99%E3%81%B6%E3%82%8A%E7%8D%A3%5D) 2 [石板通りの悪漢](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%9F%B3%E6%9D%BF%E9%80%9A%E3%82%8A%E3%81%AE%E6%82%AA%E6%BC%A2%5D) 2 [瓦礫帯のマーカ](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%93%A6%E7%A4%AB%E5%B8%AF%E3%81%AE%E3%83%9E%E3%83%BC%E3%82%AB%5D) 1 [乱打角](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E4%B9%B1%E6%89%93%E8%A7%92%5D) 2 [逸脱者の歓び](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%80%B8%E8%84%B1%E8%80%85%E3%81%AE%E6%AD%93%E3%81%B3%5D) 2 [武器への印加](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%AD%A6%E5%99%A8%E3%81%B8%E3%81%AE%E5%8D%B0%E5%8A%A0%5D) 1 [向こう見ずな技術](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%90%91%E3%81%93%E3%81%86%E8%A6%8B%E3%81%9A%E3%81%AA%E6%8A%80%E8%A1%93%5D) 1 [滅殺の火](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%BB%85%E6%AE%BA%E3%81%AE%E7%81%AB%5D) 1 [打ち上げ](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%89%93%E3%81%A1%E4%B8%8A%E3%81%92%5D) 
-
-##### Uncommon (3)
-
-1 [ならず者の道](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%AA%E3%82%89%E3%81%9A%E8%80%85%E3%81%AE%E9%81%93%5D) 1 [とげの道化](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%A8%E3%81%92%E3%81%AE%E9%81%93%E5%8C%96%5D) 1 [誘導稲妻](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%AA%98%E5%B0%8E%E7%A8%B2%E5%A6%BB%5D) 
-
-##### Rare (1)
-
-1 [灰の盲信者](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%B0%E3%81%AE%E7%9B%B2%E4%BF%A1%E8%80%85%5D) 
-
-##### Mythic (1)
-
-1 [ラクドスの復活](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E5%BE%A9%E6%B4%BB%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%B1%B1)
-
-[Deal Another Hand](https://web.archive.org/web/20130517000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%B1%B1)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E7%88%86%E5%BC%BE%E9%83%A8%E9%9A%8A)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E7%9F%B3%E6%9D%BF%E9%80%9A%E3%82%8A%E3%81%AE%E6%82%AA%E6%BC%A2)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E7%9F%B3%E6%9D%BF%E9%80%9A%E3%82%8A%E3%81%AE%E6%82%AA%E6%BC%A2)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E9%80%B8%E8%84%B1%E8%80%85%E3%81%AE%E6%AD%93%E3%81%B3)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E3%81%A8%E3%81%92%E3%81%AE%E9%81%93%E5%8C%96)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%B9%B3%E5%9C%B0)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"山";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"平地";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"ならず者の道";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"ふいごトカゲ";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"鋳造所通りの住人";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"灰の盲信者";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"爆弾部隊";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"暴動の長槍使い";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"とげの道化";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"くすぶり獣";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"石板通りの悪漢";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"瓦礫帯のマーカ";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"乱打角";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"逸脱者の歓び";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"武器への印加";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"向こう見ずな技術";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"滅殺の火";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"ラクドスの復活";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"誘導稲妻";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"打ち上げ";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck>
+<h2>ガブリエル・ナシフのラクドス</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%B5%E3%81%84%E3%81%94%E3%83%88%E3%82%AB%E3%82%B2%5D">ふいごトカゲ</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%8B%B3%E9%80%A0%E6%89%80%E9%80%9A%E3%82%8A%E3%81%AE%E4%BD%8F%E4%BA%BA%5D">鋳造所通りの住人</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%B0%E3%81%AE%E7%9B%B2%E4%BF%A1%E8%80%85%5D">灰の盲信者</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%88%86%E5%BC%BE%E9%83%A8%E9%9A%8A%5D">爆弾部隊</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%9A%B4%E5%8B%95%E3%81%AE%E9%95%B7%E6%A7%8D%E4%BD%BF%E3%81%84%5D">暴動の長槍使い</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%A8%E3%81%92%E3%81%AE%E9%81%93%E5%8C%96%5D">とげの道化</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%8F%E3%81%99%E3%81%B6%E3%82%8A%E7%8D%A3%5D">くすぶり獣</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%9F%B3%E6%9D%BF%E9%80%9A%E3%82%8A%E3%81%AE%E6%82%AA%E6%BC%A2%5D">石板通りの悪漢</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%93%A6%E7%A4%AB%E5%B8%AF%E3%81%AE%E3%83%9E%E3%83%BC%E3%82%AB%5D">瓦礫帯のマーカ</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E4%B9%B1%E6%89%93%E8%A7%92%5D">乱打角</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E5%BE%A9%E6%B4%BB%5D">ラクドスの復活</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%AD%A6%E5%99%A8%E3%81%B8%E3%81%AE%E5%8D%B0%E5%8A%A0%5D">武器への印加</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%BB%85%E6%AE%BA%E3%81%AE%E7%81%AB%5D">滅殺の火</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%AA%98%E5%B0%8E%E7%A8%B2%E5%A6%BB%5D">誘導稲妻</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%89%93%E3%81%A1%E4%B8%8A%E3%81%92%5D">打ち上げ</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%80%B8%E8%84%B1%E8%80%85%E3%81%AE%E6%AD%93%E3%81%B3%5D">逸脱者の歓び</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%90%91%E3%81%93%E3%81%86%E8%A6%8B%E3%81%9A%E3%81%AA%E6%8A%80%E8%A1%93%5D">向こう見ずな技術</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D">山</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%B3%E5%9C%B0%5D">平地</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%81%AA%E3%82%89%E3%81%9A%E8%80%85%E3%81%AE%E9%81%93%5D">ならず者の道</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

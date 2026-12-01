@@ -69,124 +69,79 @@ render_recovery:
 ---
 Congratulations to Immanuel Gerschenson, who won this weekend's [Grand Prix Seville](https://web.archive.org/web/20150216000000/http://magic.wizards.com/node/345696) with his Blue/Black Control deck.
 
-#### Immanuel Gerschenson – Blue/Black Control – Grand Prix Seville 2015 Winner
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150216000000/http://magic.wizards.com/en/decklist/deck-list-cff5118986386a32889e617b11cc905d?n=Immanuel%20Gerschenson%20%E2%80%93%20Blue/Black%20Control%20%E2%80%93%20Grand%20Prix%20Seville%202015%20Winner)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-2 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]) 2 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ugin,]+[the]+[Spirit]+[Dragon]) 
-
-##### Creature (1)
-
-1 [Pearl Lake Ancient](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pearl]+[Lake]+[Ancient]) 
-
-##### Sorcery (2)
-
-2 [Crux of Fate](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 
-
-##### Instant (24)
-
-4 [Dig Through Time](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 3 [Jace's Ingenuity](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Ingenuity]) 4 [Bile Blight](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 4 [Hero's Downfall](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 1 [Silence the Believers](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silence]+[the]+[Believers]) 4 [Disdainful Stroke](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 4 [Dissolve](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 
-
-##### Artifact (1)
-
-1 [Perilous Vault](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]) 
-
-##### Land (28)
-
-5 [Island](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Swamp](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Radiant Fountain](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Radiant]+[Fountain]) 4 [Polluted Delta](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 1 [Bloodstained Mire](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 1 [Flooded Strand](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]) 4 [Temple of Deceit](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Dismal Backwater](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Crux of Fate](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 1 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]) 1 [Perilous Vault](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]) 4 [Thoughtseize](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Tasigur, the Golden Fang](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tasigur,]+[the]+[Golden]+[Fang]) 3 [Drown in Sorrow](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drown]+[in]+[Sorrow]) 2 [Negate](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Murderous Cut](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 
-
-##### Blue (18)
-
-1 [Pearl Lake Ancient](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pearl]+[Lake]+[Ancient]) 4 [Dig Through Time](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 3 [Jace's Ingenuity](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Ingenuity]) 4 [Disdainful Stroke](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 4 [Dissolve](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 2 [Negate](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Black (22)
-
-3 [Crux of Fate](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 4 [Bile Blight](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 4 [Hero's Downfall](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 1 [Silence the Believers](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silence]+[the]+[Believers]) 4 [Thoughtseize](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Tasigur, the Golden Fang](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tasigur,]+[the]+[Golden]+[Fang]) 3 [Drown in Sorrow](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drown]+[in]+[Sorrow]) 1 [Murderous Cut](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 
-
-##### Multi colored (3)
-
-3 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]) 
-
-##### Colorless (32)
-
-5 [Island](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Swamp](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Radiant Fountain](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Radiant]+[Fountain]) 4 [Polluted Delta](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 1 [Bloodstained Mire](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 1 [Flooded Strand](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]) 4 [Temple of Deceit](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Dismal Backwater](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]) 2 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ugin,]+[the]+[Spirit]+[Dragon]) 2 [Perilous Vault](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### 2 (10)
-
-4 [Bile Blight](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 4 [Disdainful Stroke](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 2 [Negate](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### 3 (14)
-
-3 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]) 4 [Hero's Downfall](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Dissolve](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 3 [Drown in Sorrow](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drown]+[in]+[Sorrow]) 
-
-##### 4 (3)
-
-1 [Silence the Believers](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silence]+[the]+[Believers]) 2 [Perilous Vault](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]) 
-
-##### 5 (7)
-
-3 [Crux of Fate](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 3 [Jace's Ingenuity](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Ingenuity]) 1 [Murderous Cut](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 
-
-##### 6 (2)
-
-2 [Tasigur, the Golden Fang](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tasigur,]+[the]+[Golden]+[Fang]) 
-
-##### 7 (1)
-
-1 [Pearl Lake Ancient](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pearl]+[Lake]+[Ancient]) 
-
-##### 8 (6)
-
-2 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ugin,]+[the]+[Spirit]+[Dragon]) 4 [Dig Through Time](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 
-
-47 Cards 
-
-##### Common (23)
-
-5 [Island](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Swamp](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Radiant Fountain](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Radiant]+[Fountain]) 4 [Dismal Backwater](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]) 4 [Disdainful Stroke](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 2 [Negate](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Uncommon (15)
-
-3 [Jace's Ingenuity](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Ingenuity]) 4 [Bile Blight](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 4 [Dissolve](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 3 [Drown in Sorrow](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drown]+[in]+[Sorrow]) 1 [Murderous Cut](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 
-
-##### Rare (29)
-
-4 [Polluted Delta](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 1 [Bloodstained Mire](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 1 [Flooded Strand](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]) 4 [Temple of Deceit](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 3 [Crux of Fate](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 4 [Dig Through Time](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 4 [Hero's Downfall](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 1 [Silence the Believers](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silence]+[the]+[Believers]) 4 [Thoughtseize](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Tasigur, the Golden Fang](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tasigur,]+[the]+[Golden]+[Fang]) 
-
-##### Mythic (8)
-
-3 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]) 2 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ugin,]+[the]+[Spirit]+[Dragon]) 1 [Pearl Lake Ancient](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pearl]+[Lake]+[Ancient]) 2 [Perilous Vault](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island) 
-
-[Deal Another Hand](https://web.archive.org/web/20150216000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crux+of+Fate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dismal+Backwater)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dig+Through+Time)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dismal+Backwater)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero%27s+Downfall)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero%27s+Downfall)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
+<section class="archive-deck" data-deck id="immanuel_gerschenson__blueblack_control__grand_prix_seville__winner">
+<h2>Immanuel Gerschenson – Blue/Black Control – Grand Prix Seville 2015 Winner</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]">Ashiok, Nightmare Weaver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ugin,]+[the]+[Spirit]+[Dragon]">Ugin, the Spirit Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pearl]+[Lake]+[Ancient]">Pearl Lake Ancient</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]">Crux of Fate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]">Dig Through Time</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Ingenuity]">Jace's Ingenuity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]">Bile Blight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silence]+[the]+[Believers]">Silence the Believers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]">Disdainful Stroke</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]">Dissolve</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]">Perilous Vault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (28)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Radiant]+[Fountain]">Radiant Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]">Bloodstained Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]">Temple of Deceit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]">Dismal Backwater</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]">Crux of Fate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]">Ashiok, Nightmare Weaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]">Perilous Vault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tasigur,]+[the]+[Golden]+[Fang]">Tasigur, the Golden Fang</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drown]+[in]+[Sorrow]">Drown in Sorrow</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]">Murderous Cut</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

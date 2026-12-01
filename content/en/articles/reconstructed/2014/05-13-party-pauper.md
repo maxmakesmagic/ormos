@@ -147,89 +147,52 @@ An important thing to understand about madness in Pauper is that [Basking Rootwa
 
 If I was building Pauper Green-Blue Madness, I'd start with something like this:
 
-#### Gavin Verhey's Madman with a Deckbox
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Aquamoeba](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D) 4 [Arrogant Wurm](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 4 [Basking Rootwalla](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 4 [Looter il-Kor](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Merfolk Looter](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 4 [Wild Mongrel](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 
-
-##### Sorcery (2)
-
-2 [Careful Study](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 
-
-##### Instant (11)
-
-4 [Æther Burst](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BBurst%5D) 4 [Circular Logic](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 1 [Counterspell](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Mana Leak](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Land (23)
-
-8 [Forest](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Island](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Lonely Sandbar](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 [Simic Growth Chamber](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Simic Guildgate](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildgate%5D) 
-
-60 Cards 
-
-##### Blue (25)
-
-4 [Aquamoeba](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D) 4 [Looter il-Kor](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Merfolk Looter](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 4 [Æther Burst](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BBurst%5D) 2 [Careful Study](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 4 [Circular Logic](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 1 [Counterspell](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Mana Leak](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Green (12)
-
-4 [Arrogant Wurm](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 4 [Basking Rootwalla](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 4 [Wild Mongrel](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 
-
-##### Colorless (23)
-
-8 [Forest](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Island](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Lonely Sandbar](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 [Simic Growth Chamber](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Simic Guildgate](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildgate%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Basking Rootwalla](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 2 [Careful Study](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 
-
-##### 2 (23)
-
-4 [Aquamoeba](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D) 4 [Looter il-Kor](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Merfolk Looter](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 4 [Wild Mongrel](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 4 [Æther Burst](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BBurst%5D) 1 [Counterspell](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Mana Leak](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### 3 (4)
-
-4 [Circular Logic](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 
-
-##### 5 (4)
-
-4 [Arrogant Wurm](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 
-
-37 Cards 
-
-##### Common (57)
-
-8 [Forest](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Island](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Simic Guildgate](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildgate%5D) 4 [Aquamoeba](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D) 4 [Arrogant Wurm](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 4 [Basking Rootwalla](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 4 [Looter il-Kor](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Merfolk Looter](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 4 [Wild Mongrel](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 4 [Æther Burst](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BBurst%5D) 2 [Careful Study](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 4 [Circular Logic](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 2 [Mana Leak](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Uncommon (3)
-
-1 [Lonely Sandbar](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 [Simic Growth Chamber](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 1 [Counterspell](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20140513000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aquamoeba)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aquamoeba)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Basking+Rootwalla)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Basking+Rootwalla)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aquamoeba)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Simic Growth Chamber";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Simic Guildgate";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Aquamoeba";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Arrogant Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Basking Rootwalla";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Looter il-Kor";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Merfolk Looter";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wild Mongrel";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Æther Burst";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Careful Study";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Circular Logic";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="gavin_verheys_madman_with_a_deckbox">
+<h2>Gavin Verhey's Madman with a Deckbox</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D">Aquamoeba</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D">Arrogant Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D">Basking Rootwalla</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D">Looter il-Kor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D">Merfolk Looter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D">Wild Mongrel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D">Careful Study</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BBurst%5D">Æther Burst</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D">Circular Logic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D">Simic Growth Chamber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildgate%5D">Simic Guildgate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Ah, Green-Blue Madness. My first real tournament deck. I've got the warm fuzzies just thinking about it!
 
@@ -237,97 +200,50 @@ Of course, while the deck everybody playing back then remembers is blue-green, t
 
 Considering there's already a reasonably popular red-green deck in Pauper that features *both* [Wild Mongrel](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and [Basking Rootwalla](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla), it seems like it could be a serious contender now that it's armed with [Arrogant Wurm](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm)! Check it out:
 
-#### Gavin Verhey's Frog in a Blender 2K14
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Arrogant Wurm](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 4 [Basking Rootwalla](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 4 [Gathan Raiders](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGathan%5D+%5BRaiders%5D) 4 [Granger Guildmage](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGranger%5D+%5BGuildmage%5D) 4 [Scab-Clan Mauler](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScab-Clan%5D+%5BMauler%5D) 2 [Werebear](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Wild Mongrel](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 
-
-##### Sorcery (2)
-
-2 [Firebolt](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 
-
-##### Instant (10)
-
-4 [Fiery Temper](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 2 [Lightning Axe](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 4 [Lightning Bolt](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Land (22)
-
-11 [Forest](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Mountain](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Red (16)
-
-4 [Gathan Raiders](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGathan%5D+%5BRaiders%5D) 4 [Fiery Temper](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 2 [Firebolt](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 2 [Lightning Axe](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 4 [Lightning Bolt](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Green (18)
-
-4 [Arrogant Wurm](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 4 [Basking Rootwalla](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 4 [Granger Guildmage](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGranger%5D+%5BGuildmage%5D) 2 [Werebear](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Wild Mongrel](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 
-
-##### Multi colored (4)
-
-4 [Scab-Clan Mauler](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScab-Clan%5D+%5BMauler%5D) 
-
-##### Colorless (22)
-
-11 [Forest](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Mountain](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### 1 (16)
-
-4 [Basking Rootwalla](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 4 [Granger Guildmage](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGranger%5D+%5BGuildmage%5D) 2 [Firebolt](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 2 [Lightning Axe](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 4 [Lightning Bolt](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### 2 (10)
-
-4 [Scab-Clan Mauler](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScab-Clan%5D+%5BMauler%5D) 2 [Werebear](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Wild Mongrel](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 
-
-##### 3 (4)
-
-4 [Fiery Temper](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### 5 (8)
-
-4 [Arrogant Wurm](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 4 [Gathan Raiders](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGathan%5D+%5BRaiders%5D) 
-
-38 Cards 
-
-##### Common (52)
-
-11 [Forest](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Mountain](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Arrogant Wurm](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 4 [Basking Rootwalla](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 4 [Gathan Raiders](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGathan%5D+%5BRaiders%5D) 4 [Granger Guildmage](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGranger%5D+%5BGuildmage%5D) 4 [Scab-Clan Mauler](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScab-Clan%5D+%5BMauler%5D) 2 [Werebear](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Wild Mongrel](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 4 [Fiery Temper](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### Uncommon (4)
-
-2 [Firebolt](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 2 [Lightning Axe](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Rare (4)
-
-4 [Lightning Bolt](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20140513000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scab-Clan+Mauler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiery+Temper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arrogant+Wurm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Arrogant Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Basking Rootwalla";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gathan Raiders";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Granger Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Scab-Clan Mauler";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Werebear";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wild Mongrel";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiery Temper";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Firebolt";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lightning Axe";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="gavin_verheys_frog_in_a_blender_k">
+<h2>Gavin Verhey's Frog in a Blender 2K14</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D">Arrogant Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D">Basking Rootwalla</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGathan%5D+%5BRaiders%5D">Gathan Raiders</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGranger%5D+%5BGuildmage%5D">Granger Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScab-Clan%5D+%5BMauler%5D">Scab-Clan Mauler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D">Werebear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D">Wild Mongrel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D">Firebolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D">Lightning Axe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### But Wait, There's More!
 
@@ -345,81 +261,49 @@ In Pauper, Goblins have mostly had to rely on cards like [Goblin Sledder](https:
 
 Here's a look at how I would *General*ly build Goblins for Pauper:
 
-#### Gavin Verhey's Pauper Goblins
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (34)
-
-4 [Foundry Street Denizen](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 4 [Goblin Bushwhacker](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Goblin Cohort](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BCohort%5D) 4 [Goblin General](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGeneral%5D) 4 [Goblin Sledder](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 4 [Mogg Conscripts](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BConscripts%5D) 2 [Mogg Raider](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BRaider%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Sparksmith](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 
-
-##### Sorcery (4)
-
-2 [Dragon Fodder](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 2 [Song of Blood](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSong%5D+%5Bof%5D+%5BBlood%5D) 
-
-##### Instant (4)
-
-4 [Lightning Bolt](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Land (18)
-
-18 [Mountain](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (42)
-
-4 [Foundry Street Denizen](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 4 [Goblin Bushwhacker](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Goblin Cohort](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BCohort%5D) 4 [Goblin General](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGeneral%5D) 4 [Goblin Sledder](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 4 [Mogg Conscripts](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BConscripts%5D) 2 [Mogg Raider](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BRaider%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Sparksmith](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 2 [Dragon Fodder](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Lightning Bolt](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Song of Blood](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSong%5D+%5Bof%5D+%5BBlood%5D) 
-
-##### Colorless (18)
-
-18 [Mountain](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (26)
-
-4 [Foundry Street Denizen](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 4 [Goblin Bushwhacker](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Goblin Cohort](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BCohort%5D) 4 [Goblin Sledder](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 4 [Mogg Conscripts](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BConscripts%5D) 2 [Mogg Raider](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BRaider%5D) 4 [Lightning Bolt](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### 2 (12)
-
-4 [Mogg War Marshal](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Sparksmith](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 2 [Dragon Fodder](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 2 [Song of Blood](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSong%5D+%5Bof%5D+%5BBlood%5D) 
-
-##### 3 (4)
-
-4 [Goblin General](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGeneral%5D) 
-
-42 Cards 
-
-##### Common (52)
-
-18 [Mountain](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Foundry Street Denizen](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 4 [Goblin Cohort](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BCohort%5D) 4 [Goblin General](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGeneral%5D) 4 [Goblin Sledder](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 4 [Mogg Conscripts](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BConscripts%5D) 2 [Mogg Raider](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BRaider%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Sparksmith](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 2 [Dragon Fodder](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 2 [Song of Blood](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSong%5D+%5Bof%5D+%5BBlood%5D) 
-
-##### Rare (8)
-
-4 [Goblin Bushwhacker](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Lightning Bolt](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20140513000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sledder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Foundry+Street+Denizen)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Conscripts)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Bushwhacker)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Foundry Street Denizen";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Bushwhacker";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Goblin Cohort";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin General";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Sledder";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mogg Conscripts";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mogg Raider";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mogg War Marshal";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Sparksmith";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dragon Fodder";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Song of Blood";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="gavin_verheys_pauper_goblins">
+<h2>Gavin Verhey's Pauper Goblins</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (34)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D">Foundry Street Denizen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D">Goblin Bushwhacker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BCohort%5D">Goblin Cohort</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGeneral%5D">Goblin General</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D">Goblin Sledder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BConscripts%5D">Mogg Conscripts</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BRaider%5D">Mogg Raider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D">Mogg War Marshal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D">Sparksmith</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D">Dragon Fodder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSong%5D+%5Bof%5D+%5BBlood%5D">Song of Blood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Full of super-cheap guys and ways to pump them, this deck isn't the card-advantage-heavy [Goblin Ringleader](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ringleader) deck you're used to. I don't even think [Skirk Prospector](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Prospector) is that exciting, since you're just going to sacrifice a cheap Goblin to power into another cheap Goblin, mostly. This deck so demands having creatures that it's probably the closest I've ever come to cutting [Lightning Bolt](https://web.archive.org/web/20140513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) in a Pauper red deck!
 

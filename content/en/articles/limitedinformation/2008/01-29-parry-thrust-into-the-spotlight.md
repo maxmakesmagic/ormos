@@ -869,11 +869,95 @@ Of course surrounding that core is a bevy of Giant or Elf cards. Blind-Spot Gian
   
   
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Green-Red Giantish Handservant Deck</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080201070053/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/nw48&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>40 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>8 &#10;                            <a>Forest</a><br>8 &#10;                            <a>Mountain</a><br><hr>16 lands</td>&#10;<td>1 &#10;                            <a>Axegrinder Giant</a><br>2 &#10;                            <a>Blind-Spot Giant</a><br>1 &#10;                            <a>Changeling Berserker</a><br>2 &#10;                            <a>Elvish Handservant</a><br>2 &#10;                            <a>Fire-Belly Changeling</a><br>1 &#10;                            <a>Hearthcage Giant</a><br>1 &#10;                            <a>Leaf Gilder</a><br>1 &#10;                            <a>Lowland Oaf</a><br>1 &#10;                            <a>Nath's Elite</a><br>2 &#10;                            <a>Stinkdrinker Daredevil</a><br>1 &#10;                            <a>Thundercloud Shaman</a><br>2 &#10;                            <a>Wren's Run Vanquisher</a><br><hr>17 creatures</td>&#10;<td>1 &#10;                            <a>Blades of Velis Vel</a><br>2 &#10;                            <a>Fertile Ground</a><br>1 &#10;                            <a>Nameless Inversion</a><br>1 &#10;                            <a>Springleaf Drum</a><br>2 &#10;                            <a>Tarfire</a><br><hr>7 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Green-Red Giantish Handservant Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>16 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Axegrinder+Giant">Axegrinder Giant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blind-Spot+Giant">Blind-Spot Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Changeling+Berserker">Changeling Berserker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Handservant">Elvish Handservant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire-Belly+Changeling">Fire-Belly Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hearthcage+Giant">Hearthcage Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leaf+Gilder">Leaf Gilder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lowland+Oaf">Lowland Oaf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nath%27s+Elite">Nath's Elite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stinkdrinker+Daredevil">Stinkdrinker Daredevil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thundercloud+Shaman">Thundercloud Shaman</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wren%27s+Run+Vanquisher">Wren's Run Vanquisher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blades+of+Velis+Vel">Blades of Velis Vel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fertile+Ground">Fertile Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nameless+Inversion">Nameless Inversion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Springleaf+Drum">Springleaf Drum</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarfire">Tarfire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
-  
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Green-Red Elfcentric Handservant Deck</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080201070058/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/nw48&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>40 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>9 &#10;                            <a>Forest</a><br>8 &#10;                            <a>Mountain</a><br><hr>17 lands</td>&#10;<td>1 &#10;                            <a>Elvish Branchbender</a><br>3 &#10;                            <a>Elvish Handservant</a><br>2 &#10;                            <a>Fire-Belly Changeling</a><br>1 &#10;                            <a>Glarewielder</a><br>1 &#10;                            <a>Immaculate Magistrate</a><br>1 &#10;                            <a>Jagged-Scar Archers</a><br>2 &#10;                            <a>Leaf Gilder</a><br>2 &#10;                            <a>Lowland Oaf</a><br>2 &#10;                            <a>Lys Alana Huntmaster</a><br>1 &#10;                            <a>Mudbutton Torchrunner</a><br>1 &#10;                            <a>Tar Pitcher</a><br>2 &#10;                            <a>Woodland Changeling</a><br><hr>19 creatures</td>&#10;<td>2 &#10;                            <a>Blades of Velis Vel</a><br>1 &#10;                            <a>Gilt-Leaf Ambush</a><br>1 &#10;                            <a>Lash Out</a><br><hr>4 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+
+<section class="archive-deck" data-deck>
+<h2>Green-Red Elfcentric Handservant Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>19 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Branchbender">Elvish Branchbender</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Handservant">Elvish Handservant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire-Belly+Changeling">Fire-Belly Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glarewielder">Glarewielder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Immaculate+Magistrate">Immaculate Magistrate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jagged-Scar+Archers">Jagged-Scar Archers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leaf+Gilder">Leaf Gilder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lowland+Oaf">Lowland Oaf</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lys+Alana+Huntmaster">Lys Alana Huntmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mudbutton+Torchrunner">Mudbutton Torchrunner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tar+Pitcher">Tar Pitcher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Woodland+Changeling">Woodland Changeling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blades+of+Velis+Vel">Blades of Velis Vel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gilt-Leaf+Ambush">Gilt-Leaf Ambush</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lash+Out">Lash Out</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -905,6 +989,53 @@ As for the more "obvious" cases like Winnower Patrol or Lunk Errant, it's merely
 
 My first LLM draft happened many months ago, with cards barely recognizable today. However my first LLM draft with cards *I was allowed to take home* was just a few days ago as of this writing. Here was this author's first stab at the new format:
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Mono-Red <i>Lorwyn</i>-<i>Lorwyn</i>-<i>Morningtide</i> Draft</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080201071735/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/nw48&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>40 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>16 &#10;                            <a>Mountain</a><br><hr>16 lands</td>&#10;<td>1 &#10;                            <a>Blind-Spot Giant</a><br>1 &#10;                            <a>Borderland Behemoth</a><br>1 &#10;                            <a>Brighthearth Banneret</a><br>1 &#10;                            <a>Caterwauling Boggart</a><br>1 &#10;                            <a>Faultgrinder</a><br>1 &#10;                            <a>Flamekin Brawler</a><br>1 &#10;                            <a>Giant Harbinger</a><br>1 &#10;                            <a>Lunk Errant</a><br>1 &#10;                            <a>Nova Chaser</a><br>1 &#10;                            <a>Pyroclast Consul</a><br>1 &#10;                            <a>Seething Pathblazer</a><br>1 &#10;                            <a>Smokebraider</a><br>1 &#10;                            <a>Soulbright Flamekin</a><br>1 &#10;                            <a>Stinkdrinker Daredevil</a><br>3 &#10;                            <a>Sunflare Shaman</a><br>1 &#10;                            <a>Taurean Mauler</a><br><hr>18 creatures</td>&#10;<td>1 &#10;                            <a>Blades of Velis Vel</a><br>1 &#10;                            <a>Crush Underfoot</a><br>1 &#10;                            <a>Giant's Ire</a><br>1 &#10;                            <a>Kindled Fury</a><br>1 &#10;                            <a>Shard Volley</a><br>1 &#10;                            <a>Tarfire</a><br><hr>6 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Mono-Red Lorwyn-Lorwyn-Morningtide Draft</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>16 lands</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blind-Spot+Giant">Blind-Spot Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Borderland+Behemoth">Borderland Behemoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brighthearth+Banneret">Brighthearth Banneret</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Caterwauling+Boggart">Caterwauling Boggart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faultgrinder">Faultgrinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flamekin+Brawler">Flamekin Brawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Harbinger">Giant Harbinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lunk+Errant">Lunk Errant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nova+Chaser">Nova Chaser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroclast+Consul">Pyroclast Consul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seething+Pathblazer">Seething Pathblazer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smokebraider">Smokebraider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soulbright+Flamekin">Soulbright Flamekin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stinkdrinker+Daredevil">Stinkdrinker Daredevil</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunflare+Shaman">Sunflare Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Taurean+Mauler">Taurean Mauler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blades+of+Velis+Vel">Blades of Velis Vel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crush+Underfoot">Crush Underfoot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant%27s+Ire">Giant's Ire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kindled+Fury">Kindled Fury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shard+Volley">Shard Volley</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarfire">Tarfire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Pretty cool, eh? Pack 1, pick 1 was Ghostly Changeling, and pack 2, pick 1 was Fodder Launch with a taste of black in between, but that dried up real quick. The red, clearly, was coming in by the truckload. The generous second-pick Taurean Mauler was very welcome, and was responsible for many a win. The only time I sided in those two black cards and a Moonglove Winnower was against a mono-green (!) deck with *six* Elvish Warriors (!!). It was a tight match, although Caterwauling Boggart was enough for the win in three. The only real trouble the deck came across was a vicious green-black-white Treefolk / Shaman deck. I was so excited with the turn-three Nova Chaser... only to see my opponent place out Doran, the Siege Tower. Ouch. His Reach of Branches and Bosk Banneret didn't help either. Although I lost that round, I'm happy to report I did live the dream once: Borderland Behemoth and Blades of Velis Vel. Oh yeah, this is a fun format. Thanks for reading.

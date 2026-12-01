@@ -453,20 +453,58 @@ After taking a look at his creation, he leveled to share a few tips with me.
 
 Here's what he came up with:
 
-Tsuyoshi Fujita 
-
-Grand Prix Kobe 2012 - Sealed Deck
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120218000000/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpkob12/day1&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120218000000/https://www.wizards.com/magic/mtgdailyeventcoveragegpkob12day1x1.dek?x=mtg/daily/eventcoverage/gpkob12/day1&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>6 &#10;&#10;		<a>Forest</a><br>2 &#10;&#10;		<a>Mountain</a><br>8 &#10;&#10;		<a>Plains</a><br>1 &#10;&#10;		<a>Shimmering Grotto</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Avacynian Priest</a><br>1 &#10;&#10;		<a>Fiend Hunter</a><br>1 &#10;&#10;		<a>Gatstaf Shepherd</a><br>1 &#10;&#10;		<a>Ghoultree</a><br>1 &#10;&#10;		<a>Hollowhenge Spirit</a><br>1 &#10;&#10;		<a>Loyal Cathar</a><br>1 &#10;&#10;		<a>Manor Gargoyle</a><br>1 &#10;&#10;		<a>Niblis of the Mist</a><br>1 &#10;&#10;		<a>Rage Thrower</a><br>1 &#10;&#10;		<a>Silverclaw Griffin</a><br>1 &#10;&#10;		<a>Somberwald Dryad</a><br>1 &#10;&#10;		<a>Thraben Sentry</a><br>2 &#10;&#10;		<a>Voiceless Spirit</a><br><hr>14 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Blazing Torch</a><br>1 &#10;&#10;		<a>Bonds of Faith</a><br>1 &#10;&#10;		<a>Burden of Guilt</a><br>1 &#10;&#10;		<a>Burning Oil</a><br>2 &#10;&#10;		<a>Gather the Townsfolk</a><br>1 &#10;&#10;		<a>Increasing Devotion</a><br>1 &#10;&#10;		<a>Increasing Savagery</a><br>1 &#10;&#10;		<a>Smite the Monstrous</a><br><hr>9 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Tsuyoshi Fujita</h2>
+<p class="archive-deck-subtitle">Grand Prix Kobe 2012 - Sealed Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shimmering+Grotto">Shimmering Grotto</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avacynian+Priest">Avacynian Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiend+Hunter">Fiend Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gatstaf+Shepherd">Gatstaf Shepherd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghoultree">Ghoultree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hollowhenge+Spirit">Hollowhenge Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loyal+Cathar">Loyal Cathar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manor+Gargoyle">Manor Gargoyle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Niblis+of+the+Mist">Niblis of the Mist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rage+Thrower">Rage Thrower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silverclaw+Griffin">Silverclaw Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Somberwald+Dryad">Somberwald Dryad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thraben+Sentry">Thraben Sentry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voiceless+Spirit">Voiceless Spirit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blazing+Torch">Blazing Torch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bonds+of+Faith">Bonds of Faith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burden+of+Guilt">Burden of Guilt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burning+Oil">Burning Oil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gather+the+Townsfolk">Gather the Townsfolk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Increasing+Devotion">Increasing Devotion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Increasing+Savagery">Increasing Savagery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smite+the+Monstrous">Smite the Monstrous</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragegpkob12day1x1.dek?x=mtg/daily/eventcoverage/gpkob12/day1&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -589,20 +627,57 @@ Asahara started off with a fairly even split between white, and red – but as h
 
 A few minutes later, and Asahara was done. "It's easy to build," explained Asahara, "white is really strong, red is okay, and the other colors just aren't good"
 
-Akira Asahara 
-
-Grand Prix Kobe 2012 - Sealed Deck
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120218000000/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpkob12/day1&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120218000000/https://www.wizards.com/magic/mtgdailyeventcoveragegpkob12day1x2.dek?x=mtg/daily/eventcoverage/gpkob12/day1&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>41 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>7 &#10;&#10;		<a>Mountain</a><br>10 &#10;&#10;		<a>Plains</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Avacynian Priest</a><br>1 &#10;&#10;		<a>Fiend Hunter</a><br>1 &#10;&#10;		<a>Hollowhenge Spirit</a><br>1 &#10;&#10;		<a>Loyal Cathar</a><br>1 &#10;&#10;		<a>Manor Gargoyle</a><br>1 &#10;&#10;		<a>Markov Warlord</a><br>1 &#10;&#10;		<a>Niblis of the Mist</a><br>1 &#10;&#10;		<a>Rage Thrower</a><br>1 &#10;&#10;		<a>Silverclaw Griffin</a><br>1 &#10;&#10;		<a>Skirsdag Cultist</a><br>1 &#10;&#10;		<a>Thraben Sentry</a><br>2 &#10;&#10;		<a>Voiceless Spirit</a><br><hr>13 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Blazing Torch</a><br>1 &#10;&#10;		<a>Bonds of Faith</a><br>1 &#10;&#10;		<a>Brimstone Volley</a><br>1 &#10;&#10;		<a>Burning Oil</a><br>2 &#10;&#10;		<a>Gather the Townsfolk</a><br>1 &#10;&#10;		<a>Harvest Pyre</a><br>1 &#10;&#10;		<a>Increasing Devotion</a><br>1 &#10;&#10;		<a>Intangible Virtue</a><br>1 &#10;&#10;		<a>Smite the Monstrous</a><br>1 &#10;&#10;		<a>Wrack with Madness</a><br><hr>11 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Akira Asahara</h2>
+<p class="archive-deck-subtitle">Grand Prix Kobe 2012 - Sealed Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (41)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avacynian+Priest">Avacynian Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiend+Hunter">Fiend Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hollowhenge+Spirit">Hollowhenge Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loyal+Cathar">Loyal Cathar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manor+Gargoyle">Manor Gargoyle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Markov+Warlord">Markov Warlord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Niblis+of+the+Mist">Niblis of the Mist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rage+Thrower">Rage Thrower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silverclaw+Griffin">Silverclaw Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skirsdag+Cultist">Skirsdag Cultist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thraben+Sentry">Thraben Sentry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voiceless+Spirit">Voiceless Spirit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blazing+Torch">Blazing Torch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bonds+of+Faith">Bonds of Faith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brimstone+Volley">Brimstone Volley</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burning+Oil">Burning Oil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gather+the+Townsfolk">Gather the Townsfolk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harvest+Pyre">Harvest Pyre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Increasing+Devotion">Increasing Devotion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Intangible+Virtue">Intangible Virtue</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smite+the+Monstrous">Smite the Monstrous</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrack+with+Madness">Wrack with Madness</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragegpkob12day1x2.dek?x=mtg/daily/eventcoverage/gpkob12/day1&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -872,20 +947,57 @@ Feeling confident with his selections, Yukuhiro made sure to point at a trio of 
 
 Here is what Ken Yukuhiro built with our pool: 
 
-Ken Yukuhiro 
-
-Grand Prix Kobe 2012 - Sealed
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120218000000/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpkob12/day1&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120218000000/https://www.wizards.com/magic/mtgdailyeventcoveragegpkob12day1x3.dek?x=mtg/daily/eventcoverage/gpkob12/day1&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>8 &#10;&#10;		<a>Mountain</a><br>8 &#10;&#10;		<a>Plains</a><br>1 &#10;&#10;		<a>Shimmering Grotto</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Avacynian Priest</a><br>1 &#10;&#10;		<a>Fiend Hunter</a><br>1 &#10;&#10;		<a>Hollowhenge Spirit</a><br>1 &#10;&#10;		<a>Loyal Cathar</a><br>1 &#10;&#10;		<a>Manor Gargoyle</a><br>1 &#10;&#10;		<a>Markov Warlord</a><br>1 &#10;&#10;		<a>Niblis of the Mist</a><br>1 &#10;&#10;		<a>Silverclaw Griffin</a><br>1 &#10;&#10;		<a>Skirsdag Cultist</a><br>1 &#10;&#10;		<a>Thraben Sentry</a><br>2 &#10;&#10;		<a>Voiceless Spirit</a><br><hr>12 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Avacyn's Collar</a><br>1 &#10;&#10;		<a>Blazing Torch</a><br>1 &#10;&#10;		<a>Bonds of Faith</a><br>1 &#10;&#10;		<a>Brimstone Volley</a><br>1 &#10;&#10;		<a>Burden of Guilt</a><br>1 &#10;&#10;		<a>Burning Oil</a><br>2 &#10;&#10;		<a>Gather the Townsfolk</a><br>1 &#10;&#10;		<a>Harvest Pyre</a><br>1 &#10;&#10;		<a>Increasing Devotion</a><br>1 &#10;&#10;		<a>Wrack with Madness</a><br><hr>11 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Ken Yukuhiro</h2>
+<p class="archive-deck-subtitle">Grand Prix Kobe 2012 - Sealed</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shimmering+Grotto">Shimmering Grotto</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avacynian+Priest">Avacynian Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiend+Hunter">Fiend Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hollowhenge+Spirit">Hollowhenge Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loyal+Cathar">Loyal Cathar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manor+Gargoyle">Manor Gargoyle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Markov+Warlord">Markov Warlord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Niblis+of+the+Mist">Niblis of the Mist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silverclaw+Griffin">Silverclaw Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skirsdag+Cultist">Skirsdag Cultist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thraben+Sentry">Thraben Sentry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voiceless+Spirit">Voiceless Spirit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avacyn%27s+Collar">Avacyn's Collar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blazing+Torch">Blazing Torch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bonds+of+Faith">Bonds of Faith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brimstone+Volley">Brimstone Volley</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burden+of+Guilt">Burden of Guilt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burning+Oil">Burning Oil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gather+the+Townsfolk">Gather the Townsfolk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harvest+Pyre">Harvest Pyre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Increasing+Devotion">Increasing Devotion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrack+with+Madness">Wrack with Madness</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragegpkob12day1x3.dek?x=mtg/daily/eventcoverage/gpkob12/day1&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
   
  

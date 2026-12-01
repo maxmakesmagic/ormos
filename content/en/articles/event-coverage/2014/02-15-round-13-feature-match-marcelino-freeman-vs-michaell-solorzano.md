@@ -85,102 +85,67 @@ Eventually, Solorzano tried to break the stalemate and go for the win with a [Po
 
 Here's what Freeman ended up building:
 
-#### Grand Prix Mexico City 2014 - Marcelino Freeman Draft #2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Satyr Nyx-Smith](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BNyx-Smith%5D) 1 [Bronze Sable](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBronze%5D+%5BSable%5D) 1 [Hopeful Eidolon](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHopeful%5D+%5BEidolon%5D) 1 [Wingsteed Rider](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingsteed%5D+%5BRider%5D) 1 [Phalanx Leader](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BLeader%5D) 1 [Ill-Tempered Cyclops](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIll-Tempered%5D+%5BCyclops%5D) 1 [Ember Swallower](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BSwallower%5D) 1 [Borderland Minotaur](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMinotaur%5D) 1 [Spearpoint Oread](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpearpoint%5D+%5BOread%5D) 1 [Akroan Hoplite](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BHoplite%5D) 1 [Elite Skirmisher](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Nyxborn Shieldmate](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 2 [Loyal Pegasus](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BPegasus%5D) 1 [Impetuous Sunchaser](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpetuous%5D+%5BSunchaser%5D) 1 [Nyxborn Rollicker](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BRollicker%5D) 
-
-##### Sorcery (3)
-
-2 [Portent of Betrayal](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D+%5Bof%5D+%5BBetrayal%5D) 1 [Bolt of Keranos](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBolt%5D+%5Bof%5D+%5BKeranos%5D) 
-
-##### Instant (3)
-
-2 [Gods Willing](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 1 [Coordinated Assault](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoordinated%5D+%5BAssault%5D) 
-
-##### Artifact (1)
-
-1 [Traveler's Amulet](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveler%5D+%5BAmulet%5D) 
-
-##### Enchantment (2)
-
-1 [Ordeal of Purphoros](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BPurphoros%5D) 1 [Fearsome Temper](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFearsome%5D+%5BTemper%5D) 
-
-##### Land (15)
-
-7 [Plains](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### White (9)
-
-1 [Hopeful Eidolon](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHopeful%5D+%5BEidolon%5D) 1 [Wingsteed Rider](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingsteed%5D+%5BRider%5D) 1 [Phalanx Leader](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BLeader%5D) 1 [Elite Skirmisher](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Nyxborn Shieldmate](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 2 [Loyal Pegasus](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BPegasus%5D) 2 [Gods Willing](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 
-
-##### Red (13)
-
-1 [Satyr Nyx-Smith](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BNyx-Smith%5D) 1 [Ill-Tempered Cyclops](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIll-Tempered%5D+%5BCyclops%5D) 1 [Ember Swallower](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BSwallower%5D) 1 [Borderland Minotaur](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMinotaur%5D) 1 [Spearpoint Oread](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpearpoint%5D+%5BOread%5D) 1 [Impetuous Sunchaser](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpetuous%5D+%5BSunchaser%5D) 1 [Nyxborn Rollicker](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BRollicker%5D) 1 [Coordinated Assault](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoordinated%5D+%5BAssault%5D) 1 [Ordeal of Purphoros](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BPurphoros%5D) 2 [Portent of Betrayal](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D+%5Bof%5D+%5BBetrayal%5D) 1 [Fearsome Temper](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFearsome%5D+%5BTemper%5D) 1 [Bolt of Keranos](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBolt%5D+%5Bof%5D+%5BKeranos%5D) 
-
-##### Multi colored (1)
-
-1 [Akroan Hoplite](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BHoplite%5D) 
-
-##### Colorless (17)
-
-7 [Plains](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Bronze Sable](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBronze%5D+%5BSable%5D) 1 [Traveler's Amulet](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveler%5D+%5BAmulet%5D) 
-
-40 Cards 
-
-##### 1 (9)
-
-1 [Hopeful Eidolon](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHopeful%5D+%5BEidolon%5D) 1 [Nyxborn Shieldmate](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 2 [Loyal Pegasus](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BPegasus%5D) 1 [Nyxborn Rollicker](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BRollicker%5D) 1 [Traveler's Amulet](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveler%5D+%5BAmulet%5D) 2 [Gods Willing](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 1 [Coordinated Assault](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoordinated%5D+%5BAssault%5D) 
-
-##### 2 (5)
-
-1 [Bronze Sable](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBronze%5D+%5BSable%5D) 1 [Phalanx Leader](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BLeader%5D) 1 [Akroan Hoplite](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BHoplite%5D) 1 [Impetuous Sunchaser](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpetuous%5D+%5BSunchaser%5D) 1 [Ordeal of Purphoros](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BPurphoros%5D) 
-
-##### 3 (6)
-
-1 [Satyr Nyx-Smith](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BNyx-Smith%5D) 1 [Wingsteed Rider](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingsteed%5D+%5BRider%5D) 1 [Spearpoint Oread](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpearpoint%5D+%5BOread%5D) 1 [Elite Skirmisher](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Fearsome Temper](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFearsome%5D+%5BTemper%5D) 1 [Bolt of Keranos](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBolt%5D+%5Bof%5D+%5BKeranos%5D) 
-
-##### 4 (5)
-
-1 [Ill-Tempered Cyclops](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIll-Tempered%5D+%5BCyclops%5D) 1 [Ember Swallower](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BSwallower%5D) 1 [Borderland Minotaur](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMinotaur%5D) 2 [Portent of Betrayal](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D+%5Bof%5D+%5BBetrayal%5D) 
-
-25 Cards 
-
-##### Common (30)
-
-7 [Plains](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Bronze Sable](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBronze%5D+%5BSable%5D) 1 [Hopeful Eidolon](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHopeful%5D+%5BEidolon%5D) 1 [Wingsteed Rider](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingsteed%5D+%5BRider%5D) 1 [Ill-Tempered Cyclops](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIll-Tempered%5D+%5BCyclops%5D) 1 [Borderland Minotaur](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMinotaur%5D) 1 [Spearpoint Oread](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpearpoint%5D+%5BOread%5D) 1 [Elite Skirmisher](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Nyxborn Shieldmate](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 1 [Impetuous Sunchaser](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpetuous%5D+%5BSunchaser%5D) 1 [Nyxborn Rollicker](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BRollicker%5D) 1 [Traveler's Amulet](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveler%5D+%5BAmulet%5D) 2 [Portent of Betrayal](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D+%5Bof%5D+%5BBetrayal%5D) 1 [Fearsome Temper](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFearsome%5D+%5BTemper%5D) 1 [Bolt of Keranos](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBolt%5D+%5Bof%5D+%5BKeranos%5D) 
-
-##### Uncommon (7)
-
-1 [Satyr Nyx-Smith](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BNyx-Smith%5D) 1 [Phalanx Leader](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BLeader%5D) 1 [Akroan Hoplite](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BHoplite%5D) 2 [Loyal Pegasus](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BPegasus%5D) 1 [Coordinated Assault](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoordinated%5D+%5BAssault%5D) 1 [Ordeal of Purphoros](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BPurphoros%5D) 
-
-##### Rare (3)
-
-1 [Ember Swallower](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BSwallower%5D) 2 [Gods Willing](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20140215000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bronze+Sable)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hopeful+Eidolon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Portent+of+Betrayal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroan+Hoplite)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loyal+Pegasus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Satyr+Nyx-Smith)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impetuous+Sunchaser)
-
-a:24:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Satyr Nyx-Smith";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Bronze Sable";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hopeful Eidolon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Wingsteed Rider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Phalanx Leader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Ill-Tempered Cyclops";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ember Swallower";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Borderland Minotaur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spearpoint Oread";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Akroan Hoplite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elite Skirmisher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nyxborn Shieldmate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Loyal Pegasus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Impetuous Sunchaser";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Nyxborn Rollicker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Traveler's Amulet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gods Willing";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Coordinated Assault";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ordeal of Purphoros";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Portent of Betrayal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Fearsome Temper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Bolt of Keranos";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}}
+<section class="archive-deck" data-deck id="grand_prix_mexico_city__-_marcelino_freeman_draft_">
+<h2>Grand Prix Mexico City 2014 - Marcelino Freeman Draft #2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BNyx-Smith%5D">Satyr Nyx-Smith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBronze%5D+%5BSable%5D">Bronze Sable</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHopeful%5D+%5BEidolon%5D">Hopeful Eidolon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingsteed%5D+%5BRider%5D">Wingsteed Rider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BLeader%5D">Phalanx Leader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIll-Tempered%5D+%5BCyclops%5D">Ill-Tempered Cyclops</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BSwallower%5D">Ember Swallower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMinotaur%5D">Borderland Minotaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpearpoint%5D+%5BOread%5D">Spearpoint Oread</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BHoplite%5D">Akroan Hoplite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D">Elite Skirmisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D">Nyxborn Shieldmate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BPegasus%5D">Loyal Pegasus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpetuous%5D+%5BSunchaser%5D">Impetuous Sunchaser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BRollicker%5D">Nyxborn Rollicker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D+%5Bof%5D+%5BBetrayal%5D">Portent of Betrayal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBolt%5D+%5Bof%5D+%5BKeranos%5D">Bolt of Keranos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D">Gods Willing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoordinated%5D+%5BAssault%5D">Coordinated Assault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveler%5D+%5BAmulet%5D">Traveler's Amulet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BPurphoros%5D">Ordeal of Purphoros</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFearsome%5D+%5BTemper%5D">Fearsome Temper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (15)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

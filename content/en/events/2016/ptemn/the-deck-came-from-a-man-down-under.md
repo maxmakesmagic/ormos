@@ -92,122 +92,71 @@ David Mines had similar thoughts on the matter.
 
 "You'd never cast Emrakul, and you beat opposing Emrakuls by being faster than them and tapping them down with [Elder Deep-Fiend](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) on key turns. [Transgress the Mind](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind) out of the sideboard helps, but they can still draw [Traverse the Ulvenwald](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) for it. Emrakul is definitely very beatable, though."
 
-#### Jason Chung's Four-Color Emerge
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Prized Amalgam](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BAmalgam%5D) 2 [Noose Constrictor](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D) 4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 2 [Nissa, Vastwood Seer](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 1 [Ishkanah, Grafwidow](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshkanah,%5D+%5BGrafwidow%5D) 1 [Dragonlord Silumgar](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D) 4 [Haunted Dead](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BDead%5D) 4 [Elder Deep-Fiend](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BDeep-Fiend%5D) 
-
-##### Sorcery (8)
-
-4 [Traverse the Ulvenwald](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 4 [Gather the Pack](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BPack%5D) 
-
-##### Instant (8)
-
-4 [Kozilek's Return](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 4 [Grapple with the Past](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrapple%5D+%5Bwith%5D+%5Bthe%5D+%5BPast%5D) 
-
-##### Land (22)
-
-3 [Forest](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Swamp](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Sunken Hollow](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D) 3 [Lumbering Falls](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 3 [Llanowar Wastes](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Evolving Wilds](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Swamp](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Noose Constrictor](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D) 1 [Ishkanah, Grafwidow](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshkanah,%5D+%5BGrafwidow%5D) 1 [Dragonlord Silumgar](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D) 3 [Gnarlwood Dryad](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarlwood%5D+%5BDryad%5D) 2 [Languish](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D) 1 [Pick the Brain](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPick%5D+%5Bthe%5D+%5BBrain%5D) 2 [Transgress the Mind](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 2 [Painful Truths](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainful%5D+%5BTruths%5D) 1 [Decimator of the Provinces](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecimator%5D+%5Bof%5D+%5Bthe%5D+%5BProvinces%5D) 
-
-##### Blue (4)
-
-4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 
-
-##### Black (9)
-
-4 [Haunted Dead](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BDead%5D) 2 [Languish](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D) 1 [Pick the Brain](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPick%5D+%5Bthe%5D+%5BBrain%5D) 2 [Painful Truths](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainful%5D+%5BTruths%5D) 
-
-##### Green (22)
-
-3 [Noose Constrictor](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D) 2 [Nissa, Vastwood Seer](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 2 [Ishkanah, Grafwidow](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshkanah,%5D+%5BGrafwidow%5D) 4 [Grapple with the Past](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrapple%5D+%5Bwith%5D+%5Bthe%5D+%5BPast%5D) 4 [Traverse the Ulvenwald](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 4 [Gather the Pack](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BPack%5D) 3 [Gnarlwood Dryad](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarlwood%5D+%5BDryad%5D) 
-
-##### Multi colored (6)
-
-4 [Prized Amalgam](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BAmalgam%5D) 2 [Dragonlord Silumgar](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D) 
-
-##### Colorless (34)
-
-3 [Forest](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Swamp](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Sunken Hollow](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D) 3 [Lumbering Falls](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 3 [Llanowar Wastes](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Evolving Wilds](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 4 [Elder Deep-Fiend](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BDeep-Fiend%5D) 4 [Kozilek's Return](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 2 [Transgress the Mind](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 1 [Decimator of the Provinces](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecimator%5D+%5Bof%5D+%5Bthe%5D+%5BProvinces%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-4 [Traverse the Ulvenwald](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 3 [Gnarlwood Dryad](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarlwood%5D+%5BDryad%5D) 
-
-##### 2 (17)
-
-3 [Noose Constrictor](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D) 4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 4 [Grapple with the Past](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrapple%5D+%5Bwith%5D+%5Bthe%5D+%5BPast%5D) 4 [Gather the Pack](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BPack%5D) 2 [Transgress the Mind](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 
-
-##### 3 (13)
-
-4 [Prized Amalgam](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BAmalgam%5D) 2 [Nissa, Vastwood Seer](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 4 [Kozilek's Return](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 1 [Pick the Brain](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPick%5D+%5Bthe%5D+%5BBrain%5D) 2 [Painful Truths](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainful%5D+%5BTruths%5D) 
-
-##### 4 (6)
-
-4 [Haunted Dead](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BDead%5D) 2 [Languish](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D) 
-
-##### 5 (2)
-
-2 [Ishkanah, Grafwidow](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshkanah,%5D+%5BGrafwidow%5D) 
-
-##### 6 (2)
-
-2 [Dragonlord Silumgar](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D) 
-
-##### 8 (4)
-
-4 [Elder Deep-Fiend](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BDeep-Fiend%5D) 
-
-##### 10 (1)
-
-1 [Decimator of the Provinces](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecimator%5D+%5Bof%5D+%5Bthe%5D+%5BProvinces%5D) 
-
-52 Cards 
-
-##### Common (16)
-
-3 [Forest](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Swamp](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Evolving Wilds](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 4 [Grapple with the Past](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrapple%5D+%5Bwith%5D+%5Bthe%5D+%5BPast%5D) 
-
-##### Uncommon (17)
-
-3 [Noose Constrictor](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D) 4 [Haunted Dead](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BDead%5D) 4 [Gather the Pack](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BPack%5D) 3 [Gnarlwood Dryad](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarlwood%5D+%5BDryad%5D) 1 [Pick the Brain](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPick%5D+%5Bthe%5D+%5BBrain%5D) 2 [Transgress the Mind](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 
-
-##### Rare (26)
-
-4 [Prized Amalgam](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BAmalgam%5D) 3 [Lumbering Falls](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 3 [Llanowar Wastes](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Elder Deep-Fiend](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BDeep-Fiend%5D) 4 [Traverse the Ulvenwald](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 2 [Languish](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D) 2 [Painful Truths](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainful%5D+%5BTruths%5D) 
-
-##### Mythic (16)
-
-1 [Sunken Hollow](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D) 4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 2 [Nissa, Vastwood Seer](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 2 [Ishkanah, Grafwidow](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshkanah,%5D+%5BGrafwidow%5D) 2 [Dragonlord Silumgar](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D) 4 [Kozilek's Return](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 1 [Decimator of the Provinces](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecimator%5D+%5Bof%5D+%5Bthe%5D+%5BProvinces%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prized+Amalgam)
-
-[Deal Another Hand](https://web.archive.org/web/20160806000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lumbering+Falls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gather+the+Pack)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elder+Deep-Fiend)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Vastwood+Seer)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Prized Amalgam";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sunken Hollow";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lumbering Falls";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Coast";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Noose Constrictor";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Jace, Vryn's Prodigy";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Nissa, Vastwood Seer";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ishkanah, Grafwidow";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Dragonlord Silumgar";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Haunted Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elder Deep-Fiend";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kozilek's Return";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Grapple with the Past";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Traverse the Ulvenwald";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gather the Pack";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gnarlwood Dryad";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Languish";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pick the Brain";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Transgress the Mind";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Painful Truths";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Decimator of the Provinces";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="jason_chungs_four-color_emerge">
+<h2>Jason Chung's Four-Color Emerge</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BAmalgam%5D">Prized Amalgam</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D">Noose Constrictor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D">Jace, Vryn's Prodigy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D">Nissa, Vastwood Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshkanah,%5D+%5BGrafwidow%5D">Ishkanah, Grafwidow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D">Dragonlord Silumgar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BDead%5D">Haunted Dead</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BDeep-Fiend%5D">Elder Deep-Fiend</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D">Traverse the Ulvenwald</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BPack%5D">Gather the Pack</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D">Kozilek's Return</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrapple%5D+%5Bwith%5D+%5Bthe%5D+%5BPast%5D">Grapple with the Past</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D">Sunken Hollow</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D">Lumbering Falls</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D">Noose Constrictor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshkanah,%5D+%5BGrafwidow%5D">Ishkanah, Grafwidow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D">Dragonlord Silumgar</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarlwood%5D+%5BDryad%5D">Gnarlwood Dryad</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D">Languish</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPick%5D+%5Bthe%5D+%5BBrain%5D">Pick the Brain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D">Transgress the Mind</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainful%5D+%5BTruths%5D">Painful Truths</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecimator%5D+%5Bof%5D+%5Bthe%5D+%5BProvinces%5D">Decimator of the Provinces</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -74,86 +74,54 @@ One of the most powerful cards to build a deck around in Standard is [Brave the 
 
 The biggest issue with [Brave the Elements](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brave+the+Elements) is that you have to build your creature base to include nearly all white creatures. This deck takes the straightforward approach, and plays as many one- and two-mana cards as possible. In fact, only a pair of [Banisher Priest](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banisher+Priest)s cost more than two mana in the entire main deck! This allows the deck to play a very low land count while still including [Mutavault](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault). A whopping 20 one-mana creatures allow the deck to get off to some fast starts, and [Brave the Elements](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brave+the+Elements) is one of the best ways to sneak through the last points of damage. 
 
-#### Mark Webb's Mono-White Aggro
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (36)
-
-4 [Loyal Pegasus](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BPegasus%5D) 4 [Soldier of the Pantheon](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 2 [Banisher Priest](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 4 [Imposing Sovereign](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D) 4 [Daring Skyjek](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BSkyjek%5D) 4 [Boros Elite](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BElite%5D) 4 [Judge's Familiar](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5BFamiliar%5D) 4 [Azorius Arrester](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BArrester%5D) 4 [Dryad Militant](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BMilitant%5D) 2 [Keening Apparition](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BApparition%5D) 
-
-##### Instant (4)
-
-4 [Brave the Elements](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrave%5D+%5Bthe%5D+%5BElements%5D) 
-
-##### Land (20)
-
-4 [Mutavault](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 16 [Plains](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Banisher Priest](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 2 [Keening Apparition](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BApparition%5D) 3 [Acolyte's Reward](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5BReward%5D) 3 [Glare of Heresy](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D) 2 [Spear of Heliod](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpear%5D+%5Bof%5D+%5BHeliod%5D) 4 [Fiendslayer Paladin](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiendslayer%5D+%5BPaladin%5D) 
-
-##### White (47)
-
-4 [Loyal Pegasus](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BPegasus%5D) 4 [Soldier of the Pantheon](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 3 [Banisher Priest](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 4 [Imposing Sovereign](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D) 4 [Daring Skyjek](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BSkyjek%5D) 4 [Boros Elite](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BElite%5D) 4 [Azorius Arrester](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BArrester%5D) 4 [Keening Apparition](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BApparition%5D) 4 [Brave the Elements](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrave%5D+%5Bthe%5D+%5BElements%5D) 3 [Acolyte's Reward](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5BReward%5D) 3 [Glare of Heresy](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D) 2 [Spear of Heliod](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpear%5D+%5Bof%5D+%5BHeliod%5D) 4 [Fiendslayer Paladin](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiendslayer%5D+%5BPaladin%5D) 
-
-##### Multi colored (8)
-
-4 [Judge's Familiar](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5BFamiliar%5D) 4 [Dryad Militant](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BMilitant%5D) 
-
-##### Colorless (20)
-
-4 [Mutavault](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 16 [Plains](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-75 Cards 
-
-##### 1 (24)
-
-4 [Loyal Pegasus](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BPegasus%5D) 4 [Soldier of the Pantheon](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 4 [Boros Elite](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BElite%5D) 4 [Judge's Familiar](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5BFamiliar%5D) 4 [Dryad Militant](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BMilitant%5D) 4 [Brave the Elements](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrave%5D+%5Bthe%5D+%5BElements%5D) 
-
-##### 2 (22)
-
-4 [Imposing Sovereign](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D) 4 [Daring Skyjek](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BSkyjek%5D) 4 [Azorius Arrester](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BArrester%5D) 4 [Keening Apparition](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BApparition%5D) 3 [Acolyte's Reward](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5BReward%5D) 3 [Glare of Heresy](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D) 
-
-##### 3 (9)
-
-3 [Banisher Priest](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 2 [Spear of Heliod](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpear%5D+%5Bof%5D+%5BHeliod%5D) 4 [Fiendslayer Paladin](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiendslayer%5D+%5BPaladin%5D) 
-
-55 Cards 
-
-##### Common (28)
-
-16 [Plains](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Daring Skyjek](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BSkyjek%5D) 4 [Azorius Arrester](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BArrester%5D) 4 [Keening Apparition](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BApparition%5D) 
-
-##### Uncommon (29)
-
-4 [Loyal Pegasus](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BPegasus%5D) 3 [Banisher Priest](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 4 [Boros Elite](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BElite%5D) 4 [Judge's Familiar](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5BFamiliar%5D) 4 [Dryad Militant](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BMilitant%5D) 4 [Brave the Elements](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrave%5D+%5Bthe%5D+%5BElements%5D) 3 [Acolyte's Reward](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5BReward%5D) 3 [Glare of Heresy](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D) 
-
-##### Rare (18)
-
-4 [Mutavault](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 4 [Soldier of the Pantheon](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 4 [Imposing Sovereign](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D) 2 [Spear of Heliod](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpear%5D+%5Bof%5D+%5BHeliod%5D) 4 [Fiendslayer Paladin](https://web.archive.org/web/20140609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiendslayer%5D+%5BPaladin%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-
-[Deal Another Hand](https://web.archive.org/web/20140609000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soldier+of+the+Pantheon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dryad+Militant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imposing+Sovereign)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daring+Skyjek)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Keening+Apparition)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mutavault";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Loyal Pegasus";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Soldier of the Pantheon";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Banisher Priest";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Imposing Sovereign";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Daring Skyjek";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Boros Elite";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Judge's Familiar";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Azorius Arrester";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dryad Militant";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Keening Apparition";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Brave the Elements";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Acolyte's Reward";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Glare of Heresy";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Spear of Heliod";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Fiendslayer Paladin";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="mark_webbs_mono-white_aggro">
+<h2>Mark Webb's Mono-White Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (36)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BPegasus%5D">Loyal Pegasus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D">Soldier of the Pantheon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D">Banisher Priest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D">Imposing Sovereign</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BSkyjek%5D">Daring Skyjek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BElite%5D">Boros Elite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5BFamiliar%5D">Judge's Familiar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BArrester%5D">Azorius Arrester</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BMilitant%5D">Dryad Militant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BApparition%5D">Keening Apparition</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrave%5D+%5Bthe%5D+%5BElements%5D">Brave the Elements</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D">Mutavault</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D">Banisher Priest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BApparition%5D">Keening Apparition</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5BReward%5D">Acolyte's Reward</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D">Glare of Heresy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpear%5D+%5Bof%5D+%5BHeliod%5D">Spear of Heliod</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiendslayer%5D+%5BPaladin%5D">Fiendslayer Paladin</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

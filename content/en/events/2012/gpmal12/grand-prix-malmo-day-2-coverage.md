@@ -463,20 +463,76 @@ The final build that Mueller was rocking looked a fair contender for the format.
 
 Here's how his final deck turned out;
 
-Andre Mueller 
-
-Grand Prix Malmo 2012 - Draft
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120520000000/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmal12/day2&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120520000000/https://www.wizards.com/magic/mtgdailyeventcoveragegpmal12day2x1.dek?x=mtg/daily/eventcoverage/gpmal12/day2&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>5 &#10;&#10;		<a>Plains</a><br>12 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Butcher Ghoul</a><br>1 &#10;&#10;		<a>Corpse Traders</a><br>2 &#10;&#10;		<a>Crypt Creeper</a><br>1 &#10;&#10;		<a>Dark Impostor</a><br>2 &#10;&#10;		<a>Driver of the Dead</a><br>1 &#10;&#10;		<a>Evernight Shade</a><br>1 &#10;&#10;		<a>Goldnight Redeemer</a><br>2 &#10;&#10;		<a>Haunted Guardian</a><br>1 &#10;&#10;		<a>Maalfeld Twins</a><br>1 &#10;&#10;		<a>Searchlight Geist</a><br>2 &#10;&#10;		<a>Undead Executioner</a><br><hr>15 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Banishing Stroke</a><br>1 &#10;&#10;		<a>Barter in Blood</a><br>2 &#10;&#10;		<a>Bone Splinters</a><br>1 &#10;&#10;		<a>Defang</a><br>1 &#10;&#10;		<a>Ghoulflesh</a><br>1 &#10;&#10;		<a>Human Frailty</a><br>1 &#10;&#10;		<a>Vessel of Endless Rest</a><br><hr>8 other spells<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Appetite for Brains</a><br>1 &#10;&#10;		<a>Battle Hymn</a><br>1 &#10;&#10;		<a>Builder's Blessing</a><br>1 &#10;&#10;		<a>Cursebreak</a><br>1 &#10;&#10;		<a>Fervent Cathar</a><br>1 &#10;&#10;		<a>Flowering Lumberknot</a><br>2 &#10;&#10;		<a>Grave Exchange</a><br>1 &#10;&#10;		<a>Havengul Skaab</a><br>2 &#10;&#10;		<a>Hunted Ghoul</a><br>1 &#10;&#10;		<a>Killing Wave</a><br>1 &#10;&#10;		<a>Lair Delve</a><br>1 &#10;&#10;		<a>Mad Prophet</a><br>2 &#10;&#10;		<a>Narstad Scrapper</a><br>1 &#10;&#10;		<a>Necrobite</a><br>1 &#10;&#10;		<a>Rain of Thorns</a><br>1 &#10;&#10;		<a>Seraph Sanctuary</a><br><hr>19 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Andre Mueller</h2>
+<p class="archive-deck-subtitle">Grand Prix Malmo 2012 - Draft</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Butcher+Ghoul">Butcher Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Corpse+Traders">Corpse Traders</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crypt+Creeper">Crypt Creeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dark+Impostor">Dark Impostor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Driver+of+the+Dead">Driver of the Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evernight+Shade">Evernight Shade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goldnight+Redeemer">Goldnight Redeemer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Haunted+Guardian">Haunted Guardian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Maalfeld+Twins">Maalfeld Twins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Searchlight+Geist">Searchlight Geist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Undead+Executioner">Undead Executioner</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Banishing+Stroke">Banishing Stroke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barter+in+Blood">Barter in Blood</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bone+Splinters">Bone Splinters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Defang">Defang</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghoulflesh">Ghoulflesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Human+Frailty">Human Frailty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vessel+of+Endless+Rest">Vessel of Endless Rest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (19)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Appetite+for+Brains">Appetite for Brains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battle+Hymn">Battle Hymn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Builder%27s+Blessing">Builder's Blessing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cursebreak">Cursebreak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fervent+Cathar">Fervent Cathar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flowering+Lumberknot">Flowering Lumberknot</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grave+Exchange">Grave Exchange</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Havengul+Skaab">Havengul Skaab</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hunted+Ghoul">Hunted Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Killing+Wave">Killing Wave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lair+Delve">Lair Delve</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mad+Prophet">Mad Prophet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Narstad+Scrapper">Narstad Scrapper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necrobite">Necrobite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rain+of+Thorns">Rain of Thorns</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seraph+Sanctuary">Seraph Sanctuary</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragegpmal12day2x1.dek?x=mtg/daily/eventcoverage/gpmal12/day2&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -496,20 +552,59 @@ Grand Prix Malmo 2012 - Draft
 
 Frank Karsten is not someone I normally consider to be a giggling child, but that is what Nico Bohny's deck has done to him. It is a thing of beauty that simply has to be shared with the world. 
 
-Nico Bohny 
-
-Grand Prix Malmo 2012 - Draft
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120520000000/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmal12/day2&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120520000000/https://www.wizards.com/magic/mtgdailyeventcoveragegpmal12day2x2.dek?x=mtg/daily/eventcoverage/gpmal12/day2&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>10 &#10;&#10;		<a>Forest</a><br>2 &#10;&#10;		<a>Island</a><br>4 &#10;&#10;		<a>Plains</a><br>1 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br>2 &#10;&#10;		<a>Angelic Wall</a><br>2 &#10;&#10;		<a>Borderland Ranger</a><br>1 &#10;&#10;		<a>Craterhoof Behemoth</a><br>2 &#10;&#10;		<a>Geist Trappers</a><br>1 &#10;&#10;		<a>Gloomwidow</a><br>1 &#10;&#10;		<a>Gryff Vanguard</a><br>1 &#10;&#10;		<a>Moorland Inquisitor</a><br>1 &#10;&#10;		<a>Nettle Swine</a><br>1 &#10;&#10;		<a>Seraph of Dawn</a><br>1 &#10;&#10;		<a>Sigarda, Host of Herons</a><br>1 &#10;&#10;		<a>Soul of the Harvest</a><br><hr>14 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Abundant Growth</a><br>1 &#10;&#10;		<a>Death Wind</a><br>1 &#10;&#10;		<a>Defang</a><br>1 &#10;&#10;		<a>Righteous Blow</a><br>1 &#10;&#10;		<a>Triumph of Ferocity</a><br><hr>8 other spells<br><br>1 &#10;&#10;		<a>Tamiyo, the Moon Sage</a><br><hr>1 planeswalker<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Nico Bohny</h2>
+<p class="archive-deck-subtitle">Grand Prix Malmo 2012 - Draft</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Angelic+Wall">Angelic Wall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Borderland+Ranger">Borderland Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Craterhoof+Behemoth">Craterhoof Behemoth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geist+Trappers">Geist Trappers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gloomwidow">Gloomwidow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gryff+Vanguard">Gryff Vanguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moorland+Inquisitor">Moorland Inquisitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nettle+Swine">Nettle Swine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seraph+of+Dawn">Seraph of Dawn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sigarda%2C+Host+of+Herons">Sigarda, Host of Herons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soul+of+the+Harvest">Soul of the Harvest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abundant+Growth">Abundant Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Death+Wind">Death Wind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Defang">Defang</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Righteous+Blow">Righteous Blow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Triumph+of+Ferocity">Triumph of Ferocity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>1 planeswalker</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tamiyo%2C+the+Moon+Sage">Tamiyo, the Moon Sage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragegpmal12day2x2.dek?x=mtg/daily/eventcoverage/gpmal12/day2&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -591,20 +686,52 @@ When asked how his deck performed for him, Jasper explained that he went 2-1 wit
 
 For reference, this is Jasper's main deck.
 
-Jasper Bongaards B/W Loner 
-
-Grand Prix Malmo 2012 - Draft
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120520000000/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmal12/day2&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120520000000/https://www.wizards.com/magic/mtgdailyeventcoveragegpmal12day2x3.dek?x=mtg/daily/eventcoverage/gpmal12/day2&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>8 &#10;&#10;		<a>Plains</a><br>9 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Cathedral Sanctifier</a><br>2 &#10;&#10;		<a>Corpse Traders</a><br>1 &#10;&#10;		<a>Crypt Creeper</a><br>1 &#10;&#10;		<a>Driver of the Dead</a><br>1 &#10;&#10;		<a>Emancipation Angel</a><br>1 &#10;&#10;		<a>Farbog Explorer</a><br>2 &#10;&#10;		<a>Moorland Inquisitor</a><br>1 &#10;&#10;		<a>Riders of Gavony</a><br>1 &#10;&#10;		<a>Searchlight Geist</a><br>2 &#10;&#10;		<a>Soulcage Fiend</a><br>1 &#10;&#10;		<a>Thraben Valiant</a><br>2 &#10;&#10;		<a>Undead Executioner</a><br><hr>16 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Bone Splinters</a><br>1 &#10;&#10;		<a>Death Wind</a><br>1 &#10;&#10;		<a>Grave Exchange</a><br>2 &#10;&#10;		<a>Homicidal Seclusion</a><br>1 &#10;&#10;		<a>Terminus</a><br><hr>7 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Jasper Bongaards B/W Loner</h2>
+<p class="archive-deck-subtitle">Grand Prix Malmo 2012 - Draft</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cathedral+Sanctifier">Cathedral Sanctifier</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Corpse+Traders">Corpse Traders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crypt+Creeper">Crypt Creeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Driver+of+the+Dead">Driver of the Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Emancipation+Angel">Emancipation Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Farbog+Explorer">Farbog Explorer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moorland+Inquisitor">Moorland Inquisitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Riders+of+Gavony">Riders of Gavony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Searchlight+Geist">Searchlight Geist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soulcage+Fiend">Soulcage Fiend</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thraben+Valiant">Thraben Valiant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Undead+Executioner">Undead Executioner</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bone+Splinters">Bone Splinters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Death+Wind">Death Wind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grave+Exchange">Grave Exchange</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Homicidal+Seclusion">Homicidal Seclusion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terminus">Terminus</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragegpmal12day2x3.dek?x=mtg/daily/eventcoverage/gpmal12/day2&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -693,20 +820,80 @@ The build that I rather liked came from Italian Matteo Versari, pushing for a to
 
 Check out the list
 
-Do You Think We’re Alone Now? Matteo Versari 
-
-Grand Prix Malmo 2012 - Draft
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120520000000/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmal12/day2&decknum=4) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120520000000/https://www.wizards.com/magic/mtgdailyeventcoveragegpmal12day2x4.dek?x=mtg/daily/eventcoverage/gpmal12/day2&decknum=4) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>7 &#10;&#10;		<a>Forest</a><br>10 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Blood Artist</a><br>1 &#10;&#10;		<a>Butcher Ghoul</a><br>1 &#10;&#10;		<a>Demonic Taskmaster</a><br>1 &#10;&#10;		<a>Demonlord of Ashmouth</a><br>1 &#10;&#10;		<a>Driver of the Dead</a><br>1 &#10;&#10;		<a>Evernight Shade</a><br>1 &#10;&#10;		<a>Gloomwidow</a><br>1 &#10;&#10;		<a>Maalfeld Twins</a><br>2 &#10;&#10;		<a>Searchlight Geist</a><br>3 &#10;&#10;		<a>Timberland Guide</a><br>1 &#10;&#10;		<a>Undead Executioner</a><br><hr>14 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Angel's Tomb</a><br>2 &#10;&#10;		<a>Barter in Blood</a><br>1 &#10;&#10;		<a>Blessings of Nature</a><br>1 &#10;&#10;		<a>Grave Exchange</a><br>1 &#10;&#10;		<a>Homicidal Seclusion</a><br>1 &#10;&#10;		<a>Human Frailty</a><br>1 &#10;&#10;		<a>Joint Assault</a><br>1 &#10;&#10;		<a>Moonsilver Spear</a><br><hr>9 other spells<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Aggravate</a><br>1 &#10;&#10;		<a>Angel's Mercy</a><br>1 &#10;&#10;		<a>Banishing Stroke</a><br>1 &#10;&#10;		<a>Bower Passage</a><br>1 &#10;&#10;		<a>Call to Serve</a><br>1 &#10;&#10;		<a>Commander's Authority</a><br>1 &#10;&#10;		<a>Crypt Creeper</a><br>1 &#10;&#10;		<a>Essence Harvest</a><br>1 &#10;&#10;		<a>Geist Snatch</a><br>1 &#10;&#10;		<a>Ghostly Flicker</a><br>1 &#10;&#10;		<a>Marrow Bats</a><br>1 &#10;&#10;		<a>Natural End</a><br>1 &#10;&#10;		<a>Pathbreaker Wurm</a><br>1 &#10;&#10;		<a>Polluted Dead</a><br>1 &#10;&#10;		<a>Predator's Gambit</a><br>1 &#10;&#10;		<a>Spectral Prison</a><br>1 &#10;&#10;		<a>Thatcher Revolt</a><br>1 &#10;&#10;		<a>Unhallowed Pact</a><br>1 &#10;&#10;		<a>Vanguard's Shield</a><br><hr>19 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Do You Think We’re Alone Now? Matteo Versari</h2>
+<p class="archive-deck-subtitle">Grand Prix Malmo 2012 - Draft</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Artist">Blood Artist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Butcher+Ghoul">Butcher Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demonic+Taskmaster">Demonic Taskmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demonlord+of+Ashmouth">Demonlord of Ashmouth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Driver+of+the+Dead">Driver of the Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evernight+Shade">Evernight Shade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gloomwidow">Gloomwidow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Maalfeld+Twins">Maalfeld Twins</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Searchlight+Geist">Searchlight Geist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Timberland+Guide">Timberland Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Undead+Executioner">Undead Executioner</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Angel%27s+Tomb">Angel's Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barter+in+Blood">Barter in Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blessings+of+Nature">Blessings of Nature</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grave+Exchange">Grave Exchange</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Homicidal+Seclusion">Homicidal Seclusion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Human+Frailty">Human Frailty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Joint+Assault">Joint Assault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moonsilver+Spear">Moonsilver Spear</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (19)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aggravate">Aggravate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Angel%27s+Mercy">Angel's Mercy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Banishing+Stroke">Banishing Stroke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bower+Passage">Bower Passage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+to+Serve">Call to Serve</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Commander%27s+Authority">Commander's Authority</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crypt+Creeper">Crypt Creeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Essence+Harvest">Essence Harvest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geist+Snatch">Geist Snatch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghostly+Flicker">Ghostly Flicker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marrow+Bats">Marrow Bats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Natural+End">Natural End</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pathbreaker+Wurm">Pathbreaker Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Polluted+Dead">Polluted Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Predator%27s+Gambit">Predator's Gambit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spectral+Prison">Spectral Prison</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thatcher+Revolt">Thatcher Revolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unhallowed+Pact">Unhallowed Pact</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vanguard%27s+Shield">Vanguard's Shield</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragegpmal12day2x4.dek?x=mtg/daily/eventcoverage/gpmal12/day2&amp;decknum=4">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -818,20 +1005,54 @@ Jon Westberg 2-1 Patrik Thor
 
 Yesterday, my colleague Frank Karsten already wrote a piece about [](/en/events/2012/gpmal12/grand-prix-malmo-day-1-coverage#16)Infinite Reflection. As fate would have it, none other than Czech Platinum-level pro Lukas Jaklovsky drafted a deck that took full advantage of the two copies of the enchantment he got: 
 
-Lukas Jaklovsky 
-
-Grand Prix Malmo 2012 - Draft
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120520000000/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmal12/day2&decknum=5) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120520000000/https://www.wizards.com/magic/mtgdailyeventcoveragegpmal12day2x5.dek?x=mtg/daily/eventcoverage/gpmal12/day2&decknum=5) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>7 &#10;&#10;		<a>Forest</a><br>9 &#10;&#10;		<a>Island</a><br>1 &#10;&#10;		<a>Mountain</a><br><hr>17 lands<br><br>2 &#10;&#10;		<a>Alchemist's Apprentice</a><br>1 &#10;&#10;		<a>Borderland Ranger</a><br>1 &#10;&#10;		<a>Fettergeist</a><br>1 &#10;&#10;		<a>Gloomwidow</a><br>2 &#10;&#10;		<a>Gryff Vanguard</a><br>1 &#10;&#10;		<a>Havengul Skaab</a><br>1 &#10;&#10;		<a>Mad Prophet</a><br>2 &#10;&#10;		<a>Mist Raven</a><br>1 &#10;&#10;		<a>Nettle Swine</a><br>1 &#10;&#10;		<a>Nightshade Peddler</a><br>1 &#10;&#10;		<a>Wolfir Avenger</a><br><hr>14 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Abundant Growth</a><br>2 &#10;&#10;		<a>Crippling Chill</a><br>1 &#10;&#10;		<a>Fleeting Distraction</a><br>1 &#10;&#10;		<a>Ghostly Flicker</a><br>2 &#10;&#10;		<a>Infinite Reflection</a><br>1 &#10;&#10;		<a>Joint Assault</a><br>1 &#10;&#10;		<a>Vessel of Endless Rest</a><br><hr>9 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Lukas Jaklovsky</h2>
+<p class="archive-deck-subtitle">Grand Prix Malmo 2012 - Draft</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Alchemist%27s+Apprentice">Alchemist's Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Borderland+Ranger">Borderland Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fettergeist">Fettergeist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gloomwidow">Gloomwidow</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gryff+Vanguard">Gryff Vanguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Havengul+Skaab">Havengul Skaab</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mad+Prophet">Mad Prophet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mist+Raven">Mist Raven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nettle+Swine">Nettle Swine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nightshade+Peddler">Nightshade Peddler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wolfir+Avenger">Wolfir Avenger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abundant+Growth">Abundant Growth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crippling+Chill">Crippling Chill</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fleeting+Distraction">Fleeting Distraction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghostly+Flicker">Ghostly Flicker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Infinite+Reflection">Infinite Reflection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Joint+Assault">Joint Assault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vessel+of+Endless+Rest">Vessel of Endless Rest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragegpmal12day2x5.dek?x=mtg/daily/eventcoverage/gpmal12/day2&amp;decknum=5">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -840,20 +1061,54 @@ With two each of Mist Raven, Alchemist's Apprentice, and Crippling Chill Jaklovs
 
 Meanwhile, Belgium's Mark Dictus took a more straightforward approach. His black-red turned out to be one of the most aggressive decks I've seen so far. But it isn't lacking in combos, mostly based around Thatcher Revolt: 
 
-Mark Dictus 
-
-Grand Prix Malmo 2012 - Draft
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120520000000/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpmal12/day2&decknum=6) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120520000000/https://www.wizards.com/magic/mtgdailyeventcoveragegpmal12day2x6.dek?x=mtg/daily/eventcoverage/gpmal12/day2&decknum=6) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>41 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>9 &#10;&#10;		<a>Mountain</a><br>8 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Blood Artist</a><br>1 &#10;&#10;		<a>Bloodflow Connoisseur</a><br>2 &#10;&#10;		<a>Crypt Creeper</a><br>1 &#10;&#10;		<a>Driver of the Dead</a><br>1 &#10;&#10;		<a>Fervent Cathar</a><br>1 &#10;&#10;		<a>Hanweir Lancer</a><br>1 &#10;&#10;		<a>Kessig Malcontents</a><br>1 &#10;&#10;		<a>Kruin Striker</a><br>1 &#10;&#10;		<a>Riot Ringleader</a><br>1 &#10;&#10;		<a>Scalding Devil</a><br>1 &#10;&#10;		<a>Soulcage Fiend</a><br>1 &#10;&#10;		<a>Undead Executioner</a><br><hr>13 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Angel's Tomb</a><br>1 &#10;&#10;		<a>Bladed Bracers</a><br>1 &#10;&#10;		<a>Essence Harvest</a><br>2 &#10;&#10;		<a>Guise of Fire</a><br>1 &#10;&#10;		<a>Lightning Prowess</a><br>4 &#10;&#10;		<a>Thatcher Revolt</a><br>1 &#10;&#10;		<a>Vigilante Justice</a><br><hr>11 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Mark Dictus</h2>
+<p class="archive-deck-subtitle">Grand Prix Malmo 2012 - Draft</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (41)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Artist">Blood Artist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodflow+Connoisseur">Bloodflow Connoisseur</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crypt+Creeper">Crypt Creeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Driver+of+the+Dead">Driver of the Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fervent+Cathar">Fervent Cathar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hanweir+Lancer">Hanweir Lancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kessig+Malcontents">Kessig Malcontents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kruin+Striker">Kruin Striker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Riot+Ringleader">Riot Ringleader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Devil">Scalding Devil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soulcage+Fiend">Soulcage Fiend</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Undead+Executioner">Undead Executioner</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Angel%27s+Tomb">Angel's Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bladed+Bracers">Bladed Bracers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Essence+Harvest">Essence Harvest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Guise+of+Fire">Guise of Fire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Prowess">Lightning Prowess</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thatcher+Revolt">Thatcher Revolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vigilante+Justice">Vigilante Justice</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragegpmal12day2x6.dek?x=mtg/daily/eventcoverage/gpmal12/day2&amp;decknum=6">Download Magic Online deck</a></p>
+</section>
 
   
  

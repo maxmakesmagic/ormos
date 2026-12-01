@@ -143,109 +143,64 @@ Total Deck Cost: 17 Tickets
 
  
 
-#### Dragon War – Intet 1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-3 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 2 [Body Double](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 4 [Coiling Oracle](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 4 [Intet, the Dreamer](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 4 [Looter il-Kor](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 3 [Simic Sky Swallower](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 
-
-##### Sorcery (4)
-
-4 [Compulsive Research](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### Instant (3)
-
-3 [Careful Consideration](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### Artifact (8)
-
-4 [Gruul Signet](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BSignet%5D) 4 [Prismatic Lens](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### Enchantment (3)
-
-3 [Confiscate](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 
-
-##### Land (22)
-
-1 [Forest](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gruul Turf](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D) 12 [Island](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Izzet Boilerworks](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 1 [Mountain](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Simic Growth Chamber](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Blue (16)
-
-2 [Body Double](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 4 [Looter il-Kor](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Compulsive Research](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 3 [Confiscate](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 3 [Careful Consideration](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### Multi colored (14)
-
-3 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 4 [Coiling Oracle](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 4 [Intet, the Dreamer](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 3 [Simic Sky Swallower](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 
-
-##### Colorless (30)
-
-1 [Forest](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gruul Turf](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D) 12 [Island](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Izzet Boilerworks](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 1 [Mountain](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Simic Growth Chamber](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Gruul Signet](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BSignet%5D) 4 [Prismatic Lens](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-60 Cards 
-
-##### 2 (16)
-
-4 [Coiling Oracle](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 4 [Looter il-Kor](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Gruul Signet](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BSignet%5D) 4 [Prismatic Lens](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### 3 (4)
-
-4 [Compulsive Research](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### 4 (3)
-
-3 [Careful Consideration](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### 5 (2)
-
-2 [Body Double](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 
-
-##### 6 (10)
-
-3 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 4 [Intet, the Dreamer](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 3 [Confiscate](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 
-
-##### 7 (3)
-
-3 [Simic Sky Swallower](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 
-
-38 Cards 
-
-##### Common (38)
-
-1 [Forest](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Island](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Coiling Oracle](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 4 [Looter il-Kor](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Compulsive Research](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 4 [Gruul Signet](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BSignet%5D) 4 [Prismatic Lens](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### Uncommon (12)
-
-1 [Gruul Turf](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D) 1 [Izzet Boilerworks](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 2 [Simic Growth Chamber](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 2 [Body Double](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 3 [Confiscate](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 3 [Careful Consideration](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### Rare (10)
-
-3 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 4 [Intet, the Dreamer](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 3 [Simic Sky Swallower](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070806000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coiling+Oracle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Compulsive+Research)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Sky+Swallower)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Sky+Swallower)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Looter+il-Kor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Looter+il-Kor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Careful+Consideration)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Gruul Turf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Izzet Boilerworks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Simic Growth Chamber";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Niv-Mizzet, the Firemind";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Body Double";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Coiling Oracle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Intet, the Dreamer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Looter il-Kor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Simic Sky Swallower";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Compulsive Research";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Confiscate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gruul Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Careful Consideration";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Prismatic Lens";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="dragon_war__intet_">
+<h2>Dragon War – Intet 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D">Niv-Mizzet, the Firemind</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D">Body Double</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D">Coiling Oracle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D">Intet, the Dreamer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D">Looter il-Kor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D">Simic Sky Swallower</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D">Compulsive Research</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D">Careful Consideration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BSignet%5D">Gruul Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D">Prismatic Lens</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D">Confiscate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D">Gruul Turf</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D">Izzet Boilerworks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D">Simic Growth Chamber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Game 1: Waterdonkey (Mono-Red Suspend)  
  He gets double [Epochrasite](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epochrasite) going, with a suspended [Greater Gargadon](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) and a [Rift Elemental](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Elemental) on the board. I get down Intet and Niv-Mizzet, and the last turn comes down to him either having a [Rift Bolt](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt) or a [Fury Charm](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fury+Charm) (I had seen one of each). I choose to double-block his Gargadon with my guys, and he hits me down to 3 with his [Epochrasite](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epochrasite)s. Unfortunately, he has the [Rift Bolt](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt), and I die. If he had the [Fury Charm](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fury+Charm), I would have won this game.  
@@ -280,109 +235,65 @@ Out: 2 [Confiscate](https://web.archive.org/web/20070806000000/https://gatherer.
 
  
 
-#### Dragon War – Intet 2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-2 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 3 [Body Double](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 4 [Coiling Oracle](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 4 [Intet, the Dreamer](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 4 [Looter il-Kor](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 3 [Simic Sky Swallower](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 
-
-##### Sorcery (4)
-
-4 [Compulsive Research](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### Instant (6)
-
-3 [Evacuation](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvacuation%5D) 3 [Careful Consideration](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### Artifact (7)
-
-3 [Gruul Signet](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BSignet%5D) 4 [Prismatic Lens](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### Enchantment (1)
-
-1 [Confiscate](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 
-
-##### Land (22)
-
-1 [Forest](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gruul Turf](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D) 12 [Island](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Izzet Boilerworks](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 1 [Mountain](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Simic Growth Chamber](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Blue (18)
-
-3 [Body Double](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 4 [Looter il-Kor](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Compulsive Research](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 1 [Confiscate](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 3 [Evacuation](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvacuation%5D) 3 [Careful Consideration](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### Multi colored (13)
-
-2 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 4 [Coiling Oracle](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 4 [Intet, the Dreamer](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 3 [Simic Sky Swallower](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 
-
-##### Colorless (29)
-
-1 [Forest](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gruul Turf](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D) 12 [Island](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Izzet Boilerworks](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 1 [Mountain](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Simic Growth Chamber](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Gruul Signet](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BSignet%5D) 4 [Prismatic Lens](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-60 Cards 
-
-##### 2 (15)
-
-4 [Coiling Oracle](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 4 [Looter il-Kor](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 3 [Gruul Signet](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BSignet%5D) 4 [Prismatic Lens](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### 3 (4)
-
-4 [Compulsive Research](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### 4 (3)
-
-3 [Careful Consideration](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### 5 (6)
-
-3 [Body Double](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 3 [Evacuation](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvacuation%5D) 
-
-##### 6 (7)
-
-2 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 4 [Intet, the Dreamer](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 1 [Confiscate](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 
-
-##### 7 (3)
-
-3 [Simic Sky Swallower](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 
-
-38 Cards 
-
-##### Common (37)
-
-1 [Forest](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Island](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Coiling Oracle](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 4 [Looter il-Kor](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Compulsive Research](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 3 [Gruul Signet](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BSignet%5D) 4 [Prismatic Lens](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### Uncommon (11)
-
-1 [Gruul Turf](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D) 1 [Izzet Boilerworks](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 2 [Simic Growth Chamber](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 3 [Body Double](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 1 [Confiscate](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 3 [Careful Consideration](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### Rare (12)
-
-2 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 4 [Intet, the Dreamer](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 3 [Simic Sky Swallower](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 3 [Evacuation](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvacuation%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070806000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Compulsive+Research)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coiling+Oracle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Compulsive+Research)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Compulsive+Research)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Gruul Turf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Izzet Boilerworks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Simic Growth Chamber";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Niv-Mizzet, the Firemind";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Body Double";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Coiling Oracle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Intet, the Dreamer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Looter il-Kor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Simic Sky Swallower";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Compulsive Research";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Confiscate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Evacuation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gruul Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Careful Consideration";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Prismatic Lens";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="dragon_war__intet_">
+<h2>Dragon War – Intet 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D">Niv-Mizzet, the Firemind</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D">Body Double</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D">Coiling Oracle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D">Intet, the Dreamer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D">Looter il-Kor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D">Simic Sky Swallower</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D">Compulsive Research</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvacuation%5D">Evacuation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D">Careful Consideration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BSignet%5D">Gruul Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D">Prismatic Lens</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D">Confiscate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D">Gruul Turf</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D">Izzet Boilerworks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D">Simic Growth Chamber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Game 6: ThatDavidDude (Blue-Red Izzet)  
  A timely [Evacuation](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evacuation) takes out his board of [Thick-Skinned Goblin](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thick-Skinned+Goblin), [Gelectrode](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode) and [Hunted Phantasm](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Phantasm), allowing me to [Body Double](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Body+Double) Intet (which is [Blaze](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze)d) and then drop another Intet (hardcast) and Niv-Mizzet in the following turn. He concedes.  
@@ -413,113 +324,66 @@ Out: 1 [Coiling Oracle](https://web.archive.org/web/20070806000000/https://gathe
 
  
 
-#### Dragon War – Intet 3
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-3 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 3 [Body Double](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 3 [Coiling Oracle](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 3 [Intet, the Dreamer](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 4 [Looter il-Kor](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 3 [Simic Sky Swallower](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 1 [Tidespout Tyrant](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidespout%5D+%5BTyrant%5D) 
-
-##### Sorcery (4)
-
-4 [Compulsive Research](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### Instant (6)
-
-3 [Evacuation](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvacuation%5D) 3 [Careful Consideration](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### Artifact (7)
-
-3 [Gruul Signet](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BSignet%5D) 4 [Prismatic Lens](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### Enchantment (1)
-
-1 [Confiscate](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 
-
-##### Land (22)
-
-1 [Forest](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gruul Turf](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D) 12 [Island](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Izzet Boilerworks](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 1 [Mountain](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Simic Growth Chamber](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Blue (19)
-
-3 [Body Double](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 4 [Looter il-Kor](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 1 [Tidespout Tyrant](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidespout%5D+%5BTyrant%5D) 4 [Compulsive Research](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 1 [Confiscate](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 3 [Evacuation](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvacuation%5D) 3 [Careful Consideration](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### Multi colored (12)
-
-3 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 3 [Coiling Oracle](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 3 [Intet, the Dreamer](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 3 [Simic Sky Swallower](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 
-
-##### Colorless (29)
-
-1 [Forest](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gruul Turf](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D) 12 [Island](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Izzet Boilerworks](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 1 [Mountain](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Simic Growth Chamber](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Gruul Signet](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BSignet%5D) 4 [Prismatic Lens](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-60 Cards 
-
-##### 2 (14)
-
-3 [Coiling Oracle](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 4 [Looter il-Kor](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 3 [Gruul Signet](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BSignet%5D) 4 [Prismatic Lens](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### 3 (4)
-
-4 [Compulsive Research](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### 4 (3)
-
-3 [Careful Consideration](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### 5 (6)
-
-3 [Body Double](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 3 [Evacuation](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvacuation%5D) 
-
-##### 6 (7)
-
-3 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 3 [Intet, the Dreamer](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 1 [Confiscate](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 
-
-##### 7 (3)
-
-3 [Simic Sky Swallower](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 
-
-##### 8 (1)
-
-1 [Tidespout Tyrant](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidespout%5D+%5BTyrant%5D) 
-
-38 Cards 
-
-##### Common (36)
-
-1 [Forest](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Island](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Coiling Oracle](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 4 [Looter il-Kor](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Compulsive Research](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 3 [Gruul Signet](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BSignet%5D) 4 [Prismatic Lens](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### Uncommon (11)
-
-1 [Gruul Turf](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D) 1 [Izzet Boilerworks](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 2 [Simic Growth Chamber](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 3 [Body Double](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 1 [Confiscate](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 3 [Careful Consideration](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### Rare (13)
-
-3 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 3 [Intet, the Dreamer](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 3 [Simic Sky Swallower](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 1 [Tidespout Tyrant](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidespout%5D+%5BTyrant%5D) 3 [Evacuation](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvacuation%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070806000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prismatic+Lens)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gruul+Turf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gruul+Signet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Intet%2C+the+Dreamer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Compulsive+Research)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Body+Double)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Gruul Turf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Izzet Boilerworks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Simic Growth Chamber";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Niv-Mizzet, the Firemind";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Body Double";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Coiling Oracle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Intet, the Dreamer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Looter il-Kor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Simic Sky Swallower";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tidespout Tyrant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Compulsive Research";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Confiscate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Evacuation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gruul Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Careful Consideration";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Prismatic Lens";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="dragon_war__intet_">
+<h2>Dragon War – Intet 3</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D">Niv-Mizzet, the Firemind</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D">Body Double</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D">Coiling Oracle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D">Intet, the Dreamer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D">Looter il-Kor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D">Simic Sky Swallower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidespout%5D+%5BTyrant%5D">Tidespout Tyrant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D">Compulsive Research</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvacuation%5D">Evacuation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D">Careful Consideration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BSignet%5D">Gruul Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D">Prismatic Lens</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D">Confiscate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D">Gruul Turf</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D">Izzet Boilerworks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D">Simic Growth Chamber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Game 11: LostSymphonies (Mono-Green Aggro)  
  I get run over by Elves, [Nantuko Shaman](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shaman), and [Mwonvuli Acid-Moss](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mwonvuli+Acid-Moss). He finishes me off with [Aurochs Herd](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aurochs+Herd) just as I'm about to stabilize.  

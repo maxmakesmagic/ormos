@@ -89,97 +89,63 @@ The nice thing about Rats is they’re easy to come by. There’s no such thing 
 
 I couldn’t help but include a couple of [Soul Link](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Link)s in the deck (and weaken the mana base to accommodate them). They’re intended to be slapped on your [Crypt Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Rats) or [Infected Vermin](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infected+Vermin) so that when you set them off, you gain oodles of life. Spirit Link would do much the same thing (at a fraction of the cost), but [Spirit Link](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Link) isn’t black, is it?
 
-#### Rat-a-Tat-Tat
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Chittering Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChittering%5D+%5BRats%5D) 4 [Crypt Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BRats%5D) 3 [Earsplitting Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarsplitting%5D+%5BRats%5D) 2 [Infected Vermin](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfected%5D+%5BVermin%5D) 4 [Ravenous Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Razortooth Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazortooth%5D+%5BRats%5D) 4 [Swarm of Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BRats%5D) 
-
-##### Sorcery (2)
-
-2 [Aphetto Dredging](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BDredging%5D) 
-
-##### Instant (1)
-
-1 [Shade's Breath](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShade%5D+%5BBreath%5D) 
-
-##### Artifact (6)
-
-2 [Banshee's Blade](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanshee%5D+%5BBlade%5D) 3 [Skullclamp](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 1 [Specter's Shroud](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpecter%5D+%5BShroud%5D) 
-
-##### Enchantment (2)
-
-2 [Soul Link](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BLink%5D) 
-
-##### Land (24)
-
-16 [Swamp](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Dromar's Cavern](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Tainted Field](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BField%5D) 
-
-60 Cards 
-
-##### Black (28)
-
-4 [Chittering Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChittering%5D+%5BRats%5D) 4 [Crypt Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BRats%5D) 3 [Earsplitting Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarsplitting%5D+%5BRats%5D) 2 [Infected Vermin](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfected%5D+%5BVermin%5D) 4 [Ravenous Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Razortooth Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazortooth%5D+%5BRats%5D) 4 [Swarm of Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BRats%5D) 2 [Aphetto Dredging](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BDredging%5D) 1 [Shade's Breath](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShade%5D+%5BBreath%5D) 
-
-##### Multi colored (2)
-
-2 [Soul Link](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BLink%5D) 
-
-##### Colorless (30)
-
-16 [Swamp](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Dromar's Cavern](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Tainted Field](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BField%5D) 2 [Banshee's Blade](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanshee%5D+%5BBlade%5D) 3 [Skullclamp](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 1 [Specter's Shroud](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpecter%5D+%5BShroud%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Skullclamp](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 
-
-##### 2 (12)
-
-4 [Ravenous Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Swarm of Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BRats%5D) 2 [Banshee's Blade](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanshee%5D+%5BBlade%5D) 1 [Shade's Breath](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShade%5D+%5BBreath%5D) 1 [Specter's Shroud](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpecter%5D+%5BShroud%5D) 
-
-##### 3 (16)
-
-4 [Chittering Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChittering%5D+%5BRats%5D) 4 [Crypt Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BRats%5D) 2 [Infected Vermin](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfected%5D+%5BVermin%5D) 4 [Razortooth Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazortooth%5D+%5BRats%5D) 2 [Soul Link](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BLink%5D) 
-
-##### 4 (5)
-
-3 [Earsplitting Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarsplitting%5D+%5BRats%5D) 2 [Aphetto Dredging](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BDredging%5D) 
-
-36 Cards 
-
-##### Common (35)
-
-16 [Swamp](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Chittering Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChittering%5D+%5BRats%5D) 3 [Earsplitting Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarsplitting%5D+%5BRats%5D) 4 [Ravenous Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Razortooth Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazortooth%5D+%5BRats%5D) 2 [Aphetto Dredging](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BDredging%5D) 2 [Soul Link](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BLink%5D) 
-
-##### Uncommon (25)
-
-2 [Dromar's Cavern](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Tainted Field](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BField%5D) 4 [Crypt Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BRats%5D) 2 [Infected Vermin](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfected%5D+%5BVermin%5D) 4 [Swarm of Rats](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BRats%5D) 2 [Banshee's Blade](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanshee%5D+%5BBlade%5D) 1 [Shade's Breath](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShade%5D+%5BBreath%5D) 3 [Skullclamp](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 1 [Specter's Shroud](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpecter%5D+%5BShroud%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullclamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Infected+Vermin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Link)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Link)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullclamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dromar's Cavern";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tainted Field";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chittering Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Crypt Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Earsplitting Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Infected Vermin";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Razortooth Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Swarm of Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aphetto Dredging";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Banshee's Blade";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Shade's Breath";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Skullclamp";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Soul Link";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Specter's Shroud";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="rat-a-tat-tat">
+<h2>Rat-a-Tat-Tat</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChittering%5D+%5BRats%5D">Chittering Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BRats%5D">Crypt Rats</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarsplitting%5D+%5BRats%5D">Earsplitting Rats</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfected%5D+%5BVermin%5D">Infected Vermin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazortooth%5D+%5BRats%5D">Razortooth Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BRats%5D">Swarm of Rats</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BDredging%5D">Aphetto Dredging</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShade%5D+%5BBreath%5D">Shade's Breath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanshee%5D+%5BBlade%5D">Banshee's Blade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D">Skullclamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpecter%5D+%5BShroud%5D">Specter's Shroud</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BLink%5D">Soul Link</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D">Dromar's Cavern</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BField%5D">Tainted Field</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I dedicate that deck to the Albany River Rats, the minor league hockey team of the Stanley Cup Champion New Jersey Devils. See the connection: Rats – Devils – EVIL!!! Go River Rats!
 
@@ -199,109 +165,60 @@ Besides the Cloak and Hoversail, I threw in a [Fireshrieker](https://web.archive
 
 There’s another consideration in the deck: Dealing with your own sacrifices to the Harvester. I threw in some [Myr Retriever](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever)s to help with that. Sac one and you can get back a [Vault of Whispers](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+of+Whispers) or [Leaden Myr](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr) you had sacrificed previously. Get double-Retriever going and you’ve stabilized your sacrifices. And I hate to sound like a broken record, to sound like a broken record, to sound like a broken record, but [Grave Pact](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact) is perfect for this situation. Turn your loss into your gain (or at least into your opponent’s loss too.) This week, Anthony, Brian, and I have all said that [Grave Pact](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact) is one of our favorite cards. Maybe it’s not Black Week—maybe it’s [Grave Pact](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact) Week!
 
-#### Cloak and Dagger
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-2 [Cabal Executioner](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BExecutioner%5D) 4 [Greater Harvester](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BHarvester%5D) 1 [Ebonblade Reaper](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEbonblade%5D+%5BReaper%5D) 4 [Headhunter](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 2 [Hollow Specter](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 4 [Leaden Myr](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 3 [Myr Retriever](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 1 [Phage the Untouchable](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 1 [Scion of Darkness](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BDarkness%5D) 1 [Woebearer](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoebearer%5D) 
-
-##### Sorcery (1)
-
-1 [Diabolic Tutor](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Artifact (9)
-
-1 [Fireshrieker](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireshrieker%5D) 1 [Loxodon Warhammer](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 3 [Neurok Hoversail](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BHoversail%5D) 4 [Whispersilk Cloak](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispersilk%5D+%5BCloak%5D) 
-
-##### Enchantment (3)
-
-3 [Grave Pact](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 
-
-##### Land (24)
-
-16 [Swamp](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Barren Moor](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D) 4 [Vault of Whispers](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 
-
-60 Cards 
-
-##### Black (20)
-
-2 [Cabal Executioner](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BExecutioner%5D) 4 [Greater Harvester](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BHarvester%5D) 1 [Ebonblade Reaper](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEbonblade%5D+%5BReaper%5D) 4 [Headhunter](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 2 [Hollow Specter](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Phage the Untouchable](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 1 [Scion of Darkness](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BDarkness%5D) 1 [Woebearer](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoebearer%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Grave Pact](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 
-
-##### Colorless (40)
-
-16 [Swamp](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Barren Moor](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D) 4 [Vault of Whispers](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Leaden Myr](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 3 [Myr Retriever](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 1 [Fireshrieker](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireshrieker%5D) 1 [Loxodon Warhammer](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 3 [Neurok Hoversail](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BHoversail%5D) 4 [Whispersilk Cloak](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispersilk%5D+%5BCloak%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Neurok Hoversail](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BHoversail%5D) 
-
-##### 2 (11)
-
-4 [Headhunter](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 4 [Leaden Myr](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 3 [Myr Retriever](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 
-
-##### 3 (9)
-
-1 [Ebonblade Reaper](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEbonblade%5D+%5BReaper%5D) 2 [Hollow Specter](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Fireshrieker](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireshrieker%5D) 1 [Loxodon Warhammer](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 4 [Whispersilk Cloak](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispersilk%5D+%5BCloak%5D) 
-
-##### 4 (6)
-
-2 [Cabal Executioner](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BExecutioner%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Grave Pact](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 
-
-##### 5 (5)
-
-4 [Greater Harvester](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BHarvester%5D) 1 [Woebearer](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoebearer%5D) 
-
-##### 7 (1)
-
-1 [Phage the Untouchable](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 
-
-##### 8 (1)
-
-1 [Scion of Darkness](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BDarkness%5D) 
-
-36 Cards 
-
-##### Common (27)
-
-16 [Swamp](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Vault of Whispers](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Leaden Myr](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 3 [Neurok Hoversail](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BHoversail%5D) 
-
-##### Uncommon (20)
-
-4 [Barren Moor](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D) 2 [Cabal Executioner](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BExecutioner%5D) 4 [Headhunter](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 3 [Myr Retriever](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 1 [Woebearer](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoebearer%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 1 [Fireshrieker](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireshrieker%5D) 4 [Whispersilk Cloak](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispersilk%5D+%5BCloak%5D) 
-
-##### Rare (12)
-
-4 [Greater Harvester](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BHarvester%5D) 1 [Ebonblade Reaper](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEbonblade%5D+%5BReaper%5D) 2 [Hollow Specter](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Scion of Darkness](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BDarkness%5D) 3 [Grave Pact](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 1 [Loxodon Warhammer](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### Mythic (1)
-
-1 [Phage the Untouchable](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Neurok+Hoversail)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grave+Pact)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scion+of+Darkness)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Harvester)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Headhunter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Harvester)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Barren Moor";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vault of Whispers";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cabal Executioner";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Greater Harvester";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ebonblade Reaper";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Headhunter";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hollow Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Leaden Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Myr Retriever";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Phage the Untouchable";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scion of Darkness";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Woebearer";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fireshrieker";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Grave Pact";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Loxodon Warhammer";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Neurok Hoversail";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Whispersilk Cloak";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="cloak_and_dagger">
+<h2>Cloak and Dagger</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BExecutioner%5D">Cabal Executioner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BHarvester%5D">Greater Harvester</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEbonblade%5D+%5BReaper%5D">Ebonblade Reaper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D">Headhunter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D">Hollow Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D">Leaden Myr</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D">Myr Retriever</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D">Phage the Untouchable</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BDarkness%5D">Scion of Darkness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoebearer%5D">Woebearer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireshrieker%5D">Fireshrieker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D">Loxodon Warhammer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BHoversail%5D">Neurok Hoversail</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispersilk%5D+%5BCloak%5D">Whispersilk Cloak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D">Grave Pact</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D">Barren Moor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D">Vault of Whispers</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### The Blackest Card of All Time
 
@@ -313,101 +230,55 @@ Keep in mind this is not what afflicted Tom Hanks in the Oscar-snubbed cinematic
 
 [Death Cloud](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) is not nice. It is very, very wrong. The massive discard interacts repugnantly with [Megrim](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim). Blowing up all your opponent’s lands means the old-school [Howling Mine](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine)-[Underworld Dreams](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Dreams) combo will eat away at her life total as she struggles to rebuild her side of the board. ([Underworld Dreams](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Dreams) hasn’t made a lot of noise since its rebirth in *Eighth Edition*, but it’s my personal tech to combat [Skullclamp](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp).) Even better, since you should have mana sources remaining, that’s a great opportunity to use that Words-Grimoire combo again. With [Megrim](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim) in play. I’m going to hell for this deck.
 
-#### Clouded Judgment
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-2 [Blazing Specter](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BSpecter%5D) 2 [Lavaborn Muse](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 
-
-##### Sorcery (8)
-
-4 [Death Cloud](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BCloud%5D) 4 [Wrench Mind](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrench%5D+%5BMind%5D) 
-
-##### Artifact (15)
-
-4 [Geth's Grimoire](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BGrimoire%5D) 3 [Howling Mine](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Necrogen Spellbomb](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### Enchantment (9)
-
-3 [Megrim](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 2 [Underworld Dreams](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D) 4 [Words of Waste](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWaste%5D) 
-
-##### Land (24)
-
-17 [Swamp](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Sulfurous Springs](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Tainted Peak](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 
-
-60 Cards 
-
-##### Black (17)
-
-4 [Death Cloud](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BCloud%5D) 3 [Megrim](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 2 [Underworld Dreams](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D) 4 [Words of Waste](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWaste%5D) 4 [Wrench Mind](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrench%5D+%5BMind%5D) 
-
-##### Red (2)
-
-2 [Lavaborn Muse](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 
-
-##### Multi colored (2)
-
-2 [Blazing Specter](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BSpecter%5D) 
-
-##### Colorless (39)
-
-17 [Swamp](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Sulfurous Springs](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Tainted Peak](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 4 [Geth's Grimoire](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BGrimoire%5D) 3 [Howling Mine](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Necrogen Spellbomb](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Necrogen Spellbomb](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 
-
-##### 2 (11)
-
-3 [Howling Mine](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 4 [Wrench Mind](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrench%5D+%5BMind%5D) 
-
-##### 3 (13)
-
-4 [Death Cloud](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BCloud%5D) 3 [Megrim](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 2 [Underworld Dreams](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D) 4 [Words of Waste](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWaste%5D) 
-
-##### 4 (8)
-
-2 [Blazing Specter](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BSpecter%5D) 2 [Lavaborn Muse](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 4 [Geth's Grimoire](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BGrimoire%5D) 
-
-36 Cards 
-
-##### Common (25)
-
-17 [Swamp](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Necrogen Spellbomb](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 4 [Wrench Mind](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrench%5D+%5BMind%5D) 
-
-##### Uncommon (19)
-
-4 [Tainted Peak](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 2 [Blazing Specter](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BSpecter%5D) 4 [Geth's Grimoire](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BGrimoire%5D) 3 [Megrim](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 2 [Underworld Dreams](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D) 
-
-##### Rare (16)
-
-3 [Sulfurous Springs](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 2 [Lavaborn Muse](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 4 [Death Cloud](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BCloud%5D) 3 [Howling Mine](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Words of Waste](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWaste%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underworld+Dreams)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necrogen+Spellbomb)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blazing+Specter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tainted Peak";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blazing Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lavaborn Muse";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Death Cloud";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Geth's Grimoire";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Howling Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Megrim";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Necrogen Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Talisman of Indulgence";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underworld Dreams";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Words of Waste";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Wrench Mind";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="clouded_judgment">
+<h2>Clouded Judgment</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BSpecter%5D">Blazing Specter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D">Lavaborn Muse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BCloud%5D">Death Cloud</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrench%5D+%5BMind%5D">Wrench Mind</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BGrimoire%5D">Geth's Grimoire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D">Howling Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D">Necrogen Spellbomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D">Talisman of Indulgence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D">Megrim</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D">Underworld Dreams</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWaste%5D">Words of Waste</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D">Tainted Peak</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The sickening analog to [Words of Waste](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Words+of+Waste) and [Geth’s Grimoire](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geth%E2%80%99s+Grimoire) is [Words of Worship](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Words+of+Worship) and [Well of Lost Dreams](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Well+of+Lost+Dreams), first suggested to me by Zach Davis. Mark Rosewater was right after all: Any color can be evil.
 

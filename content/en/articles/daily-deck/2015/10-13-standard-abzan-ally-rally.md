@@ -79,114 +79,66 @@ You also need a way to bring all of your Allies back to the battlefield at once.
 
 This is a pretty cool combo deck that can win games from different angles. Congrats to Josh for his IQ Top 4.
 
-#### Josh Bartling's Abzan Ally Rally
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Kalastria Healer](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHealer%5D) 4 [Zulaport Cutthroat](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZulaport%5D+%5BCutthroat%5D) 2 [Drana, Liberator of Malakir](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D) 3 [Kor Bladewhirl](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 3 [Lantern Scout](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BScout%5D) 2 [Den Protector](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 2 [Grim Haruspex](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BHaruspex%5D) 3 [Nantuko Husk](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 
-
-##### Sorcery (4)
-
-4 [Gather the Pack](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BPack%5D) 
-
-##### Instant (10)
-
-4 [Collected Company](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollected%5D+%5BCompany%5D) 4 [Rally the Ancestors](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BAncestors%5D) 2 [Murderous Cut](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 
-
-##### Land (23)
-
-4 [Sandsteppe Citadel](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 2 [Scoured Barrens](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D) 4 [Windswept Heath](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 3 [Plains](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Forest](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Caves of Koilos](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 3 [Llanowar Wastes](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Smothering Abomination](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmothering%5D+%5BAbomination%5D) 2 [March from the Tomb](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bfrom%5D+%5Bthe%5D+%5BTomb%5D) 3 [Surge of Righteousness](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5Bof%5D+%5BRighteousness%5D) 2 [Virulent Plague](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BPlague%5D) 1 [Gurmag Angler](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGurmag%5D+%5BAngler%5D) 1 [Brutal Hordechief](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BHordechief%5D) 3 [Duress](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### White (13)
-
-3 [Kor Bladewhirl](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 3 [Lantern Scout](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BScout%5D) 4 [Rally the Ancestors](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BAncestors%5D) 3 [Surge of Righteousness](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5Bof%5D+%5BRighteousness%5D) 
-
-##### Black (24)
-
-4 [Kalastria Healer](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHealer%5D) 4 [Zulaport Cutthroat](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZulaport%5D+%5BCutthroat%5D) 2 [Drana, Liberator of Malakir](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D) 2 [Murderous Cut](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 2 [Grim Haruspex](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BHaruspex%5D) 3 [Nantuko Husk](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 2 [Virulent Plague](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BPlague%5D) 1 [Gurmag Angler](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGurmag%5D+%5BAngler%5D) 1 [Brutal Hordechief](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BHordechief%5D) 3 [Duress](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Green (10)
-
-4 [Gather the Pack](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BPack%5D) 2 [Den Protector](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 4 [Collected Company](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollected%5D+%5BCompany%5D) 
-
-##### Multi colored (2)
-
-2 [March from the Tomb](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bfrom%5D+%5Bthe%5D+%5BTomb%5D) 
-
-##### Colorless (26)
-
-4 [Sandsteppe Citadel](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 2 [Scoured Barrens](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D) 4 [Windswept Heath](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 3 [Plains](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Forest](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Caves of Koilos](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 3 [Llanowar Wastes](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 3 [Smothering Abomination](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmothering%5D+%5BAbomination%5D) 
-
-75 Cards 
-
-##### 1 (3)
-
-3 [Duress](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### 2 (24)
-
-4 [Kalastria Healer](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHealer%5D) 4 [Zulaport Cutthroat](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZulaport%5D+%5BCutthroat%5D) 3 [Kor Bladewhirl](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 4 [Gather the Pack](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BPack%5D) 2 [Den Protector](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 4 [Rally the Ancestors](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BAncestors%5D) 3 [Surge of Righteousness](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5Bof%5D+%5BRighteousness%5D) 
-
-##### 3 (12)
-
-2 [Drana, Liberator of Malakir](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D) 3 [Lantern Scout](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BScout%5D) 2 [Grim Haruspex](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BHaruspex%5D) 3 [Nantuko Husk](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 2 [Virulent Plague](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BPlague%5D) 
-
-##### 4 (8)
-
-4 [Collected Company](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollected%5D+%5BCompany%5D) 3 [Smothering Abomination](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmothering%5D+%5BAbomination%5D) 1 [Brutal Hordechief](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BHordechief%5D) 
-
-##### 5 (4)
-
-2 [Murderous Cut](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 2 [March from the Tomb](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bfrom%5D+%5Bthe%5D+%5BTomb%5D) 
-
-##### 7 (1)
-
-1 [Gurmag Angler](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGurmag%5D+%5BAngler%5D) 
-
-52 Cards 
-
-##### Common (19)
-
-4 [Kalastria Healer](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHealer%5D) 2 [Scoured Barrens](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D) 3 [Nantuko Husk](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 3 [Plains](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Forest](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gurmag Angler](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGurmag%5D+%5BAngler%5D) 3 [Duress](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Uncommon (22)
-
-4 [Zulaport Cutthroat](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZulaport%5D+%5BCutthroat%5D) 3 [Kor Bladewhirl](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 4 [Gather the Pack](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BPack%5D) 4 [Sandsteppe Citadel](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 2 [Murderous Cut](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 3 [Surge of Righteousness](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5Bof%5D+%5BRighteousness%5D) 2 [Virulent Plague](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BPlague%5D) 
-
-##### Rare (27)
-
-3 [Lantern Scout](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BScout%5D) 2 [Den Protector](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 4 [Collected Company](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollected%5D+%5BCompany%5D) 4 [Rally the Ancestors](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BAncestors%5D) 2 [Grim Haruspex](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BHaruspex%5D) 4 [Caves of Koilos](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 3 [Llanowar Wastes](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 3 [Smothering Abomination](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmothering%5D+%5BAbomination%5D) 2 [March from the Tomb](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bfrom%5D+%5Bthe%5D+%5BTomb%5D) 
-
-##### Mythic (7)
-
-2 [Drana, Liberator of Malakir](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D) 4 [Windswept Heath](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 1 [Brutal Hordechief](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BHordechief%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kalastria+Healer)
-
-[Deal Another Hand](https://web.archive.org/web/20151013000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kalastria+Healer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gather+the+Pack)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lantern+Scout)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murderous+Cut)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sandsteppe+Citadel)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kalastria Healer";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Zulaport Cutthroat";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Drana, Liberator of Malakir";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kor Bladewhirl";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lantern Scout";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gather the Pack";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Den Protector";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Collected Company";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rally the Ancestors";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sandsteppe Citadel";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Murderous Cut";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Scoured Barrens";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grim Haruspex";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Windswept Heath";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nantuko Husk";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Caves of Koilos";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Smothering Abomination";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"March from the Tomb";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Surge of Righteousness";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Virulent Plague";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gurmag Angler";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Brutal Hordechief";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="josh_bartlings_abzan_ally_rally">
+<h2>Josh Bartling's Abzan Ally Rally</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHealer%5D">Kalastria Healer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZulaport%5D+%5BCutthroat%5D">Zulaport Cutthroat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D">Drana, Liberator of Malakir</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D">Kor Bladewhirl</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BScout%5D">Lantern Scout</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D">Den Protector</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BHaruspex%5D">Grim Haruspex</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D">Nantuko Husk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BPack%5D">Gather the Pack</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollected%5D+%5BCompany%5D">Collected Company</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BAncestors%5D">Rally the Ancestors</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D">Murderous Cut</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D">Sandsteppe Citadel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D">Scoured Barrens</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D">Caves of Koilos</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmothering%5D+%5BAbomination%5D">Smothering Abomination</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bfrom%5D+%5Bthe%5D+%5BTomb%5D">March from the Tomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5Bof%5D+%5BRighteousness%5D">Surge of Righteousness</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BPlague%5D">Virulent Plague</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGurmag%5D+%5BAngler%5D">Gurmag Angler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BHordechief%5D">Brutal Hordechief</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

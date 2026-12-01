@@ -85,18 +85,51 @@ render_recovery:
   - Trigon of Corruption
   occurrences: 19
 ---
-Pierluigi Aceto's Winning Deck 
-
-Scars of Mirrodin Booster Draft - 1st Place - 2010 Grand Prix–Florence
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20110208024248/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/593&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td colspan="2">&#10;                    <p>Main Deck</p>&#10;                    <p>40 cards&#10;														</p>&#10;                  </td>&#10;                </tr>&#10;                <tr>&#10;                  <td>6 &#10;&#10;		<a>Forest</a><br>11 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br><br>1 &#10;&#10;		<a>Blackcleave Goblin</a><br>1 &#10;&#10;		<a>Blight Mamba</a><br>1 &#10;&#10;		<a>Corpse Cur</a><br>2 &#10;&#10;		<a>Cystbearer</a><br>1 &#10;&#10;		<a>Fume Spitter</a><br>2 &#10;&#10;		<a>Ichorclaw Myr</a><br>1 &#10;&#10;		<a>Moriok Replica</a><br>1 &#10;&#10;		<a>Necropede</a><br>3 &#10;&#10;		<a>Plague Stinger</a><br>1 &#10;&#10;		<a>Sylvok Replica</a><br>1 &#10;&#10;		<a>Vector Asp</a><br><hr>15 creatures</td>&#10;                  <td>2 &#10;&#10;		<a>Grasp of Darkness</a><br>1 &#10;&#10;		<a>Heavy Arbalest</a><br>2 &#10;&#10;		<a>Instill Infection</a><br>1 &#10;&#10;		<a>Strider Harness</a><br>1 &#10;&#10;		<a>Tel-Jilad Defiance</a><br>1 &#10;&#10;		<a>Trigon of Corruption</a><br><hr>8 other spells</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://qagatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Pierluigi Aceto's Winning Deck</h2>
+<p class="archive-deck-subtitle">Scars of Mirrodin Booster Draft - 1st Place - 2010 Grand Prix–Florence</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blackcleave+Goblin">Blackcleave Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blight+Mamba">Blight Mamba</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Corpse+Cur">Corpse Cur</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cystbearer">Cystbearer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fume+Spitter">Fume Spitter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ichorclaw+Myr">Ichorclaw Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moriok+Replica">Moriok Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necropede">Necropede</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plague+Stinger">Plague Stinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sylvok+Replica">Sylvok Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vector+Asp">Vector Asp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grasp+of+Darkness">Grasp of Darkness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heavy+Arbalest">Heavy Arbalest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Instill+Infection">Instill Infection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Strider+Harness">Strider Harness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tel-Jilad+Defiance">Tel-Jilad Defiance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trigon+of+Corruption">Trigon of Corruption</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  

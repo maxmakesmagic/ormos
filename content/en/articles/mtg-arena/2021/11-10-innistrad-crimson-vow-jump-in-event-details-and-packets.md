@@ -89,18 +89,33 @@ With the release of *Innistrad: Crimson Vow*, new packets with cards from the ne
 
 ## New *Innistrad: Crimson Vow* Packets
 
-Title: Training Format: Innistrad: Crimson Vow Jump In! Usher of the Fallen  
- Parish-Blade Trainee  
- Cathar Commando  
- Gryff Rider  
- Savior of Ollenbock  
- Gryffwing Cavalry  
- Estwald Shieldbasher  
- Devoted Paladin  
- Homestead Courage  
- Sigarda's Imprisonment  
- Valorous Stance  
- Sejiri Shelter  
+<section class="archive-deck" data-deck>
+<h2>Training</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Usher+of+the+Fallen">Usher of the Fallen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Parish-Blade+Trainee">Parish-Blade Trainee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cathar+Commando">Cathar Commando</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gryff+Rider">Gryff Rider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savior+of+Ollenbock">Savior of Ollenbock</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gryffwing+Cavalry">Gryffwing Cavalry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Estwald+Shieldbasher">Estwald Shieldbasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Devoted+Paladin">Devoted Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Homestead+Courage">Homestead Courage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sigarda%27s+Imprisonment">Sigarda's Imprisonment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Valorous+Stance">Valorous Stance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sejiri+Shelter">Sejiri Shelter</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -110,18 +125,33 @@ Title: Training Format: Innistrad: Crimson Vow Jump In! Usher of the Fallen
 | Homestead Courage | 67% | Hedgewitch's Mask | 33% | – | – | – | – |
 | Sigarda's Imprisonment | 50% | Bound in Gold | 50% | – | – | – | – |
 
-Title: Spooky Format: Innistrad: Crimson Vow Jump In! Lantern Bearer  
- Covetous Castaway  
- Baithook Angler  
- Overwhelmed Archivist  
- Organ Hoarder  
- Drownyard Amalgam  
- Mirrorhall Mimic  
- Soulcipher Board  
- Strategic Planning  
- Fear of Death  
- Screaming Swarm  
- Beyeen Veil  
+<section class="archive-deck" data-deck>
+<h2>Spooky</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lantern+Bearer">Lantern Bearer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Covetous+Castaway">Covetous Castaway</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Baithook+Angler">Baithook Angler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overwhelmed+Archivist">Overwhelmed Archivist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Organ+Hoarder">Organ Hoarder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drownyard+Amalgam">Drownyard Amalgam</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mirrorhall+Mimic">Mirrorhall Mimic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soulcipher+Board">Soulcipher Board</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Strategic+Planning">Strategic Planning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fear+of+Death">Fear of Death</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Screaming+Swarm">Screaming Swarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beyeen+Veil">Beyeen Veil</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -130,18 +160,33 @@ Title: Spooky Format: Innistrad: Crimson Vow Jump In! Lantern Bearer
 | Screaming Swarm | 50% | Sudden Insight | 50% | – | – | – | – |
 | Beyeen Veil | 50% | Jwari Disruption | 50% | – | – | – | – |
 
-Title: Bloodthirsty Format: Innistrad: Crimson Vow Jump In! Voldaren Bloodcaster  
- Restless Bloodseeker  
- Marauding Blight-Priest  
- Desperate Farmer  
- Gluttonous Guest  
- Bloodcrazed Socialite  
- Scion of the Swarm  
- Wedding Security  
- Pointed Discussion  
- Parasitic Grasp  
- Defenestrate  
- Zof Consumption  
+<section class="archive-deck" data-deck>
+<h2>Bloodthirsty</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voldaren+Bloodcaster">Voldaren Bloodcaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Restless+Bloodseeker">Restless Bloodseeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marauding+Blight-Priest">Marauding Blight-Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Desperate+Farmer">Desperate Farmer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gluttonous+Guest">Gluttonous Guest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodcrazed+Socialite">Bloodcrazed Socialite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scion+of+the+Swarm">Scion of the Swarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wedding+Security">Wedding Security</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pointed+Discussion">Pointed Discussion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Parasitic+Grasp">Parasitic Grasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Defenestrate">Defenestrate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zof+Consumption">Zof Consumption</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -149,18 +194,33 @@ Title: Bloodthirsty Format: Innistrad: Crimson Vow Jump In! Voldaren Bloodcaster
 | Desperate Farmer | 50% | Vampire Spawn | 50% | - | - | – | – |
 | Defenestrate | 50% | Feed the Swarm | 50% | – | – | – | – |
 
-Title: Double Trouble Format: Innistrad: Crimson Vow Jump In! Fearless Pup  
- Teeterpeak Ambusher  
- Daybreak Combatants  
- Alluring Suitor  
- Creepy Puppeteer  
- Craven Hulk  
- Mounted Dreadknight  
- Sure Strike  
- Rending Flame  
- Honeymoon Hearse  
- Burn the Accursed  
- Song-Mad Treachery  
+<section class="archive-deck" data-deck>
+<h2>Double Trouble</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fearless+Pup">Fearless Pup</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teeterpeak+Ambusher">Teeterpeak Ambusher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Daybreak+Combatants">Daybreak Combatants</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Alluring+Suitor">Alluring Suitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Creepy+Puppeteer">Creepy Puppeteer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Craven+Hulk">Craven Hulk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mounted+Dreadknight">Mounted Dreadknight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sure+Strike">Sure Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rending+Flame">Rending Flame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Honeymoon+Hearse">Honeymoon Hearse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burn+the+Accursed">Burn the Accursed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Song-Mad+Treachery">Song-Mad Treachery</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -171,18 +231,33 @@ Title: Double Trouble Format: Innistrad: Crimson Vow Jump In! Fearless Pup
 | Rending Flame | 50% | Thundering Rebuke | 50% | – | – | – | – |
 | Burn the Accursed | 34% | Farideh's Fireball | 33% | Lacerate Flesh | 33% | – | – |
 
-Title: Wolf Pack Format: Innistrad: Crimson Vow Jump In! Ascendant Packleader  
- Outland Liberator  
- Oakshade Stalker  
- Weaver of Blossoms  
- Hookhand Mariner  
- Infestation Expert  
- Wolfkin Outcast  
- Howl of the Hunt  
- Wolf Strike  
- Big Play  
- Sporeback Wolf  
- Khalni Ambush  
+<section class="archive-deck" data-deck>
+<h2>Wolf Pack</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ascendant+Packleader">Ascendant Packleader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Outland+Liberator">Outland Liberator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oakshade+Stalker">Oakshade Stalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Weaver+of+Blossoms">Weaver of Blossoms</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hookhand+Mariner">Hookhand Mariner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Infestation+Expert">Infestation Expert</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wolfkin+Outcast">Wolfkin Outcast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Howl+of+the+Hunt">Howl of the Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wolf+Strike">Wolf Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Big+Play">Big Play</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sporeback+Wolf">Sporeback Wolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Ambush">Khalni Ambush</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -191,18 +266,33 @@ Title: Wolf Pack Format: Innistrad: Crimson Vow Jump In! Ascendant Packleader
 | Infestation Expert | 50% | Burly Breaker | 50% | – | – | – | – |
 | Big Play | 50% | Snakeskin Veil | 50% | – | – | – | – |
 
-Title: Disturbed Format: Innistrad: Crimson Vow Jump In! Lantern Bearer  
- Drogskol Infantry  
- Twinblade Geist  
- Kindly Ancestor  
- Brine Comber  
- Katilda, Dawnhart Martyr  
- Heron-Blessed Geist  
- Geistwave  
- Scattered Thoughts  
- Geistlight Snare  
- Sigarda’s Imprisonment  
- Kabira Takedown  
+<section class="archive-deck" data-deck>
+<h2>Disturbed</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lantern+Bearer">Lantern Bearer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drogskol+Infantry">Drogskol Infantry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twinblade+Geist">Twinblade Geist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kindly+Ancestor">Kindly Ancestor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brine+Comber">Brine Comber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Katilda%2C+Dawnhart+Martyr">Katilda, Dawnhart Martyr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heron-Blessed+Geist">Heron-Blessed Geist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geistwave">Geistwave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scattered+Thoughts">Scattered Thoughts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geistlight+Snare">Geistlight Snare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sigarda%E2%80%99s+Imprisonment">Sigarda’s Imprisonment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kabira+Takedown">Kabira Takedown</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -212,18 +302,33 @@ Title: Disturbed Format: Innistrad: Crimson Vow Jump In! Lantern Bearer
 | Geistwave | 50% | Alchemist’s Retrieval | 50% | – | – | – | – |
 | Sigarda’s Imprisonment | 50% | Fear of Death | 50% | – | – | – | – |
 
-Title: Fangs Format: Innistrad: Crimson Vow Jump In! Voldaren Epicure  
- Bloodtithe Harvester  
- Sanguine Statuette  
- Gluttonous Guest  
- Anje, Maid of Dishonor  
- Bat Whisperer  
- Falkenrath Celebrants  
- Ceremonial Knife  
- Bloodchief's Thirst  
- Stolen Vitality  
- Lacerate Flesh  
- Song-Mad Treachery  
+<section class="archive-deck" data-deck>
+<h2>Fangs</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voldaren+Epicure">Voldaren Epicure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodtithe+Harvester">Bloodtithe Harvester</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sanguine+Statuette">Sanguine Statuette</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gluttonous+Guest">Gluttonous Guest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anje%2C+Maid+of+Dishonor">Anje, Maid of Dishonor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bat+Whisperer">Bat Whisperer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Falkenrath+Celebrants">Falkenrath Celebrants</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ceremonial+Knife">Ceremonial Knife</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodchief%27s+Thirst">Bloodchief's Thirst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stolen+Vitality">Stolen Vitality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lacerate+Flesh">Lacerate Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Song-Mad+Treachery">Song-Mad Treachery</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -234,18 +339,33 @@ Title: Fangs Format: Innistrad: Crimson Vow Jump In! Voldaren Epicure
 | Stolen Vitality | 67% | Inordinate Rage | 33% | – | – | – | – |
 | Lacerate Flesh | 67% | Grisly Ritual | 33% | – | – | – | – |
 
-Title: Tough Format: Innistrad: Crimson Vow Jump In! Jaspera Sentinel  
- Sporeback Wolf  
- Catapult Fodder  
- Ancient Lumberknot  
- Saryth, the Viper's Fang  
- Unhallowed Phalanx  
- Flourishing Hunter  
- Dormant Grove  
- Choose Your Weapon  
- Bladebrand  
- Eaten Alive  
- Tangled Florahedron  
+<section class="archive-deck" data-deck>
+<h2>Tough</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jaspera+Sentinel">Jaspera Sentinel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sporeback+Wolf">Sporeback Wolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Catapult+Fodder">Catapult Fodder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Lumberknot">Ancient Lumberknot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Saryth%2C+the+Viper%27s+Fang">Saryth, the Viper's Fang</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unhallowed+Phalanx">Unhallowed Phalanx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flourishing+Hunter">Flourishing Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dormant+Grove">Dormant Grove</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Choose+Your+Weapon">Choose Your Weapon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bladebrand">Bladebrand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eaten+Alive">Eaten Alive</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tangled+Florahedron">Tangled Florahedron</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -254,18 +374,33 @@ Title: Tough Format: Innistrad: Crimson Vow Jump In! Jaspera Sentinel
 | Bladebrand | 50% | Infuse with Vitality | 50% | – | – | – | – |
 | Eaten Alive | 34% | Grim Bounty | 33% | Defenestrate | 33% | – | – |
 
-Title: Multitalented Format: Innistrad: Crimson Vow Jump In! Battlefield Raptor  
- Thunderous Orator  
- Story Seeker  
- Odric, Blood-Cursed  
- Tuktuk Rubblefort  
- Duelcraft Trainer  
- Combat Professor  
- Relic Sloth  
- Thundering Rebuke  
- Beaming Defiance  
- Lacerate Flesh  
- Akoum Warrior  
+<section class="archive-deck" data-deck>
+<h2>Multitalented</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battlefield+Raptor">Battlefield Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thunderous+Orator">Thunderous Orator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Story+Seeker">Story Seeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Odric%2C+Blood-Cursed">Odric, Blood-Cursed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tuktuk+Rubblefort">Tuktuk Rubblefort</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duelcraft+Trainer">Duelcraft Trainer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Combat+Professor">Combat Professor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+Sloth">Relic Sloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thundering+Rebuke">Thundering Rebuke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beaming+Defiance">Beaming Defiance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lacerate+Flesh">Lacerate Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akoum+Warrior">Akoum Warrior</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -274,18 +409,33 @@ Title: Multitalented Format: Innistrad: Crimson Vow Jump In! Battlefield Raptor
 | Beaming Defiance | 50% | Adamant Will | 50% | – | – | – | – |
 | Lacerate Flesh | 34% | Burn the Accursed | 33% | Pigment Storm | 33% | – | – |
 
-Title: Crawlies Format: Innistrad: Crimson Vow Jump In! Deathbonnet Sprout  
- Reclusive Taxidermist  
- Vilespawn Spider  
- Eccentric Farmer  
- Organ Hoarder  
- Moldgraf Millipede  
- Burrog Befuddler  
- Grolnok, the Omnivore  
- Crawling Infestation  
- Fear of Death  
- Mulch  
- Khalni Ambush  
+<section class="archive-deck" data-deck>
+<h2>Crawlies</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathbonnet+Sprout">Deathbonnet Sprout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reclusive+Taxidermist">Reclusive Taxidermist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vilespawn+Spider">Vilespawn Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eccentric+Farmer">Eccentric Farmer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Organ+Hoarder">Organ Hoarder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moldgraf+Millipede">Moldgraf Millipede</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burrog+Befuddler">Burrog Befuddler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grolnok%2C+the+Omnivore">Grolnok, the Omnivore</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crawling+Infestation">Crawling Infestation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fear+of+Death">Fear of Death</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mulch">Mulch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Ambush">Khalni Ambush</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -300,18 +450,33 @@ In this section you can view all of the packets currently available in *Jump In
 
 ## Complete List of *Jump In!* Packets
 
-Title: Training Format: Innistrad: Crimson Vow Jump In! Usher of the Fallen  
- Parish-Blade Trainee  
- Cathar Commando  
- Gryff Rider  
- Savior of Ollenbock  
- Gryffwing Cavalry  
- Estwald Shieldbasher  
- Devoted Paladin  
- Homestead Courage  
- Sigarda's Imprisonment  
- Valorous Stance  
- Sejiri Shelter  
+<section class="archive-deck" data-deck>
+<h2>Training</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Usher+of+the+Fallen">Usher of the Fallen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Parish-Blade+Trainee">Parish-Blade Trainee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cathar+Commando">Cathar Commando</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gryff+Rider">Gryff Rider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savior+of+Ollenbock">Savior of Ollenbock</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gryffwing+Cavalry">Gryffwing Cavalry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Estwald+Shieldbasher">Estwald Shieldbasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Devoted+Paladin">Devoted Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Homestead+Courage">Homestead Courage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sigarda%27s+Imprisonment">Sigarda's Imprisonment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Valorous+Stance">Valorous Stance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sejiri+Shelter">Sejiri Shelter</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -321,18 +486,33 @@ Title: Training Format: Innistrad: Crimson Vow Jump In! Usher of the Fallen
 | Homestead Courage | 67% | Hedgewitch's Mask | 33% | – | – | – | – |
 | Sigarda's Imprisonment | 50% | Bound in Gold | 50% | – | – | – | – |
 
-Title: Lost Mine of Phandelver Format: Innistrad: Midnight Hunt Jump In! 1 Ranger's Hawk  
- 1 Steadfast Paladin  
- 1 Cloister Gargoyle  
- 1 Nadaar, Selfless Paladin  
- 1 Veteran Dungeoneer  
- 1 Gavony Silversmith  
- 1 Planar Ally  
- 1 Delver's Torch  
- 1 Fifty Feet of Rope  
- 1 Pacifism  
- 1 Rally Maneuver  
- 1 Skyclave Cleric  
+<section class="archive-deck" data-deck>
+<h2>Lost Mine of Phandelver</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ranger%27s+Hawk">Ranger's Hawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steadfast+Paladin">Steadfast Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloister+Gargoyle">Cloister Gargoyle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nadaar%2C+Selfless+Paladin">Nadaar, Selfless Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veteran+Dungeoneer">Veteran Dungeoneer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gavony+Silversmith">Gavony Silversmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Planar+Ally">Planar Ally</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Delver%27s+Torch">Delver's Torch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fifty+Feet+of+Rope">Fifty Feet of Rope</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pacifism">Pacifism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rally+Maneuver">Rally Maneuver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyclave+Cleric">Skyclave Cleric</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -341,18 +521,33 @@ Title: Lost Mine of Phandelver Format: Innistrad: Midnight Hunt Jump In! 1 Range
 | Pacifism | 50% | Borrowed Time | 50% | – | – | – | – |
 | Skyclave Cleric | 75% | Makindi Stampede | 25% | – | – | – | – |
 
-Title: Bewitching Format: Innistrad: Midnight Hunt Jump In! 1 Gavony Trapper  
- 1 Sungold Sentinel  
- 1 Candlegrove Witch  
- 1 Ritual Guardian  
- 1 Gavony Silversmith  
- 1 Duelcraft Trainer  
- 1 Devoted Paladin  
- 1 Homestead Courage  
- 1 Ritual of Hope  
- 1 Borrowed Time  
- 1 Hedgewitch's Mask  
- 1 Skyclave Cleric
+<section class="archive-deck" data-deck>
+<h2>Bewitching</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gavony+Trapper">Gavony Trapper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sungold+Sentinel">Sungold Sentinel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Candlegrove+Witch">Candlegrove Witch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ritual+Guardian">Ritual Guardian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gavony+Silversmith">Gavony Silversmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duelcraft+Trainer">Duelcraft Trainer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Devoted+Paladin">Devoted Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Homestead+Courage">Homestead Courage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ritual+of+Hope">Ritual of Hope</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Borrowed+Time">Borrowed Time</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hedgewitch%27s+Mask">Hedgewitch's Mask</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyclave+Cleric">Skyclave Cleric</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -360,18 +555,33 @@ Title: Bewitching Format: Innistrad: Midnight Hunt Jump In! 1 Gavony Trapper
 | Ritual of Hope | 67% | Rally Maneuver | 33% | – | – | – | – |
 | Skyclave Cleric | 75% | Sejiri Shelter | 25% | – | – | – | – |
 
-Title: Celestial Format: Innistrad: Midnight Hunt Jump In! 1 Youthful Valkyrie  
- 1 Righteous Valkyrie  
- 1 Angelheart Protector  
- 1 Starnheim Aspirant  
- 1 Stalwart Valkyrie  
- 1 Planar Ally  
- 1 Valkyrie's Sword  
- 1 Pacifism  
- 1 Pressure Point  
- 1 Wings of the Cosmos  
- 1 Borrowed Time  
- 1 Skyclave Cleric  
+<section class="archive-deck" data-deck>
+<h2>Celestial</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Youthful+Valkyrie">Youthful Valkyrie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Righteous+Valkyrie">Righteous Valkyrie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Angelheart+Protector">Angelheart Protector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Starnheim+Aspirant">Starnheim Aspirant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stalwart+Valkyrie">Stalwart Valkyrie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Planar+Ally">Planar Ally</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Valkyrie%27s+Sword">Valkyrie's Sword</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pacifism">Pacifism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pressure+Point">Pressure Point</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wings+of+the+Cosmos">Wings of the Cosmos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Borrowed+Time">Borrowed Time</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyclave+Cleric">Skyclave Cleric</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -379,18 +589,33 @@ Title: Celestial Format: Innistrad: Midnight Hunt Jump In! 1 Youthful Valkyrie
 | Valkyrie's Sword | 60% | Serra Angel | 40% | – | – | – | – |
 | Wings of the Cosmos | 50% | Beaming Defiance | 50% | – | – | – | – |
 
-Title: Legion Format: Innistrad: Midnight Hunt Jump In! 1 Battlefield Raptor  
- 1 Sea Gate Banneret  
- 1 Clarion Spirit  
- 1 Beskir Shieldmate  
- 1 Adeline, Resplendent Cathar  
- 1 Search Party Captain  
- 1 Clarion Cathars  
- 1 Devoted Paladin  
- 1 Borrowed Time  
- 1 Blessed Defiance  
- 1 Defend the Campus  
- 1 Kabira Takedown
+<section class="archive-deck" data-deck>
+<h2>Legion</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battlefield+Raptor">Battlefield Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sea+Gate+Banneret">Sea Gate Banneret</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Clarion+Spirit">Clarion Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beskir+Shieldmate">Beskir Shieldmate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adeline%2C+Resplendent+Cathar">Adeline, Resplendent Cathar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Search+Party+Captain">Search Party Captain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Clarion+Cathars">Clarion Cathars</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Devoted+Paladin">Devoted Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Borrowed+Time">Borrowed Time</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blessed+Defiance">Blessed Defiance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Defend+the+Campus">Defend the Campus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kabira+Takedown">Kabira Takedown</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -399,18 +624,33 @@ Title: Legion Format: Innistrad: Midnight Hunt Jump In! 1 Battlefield Raptor
 | Blessed Defiance | 50% | Wings of the Cosmos | 50% | – | – | – | – |
 | Defend the Campus | 34% | Dauntless Unity | 33% | You Hear Something on Watch | – | – | – |
 
-Title: Spooky Format: Innistrad: Crimson Vow Jump In! Lantern Bearer  
- Covetous Castaway  
- Baithook Angler  
- Overwhelmed Archivist  
- Organ Hoarder  
- Drownyard Amalgam  
- Mirrorhall Mimic  
- Soulcipher Board  
- Strategic Planning  
- Fear of Death  
- Screaming Swarm  
- Beyeen Veil  
+<section class="archive-deck" data-deck>
+<h2>Spooky</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lantern+Bearer">Lantern Bearer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Covetous+Castaway">Covetous Castaway</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Baithook+Angler">Baithook Angler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overwhelmed+Archivist">Overwhelmed Archivist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Organ+Hoarder">Organ Hoarder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drownyard+Amalgam">Drownyard Amalgam</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mirrorhall+Mimic">Mirrorhall Mimic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soulcipher+Board">Soulcipher Board</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Strategic+Planning">Strategic Planning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fear+of+Death">Fear of Death</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Screaming+Swarm">Screaming Swarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beyeen+Veil">Beyeen Veil</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -419,17 +659,32 @@ Title: Spooky Format: Innistrad: Crimson Vow Jump In! Lantern Bearer
 | Screaming Swarm | 50% | Sudden Insight | 50% | – | – | – | – |
 | Beyeen Veil | 50% | Jwari Disruption | 50% | – | – | – | – |
 
-Title: Kicker Format: Innistrad: Midnight Hunt Jump In! 1 Coralhelm Chronicler  
- 1 Tazeem Roilmage  
- 1 Cleric of Chill Depths  
- 1 Cunning Geysermage  
- 2 Roost of Drakes  
- 1 Risen Riptide  
- 1 Merfolk Falconer  
- 1 Bubble Snare  
- 1 Into the Roil  
- 1 Field Research  
- 1 Umara Wizard
+<section class="archive-deck" data-deck>
+<h2>Kicker</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coralhelm+Chronicler">Coralhelm Chronicler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tazeem+Roilmage">Tazeem Roilmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cleric+of+Chill+Depths">Cleric of Chill Depths</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cunning+Geysermage">Cunning Geysermage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roost+of+Drakes">Roost of Drakes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Risen+Riptide">Risen Riptide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merfolk+Falconer">Merfolk Falconer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bubble+Snare">Bubble Snare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Into+the+Roil">Into the Roil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Field+Research">Field Research</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umara+Wizard">Umara Wizard</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -437,18 +692,33 @@ Title: Kicker Format: Innistrad: Midnight Hunt Jump In! 1 Coralhelm Chronicler
 | Cleric of Chill Depths | 50% | Campus Guide | 50% | – | – | – | – |
 | Umara Wizard | 50% | Beyeen Veil | 50% | – | – | – | – |
 
-Title: Wizards Format: Innistrad: Midnight Hunt Jump In! 1 Cyclone Summoner  
- 1 Burrog Befuddler  
- 1 Soothsayer Adept  
- 1 Windrider Wizard  
- 1 Clever Conjurer  
- 1 Expedition Diviner  
- 1 Cascade Seer  
- 1 Bury in Books  
- 1 Charmed Sleep  
- 1 Chilling Trap  
- 1 Mentor's Guidance  
- 1 Umara Wizard
+<section class="archive-deck" data-deck>
+<h2>Wizards</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cyclone+Summoner">Cyclone Summoner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burrog+Befuddler">Burrog Befuddler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soothsayer+Adept">Soothsayer Adept</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windrider+Wizard">Windrider Wizard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Clever+Conjurer">Clever Conjurer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Expedition+Diviner">Expedition Diviner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cascade+Seer">Cascade Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bury+in+Books">Bury in Books</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Charmed+Sleep">Charmed Sleep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chilling+Trap">Chilling Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mentor%27s+Guidance">Mentor's Guidance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umara+Wizard">Umara Wizard</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -457,18 +727,33 @@ Title: Wizards Format: Innistrad: Midnight Hunt Jump In! 1 Cyclone Summoner
 | Clever Conjurer | 34% | Frost Trickster | 33% | Mistwalker | 33% | – | – |
 | Bury in Books | 50% | Into the Roil | 50% | – | – | – | – |
 
-Title: High Rolling Format: Innistrad: Midnight Hunt Jump In! 1 Mind Flayer  
- 1 Arcane Investigator  
- 1 Pixie Guide  
- 1 Feywild Trickster  
- 1 Scion of Stygia  
- 1 Djinni Windseer  
- 1 Spiked Pit Trap  
- 1 Charmed Sleep  
- 1 Bury in Books  
- 1 Power of Persuasion  
- 1 Contact Other Plane  
- 1 Umara Wizard
+<section class="archive-deck" data-deck>
+<h2>High Rolling</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Flayer">Mind Flayer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcane+Investigator">Arcane Investigator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pixie+Guide">Pixie Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Feywild+Trickster">Feywild Trickster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scion+of+Stygia">Scion of Stygia</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Djinni+Windseer">Djinni Windseer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spiked+Pit+Trap">Spiked Pit Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Charmed+Sleep">Charmed Sleep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bury+in+Books">Bury in Books</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Power+of+Persuasion">Power of Persuasion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Contact+Other+Plane">Contact Other Plane</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umara+Wizard">Umara Wizard</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -477,18 +762,33 @@ Title: High Rolling Format: Innistrad: Midnight Hunt Jump In! 1 Mind Flayer
 | Bury in Books | 50% | Into the Roil | 50% | – | – | – | – |
 | Umara Wizard | 50% | Beyeen Veil | 50% | – | – | – | – |
 
-Title: Educated Format: Innistrad: Midnight Hunt Jump In! 1 Triskaidekaphile  
- 1 Soothsayer Adept  
- 1 Cloudkin Seer  
- 1 Soulknife Spy  
- 1 Inga Rune-Eyes  
- 1 Wormhole Serpent  
- 1 Into the Roil  
- 1 Wizard Class  
- 1 Winged Words  
- 1 Contact Other Plane  
- 1 Charmed Sleep  
- 1 Umara Wizard
+<section class="archive-deck" data-deck>
+<h2>Educated</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Triskaidekaphile">Triskaidekaphile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soothsayer+Adept">Soothsayer Adept</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudkin+Seer">Cloudkin Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soulknife+Spy">Soulknife Spy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inga+Rune-Eyes">Inga Rune-Eyes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wormhole+Serpent">Wormhole Serpent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Into+the+Roil">Into the Roil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wizard+Class">Wizard Class</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Winged+Words">Winged Words</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Contact+Other+Plane">Contact Other Plane</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Charmed+Sleep">Charmed Sleep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umara+Wizard">Umara Wizard</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -498,18 +798,33 @@ Title: Educated Format: Innistrad: Midnight Hunt Jump In! 1 Triskaidekaphile
 | Charmed Sleep | 50% | Bubble Snare | 50% | – | – | – | – |
 | Umara Wizard | 50% | Beyeen Veil | 50% | – | – | – | – |
 
-Title: Bloodthirsty Format: Innistrad: Crimson Vow Jump In! Voldaren Bloodcaster  
- Restless Bloodseeker  
- Marauding Blight-Priest  
- Desperate Farmer  
- Gluttonous Guest  
- Bloodcrazed Socialite  
- Scion of the Swarm  
- Wedding Security  
- Pointed Discussion  
- Parasitic Grasp  
- Defenestrate  
- Zof Consumption  
+<section class="archive-deck" data-deck>
+<h2>Bloodthirsty</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voldaren+Bloodcaster">Voldaren Bloodcaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Restless+Bloodseeker">Restless Bloodseeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marauding+Blight-Priest">Marauding Blight-Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Desperate+Farmer">Desperate Farmer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gluttonous+Guest">Gluttonous Guest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodcrazed+Socialite">Bloodcrazed Socialite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scion+of+the+Swarm">Scion of the Swarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wedding+Security">Wedding Security</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pointed+Discussion">Pointed Discussion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Parasitic+Grasp">Parasitic Grasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Defenestrate">Defenestrate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zof+Consumption">Zof Consumption</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -517,18 +832,33 @@ Title: Bloodthirsty Format: Innistrad: Crimson Vow Jump In! Voldaren Bloodcaster
 | Desperate Farmer | 50% | Vampire Spawn | 50% | - | - | – | – |
 | Defenestrate | 50% | Feed the Swarm | 50% | – | – | – | – |
 
-Title: Ordained Format: Innistrad: Midnight Hunt Jump In! 1 Skemfar Shadowsage  
- 1 Malakir Blood-Priest  
- 1 Elderfang Disciple  
- 1 Marauding Blight-Priest  
- 1 Taborax, Hope's Demise  
- 1 Scion of the Swarm  
- 1 Lash of Malice  
- 1 Demon's Disciple  
- 1 Relic Vial  
- 1 Mind Drain  
- 1 Deadly Alliance  
- 1 Malakir Rebirth
+<section class="archive-deck" data-deck>
+<h2>Ordained</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skemfar+Shadowsage">Skemfar Shadowsage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Malakir+Blood-Priest">Malakir Blood-Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elderfang+Disciple">Elderfang Disciple</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marauding+Blight-Priest">Marauding Blight-Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Taborax%2C+Hope%27s+Demise">Taborax, Hope's Demise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scion+of+the+Swarm">Scion of the Swarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lash+of+Malice">Lash of Malice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demon%27s+Disciple">Demon's Disciple</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+Vial">Relic Vial</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Drain">Mind Drain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deadly+Alliance">Deadly Alliance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Malakir+Rebirth">Malakir Rebirth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -536,18 +866,33 @@ Title: Ordained Format: Innistrad: Midnight Hunt Jump In! 1 Skemfar Shadowsage
 | Mind Drain | 50% | Raise the Draugr | 50% | – | – | – | – |
 | Malakir Rebirth | 50% | Zof Consumption | 50% | – | – | – | – |
 
-Title: Shambling Format: Innistrad: Midnight Hunt Jump In! 1 Champion of the Perished  
- 1 Siege Zombie  
- 1 Sepulcher Ghoul  
- 1 Hobbling Zombie  
- 1 Death-Priest of Myrkul  
- 1 Morkrut Behemoth  
- 1 Draugr's Helm  
- 1 Infernal Grasp  
- 1 Lash of Malice  
- 1 No Way Out  
- 1 Crawl from the Cellar  
- 1 Malakir Rebirth
+<section class="archive-deck" data-deck>
+<h2>Shambling</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Champion+of+the+Perished">Champion of the Perished</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Siege+Zombie">Siege Zombie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sepulcher+Ghoul">Sepulcher Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hobbling+Zombie">Hobbling Zombie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Death-Priest+of+Myrkul">Death-Priest of Myrkul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Morkrut+Behemoth">Morkrut Behemoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Draugr%27s+Helm">Draugr's Helm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Infernal+Grasp">Infernal Grasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lash+of+Malice">Lash of Malice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=No+Way+Out">No Way Out</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crawl+from+the+Cellar">Crawl from the Cellar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Malakir+Rebirth">Malakir Rebirth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -558,18 +903,33 @@ Title: Shambling Format: Innistrad: Midnight Hunt Jump In! 1 Champion of the Per
 | Lash of Malice | 50% | Eaten Alive | 50% | – | – | – | – |
 | Malakir Rebirth | 50% | Zof Consumption | 50% | – | – | – | – |
 
-Title: Tomb of Annihilation Format: Innistrad: Midnight Hunt Jump In! 1 Dungeon Crawler  
- 1 Sepulcher Ghoul  
- 1 Yuan-Ti Fang-Blade  
- 1 Clattering Skeletons  
- 1 Zombie Ogre  
- 1 Death-Priest of Myrkul  
- 1 Infernal Grasp  
- 1 Acererak the Archlich  
- 1 Precipitous Drop  
- 1 Dungeon Map  
- 1 Fates' Reversal  
- 1 Malakir Rebirth
+<section class="archive-deck" data-deck>
+<h2>Tomb of Annihilation</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dungeon+Crawler">Dungeon Crawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sepulcher+Ghoul">Sepulcher Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yuan-Ti+Fang-Blade">Yuan-Ti Fang-Blade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Clattering+Skeletons">Clattering Skeletons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zombie+Ogre">Zombie Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Death-Priest+of+Myrkul">Death-Priest of Myrkul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Infernal+Grasp">Infernal Grasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Acererak+the+Archlich">Acererak the Archlich</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Precipitous+Drop">Precipitous Drop</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dungeon+Map">Dungeon Map</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fates%27+Reversal">Fates' Reversal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Malakir+Rebirth">Malakir Rebirth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -577,18 +937,33 @@ Title: Tomb of Annihilation Format: Innistrad: Midnight Hunt Jump In! 1 Dungeon 
 | Infernal Grasp | 34% | Power Word Kill | 33% | Bloodchief's Thirst | 33% | – | – |
 | Malakir Rebirth | 50% | Pelakka Predation | 50% | – | – | – | – |
 
-Title: Sacrificial Format: Innistrad: Midnight Hunt Jump In! 1 Ecstatic Awakener  
- 1 Novice Occultist  
- 1 Vengeful Strangler  
- 1 Jerren, Corrupted Bishop  
- 1 Morbid Opportunist  
- 1 Covert Cutpurse  
- 1 Morkrut Behemoth  
- 1 Grim Bounty  
- 1 Warlock Class  
- 1 No Way Out  
- 1 Eaten Alive  
- 1 Malakir Rebirth
+<section class="archive-deck" data-deck>
+<h2>Sacrificial</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ecstatic+Awakener">Ecstatic Awakener</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Novice+Occultist">Novice Occultist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vengeful+Strangler">Vengeful Strangler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jerren%2C+Corrupted+Bishop">Jerren, Corrupted Bishop</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Morbid+Opportunist">Morbid Opportunist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Covert+Cutpurse">Covert Cutpurse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Morkrut+Behemoth">Morkrut Behemoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Bounty">Grim Bounty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Warlock+Class">Warlock Class</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=No+Way+Out">No Way Out</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eaten+Alive">Eaten Alive</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Malakir+Rebirth">Malakir Rebirth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -598,18 +973,33 @@ Title: Sacrificial Format: Innistrad: Midnight Hunt Jump In! 1 Ecstatic Awakener
 | No Way Out | 67% | Blood Reckoning | 33% | – | – | – | – |
 | Malakir Rebirth | 60% | Zof Consumption | 20% | Blackbloom Rogue | 20% | – | – |
 
-Title: Double Trouble Format: Innistrad: Crimson Vow Jump In! Fearless Pup  
- Teeterpeak Ambusher  
- Daybreak Combatants  
- Alluring Suitor  
- Creepy Puppeteer  
- Craven Hulk  
- Mounted Dreadknight  
- Sure Strike  
- Rending Flame  
- Honeymoon Hearse  
- Burn the Accursed  
- Song-Mad Treachery  
+<section class="archive-deck" data-deck>
+<h2>Double Trouble</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fearless+Pup">Fearless Pup</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teeterpeak+Ambusher">Teeterpeak Ambusher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Daybreak+Combatants">Daybreak Combatants</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Alluring+Suitor">Alluring Suitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Creepy+Puppeteer">Creepy Puppeteer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Craven+Hulk">Craven Hulk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mounted+Dreadknight">Mounted Dreadknight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sure+Strike">Sure Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rending+Flame">Rending Flame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Honeymoon+Hearse">Honeymoon Hearse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burn+the+Accursed">Burn the Accursed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Song-Mad+Treachery">Song-Mad Treachery</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -620,18 +1010,33 @@ Title: Double Trouble Format: Innistrad: Crimson Vow Jump In! Fearless Pup
 | Rending Flame | 50% | Thundering Rebuke | 50% | – | – | – | – |
 | Burn the Accursed | 34% | Farideh's Fireball | 33% | Lacerate Flesh | 33% | – | – |
 
-Title: Rock and Roll Format: Innistrad: Midnight Hunt Jump In! 1 Brazen Dwarf  
- 1 Goblin Morningstar  
- 1 Breakneck Berserker  
- 1 Twinscroll Shaman  
- 1 Hoarding Ogre  
- 1 Delina, Wild Mage  
- 1 Swarming Goblins  
- 1 Earth-Cult Elemental  
- 1 Barbarian Class  
- 1 Critical Hit  
- 1 Farideh's Fireball  
- 1 Kazuul's Fury
+<section class="archive-deck" data-deck>
+<h2>Rock and Roll</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brazen+Dwarf">Brazen Dwarf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Morningstar">Goblin Morningstar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breakneck+Berserker">Breakneck Berserker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twinscroll+Shaman">Twinscroll Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hoarding+Ogre">Hoarding Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Delina%2C+Wild+Mage">Delina, Wild Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swarming+Goblins">Swarming Goblins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Earth-Cult+Elemental">Earth-Cult Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barbarian+Class">Barbarian Class</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Critical+Hit">Critical Hit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Farideh%27s+Fireball">Farideh's Fireball</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kazuul%27s+Fury">Kazuul's Fury</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -639,17 +1044,32 @@ Title: Rock and Roll Format: Innistrad: Midnight Hunt Jump In! 1 Brazen Dwarf
 | Critical Hit | 50% | You See a Pair of Goblins | 25% | Lunar Frenzy | 25% | – | – |
 | Farideh's Fireball | 75% | Spiked Pit Trap | 25% | – | – | – | – |
 
-Title: Warriors Format: Innistrad: Midnight Hunt Jump In! 1 Fireblade Charger  
- 1 Goma Fada Vanguard  
- 1 Kargan Intimidator  
- 2 Expedition Champion  
- 1 Scorch Rider  
- 1 Goblin Gang Leader  
- 1 Relic Axe  
- 1 Dueling Rapier  
- 1 Run Amok  
- 1 Heated Debate  
- 1 Akoum Warrior
+<section class="archive-deck" data-deck>
+<h2>Warriors</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fireblade+Charger">Fireblade Charger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goma+Fada+Vanguard">Goma Fada Vanguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kargan+Intimidator">Kargan Intimidator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Expedition+Champion">Expedition Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scorch+Rider">Scorch Rider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Gang+Leader">Goblin Gang Leader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+Axe">Relic Axe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dueling+Rapier">Dueling Rapier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Run+Amok">Run Amok</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heated+Debate">Heated Debate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akoum+Warrior">Akoum Warrior</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -658,18 +1078,33 @@ Title: Warriors Format: Innistrad: Midnight Hunt Jump In! 1 Fireblade Charger
 | Dueling Rapier | 75% | Scavenged Blade | 25% | – | – | – | – |
 | Run Amok | 34% | You Come to the Gnoll Camp | 33% | Stolen Vitality | 33% | – | – |
 
-Title: Spellcraft Format: Innistrad: Midnight Hunt Jump In! 1 Thermo-Alchemist  
- 1 Festival Crasher  
- 1 Smoldering Egg  
- 1 Tome Shredder  
- 1 You See a Pair of Goblins  
- 1 Storm-Kiln Artist  
- 1 Ardent Elementalist  
- 1 Play with Fire  
- 1 Stolen Vitality  
- 1 Electric Revelation  
- 1 Burn the Accursed  
- 1 Spikefield Hazard
+<section class="archive-deck" data-deck>
+<h2>Spellcraft</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thermo-Alchemist">Thermo-Alchemist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Festival+Crasher">Festival Crasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smoldering+Egg">Smoldering Egg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tome+Shredder">Tome Shredder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=You+See+a+Pair+of+Goblins">You See a Pair of Goblins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Storm-Kiln+Artist">Storm-Kiln Artist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ardent+Elementalist">Ardent Elementalist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Play+with+Fire">Play with Fire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stolen+Vitality">Stolen Vitality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Electric+Revelation">Electric Revelation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burn+the+Accursed">Burn the Accursed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spikefield+Hazard">Spikefield Hazard</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -678,18 +1113,33 @@ Title: Spellcraft Format: Innistrad: Midnight Hunt Jump In! 1 Thermo-Alchemist
 | Stolen Vitality | 50% | You Come to the Gnoll Camp | 50% | – | – | – | – |
 | Burn the Accursed | 34% | Pigment Storm | 33% | Farideh's Fireball | 33% | – | – |
 
-Title: Goblins Format: Innistrad: Midnight Hunt Jump In! 1 Goblin Javelineer  
- 1 Battle Cry Goblin  
- 1 Teeterpeak Ambusher  
- 1 Hobgoblin Bandit Lord  
- 1 Grotag Night-Runner  
- 1 Goblin Gang Leader  
- 1 Swarming Goblins  
- 1 You See a Pair of Goblins  
- 1 Burn the Accursed  
- 1 Improvised Weaponry  
- 1 Inordinate Rage  
- 1 Song-Mad Treachery
+<section class="archive-deck" data-deck>
+<h2>Goblins</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Javelineer">Goblin Javelineer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battle+Cry+Goblin">Battle Cry Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teeterpeak+Ambusher">Teeterpeak Ambusher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hobgoblin+Bandit+Lord">Hobgoblin Bandit Lord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grotag+Night-Runner">Grotag Night-Runner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Gang+Leader">Goblin Gang Leader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swarming+Goblins">Swarming Goblins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=You+See+a+Pair+of+Goblins">You See a Pair of Goblins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burn+the+Accursed">Burn the Accursed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Improvised+Weaponry">Improvised Weaponry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inordinate+Rage">Inordinate Rage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Song-Mad+Treachery">Song-Mad Treachery</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -701,18 +1151,33 @@ Title: Goblins Format: Innistrad: Midnight Hunt Jump In! 1 Goblin Javelineer
 | Improvised Weaponry | 50% | Molten Blast | 50% | – | – | – | – |
 | Inordinate Rage | 34% | You Come to the Gnoll Camp | 33% | Storm Strike | 33% | – | – |
 
-Title: Wolf Pack Format: Innistrad: Crimson Vow Jump In! Ascendant Packleader  
- Outland Liberator  
- Oakshade Stalker  
- Weaver of Blossoms  
- Hookhand Mariner  
- Infestation Expert  
- Wolfkin Outcast  
- Howl of the Hunt  
- Wolf Strike  
- Big Play  
- Sporeback Wolf  
- Khalni Ambush  
+<section class="archive-deck" data-deck>
+<h2>Wolf Pack</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ascendant+Packleader">Ascendant Packleader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Outland+Liberator">Outland Liberator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oakshade+Stalker">Oakshade Stalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Weaver+of+Blossoms">Weaver of Blossoms</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hookhand+Mariner">Hookhand Mariner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Infestation+Expert">Infestation Expert</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wolfkin+Outcast">Wolfkin Outcast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Howl+of+the+Hunt">Howl of the Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wolf+Strike">Wolf Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Big+Play">Big Play</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sporeback+Wolf">Sporeback Wolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Ambush">Khalni Ambush</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -721,18 +1186,33 @@ Title: Wolf Pack Format: Innistrad: Crimson Vow Jump In! Ascendant Packleader
 | Infestation Expert | 50% | Burly Breaker | 50% | – | – | – | – |
 | Big Play | 50% | Snakeskin Veil | 50% | – | – | – | – |
 
-Title: Powered Up Format: Innistrad: Midnight Hunt Jump In! 1 Gnarlid Colony  
- 1 Vine Gecko  
- 1 Taunting Arbormage  
- 1 Murasa Sproutling  
- 1 Shadowbeast Sighting  
- 1 Hill Giant Herdgorger  
- 1 Cragplate Baloth  
- 1 Rabid Bite  
- 1 Broken Wings  
- 1 Might of Murasa  
- 1 Vastwood Surge  
- 1 Tangled Florahedron
+<section class="archive-deck" data-deck>
+<h2>Powered Up</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gnarlid+Colony">Gnarlid Colony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vine+Gecko">Vine Gecko</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Taunting+Arbormage">Taunting Arbormage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murasa+Sproutling">Murasa Sproutling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shadowbeast+Sighting">Shadowbeast Sighting</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hill+Giant+Herdgorger">Hill Giant Herdgorger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cragplate+Baloth">Cragplate Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rabid+Bite">Rabid Bite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Broken+Wings">Broken Wings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Might+of+Murasa">Might of Murasa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vastwood+Surge">Vastwood Surge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tangled+Florahedron">Tangled Florahedron</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -740,19 +1220,34 @@ Title: Powered Up Format: Innistrad: Midnight Hunt Jump In! 1 Gnarlid Colony
 | Hill Giant Herdgorger | 50% | Ravenous Lindwurm | 50% | – | – | – | – |
 | Broken Wings | 75% | Mage Duel | 25% | – | – | – | – |
 
-Title: Landfall Format: Innistrad: Midnight Hunt Jump In! 1 Kazandu Nectarpot  
- 1 Territorial Scythecat  
- 1 Canopy Baloth  
- 1 Eccentric Farmer  
- 1 Kazandu Stomper  
- 1 Scurrid Colony  
- 1 Druid Class  
- 1 Roiling Regrowth  
- 1 Rabid Bite  
- 1 Kazandu Mammoth  
- 1 Skyclave Pick-Axe  
- 1 Khalni Ambush  
- 1 Evolving Wilds
+<section class="archive-deck" data-deck>
+<h2>Landfall</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (13)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kazandu+Nectarpot">Kazandu Nectarpot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Territorial+Scythecat">Territorial Scythecat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Canopy+Baloth">Canopy Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eccentric+Farmer">Eccentric Farmer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kazandu+Stomper">Kazandu Stomper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scurrid+Colony">Scurrid Colony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Druid+Class">Druid Class</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roiling+Regrowth">Roiling Regrowth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rabid+Bite">Rabid Bite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kazandu+Mammoth">Kazandu Mammoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyclave+Pick-Axe">Skyclave Pick-Axe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Ambush">Khalni Ambush</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evolving+Wilds">Evolving Wilds</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -761,18 +1256,33 @@ Title: Landfall Format: Innistrad: Midnight Hunt Jump In! 1 Kazandu Nectarpot
 | Kazandu Mammoth | 50% | Lotus Cobra | 50% | – | – | – | – |
 | Khalni Ambush | 50% | Vastwood Fortification | 50% | – | – | – | – |
 
-Title: Elves Format: Innistrad: Midnight Hunt Jump In! 1 Tajuru Blightblade  
- 1 Reckless Amplimancer  
- 1 Elvish Warmaster  
- 1 Taunting Arbormage  
- 1 Elderleaf Mentor  
- 1 Elturgard Ranger  
- 1 Elven Bow  
- 1 Rabid Bite  
- 1 Big Play  
- 1 Choose Your Weapon  
- 1 You Meet in a Tavern  
- 1 Vastwood Fortification
+<section class="archive-deck" data-deck>
+<h2>Elves</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tajuru+Blightblade">Tajuru Blightblade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Amplimancer">Reckless Amplimancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Warmaster">Elvish Warmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Taunting+Arbormage">Taunting Arbormage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elderleaf+Mentor">Elderleaf Mentor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elturgard+Ranger">Elturgard Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elven+Bow">Elven Bow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rabid+Bite">Rabid Bite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Big+Play">Big Play</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Choose+Your+Weapon">Choose Your Weapon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=You+Meet+in+a+Tavern">You Meet in a Tavern</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vastwood+Fortification">Vastwood Fortification</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -785,35 +1295,65 @@ Title: Elves Format: Innistrad: Midnight Hunt Jump In! 1 Tajuru Blightblade
 | Choose Your Weapon | 50% | Clear Shot | 50% | – | – | – | – |
 | Vastwood Fortification | 50% | Bala Ged Recovery | 50% | – | – | – | – |
 
-Title: Dead and Buried Format: Innistrad: Midnight Hunt Jump In! 1 Deathbonnet Sprout  
- 1 Willow Geist  
- 1 Gnarlid Colony  
- 2 Eccentric Farmer  
- 1 Shadowbeast Sighting  
- 1 Rise of the Ants  
- 1 Dryad's Revival  
- 1 Rabid Bite  
- 1 Tapping at the Window  
- 1 Big Play  
- 1 Bala Ged Recovery
+<section class="archive-deck" data-deck>
+<h2>Dead and Buried</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathbonnet+Sprout">Deathbonnet Sprout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Willow+Geist">Willow Geist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gnarlid+Colony">Gnarlid Colony</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eccentric+Farmer">Eccentric Farmer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shadowbeast+Sighting">Shadowbeast Sighting</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rise+of+the+Ants">Rise of the Ants</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dryad%27s+Revival">Dryad's Revival</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rabid+Bite">Rabid Bite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tapping+at+the+Window">Tapping at the Window</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Big+Play">Big Play</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bala+Ged+Recovery">Bala Ged Recovery</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rabid Bite | 50% | Mage Duel | 50% | – | – | – | – |
 | Big Play | 34% | Snakeskin Veil | 33% | Stony Strength | 33% | – | – |
 
-Title: Disturbed Format: Innistrad: Crimson Vow Jump In! Lantern Bearer  
- Drogskol Infantry  
- Twinblade Geist  
- Kindly Ancestor  
- Brine Comber  
- Katilda, Dawnhart Martyr  
- Heron-Blessed Geist  
- Geistwave  
- Scattered Thoughts  
- Geistlight Snare  
- Sigarda’s Imprisonment  
- Kabira Takedown  
+<section class="archive-deck" data-deck>
+<h2>Disturbed</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lantern+Bearer">Lantern Bearer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drogskol+Infantry">Drogskol Infantry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twinblade+Geist">Twinblade Geist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kindly+Ancestor">Kindly Ancestor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brine+Comber">Brine Comber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Katilda%2C+Dawnhart+Martyr">Katilda, Dawnhart Martyr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heron-Blessed+Geist">Heron-Blessed Geist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geistwave">Geistwave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scattered+Thoughts">Scattered Thoughts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geistlight+Snare">Geistlight Snare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sigarda%E2%80%99s+Imprisonment">Sigarda’s Imprisonment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kabira+Takedown">Kabira Takedown</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -823,18 +1363,33 @@ Title: Disturbed Format: Innistrad: Crimson Vow Jump In! Lantern Bearer
 | Geistwave | 50% | Alchemist’s Retrieval | 50% | – | – | – | – |
 | Sigarda’s Imprisonment | 50% | Fear of Death | 50% | – | – | – | – |
 
-Title: Spirits Format: Innistrad: Midnight Hunt Jump In! 1 Patrician Geist  
- 1 Shipwreck Sifters  
- 1 Covetous Castaway  
- 1 Devoted Grafkeeper  
- 1 Mourning Patrol  
- 1 Overwhelmed Archivist  
- 1 Galedrifter  
- 1 Drownyard Amalgam  
- 1 Rally Maneuver  
- 1 Bound in Gold  
- 1 Bury in Books  
- 1 Makindi Stampede
+<section class="archive-deck" data-deck>
+<h2>Spirits</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Patrician+Geist">Patrician Geist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shipwreck+Sifters">Shipwreck Sifters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Covetous+Castaway">Covetous Castaway</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Devoted+Grafkeeper">Devoted Grafkeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mourning+Patrol">Mourning Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overwhelmed+Archivist">Overwhelmed Archivist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Galedrifter">Galedrifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drownyard+Amalgam">Drownyard Amalgam</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rally+Maneuver">Rally Maneuver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bound+in+Gold">Bound in Gold</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bury+in+Books">Bury in Books</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Makindi+Stampede">Makindi Stampede</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -844,18 +1399,33 @@ Title: Spirits Format: Innistrad: Midnight Hunt Jump In! 1 Patrician Geist
 | Bury in Books | 34% | Into the Roil | 33% | Geistwave | 33% | – | – |
 | Makindi Stampede | 50% | Umara Wizard | 50% | – | – | – | – |
 
-Title: Dungeon of the Mad Mage Format: Innistrad: Midnight Hunt Jump In! 1 Nadaar, Selfless Paladin  
- 1 Ranger's Hawk  
- 1 Cathar Commando  
- 1 Cloister Gargoyle  
- 1 Hama Pashar, Ruin Seeker  
- 1 Veteran Dungeoneer  
- 1 Shortcut Seeker  
- 1 Planar Ally  
- 1 Delver's Torch  
- 1 Into the Roil  
- 1 Borrowed Time  
- 1 Sejiri Shelter
+<section class="archive-deck" data-deck>
+<h2>Dungeon of the Mad Mage</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nadaar%2C+Selfless+Paladin">Nadaar, Selfless Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ranger%27s+Hawk">Ranger's Hawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cathar+Commando">Cathar Commando</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloister+Gargoyle">Cloister Gargoyle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hama+Pashar%2C+Ruin+Seeker">Hama Pashar, Ruin Seeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veteran+Dungeoneer">Veteran Dungeoneer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shortcut+Seeker">Shortcut Seeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Planar+Ally">Planar Ally</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Delver%27s+Torch">Delver's Torch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Into+the+Roil">Into the Roil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Borrowed+Time">Borrowed Time</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sejiri+Shelter">Sejiri Shelter</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -866,18 +1436,33 @@ Title: Dungeon of the Mad Mage Format: Innistrad: Midnight Hunt Jump In! 1 Nadaa
 | Borrowed Time | 50% | Journey to Oblivion | 50% | – | – | – | – |
 | Sejiri Shelter | 50% | Beyeen Veil | 50% | – | – | – | – |
 
-Title: Zombies Format: Innistrad: Midnight Hunt Jump In! 1 Ludevic, Necrogenius  
- 1 Bladestitched Skaab  
- 1 Siege Zombie  
- 1 Falcon Abomination  
- 1 Mistwalker  
- 1 Organ Hoarder  
- 1 Drownyard Amalgam  
- 1 Infernal Grasp  
- 1 Revenge of the Drowned  
- 1 Startle  
- 1 Crawl from the Cellar  
- 1 Malakir Rebirth
+<section class="archive-deck" data-deck>
+<h2>Zombies</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ludevic%2C+Necrogenius">Ludevic, Necrogenius</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bladestitched+Skaab">Bladestitched Skaab</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Siege+Zombie">Siege Zombie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Falcon+Abomination">Falcon Abomination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mistwalker">Mistwalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Organ+Hoarder">Organ Hoarder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drownyard+Amalgam">Drownyard Amalgam</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Infernal+Grasp">Infernal Grasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Revenge+of+the+Drowned">Revenge of the Drowned</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Startle">Startle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crawl+from+the+Cellar">Crawl from the Cellar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Malakir+Rebirth">Malakir Rebirth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -888,36 +1473,66 @@ Title: Zombies Format: Innistrad: Midnight Hunt Jump In! 1 Ludevic, Necrogenius
 | Revenge of the Drowned | 50% | Eaten Alive | 50% | – | – | – | – |
 | Startle | 50% | Flip the Switch | 50% | – | – | – | – |
 
-Title: Roguish Format: Innistrad: Midnight Hunt Jump In! 1 Merfolk Windrobber  
- 1 Zulaport Duelist  
- 1 Soaring Thought-Thief  
- 1 Expedition Skulker  
- 1 Nimana Skydancer  
- 1 Nimana Skitter-Sneak  
- 1 Zareth San, the Trickster  
- 1 Glacial Grasp  
- 1 Mind Carver  
- 1 Bury in Books  
- 1 Deadly Alliance  
- 1 Blackbloom Rogue
+<section class="archive-deck" data-deck>
+<h2>Roguish</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merfolk+Windrobber">Merfolk Windrobber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zulaport+Duelist">Zulaport Duelist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soaring+Thought-Thief">Soaring Thought-Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Expedition+Skulker">Expedition Skulker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nimana+Skydancer">Nimana Skydancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nimana+Skitter-Sneak">Nimana Skitter-Sneak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zareth+San%2C+the+Trickster">Zareth San, the Trickster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glacial+Grasp">Glacial Grasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Carver">Mind Carver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bury+in+Books">Bury in Books</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deadly+Alliance">Deadly Alliance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blackbloom+Rogue">Blackbloom Rogue</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nimana Skydancer | 50% | Mistwalker | 50% | – | – | – | – |
 | Zareth San, the Trickster | 50% | Nighthawk Scavenger | 50% | – | – | – | – |
 
-Title: Fangs Format: Innistrad: Crimson Vow Jump In! Voldaren Epicure  
- Bloodtithe Harvester  
- Sanguine Statuette  
- Gluttonous Guest  
- Anje, Maid of Dishonor  
- Bat Whisperer  
- Falkenrath Celebrants  
- Ceremonial Knife  
- Bloodchief's Thirst  
- Stolen Vitality  
- Lacerate Flesh  
- Song-Mad Treachery  
+<section class="archive-deck" data-deck>
+<h2>Fangs</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voldaren+Epicure">Voldaren Epicure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodtithe+Harvester">Bloodtithe Harvester</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sanguine+Statuette">Sanguine Statuette</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gluttonous+Guest">Gluttonous Guest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anje%2C+Maid+of+Dishonor">Anje, Maid of Dishonor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bat+Whisperer">Bat Whisperer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Falkenrath+Celebrants">Falkenrath Celebrants</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ceremonial+Knife">Ceremonial Knife</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodchief%27s+Thirst">Bloodchief's Thirst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stolen+Vitality">Stolen Vitality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lacerate+Flesh">Lacerate Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Song-Mad+Treachery">Song-Mad Treachery</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -928,18 +1543,33 @@ Title: Fangs Format: Innistrad: Crimson Vow Jump In! Voldaren Epicure
 | Stolen Vitality | 67% | Inordinate Rage | 33% | – | – | – | – |
 | Lacerate Flesh | 67% | Grisly Ritual | 33% | – | – | – | – |
 
-Title: Vampires Format: Innistrad: Midnight Hunt Jump In! 1 Florian, Voldaren Scion  
- 1 Vampire Socialite  
- 1 Falkenrath Perforator  
- 1 Stromkirk Bloodthief  
- 1 Vampire Spawn  
- 1 Death-Priest of Myrkul  
- 1 Bat Whisperer  
- 1 Mounted Dreadknight  
- 1 Run Amok  
- 1 Infernal Grasp  
- 1 Mage Hunters' Onslaught  
- 1 Malakir Rebirth
+<section class="archive-deck" data-deck>
+<h2>Vampires</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Florian%2C+Voldaren+Scion">Florian, Voldaren Scion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Socialite">Vampire Socialite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Falkenrath+Perforator">Falkenrath Perforator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stromkirk+Bloodthief">Stromkirk Bloodthief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Spawn">Vampire Spawn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Death-Priest+of+Myrkul">Death-Priest of Myrkul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bat+Whisperer">Bat Whisperer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mounted+Dreadknight">Mounted Dreadknight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Run+Amok">Run Amok</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Infernal+Grasp">Infernal Grasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mage+Hunters%27+Onslaught">Mage Hunters' Onslaught</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Malakir+Rebirth">Malakir Rebirth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -948,18 +1578,33 @@ Title: Vampires Format: Innistrad: Midnight Hunt Jump In! 1 Florian, Voldaren Sc
 | Mage Hunters' Onslaught | 34% | Burn the Accursed | 33% | Farideh's Fireball | 33% | – | – |
 | Malakir Rebirth | 50% | Spikefield Hazard | 50% | – | – | – | – |
 
-Title: Party Format: Innistrad: Midnight Hunt Jump In! 1 Zagras, Thief of Heartbeats  
- 1 Stonework Packbeast  
- 1 Malakir Blood-Priest  
- 1 Grotag Bug-Catcher  
- 1 Ardent Electromancer  
- 1 Grotag Night-Runner  
- 1 Thundering Sparkmage  
- 1 Scorch Rider  
- 1 Deadly Alliance  
- 1 Ravager's Mace  
- 1 Thwart the Grave  
- 1 Akoum Warrior
+<section class="archive-deck" data-deck>
+<h2>Party</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zagras%2C+Thief+of+Heartbeats">Zagras, Thief of Heartbeats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stonework+Packbeast">Stonework Packbeast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Malakir+Blood-Priest">Malakir Blood-Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grotag+Bug-Catcher">Grotag Bug-Catcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ardent+Electromancer">Ardent Electromancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grotag+Night-Runner">Grotag Night-Runner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thundering+Sparkmage">Thundering Sparkmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scorch+Rider">Scorch Rider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deadly+Alliance">Deadly Alliance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ravager%27s+Mace">Ravager's Mace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thwart+the+Grave">Thwart the Grave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akoum+Warrior">Akoum Warrior</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -967,18 +1612,33 @@ Title: Party Format: Innistrad: Midnight Hunt Jump In! 1 Zagras, Thief of Heartb
 | Scorch Rider | 50% | Drana's Silencer | 50% | – | – | – | – |
 | Akoum Warrior | 50% | Blackbloom Rogue | 50% | – | – | – | – |
 
-Title: Werewolves Format: Innistrad: Midnight Hunt Jump In! 1 Snarling Wolf  
- 1 Outland Liberator  
- 1 Kessig Naturalist  
- 1 Bounding Wolf  
- 1 Tavern Ruffian  
- 1 Burly Breaker  
- 1 Tovolar, Dire Overlord  
- 1 Howl of the Hunt  
- 1 Pack's Betrayal  
- 1 Moonrager's Slash  
- 1 Electric Revelation  
- 1 Khalni Ambush
+<section class="archive-deck" data-deck>
+<h2>Werewolves</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snarling+Wolf">Snarling Wolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Outland+Liberator">Outland Liberator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kessig+Naturalist">Kessig Naturalist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bounding+Wolf">Bounding Wolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tavern+Ruffian">Tavern Ruffian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burly+Breaker">Burly Breaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tovolar%2C+Dire+Overlord">Tovolar, Dire Overlord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Howl+of+the+Hunt">Howl of the Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pack%27s+Betrayal">Pack's Betrayal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moonrager%27s+Slash">Moonrager's Slash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Electric+Revelation">Electric Revelation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Ambush">Khalni Ambush</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -988,18 +1648,33 @@ Title: Werewolves Format: Innistrad: Midnight Hunt Jump In! 1 Snarling Wolf
 | Pack's Betrayal | 50% | Unnatural Moonrise | 50% | – | – | – | – |
 | Khalni Ambush | 67% | Kazuul's Fury | 33% | – | – | – | – |
 
-Title: Roiling Format: Innistrad: Midnight Hunt Jump In! 1 Brushfire Elemental  
- 1 Kazandu Nectarpot  
- 1 Territorial Scythecat  
- 1 Spitfire Lagac  
- 1 Pyroclastic Hellion  
- 1 Phylath, World Sculptor  
- 1 Roil Eruption  
- 1 Roiling Regrowth  
- 1 Skyclave Pick-Axe  
- 1 Druid Class  
- 1 Khalni Ambush  
- 1 Evolving Wilds
+<section class="archive-deck" data-deck>
+<h2>Roiling</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brushfire+Elemental">Brushfire Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kazandu+Nectarpot">Kazandu Nectarpot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Territorial+Scythecat">Territorial Scythecat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spitfire+Lagac">Spitfire Lagac</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroclastic+Hellion">Pyroclastic Hellion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phylath%2C+World+Sculptor">Phylath, World Sculptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roil+Eruption">Roil Eruption</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roiling+Regrowth">Roiling Regrowth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyclave+Pick-Axe">Skyclave Pick-Axe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Druid+Class">Druid Class</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Ambush">Khalni Ambush</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evolving+Wilds">Evolving Wilds</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1007,18 +1682,33 @@ Title: Roiling Format: Innistrad: Midnight Hunt Jump In! 1 Brushfire Elemental
 | Spitfire Lagac | 50% | Canopy Baloth | 50% | – | – | – | – |
 | Phylath, World Sculptor | 50% | Moraug, Fury of Akoum | 50% | – | – | – | – |
 
-Title: Humans Format: Innistrad: Midnight Hunt Jump In! 1 Star Pupil  
- 1 Join the Dance  
- 1 Katilda, Dawnhart Prime  
- 1 Sylvan Shepherd  
- 1 Clarion Cathars  
- 1 Odric's Outrider  
- 1 Elturgard Ranger  
- 1 Maja, Bretagard Protector  
- 1 Flare of Faith  
- 1 Defend the Campus  
- 1 Clear Shot  
- 1 Makindi Stampede
+<section class="archive-deck" data-deck>
+<h2>Humans</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Star+Pupil">Star Pupil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Join+the+Dance">Join the Dance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Katilda%2C+Dawnhart+Prime">Katilda, Dawnhart Prime</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sylvan+Shepherd">Sylvan Shepherd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Clarion+Cathars">Clarion Cathars</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Odric%27s+Outrider">Odric's Outrider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elturgard+Ranger">Elturgard Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Maja%2C+Bretagard+Protector">Maja, Bretagard Protector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flare+of+Faith">Flare of Faith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Defend+the+Campus">Defend the Campus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Clear+Shot">Clear Shot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Makindi+Stampede">Makindi Stampede</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1027,18 +1717,33 @@ Title: Humans Format: Innistrad: Midnight Hunt Jump In! 1 Star Pupil
 | Odric's Outrider | 60% | Dueling Coach | 40% | – | – | – | – |
 | Makindi Stampede | 50% | Kabira Takedown | 50% | – | – | – | – |
 
-Title: Doctor Format: Innistrad: Midnight Hunt Jump In! 1 Lunarch Veteran  
- 1 Steadfast Paladin  
- 1 Trelasarra, Moon Dancer  
- 1 Celestial Unicorn  
- 1 Honor Troll  
- 1 Accomplished Alchemist  
- 1 Attended Healer  
- 1 Ravenous Lindwurm  
- 1 Fortifying Draught  
- 1 Rabid Bite  
- 1 Pacifism  
- 1 Skyclave Cleric
+<section class="archive-deck" data-deck>
+<h2>Doctor</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lunarch+Veteran">Lunarch Veteran</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steadfast+Paladin">Steadfast Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trelasarra%2C+Moon+Dancer">Trelasarra, Moon Dancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Celestial+Unicorn">Celestial Unicorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Honor+Troll">Honor Troll</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Accomplished+Alchemist">Accomplished Alchemist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Attended+Healer">Attended Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ravenous+Lindwurm">Ravenous Lindwurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fortifying+Draught">Fortifying Draught</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rabid+Bite">Rabid Bite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pacifism">Pacifism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyclave+Cleric">Skyclave Cleric</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1047,18 +1752,33 @@ Title: Doctor Format: Innistrad: Midnight Hunt Jump In! 1 Lunarch Veteran
 | Ravenous Lindwurm | 50% | Hill Giant Herdgorger | 50% | – | – | – | – |
 | Fortifying Draught | 50% | Cleric Class | 50% | – | – | – | – |
 
-Title: Silverquill Format: Innistrad: Midnight Hunt Jump In! 1 Shaile, Dean of Radiance  
- 1 Star Pupil  
- 1 Deathknell Berserker  
- 1 Guul Draz Mucklord  
- 1 Promising Duskmage  
- 1 Dueling Coach  
- 1 Gavony Silversmith  
- 1 Tenured Inkcaster  
- 1 Subtle Strike  
- 1 Exhilarating Elocution  
- 1 Closing Statement  
- 1 Malakir Rebirth
+<section class="archive-deck" data-deck>
+<h2>Silverquill</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shaile%2C+Dean+of+Radiance">Shaile, Dean of Radiance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Star+Pupil">Star Pupil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathknell+Berserker">Deathknell Berserker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Guul+Draz+Mucklord">Guul Draz Mucklord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Promising+Duskmage">Promising Duskmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dueling+Coach">Dueling Coach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gavony+Silversmith">Gavony Silversmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tenured+Inkcaster">Tenured Inkcaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Subtle+Strike">Subtle Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exhilarating+Elocution">Exhilarating Elocution</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Closing+Statement">Closing Statement</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Malakir+Rebirth">Malakir Rebirth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1068,18 +1788,33 @@ Title: Silverquill Format: Innistrad: Midnight Hunt Jump In! 1 Shaile, Dean of R
 | Subtle Strike | 34% | Professor's Warning | 33% | Feign Death | 33% | – | – |
 | Malakir Rebirth | 50% | Sejiri Shelter | 50% | – | – | – | – |
 
-Title: Clerics Format: Innistrad: Midnight Hunt Jump In! 1 Orah, Skyclave Hierophant  
- 1 Cleric of Life's Bond  
- 1 Expedition Healer  
- 1 Kor Celebrant  
- 1 Marauding Blight-Priest  
- 1 Attended Healer  
- 1 Expel  
- 1 Pillardrop Rescuer  
- 1 Cleric Class  
- 1 Grim Bounty  
- 1 Relic Vial  
- 1 Skyclave Cleric
+<section class="archive-deck" data-deck>
+<h2>Clerics</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orah%2C+Skyclave+Hierophant">Orah, Skyclave Hierophant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cleric+of+Life%27s+Bond">Cleric of Life's Bond</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Expedition+Healer">Expedition Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Celebrant">Kor Celebrant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marauding+Blight-Priest">Marauding Blight-Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Attended+Healer">Attended Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Expel">Expel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pillardrop+Rescuer">Pillardrop Rescuer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cleric+Class">Cleric Class</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Bounty">Grim Bounty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+Vial">Relic Vial</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyclave+Cleric">Skyclave Cleric</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1090,17 +1825,32 @@ Title: Clerics Format: Innistrad: Midnight Hunt Jump In! 1 Orah, Skyclave Hierop
 | Pillardrop Rescuer | 50% | Shepherd of Heroes | 50% | – | – | – | – |
 | Grim Bounty | 34% | Deadly Alliance | 33% | Feed the Swarm | 33% | – | – |
 
-Title: Prismari Format: Innistrad: Midnight Hunt Jump In! 1 Torrent Sculptor  
- 1 Campus Guide  
- 1 Rootha, Mercurial Artist  
- 1 Spectacle Mage  
- 1 Prismari Apprentice  
- 1 Cathartic Pyre  
- 1 Bury in Books  
- 1 Pigment Storm  
- 2 Elemental Masterpiece  
- 1 Creative Outburst  
- 1 Spikefield Hazard
+<section class="archive-deck" data-deck>
+<h2>Prismari</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Torrent+Sculptor">Torrent Sculptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Campus+Guide">Campus Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rootha%2C+Mercurial+Artist">Rootha, Mercurial Artist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spectacle+Mage">Spectacle Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prismari+Apprentice">Prismari Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cathartic+Pyre">Cathartic Pyre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bury+in+Books">Bury in Books</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pigment+Storm">Pigment Storm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elemental+Masterpiece">Elemental Masterpiece</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Creative+Outburst">Creative Outburst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spikefield+Hazard">Spikefield Hazard</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1108,18 +1858,33 @@ Title: Prismari Format: Innistrad: Midnight Hunt Jump In! 1 Torrent Sculptor
 | Pigment Storm | 34% | Burn the Accursed | 33% | Farideh's Fireball | 33% | – | – |
 | Spikefield Hazard | 50% | Beyeen Veil | 50% | – | – | – | – |
 
-Title: Sorcerous Format: Innistrad: Midnight Hunt Jump In! 1 Magmatic Channeler  
- 1 Arcane Investigator  
- 1 Umara Mystic  
- 1 Windrider Wizard  
- 1 Expedition Diviner  
- 1 Rockslide Sorcerer  
- 1 Chilling Trap  
- 1 Roil Eruption  
- 1 Into the Roil  
- 1 Mentor's Guidance  
- 1 Pigment Storm  
- 1 Umara Wizard
+<section class="archive-deck" data-deck>
+<h2>Sorcerous</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magmatic+Channeler">Magmatic Channeler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcane+Investigator">Arcane Investigator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umara+Mystic">Umara Mystic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windrider+Wizard">Windrider Wizard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Expedition+Diviner">Expedition Diviner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rockslide+Sorcerer">Rockslide Sorcerer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chilling+Trap">Chilling Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roil+Eruption">Roil Eruption</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Into+the+Roil">Into the Roil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mentor%27s+Guidance">Mentor's Guidance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pigment+Storm">Pigment Storm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umara+Wizard">Umara Wizard</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1132,18 +1897,33 @@ Title: Sorcerous Format: Innistrad: Midnight Hunt Jump In! 1 Magmatic Channeler
 | Pigment Storm | 34% | Burn the Accursed | 33% | Farideh's Fireball | 33% | – | – |
 | Umara Wizard | 50% | Song-Mad Treachery | 50% | – | – | – | – |
 
-Title: Tough Format: Innistrad: Crimson Vow Jump In! Jaspera Sentinel  
- Sporeback Wolf  
- Catapult Fodder  
- Ancient Lumberknot  
- Saryth, the Viper's Fang  
- Unhallowed Phalanx  
- Flourishing Hunter  
- Dormant Grove  
- Choose Your Weapon  
- Bladebrand  
- Eaten Alive  
- Tangled Florahedron  
+<section class="archive-deck" data-deck>
+<h2>Tough</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jaspera+Sentinel">Jaspera Sentinel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sporeback+Wolf">Sporeback Wolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Catapult+Fodder">Catapult Fodder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Lumberknot">Ancient Lumberknot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Saryth%2C+the+Viper%27s+Fang">Saryth, the Viper's Fang</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unhallowed+Phalanx">Unhallowed Phalanx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flourishing+Hunter">Flourishing Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dormant+Grove">Dormant Grove</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Choose+Your+Weapon">Choose Your Weapon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bladebrand">Bladebrand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eaten+Alive">Eaten Alive</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tangled+Florahedron">Tangled Florahedron</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1152,17 +1932,32 @@ Title: Tough Format: Innistrad: Crimson Vow Jump In! Jaspera Sentinel
 | Bladebrand | 50% | Infuse with Vitality | 50% | – | – | – | – |
 | Eaten Alive | 34% | Grim Bounty | 33% | Defenestrate | 33% | – | – |
 
-Title: Witherbloom Format: Innistrad: Midnight Hunt Jump In! 1 Froghemoth  
- 1 Dina, Soul Steeper  
- 1 Prosperous Innkeeper  
- 1 Blood Researcher  
- 1 Honor Troll  
- 2 Professor of Zoomancy  
- 1 Hill Giant Herdgorger  
- 1 Infuse with Vitality  
- 1 Mage Duel  
- 1 Mortality Spear  
- 1 Zof Consumption
+<section class="archive-deck" data-deck>
+<h2>Witherbloom</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Froghemoth">Froghemoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dina%2C+Soul+Steeper">Dina, Soul Steeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prosperous+Innkeeper">Prosperous Innkeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Researcher">Blood Researcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Honor+Troll">Honor Troll</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Professor+of+Zoomancy">Professor of Zoomancy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hill+Giant+Herdgorger">Hill Giant Herdgorger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Infuse+with+Vitality">Infuse with Vitality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mage+Duel">Mage Duel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mortality+Spear">Mortality Spear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zof+Consumption">Zof Consumption</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1171,18 +1966,33 @@ Title: Witherbloom Format: Innistrad: Midnight Hunt Jump In! 1 Froghemoth
 | Hill Giant Herdgorger | 50% | Ravenous Lindwurm | 50% | – | – | – | – |
 | Mage Duel | 67% | Rabid Bite | 33% | – | – | – | – |
 
-Title: Morbid Format: Innistrad: Midnight Hunt Jump In! 1 Skeletal Swarming  
- 1 Novice Occultist  
- 1 Grim Wanderer  
- 1 Circle of the Moon Druid  
- 1 Hobbling Zombie  
- 1 Shessra, Death's Whisper  
- 1 Death-Priest of Myrkul  
- 1 Elturgard Ranger  
- 1 Diregraf Rebirth  
- 1 Mage Hunters' Onslaught  
- 1 Mage Duel  
- 1 Malakir Rebirth
+<section class="archive-deck" data-deck>
+<h2>Morbid</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skeletal+Swarming">Skeletal Swarming</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Novice+Occultist">Novice Occultist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Wanderer">Grim Wanderer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circle+of+the+Moon+Druid">Circle of the Moon Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hobbling+Zombie">Hobbling Zombie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shessra%2C+Death%27s+Whisper">Shessra, Death's Whisper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Death-Priest+of+Myrkul">Death-Priest of Myrkul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elturgard+Ranger">Elturgard Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Diregraf+Rebirth">Diregraf Rebirth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mage+Hunters%27+Onslaught">Mage Hunters' Onslaught</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mage+Duel">Mage Duel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Malakir+Rebirth">Malakir Rebirth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1194,18 +2004,33 @@ Title: Morbid Format: Innistrad: Midnight Hunt Jump In! 1 Skeletal Swarming
 | Mage Duel | 50% | Rabid Bite | 50% | – | – | – | – |
 | Malakir Rebirth | 34% | Bala Ged Recovery | 33% | Tangled Florahedron | 33% | – | – |
 
-Title: Multitalented Format: Innistrad: Crimson Vow Jump In! Battlefield Raptor  
- Thunderous Orator  
- Story Seeker  
- Odric, Blood-Cursed  
- Tuktuk Rubblefort  
- Duelcraft Trainer  
- Combat Professor  
- Relic Sloth  
- Thundering Rebuke  
- Beaming Defiance  
- Lacerate Flesh  
- Akoum Warrior  
+<section class="archive-deck" data-deck>
+<h2>Multitalented</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battlefield+Raptor">Battlefield Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thunderous+Orator">Thunderous Orator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Story+Seeker">Story Seeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Odric%2C+Blood-Cursed">Odric, Blood-Cursed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tuktuk+Rubblefort">Tuktuk Rubblefort</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duelcraft+Trainer">Duelcraft Trainer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Combat+Professor">Combat Professor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+Sloth">Relic Sloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thundering+Rebuke">Thundering Rebuke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beaming+Defiance">Beaming Defiance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lacerate+Flesh">Lacerate Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akoum+Warrior">Akoum Warrior</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1214,18 +2039,33 @@ Title: Multitalented Format: Innistrad: Crimson Vow Jump In! Battlefield Raptor
 | Beaming Defiance | 50% | Adamant Will | 50% | – | – | – | – |
 | Lacerate Flesh | 34% | Burn the Accursed | 33% | Pigment Storm | 33% | – | – |
 
-Title: Lorehold Format: Innistrad: Midnight Hunt Jump In! 1 Illustrious Historian  
- 1 Stonerise Spirit  
- 1 Stonebound Mentor  
- 1 Venerable Warsinger  
- 1 Fuming Effigy  
- 1 Combat Professor  
- 1 Quintorius, Field Historian  
- 1 Returned Pastcaller  
- 1 Sacred Fire  
- 1 Homestead Courage  
- 1 Heated Debate  
- 1 Sejiri Shelter
+<section class="archive-deck" data-deck>
+<h2>Lorehold</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Illustrious+Historian">Illustrious Historian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stonerise+Spirit">Stonerise Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stonebound+Mentor">Stonebound Mentor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Venerable+Warsinger">Venerable Warsinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fuming+Effigy">Fuming Effigy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Combat+Professor">Combat Professor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quintorius%2C+Field+Historian">Quintorius, Field Historian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Returned+Pastcaller">Returned Pastcaller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Fire">Sacred Fire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Homestead+Courage">Homestead Courage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heated+Debate">Heated Debate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sejiri+Shelter">Sejiri Shelter</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1237,18 +2077,33 @@ Title: Lorehold Format: Innistrad: Midnight Hunt Jump In! 1 Illustrious Historia
 | Heated Debate | 67% | Expel | 33% | – | – | – | – |
 | Sejiri Shelter | 50% | Spikefield Hazard | 50% | – | – | – | – |
 
-Title: Armory Format: Innistrad: Midnight Hunt Jump In! 1 Sea Gate Banneret  
- 1 Dwarfhold Champion  
- 1 Armory Veteran  
- 1 Kargan Warleader  
- 1 Akiri, Fearless Voyager  
- 1 Stalwart Valkyrie  
- 1 Dwarven Hammer  
- 1 Bruenor Battlehammer  
- 1 Dueling Rapier  
- 1 Relic Axe  
- 1 Heated Debate  
- 1 Akoum Warrior
+<section class="archive-deck" data-deck>
+<h2>Armory</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sea+Gate+Banneret">Sea Gate Banneret</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dwarfhold+Champion">Dwarfhold Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Armory+Veteran">Armory Veteran</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kargan+Warleader">Kargan Warleader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akiri%2C+Fearless+Voyager">Akiri, Fearless Voyager</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stalwart+Valkyrie">Stalwart Valkyrie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dwarven+Hammer">Dwarven Hammer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bruenor+Battlehammer">Bruenor Battlehammer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dueling+Rapier">Dueling Rapier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+Axe">Relic Axe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heated+Debate">Heated Debate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akoum+Warrior">Akoum Warrior</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1256,18 +2111,33 @@ Title: Armory Format: Innistrad: Midnight Hunt Jump In! 1 Sea Gate Banneret
 | Akiri, Fearless Voyager | 75% | Nahiri, Heir of the Ancients | 25% | – | – | – | – |
 | Dueling Rapier | 60% | Resolute Strike | 40% | – | – | – | – |
 
-Title: Crawlies Format: Innistrad: Crimson Vow Jump In! Deathbonnet Sprout  
- Reclusive Taxidermist  
- Vilespawn Spider  
- Eccentric Farmer  
- Organ Hoarder  
- Moldgraf Millipede  
- Burrog Befuddler  
- Grolnok, the Omnivore  
- Crawling Infestation  
- Fear of Death  
- Mulch  
- Khalni Ambush  
+<section class="archive-deck" data-deck>
+<h2>Crawlies</h2>
+<p class="archive-deck-subtitle">Innistrad: Crimson Vow Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathbonnet+Sprout">Deathbonnet Sprout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reclusive+Taxidermist">Reclusive Taxidermist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vilespawn+Spider">Vilespawn Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eccentric+Farmer">Eccentric Farmer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Organ+Hoarder">Organ Hoarder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moldgraf+Millipede">Moldgraf Millipede</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burrog+Befuddler">Burrog Befuddler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grolnok%2C+the+Omnivore">Grolnok, the Omnivore</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crawling+Infestation">Crawling Infestation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fear+of+Death">Fear of Death</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mulch">Mulch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Ambush">Khalni Ambush</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>  
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1276,18 +2146,33 @@ Title: Crawlies Format: Innistrad: Crimson Vow Jump In! Deathbonnet Sprout
 | Fear of Death | 50% | Locked in the Cemetery | 50% | – | – | – | – |
 | Tapping at the Window | 50% | Mulch | 25% | Strategic Planning | 25% | – | – |
 
-Title: Quandrix Format: Innistrad: Midnight Hunt Jump In! 1 Zimone, Quandrix Prodigy  
- 1 Emergent Sequence  
- 1 Gnarlid Colony  
- 1 Biomathematician  
- 1 Quandrix Cultivator  
- 1 Manifestation Sage  
- 1 Leyline Invocation  
- 1 Mordenkainen's Polymorph  
- 1 Bury in Books  
- 1 Eureka Moment  
- 1 Decisive Denial  
- 1 Khalni Ambush
+<section class="archive-deck" data-deck>
+<h2>Quandrix</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zimone%2C+Quandrix+Prodigy">Zimone, Quandrix Prodigy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Emergent+Sequence">Emergent Sequence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gnarlid+Colony">Gnarlid Colony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Biomathematician">Biomathematician</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quandrix+Cultivator">Quandrix Cultivator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manifestation+Sage">Manifestation Sage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leyline+Invocation">Leyline Invocation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mordenkainen%27s+Polymorph">Mordenkainen's Polymorph</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bury+in+Books">Bury in Books</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eureka+Moment">Eureka Moment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Decisive+Denial">Decisive Denial</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Ambush">Khalni Ambush</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1295,19 +2180,34 @@ Title: Quandrix Format: Innistrad: Midnight Hunt Jump In! 1 Zimone, Quandrix Pro
 | Bury in Books | 50% | Bubble Snare | 50% | – | – | – | – |
 | Decisive Denial | 50% | Winterthorn Blessing | 50% | – | – | – | – |
 
-Title: Flashback Format: Innistrad: Midnight Hunt Jump In! 1 Curate  
- 1 Dragonsguard Elite  
- 1 Quandrix Apprentice  
- 1 Quandrix Pledgemage  
- 1 Shadowbeast Sighting  
- 1 Karok Wrangler  
- 1 Leyline Invocation  
- 1 Mage Duel  
- 1 Dryad's Revival  
- 1 Winterthorn Blessing  
- 1 Secrets of the Key  
- 1 Khalni Ambush  
- 1 Reclaim the Wastes
+<section class="archive-deck" data-deck>
+<h2>Flashback</h2>
+<p class="archive-deck-subtitle">Innistrad: Midnight Hunt Jump In!</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (13)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Curate">Curate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragonsguard+Elite">Dragonsguard Elite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quandrix+Apprentice">Quandrix Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quandrix+Pledgemage">Quandrix Pledgemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shadowbeast+Sighting">Shadowbeast Sighting</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karok+Wrangler">Karok Wrangler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leyline+Invocation">Leyline Invocation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mage+Duel">Mage Duel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dryad%27s+Revival">Dryad's Revival</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Winterthorn+Blessing">Winterthorn Blessing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Secrets+of+the+Key">Secrets of the Key</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Ambush">Khalni Ambush</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reclaim+the+Wastes">Reclaim the Wastes</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |

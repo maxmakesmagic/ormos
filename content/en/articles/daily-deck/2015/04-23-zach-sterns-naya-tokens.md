@@ -79,112 +79,69 @@ What makes this list stand out is its anthem effects and reach. First, Zach play
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secure+the+Wastes)](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes)
 
-#### Zach Stern’s Naya Tokens
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 
-
-##### Sorcery (4)
-
-4 [Hordeling Outburst](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D) 
-
-##### Instant (20)
-
-4 [Secure the Wastes](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 4 [Lightning Strike](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Stoke the Flames](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 4 [Raise the Alarm](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 4 [Atarka's Command](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtarka%5D+%5BCommand%5D) 
-
-##### Enchantment (7)
-
-3 [Dictate of Heliod](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDictate%5D+%5Bof%5D+%5BHeliod%5D) 4 [Chained to the Rocks](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChained%5D+%5Bto%5D+%5Bthe%5D+%5BRocks%5D) 
-
-##### Land (25)
-
-3 [Mana Confluence](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 1 [Temple of Plenty](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 4 [Battlefield Forge](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 7 [Mountain](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Forest](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Temple of Triumph](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 4 [Wooded Foothills](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Valorous Stance](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 1 [Mob Rule](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMob%5D+%5BRule%5D) 3 [Arc Lightning](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BLightning%5D) 2 [Glare of Heresy](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D) 2 [Elspeth, Sun's Champion](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BSun%5D+%5BChampion%5D) 2 [Dromoka's Command](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 3 [Outpost Siege](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 
-
-##### White (21)
-
-4 [Secure the Wastes](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 4 [Raise the Alarm](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 3 [Dictate of Heliod](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDictate%5D+%5Bof%5D+%5BHeliod%5D) 4 [Chained to the Rocks](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChained%5D+%5Bto%5D+%5Bthe%5D+%5BRocks%5D) 2 [Valorous Stance](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 2 [Glare of Heresy](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D) 2 [Elspeth, Sun's Champion](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BSun%5D+%5BChampion%5D) 
-
-##### Red (23)
-
-4 [Lightning Strike](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Stoke the Flames](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 4 [Hordeling Outburst](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D) 4 [Goblin Rabblemaster](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 1 [Mob Rule](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMob%5D+%5BRule%5D) 3 [Arc Lightning](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BLightning%5D) 3 [Outpost Siege](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 
-
-##### Multi colored (6)
-
-4 [Atarka's Command](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtarka%5D+%5BCommand%5D) 2 [Dromoka's Command](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 
-
-##### Colorless (25)
-
-3 [Mana Confluence](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 1 [Temple of Plenty](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 4 [Battlefield Forge](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 7 [Mountain](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Forest](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Temple of Triumph](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 4 [Wooded Foothills](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Secure the Wastes](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 4 [Chained to the Rocks](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChained%5D+%5Bto%5D+%5Bthe%5D+%5BRocks%5D) 
-
-##### 2 (18)
-
-4 [Lightning Strike](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Raise the Alarm](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 4 [Atarka's Command](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtarka%5D+%5BCommand%5D) 2 [Valorous Stance](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 2 [Glare of Heresy](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D) 2 [Dromoka's Command](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 
-
-##### 3 (11)
-
-4 [Hordeling Outburst](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D) 4 [Goblin Rabblemaster](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 3 [Arc Lightning](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BLightning%5D) 
-
-##### 4 (7)
-
-4 [Stoke the Flames](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 3 [Outpost Siege](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 
-
-##### 5 (3)
-
-3 [Dictate of Heliod](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDictate%5D+%5Bof%5D+%5BHeliod%5D) 
-
-##### 6 (3)
-
-1 [Mob Rule](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMob%5D+%5BRule%5D) 2 [Elspeth, Sun's Champion](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BSun%5D+%5BChampion%5D) 
-
-50 Cards 
-
-##### Common (17)
-
-4 [Lightning Strike](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Raise the Alarm](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 7 [Mountain](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Forest](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Uncommon (15)
-
-4 [Stoke the Flames](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 4 [Hordeling Outburst](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D) 2 [Valorous Stance](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 3 [Arc Lightning](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BLightning%5D) 2 [Glare of Heresy](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D) 
-
-##### Rare (41)
-
-4 [Secure the Wastes](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 4 [Atarka's Command](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtarka%5D+%5BCommand%5D) 3 [Dictate of Heliod](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDictate%5D+%5Bof%5D+%5BHeliod%5D) 4 [Chained to the Rocks](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChained%5D+%5Bto%5D+%5Bthe%5D+%5BRocks%5D) 4 [Goblin Rabblemaster](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 3 [Mana Confluence](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 1 [Temple of Plenty](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 4 [Battlefield Forge](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Temple of Triumph](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 4 [Wooded Foothills](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 1 [Mob Rule](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMob%5D+%5BRule%5D) 2 [Dromoka's Command](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 3 [Outpost Siege](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 
-
-##### Mythic (2)
-
-2 [Elspeth, Sun's Champion](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BSun%5D+%5BChampion%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secure+the+Wastes)
-
-[Deal Another Hand](https://web.archive.org/web/20150423000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secure+the+Wastes)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raise+the+Alarm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dictate+of+Heliod)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chained+to+the+Rocks)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secure+the+Wastes)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raise+the+Alarm)
+<section class="archive-deck" data-deck id="zach_sterns_naya_tokens">
+<h2>Zach Stern’s Naya Tokens</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D">Goblin Rabblemaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D">Hordeling Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D">Secure the Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D">Stoke the Flames</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D">Raise the Alarm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtarka%5D+%5BCommand%5D">Atarka's Command</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDictate%5D+%5Bof%5D+%5BHeliod%5D">Dictate of Heliod</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChained%5D+%5Bto%5D+%5Bthe%5D+%5BRocks%5D">Chained to the Rocks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D">Mana Confluence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D">Temple of Plenty</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D">Temple of Triumph</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D">Valorous Stance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMob%5D+%5BRule%5D">Mob Rule</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BLightning%5D">Arc Lightning</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D">Glare of Heresy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BSun%5D+%5BChampion%5D">Elspeth, Sun's Champion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D">Dromoka's Command</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D">Outpost Siege</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

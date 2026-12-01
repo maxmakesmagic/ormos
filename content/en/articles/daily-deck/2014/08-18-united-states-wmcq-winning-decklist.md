@@ -77,92 +77,63 @@ render_recovery:
 ---
 World *Magic* Cup Qualifiers happened all over the world this past weekend. One of the first to punch his ticket to the World *Magic* Cup was Isaac Sears, who won his WMCQ in the United States with Rabblemaster Red. Congratulations to Isaac! See the full schedule of World *Magic* Cup Qualifers [here](https://web.archive.org/web/20140818000000/http://magic.wizards.com/en/wmcq/schedule).
 
-#### Isaac Sears's Rabblemaster Red
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (31)
-
-3 [Ash Zealot](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D) 4 [Burning-Tree Emissary](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 4 [Firedrinker Satyr](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D) 2 [Firefist Striker](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D) 4 [Foundry Street Denizen](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 4 [Goblin Rabblemaster](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 3 [Legion Loyalist](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLoyalist%5D) 4 [Rakdos Cackler](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 3 [Rubblebelt Maaka](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BMaaka%5D) 
-
-##### Instant (7)
-
-3 [Lightning Strike](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Stoke the Flames](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 
-
-##### Artifact (1)
-
-1 [Hall of Triumph](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHall%5D+%5Bof%5D+%5BTriumph%5D) 
-
-##### Land (21)
-
-18 [Mountain](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Mutavault](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Hall of Triumph](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHall%5D+%5Bof%5D+%5BTriumph%5D) 4 [Eidolon of the Great Revel](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 1 [Electrickery](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrickery%5D) 3 [Magma Spray](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 1 [Searing Blood](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 2 [Skullcrack](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D) 1 [Harness by Force](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarness%5D+%5Bby%5D+%5BForce%5D) 1 [Mizzium Mortars](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMizzium%5D+%5BMortars%5D) 1 [Seismic Stomp](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BStomp%5D) 
-
-##### Red (44)
-
-3 [Ash Zealot](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D) 4 [Firedrinker Satyr](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D) 2 [Firefist Striker](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D) 4 [Foundry Street Denizen](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 4 [Goblin Rabblemaster](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 3 [Legion Loyalist](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLoyalist%5D) 3 [Rubblebelt Maaka](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BMaaka%5D) 3 [Lightning Strike](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Stoke the Flames](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 4 [Eidolon of the Great Revel](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 1 [Electrickery](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrickery%5D) 3 [Magma Spray](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 1 [Searing Blood](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 2 [Skullcrack](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D) 1 [Harness by Force](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarness%5D+%5Bby%5D+%5BForce%5D) 1 [Mizzium Mortars](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMizzium%5D+%5BMortars%5D) 1 [Seismic Stomp](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BStomp%5D) 
-
-##### Multi colored (8)
-
-4 [Burning-Tree Emissary](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 4 [Rakdos Cackler](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 
-
-##### Colorless (23)
-
-18 [Mountain](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Mutavault](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 2 [Hall of Triumph](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHall%5D+%5Bof%5D+%5BTriumph%5D) 
-
-75 Cards 
-
-##### 1 (19)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D) 4 [Foundry Street Denizen](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 3 [Legion Loyalist](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLoyalist%5D) 4 [Rakdos Cackler](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 1 [Electrickery](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrickery%5D) 3 [Magma Spray](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 
-
-##### 2 (21)
-
-3 [Ash Zealot](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D) 4 [Burning-Tree Emissary](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 2 [Firefist Striker](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D) 3 [Lightning Strike](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Eidolon of the Great Revel](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 1 [Searing Blood](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 2 [Skullcrack](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D) 1 [Mizzium Mortars](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMizzium%5D+%5BMortars%5D) 1 [Seismic Stomp](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BStomp%5D) 
-
-##### 3 (7)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 2 [Hall of Triumph](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHall%5D+%5Bof%5D+%5BTriumph%5D) 1 [Harness by Force](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarness%5D+%5Bby%5D+%5BForce%5D) 
-
-##### 4 (7)
-
-3 [Rubblebelt Maaka](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BMaaka%5D) 4 [Stoke the Flames](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 
-
-54 Cards 
-
-##### Common (33)
-
-4 [Foundry Street Denizen](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 3 [Rubblebelt Maaka](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BMaaka%5D) 18 [Mountain](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Lightning Strike](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Electrickery](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrickery%5D) 3 [Magma Spray](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 1 [Seismic Stomp](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BStomp%5D) 
-
-##### Uncommon (17)
-
-4 [Burning-Tree Emissary](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 2 [Firefist Striker](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D) 4 [Rakdos Cackler](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 4 [Stoke the Flames](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 1 [Searing Blood](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 2 [Skullcrack](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D) 
-
-##### Rare (25)
-
-3 [Ash Zealot](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D) 4 [Firedrinker Satyr](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D) 4 [Goblin Rabblemaster](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 3 [Legion Loyalist](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLoyalist%5D) 3 [Mutavault](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 2 [Hall of Triumph](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHall%5D+%5Bof%5D+%5BTriumph%5D) 4 [Eidolon of the Great Revel](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 1 [Harness by Force](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarness%5D+%5Bby%5D+%5BForce%5D) 1 [Mizzium Mortars](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMizzium%5D+%5BMortars%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ash+Zealot)
-
-[Deal Another Hand](https://web.archive.org/web/20140818000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stoke+the+Flames)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firedrinker+Satyr)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Legion+Loyalist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Rabblemaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="isaac_searss_rabblemaster_red">
+<h2>Isaac Sears's Rabblemaster Red</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D">Ash Zealot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D">Burning-Tree Emissary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D">Firedrinker Satyr</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D">Firefist Striker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D">Foundry Street Denizen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D">Goblin Rabblemaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLoyalist%5D">Legion Loyalist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D">Rakdos Cackler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BMaaka%5D">Rubblebelt Maaka</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D">Stoke the Flames</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHall%5D+%5Bof%5D+%5BTriumph%5D">Hall of Triumph</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D">Mutavault</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHall%5D+%5Bof%5D+%5BTriumph%5D">Hall of Triumph</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D">Eidolon of the Great Revel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrickery%5D">Electrickery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D">Magma Spray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D">Searing Blood</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D">Skullcrack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarness%5D+%5Bby%5D+%5BForce%5D">Harness by Force</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMizzium%5D+%5BMortars%5D">Mizzium Mortars</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BStomp%5D">Seismic Stomp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

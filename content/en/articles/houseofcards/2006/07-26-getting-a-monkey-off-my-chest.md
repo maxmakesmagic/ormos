@@ -739,7 +739,46 @@ The other key card is Crystal Shard. As Brandon explained, “Crystal Shard has 
 
 I made a small error last week when I labeled a couple of my *Coldsnap*-infused decks Standard Legal. They are not. A reader pointed this out, and I went off to search the FAQ for answers. Apparently, *Coldsnap* is not tournament legal until August 20th. What this means is that all of the people who were planning to bring my Juniper Order Ranger deck or my Soldier Tribal Wars deck to their Nationals tournaments will have to make other plans. Sorry, guys! If for some reason you have access to a time machine, then go ahead and turn on your Tardis, fire up your flux-capacitor, and start enjoying *Coldsnap* Standard post-haste. A word of warning, though: if movies from the ‘80s are correct, the world of August, 2006 is a dangerous, post-apocalyptic wasteland where resources are scarce and warring factions fight over what little remains. I'd pack a lunch.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Gorge-ous – Legal in some crazy future Extended</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604143319/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm29&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>18 &#10;                            <a>Island</a><br>1 &#10;                            <a>Minamo, School at Water's Edge</a><br>4 &#10;                            <a>Seat of the Synod</a><br><hr>23 lands</td>&#10;<td>2 &#10;                            <a>Arcum Dagsson</a><br>4 &#10;                            <a>Drift of Phantasms</a><br>4 &#10;                            <a>Frogmite</a><br>4 &#10;                            <a>Myr Retriever</a><br>4 &#10;                            <a>Myr Servitor</a><br>4 &#10;                            <a>Phyrexian Soulgorger</a><br>4 &#10;                            <a>Trinket Mage</a><br><hr>26 creatures</td>&#10;<td>1 &#10;                            <a>Coat of Arms</a><br>2 &#10;                            <a>Crystal Shard</a><br>4 &#10;                            <a>Genesis Chamber</a><br>2 &#10;                            <a>O-Naginata</a><br>2 &#10;                            <a>Sensei's Divining Top</a><br><hr>11 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Gorge-ous – Legal in some crazy future Extended</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Minamo%2C+School+at+Water%27s+Edge">Minamo, School at Water's Edge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seat+of+the+Synod">Seat of the Synod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>26 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcum+Dagsson">Arcum Dagsson</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drift+of+Phantasms">Drift of Phantasms</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frogmite">Frogmite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Myr+Retriever">Myr Retriever</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Myr+Servitor">Myr Servitor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phyrexian+Soulgorger">Phyrexian Soulgorger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trinket+Mage">Trinket Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coat+of+Arms">Coat of Arms</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crystal+Shard">Crystal Shard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Genesis+Chamber">Genesis Chamber</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=O-Naginata">O-Naginata</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### You had me at halo
 
@@ -751,7 +790,48 @@ There are currently six Angels in Standard (soon to be seven), and the fact that
 
 I've taken this deck to 50-48 record in the West Division. All the life-gain (Angel of Mercy, Firemane Angel, Lightning Helix, Faith's Fetters, and Miren, the Moaning Well), combined with a full set of Ghostly Prisons and Blinding Angels, have helped me pull off a number of come from behind wins against fast decks (*see: Elves, Goblins*). Sunhome, Fortress of the Legion is very nice against decks with a lack of flying creatures, allowing you to kill in two attacks.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>The Boros Angels of <i>Ravnica</i> at Sunhome – Standard Tribal Wars</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604143322/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm29&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060726000000/http://www.wizards.com/magic/decks/cm29_RWAngels.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Boros Garrison</a><br>1 &#10;                            <a>Mikokoro, Center of the Sea</a><br>1 &#10;                            <a>Miren, the Moaning Well</a><br>6 &#10;                            <a>Mountain</a><br>10 &#10;                            <a>Plains</a><br>1 &#10;                            <a>Shinka, the Bloodsoaked Keep</a><br>1 &#10;                            <a>Sunhome, Fortress of the Legion</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Angel of Mercy</a><br>4 &#10;                            <a>Blinding Angel</a><br>4 &#10;                            <a>Firemane Angel</a><br>4 &#10;                            <a>Razia, Boros Archangel</a><br>4 &#10;                            <a>Serra Angel</a><br>4 &#10;                            <a>Weathered Wayfarer</a><br><hr>24 creatures</td>&#10;<td>2 &#10;                            <a>Boros Signet</a><br>2 &#10;                            <a>Faith's Fetters</a><br>4 &#10;                            <a>Ghostly Prison</a><br>4 &#10;                            <a>Lightning Helix</a><br><hr>12 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>The Boros Angels of Ravnica at Sunhome – Standard Tribal Wars</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Garrison">Boros Garrison</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mikokoro%2C+Center+of+the+Sea">Mikokoro, Center of the Sea</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Miren%2C+the+Moaning+Well">Miren, the Moaning Well</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shinka%2C+the+Bloodsoaked+Keep">Shinka, the Bloodsoaked Keep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunhome%2C+Fortress+of+the+Legion">Sunhome, Fortress of the Legion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Angel+of+Mercy">Angel of Mercy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blinding+Angel">Blinding Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firemane+Angel">Firemane Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razia%2C+Boros+Archangel">Razia, Boros Archangel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serra+Angel">Serra Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Weathered+Wayfarer">Weathered Wayfarer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Signet">Boros Signet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faith%27s+Fetters">Faith's Fetters</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghostly+Prison">Ghostly Prison</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Helix">Lightning Helix</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 As I said, this is the version I've been playing Online. It might be worth dipping into Blue for Compulsive Research and Zur's Weirding, to set up the Firemane Angel / Zur's Weirding “lock.” Once *Coldsnap* becomes available, I think I will try out a B/W version of the deck, with Adarkar Valkyrie and Angel of Despair replacing Firemane Angel and Razia. You'd lower the curve by one whole mana!
 
@@ -761,7 +841,45 @@ I wrote an article a little while ago called “[Sloth](/en/articles/houseofcard
 
 In response to that article, Michael Kioski wrote in to tell me two things. One, that I could've used Veldt, the “depletion” land from *Ice Age*, later upgraded in *Champions of Kamigawa* as Tranquil Garden. I'm not sure how I missed that one. The other thing he wanted to share was a decklist he thought I might find “interesting” since I'm such a guy-who-likes-words and stuff. Here's the list. Tell me if you notice anything unusual about it.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Knighty Night – Casual Legacy</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604143320/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm29&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>12 &#10;                            <a>Plains</a><br>12 &#10;                            <a>Swamp</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Benalish Knight</a><br>4 &#10;                            <a>Crusading Knight</a><br>1 &#10;                            <a>Dread Wight</a><br>4 &#10;                            <a>Keeper of the Light</a><br>4 &#10;                            <a>Necrite</a><br>1 &#10;                            <a>Spirit of the Night</a><br><hr>18 creatures</td>&#10;<td>3 &#10;                            <a>Blanket of Night</a><br>4 &#10;                            <a>Devouring Light</a><br>4 &#10;                            <a>Fill with Fright</a><br>2 &#10;                            <a>Leshrac's Rite</a><br>3 &#10;                            <a>Reckless Spite</a><br>2 &#10;                            <a>Smite</a><br><hr>18 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Knighty Night – Casual Legacy</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Benalish+Knight">Benalish Knight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crusading+Knight">Crusading Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dread+Wight">Dread Wight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Keeper+of+the+Light">Keeper of the Light</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necrite">Necrite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spirit+of+the+Night">Spirit of the Night</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blanket+of+Night">Blanket of Night</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Devouring+Light">Devouring Light</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fill+with+Fright">Fill with Fright</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leshrac%27s+Rite">Leshrac's Rite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Spite">Reckless Spite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smite">Smite</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Do you see it? 
 
@@ -781,7 +899,44 @@ Now, there could be other cards in there, for sure. White Knight and Silver Knig
 
 Michael went on to explain that at one point, the deck featured *Unglued's* I'm Rubber, You're Glue. This card forces you to talk in rhyming sentences, but as long as you do that, you get to pick a new target for any spell that targets you (and only you). I suspect that it is a little easier to keep I'm Rubber, You're Glue on the table if each card in your deck rhymes with each other card. That means cards that rhyme with “Glue.” I knew I could use some Goos and some Statues to fill out the creature-base, but in my search, I discovered the mother-lode: the Kavu! (I really hope Kavu is pronounced Ka-voo and not Ka-vuh.) Instead of just making a Kavu deck, I picked only the top choice, grade-a Kavus and filled the deck up with other cards, like Pilgrim of Virtue (gesundheit!) and Mana Screw. Curfew was the only other card that I really considered (Flametongue Kavu is always getting in trouble), but that would mean dipping into a third colour, something I didn't want to do if I didn't have to.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>The Kavu and Goo Team-Up Issue – Not actually legal anywhere</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604143317/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm29&amp;decknum=4"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Karoo</a><br>12 &#10;                            <a>Mountain</a><br>8 &#10;                            <a>Plains</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Bloodfire Kavu</a><br>4 &#10;                            <a>Chaotic Goo</a><br>4 &#10;                            <a>Earthen Goo</a><br>4 &#10;                            <a>Flametongue Kavu</a><br>4 &#10;                            <a>Pilgrim of Virtue</a><br>4 &#10;                            <a>Tundra Kavu</a><br><hr>24 creatures</td>&#10;<td>4 &#10;                            <a>I'm Rubber, You're Glue</a><br>3 &#10;                            <a>Jade Statue</a><br>4 &#10;                            <a>Mana Screw</a><br>1 &#10;                            <a>Xanthic Statue</a><br><hr>12 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>The Kavu and Goo Team-Up Issue – Not actually legal anywhere</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karoo">Karoo</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodfire+Kavu">Bloodfire Kavu</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chaotic+Goo">Chaotic Goo</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Earthen+Goo">Earthen Goo</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flametongue+Kavu">Flametongue Kavu</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pilgrim+of+Virtue">Pilgrim of Virtue</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tundra+Kavu">Tundra Kavu</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=I%27m+Rubber%2C+You%27re+Glue">I'm Rubber, You're Glue</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jade+Statue">Jade Statue</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Screw">Mana Screw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Xanthic+Statue">Xanthic Statue</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There are many other options for rhyming decks, and if anyone else has ever tried this, I'd like to hear about it. I have a few other ideas, including a five-colour deck with Draco, Harrow, and Reap and Sow, some kind of Red deck focused on (shockingly) direct damage and land destruction using Incinerate, Disintegrate, Detonate, and Devastate, and for the control freaks (a term of endearment), perhaps there's a U/W deck to be built with Capsize, Plagiarize, and Presence of the Wise, with Traumatize as the win condition.
 

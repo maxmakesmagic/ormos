@@ -112,99 +112,57 @@ If the creature that's going to kill you is already on the battlefield, [Echo Tr
 
 I wanted some way to use all of those lands you'll be getting to end the game, and Biomass Mutation seemed like a great fit. Cards like [Overrun](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) wouldn't be particularly effective, as they would negate the +2/+2 bonus from [Muraganda Petroglyphs](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muraganda+Petroglyphs) by giving the creatures an ability. Biomass Mutation not only avoids this, but you can pump as much mana as you have into it, potentially making your creatures far larger than a spell like [Overwhelm](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelm) could do.
 
-#### Muraganda Morph
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140908000000/http://magic.wizards.com/en/decklist/deck-list-20f8222112eb1a15a728cadad52de1fc?n=Muraganda%20Morph)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Voidmage Apprentice](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidmage]+[Apprentice]) 3 [Ixidor, Reality Sculptor](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ixidor,]+[Reality]+[Sculptor]) 4 [Voidmage Prodigy](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidmage]+[Prodigy]) 4 [Willbender](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Willbender]) 4 [Echo Tracer](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echo]+[Tracer]) 3 [Disruptive Pitmage](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disruptive]+[Pitmage]) 
-
-##### Instant (4)
-
-4 [Biomass Mutation](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Biomass]+[Mutation]) 
-
-##### Artifact (4)
-
-4 [Dream Chisel](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dream]+[Chisel]) 
-
-##### Enchantment (7)
-
-3 [Trail of Mystery](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 4 [Muraganda Petroglyphs](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Muraganda]+[Petroglyphs]) 
-
-##### Land (23)
-
-4 [Zoetic Cavern](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zoetic]+[Cavern]) 4 [Breeding Pool](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 2 [Flooded Grove](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]) 4 [Misty Rainforest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Forest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 5 [Island](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### Blue (22)
-
-4 [Voidmage Apprentice](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidmage]+[Apprentice]) 3 [Ixidor, Reality Sculptor](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ixidor,]+[Reality]+[Sculptor]) 4 [Voidmage Prodigy](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidmage]+[Prodigy]) 4 [Willbender](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Willbender]) 4 [Echo Tracer](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echo]+[Tracer]) 3 [Disruptive Pitmage](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disruptive]+[Pitmage]) 
-
-##### Green (7)
-
-3 [Trail of Mystery](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 4 [Muraganda Petroglyphs](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Muraganda]+[Petroglyphs]) 
-
-##### Multi colored (4)
-
-4 [Biomass Mutation](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Biomass]+[Mutation]) 
-
-##### Colorless (27)
-
-4 [Dream Chisel](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dream]+[Chisel]) 4 [Zoetic Cavern](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zoetic]+[Cavern]) 4 [Breeding Pool](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 2 [Flooded Grove](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]) 4 [Misty Rainforest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Forest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 5 [Island](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### 2 (23)
-
-4 [Dream Chisel](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dream]+[Chisel]) 3 [Trail of Mystery](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 4 [Voidmage Apprentice](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidmage]+[Apprentice]) 4 [Voidmage Prodigy](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidmage]+[Prodigy]) 4 [Willbender](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Willbender]) 4 [Biomass Mutation](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Biomass]+[Mutation]) 
-
-##### 3 (7)
-
-4 [Echo Tracer](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echo]+[Tracer]) 3 [Disruptive Pitmage](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disruptive]+[Pitmage]) 
-
-##### 4 (4)
-
-4 [Muraganda Petroglyphs](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Muraganda]+[Petroglyphs]) 
-
-##### 5 (3)
-
-3 [Ixidor, Reality Sculptor](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ixidor,]+[Reality]+[Sculptor]) 
-
-37 Cards 
-
-##### Common (24)
-
-4 [Voidmage Apprentice](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidmage]+[Apprentice]) 4 [Voidmage Prodigy](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidmage]+[Prodigy]) 4 [Echo Tracer](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echo]+[Tracer]) 3 [Disruptive Pitmage](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disruptive]+[Pitmage]) 4 [Forest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 5 [Island](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-##### Uncommon (8)
-
-4 [Zoetic Cavern](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zoetic]+[Cavern]) 4 [Willbender](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Willbender]) 
-
-##### Rare (28)
-
-4 [Dream Chisel](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dream]+[Chisel]) 3 [Trail of Mystery](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 4 [Muraganda Petroglyphs](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Muraganda]+[Petroglyphs]) 3 [Ixidor, Reality Sculptor](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ixidor,]+[Reality]+[Sculptor]) 4 [Breeding Pool](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 2 [Flooded Grove](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]) 4 [Misty Rainforest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Biomass Mutation](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Biomass]+[Mutation]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dream+Chisel) 
-
-[Deal Another Hand](https://web.archive.org/web/20140908000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zoetic+Cavern)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disruptive+Pitmage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voidmage+Apprentice)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disruptive+Pitmage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disruptive+Pitmage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
+<section class="archive-deck" data-deck id="muraganda_morph">
+<h2>Muraganda Morph</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidmage]+[Apprentice]">Voidmage Apprentice</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ixidor,]+[Reality]+[Sculptor]">Ixidor, Reality Sculptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidmage]+[Prodigy]">Voidmage Prodigy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Willbender]">Willbender</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echo]+[Tracer]">Echo Tracer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disruptive]+[Pitmage]">Disruptive Pitmage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Biomass]+[Mutation]">Biomass Mutation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dream]+[Chisel]">Dream Chisel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]">Trail of Mystery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Muraganda]+[Petroglyphs]">Muraganda Petroglyphs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zoetic]+[Cavern]">Zoetic Cavern</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]">Breeding Pool</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]">Flooded Grove</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # I Call Him Flipper
 
@@ -232,99 +190,55 @@ On the staying-alive front, counterspells are always a great way to do that, and
 
 Finally, [Worldly Tutor](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldly+Tutor) can make sure you get the Quanar every game, since it's the only combo piece without a redundant effect.
 
-#### Rude Mischief
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140908000000/http://magic.wizards.com/fr/decklist/deck-list-be9bba860bbf7f0415f5db7742b43982?n=Rude%20Mischief)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Mischievous Quanar](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mischievous]+[Quanar]) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 
-
-##### Sorcery (4)
-
-4 [Rude Awakening](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rude]+[Awakening]) 
-
-##### Instant (16)
-
-4 [Early Harvest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Early]+[Harvest]) 4 [Worldly Tutor](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 4 [Mana Leak](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Voidslime](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidslime]) 
-
-##### Enchantment (8)
-
-4 [Trail of Mystery](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 4 [Helix Pinnacle](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Helix]+[Pinnacle]) 
-
-##### Land (24)
-
-4 [Misty Rainforest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Evolving Wilds](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 6 [Forest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 8 [Island](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Terramorphic Expanse](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terramorphic]+[Expanse]) 
-
-60 Cards 
-
-##### Blue (8)
-
-4 [Mischievous Quanar](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mischievous]+[Quanar]) 4 [Mana Leak](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 
-
-##### Green (24)
-
-4 [Rude Awakening](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rude]+[Awakening]) 4 [Early Harvest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Early]+[Harvest]) 4 [Trail of Mystery](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 4 [Helix Pinnacle](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Helix]+[Pinnacle]) 4 [Worldly Tutor](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 
-
-##### Multi colored (4)
-
-4 [Voidslime](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidslime]) 
-
-##### Colorless (24)
-
-4 [Misty Rainforest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Evolving Wilds](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 6 [Forest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 8 [Island](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Terramorphic Expanse](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terramorphic]+[Expanse]) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Helix Pinnacle](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Helix]+[Pinnacle]) 4 [Worldly Tutor](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 
-
-##### 2 (12)
-
-4 [Trail of Mystery](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 4 [Mana Leak](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 
-
-##### 3 (8)
-
-4 [Early Harvest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Early]+[Harvest]) 4 [Voidslime](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidslime]) 
-
-##### 5 (8)
-
-4 [Mischievous Quanar](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mischievous]+[Quanar]) 4 [Rude Awakening](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rude]+[Awakening]) 
-
-36 Cards 
-
-##### Common (28)
-
-4 [Mana Leak](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 4 [Evolving Wilds](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 6 [Forest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 8 [Island](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Terramorphic Expanse](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terramorphic]+[Expanse]) 
-
-##### Uncommon (4)
-
-4 [Worldly Tutor](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 
-
-##### Rare (28)
-
-4 [Mischievous Quanar](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mischievous]+[Quanar]) 4 [Rude Awakening](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rude]+[Awakening]) 4 [Early Harvest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Early]+[Harvest]) 4 [Trail of Mystery](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 4 [Helix Pinnacle](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Helix]+[Pinnacle]) 4 [Voidslime](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidslime]) 4 [Misty Rainforest](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mischievous+Quanar) 
-
-[Deal Another Hand](https://web.archive.org/web/20140908000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rude+Awakening)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Worldly+Tutor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rude+Awakening)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
+<section class="archive-deck" data-deck id="rude_mischief">
+<h2>Rude Mischief</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mischievous]+[Quanar]">Mischievous Quanar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]">Sakura-Tribe Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rude]+[Awakening]">Rude Awakening</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Early]+[Harvest]">Early Harvest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]">Worldly Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidslime]">Voidslime</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]">Trail of Mystery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Helix]+[Pinnacle]">Helix Pinnacle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]">Evolving Wilds</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terramorphic]+[Expanse]">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Challenge Time!
 

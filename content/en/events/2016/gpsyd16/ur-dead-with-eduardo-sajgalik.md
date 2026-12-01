@@ -72,110 +72,55 @@ Having just finished the draft pod 3-0, Sajgalik was well on his way to making t
 
 Sajgalik also drafted three [Thermo-Alchemist](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermo-Alchemist)s and a [Mercurial Geists](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mercurial+Geists) to build the very definition of the U/R spells deck. He then used it to beat Tobey Tamber, Leonard Schechtl and Zen Takahashi at GP Sydney.
 
-#### Eduardo Sajhalik's UR (Dead)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-3 [Thermo-Alchemist](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThermo-Alchemist%5D) 2 [Wharf Infiltrator](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWharf%5D+%5BInfiltrator%5D) 1 [Mercurial Geists](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMercurial%5D+%5BGeists%5D) 1 [Enlightened Maniac](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BManiac%5D) 1 [Wretched Gryff](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BGryff%5D) 1 [Geist of the Archives](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist%5D+%5Bof%5D+%5Bthe%5D+%5BArchives%5D) 1 [Exultant Cultist](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExultant%5D+%5BCultist%5D) 1 [Pyre Hound](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyre%5D+%5BHound%5D) 1 [Breakneck Rider](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreakneck%5D+%5BRider%5D) 1 [Mirrorwing Dragon](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorwing%5D+%5BDragon%5D) 
-
-##### Sorcery (3)
-
-1 [Drag Under](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrag%5D+%5BUnder%5D) 1 [Press for Answers](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPress%5D+%5Bfor%5D+%5BAnswers%5D) 1 [Gone Missing](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGone%5D+%5BMissing%5D) 
-
-##### Instant (7)
-
-1 [Fiery Temper](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Compelling Deterrence](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompelling%5D+%5BDeterrence%5D) 1 [Scour the Laboratory](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScour%5D+%5Bthe%5D+%5BLaboratory%5D) 1 [Convolute](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvolute%5D) 1 [Unsubstantiate](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsubstantiate%5D) 1 [Dance with Devils](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bwith%5D+%5BDevils%5D) 1 [Galvanic Bombardment](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 
-
-##### Land (17)
-
-8 [Island](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### Blue (12)
-
-2 [Wharf Infiltrator](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWharf%5D+%5BInfiltrator%5D) 1 [Compelling Deterrence](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompelling%5D+%5BDeterrence%5D) 1 [Scour the Laboratory](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScour%5D+%5Bthe%5D+%5BLaboratory%5D) 1 [Drag Under](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrag%5D+%5BUnder%5D) 1 [Enlightened Maniac](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BManiac%5D) 1 [Geist of the Archives](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist%5D+%5Bof%5D+%5Bthe%5D+%5BArchives%5D) 1 [Exultant Cultist](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExultant%5D+%5BCultist%5D) 1 [Convolute](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvolute%5D) 1 [Unsubstantiate](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsubstantiate%5D) 1 [Press for Answers](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPress%5D+%5Bfor%5D+%5BAnswers%5D) 1 [Gone Missing](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGone%5D+%5BMissing%5D) 
-
-##### Red (9)
-
-3 [Thermo-Alchemist](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThermo-Alchemist%5D) 1 [Fiery Temper](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Pyre Hound](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyre%5D+%5BHound%5D) 1 [Breakneck Rider](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreakneck%5D+%5BRider%5D) 1 [Dance with Devils](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bwith%5D+%5BDevils%5D) 1 [Galvanic Bombardment](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 1 [Mirrorwing Dragon](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorwing%5D+%5BDragon%5D) 
-
-##### Multi colored (1)
-
-1 [Mercurial Geists](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMercurial%5D+%5BGeists%5D) 
-
-##### Colorless (18)
-
-1 [Wretched Gryff](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BGryff%5D) 8 [Island](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Galvanic Bombardment](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 
-
-##### 2 (8)
-
-3 [Thermo-Alchemist](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThermo-Alchemist%5D) 2 [Wharf Infiltrator](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWharf%5D+%5BInfiltrator%5D) 1 [Compelling Deterrence](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompelling%5D+%5BDeterrence%5D) 1 [Unsubstantiate](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsubstantiate%5D) 1 [Press for Answers](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPress%5D+%5Bfor%5D+%5BAnswers%5D) 
-
-##### 3 (6)
-
-1 [Fiery Temper](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Drag Under](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrag%5D+%5BUnder%5D) 1 [Geist of the Archives](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist%5D+%5Bof%5D+%5Bthe%5D+%5BArchives%5D) 1 [Exultant Cultist](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExultant%5D+%5BCultist%5D) 1 [Convolute](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvolute%5D) 1 [Breakneck Rider](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreakneck%5D+%5BRider%5D) 
-
-##### 4 (4)
-
-1 [Mercurial Geists](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMercurial%5D+%5BGeists%5D) 1 [Enlightened Maniac](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BManiac%5D) 1 [Pyre Hound](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyre%5D+%5BHound%5D) 1 [Dance with Devils](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bwith%5D+%5BDevils%5D) 
-
-##### 5 (2)
-
-1 [Gone Missing](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGone%5D+%5BMissing%5D) 1 [Mirrorwing Dragon](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorwing%5D+%5BDragon%5D) 
-
-##### 6 (1)
-
-1 [Scour the Laboratory](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScour%5D+%5Bthe%5D+%5BLaboratory%5D) 
-
-##### 7 (1)
-
-1 [Wretched Gryff](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BGryff%5D) 
-
-23 Cards 
-
-##### Common (30)
-
-3 [Thermo-Alchemist](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThermo-Alchemist%5D) 1 [Fiery Temper](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Drag Under](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrag%5D+%5BUnder%5D) 1 [Enlightened Maniac](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BManiac%5D) 1 [Wretched Gryff](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BGryff%5D) 1 [Exultant Cultist](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExultant%5D+%5BCultist%5D) 1 [Convolute](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvolute%5D) 1 [Press for Answers](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPress%5D+%5Bfor%5D+%5BAnswers%5D) 1 [Pyre Hound](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyre%5D+%5BHound%5D) 1 [Gone Missing](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGone%5D+%5BMissing%5D) 1 [Galvanic Bombardment](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 8 [Island](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (7)
-
-1 [Compelling Deterrence](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompelling%5D+%5BDeterrence%5D) 1 [Mercurial Geists](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMercurial%5D+%5BGeists%5D) 1 [Scour the Laboratory](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScour%5D+%5Bthe%5D+%5BLaboratory%5D) 1 [Geist of the Archives](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist%5D+%5Bof%5D+%5Bthe%5D+%5BArchives%5D) 1 [Unsubstantiate](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsubstantiate%5D) 1 [Breakneck Rider](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreakneck%5D+%5BRider%5D) 1 [Dance with Devils](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bwith%5D+%5BDevils%5D) 
-
-##### Rare (2)
-
-2 [Wharf Infiltrator](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWharf%5D+%5BInfiltrator%5D) 
-
-##### Mythic (1)
-
-1 [Mirrorwing Dragon](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorwing%5D+%5BDragon%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thermo-Alchemist)
-
-[Deal Another Hand](https://web.archive.org/web/20160731000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wretched+Gryff)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrorwing+Dragon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enlightened+Maniac)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exultant+Cultist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thermo-Alchemist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Geist+of+the+Archives)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thermo-Alchemist";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wharf Infiltrator";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiery Temper";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Compelling Deterrence";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mercurial Geists";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Scour the Laboratory";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Drag Under";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Enlightened Maniac";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wretched Gryff";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Geist of the Archives";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Exultant Cultist";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Convolute";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Unsubstantiate";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Press for Answers";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Pyre Hound";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gone Missing";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Breakneck Rider";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dance with Devils";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Galvanic Bombardment";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mirrorwing Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="eduardo_sajhaliks_ur_dead">
+<h2>Eduardo Sajhalik's UR (Dead)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThermo-Alchemist%5D">Thermo-Alchemist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWharf%5D+%5BInfiltrator%5D">Wharf Infiltrator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMercurial%5D+%5BGeists%5D">Mercurial Geists</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BManiac%5D">Enlightened Maniac</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BGryff%5D">Wretched Gryff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist%5D+%5Bof%5D+%5Bthe%5D+%5BArchives%5D">Geist of the Archives</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExultant%5D+%5BCultist%5D">Exultant Cultist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyre%5D+%5BHound%5D">Pyre Hound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreakneck%5D+%5BRider%5D">Breakneck Rider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorwing%5D+%5BDragon%5D">Mirrorwing Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrag%5D+%5BUnder%5D">Drag Under</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPress%5D+%5Bfor%5D+%5BAnswers%5D">Press for Answers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGone%5D+%5BMissing%5D">Gone Missing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompelling%5D+%5BDeterrence%5D">Compelling Deterrence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScour%5D+%5Bthe%5D+%5BLaboratory%5D">Scour the Laboratory</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvolute%5D">Convolute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsubstantiate%5D">Unsubstantiate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bwith%5D+%5BDevils%5D">Dance with Devils</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D">Galvanic Bombardment</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

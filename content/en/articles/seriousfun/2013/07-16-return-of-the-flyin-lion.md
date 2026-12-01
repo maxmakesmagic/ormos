@@ -89,109 +89,69 @@ render_recovery:
 ---
 A [few articles ago](/en/articles/seriousfun/2013/06-04-the-flyin-lion), I built an alpha version of a deck featuring [Krond the Dawn-Clad](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krond+the+Dawn-Clad). The deck was created because I like the card and wanted to try to feature him. I mean, a flying lion who wears sunshine?! I included a variety of cards, most of them somehow related to Auras, then mashed them together to see which cards were exciting and which just weren't going to make the cut. I'll save you the trouble of linking back to the original article and list the deck below:
 
-#### Krond—Sunshiny Day
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-1 [Dryad Militant](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BMilitant%5D) 1 [Gaddock Teeg](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 2 [Qasali Pridemage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 1 [Charging Troll](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BTroll%5D) 1 [Auratog](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratog%5D) 1 [Faith Healer](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BHealer%5D) 1 [Femeref Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BEnchantress%5D) 2 [Kor Spiritdancer](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSpiritdancer%5D) 1 [Aura Gnarlid](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BGnarlid%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 1 [Kitsune Mystic](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BMystic%5D) 2 [Celestial Ancient](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BAncient%5D) 1 [Evershrike](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvershrike%5D) 1 [Gatecreeper Vine](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatecreeper%5D+%5BVine%5D) 3 [Krond the Dawn-Clad](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrond%5D+%5Bthe%5D+%5BDawn-Clad%5D) 
-
-##### Sorcery (1)
-
-1 [Rampant Growth](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### Enchantment (15)
-
-4 [Rancor](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 1 [Elfhame Sanctuary](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BSanctuary%5D) 1 [Exoskeletal Armor](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExoskeletal%5D+%5BArmor%5D) 2 [Spirit Mantle](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BMantle%5D) 2 [Unflinching Courage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnflinching%5D+%5BCourage%5D) 1 [Armadillo Cloak](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmadillo%5D+%5BCloak%5D) 1 [Verdant Haven](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BHaven%5D) 2 [Shield of the Oversoul](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 1 [Holy Mantle](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoly%5D+%5BMantle%5D) 
-
-##### Land (24)
-
-5 [Forest](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gavony Township](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 6 [Plains](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Rogue's Passage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D) 4 [Selesnya Guildgate](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildgate%5D) 3 [Temple Garden](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 3 [Wooded Bastion](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BBastion%5D) 1 [Yavimaya Hollow](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D) 
-
-60 Cards 
-
-##### White (10)
-
-1 [Auratog](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratog%5D) 1 [Faith Healer](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BHealer%5D) 2 [Kor Spiritdancer](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSpiritdancer%5D) 1 [Kitsune Mystic](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BMystic%5D) 2 [Celestial Ancient](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BAncient%5D) 2 [Spirit Mantle](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BMantle%5D) 1 [Holy Mantle](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoly%5D+%5BMantle%5D) 
-
-##### Green (11)
-
-1 [Aura Gnarlid](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BGnarlid%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 1 [Gatecreeper Vine](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatecreeper%5D+%5BVine%5D) 4 [Rancor](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 1 [Elfhame Sanctuary](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BSanctuary%5D) 1 [Exoskeletal Armor](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExoskeletal%5D+%5BArmor%5D) 1 [Rampant Growth](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 1 [Verdant Haven](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BHaven%5D) 
-
-##### Multi colored (15)
-
-1 [Dryad Militant](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BMilitant%5D) 1 [Gaddock Teeg](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 2 [Qasali Pridemage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 1 [Charging Troll](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BTroll%5D) 1 [Femeref Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BEnchantress%5D) 1 [Evershrike](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvershrike%5D) 3 [Krond the Dawn-Clad](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrond%5D+%5Bthe%5D+%5BDawn-Clad%5D) 2 [Unflinching Courage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnflinching%5D+%5BCourage%5D) 1 [Armadillo Cloak](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmadillo%5D+%5BCloak%5D) 2 [Shield of the Oversoul](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 
-
-##### Colorless (24)
-
-5 [Forest](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gavony Township](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 6 [Plains](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Rogue's Passage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D) 4 [Selesnya Guildgate](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildgate%5D) 3 [Temple Garden](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 3 [Wooded Bastion](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BBastion%5D) 1 [Yavimaya Hollow](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-1 [Dryad Militant](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BMilitant%5D) 4 [Rancor](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 
-
-##### 2 (14)
-
-1 [Gaddock Teeg](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 2 [Qasali Pridemage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 1 [Auratog](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratog%5D) 1 [Faith Healer](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BHealer%5D) 1 [Femeref Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BEnchantress%5D) 2 [Kor Spiritdancer](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSpiritdancer%5D) 1 [Gatecreeper Vine](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatecreeper%5D+%5BVine%5D) 1 [Elfhame Sanctuary](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BSanctuary%5D) 1 [Exoskeletal Armor](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExoskeletal%5D+%5BArmor%5D) 1 [Rampant Growth](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Spirit Mantle](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BMantle%5D) 
-
-##### 3 (8)
-
-1 [Aura Gnarlid](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BGnarlid%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 2 [Unflinching Courage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnflinching%5D+%5BCourage%5D) 1 [Armadillo Cloak](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmadillo%5D+%5BCloak%5D) 1 [Verdant Haven](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BHaven%5D) 2 [Shield of the Oversoul](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 
-
-##### 4 (3)
-
-1 [Charging Troll](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BTroll%5D) 1 [Kitsune Mystic](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BMystic%5D) 1 [Holy Mantle](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoly%5D+%5BMantle%5D) 
-
-##### 5 (3)
-
-2 [Celestial Ancient](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BAncient%5D) 1 [Evershrike](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvershrike%5D) 
-
-##### 6 (3)
-
-3 [Krond the Dawn-Clad](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrond%5D+%5Bthe%5D+%5BDawn-Clad%5D) 
-
-36 Cards 
-
-##### Common (25)
-
-5 [Forest](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Plains](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Selesnya Guildgate](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildgate%5D) 2 [Qasali Pridemage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 1 [Auratog](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratog%5D) 1 [Aura Gnarlid](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BGnarlid%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 1 [Gatecreeper Vine](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatecreeper%5D+%5BVine%5D) 1 [Rampant Growth](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 1 [Verdant Haven](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BHaven%5D) 2 [Shield of the Oversoul](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 
-
-##### Uncommon (15)
-
-1 [Rogue's Passage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D) 1 [Dryad Militant](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BMilitant%5D) 1 [Charging Troll](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BTroll%5D) 4 [Rancor](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 1 [Elfhame Sanctuary](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BSanctuary%5D) 1 [Exoskeletal Armor](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExoskeletal%5D+%5BArmor%5D) 2 [Spirit Mantle](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BMantle%5D) 2 [Unflinching Courage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnflinching%5D+%5BCourage%5D) 1 [Armadillo Cloak](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmadillo%5D+%5BCloak%5D) 1 [Holy Mantle](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoly%5D+%5BMantle%5D) 
-
-##### Rare (14)
-
-1 [Gavony Township](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 3 [Temple Garden](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Yavimaya Hollow](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D) 1 [Gaddock Teeg](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 1 [Faith Healer](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BHealer%5D) 1 [Femeref Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BEnchantress%5D) 2 [Kor Spiritdancer](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSpiritdancer%5D) 1 [Kitsune Mystic](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BMystic%5D) 2 [Celestial Ancient](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BAncient%5D) 1 [Evershrike](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvershrike%5D) 
-
-##### Mythic (6)
-
-3 [Wooded Bastion](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BBastion%5D) 3 [Krond the Dawn-Clad](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrond%5D+%5Bthe%5D+%5BDawn-Clad%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20130716000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Bastion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krond+the+Dawn-Clad)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spirit+Mantle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Guildgate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krond+the+Dawn-Clad)
-
-a:33:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gavony Township";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rogue's Passage";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Guildgate";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wooded Bastion";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Yavimaya Hollow";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dryad Militant";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gaddock Teeg";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Qasali Pridemage";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Charging Troll";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Auratog";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Faith Healer";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Femeref Enchantress";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kor Spiritdancer";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Aura Gnarlid";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Yavimaya Enchantress";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kitsune Mystic";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Celestial Ancient";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Evershrike";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gatecreeper Vine";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Krond the Dawn-Clad";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Rancor";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Elfhame Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Exoskeletal Armor";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rampant Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Spirit Mantle";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Unflinching Courage";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Armadillo Cloak";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Verdant Haven";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Shield of the Oversoul";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Holy Mantle";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="krondsunshiny_day">
+<h2>Krond—Sunshiny Day</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BMilitant%5D">Dryad Militant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D">Gaddock Teeg</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D">Qasali Pridemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BTroll%5D">Charging Troll</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratog%5D">Auratog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BHealer%5D">Faith Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BEnchantress%5D">Femeref Enchantress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSpiritdancer%5D">Kor Spiritdancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BGnarlid%5D">Aura Gnarlid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D">Yavimaya Enchantress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BMystic%5D">Kitsune Mystic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BAncient%5D">Celestial Ancient</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvershrike%5D">Evershrike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatecreeper%5D+%5BVine%5D">Gatecreeper Vine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrond%5D+%5Bthe%5D+%5BDawn-Clad%5D">Krond the Dawn-Clad</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D">Rancor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BSanctuary%5D">Elfhame Sanctuary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExoskeletal%5D+%5BArmor%5D">Exoskeletal Armor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BMantle%5D">Spirit Mantle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnflinching%5D+%5BCourage%5D">Unflinching Courage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmadillo%5D+%5BCloak%5D">Armadillo Cloak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BHaven%5D">Verdant Haven</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D">Shield of the Oversoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoly%5D+%5BMantle%5D">Holy Mantle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D">Gavony Township</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D">Rogue's Passage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildgate%5D">Selesnya Guildgate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BBastion%5D">Wooded Bastion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D">Yavimaya Hollow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 At the end of the article, I asked for your thoughts on the deck. The plethora of emails and comments in the forum were great. Between your comments and my experiences with the deck after a few games, I have made some significant improvements to the deck.
 
@@ -281,109 +241,66 @@ If I was going to add in the recommended cards, I was going to need to remove ma
 
 The new version of [Krond](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krond) looks like this. Here is [Clothes in a Bag](http://www.youtube.com/watch?v=LoQYw49saqcamp;safe=active):
 
-#### Krond—Clothes in a Bag
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-3 [Birds of Paradise](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 1 [Auratog](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratog%5D) 1 [Femeref Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BEnchantress%5D) 1 [Gaddock Teeg](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 2 [Kor Spiritdancer](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSpiritdancer%5D) 2 [Qasali Pridemage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 3 [Somberwald Sage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BSage%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 1 [Charging Troll](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BTroll%5D) 1 [Celestial Ancient](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BAncient%5D) 3 [Krond the Dawn-Clad](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrond%5D+%5Bthe%5D+%5BDawn-Clad%5D) 
-
-##### Artifact (2)
-
-2 [Selesnya Signet](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 
-
-##### Enchantment (15)
-
-4 [Rancor](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 1 [Aspect of Mongoose](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BMongoose%5D) 2 [Felidar Umbra](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelidar%5D+%5BUmbra%5D) 1 [Seal of Cleansing](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 1 [Seal of Primordium](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BPrimordium%5D) 2 [Spirit Mantle](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BMantle%5D) 1 [Armadillo Cloak](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmadillo%5D+%5BCloak%5D) 1 [Ghostly Prison](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BPrison%5D) 1 [Sigil of the Empty Throne](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5Bthe%5D+%5BEmpty%5D+%5BThrone%5D) 1 [Sphere of Safety](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BSafety%5D) 
-
-##### Land (24)
-
-5 [Forest](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gavony Township](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 6 [Plains](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Rogue's Passage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D) 2 [Selesnya Sanctuary](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Temple Garden](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Wooded Bastion](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BBastion%5D) 1 [Yavimaya Hollow](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D) 
-
-60 Cards 
-
-##### White (12)
-
-1 [Auratog](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratog%5D) 2 [Kor Spiritdancer](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSpiritdancer%5D) 1 [Celestial Ancient](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BAncient%5D) 2 [Felidar Umbra](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelidar%5D+%5BUmbra%5D) 1 [Seal of Cleansing](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 2 [Spirit Mantle](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BMantle%5D) 1 [Ghostly Prison](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BPrison%5D) 1 [Sigil of the Empty Throne](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5Bthe%5D+%5BEmpty%5D+%5BThrone%5D) 1 [Sphere of Safety](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BSafety%5D) 
-
-##### Green (13)
-
-3 [Birds of Paradise](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Somberwald Sage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BSage%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 4 [Rancor](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 1 [Aspect of Mongoose](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BMongoose%5D) 1 [Seal of Primordium](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BPrimordium%5D) 
-
-##### Multi colored (9)
-
-1 [Femeref Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BEnchantress%5D) 1 [Gaddock Teeg](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 2 [Qasali Pridemage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 1 [Charging Troll](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BTroll%5D) 3 [Krond the Dawn-Clad](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrond%5D+%5Bthe%5D+%5BDawn-Clad%5D) 1 [Armadillo Cloak](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmadillo%5D+%5BCloak%5D) 
-
-##### Colorless (26)
-
-5 [Forest](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gavony Township](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 6 [Plains](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Rogue's Passage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D) 2 [Selesnya Sanctuary](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Temple Garden](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Wooded Bastion](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BBastion%5D) 1 [Yavimaya Hollow](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D) 2 [Selesnya Signet](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-3 [Birds of Paradise](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Rancor](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 
-
-##### 2 (16)
-
-1 [Auratog](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratog%5D) 1 [Femeref Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BEnchantress%5D) 1 [Gaddock Teeg](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 2 [Kor Spiritdancer](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSpiritdancer%5D) 2 [Qasali Pridemage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 1 [Aspect of Mongoose](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BMongoose%5D) 2 [Felidar Umbra](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelidar%5D+%5BUmbra%5D) 1 [Seal of Cleansing](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 1 [Seal of Primordium](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BPrimordium%5D) 2 [Selesnya Signet](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 2 [Spirit Mantle](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BMantle%5D) 
-
-##### 3 (6)
-
-3 [Somberwald Sage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BSage%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 1 [Armadillo Cloak](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmadillo%5D+%5BCloak%5D) 1 [Ghostly Prison](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BPrison%5D) 
-
-##### 4 (1)
-
-1 [Charging Troll](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BTroll%5D) 
-
-##### 5 (3)
-
-1 [Celestial Ancient](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BAncient%5D) 1 [Sigil of the Empty Throne](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5Bthe%5D+%5BEmpty%5D+%5BThrone%5D) 1 [Sphere of Safety](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BSafety%5D) 
-
-##### 6 (3)
-
-3 [Krond the Dawn-Clad](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrond%5D+%5Bthe%5D+%5BDawn-Clad%5D) 
-
-36 Cards 
-
-##### Common (19)
-
-5 [Forest](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Plains](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Auratog](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratog%5D) 2 [Qasali Pridemage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 1 [Seal of Primordium](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BPrimordium%5D) 2 [Selesnya Signet](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 1 [Sigil of the Empty Throne](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5Bthe%5D+%5BEmpty%5D+%5BThrone%5D) 
-
-##### Uncommon (17)
-
-1 [Rogue's Passage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D) 2 [Selesnya Sanctuary](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 1 [Charging Troll](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BTroll%5D) 4 [Rancor](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 1 [Aspect of Mongoose](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BMongoose%5D) 2 [Felidar Umbra](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelidar%5D+%5BUmbra%5D) 1 [Seal of Cleansing](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 2 [Spirit Mantle](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BMantle%5D) 1 [Armadillo Cloak](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmadillo%5D+%5BCloak%5D) 1 [Ghostly Prison](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BPrison%5D) 1 [Sphere of Safety](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BSafety%5D) 
-
-##### Rare (17)
-
-1 [Gavony Township](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 4 [Temple Garden](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Yavimaya Hollow](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D) 3 [Birds of Paradise](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 1 [Femeref Enchantress](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BEnchantress%5D) 1 [Gaddock Teeg](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 2 [Kor Spiritdancer](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSpiritdancer%5D) 3 [Somberwald Sage](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BSage%5D) 1 [Celestial Ancient](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BAncient%5D) 
-
-##### Mythic (7)
-
-4 [Wooded Bastion](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BBastion%5D) 3 [Krond the Dawn-Clad](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrond%5D+%5Bthe%5D+%5BDawn-Clad%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20130716000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Felidar+Umbra)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armadillo+Cloak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Hollow)
-
-a:30:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gavony Township";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rogue's Passage";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wooded Bastion";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Yavimaya Hollow";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Auratog";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Femeref Enchantress";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gaddock Teeg";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kor Spiritdancer";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Qasali Pridemage";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Somberwald Sage";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Yavimaya Enchantress";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Charging Troll";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Celestial Ancient";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Krond the Dawn-Clad";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Rancor";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Aspect of Mongoose";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Felidar Umbra";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seal of Cleansing";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Seal of Primordium";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Selesnya Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Spirit Mantle";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Armadillo Cloak";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ghostly Prison";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Sigil of the Empty Throne";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sphere of Safety";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="krondclothes_in_a_bag">
+<h2>Krond—Clothes in a Bag</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratog%5D">Auratog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BEnchantress%5D">Femeref Enchantress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D">Gaddock Teeg</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSpiritdancer%5D">Kor Spiritdancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D">Qasali Pridemage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BSage%5D">Somberwald Sage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D">Yavimaya Enchantress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BTroll%5D">Charging Troll</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BAncient%5D">Celestial Ancient</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrond%5D+%5Bthe%5D+%5BDawn-Clad%5D">Krond the Dawn-Clad</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D">Selesnya Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D">Rancor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BMongoose%5D">Aspect of Mongoose</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelidar%5D+%5BUmbra%5D">Felidar Umbra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D">Seal of Cleansing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BPrimordium%5D">Seal of Primordium</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BMantle%5D">Spirit Mantle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmadillo%5D+%5BCloak%5D">Armadillo Cloak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BPrison%5D">Ghostly Prison</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5Bthe%5D+%5BEmpty%5D+%5BThrone%5D">Sigil of the Empty Throne</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BSafety%5D">Sphere of Safety</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D">Gavony Township</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D">Rogue's Passage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BBastion%5D">Wooded Bastion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D">Yavimaya Hollow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 So there you have the beta edition of [Krond](https://web.archive.org/web/20130716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krond)! I'll get a few games in with the new and improved version and I look forward to your emails and comments in the forums!
 

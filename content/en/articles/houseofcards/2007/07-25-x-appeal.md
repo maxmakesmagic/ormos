@@ -553,7 +553,47 @@ Since we're using Cho-Manno, Voice of All, and the Enchantress, I wanted to incl
 
 The last Loyal Sentry-helper I want to use, and in fact my main inspiration for this deck, is Scout's Warning. The problem with creatures with purely defensive abilities like those of Loyal Sentry and Defiant Vanguard, is that your opponent can see them sitting there across the table and act accordingly. They can either attack when it's convenient for them, wait for a removal spell, or just wait until they can swarm you. Basically, your opponent is in control. Everything changes when you can flash out one of your super-blockers in the middle of combat. This is especially true if you have one or more High Grounds in play. That's not all Scout's Warning can do, however. Another cute trick you can pull is to flash out a True Believer in response to a direct-damage spell aimed at your noggin. "Sorry, fella. Me have shroud," you might say.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>20th Sentry BloX</div>&#10;<div>Standard Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20071030131118/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm81&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Brushland</a><br>3 &#10;                            <a>Forest</a><br>12 &#10;                            <a>Plains</a><br>4 &#10;                            <a>Terramorphic Expanse</a><br><hr>23 lands</td>&#10;<td>3 &#10;                            <a>Cho-Manno, Revolutionary</a><br>2 &#10;                            <a>Defiant Vanguard</a><br>4 &#10;                            <a>Loyal Sentry</a><br>4 &#10;                            <a>True Believer</a><br>4 &#10;                            <a>Voice of All</a><br>3 &#10;                            <a>Yavimaya Enchantress</a><br><hr>20 creatures</td>&#10;<td>4 &#10;                            <a>High Ground</a><br>4 &#10;                            <a>Pariah</a><br>2 &#10;                            <a>Regeneration</a><br>4 &#10;                            <a>Scout's Warning</a><br>3 &#10;                            <a>Serra's Embrace</a><br><hr>17 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>20th Sentry BloX</h2>
+<p class="archive-deck-subtitle">Standard Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brushland">Brushland</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cho-Manno%2C+Revolutionary">Cho-Manno, Revolutionary</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Defiant+Vanguard">Defiant Vanguard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loyal+Sentry">Loyal Sentry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=True+Believer">True Believer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voice+of+All">Voice of All</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yavimaya+Enchantress">Yavimaya Enchantress</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=High+Ground">High Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pariah">Pariah</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Regeneration">Regeneration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scout%27s+Warning">Scout's Warning</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serra%27s+Embrace">Serra's Embrace</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Might May be Right, but Power is, uh, Dour
 
@@ -567,7 +607,43 @@ If you're going to use the G.O.P., you might as well make the most of it. Luckil
 
 The best white creature to pump up has got to be Skyhunter Skirmisher, the first ever creature with double strike to appear in a Core Set. It makes Icatian Priest's pricey pump doubly effective and is absolutely nutty with the Warhammer. Serra Angel makes another pump target. Add it all up, and you've got a pretty straightforward white control deck with an excruciating pun for a name.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Waiting to X-Hail</div>&#10;<div>Standard Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20071030131125/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm81&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>24 &#10;                            <a>Plains</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Icatian Priest</a><br>3 &#10;                            <a>Serra Angel</a><br>4 &#10;                            <a>Skyhunter Skirmisher</a><br>4 &#10;                            <a>Starlight Invoker</a><br><hr>15 creatures</td>&#10;<td>4 &#10;                            <a>Gauntlet of Power</a><br>4 &#10;                            <a>Hail of Arrows</a><br>2 &#10;                            <a>Loxodon Warhammer</a><br>4 &#10;                            <a>Mind Stone</a><br>3 &#10;                            <a>Mobilization</a><br>4 &#10;                            <a>Pacifism</a><br><hr>21 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Waiting to X-Hail</h2>
+<p class="archive-deck-subtitle">Standard Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Icatian+Priest">Icatian Priest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serra+Angel">Serra Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyhunter+Skirmisher">Skyhunter Skirmisher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Starlight+Invoker">Starlight Invoker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>21 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gauntlet+of+Power">Gauntlet of Power</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hail+of+Arrows">Hail of Arrows</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Warhammer">Loxodon Warhammer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Stone">Mind Stone</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mobilization">Mobilization</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pacifism">Pacifism</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Get the Wicked Some Energy Drinks, Stat!
 
@@ -581,7 +657,47 @@ Rage Weaver's haste-granting ability is a perfect fit for Doomed Necromancer, al
 
 I added a few one-ofs, because I like doing that for some reason. Beacon of Unrest is extra reanimation, Shivan Hellkite is an extra reanimation target, and Thrull Surgeon is, well, a Thrull Surgeon. I don't even want to know what kind of diplomas are on the walls in his office. Here's the final list:
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>X-hausted Evil</div>&#10;<div>Standard Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20071030131130/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm81&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>9 &#10;                            <a>Mountain</a><br>4 &#10;                            <a>Sulfurous Springs</a><br>10 &#10;                            <a>Swamp</a><br><hr>23 lands</td>&#10;<td>4 &#10;                            <a>Doomed Necromancer</a><br>4 &#10;                            <a>Festering Goblin</a><br>3 &#10;                            <a>Lord of the Pit</a><br>4 &#10;                            <a>Mogg Fanatic</a><br>4 &#10;                            <a>Nantuko Husk</a><br>4 &#10;                            <a>Rage Weaver</a><br>1 &#10;                            <a>Shivan Hellkite</a><br>4 &#10;                            <a>Siege-Gang Commander</a><br>1 &#10;                            <a>Thrull Surgeon</a><br><hr>29 creatures</td>&#10;<td>1 &#10;                            <a>Beacon of Unrest</a><br>3 &#10;                            <a>Grave Pact</a><br>4 &#10;                            <a>No Rest for the Wicked</a><br><hr>8 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>X-hausted Evil</h2>
+<p class="archive-deck-subtitle">Standard Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfurous+Springs">Sulfurous Springs</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>29 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Doomed+Necromancer">Doomed Necromancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Festering+Goblin">Festering Goblin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lord+of+the+Pit">Lord of the Pit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mogg+Fanatic">Mogg Fanatic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nantuko+Husk">Nantuko Husk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rage+Weaver">Rage Weaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Hellkite">Shivan Hellkite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Siege-Gang+Commander">Siege-Gang Commander</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thrull+Surgeon">Thrull Surgeon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beacon+of+Unrest">Beacon of Unrest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grave+Pact">Grave Pact</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=No+Rest+for+the+Wicked">No Rest for the Wicked</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### X is for Xiahou Dun, the One-Eyed
 

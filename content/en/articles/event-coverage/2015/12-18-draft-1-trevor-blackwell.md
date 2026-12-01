@@ -65,102 +65,60 @@ Into the third pack, Blackwell needed some warm bodies and found many that suite
 
 Blackwell appeared to be the least familiar with the cards, often leaning out to read cards during the draft. Perhaps his inexperience cost him a few picks as early in the draft Trevor took an [Ember Beast](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast) over a [Krosan Archer](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Archer), a decision that was widely disagreed upon by spectators.
 
-#### Trevor Blackwell
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-1 [Barbarian Lunatic](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BLunatic%5D) 2 [Chainflinger](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainflinger%5D) 1 [Ember Beast](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D) 1 [Mad Dog](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BDog%5D) 1 [Minotaur Explorer](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinotaur%5D+%5BExplorer%5D) 1 [Chlorophant](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChlorophant%5D) 1 [Leaf Dancer](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaf%5D+%5BDancer%5D) 1 [Nantuko Disciple](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BDisciple%5D) 1 [Rabid Elephant](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BElephant%5D) 1 [Springing Tiger](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringing%5D+%5BTiger%5D) 
-
-##### Sorcery (4)
-
-1 [Acceptable Losses](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcceptable%5D+%5BLosses%5D) 1 [Liquid Fire](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiquid%5D+%5BFire%5D) 1 [Chatter of the Squirrel](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 1 [Overrun](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Instant (5)
-
-1 [Blazing Salvo](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BSalvo%5D) 1 [Demoralize](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemoralize%5D) 1 [Flame Burst](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BBurst%5D) 1 [Rites of Initiation](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BInitiation%5D) 1 [Refresh](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefresh%5D) 
-
-##### Land (17)
-
-9 [Forest](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Other (1)
-
-1 Deep Reconaissance 
-
-38 Cards 
-
-##### Red (12)
-
-1 [Acceptable Losses](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcceptable%5D+%5BLosses%5D) 1 [Blazing Salvo](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BSalvo%5D) 1 [Demoralize](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemoralize%5D) 1 [Flame Burst](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BBurst%5D) 1 [Liquid Fire](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiquid%5D+%5BFire%5D) 1 [Rites of Initiation](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BInitiation%5D) 1 [Barbarian Lunatic](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BLunatic%5D) 2 [Chainflinger](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainflinger%5D) 1 [Ember Beast](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D) 1 [Mad Dog](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BDog%5D) 1 [Minotaur Explorer](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinotaur%5D+%5BExplorer%5D) 
-
-##### Green (8)
-
-1 [Chatter of the Squirrel](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 1 [Overrun](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 1 [Refresh](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefresh%5D) 1 [Chlorophant](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChlorophant%5D) 1 [Leaf Dancer](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaf%5D+%5BDancer%5D) 1 [Nantuko Disciple](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BDisciple%5D) 1 [Rabid Elephant](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BElephant%5D) 1 [Springing Tiger](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringing%5D+%5BTiger%5D) 
-
-##### Colorless (18)
-
-9 [Forest](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 Deep Reconaissance 
-
-38 Cards 
-
-##### 1 (3)
-
-1 [Blazing Salvo](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BSalvo%5D) 1 [Rites of Initiation](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BInitiation%5D) 1 [Chatter of the Squirrel](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 
-
-##### 2 (3)
-
-1 [Flame Burst](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BBurst%5D) 1 [Mad Dog](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BDog%5D) 1 [Minotaur Explorer](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinotaur%5D+%5BExplorer%5D) 
-
-##### 3 (6)
-
-1 [Demoralize](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemoralize%5D) 1 [Refresh](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefresh%5D) 1 [Barbarian Lunatic](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BLunatic%5D) 1 [Ember Beast](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D) 1 [Chlorophant](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChlorophant%5D) 1 [Leaf Dancer](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaf%5D+%5BDancer%5D) 
-
-##### 4 (5)
-
-1 [Acceptable Losses](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcceptable%5D+%5BLosses%5D) 2 [Chainflinger](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainflinger%5D) 1 [Nantuko Disciple](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BDisciple%5D) 1 [Springing Tiger](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringing%5D+%5BTiger%5D) 
-
-##### 5 (2)
-
-1 [Overrun](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 1 [Rabid Elephant](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BElephant%5D) 
-
-##### 6 (1)
-
-1 [Liquid Fire](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiquid%5D+%5BFire%5D) 
-
-20 Cards 
-
-##### Common (33)
-
-9 [Forest](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Acceptable Losses](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcceptable%5D+%5BLosses%5D) 1 [Blazing Salvo](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BSalvo%5D) 1 [Demoralize](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemoralize%5D) 1 [Flame Burst](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BBurst%5D) 1 [Chatter of the Squirrel](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 1 Deep Reconaissance 1 [Refresh](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefresh%5D) 1 [Barbarian Lunatic](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BLunatic%5D) 2 [Chainflinger](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainflinger%5D) 1 [Ember Beast](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D) 1 [Mad Dog](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BDog%5D) 1 [Leaf Dancer](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaf%5D+%5BDancer%5D) 1 [Nantuko Disciple](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BDisciple%5D) 1 [Rabid Elephant](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BElephant%5D) 1 [Springing Tiger](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringing%5D+%5BTiger%5D) 
-
-##### Uncommon (4)
-
-1 [Liquid Fire](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiquid%5D+%5BFire%5D) 1 [Rites of Initiation](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BInitiation%5D) 1 [Overrun](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 1 [Minotaur Explorer](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinotaur%5D+%5BExplorer%5D) 
-
-##### Rare (1)
-
-1 [Chlorophant](https://web.archive.org/web/20151218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChlorophant%5D) 
-
-38 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20151218000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overrun)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rabid+Elephant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liquid+Fire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leaf+Dancer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mad+Dog)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Acceptable Losses";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blazing Salvo";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Demoralize";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Flame Burst";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Liquid Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rites of Initiation";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Chatter of the Squirrel";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Overrun";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Refresh";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Barbarian Lunatic";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Chainflinger";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ember Beast";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Mad Dog";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Minotaur Explorer";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Chlorophant";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Leaf Dancer";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nantuko Disciple";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rabid Elephant";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Springing Tiger";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="trevor_blackwell">
+<h2>Trevor Blackwell</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (38)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BLunatic%5D">Barbarian Lunatic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainflinger%5D">Chainflinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D">Ember Beast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BDog%5D">Mad Dog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinotaur%5D+%5BExplorer%5D">Minotaur Explorer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChlorophant%5D">Chlorophant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaf%5D+%5BDancer%5D">Leaf Dancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BDisciple%5D">Nantuko Disciple</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BElephant%5D">Rabid Elephant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringing%5D+%5BTiger%5D">Springing Tiger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcceptable%5D+%5BLosses%5D">Acceptable Losses</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiquid%5D+%5BFire%5D">Liquid Fire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D">Chatter of the Squirrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D">Overrun</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BSalvo%5D">Blazing Salvo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemoralize%5D">Demoralize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BBurst%5D">Flame Burst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BInitiation%5D">Rites of Initiation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefresh%5D">Refresh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deep+Reconaissance">Deep Reconaissance</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

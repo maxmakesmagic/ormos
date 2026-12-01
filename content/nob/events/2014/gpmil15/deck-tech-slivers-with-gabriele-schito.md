@@ -88,114 +88,71 @@ As much as *Magic* is a game of skill and choosing the best deck for a tournamen
 
 When we talked to Schito, he fell in a close match against Spaniard Javier Dominguez, whose Squadron Hawks and Baneslayer Angel came over the top of Galerider Sliver, Sedge Sliver and Necrotic Sliver. But with a draw accelerated with Aether Vial, Schito assured us that the deck can beat anything. And he has the Day Two ticket to prove it.
 
-#### Gabriele Schito, Slivers
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Deckliste](#none) [Statistiken](#none) [Beispiel-Kartenhand](#none) 
-
-Sortieren nach 
-
-##### Kreatur (30)
-
-4 [Galerider Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 2 [Virulent Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D) 1 [Striking Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D) 4 [Predatory Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D) 4 [Sinew Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinew%5D+%5BSliver%5D) 3 [Manaweft Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 1 [Darkheart Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkheart%5D+%5BSliver%5D) 4 [Sedge Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedge%5D+%5BSliver%5D) 3 [Necrotic Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BSliver%5D) 2 [Harmonic Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 2 [Homing Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 
-
-##### Spontanzauber (4)
-
-4 [Abrupt Decay](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D) 
-
-##### Artefakt (4)
-
-4 [Æther Vial](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BVial%5D) 
-
-##### Land (22)
-
-4 [Mutavault](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 4 [Sliver Hive](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D) 4 [Cavern of Souls](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 4 [Verdant Catacombs](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 1 [Godless Shrine](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Overgrown Tomb](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 1 [Watery Grave](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 1 [Blood Crypt](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Swamp](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Forest](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Karten 
-
-##### Sideboard (15)
-
-1 [Necrotic Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BSliver%5D) 1 [Harmonic Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 4 [Leyline of Sanctity](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSanctity%5D) 3 [Thoughtseize](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 3 [Relic of Progenitus](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 3 [Swan Song](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwan%5D+%5BSong%5D) 
-
-##### Weiß (8)
-
-4 [Sinew Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinew%5D+%5BSliver%5D) 4 [Leyline of Sanctity](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSanctity%5D) 
-
-##### Blau (7)
-
-4 [Galerider Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 3 [Swan Song](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwan%5D+%5BSong%5D) 
-
-##### Schwarz (3)
-
-3 [Thoughtseize](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Rot (7)
-
-1 [Striking Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D) 4 [Sedge Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedge%5D+%5BSliver%5D) 2 [Homing Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 
-
-##### Grün (9)
-
-2 [Virulent Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D) 4 [Predatory Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D) 3 [Manaweft Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 
-
-##### Mehrfarbig (12)
-
-1 [Darkheart Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkheart%5D+%5BSliver%5D) 4 [Necrotic Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BSliver%5D) 3 [Harmonic Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 4 [Abrupt Decay](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D) 
-
-##### Farblos (29)
-
-4 [Mutavault](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 4 [Sliver Hive](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D) 4 [Cavern of Souls](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 4 [Verdant Catacombs](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 1 [Godless Shrine](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Overgrown Tomb](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 1 [Watery Grave](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 1 [Blood Crypt](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Swamp](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Forest](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Æther Vial](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BVial%5D) 3 [Relic of Progenitus](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 
-
-75 Karten 
-
-##### 1 (20)
-
-4 [Galerider Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 2 [Virulent Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D) 1 [Striking Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D) 4 [Æther Vial](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BVial%5D) 3 [Thoughtseize](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 3 [Relic of Progenitus](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 3 [Swan Song](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwan%5D+%5BSong%5D) 
-
-##### 2 (16)
-
-4 [Predatory Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D) 4 [Sinew Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinew%5D+%5BSliver%5D) 3 [Manaweft Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 1 [Darkheart Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkheart%5D+%5BSliver%5D) 4 [Abrupt Decay](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D) 
-
-##### 3 (13)
-
-4 [Sedge Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedge%5D+%5BSliver%5D) 4 [Necrotic Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BSliver%5D) 3 [Harmonic Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 2 [Homing Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 
-
-##### 4 (4)
-
-4 [Leyline of Sanctity](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSanctity%5D) 
-
-53 Karten 
-
-##### Häufig (15)
-
-1 [Swamp](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Forest](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Virulent Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D) 1 [Striking Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D) 4 [Predatory Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D) 4 [Sinew Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinew%5D+%5BSliver%5D) 2 [Homing Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 
-
-##### Nicht ganz so häufig (14)
-
-3 [Manaweft Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 1 [Darkheart Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkheart%5D+%5BSliver%5D) 4 [Necrotic Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BSliver%5D) 3 [Harmonic Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 3 [Relic of Progenitus](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 
-
-##### Selten (34)
-
-4 [Mutavault](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 4 [Sliver Hive](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D) 4 [Cavern of Souls](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 4 [Galerider Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 4 [Sedge Sliver](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedge%5D+%5BSliver%5D) 4 [Abrupt Decay](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D) 4 [Leyline of Sanctity](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSanctity%5D) 3 [Thoughtseize](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 3 [Swan Song](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwan%5D+%5BSong%5D) 
-
-##### Sagenhaft selten (12)
-
-4 [Verdant Catacombs](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 1 [Godless Shrine](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Overgrown Tomb](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 1 [Watery Grave](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 1 [Blood Crypt](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Æther Vial](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BVial%5D) 
-
-75 Karten 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-
-[Neue Handkarten](https://web.archive.org/web/20141214000000/http://magic.wizards.com/de)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sinew+Sliver)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Catacombs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Catacombs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Catacombs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C3%86ther+Vial)
+<section class="archive-deck" data-deck id="gabriele_schito_slivers">
+<h2>Gabriele Schito, Slivers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Kreatur (30)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D">Galerider Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D">Virulent Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D">Striking Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D">Predatory Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinew%5D+%5BSliver%5D">Sinew Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D">Manaweft Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkheart%5D+%5BSliver%5D">Darkheart Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedge%5D+%5BSliver%5D">Sedge Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BSliver%5D">Necrotic Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D">Harmonic Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D">Homing Sliver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Spontanzauber (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D">Abrupt Decay</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artefakt (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BVial%5D">Æther Vial</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D">Mutavault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D">Sliver Hive</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D">Cavern of Souls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D">Verdant Catacombs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D">Godless Shrine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D">Watery Grave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BSliver%5D">Necrotic Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D">Harmonic Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSanctity%5D">Leyline of Sanctity</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D">Relic of Progenitus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwan%5D+%5BSong%5D">Swan Song</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 *   [Complete coverage of Grand Prix Milan](https://web.archive.org/web/20141214000000/http://magic.wizards.com/node/317876)

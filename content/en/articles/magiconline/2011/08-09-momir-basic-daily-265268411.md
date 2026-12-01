@@ -68,290 +68,164 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-#### Lamia (4-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Land (60)
-
-10 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 15 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 15 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Other (1)
-
-1 Avatar - Momir Vig, Simic Visionary (Alt.) 
-
-61 Cards 
-
-##### Colorless (61)
-
-10 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 15 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 15 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Avatar - Momir Vig, Simic Visionary (Alt.) 
-
-61 Cards 
-
-0 Cards 
-
-##### Common (61)
-
-10 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 15 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 15 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Avatar - Momir Vig, Simic Visionary (Alt.) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20110809000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:6:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}} 
-
-#### Rickinho (4-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Land (60)
-
-12 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 12 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Other (1)
-
-1 Avatar - Momir Vig, Simic Visionary (Alt.) 
-
-61 Cards 
-
-##### Colorless (61)
-
-12 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 12 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Avatar - Momir Vig, Simic Visionary (Alt.) 
-
-61 Cards 
-
-0 Cards 
-
-##### Common (61)
-
-12 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 12 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Avatar - Momir Vig, Simic Visionary (Alt.) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20110809000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:6:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}} 
-
-#### Matteso (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Land (60)
-
-14 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 24 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Other (1)
-
-1 Avatar - Momir Vig, Simic Visionary 
-
-61 Cards 
-
-##### Colorless (61)
-
-14 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 24 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Avatar - Momir Vig, Simic Visionary 
-
-61 Cards 
-
-0 Cards 
-
-##### Common (61)
-
-14 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 24 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Avatar - Momir Vig, Simic Visionary 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20110809000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:6:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}} 
-
-#### GERENTE (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Land (60)
-
-12 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 12 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Other (1)
-
-1 Avatar - Momir Vig, Simic Visionary (Alt.) 
-
-61 Cards 
-
-##### Colorless (61)
-
-12 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 12 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Avatar - Momir Vig, Simic Visionary (Alt.) 
-
-61 Cards 
-
-0 Cards 
-
-##### Common (61)
-
-12 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 12 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Avatar - Momir Vig, Simic Visionary (Alt.) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20110809000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:6:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}} 
-
-#### Inmar (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Land (60)
-
-5 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 24 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 17 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Other (1)
-
-1 Avatar - Momir Vig, Simic Visionary (Alt.) 
-
-61 Cards 
-
-##### Colorless (61)
-
-5 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 24 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 17 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Avatar - Momir Vig, Simic Visionary (Alt.) 
-
-61 Cards 
-
-0 Cards 
-
-##### Common (61)
-
-5 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 24 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 17 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Avatar - Momir Vig, Simic Visionary (Alt.) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20110809000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:6:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}} 
-
-#### kazune (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Land (60)
-
-5 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 28 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Other (1)
-
-1 Avatar - Momir Vig, Simic Visionary 
-
-61 Cards 
-
-##### Colorless (61)
-
-5 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 28 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Avatar - Momir Vig, Simic Visionary 
-
-61 Cards 
-
-0 Cards 
-
-##### Common (61)
-
-5 [Forest](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Island](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 28 [Mountain](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20110809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Avatar - Momir Vig, Simic Visionary 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20110809000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:6:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"28";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}}
+<section class="archive-deck" data-deck id="lamia_-">
+<h2>Lamia (4-0)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Land (60)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avatar+-+Momir+Vig%2C+Simic+Visionary+%28Alt.%29">Avatar - Momir Vig, Simic Visionary (Alt.)</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="rickinho_-">
+<h2>Rickinho (4-0)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Land (60)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avatar+-+Momir+Vig%2C+Simic+Visionary+%28Alt.%29">Avatar - Momir Vig, Simic Visionary (Alt.)</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="matteso_-">
+<h2>Matteso (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Land (60)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avatar+-+Momir+Vig%2C+Simic+Visionary">Avatar - Momir Vig, Simic Visionary</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="gerente_-">
+<h2>GERENTE (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Land (60)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avatar+-+Momir+Vig%2C+Simic+Visionary+%28Alt.%29">Avatar - Momir Vig, Simic Visionary (Alt.)</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="inmar_-">
+<h2>Inmar (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Land (60)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avatar+-+Momir+Vig%2C+Simic+Visionary+%28Alt.%29">Avatar - Momir Vig, Simic Visionary (Alt.)</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="kazune_-">
+<h2>kazune (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Land (60)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="28"><span class="archive-deck-quantity">28</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avatar+-+Momir+Vig%2C+Simic+Visionary">Avatar - Momir Vig, Simic Visionary</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

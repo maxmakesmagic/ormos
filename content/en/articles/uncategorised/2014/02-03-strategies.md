@@ -122,20 +122,59 @@ To start off this week, I'd like to talk about a hand I had recently playing ***
 
 I was playing the Goblin Gangland deck against the Into the Mine encounter. The Into the Mine encounter mostly just plays cards like Howling Mine (which can just feed the offense of a leanly costed Red Deck) and Fog Banks (which don't kill you at all). Into the Mine has 100+ cards and tries to exhaust your library with Howling Mine; it's great, illustratively, because a deck like Goblin Gangland can just come out and do its thing and try to focus on taking the best proactive approach. 
 
-Krenko, Mob Boss's Goblin Gangland 
-
-Duels of the Planeswalkers 2013
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20140509095546/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/lo/285&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20140203000000/http://www.wizards.com/magic/mtgdailylo285x1.dek?x=mtg/daily/lo/285&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>24 &#10;&#10;		<a>Mountain</a><br><hr>24 lands<br><br>2 &#10;&#10;		<a>Rummaging Goblin</a><br>1 &#10;&#10;		<a>Battle-Rattle Shaman</a><br>1 &#10;&#10;		<a>Blisterstick Shaman</a><br>1 &#10;&#10;		<a>Clickslither</a><br>2 &#10;&#10;		<a>Ember Hauler</a><br>2 &#10;&#10;		<a>Gempalm Incinerator</a><br>2 &#10;&#10;		<a>Goblin Arsonist</a><br>1 &#10;&#10;		<a>Goblin Bushwhacker</a><br>1 &#10;&#10;		<a>Goblin Chieftain</a><br>1 &#10;&#10;		<a>Goblin Fire Fiend</a><br>3 &#10;&#10;		<a>Goblin Piker</a><br>1 &#10;&#10;		<a>Goblin Piledriver</a><br>1 &#10;&#10;		<a>Goblin Roughrider</a><br>1 &#10;&#10;		<a>Goblin Warchief</a><br>1 &#10;&#10;		<a>Goblin Wardriver</a><br>1 &#10;&#10;		<a>Lowland Oaf</a><br>2 &#10;&#10;		<a>Raging Goblin</a><br>2 &#10;&#10;		<a>Reckless One</a><br>1 &#10;&#10;		<a>Siege-Gang Commander</a><br><hr>27 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Krenko's Command</a><br>2 &#10;&#10;		<a>Ring of Valkas</a><br>1 &#10;&#10;		<a>Goblin Grenade</a><br>1 &#10;&#10;		<a>Mindmoil</a><br>1 &#10;&#10;		<a>Rage Reflection</a><br>2 &#10;&#10;		<a>Shock</a><br><hr>9 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Krenko, Mob Boss's Goblin Gangland</h2>
+<p class="archive-deck-subtitle">Duels of the Planeswalkers 2013</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>27 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rummaging+Goblin">Rummaging Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battle-Rattle+Shaman">Battle-Rattle Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blisterstick+Shaman">Blisterstick Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Clickslither">Clickslither</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ember+Hauler">Ember Hauler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gempalm+Incinerator">Gempalm Incinerator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Arsonist">Goblin Arsonist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Bushwhacker">Goblin Bushwhacker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Chieftain">Goblin Chieftain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Fire+Fiend">Goblin Fire Fiend</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Piker">Goblin Piker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Piledriver">Goblin Piledriver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Roughrider">Goblin Roughrider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Warchief">Goblin Warchief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Wardriver">Goblin Wardriver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lowland+Oaf">Lowland Oaf</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raging+Goblin">Raging Goblin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+One">Reckless One</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Siege-Gang+Commander">Siege-Gang Commander</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krenko%27s+Command">Krenko's Command</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ring+of+Valkas">Ring of Valkas</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Grenade">Goblin Grenade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mindmoil">Mindmoil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rage+Reflection">Rage Reflection</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shock">Shock</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailylo285x1.dek?x=mtg/daily/lo/285&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  

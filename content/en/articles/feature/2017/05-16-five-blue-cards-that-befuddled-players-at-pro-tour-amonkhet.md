@@ -84,121 +84,75 @@ Presented in no particular order, here are the top five blue cards players found
 
 Sure, this is technically only half blue, but it's all value. [Whirler Virtuoso](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) was a key role player in the [Saheeli Rai](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saheeli+Rai) decks before *Amonkhet*, and it's found its way into the new Standard as well. Look no further than Eric Froehlich's Top 8 deck from Pro Tour *Amonkhet*.
 
-#### Eric Froehlich's Temur Aetherworks Marvel
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Rogue Refiner](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BRefiner%5D) 3 [Whirler Virtuoso](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BVirtuoso%5D) 4 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 1 [Torrential Gearhulk](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D) 
-
-##### Sorcery (4)
-
-4 [Attune with Aether](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 
-
-##### Instant (14)
-
-4 [Harnessed Lightning](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 4 [Censor](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 2 [Magma Spray](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 4 [Glimmer of Genius](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmer%5D+%5Bof%5D+%5BGenius%5D) 
-
-##### Artifact (8)
-
-4 [Aetherworks Marvel](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherworks%5D+%5BMarvel%5D) 4 [Woodweaver's Puzzleknot](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodweaver%5D+%5BPuzzleknot%5D) 
-
-##### Land (22)
-
-4 [Aether Hub](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Botanical Sanctum](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D) 4 [Spirebluff Canal](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D) 1 [Lumbering Falls](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 1 [Sheltered Thicket](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D) 1 [Mountain](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Island](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Forest](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Torrential Gearhulk](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D) 3 [Tireless Tracker](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTireless%5D+%5BTracker%5D) 3 [Negate](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Dispel](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Aether Meltdown](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BMeltdown%5D) 2 [Radiant Flames](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 1 [Ceremonious Rejection](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCeremonious%5D+%5BRejection%5D) 1 [Chandra, Flamecaller](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 
-
-##### Blue (18)
-
-4 [Censor](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 4 [Glimmer of Genius](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmer%5D+%5Bof%5D+%5BGenius%5D) 2 [Torrential Gearhulk](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D) 3 [Negate](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Dispel](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Aether Meltdown](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BMeltdown%5D) 1 [Ceremonious Rejection](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCeremonious%5D+%5BRejection%5D) 
-
-##### Red (9)
-
-4 [Harnessed Lightning](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 2 [Magma Spray](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 2 [Radiant Flames](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 1 [Chandra, Flamecaller](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 
-
-##### Green (7)
-
-4 [Attune with Aether](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 3 [Tireless Tracker](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTireless%5D+%5BTracker%5D) 
-
-##### Multi colored (7)
-
-4 [Rogue Refiner](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BRefiner%5D) 3 [Whirler Virtuoso](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BVirtuoso%5D) 
-
-##### Colorless (34)
-
-4 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 4 [Aetherworks Marvel](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherworks%5D+%5BMarvel%5D) 4 [Woodweaver's Puzzleknot](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodweaver%5D+%5BPuzzleknot%5D) 4 [Aether Hub](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Botanical Sanctum](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D) 4 [Spirebluff Canal](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D) 1 [Lumbering Falls](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 1 [Sheltered Thicket](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D) 1 [Mountain](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Island](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Forest](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-75 Cards 
-
-##### 1 (9)
-
-4 [Attune with Aether](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 2 [Magma Spray](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 2 [Dispel](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 1 [Ceremonious Rejection](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCeremonious%5D+%5BRejection%5D) 
-
-##### 2 (17)
-
-4 [Harnessed Lightning](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 4 [Censor](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 4 [Woodweaver's Puzzleknot](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodweaver%5D+%5BPuzzleknot%5D) 3 [Negate](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Aether Meltdown](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BMeltdown%5D) 
-
-##### 3 (12)
-
-4 [Rogue Refiner](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BRefiner%5D) 3 [Whirler Virtuoso](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BVirtuoso%5D) 3 [Tireless Tracker](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTireless%5D+%5BTracker%5D) 2 [Radiant Flames](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 
-
-##### 4 (8)
-
-4 [Aetherworks Marvel](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherworks%5D+%5BMarvel%5D) 4 [Glimmer of Genius](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmer%5D+%5Bof%5D+%5BGenius%5D) 
-
-##### 6 (3)
-
-2 [Torrential Gearhulk](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D) 1 [Chandra, Flamecaller](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 
-
-##### 10 (4)
-
-4 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 
-
-53 Cards 
-
-##### Common (23)
-
-4 [Attune with Aether](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 2 [Magma Spray](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 4 [Woodweaver's Puzzleknot](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodweaver%5D+%5BPuzzleknot%5D) 1 [Mountain](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Island](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Forest](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Negate](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Dispel](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 
-
-##### Uncommon (26)
-
-4 [Rogue Refiner](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BRefiner%5D) 3 [Whirler Virtuoso](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BVirtuoso%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 4 [Censor](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 4 [Glimmer of Genius](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmer%5D+%5Bof%5D+%5BGenius%5D) 4 [Aether Hub](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 2 [Aether Meltdown](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BMeltdown%5D) 1 [Ceremonious Rejection](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCeremonious%5D+%5BRejection%5D) 
-
-##### Rare (15)
-
-4 [Botanical Sanctum](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D) 4 [Spirebluff Canal](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D) 1 [Lumbering Falls](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 1 [Sheltered Thicket](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D) 3 [Tireless Tracker](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTireless%5D+%5BTracker%5D) 2 [Radiant Flames](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 
-
-##### Mythic (11)
-
-4 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 4 [Aetherworks Marvel](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherworks%5D+%5BMarvel%5D) 2 [Torrential Gearhulk](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D) 1 [Chandra, Flamecaller](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Attune+with+Aether)
-
-[Deal Another Hand](https://web.archive.org/web/20170516000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ulamog%2C+the+Ceaseless+Hunger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodweaver%27s+Puzzleknot)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harnessed+Lightning)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sheltered+Thicket)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aether+Hub)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Botanical+Sanctum)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Attune with Aether";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rogue Refiner";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Whirler Virtuoso";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Harnessed Lightning";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Ulamog, the Ceaseless Hunger";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Aetherworks Marvel";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Censor";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Magma Spray";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Woodweaver's Puzzleknot";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Glimmer of Genius";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Torrential Gearhulk";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Aether Hub";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Botanical Sanctum";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spirebluff Canal";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lumbering Falls";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sheltered Thicket";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tireless Tracker";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Negate";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Dispel";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aether Meltdown";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Radiant Flames";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Ceremonious Rejection";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Chandra, Flamecaller";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="eric_froehlichs_temur_aetherworks_marvel">
+<h2>Eric Froehlich's Temur Aetherworks Marvel</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BRefiner%5D">Rogue Refiner</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BVirtuoso%5D">Whirler Virtuoso</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D">Ulamog, the Ceaseless Hunger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D">Torrential Gearhulk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D">Attune with Aether</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D">Harnessed Lightning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D">Censor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D">Magma Spray</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmer%5D+%5Bof%5D+%5BGenius%5D">Glimmer of Genius</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherworks%5D+%5BMarvel%5D">Aetherworks Marvel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodweaver%5D+%5BPuzzleknot%5D">Woodweaver's Puzzleknot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D">Aether Hub</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D">Botanical Sanctum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D">Spirebluff Canal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D">Lumbering Falls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D">Sheltered Thicket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D">Torrential Gearhulk</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTireless%5D+%5BTracker%5D">Tireless Tracker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BMeltdown%5D">Aether Meltdown</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D">Radiant Flames</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCeremonious%5D+%5BRejection%5D">Ceremonious Rejection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D">Chandra, Flamecaller</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 [Whirler Virtuoso](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) plays multiple roles. Sometimes it's an energy producer, jumping you three energy closer to activating [Aetherworks Marvel](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel). Sometimes it's a win condition all on its own, churning out Thopters until the flying contraptions peck an opponent's life total to 0. And sometimes it just makes a seemingly endless stream of blockers to protect a [Chandra, Torch of Defiance](https://web.archive.org/web/20170516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance).
 

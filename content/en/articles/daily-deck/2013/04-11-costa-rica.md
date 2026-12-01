@@ -103,20 +103,70 @@ Intangible Virtue and Sorin, Lord of Innistrad join Doomed Traveler and Lingerin
 
 Outside of Costa Rica, Brad Nelson himself had success with this deck this weekend in Atlanta, and Jasper Boelens won the WMCQ in the Netherlands with the same deck. So, while very new, this deck already has a substantial pedigree of tournament success, making it a serious deck to consider for the next [World **Magic** Cup Qualifiers on April 20–21](https://web.archive.org/web/20130626034244/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup/qualifierlist) . 
 
-Fernando Solorzano's Act 2 
-
-Standard—Winner, Costa Rican WMCQ
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130411000000/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/1209&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130411000000/https://www.wizards.com/magic/mtgdailydeck1209x1.dek?x=mtg/daily/deck/1209&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Blood Crypt</a><br>1 &#10;&#10;		<a>Clifftop Retreat</a><br>4 &#10;&#10;		<a>Dragonskull Summit</a><br>4 &#10;&#10;		<a>Godless Shrine</a><br>4 &#10;&#10;		<a>Isolated Chapel</a><br>1 &#10;&#10;		<a>Orzhov Guildgate</a><br>2 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Sacred Foundry</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Blood Artist</a><br>4 &#10;&#10;		<a>Boros Reckoner</a><br>4 &#10;&#10;		<a>Cartel Aristocrat</a><br>4 &#10;&#10;		<a>Doomed Traveler</a><br>4 &#10;&#10;		<a>Falkenrath Aristocrat</a><br>4 &#10;&#10;		<a>Skirsdag High Priest</a><br><hr>24 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Blasphemous Act</a><br>4 &#10;&#10;		<a>Lingering Souls</a><br>4 &#10;&#10;		<a>Tragic Slip</a><br><hr>11 other spells<br><br>1 &#10;&#10;		<a>Sorin, Lord of Innistrad</a><br><hr>1 planeswalker<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Blasphemous Act</a><br>1 &#10;&#10;		<a>Dreadbore</a><br>3 &#10;&#10;		<a>Duress</a><br>3 &#10;&#10;		<a>Intangible Virtue</a><br>1 &#10;&#10;		<a>Obzedat, Ghost Council</a><br>3 &#10;&#10;		<a>Sorin, Lord of Innistrad</a><br>3 &#10;&#10;		<a>Tormod's Crypt</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Fernando Solorzano's Act 2</h2>
+<p class="archive-deck-subtitle">Standard—Winner, Costa Rican WMCQ</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Crypt">Blood Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Clifftop+Retreat">Clifftop Retreat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragonskull+Summit">Dragonskull Summit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godless+Shrine">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Isolated+Chapel">Isolated Chapel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Guildgate">Orzhov Guildgate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Foundry">Sacred Foundry</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Artist">Blood Artist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Reckoner">Boros Reckoner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cartel+Aristocrat">Cartel Aristocrat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Doomed+Traveler">Doomed Traveler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Falkenrath+Aristocrat">Falkenrath Aristocrat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skirsdag+High+Priest">Skirsdag High Priest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blasphemous+Act">Blasphemous Act</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lingering+Souls">Lingering Souls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tragic+Slip">Tragic Slip</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>1 planeswalker</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sorin%2C+Lord+of+Innistrad">Sorin, Lord of Innistrad</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blasphemous+Act">Blasphemous Act</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dreadbore">Dreadbore</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Intangible+Virtue">Intangible Virtue</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Obzedat%2C+Ghost+Council">Obzedat, Ghost Council</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sorin%2C+Lord+of+Innistrad">Sorin, Lord of Innistrad</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tormod%27s+Crypt">Tormod's Crypt</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailydeck1209x1.dek?x=mtg/daily/deck/1209&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  

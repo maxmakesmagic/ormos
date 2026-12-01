@@ -95,95 +95,49 @@ So, we know we want to be playing [Mirror Entity](https://web.archive.org/web/20
 
 I've found four very different homes for this set of three cards, each of which has a lot of power. To start, we'll be looking at the Green-White Hate Bears deck.
 
-#### JVL's Collected Hate Bears
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150319000000/http://magic.wizards.com/en/decklist/deck-list-29aca424e141f46169ece374a130963a?n=JVL%27s%20Collected%20Hate%20Bears)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Eternal Witness](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 4 [Blade Splicer](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blade]+[Splicer]) 3 [Mangara of Corondor](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mangara]+[of]+[Corondor]) 2 [Flickerwisp](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 2 [Restoration Angel](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 3 [Spellskite](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 4 [Voice of Resurgence](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 4 [Leonin Arbiter](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Arbiter]) 2 [Mirror Entity](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Entity]) 
-
-##### Instant (8)
-
-4 [Collected Company](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 4 [Path to Exile](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### Land (24)
-
-4 [Ghost Quarter](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]) 4 [Horizon Canopy](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Horizon]+[Canopy]) 2 [Sunpetal Grove](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]) 4 [Temple Garden](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Razorverge Thicket](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 4 [Plains](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Forest](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-60 Cards 
-
-##### White (21)
-
-4 [Blade Splicer](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blade]+[Splicer]) 3 [Mangara of Corondor](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mangara]+[of]+[Corondor]) 2 [Flickerwisp](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 2 [Restoration Angel](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 4 [Leonin Arbiter](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Arbiter]) 4 [Path to Exile](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 2 [Mirror Entity](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Entity]) 
-
-##### Green (8)
-
-4 [Eternal Witness](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 4 [Collected Company](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 
-
-##### Multi colored (4)
-
-4 [Voice of Resurgence](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 
-
-##### Colorless (27)
-
-3 [Spellskite](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 4 [Ghost Quarter](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]) 4 [Horizon Canopy](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Horizon]+[Canopy]) 2 [Sunpetal Grove](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]) 4 [Temple Garden](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Razorverge Thicket](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 4 [Plains](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Forest](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Path to Exile](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### 2 (11)
-
-3 [Spellskite](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 4 [Voice of Resurgence](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 4 [Leonin Arbiter](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Arbiter]) 
-
-##### 3 (15)
-
-4 [Eternal Witness](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 4 [Blade Splicer](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blade]+[Splicer]) 3 [Mangara of Corondor](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mangara]+[of]+[Corondor]) 2 [Flickerwisp](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 2 [Mirror Entity](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Entity]) 
-
-##### 4 (6)
-
-2 [Restoration Angel](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 4 [Collected Company](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 
-
-36 Cards 
-
-##### Common (6)
-
-4 [Plains](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Forest](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-##### Uncommon (14)
-
-4 [Eternal Witness](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 2 [Flickerwisp](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 4 [Path to Exile](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 4 [Ghost Quarter](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]) 
-
-##### Rare (36)
-
-4 [Blade Splicer](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blade]+[Splicer]) 3 [Mangara of Corondor](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mangara]+[of]+[Corondor]) 2 [Restoration Angel](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 3 [Spellskite](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 4 [Collected Company](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 4 [Leonin Arbiter](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Arbiter]) 2 [Mirror Entity](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Entity]) 4 [Horizon Canopy](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Horizon]+[Canopy]) 2 [Sunpetal Grove](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]) 4 [Temple Garden](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Razorverge Thicket](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 
-
-##### Mythic (4)
-
-4 [Voice of Resurgence](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness) 
-
-[Deal Another Hand](https://web.archive.org/web/20150319000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blade+Splicer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voice+of+Resurgence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Razorverge+Thicket)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mangara+of+Corondor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blade+Splicer)
+<section class="archive-deck" data-deck id="jvls_collected_hate_bears">
+<h2>JVL's Collected Hate Bears</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]">Eternal Witness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blade]+[Splicer]">Blade Splicer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mangara]+[of]+[Corondor]">Mangara of Corondor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]">Flickerwisp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]">Restoration Angel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]">Spellskite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]">Voice of Resurgence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Arbiter]">Leonin Arbiter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Entity]">Mirror Entity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]">Collected Company</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]">Path to Exile</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]">Ghost Quarter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Horizon]+[Canopy]">Horizon Canopy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]">Sunpetal Grove</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]">Razorverge Thicket</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck has a lot of angles.
 
@@ -201,99 +155,52 @@ This seems like an excellent starting point for the Modern [Collected Company](h
 
 The next strategy we'll be exploring is Aristocrats.
 
-#### JVL's Modern Aristocrats
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150319000000/http://magic.wizards.com/en/decklist/deck-list-9a40672c020d0914bc05352ef2459a64?n=JVL%27s%20Modern%20Aristocrats)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (34)
-
-4 [Cartel Aristocrat](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cartel]+[Aristocrat]) 4 [Voice of Resurgence](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 2 [Qasali Pridemage](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Qasali]+[Pridemage]) 4 [Blood Artist](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 4 [Young Wolf](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Young]+[Wolf]) 4 [Mirror Entity](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Entity]) 4 [Doomed Traveler](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doomed]+[Traveler]) 4 [Eternal Witness](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 4 [Dark Confidant](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 
-
-##### Instant (4)
-
-4 [Collected Company](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 
-
-##### Land (22)
-
-2 [Windswept Heath](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 3 [Marsh Flats](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 3 [Verdant Catacombs](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 1 [Temple Garden](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 2 [Godless Shrine](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 2 [Overgrown Tomb](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 1 [Forest](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Plains](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Swamp](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Gavony Township](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]) 4 [Razorverge Thicket](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Mirror Entity](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Entity]) 4 [Doomed Traveler](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doomed]+[Traveler]) 
-
-##### Black (8)
-
-4 [Blood Artist](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 4 [Dark Confidant](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 
-
-##### Green (12)
-
-4 [Collected Company](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 4 [Young Wolf](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Young]+[Wolf]) 4 [Eternal Witness](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 
-
-##### Multi colored (10)
-
-4 [Cartel Aristocrat](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cartel]+[Aristocrat]) 4 [Voice of Resurgence](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 2 [Qasali Pridemage](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Qasali]+[Pridemage]) 
-
-##### Colorless (22)
-
-2 [Windswept Heath](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 3 [Marsh Flats](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 3 [Verdant Catacombs](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 1 [Temple Garden](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 2 [Godless Shrine](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 2 [Overgrown Tomb](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 1 [Forest](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Plains](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Swamp](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Gavony Township](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]) 4 [Razorverge Thicket](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Young Wolf](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Young]+[Wolf]) 4 [Doomed Traveler](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doomed]+[Traveler]) 
-
-##### 2 (18)
-
-4 [Cartel Aristocrat](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cartel]+[Aristocrat]) 4 [Voice of Resurgence](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 2 [Qasali Pridemage](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Qasali]+[Pridemage]) 4 [Blood Artist](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 4 [Dark Confidant](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 
-
-##### 3 (8)
-
-4 [Mirror Entity](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Entity]) 4 [Eternal Witness](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 
-
-##### 4 (4)
-
-4 [Collected Company](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 
-
-38 Cards 
-
-##### Common (13)
-
-2 [Qasali Pridemage](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Qasali]+[Pridemage]) 4 [Young Wolf](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Young]+[Wolf]) 4 [Doomed Traveler](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doomed]+[Traveler]) 1 [Forest](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Plains](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Swamp](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (12)
-
-4 [Cartel Aristocrat](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cartel]+[Aristocrat]) 4 [Blood Artist](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 4 [Eternal Witness](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 
-
-##### Rare (27)
-
-4 [Collected Company](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 4 [Mirror Entity](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Entity]) 2 [Windswept Heath](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 3 [Marsh Flats](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 3 [Verdant Catacombs](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 1 [Temple Garden](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 2 [Godless Shrine](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 2 [Overgrown Tomb](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Gavony Township](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]) 4 [Razorverge Thicket](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 
-
-##### Mythic (8)
-
-4 [Voice of Resurgence](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 4 [Dark Confidant](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cartel+Aristocrat) 
-
-[Deal Another Hand](https://web.archive.org/web/20150319000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Razorverge+Thicket)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Qasali+Pridemage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Catacombs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cartel+Aristocrat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Artist)
+<section class="archive-deck" data-deck id="jvls_modern_aristocrats">
+<h2>JVL's Modern Aristocrats</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (34)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cartel]+[Aristocrat]">Cartel Aristocrat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]">Voice of Resurgence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Qasali]+[Pridemage]">Qasali Pridemage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]">Blood Artist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Young]+[Wolf]">Young Wolf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Entity]">Mirror Entity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doomed]+[Traveler]">Doomed Traveler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]">Eternal Witness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]">Dark Confidant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]">Collected Company</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]">Marsh Flats</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]">Temple Garden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]">Gavony Township</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]">Razorverge Thicket</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck seems pretty unbeatable for the fair decks in Modern. If we're not playing against Combo or Burn, then our opponent will have a nightmare trying to deal with all the value we create.
 
@@ -311,103 +218,64 @@ We should keep this deck in our back pocket for when Modern oscillates to a plac
 
 The final deck we'll be looking at is a combo strategy. I've always been a huge fan of Elves, and [Collected Company](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) gives the deck a huge boost in power level.
 
-#### JVL's Collected Curio Elves
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150319000000/http://magic.wizards.com/en/decklist/deck-list-ecfa281b270e0e559efa8e5eba310aea?n=JVL%27s%20Collected%20Curio%20Elves)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-4 [Nettle Sentinel](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nettle]+[Sentinel]) 4 [Elvish Mystic](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 4 [Llanowar Elves](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Elves]) 4 [Heritage Druid](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heritage]+[Druid]) 4 [Elvish Visionary](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Visionary]) 4 [Eternal Witness](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 1 [Mirror Entity](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Entity]) 1 [Essence Warden](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Essence]+[Warden]) 2 [Ranger of Eos](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[of]+[Eos]) 2 [Boreal Druid](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 
-
-##### Sorcery (1)
-
-1 [Grapeshot](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grapeshot]) 
-
-##### Instant (7)
-
-2 [Chord of Calling](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chord]+[of]+[Calling]) 1 [Manamorphose](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]) 4 [Collected Company](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 
-
-##### Artifact (4)
-
-4 [Cloudstone Curio](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudstone]+[Curio]) 
-
-##### Land (18)
-
-4 [Windswept Heath](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 3 [Razorverge Thicket](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 1 [Stomping Ground](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 1 [Pendelhaven](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pendelhaven]) 1 [Temple Garden](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 1 [Horizon Canopy](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Horizon]+[Canopy]) 4 [Forest](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Wooded Foothills](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-60 Cards 
-
-##### White (3)
-
-1 [Mirror Entity](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Entity]) 2 [Ranger of Eos](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[of]+[Eos]) 
-
-##### Red (1)
-
-1 [Grapeshot](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grapeshot]) 
-
-##### Green (33)
-
-4 [Nettle Sentinel](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nettle]+[Sentinel]) 4 [Elvish Mystic](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 4 [Llanowar Elves](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Elves]) 4 [Heritage Druid](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heritage]+[Druid]) 4 [Elvish Visionary](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Visionary]) 4 [Eternal Witness](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 2 [Chord of Calling](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chord]+[of]+[Calling]) 4 [Collected Company](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 1 [Essence Warden](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Essence]+[Warden]) 2 [Boreal Druid](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 
-
-##### Multi colored (1)
-
-1 [Manamorphose](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]) 
-
-##### Colorless (22)
-
-4 [Cloudstone Curio](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudstone]+[Curio]) 4 [Windswept Heath](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 3 [Razorverge Thicket](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 1 [Stomping Ground](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 1 [Pendelhaven](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pendelhaven]) 1 [Temple Garden](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 1 [Horizon Canopy](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Horizon]+[Canopy]) 4 [Forest](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Wooded Foothills](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-60 Cards 
-
-##### 1 (19)
-
-4 [Nettle Sentinel](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nettle]+[Sentinel]) 4 [Elvish Mystic](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 4 [Llanowar Elves](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Elves]) 4 [Heritage Druid](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heritage]+[Druid]) 1 [Essence Warden](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Essence]+[Warden]) 2 [Boreal Druid](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 
-
-##### 2 (6)
-
-4 [Elvish Visionary](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Visionary]) 1 [Manamorphose](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]) 1 [Grapeshot](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grapeshot]) 
-
-##### 3 (11)
-
-4 [Cloudstone Curio](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudstone]+[Curio]) 4 [Eternal Witness](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 2 [Chord of Calling](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chord]+[of]+[Calling]) 1 [Mirror Entity](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Entity]) 
-
-##### 4 (6)
-
-4 [Collected Company](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 2 [Ranger of Eos](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[of]+[Eos]) 
-
-42 Cards 
-
-##### Common (25)
-
-4 [Nettle Sentinel](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nettle]+[Sentinel]) 4 [Elvish Mystic](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 4 [Llanowar Elves](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Elves]) 4 [Elvish Visionary](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Visionary]) 1 [Essence Warden](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Essence]+[Warden]) 1 [Grapeshot](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grapeshot]) 2 [Boreal Druid](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 1 [Pendelhaven](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pendelhaven]) 4 [Forest](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-##### Uncommon (9)
-
-4 [Heritage Druid](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heritage]+[Druid]) 4 [Eternal Witness](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 1 [Manamorphose](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]) 
-
-##### Rare (26)
-
-4 [Cloudstone Curio](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudstone]+[Curio]) 2 [Chord of Calling](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chord]+[of]+[Calling]) 1 [Mirror Entity](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Entity]) 4 [Collected Company](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 2 [Ranger of Eos](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[of]+[Eos]) 4 [Windswept Heath](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 3 [Razorverge Thicket](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 1 [Stomping Ground](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 1 [Temple Garden](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 1 [Horizon Canopy](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Horizon]+[Canopy]) 3 [Wooded Foothills](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nettle+Sentinel) 
-
-[Deal Another Hand](https://web.archive.org/web/20150319000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nettle+Sentinel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Visionary)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Collected+Company)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Visionary)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Collected+Company)
+<section class="archive-deck" data-deck id="jvls_collected_curio_elves">
+<h2>JVL's Collected Curio Elves</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nettle]+[Sentinel]">Nettle Sentinel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Elves]">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heritage]+[Druid]">Heritage Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Visionary]">Elvish Visionary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]">Eternal Witness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Entity]">Mirror Entity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Essence]+[Warden]">Essence Warden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[of]+[Eos]">Ranger of Eos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]">Boreal Druid</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grapeshot]">Grapeshot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chord]+[of]+[Calling]">Chord of Calling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]">Manamorphose</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]">Collected Company</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudstone]+[Curio]">Cloudstone Curio</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]">Razorverge Thicket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pendelhaven]">Pendelhaven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]">Temple Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Horizon]+[Canopy]">Horizon Canopy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This is a combo strategy that's capable of turn-three kills.
 

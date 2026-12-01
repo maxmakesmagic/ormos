@@ -713,7 +713,45 @@ render_recovery:
 
 What I thought I'd do was to take two decks made possible by *Guildpact's* Izzet Guild and determine what might be the “best” Vanguard avatar to make the deck competitive in Vanguard Standard. First up is the Izzet's Big Daddy, the Master of Disaster, the Myth, the Legend: Niv-Mizzet, the Firemind. Sadly for combo enthusiasts, Curiosity was not reprinted into *9th Edition*, so we'll need to break our lovable dragon another way. Here's one for size:
 
-<table class="deck">&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;      <table class="deckcontent">&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              Hellraiser by Bennie Smith (Standard)&#10;            </div>&#10;            <div></div>&#10;          </td>&#10;          <td>&#10;            <a href="https://web.archive.org/web/20070813145534/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bs50&amp;decknum=1">&#10;              <img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif">&#10;            </a>&#10;            <a href="https://web.archive.org/web/20060302000000/http://www.wizards.com/magic/decks/bs50_Hellraiser.txt">&#10;              <img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif">&#10;            </a>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="2">&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="3">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>12 &#10;                            <a>Island</a><br>3 &#10;                            <a>Mountain</a><br>4 &#10;                            <a>Shivan Reef</a><br>4 &#10;                            <a>Steam Vents</a><br><hr>23 lands</td>&#10;                <td>3 &#10;                            <a>Niv-Mizzet, the Firemind</a><br>4 &#10;                            <a>Ogre Savant</a><br><hr>7 creatures</td>&#10;                <td>4 &#10;                            <a>Boomerang</a><br>3 &#10;                            <a>Cerebral Vortex</a><br>4 &#10;                            <a>Electrolyze</a><br>4 &#10;                            <a>Izzet Signet</a><br>4 &#10;                            <a>Remand</a><br>4 &#10;                            <a>Shock</a><br>4 &#10;                            <a>Teferi's Puzzle Box</a><br>3 &#10;                            <a>Terrarion</a><br><hr>30 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Hellraiser by Bennie Smith (Standard)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Reef">Shivan Reef</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Niv-Mizzet%2C+the+Firemind">Niv-Mizzet, the Firemind</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ogre+Savant">Ogre Savant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>30 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boomerang">Boomerang</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cerebral+Vortex">Cerebral Vortex</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Electrolyze">Electrolyze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Signet">Izzet Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shock">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teferi%27s+Puzzle+Box">Teferi's Puzzle Box</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terrarion">Terrarion</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Yes, it's a Teferi's Puzzle Box deck, and yes it's serious (and props go out to my good friends Jay Delazier and Shane Stoots for fleshing out the deck idea). When the Puzzle Box starts rolling with Niv-Mizzet in play, you end up with lots of dead things all over the place (thus the name, Hellraiser, after the movie—you know, Pinhead and his puzzle box). Cerebral Vortex plays a dual role in the deck, acting as an instant speed Night's Whisper early on, but with a Puzzle Box in play, it can quickly turn into a lethal strike at your opponent, especially if you've kept his hand full with Boomerang and Remand.
 
@@ -743,7 +781,46 @@ The verdict? I think I'll go out on a limb and say Elvish Champion. Getting that
 
 Next up, that wacky cross-block love child, Arcane McIzzet (though friends just call him Infinibolt). At the heart of the combo are Izzet Guildmage and Lava Spike, with Desperate Ritual spliced on for one helluva spiky ride to Winsville. [John Carter talked about it](/en/articles/feature/2006/01-21-the-days-are-just-pact#spike) is his Saturday school a week or so back: *“Play Lava Spike with a spliced Desperate Ritual and then copy it with Izzet Guildmage, the copy will give you ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) as it resolves, and you can spend that mana to make another copy of the original spell since it will still be on the stack.”* So with the combo in hand, it would take eight mana to kick things off, though if you hang Izzet Guildmage out there earlier you'd only need six mana. Luckily for us, *9th Edition* brings Seething Song for the fast mana infusion that combo players everywhere just love. That's a potential turn 4 combo kill. I've seen a lot of builds floating around the net, but here's my version:
 
-<table class="deck">&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;      <table class="deckcontent">&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              Arcane McIzzet by Bennie Smith (Standard)&#10;            </div>&#10;            <div></div>&#10;          </td>&#10;          <td>&#10;            <a href="https://web.archive.org/web/20070813205639/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bs50&amp;decknum=2">&#10;              <img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif">&#10;            </a>&#10;            <a href="https://web.archive.org/web/20060302000000/http://www.wizards.com/magic/decks/bs50_Infinibolt.txt">&#10;              <img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif">&#10;            </a>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="2">&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="3">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>6 &#10;                            <a>Island</a><br>1 &#10;                            <a>Izzet Boilerworks</a><br>8 &#10;                            <a>Mountain</a><br>4 &#10;                            <a>Shivan Reef</a><br>4 &#10;                            <a>Steam Vents</a><br><hr>23 lands</td>&#10;                <td>4 &#10;                            <a>Izzet Guildmage</a><br><hr>4 creatures</td>&#10;                <td>4 &#10;                            <a>Desperate Ritual</a><br>2 &#10;                            <a>Eerie Procession</a><br>4 &#10;                            <a>Glacial Ray</a><br>4 &#10;                            <a>Lava Spike</a><br>3 &#10;                            <a>Muddle the Mixture</a><br>4 &#10;                            <a>Peer Through Depths</a><br>4 &#10;                            <a>Seething Song</a><br>4 &#10;                            <a>Telling Time</a><br>4 &#10;                            <a>Terrarion</a><br><hr>33 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Arcane McIzzet by Bennie Smith (Standard)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Boilerworks">Izzet Boilerworks</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Reef">Shivan Reef</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Guildmage">Izzet Guildmage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>33 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Desperate+Ritual">Desperate Ritual</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eerie+Procession">Eerie Procession</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glacial+Ray">Glacial Ray</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lava+Spike">Lava Spike</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Muddle+the+Mixture">Muddle the Mixture</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Peer+Through+Depths">Peer Through Depths</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seething+Song">Seething Song</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Telling+Time">Telling Time</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terrarion">Terrarion</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 As another Izzet combo deck, the observations made for Hellraiser above regarding weaknesses and the avatars would apply here. I'd also like to add this for consideration:
 
@@ -840,7 +917,66 @@ MagicDevil666 appeared to be playing a pretty standard version of one of the dec
 
 Charles Mendis A.K.A. musique (4th place): “Ghazi-glare is IMHO the best deck in Standard, so I picked up the World's deck and made some tweaks for the metagame (sideboard Sacred Ground, Kami of Ancient Law, added Watchwolf main for the Pyroclasm).”
 
-<table class="deck">&#10;  <tbody><tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;      <table class="deckcontent">&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              Ghazi-Glare by musique&#10;            </div>&#10;            <div></div>&#10;          </td>&#10;          <td>&#10;            <a href="https://web.archive.org/web/20060323052515/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bs50&amp;amp;decknum=3">&#10;              <img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif">&#10;            </a>&#10;            <a href="https://web.archive.org/web/20060302000000/http://www.wizards.com/magic/decks/bs50_GhaziGlare.txt">&#10;              <img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif">&#10;            </a>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>4 &#10;                            <a>Brushland</a><br>5 &#10;                            <a>Forest</a><br>1 &#10;                            <a>Okina, Temple to the Grandfathers</a><br>1 &#10;                            <a>Plains</a><br>4 &#10;                            <a>Selesnya Sanctuary</a><br>4 &#10;                            <a>Temple Garden</a><br>4 &#10;                            <a>Vitu-Ghazi, the City-Tree</a><br><hr>23 lands<br><br><br>3 &#10;                            <a>Arashi, the Sky Asunder</a><br>1 &#10;                            <a>Birds of Paradise</a><br>3 &#10;                            <a>Kodama of the North Tree</a><br>3 &#10;                            <a>Llanowar Elves</a><br>4 &#10;                            <a>Loxodon Hierarch</a><br>4 &#10;                            <a>Selesnya Guildmage</a><br>2 &#10;                            <a>Watchwolf</a><br>4 &#10;                            <a>Wood Elves</a><br>2 &#10;                            <a>Yosei, the Morning Star</a><br><hr>26 creatures</td>&#10;                <td>2 &#10;                            <a>Congregation at Dawn</a><br>3 &#10;                            <a>Glare of Subdual</a><br>2 &#10;                            <a>Seed Spark</a><br>4 &#10;                            <a>Umezawa's Jitte</a><br><hr>11 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>1 &#10;                            <a>Hokori, Dust Drinker</a><br>1 &#10;                            <a>Kami of Ancient Law</a><br>1 &#10;                            <a>Naturalize</a><br>3 &#10;                            <a>Pithing Needle</a><br>4 &#10;                            <a>Sacred Ground</a><br>2 &#10;                            <a>Seed Spark</a><br>1 &#10;                            <a>Seedborn Muse</a><br>2 &#10;                            <a>Wrath of God</a><br><hr>15 sideboard cards</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;  </td></tr>&#10;  <tr>&#10;    <td>&#10;    </td><td>&#10;    </td><td>&#10;  </td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Ghazi-Glare by musique</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brushland">Brushland</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Okina%2C+Temple+to+the+Grandfathers">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Sanctuary">Selesnya Sanctuary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vitu-Ghazi%2C+the+City-Tree">Vitu-Ghazi, the City-Tree</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>26 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arashi%2C+the+Sky+Asunder">Arashi, the Sky Asunder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kodama+of+the+North+Tree">Kodama of the North Tree</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Hierarch">Loxodon Hierarch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Guildmage">Selesnya Guildmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Watchwolf">Watchwolf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wood+Elves">Wood Elves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yosei%2C+the+Morning+Star">Yosei, the Morning Star</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Congregation+at+Dawn">Congregation at Dawn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glare+of+Subdual">Glare of Subdual</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seed+Spark">Seed Spark</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umezawa%27s+Jitte">Umezawa's Jitte</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hokori%2C+Dust+Drinker">Hokori, Dust Drinker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+of+Ancient+Law">Kami of Ancient Law</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naturalize">Naturalize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pithing+Needle">Pithing Needle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Ground">Sacred Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seed+Spark">Seed Spark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seedborn+Muse">Seedborn Muse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 I asked Charles what he thought about *Guildpact*, whether his deck would change with the new card pool. “I think with *Guildpact*, enchantment hate increases, so Glare probably won't be good. This deck will probably go more aggro initially with Dryad Sophisticate and Silhana Ledgewalker instead of the Glare of Subdual, probably once the format settles a bit maybe a bit more control with Wrath of God and Debtor's Knell -maybe Greater Good for the graveyard recursion (it'd be a hard lock with Yosei, Greater Good and Debtor's Knell). Those are the initial options I'll be trying with this deck.”
 

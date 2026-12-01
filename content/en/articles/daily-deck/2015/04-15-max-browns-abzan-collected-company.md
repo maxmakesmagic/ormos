@@ -75,104 +75,73 @@ It's hard to believe that the last Modern event I played in was Pro Tour *Born o
 
 Max's deck also plays a variety of one-of creatures that are good in different situations. [Congregation at Dawn](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregation+at+Dawn) allows you to find whatever creature you might need at any time. My favorite thing about this deck is that, unlike most combo decks, you don't need to draw your combo to win. This deck plays great, efficient creatures…and if you don't get your combo online you can always kill your opponent by beating down.
 
-#### Max Brown's Abzan Collected Company
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150415000000/http://magic.wizards.com/en/decklist/deck-list-395eaed7ef3d4f5f0e15917be60397df?n=Max%20Brown%27s%20Abzan%20Collected%20Company)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-1 [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[Kin-Tree]+[Spirit]) 2 [Sin Collector](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sin]+[Collector]) 3 [Voice of Resurgence](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 1 [Restoration Angel](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 4 [Birds of Paradise](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 1 [Scavenging Ooze](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]) 1 [Spellskite](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 1 [Melira, Sylvok Outcast](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Melira,]+[Sylvok]+[Outcast]) 1 [Viscera Seer](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viscera]+[Seer]) 1 [Qasali Pridemage](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Qasali]+[Pridemage]) 4 [Noble Hierarch](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Noble]+[Hierarch]) 3 [Flickerwisp](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 4 [Kitchen Finks](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitchen]+[Finks]) 1 [Harmonic Sliver](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harmonic]+[Sliver]) 1 [Eternal Witness](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 1 [Orzhov Pontiff](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Pontiff]) 
-
-##### Instant (7)
-
-4 [Collected Company](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 3 [Congregation at Dawn](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregation]+[at]+[Dawn]) 
-
-##### Land (23)
-
-2 [Overgrown Tomb](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Temple Garden](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 1 [Godless Shrine](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 3 [Gavony Township](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]) 4 [Razorverge Thicket](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 3 [Verdant Catacombs](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Windswept Heath](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 2 [Forest](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Spellskite](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 1 [Harmonic Sliver](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harmonic]+[Sliver]) 1 [Eidolon of Rhetoric](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eidolon]+[of]+[Rhetoric]) 1 [Blood Baron of Vizkopa](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]) 2 [Abrupt Decay](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 1 [Sigarda, Host of Herons](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigarda,]+[Host]+[of]+[Herons]) 1 [Kor Firewalker](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kor]+[Firewalker]) 2 [Path to Exile](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 1 [Burrenton Forge-Tender](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burrenton]+[Forge-Tender]) 3 [Thoughtseize](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Aven Mindcensor](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aven]+[Mindcensor]) 
-
-##### White (11)
-
-1 [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[Kin-Tree]+[Spirit]) 1 [Restoration Angel](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 3 [Flickerwisp](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 1 [Eidolon of Rhetoric](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eidolon]+[of]+[Rhetoric]) 1 [Kor Firewalker](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kor]+[Firewalker]) 2 [Path to Exile](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 1 [Burrenton Forge-Tender](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burrenton]+[Forge-Tender]) 1 [Aven Mindcensor](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aven]+[Mindcensor]) 
-
-##### Black (4)
-
-1 [Viscera Seer](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viscera]+[Seer]) 3 [Thoughtseize](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Green (15)
-
-4 [Collected Company](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 4 [Birds of Paradise](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 1 [Scavenging Ooze](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]) 1 [Melira, Sylvok Outcast](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Melira,]+[Sylvok]+[Outcast]) 4 [Noble Hierarch](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Noble]+[Hierarch]) 1 [Eternal Witness](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 
-
-##### Multi colored (20)
-
-3 [Congregation at Dawn](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregation]+[at]+[Dawn]) 2 [Sin Collector](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sin]+[Collector]) 3 [Voice of Resurgence](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 1 [Qasali Pridemage](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Qasali]+[Pridemage]) 4 [Kitchen Finks](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitchen]+[Finks]) 2 [Harmonic Sliver](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harmonic]+[Sliver]) 1 [Orzhov Pontiff](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Pontiff]) 1 [Blood Baron of Vizkopa](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]) 2 [Abrupt Decay](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 1 [Sigarda, Host of Herons](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigarda,]+[Host]+[of]+[Herons]) 
-
-##### Colorless (25)
-
-2 [Spellskite](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 2 [Overgrown Tomb](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Temple Garden](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 1 [Godless Shrine](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 3 [Gavony Township](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]) 4 [Razorverge Thicket](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 3 [Verdant Catacombs](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Windswept Heath](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 2 [Forest](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-75 Cards 
-
-##### 1 (15)
-
-4 [Birds of Paradise](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 1 [Viscera Seer](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viscera]+[Seer]) 4 [Noble Hierarch](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Noble]+[Hierarch]) 2 [Path to Exile](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 1 [Burrenton Forge-Tender](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burrenton]+[Forge-Tender]) 3 [Thoughtseize](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### 2 (12)
-
-1 [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[Kin-Tree]+[Spirit]) 3 [Voice of Resurgence](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 1 [Scavenging Ooze](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]) 2 [Spellskite](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 1 [Melira, Sylvok Outcast](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Melira,]+[Sylvok]+[Outcast]) 1 [Qasali Pridemage](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Qasali]+[Pridemage]) 2 [Abrupt Decay](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 1 [Kor Firewalker](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kor]+[Firewalker]) 
-
-##### 3 (18)
-
-3 [Congregation at Dawn](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregation]+[at]+[Dawn]) 2 [Sin Collector](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sin]+[Collector]) 3 [Flickerwisp](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 4 [Kitchen Finks](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitchen]+[Finks]) 2 [Harmonic Sliver](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harmonic]+[Sliver]) 1 [Eternal Witness](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 1 [Orzhov Pontiff](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Pontiff]) 1 [Eidolon of Rhetoric](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eidolon]+[of]+[Rhetoric]) 1 [Aven Mindcensor](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aven]+[Mindcensor]) 
-
-##### 4 (5)
-
-4 [Collected Company](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 1 [Restoration Angel](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 
-
-##### 5 (2)
-
-1 [Blood Baron of Vizkopa](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]) 1 [Sigarda, Host of Herons](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigarda,]+[Host]+[of]+[Herons]) 
-
-52 Cards 
-
-##### Common (6)
-
-1 [Viscera Seer](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viscera]+[Seer]) 1 [Qasali Pridemage](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Qasali]+[Pridemage]) 2 [Forest](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-##### Uncommon (21)
-
-3 [Congregation at Dawn](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregation]+[at]+[Dawn]) 2 [Sin Collector](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sin]+[Collector]) 3 [Flickerwisp](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 4 [Kitchen Finks](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitchen]+[Finks]) 2 [Harmonic Sliver](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harmonic]+[Sliver]) 1 [Eternal Witness](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 1 [Eidolon of Rhetoric](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eidolon]+[of]+[Rhetoric]) 1 [Kor Firewalker](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kor]+[Firewalker]) 2 [Path to Exile](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 1 [Burrenton Forge-Tender](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burrenton]+[Forge-Tender]) 1 [Aven Mindcensor](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aven]+[Mindcensor]) 
-
-##### Rare (43)
-
-4 [Collected Company](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]) 1 [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[Kin-Tree]+[Spirit]) 1 [Restoration Angel](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 4 [Birds of Paradise](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 1 [Scavenging Ooze](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]) 2 [Spellskite](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 1 [Melira, Sylvok Outcast](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Melira,]+[Sylvok]+[Outcast]) 4 [Noble Hierarch](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Noble]+[Hierarch]) 1 [Orzhov Pontiff](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Pontiff]) 2 [Overgrown Tomb](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Temple Garden](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 1 [Godless Shrine](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 3 [Gavony Township](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]) 4 [Razorverge Thicket](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 3 [Verdant Catacombs](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Windswept Heath](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 2 [Abrupt Decay](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 3 [Thoughtseize](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Mythic (5)
-
-3 [Voice of Resurgence](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 1 [Blood Baron of Vizkopa](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]) 1 [Sigarda, Host of Herons](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigarda,]+[Host]+[of]+[Herons]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Collected+Company) 
-
-[Deal Another Hand](https://web.archive.org/web/20150415000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gavony+Township)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flickerwisp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Collected+Company)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sin+Collector)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Razorverge+Thicket)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Razorverge+Thicket)
+<section class="archive-deck" data-deck id="max_browns_abzan_collected_company">
+<h2>Max Brown's Abzan Collected Company</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[Kin-Tree]+[Spirit]">Anafenza, Kin-Tree Spirit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sin]+[Collector]">Sin Collector</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]">Voice of Resurgence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]">Restoration Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]">Birds of Paradise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]">Scavenging Ooze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]">Spellskite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Melira,]+[Sylvok]+[Outcast]">Melira, Sylvok Outcast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viscera]+[Seer]">Viscera Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Qasali]+[Pridemage]">Qasali Pridemage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Noble]+[Hierarch]">Noble Hierarch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]">Flickerwisp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitchen]+[Finks]">Kitchen Finks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harmonic]+[Sliver]">Harmonic Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]">Eternal Witness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Pontiff]">Orzhov Pontiff</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collected]+[Company]">Collected Company</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregation]+[at]+[Dawn]">Congregation at Dawn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]">Temple Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]">Gavony Township</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]">Razorverge Thicket</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]">Spellskite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harmonic]+[Sliver]">Harmonic Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eidolon]+[of]+[Rhetoric]">Eidolon of Rhetoric</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]">Blood Baron of Vizkopa</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]">Abrupt Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigarda,]+[Host]+[of]+[Herons]">Sigarda, Host of Herons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kor]+[Firewalker]">Kor Firewalker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]">Path to Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burrenton]+[Forge-Tender]">Burrenton Forge-Tender</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aven]+[Mindcensor]">Aven Mindcensor</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

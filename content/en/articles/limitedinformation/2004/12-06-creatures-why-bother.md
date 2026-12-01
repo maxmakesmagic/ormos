@@ -132,89 +132,49 @@ For the last month or so a new limited archetype has been floating around the **
 
 At GP Paris this weekend Quentin Martin was the benefactor of this development as he'd heard about the deck and managed to draft the following version of it:
 
-#### Quentin Martin's Dampen Thought deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (3)
-
-3 [Counsel of the Soratami](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounsel%5D+%5Bof%5D+%5Bthe%5D+%5BSoratami%5D) 
-
-##### Instant (18)
-
-1 [Candles' Glow](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 2 [Ethereal Haze](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BHaze%5D) 2 [Consuming Vortex](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 3 [Dampen Thought](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDampen%5D+%5BThought%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 2 [Peer Through Depths](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 2 [Psychic Puppetry](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 4 [Reach Through Mists](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 1 [Sift Through Sands](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 
-
-##### Artifact (1)
-
-1 [Long-Forgotten Gohei](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 
-
-##### Land (18)
-
-13 [Island](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (3)
-
-1 [Candles' Glow](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 2 [Ethereal Haze](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BHaze%5D) 
-
-##### Blue (18)
-
-2 [Consuming Vortex](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 3 [Counsel of the Soratami](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounsel%5D+%5Bof%5D+%5Bthe%5D+%5BSoratami%5D) 3 [Dampen Thought](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDampen%5D+%5BThought%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 2 [Peer Through Depths](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 2 [Psychic Puppetry](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 4 [Reach Through Mists](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 1 [Sift Through Sands](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 
-
-##### Colorless (19)
-
-13 [Island](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Long-Forgotten Gohei](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 
-
-40 Cards 
-
-##### 1 (6)
-
-2 [Ethereal Haze](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BHaze%5D) 4 [Reach Through Mists](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 
-
-##### 2 (11)
-
-1 [Candles' Glow](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 2 [Consuming Vortex](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 3 [Dampen Thought](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDampen%5D+%5BThought%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 2 [Peer Through Depths](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 2 [Psychic Puppetry](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 
-
-##### 3 (5)
-
-1 [Long-Forgotten Gohei](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 3 [Counsel of the Soratami](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounsel%5D+%5Bof%5D+%5Bthe%5D+%5BSoratami%5D) 1 [Sift Through Sands](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 
-
-22 Cards 
-
-##### Common (38)
-
-13 [Island](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Ethereal Haze](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BHaze%5D) 2 [Consuming Vortex](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 3 [Counsel of the Soratami](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounsel%5D+%5Bof%5D+%5Bthe%5D+%5BSoratami%5D) 3 [Dampen Thought](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDampen%5D+%5BThought%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 2 [Peer Through Depths](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 2 [Psychic Puppetry](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 4 [Reach Through Mists](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 1 [Sift Through Sands](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 
-
-##### Uncommon (1)
-
-1 [Candles' Glow](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 
-
-##### Rare (1)
-
-1 [Long-Forgotten Gohei](https://web.archive.org/web/20041206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20041206000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consuming+Vortex)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consuming+Vortex)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Long-Forgotten Gohei";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Candles' Glow";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ethereal Haze";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Consuming Vortex";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Counsel of the Soratami";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dampen Thought";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hisoka's Defiance";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Peer Through Depths";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Psychic Puppetry";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Reach Through Mists";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sift Through Sands";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="quentin_martins_dampen_thought_deck">
+<h2>Quentin Martin's Dampen Thought deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounsel%5D+%5Bof%5D+%5Bthe%5D+%5BSoratami%5D">Counsel of the Soratami</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D">Candles' Glow</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BHaze%5D">Ethereal Haze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D">Consuming Vortex</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDampen%5D+%5BThought%5D">Dampen Thought</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D">Hisoka's Defiance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D">Peer Through Depths</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D">Psychic Puppetry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D">Reach Through Mists</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D">Sift Through Sands</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D">Long-Forgotten Gohei</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

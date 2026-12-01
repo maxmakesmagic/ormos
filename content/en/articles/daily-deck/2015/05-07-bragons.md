@@ -79,112 +79,74 @@ A major theme of this deck is haste. Between [Goblin Rabblemaster](https://web.a
 
 [Kolaghan's Command](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%27s+Command) is a perfect fit here as well. It's usually going to return one of your Dragons to your hand and deal 2 damage, and it has the added utility of forcing your opponent to discard a card at instant speed. While this may not seem very impressive, it's an excellent play to cast this during your opponents draw step when they previously had no cards in hand. If they drew a creature or sorcery, they will be forced to discard it before they have the chance to cast it. That's some pretty good value for only three mana!
 
-#### Daniel Ward’s Black-Red Dragons
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150507000000/http://magic.wizards.com/en/decklist/deck-list-8ac04ec13a038910752402f61efec438?n=Daniel%20Ward%E2%80%99s%20Black-Red%20Dragons)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-2 [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kolaghan,]+[the]+[Storm]+[Fury]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Thunderbreak Regent](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thunderbreak]+[Regent]) 4 [Stormbreath Dragon](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 
-
-##### Sorcery (5)
-
-3 [Thoughtseize](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Anger of the Gods](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 1 [Crux of Fate](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 
-
-##### Instant (15)
-
-3 [Foul-Tongue Invocation](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Foul-Tongue]+[Invocation]) 3 [Kolaghan's Command](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kolaghan]+[Command]) 3 [Hero's Downfall](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 2 [Bile Blight](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 4 [Draconic Roar](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Draconic]+[Roar]) 
-
-##### Artifact (1)
-
-1 [Whip of Erebos](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 
-
-##### Land (25)
-
-3 [Bloodfell Caves](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfell]+[Caves]) 2 [Haven of the Spirit Dragon](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Haven]+[of]+[the]+[Spirit]+[Dragon]) 4 [Bloodstained Mire](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Temple of Malice](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malice]) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]) 6 [Mountain](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 5 [Swamp](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Thoughtseize](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 3 [Anger of the Gods](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 1 [Crux of Fate](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 2 [Duress](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Self-Inflicted]+[Wound]) 1 [Virulent Plague](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Virulent]+[Plague]) 2 [Outpost Siege](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 1 [Dragonlord Kolaghan](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Kolaghan]) 1 [Twin Bolt](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twin]+[Bolt]) 
-
-##### Black (21)
-
-4 [Thoughtseize](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 3 [Foul-Tongue Invocation](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Foul-Tongue]+[Invocation]) 3 [Hero's Downfall](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 1 [Whip of Erebos](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 2 [Bile Blight](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 2 [Crux of Fate](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 2 [Duress](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Self-Inflicted]+[Wound]) 1 [Virulent Plague](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Virulent]+[Plague]) 
-
-##### Red (23)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Thunderbreak Regent](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thunderbreak]+[Regent]) 4 [Stormbreath Dragon](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 4 [Draconic Roar](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Draconic]+[Roar]) 4 [Anger of the Gods](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 2 [Outpost Siege](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 1 [Twin Bolt](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twin]+[Bolt]) 
-
-##### Multi colored (6)
-
-2 [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kolaghan,]+[the]+[Storm]+[Fury]) 3 [Kolaghan's Command](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kolaghan]+[Command]) 1 [Dragonlord Kolaghan](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Kolaghan]) 
-
-##### Colorless (25)
-
-3 [Bloodfell Caves](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfell]+[Caves]) 2 [Haven of the Spirit Dragon](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Haven]+[of]+[the]+[Spirit]+[Dragon]) 4 [Bloodstained Mire](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Temple of Malice](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malice]) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]) 6 [Mountain](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 5 [Swamp](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-75 Cards 
-
-##### 1 (6)
-
-4 [Thoughtseize](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Duress](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### 2 (10)
-
-2 [Bile Blight](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 4 [Draconic Roar](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Draconic]+[Roar]) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Self-Inflicted]+[Wound]) 1 [Twin Bolt](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twin]+[Bolt]) 
-
-##### 3 (18)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 3 [Foul-Tongue Invocation](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Foul-Tongue]+[Invocation]) 3 [Kolaghan's Command](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kolaghan]+[Command]) 3 [Hero's Downfall](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Anger of the Gods](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 1 [Virulent Plague](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Virulent]+[Plague]) 
-
-##### 4 (7)
-
-4 [Thunderbreak Regent](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thunderbreak]+[Regent]) 1 [Whip of Erebos](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 2 [Outpost Siege](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 
-
-##### 5 (8)
-
-2 [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kolaghan,]+[the]+[Storm]+[Fury]) 4 [Stormbreath Dragon](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 2 [Crux of Fate](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 
-
-##### 6 (1)
-
-1 [Dragonlord Kolaghan](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Kolaghan]) 
-
-50 Cards 
-
-##### Common (17)
-
-3 [Bloodfell Caves](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfell]+[Caves]) 6 [Mountain](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 5 [Swamp](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Duress](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 1 [Twin Bolt](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twin]+[Bolt]) 
-
-##### Uncommon (13)
-
-3 [Foul-Tongue Invocation](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Foul-Tongue]+[Invocation]) 2 [Bile Blight](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 4 [Draconic Roar](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Draconic]+[Roar]) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Self-Inflicted]+[Wound]) 1 [Virulent Plague](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Virulent]+[Plague]) 
-
-##### Rare (40)
-
-2 [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kolaghan,]+[the]+[Storm]+[Fury]) 2 [Haven of the Spirit Dragon](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Haven]+[of]+[the]+[Spirit]+[Dragon]) 4 [Bloodstained Mire](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Temple of Malice](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malice]) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Thunderbreak Regent](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thunderbreak]+[Regent]) 4 [Thoughtseize](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 3 [Kolaghan's Command](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kolaghan]+[Command]) 3 [Hero's Downfall](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 1 [Whip of Erebos](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 4 [Anger of the Gods](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 2 [Crux of Fate](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 2 [Outpost Siege](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 
-
-##### Mythic (5)
-
-4 [Stormbreath Dragon](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 1 [Dragonlord Kolaghan](https://web.archive.org/web/20150507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Kolaghan]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kolaghan%2C+the+Storm%27s+Fury) 
-
-[Deal Another Hand](https://web.archive.org/web/20150507000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Foul-Tongue+Invocation)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodfell+Caves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thunderbreak+Regent)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thunderbreak+Regent)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bile+Blight)
+<section class="archive-deck" data-deck id="daniel_wards_black-red_dragons">
+<h2>Daniel Ward’s Black-Red Dragons</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kolaghan,]+[the]+[Storm]+[Fury]">Kolaghan, the Storm's Fury</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]">Goblin Rabblemaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thunderbreak]+[Regent]">Thunderbreak Regent</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]">Stormbreath Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]">Anger of the Gods</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]">Crux of Fate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Foul-Tongue]+[Invocation]">Foul-Tongue Invocation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kolaghan]+[Command]">Kolaghan's Command</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]">Bile Blight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Draconic]+[Roar]">Draconic Roar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]">Whip of Erebos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfell]+[Caves]">Bloodfell Caves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Haven]+[of]+[the]+[Spirit]+[Dragon]">Haven of the Spirit Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]">Bloodstained Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malice]">Temple of Malice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]">Anger of the Gods</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]">Crux of Fate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Self-Inflicted]+[Wound]">Self-Inflicted Wound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Virulent]+[Plague]">Virulent Plague</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]">Outpost Siege</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Kolaghan]">Dragonlord Kolaghan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twin]+[Bolt]">Twin Bolt</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

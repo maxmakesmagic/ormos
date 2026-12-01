@@ -96,101 +96,56 @@ Perhaps the most fun option in a land deck is to beat an opponent into mulch wit
 
 [Greener Pastures](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greener+Pastures) is another fun way to turn a lot of land into an offensive advantage, even though it isn't a land animator per se. In addition, a deck that seeks to attack with land can use [Skyshroud Blessing](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyshroud+Blessing) and [Llanowar Druid](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Druid) for a more successful all-out alpha strike. Oh, and if you pursue this route, don't forget self-animating lands like [Treetop Village](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village).
 
-#### Fist of Wood
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Jolrael, Empress of Beasts](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael,%5D+%5BEmpress%5D+%5Bof%5D+%5BBeasts%5D) 1 [Kamahl, Fist of Krosa](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 4 [Llanowar Druid](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BDruid%5D) 4 [Thelonite Druid](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BDruid%5D) 4 [Wood Elves](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 
-
-##### Sorcery (13)
-
-4 [Lay of the Land](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLay%5D+%5Bof%5D+%5Bthe%5D+%5BLand%5D) 4 [Nature's Lore](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BLore%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 1 [Verdant Touch](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BTouch%5D) 
-
-##### Instant (4)
-
-4 [Skyshroud Blessing](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BBlessing%5D) 
-
-##### Enchantment (6)
-
-2 [Epic Struggle](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BStruggle%5D) 4 [Nature's Revolt](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BRevolt%5D) 
-
-##### Land (23)
-
-18 [Forest](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gaea's Cradle](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 4 [Treetop Village](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 
-
-60 Cards 
-
-##### Green (37)
-
-1 [Jolrael, Empress of Beasts](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael,%5D+%5BEmpress%5D+%5Bof%5D+%5BBeasts%5D) 1 [Kamahl, Fist of Krosa](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 4 [Llanowar Druid](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BDruid%5D) 4 [Thelonite Druid](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BDruid%5D) 4 [Wood Elves](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 2 [Epic Struggle](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BStruggle%5D) 4 [Lay of the Land](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLay%5D+%5Bof%5D+%5Bthe%5D+%5BLand%5D) 4 [Nature's Lore](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BLore%5D) 4 [Nature's Revolt](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BRevolt%5D) 4 [Skyshroud Blessing](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BBlessing%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 1 [Verdant Touch](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BTouch%5D) 
-
-##### Colorless (23)
-
-18 [Forest](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gaea's Cradle](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 4 [Treetop Village](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Lay of the Land](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLay%5D+%5Bof%5D+%5Bthe%5D+%5BLand%5D) 
-
-##### 2 (13)
-
-4 [Llanowar Druid](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BDruid%5D) 4 [Nature's Lore](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BLore%5D) 4 [Skyshroud Blessing](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BBlessing%5D) 1 [Verdant Touch](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BTouch%5D) 
-
-##### 3 (8)
-
-4 [Thelonite Druid](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BDruid%5D) 4 [Wood Elves](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 
-
-##### 4 (6)
-
-2 [Epic Struggle](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BStruggle%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 
-
-##### 5 (5)
-
-1 [Jolrael, Empress of Beasts](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael,%5D+%5BEmpress%5D+%5Bof%5D+%5BBeasts%5D) 4 [Nature's Revolt](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BRevolt%5D) 
-
-##### 6 (1)
-
-1 [Kamahl, Fist of Krosa](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 
-
-37 Cards 
-
-##### Common (39)
-
-18 [Forest](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Jolrael, Empress of Beasts](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael,%5D+%5BEmpress%5D+%5Bof%5D+%5BBeasts%5D) 4 [Llanowar Druid](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BDruid%5D) 4 [Wood Elves](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 4 [Lay of the Land](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLay%5D+%5Bof%5D+%5Bthe%5D+%5BLand%5D) 4 [Nature's Lore](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BLore%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 
-
-##### Uncommon (9)
-
-4 [Treetop Village](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 4 [Skyshroud Blessing](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BBlessing%5D) 1 [Verdant Touch](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BTouch%5D) 
-
-##### Rare (12)
-
-1 [Gaea's Cradle](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 1 [Kamahl, Fist of Krosa](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 4 [Thelonite Druid](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BDruid%5D) 2 [Epic Struggle](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BStruggle%5D) 4 [Nature's Revolt](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BRevolt%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20021024000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyshroud+Blessing)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nature%27s+Lore)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thelonite+Druid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyshroud+Claim)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lay+of+the+Land)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gaea's Cradle";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Treetop Village";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Jolrael, Empress of Beasts";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Kamahl, Fist of Krosa";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Thelonite Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Wood Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Epic Struggle";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lay of the Land";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Nature's Lore";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nature's Revolt";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Skyshroud Blessing";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Skyshroud Claim";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Verdant Touch";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="fist_of_wood">
+<h2>Fist of Wood</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael,%5D+%5BEmpress%5D+%5Bof%5D+%5BBeasts%5D">Jolrael, Empress of Beasts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D">Kamahl, Fist of Krosa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BDruid%5D">Llanowar Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BDruid%5D">Thelonite Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D">Wood Elves</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLay%5D+%5Bof%5D+%5Bthe%5D+%5BLand%5D">Lay of the Land</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BLore%5D">Nature's Lore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D">Skyshroud Claim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BTouch%5D">Verdant Touch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BBlessing%5D">Skyshroud Blessing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BStruggle%5D">Epic Struggle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BRevolt%5D">Nature's Revolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D">Gaea's Cradle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D">Treetop Village</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### TAKE MY FOREST, PLEASE
 
@@ -198,93 +153,48 @@ Once you have a horde of forests, another option for your deck is to consider la
 
 What is particularly fun about a deck like this is that green can also recycle its land fairly effectively. [Groundskeeper](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Groundskeeper), [Harvest Wurm](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harvest+Wurm), and [Cartographer](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartographer) are examples of how to bring your lands back from the "dead," or you can simply put them to good use with cards like [Forgotten Harvest](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Harvest).
 
-#### Fungus Among Us
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-1 [Cartographer](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 4 [Groundskeeper](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundskeeper%5D) 4 [Fungus Elemental](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungus%5D+%5BElemental%5D) 4 [Harvest Wurm](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BWurm%5D) 3 [Heartwood Giant](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartwood%5D+%5BGiant%5D) 1 [Spitting Spider](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BSpider%5D) 2 [Squirrel Wrangler](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquirrel%5D+%5BWrangler%5D) 4 [Sylvan Safekeeper](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BSafekeeper%5D) 
-
-##### Instant (7)
-
-3 [Constant Mists](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConstant%5D+%5BMists%5D) 4 [Harrow](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### Enchantment (4)
-
-4 [Exploration](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 
-
-##### Land (26)
-
-26 [Forest](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (34)
-
-1 [Cartographer](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 4 [Groundskeeper](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundskeeper%5D) 4 [Fungus Elemental](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungus%5D+%5BElemental%5D) 4 [Harvest Wurm](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BWurm%5D) 3 [Heartwood Giant](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartwood%5D+%5BGiant%5D) 1 [Spitting Spider](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BSpider%5D) 2 [Squirrel Wrangler](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquirrel%5D+%5BWrangler%5D) 4 [Sylvan Safekeeper](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BSafekeeper%5D) 3 [Constant Mists](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConstant%5D+%5BMists%5D) 4 [Exploration](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 4 [Harrow](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### Colorless (26)
-
-26 [Forest](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Groundskeeper](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundskeeper%5D) 4 [Sylvan Safekeeper](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BSafekeeper%5D) 4 [Exploration](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 
-
-##### 2 (7)
-
-4 [Harvest Wurm](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BWurm%5D) 3 [Constant Mists](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConstant%5D+%5BMists%5D) 
-
-##### 3 (5)
-
-1 [Cartographer](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 4 [Harrow](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### 4 (6)
-
-4 [Fungus Elemental](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungus%5D+%5BElemental%5D) 2 [Squirrel Wrangler](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquirrel%5D+%5BWrangler%5D) 
-
-##### 5 (4)
-
-3 [Heartwood Giant](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartwood%5D+%5BGiant%5D) 1 [Spitting Spider](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BSpider%5D) 
-
-34 Cards 
-
-##### Common (35)
-
-26 [Forest](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Cartographer](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 4 [Harvest Wurm](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BWurm%5D) 4 [Harrow](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### Uncommon (8)
-
-4 [Groundskeeper](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundskeeper%5D) 1 [Spitting Spider](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BSpider%5D) 3 [Constant Mists](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConstant%5D+%5BMists%5D) 
-
-##### Rare (17)
-
-4 [Fungus Elemental](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungus%5D+%5BElemental%5D) 3 [Heartwood Giant](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartwood%5D+%5BGiant%5D) 2 [Squirrel Wrangler](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquirrel%5D+%5BWrangler%5D) 4 [Sylvan Safekeeper](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BSafekeeper%5D) 4 [Exploration](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20021024000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fungus+Elemental)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harvest+Wurm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Constant+Mists)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"26";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cartographer";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Groundskeeper";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Fungus Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Harvest Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Heartwood Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Spitting Spider";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Squirrel Wrangler";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sylvan Safekeeper";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Constant Mists";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Exploration";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Harrow";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="fungus_among_us">
+<h2>Fungus Among Us</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D">Cartographer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundskeeper%5D">Groundskeeper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungus%5D+%5BElemental%5D">Fungus Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BWurm%5D">Harvest Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartwood%5D+%5BGiant%5D">Heartwood Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BSpider%5D">Spitting Spider</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquirrel%5D+%5BWrangler%5D">Squirrel Wrangler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BSafekeeper%5D">Sylvan Safekeeper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConstant%5D+%5BMists%5D">Constant Mists</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D">Harrow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D">Exploration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="26"><span class="archive-deck-quantity">26</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### STRONG AS BLANCHWOOD
 
@@ -292,101 +202,49 @@ On the other hand, you may *want* all of those forests around. Why expose your l
 
 The following is an example of a monogreen deck looking to maximize the benefit of wood:
 
-#### Blanchwood
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-3 [Molimo, Maro-Sorcerer](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolimo,%5D+%5BMaro-Sorcerer%5D) 4 [Multani's Acolyte](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani%5D+%5BAcolyte%5D) 2 [Silverglade Elemental](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverglade%5D+%5BElemental%5D) 4 [Uktabi Wildcats](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BWildcats%5D) 4 [Wall of Blossoms](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBlossoms%5D) 4 [Yavimaya Elder](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 
-
-##### Sorcery (8)
-
-4 [Desert Twister](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 
-
-##### Enchantment (6)
-
-2 [Blanchwood Armor](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 4 [Exploration](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 
-
-##### Land (25)
-
-23 [Forest](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gaea's Cradle](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 1 [Yavimaya Hollow](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D) 
-
-60 Cards 
-
-##### Green (35)
-
-3 [Molimo, Maro-Sorcerer](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolimo,%5D+%5BMaro-Sorcerer%5D) 4 [Multani's Acolyte](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani%5D+%5BAcolyte%5D) 2 [Silverglade Elemental](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverglade%5D+%5BElemental%5D) 4 [Uktabi Wildcats](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BWildcats%5D) 4 [Wall of Blossoms](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBlossoms%5D) 4 [Yavimaya Elder](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 2 [Blanchwood Armor](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 4 [Desert Twister](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 4 [Exploration](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 
-
-##### Colorless (25)
-
-23 [Forest](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gaea's Cradle](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 1 [Yavimaya Hollow](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Exploration](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 
-
-##### 2 (8)
-
-4 [Multani's Acolyte](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani%5D+%5BAcolyte%5D) 4 [Wall of Blossoms](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBlossoms%5D) 
-
-##### 3 (6)
-
-4 [Yavimaya Elder](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 2 [Blanchwood Armor](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 
-
-##### 4 (4)
-
-4 [Skyshroud Claim](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 
-
-##### 5 (6)
-
-2 [Silverglade Elemental](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverglade%5D+%5BElemental%5D) 4 [Uktabi Wildcats](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BWildcats%5D) 
-
-##### 6 (4)
-
-4 [Desert Twister](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 
-
-##### 7 (3)
-
-3 [Molimo, Maro-Sorcerer](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolimo,%5D+%5BMaro-Sorcerer%5D) 
-
-35 Cards 
-
-##### Common (37)
-
-23 [Forest](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Multani's Acolyte](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani%5D+%5BAcolyte%5D) 2 [Silverglade Elemental](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverglade%5D+%5BElemental%5D) 4 [Yavimaya Elder](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 
-
-##### Uncommon (10)
-
-4 [Wall of Blossoms](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBlossoms%5D) 2 [Blanchwood Armor](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 4 [Desert Twister](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 
-
-##### Rare (13)
-
-1 [Gaea's Cradle](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 1 [Yavimaya Hollow](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D) 3 [Molimo, Maro-Sorcerer](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolimo,%5D+%5BMaro-Sorcerer%5D) 4 [Uktabi Wildcats](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BWildcats%5D) 4 [Exploration](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20021024000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uktabi+Wildcats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Blossoms)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Hollow)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exploration)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uktabi+Wildcats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Cradle)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"23";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gaea's Cradle";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Yavimaya Hollow";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Molimo, Maro-Sorcerer";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Multani's Acolyte";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Silverglade Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Uktabi Wildcats";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wall of Blossoms";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blanchwood Armor";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Desert Twister";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Exploration";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Skyshroud Claim";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="blanchwood">
+<h2>Blanchwood</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolimo,%5D+%5BMaro-Sorcerer%5D">Molimo, Maro-Sorcerer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani%5D+%5BAcolyte%5D">Multani's Acolyte</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverglade%5D+%5BElemental%5D">Silverglade Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BWildcats%5D">Uktabi Wildcats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBlossoms%5D">Wall of Blossoms</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D">Yavimaya Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D">Desert Twister</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D">Skyshroud Claim</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D">Blanchwood Armor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D">Exploration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D">Gaea's Cradle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D">Yavimaya Hollow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### JOLLY GREEN GIANT
 
@@ -398,113 +256,66 @@ On the other hand, you have huge . . . wait, that's not impressive enough . . . 
 
 The ability to cast big fatties certainly isn't unique to a land deck -- green can accelerate its mana in a variety of ways But it's just as much fun to cast them in a land deck as it is in other green decks.
 
-#### Big Green
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Krakilin](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrakilin%5D) 1 [Molimo, Maro-Sorcerer](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolimo,%5D+%5BMaro-Sorcerer%5D) 4 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 1 [Silvos, Rogue Elemental](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvos,%5D+%5BRogue%5D+%5BElemental%5D) 4 [Wall of Mulch](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 4 [Wall of Roots](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 
-
-##### Sorcery (15)
-
-2 [Crush of Wurms](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 4 [Desert Twister](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 4 [Rampant Growth](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 1 [Restock](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 
-
-##### Instant (2)
-
-2 [Crop Rotation](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 
-
-##### Artifact (3)
-
-2 [Planar Portal](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BPortal%5D) 1 [Urza's Blueprints](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BBlueprints%5D) 
-
-##### Enchantment (2)
-
-2 [Centaur Glade](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BGlade%5D) 
-
-##### Land (23)
-
-1 [Dust Bowl](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D) 18 [Forest](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gaea's Cradle](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 2 [Treetop Village](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 1 [Yavimaya Hollow](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D) 
-
-60 Cards 
-
-##### Green (34)
-
-1 [Krakilin](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrakilin%5D) 1 [Molimo, Maro-Sorcerer](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolimo,%5D+%5BMaro-Sorcerer%5D) 4 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 1 [Silvos, Rogue Elemental](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvos,%5D+%5BRogue%5D+%5BElemental%5D) 4 [Wall of Mulch](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 4 [Wall of Roots](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 2 [Centaur Glade](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BGlade%5D) 2 [Crop Rotation](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 2 [Crush of Wurms](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 4 [Desert Twister](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 4 [Rampant Growth](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 1 [Restock](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 
-
-##### Colorless (26)
-
-1 [Dust Bowl](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D) 18 [Forest](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gaea's Cradle](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 2 [Treetop Village](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 1 [Yavimaya Hollow](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D) 2 [Planar Portal](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BPortal%5D) 1 [Urza's Blueprints](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BBlueprints%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Crop Rotation](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 
-
-##### 2 (17)
-
-1 [Krakilin](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrakilin%5D) 4 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Wall of Mulch](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 4 [Wall of Roots](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 4 [Rampant Growth](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### 4 (4)
-
-4 [Skyshroud Claim](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 
-
-##### 5 (3)
-
-2 [Centaur Glade](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BGlade%5D) 1 [Restock](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 
-
-##### 6 (8)
-
-1 [Silvos, Rogue Elemental](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvos,%5D+%5BRogue%5D+%5BElemental%5D) 4 [Desert Twister](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 2 [Planar Portal](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BPortal%5D) 1 [Urza's Blueprints](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BBlueprints%5D) 
-
-##### 7 (1)
-
-1 [Molimo, Maro-Sorcerer](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolimo,%5D+%5BMaro-Sorcerer%5D) 
-
-##### 9 (2)
-
-2 [Crush of Wurms](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 
-
-37 Cards 
-
-##### Common (32)
-
-18 [Forest](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Wall of Roots](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 2 [Crop Rotation](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 4 [Rampant Growth](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 
-
-##### Uncommon (13)
-
-2 [Treetop Village](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 4 [Wall of Mulch](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 2 [Centaur Glade](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BGlade%5D) 4 [Desert Twister](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 1 [Restock](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 
-
-##### Rare (14)
-
-1 [Gaea's Cradle](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 1 [Yavimaya Hollow](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D) 1 [Krakilin](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrakilin%5D) 1 [Molimo, Maro-Sorcerer](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolimo,%5D+%5BMaro-Sorcerer%5D) 4 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 1 [Silvos, Rogue Elemental](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvos,%5D+%5BRogue%5D+%5BElemental%5D) 2 [Crush of Wurms](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 2 [Planar Portal](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BPortal%5D) 1 [Urza's Blueprints](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BBlueprints%5D) 
-
-##### Mythic (1)
-
-1 [Dust Bowl](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dust+Bowl)
-
-[Deal Another Hand](https://web.archive.org/web/20021024000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Roots)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Centaur+Glade)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dust Bowl";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gaea's Cradle";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Treetop Village";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Yavimaya Hollow";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Krakilin";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Molimo, Maro-Sorcerer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Rofellos, Llanowar Emissary";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Silvos, Rogue Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Mulch";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Roots";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Centaur Glade";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Crop Rotation";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Crush of Wurms";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Desert Twister";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Planar Portal";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rampant Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Restock";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Skyshroud Claim";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Urza's Blueprints";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="big_green">
+<h2>Big Green</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrakilin%5D">Krakilin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolimo,%5D+%5BMaro-Sorcerer%5D">Molimo, Maro-Sorcerer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D">Rofellos, Llanowar Emissary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvos,%5D+%5BRogue%5D+%5BElemental%5D">Silvos, Rogue Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D">Wall of Mulch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D">Wall of Roots</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D">Crush of Wurms</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D">Desert Twister</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D">Restock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D">Skyshroud Claim</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D">Crop Rotation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BPortal%5D">Planar Portal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BBlueprints%5D">Urza's Blueprints</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BGlade%5D">Centaur Glade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D">Dust Bowl</a></li>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D">Gaea's Cradle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D">Treetop Village</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BHollow%5D">Yavimaya Hollow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Although I can pinpoint why green stands out among the other colors as my favorite, I don't know if I can unpack my weird rationale for loving land decks. Whatever the reasons, I hope to have sparked some ideas in your brain. Today is a day to focus on the deck-of-many-forests, but you can only imagine the possibilities when you add green's land explosion to any of the other colors. [Dragon Roost](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Roost), [Time Stretch](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stretch), and [Dregs of Sorrow](https://web.archive.org/web/20021024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dregs+of+Sorrow). . . oh my!
 

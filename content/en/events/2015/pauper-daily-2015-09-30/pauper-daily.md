@@ -64,287 +64,188 @@ render_recovery:
 
 ## Decklists
 
-#### LazZoO (3-0)
-
-##### Pauper Premier #8817166 on 09/29/2015
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Cloudfin Raptor](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudfin%5D+%5BRaptor%5D) 4 [Delver of Secrets](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Frostburn Weird](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Phantasmal Bear](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BBear%5D) 
-
-##### Sorcery (10)
-
-4 [Flame Slash](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 2 [Ponder](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 
-
-##### Instant (12)
-
-4 [Daze](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 2 [Electrostatic Bolt](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 2 [Gush](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D) 4 [Lightning Bolt](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Land (18)
-
-4 [Evolving Wilds](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 8 [Island](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Swiftwater Cliffs](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Gorilla Shaman](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorilla%5D+%5BShaman%5D) 3 [Hydroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 3 [Pyroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 3 [Raze](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaze%5D) 3 [Stormbound Geist](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbound%5D+%5BGeist%5D) 
-
-##### Blue (34)
-
-4 [Cloudfin Raptor](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudfin%5D+%5BRaptor%5D) 4 [Delver of Secrets](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Phantasmal Bear](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BBear%5D) 4 [Daze](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 2 [Gush](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D) 2 [Ponder](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 3 [Hydroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 3 [Stormbound Geist](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbound%5D+%5BGeist%5D) 
-
-##### Red (19)
-
-2 [Electrostatic Bolt](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 4 [Flame Slash](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 4 [Lightning Bolt](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 3 [Gorilla Shaman](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorilla%5D+%5BShaman%5D) 3 [Pyroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 3 [Raze](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaze%5D) 
-
-##### Multi colored (4)
-
-4 [Frostburn Weird](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 
-
-##### Colorless (18)
-
-4 [Evolving Wilds](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 8 [Island](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Swiftwater Cliffs](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 
-
-75 Cards 
-
-##### 1 (40)
-
-4 [Cloudfin Raptor](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudfin%5D+%5BRaptor%5D) 4 [Delver of Secrets](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Phantasmal Bear](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BBear%5D) 2 [Electrostatic Bolt](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 4 [Flame Slash](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 4 [Lightning Bolt](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Ponder](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 3 [Gorilla Shaman](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorilla%5D+%5BShaman%5D) 3 [Hydroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 3 [Pyroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 3 [Raze](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaze%5D) 
-
-##### 2 (8)
-
-4 [Frostburn Weird](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 4 [Daze](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 
-
-##### 3 (3)
-
-3 [Stormbound Geist](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbound%5D+%5BGeist%5D) 
-
-##### 4 (4)
-
-4 [Ninja of the Deep Hours](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 
-
-##### 5 (2)
-
-2 [Gush](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D) 
-
-57 Cards 
-
-##### Common (66)
-
-4 [Evolving Wilds](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 8 [Island](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Swiftwater Cliffs](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 4 [Cloudfin Raptor](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudfin%5D+%5BRaptor%5D) 4 [Delver of Secrets](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Frostburn Weird](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Phantasmal Bear](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BBear%5D) 4 [Daze](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 2 [Electrostatic Bolt](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 4 [Flame Slash](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 2 [Ponder](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 3 [Hydroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 3 [Pyroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 3 [Raze](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaze%5D) 3 [Stormbound Geist](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbound%5D+%5BGeist%5D) 
-
-##### Uncommon (9)
-
-2 [Gush](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D) 4 [Lightning Bolt](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 3 [Gorilla Shaman](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorilla%5D+%5BShaman%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-
-[Deal Another Hand](https://web.archive.org/web/20150930000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flame+Slash)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daze)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frostburn+Weird)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Electrostatic+Bolt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flame+Slash)
-
-#### Mandark (3-0)
-
-##### Pauper Premier #8817166 on 09/29/2015
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Delver of Secrets](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Spire Golem](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5BGolem%5D) 
-
-##### Sorcery (4)
-
-4 [Preordain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 
-
-##### Instant (28)
-
-4 [Accumulated Knowledge](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccumulated%5D+%5BKnowledge%5D) 4 [Counterspell](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Deprive](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeprive%5D) 4 [Exclude](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 3 [Logic Knot](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLogic%5D+%5BKnot%5D) 1 [Oona's Grace](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BGrace%5D) 4 [Prohibit](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProhibit%5D) 1 [Psychic Barrier](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BBarrier%5D) 3 [Repeal](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 
-
-##### Land (20)
-
-18 [Island](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Quicksand](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Curse of Chains](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5BChains%5D) 2 [Curse of the Bloody Tome](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BBloody%5D+%5BTome%5D) 2 [Hydroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 3 [Piracy Charm](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiracy%5D+%5BCharm%5D) 3 [Sensory Deprivation](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensory%5D+%5BDeprivation%5D) 2 [Serrated Arrows](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### Blue (46)
-
-4 [Delver of Secrets](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Accumulated Knowledge](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccumulated%5D+%5BKnowledge%5D) 4 [Counterspell](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Deprive](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeprive%5D) 4 [Exclude](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 3 [Logic Knot](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLogic%5D+%5BKnot%5D) 1 [Oona's Grace](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BGrace%5D) 4 [Preordain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 4 [Prohibit](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProhibit%5D) 1 [Psychic Barrier](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BBarrier%5D) 3 [Repeal](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 2 [Curse of the Bloody Tome](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BBloody%5D+%5BTome%5D) 2 [Hydroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 3 [Piracy Charm](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiracy%5D+%5BCharm%5D) 3 [Sensory Deprivation](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensory%5D+%5BDeprivation%5D) 
-
-##### Multi colored (3)
-
-3 [Curse of Chains](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5BChains%5D) 
-
-##### Colorless (26)
-
-18 [Island](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Quicksand](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 4 [Spire Golem](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5BGolem%5D) 2 [Serrated Arrows](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-75 Cards 
-
-##### 1 (19)
-
-4 [Delver of Secrets](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Preordain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 3 [Repeal](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 2 [Hydroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 3 [Piracy Charm](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiracy%5D+%5BCharm%5D) 3 [Sensory Deprivation](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensory%5D+%5BDeprivation%5D) 
-
-##### 2 (23)
-
-4 [Accumulated Knowledge](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccumulated%5D+%5BKnowledge%5D) 4 [Counterspell](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Deprive](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeprive%5D) 3 [Logic Knot](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLogic%5D+%5BKnot%5D) 4 [Prohibit](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProhibit%5D) 1 [Psychic Barrier](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BBarrier%5D) 3 [Curse of Chains](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5BChains%5D) 
-
-##### 3 (7)
-
-4 [Exclude](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 1 [Oona's Grace](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BGrace%5D) 2 [Curse of the Bloody Tome](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BBloody%5D+%5BTome%5D) 
-
-##### 4 (2)
-
-2 [Serrated Arrows](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### 6 (4)
-
-4 [Spire Golem](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5BGolem%5D) 
-
-55 Cards 
-
-##### Common (69)
-
-18 [Island](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Delver of Secrets](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Spire Golem](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5BGolem%5D) 4 [Accumulated Knowledge](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccumulated%5D+%5BKnowledge%5D) 4 [Deprive](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeprive%5D) 4 [Exclude](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 3 [Logic Knot](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLogic%5D+%5BKnot%5D) 1 [Oona's Grace](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BGrace%5D) 4 [Preordain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 4 [Prohibit](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProhibit%5D) 1 [Psychic Barrier](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BBarrier%5D) 3 [Repeal](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 3 [Curse of Chains](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5BChains%5D) 2 [Curse of the Bloody Tome](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BBloody%5D+%5BTome%5D) 2 [Hydroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 3 [Piracy Charm](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiracy%5D+%5BCharm%5D) 3 [Sensory Deprivation](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensory%5D+%5BDeprivation%5D) 2 [Serrated Arrows](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### Uncommon (6)
-
-2 [Quicksand](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 4 [Counterspell](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20150930000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quicksand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Preordain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delver+of+Secrets)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exclude)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-#### qandb507 (3-0)
-
-##### Pauper Premier #8817166 on 09/29/2015
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Delver of Secrets](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Kiln Fiend](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiln%5D+%5BFiend%5D) 4 [Nivix Cyclops](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix%5D+%5BCyclops%5D) 
-
-##### Sorcery (13)
-
-1 [Flame Slash](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 4 [Gitaxian Probe](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Ponder](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 
-
-##### Instant (17)
-
-4 [Apostle's Blessing](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApostle%5D+%5BBlessing%5D) 2 [Dispel](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Gush](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D) 4 [Lightning Bolt](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Mutagenic Growth](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D) 3 [Temur Battle Rage](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BBattle%5D+%5BRage%5D) 
-
-##### Land (18)
-
-4 [Evolving Wilds](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 9 [Island](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Dispel](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Flame Slash](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 1 [Gush](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D) 2 [Electrickery](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrickery%5D) 1 [Flaring Pain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaring%5D+%5BPain%5D) 2 [Hydroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 1 [Negate](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 3 [Pyroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 2 [Stormbound Geist](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbound%5D+%5BGeist%5D) 
-
-##### White (4)
-
-4 [Apostle's Blessing](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApostle%5D+%5BBlessing%5D) 
-
-##### Blue (27)
-
-4 [Delver of Secrets](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 3 [Dispel](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 4 [Gitaxian Probe](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 3 [Gush](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D) 4 [Ponder](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 2 [Hydroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 1 [Negate](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Stormbound Geist](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbound%5D+%5BGeist%5D) 
-
-##### Red (20)
-
-4 [Kiln Fiend](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiln%5D+%5BFiend%5D) 3 [Flame Slash](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 4 [Lightning Bolt](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 3 [Temur Battle Rage](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BBattle%5D+%5BRage%5D) 2 [Electrickery](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrickery%5D) 1 [Flaring Pain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaring%5D+%5BPain%5D) 3 [Pyroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 
-
-##### Green (2)
-
-2 [Mutagenic Growth](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D) 
-
-##### Multi colored (4)
-
-4 [Nivix Cyclops](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix%5D+%5BCyclops%5D) 
-
-##### Colorless (18)
-
-4 [Evolving Wilds](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 9 [Island](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-75 Cards 
-
-##### 1 (35)
-
-4 [Delver of Secrets](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 3 [Dispel](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 3 [Flame Slash](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 4 [Gitaxian Probe](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Lightning Bolt](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Mutagenic Growth](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D) 4 [Ponder](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 2 [Electrickery](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrickery%5D) 2 [Hydroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 3 [Pyroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 
-
-##### 2 (13)
-
-4 [Kiln Fiend](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiln%5D+%5BFiend%5D) 4 [Apostle's Blessing](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApostle%5D+%5BBlessing%5D) 3 [Temur Battle Rage](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BBattle%5D+%5BRage%5D) 1 [Flaring Pain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaring%5D+%5BPain%5D) 1 [Negate](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### 3 (6)
-
-4 [Nivix Cyclops](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix%5D+%5BCyclops%5D) 2 [Stormbound Geist](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbound%5D+%5BGeist%5D) 
-
-##### 5 (3)
-
-3 [Gush](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D) 
-
-57 Cards 
-
-##### Common (66)
-
-4 [Evolving Wilds](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 9 [Island](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Delver of Secrets](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Kiln Fiend](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiln%5D+%5BFiend%5D) 4 [Nivix Cyclops](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix%5D+%5BCyclops%5D) 4 [Apostle's Blessing](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApostle%5D+%5BBlessing%5D) 3 [Dispel](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 3 [Flame Slash](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 4 [Gitaxian Probe](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Ponder](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 3 [Temur Battle Rage](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BBattle%5D+%5BRage%5D) 2 [Electrickery](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrickery%5D) 1 [Flaring Pain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaring%5D+%5BPain%5D) 2 [Hydroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 1 [Negate](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 3 [Pyroblast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 2 [Stormbound Geist](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbound%5D+%5BGeist%5D) 
-
-##### Uncommon (9)
-
-3 [Gush](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D) 4 [Lightning Bolt](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Mutagenic Growth](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-
-[Deal Another Hand](https://web.archive.org/web/20150930000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delver+of+Secrets)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gitaxian+Probe)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Apostle%27s+Blessing)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temur+Battle+Rage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gush)
+<section class="archive-deck" data-deck id="lazzoo_-">
+<h2>LazZoO (3-0)</h2>
+<p class="archive-deck-subtitle">Pauper Premier #8817166 on 09/29/2015</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudfin%5D+%5BRaptor%5D">Cloudfin Raptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D">Delver of Secrets</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D">Frostburn Weird</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D">Ninja of the Deep Hours</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BBear%5D">Phantasmal Bear</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D">Flame Slash</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D">Preordain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D">Daze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D">Electrostatic Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D">Gush</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D">Swiftwater Cliffs</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorilla%5D+%5BShaman%5D">Gorilla Shaman</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D">Hydroblast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D">Pyroblast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaze%5D">Raze</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbound%5D+%5BGeist%5D">Stormbound Geist</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="mandark_-">
+<h2>Mandark (3-0)</h2>
+<p class="archive-deck-subtitle">Pauper Premier #8817166 on 09/29/2015</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D">Delver of Secrets</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5BGolem%5D">Spire Golem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D">Preordain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccumulated%5D+%5BKnowledge%5D">Accumulated Knowledge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeprive%5D">Deprive</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D">Exclude</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLogic%5D+%5BKnot%5D">Logic Knot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BGrace%5D">Oona's Grace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProhibit%5D">Prohibit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BBarrier%5D">Psychic Barrier</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D">Repeal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D">Quicksand</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5BChains%5D">Curse of Chains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BBloody%5D+%5BTome%5D">Curse of the Bloody Tome</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D">Hydroblast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiracy%5D+%5BCharm%5D">Piracy Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensory%5D+%5BDeprivation%5D">Sensory Deprivation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D">Serrated Arrows</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="qandb_-">
+<h2>qandb507 (3-0)</h2>
+<p class="archive-deck-subtitle">Pauper Premier #8817166 on 09/29/2015</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D">Delver of Secrets</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiln%5D+%5BFiend%5D">Kiln Fiend</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix%5D+%5BCyclops%5D">Nivix Cyclops</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D">Flame Slash</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D">Gitaxian Probe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D">Preordain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApostle%5D+%5BBlessing%5D">Apostle's Blessing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D">Gush</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D">Mutagenic Growth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BBattle%5D+%5BRage%5D">Temur Battle Rage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D">Flame Slash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D">Gush</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrickery%5D">Electrickery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaring%5D+%5BPain%5D">Flaring Pain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D">Hydroblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D">Pyroblast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbound%5D+%5BGeist%5D">Stormbound Geist</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 ## Standings
 

@@ -150,91 +150,57 @@ Packs 2 and 3 passed without much excitement: a steady drip of playable creature
 
 Tony Matthews , hailing from Auckland, was the first foe from Neeman's pod. Matthews has had a good run at the weekend, his first Day 2 at a Grand Prix.
 
-#### Jeremy Neeman Draft Deck
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-2 [Chapel Geist](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChapel%5D+%5BGeist%5D) 1 [Doomed Traveler](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 1 [Elder Cathar](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BCathar%5D) 1 [Selfless Cathar](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 2 [Slayer of the Wicked](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 1 [Unruly Mob](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnruly%5D+%5BMob%5D) 1 [Voiceless Spirit](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 1 [Morkrut Banshee](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorkrut%5D+%5BBanshee%5D) 1 [Screeching Bat](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BBat%5D) 2 [Village Cannibals](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillage%5D+%5BCannibals%5D) 1 [Hollowhenge Spirit](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 2 [Loyal Cathar](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 1 [Falkenrath Torturer](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BTorturer%5D) 1 [Skirsdag Flayer](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BFlayer%5D) 
-
-##### Instant (4)
-
-1 [Midnight Haunting](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Moment of Heroism](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BHeroism%5D) 1 [Rebuke](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuke%5D) 
-
-##### Artifact (1)
-
-1 [Demonmail Hauberk](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonmail%5D+%5BHauberk%5D) 
-
-##### Land (17)
-
-10 [Plains](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Swamp](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Evolving Wilds](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 
-
-40 Cards 
-
-##### White (16)
-
-2 [Chapel Geist](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChapel%5D+%5BGeist%5D) 1 [Doomed Traveler](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 1 [Elder Cathar](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BCathar%5D) 1 [Selfless Cathar](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 2 [Slayer of the Wicked](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 1 [Unruly Mob](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnruly%5D+%5BMob%5D) 1 [Voiceless Spirit](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 1 [Hollowhenge Spirit](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 2 [Loyal Cathar](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 1 [Midnight Haunting](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Moment of Heroism](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BHeroism%5D) 1 [Rebuke](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuke%5D) 
-
-##### Black (6)
-
-1 [Morkrut Banshee](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorkrut%5D+%5BBanshee%5D) 1 [Screeching Bat](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BBat%5D) 2 [Village Cannibals](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillage%5D+%5BCannibals%5D) 1 [Falkenrath Torturer](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BTorturer%5D) 1 [Skirsdag Flayer](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BFlayer%5D) 
-
-##### Colorless (18)
-
-10 [Plains](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Swamp](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Evolving Wilds](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Demonmail Hauberk](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonmail%5D+%5BHauberk%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Doomed Traveler](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 1 [Selfless Cathar](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 
-
-##### 2 (6)
-
-1 [Unruly Mob](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnruly%5D+%5BMob%5D) 2 [Loyal Cathar](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 1 [Skirsdag Flayer](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BFlayer%5D) 2 [Moment of Heroism](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BHeroism%5D) 
-
-##### 3 (10)
-
-2 [Chapel Geist](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChapel%5D+%5BGeist%5D) 1 [Elder Cathar](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BCathar%5D) 1 [Voiceless Spirit](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 1 [Screeching Bat](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BBat%5D) 2 [Village Cannibals](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillage%5D+%5BCannibals%5D) 1 [Falkenrath Torturer](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BTorturer%5D) 1 [Midnight Haunting](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 1 [Rebuke](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuke%5D) 
-
-##### 4 (4)
-
-2 [Slayer of the Wicked](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 1 [Hollowhenge Spirit](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 1 [Demonmail Hauberk](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonmail%5D+%5BHauberk%5D) 
-
-##### 5 (1)
-
-1 [Morkrut Banshee](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorkrut%5D+%5BBanshee%5D) 
-
-23 Cards 
-
-##### Common (30)
-
-10 [Plains](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Swamp](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Evolving Wilds](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 2 [Chapel Geist](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChapel%5D+%5BGeist%5D) 1 [Doomed Traveler](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 1 [Elder Cathar](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BCathar%5D) 1 [Selfless Cathar](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 1 [Unruly Mob](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnruly%5D+%5BMob%5D) 1 [Voiceless Spirit](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 2 [Loyal Cathar](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 1 [Falkenrath Torturer](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BTorturer%5D) 2 [Moment of Heroism](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BHeroism%5D) 1 [Rebuke](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuke%5D) 
-
-##### Uncommon (10)
-
-2 [Slayer of the Wicked](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 1 [Morkrut Banshee](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorkrut%5D+%5BBanshee%5D) 1 [Screeching Bat](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BBat%5D) 2 [Village Cannibals](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillage%5D+%5BCannibals%5D) 1 [Hollowhenge Spirit](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 1 [Skirsdag Flayer](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BFlayer%5D) 1 [Demonmail Hauberk](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonmail%5D+%5BHauberk%5D) 1 [Midnight Haunting](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20120401000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moment+of+Heroism)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Village+Cannibals)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chapel+Geist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loyal+Cathar)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="jeremy_neeman_draft_deck">
+<h2>Jeremy Neeman Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChapel%5D+%5BGeist%5D">Chapel Geist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D">Doomed Traveler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BCathar%5D">Elder Cathar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D">Selfless Cathar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D">Slayer of the Wicked</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnruly%5D+%5BMob%5D">Unruly Mob</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D">Voiceless Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorkrut%5D+%5BBanshee%5D">Morkrut Banshee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BBat%5D">Screeching Bat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillage%5D+%5BCannibals%5D">Village Cannibals</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D">Hollowhenge Spirit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D">Loyal Cathar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BTorturer%5D">Falkenrath Torturer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BFlayer%5D">Skirsdag Flayer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D">Midnight Haunting</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BHeroism%5D">Moment of Heroism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuke%5D">Rebuke</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonmail%5D+%5BHauberk%5D">Demonmail Hauberk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ## Feature Match: Tony Matthews vs. Jeremy Neeman
 
@@ -360,107 +326,62 @@ The rest of pack 2, and *all* of pack 3, was a little bit of a shemozzle. What h
 
 At the end of the draft, Egan was left shaking his head. "I rate myself about 35% to win each match from here in", he said, "And that isn't great math to be calculating for the last 3 rounds of a GP".
 
-#### Isaac Egan Draft List
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [One-Eyed Scarecrow](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne-Eyed%5D+%5BScarecrow%5D) 1 [Dearly Departed](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDearly%5D+%5BDeparted%5D) 1 [Mentor of the Meek](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMentor%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 1 [Abattoir Ghoul](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbattoir%5D+%5BGhoul%5D) 1 [Falkenrath Noble](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 1 [Grizzled Outcasts](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzled%5D+%5BOutcasts%5D) 3 [Orchard Spirit](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrchard%5D+%5BSpirit%5D) 1 [Villagers of Estwald](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillagers%5D+%5Bof%5D+%5BEstwald%5D) 2 [Hollowhenge Beast](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BBeast%5D) 1 [Scorned Villager](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorned%5D+%5BVillager%5D) 2 [Somberwald Dryad](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BDryad%5D) 
-
-##### Sorcery (4)
-
-1 [Caravan Vigil](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaravan%5D+%5BVigil%5D) 1 [Prey Upon](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BUpon%5D) 2 [Spider Spawning](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpider%5D+%5BSpawning%5D) 
-
-##### Instant (2)
-
-1 [Corpse Lunge](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BLunge%5D) 1 [Tragic Slip](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BSlip%5D) 
-
-##### Artifact (2)
-
-2 [Blazing Torch](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 
-
-##### Land (17)
-
-10 [Forest](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Plains](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Evolving Wilds](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 
-
-40 Cards 
-
-##### White (2)
-
-1 [Dearly Departed](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDearly%5D+%5BDeparted%5D) 1 [Mentor of the Meek](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMentor%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 
-
-##### Black (4)
-
-1 [Abattoir Ghoul](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbattoir%5D+%5BGhoul%5D) 1 [Falkenrath Noble](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 1 [Corpse Lunge](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BLunge%5D) 1 [Tragic Slip](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BSlip%5D) 
-
-##### Green (14)
-
-1 [Grizzled Outcasts](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzled%5D+%5BOutcasts%5D) 3 [Orchard Spirit](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrchard%5D+%5BSpirit%5D) 1 [Villagers of Estwald](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillagers%5D+%5Bof%5D+%5BEstwald%5D) 2 [Hollowhenge Beast](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BBeast%5D) 1 [Scorned Villager](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorned%5D+%5BVillager%5D) 2 [Somberwald Dryad](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BDryad%5D) 1 [Caravan Vigil](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaravan%5D+%5BVigil%5D) 1 [Prey Upon](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BUpon%5D) 2 [Spider Spawning](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpider%5D+%5BSpawning%5D) 
-
-##### Colorless (20)
-
-10 [Forest](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Plains](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Evolving Wilds](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [One-Eyed Scarecrow](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne-Eyed%5D+%5BScarecrow%5D) 2 [Blazing Torch](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 
-
-40 Cards 
-
-##### 1 (5)
-
-2 [Blazing Torch](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 1 [Caravan Vigil](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaravan%5D+%5BVigil%5D) 1 [Prey Upon](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BUpon%5D) 1 [Tragic Slip](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BSlip%5D) 
-
-##### 2 (3)
-
-1 [Scorned Villager](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorned%5D+%5BVillager%5D) 2 [Somberwald Dryad](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BDryad%5D) 
-
-##### 3 (7)
-
-1 [One-Eyed Scarecrow](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne-Eyed%5D+%5BScarecrow%5D) 1 [Mentor of the Meek](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMentor%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 3 [Orchard Spirit](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrchard%5D+%5BSpirit%5D) 1 [Villagers of Estwald](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillagers%5D+%5Bof%5D+%5BEstwald%5D) 1 [Corpse Lunge](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BLunge%5D) 
-
-##### 4 (2)
-
-1 [Abattoir Ghoul](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbattoir%5D+%5BGhoul%5D) 1 [Falkenrath Noble](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 
-
-##### 5 (5)
-
-1 [Grizzled Outcasts](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzled%5D+%5BOutcasts%5D) 2 [Hollowhenge Beast](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BBeast%5D) 2 [Spider Spawning](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpider%5D+%5BSpawning%5D) 
-
-##### 6 (1)
-
-1 [Dearly Departed](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDearly%5D+%5BDeparted%5D) 
-
-23 Cards 
-
-##### Common (34)
-
-10 [Forest](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Plains](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Evolving Wilds](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [One-Eyed Scarecrow](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne-Eyed%5D+%5BScarecrow%5D) 1 [Grizzled Outcasts](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzled%5D+%5BOutcasts%5D) 3 [Orchard Spirit](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrchard%5D+%5BSpirit%5D) 1 [Villagers of Estwald](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillagers%5D+%5Bof%5D+%5BEstwald%5D) 2 [Hollowhenge Beast](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BBeast%5D) 1 [Scorned Villager](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorned%5D+%5BVillager%5D) 2 [Somberwald Dryad](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BDryad%5D) 2 [Blazing Torch](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 1 [Corpse Lunge](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BLunge%5D) 1 [Caravan Vigil](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaravan%5D+%5BVigil%5D) 1 [Prey Upon](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BUpon%5D) 1 [Tragic Slip](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BSlip%5D) 
-
-##### Uncommon (4)
-
-1 [Abattoir Ghoul](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbattoir%5D+%5BGhoul%5D) 1 [Falkenrath Noble](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 2 [Spider Spawning](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpider%5D+%5BSpawning%5D) 
-
-##### Rare (2)
-
-1 [Dearly Departed](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDearly%5D+%5BDeparted%5D) 1 [Mentor of the Meek](https://web.archive.org/web/20120401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMentor%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20120401000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spider+Spawning)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blazing+Torch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orchard+Spirit)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orchard+Spirit)
+<section class="archive-deck" data-deck id="isaac_egan_draft_list">
+<h2>Isaac Egan Draft List</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne-Eyed%5D+%5BScarecrow%5D">One-Eyed Scarecrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDearly%5D+%5BDeparted%5D">Dearly Departed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMentor%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D">Mentor of the Meek</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbattoir%5D+%5BGhoul%5D">Abattoir Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D">Falkenrath Noble</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzled%5D+%5BOutcasts%5D">Grizzled Outcasts</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrchard%5D+%5BSpirit%5D">Orchard Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillagers%5D+%5Bof%5D+%5BEstwald%5D">Villagers of Estwald</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BBeast%5D">Hollowhenge Beast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorned%5D+%5BVillager%5D">Scorned Villager</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BDryad%5D">Somberwald Dryad</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaravan%5D+%5BVigil%5D">Caravan Vigil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BUpon%5D">Prey Upon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpider%5D+%5BSpawning%5D">Spider Spawning</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BLunge%5D">Corpse Lunge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BSlip%5D">Tragic Slip</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D">Blazing Torch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ## Round 12: Feature Match - Isaac Egan vs Jason Chung
 

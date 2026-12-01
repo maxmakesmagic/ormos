@@ -77,112 +77,69 @@ The only decent solution is to include three-mana cards that should be familiar 
 
 We can see it's a valiant attempt to reproduce the blue-red Legacy deck, but it's an uphill struggle. If the Legacy version looks to play something early that leads to an auto-win should it survive, the Standard version looks to control the board with burn while dropping creatures that are essentially walking burn spells and use them for as long as possible. The actions between the two versions as similar, but the roles are reversed. Still, the recipe is the same: burn, beat, draw. The score is the same, even if one is playing a trumpet and the other a flute.
 
-#### Gareth Aye's Mono-Red Cruise—Top 8, GP San Antonio
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150109000000/http://magic.wizards.com/en/decklist/deck-list-1a7ceafefec5bfde78ac6d8efb7a9ef6.txt?n=Gareth%20Aye%27s%20Mono-Red%20Cruise%E2%80%94Top%208%2C%20GP%20San%20Antonio)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 
-
-##### Creature (12)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firedrinker]+[Satyr]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Monastery Swiftspear](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 
-
-##### Sorcery (7)
-
-3 [Treasure Cruise](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 4 [Hordeling Outburst](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 
-
-##### Instant (16)
-
-4 [Fated Conflagration](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fated]+[Conflagration]) 4 [Lightning Strike](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Magma Jet](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Stoke the Flames](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 
-
-##### Land (23)
-
-4 [Bloodstained Mire](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 2 [Island](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Mountain](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Polluted Delta](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Shivan Reef](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 1 [Swiftwater Cliffs](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftwater]+[Cliffs]) 4 [Temple of Epiphany](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 1 [Wooded Foothills](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Swiftwater Cliffs](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftwater]+[Cliffs]) 3 [Anger of the Gods](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 3 [Chandra, Pyromaster](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 3 [Disdainful Stroke](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 2 [Keranos, God of Storms](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Keranos,]+[God]+[of]+[Storms]) 3 [Negate](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Blue (9)
-
-3 [Treasure Cruise](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 3 [Disdainful Stroke](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 3 [Negate](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Red (40)
-
-4 [Fated Conflagration](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fated]+[Conflagration]) 4 [Firedrinker Satyr](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firedrinker]+[Satyr]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Hordeling Outburst](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 4 [Lightning Strike](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Magma Jet](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Monastery Swiftspear](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 4 [Stoke the Flames](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 3 [Anger of the Gods](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 3 [Chandra, Pyromaster](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-##### Multi colored (2)
-
-2 [Keranos, God of Storms](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Keranos,]+[God]+[of]+[Storms]) 
-
-##### Colorless (24)
-
-4 [Bloodstained Mire](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 2 [Island](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Mountain](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Polluted Delta](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Shivan Reef](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 2 [Swiftwater Cliffs](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftwater]+[Cliffs]) 4 [Temple of Epiphany](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 1 [Wooded Foothills](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firedrinker]+[Satyr]) 4 [Monastery Swiftspear](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 
-
-##### 2 (14)
-
-4 [Lightning Strike](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Magma Jet](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 3 [Disdainful Stroke](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 3 [Negate](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### 3 (11)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Hordeling Outburst](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 3 [Anger of the Gods](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 
-
-##### 4 (11)
-
-4 [Fated Conflagration](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fated]+[Conflagration]) 4 [Stoke the Flames](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 3 [Chandra, Pyromaster](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-##### 5 (4)
-
-2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 2 [Keranos, God of Storms](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Keranos,]+[God]+[of]+[Storms]) 
-
-##### 8 (3)
-
-3 [Treasure Cruise](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-51 Cards 
-
-##### Common (23)
-
-3 [Treasure Cruise](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 4 [Lightning Strike](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 2 [Island](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Mountain](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Swiftwater Cliffs](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftwater]+[Cliffs]) 3 [Disdainful Stroke](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 3 [Negate](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Uncommon (16)
-
-4 [Hordeling Outburst](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 4 [Magma Jet](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Monastery Swiftspear](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 4 [Stoke the Flames](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 
-
-##### Rare (29)
-
-4 [Fated Conflagration](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fated]+[Conflagration]) 4 [Firedrinker Satyr](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firedrinker]+[Satyr]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Bloodstained Mire](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 1 [Polluted Delta](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Shivan Reef](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 4 [Temple of Epiphany](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 1 [Wooded Foothills](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 3 [Anger of the Gods](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 
-
-##### Mythic (7)
-
-2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 3 [Chandra, Pyromaster](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 2 [Keranos, God of Storms](https://web.archive.org/web/20150109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Keranos,]+[God]+[of]+[Storms]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treasure+Cruise) 
-
-[Deal Another Hand](https://web.archive.org/web/20150109000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Reef)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fated+Conflagration)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Monastery+Swiftspear)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Rabblemaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Reef)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Epiphany)
+<section class="archive-deck" data-deck id="gareth_ayes_mono-red_cruisetop__gp_san_antonio">
+<h2>Gareth Aye's Mono-Red Cruise—Top 8, GP San Antonio</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]">Sarkhan, the Dragonspeaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firedrinker]+[Satyr]">Firedrinker Satyr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]">Goblin Rabblemaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]">Monastery Swiftspear</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]">Treasure Cruise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]">Hordeling Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fated]+[Conflagration]">Fated Conflagration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]">Magma Jet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]">Stoke the Flames</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]">Bloodstained Mire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]">Shivan Reef</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftwater]+[Cliffs]">Swiftwater Cliffs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]">Temple of Epiphany</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftwater]+[Cliffs]">Swiftwater Cliffs</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]">Anger of the Gods</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]">Chandra, Pyromaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]">Disdainful Stroke</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Keranos,]+[God]+[of]+[Storms]">Keranos, God of Storms</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

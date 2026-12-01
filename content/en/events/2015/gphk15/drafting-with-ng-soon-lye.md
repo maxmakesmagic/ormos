@@ -149,107 +149,90 @@ Ng likes his deck and thinks he should be able to go at least 2-1, and with a li
 
 ![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_Ng_Soon_Lye_Draft.jpg)
 
-#### Ng Soon Lye’s Day 2 Draft 1 (Blue Black)
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Aspiring Aeronaut](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspiring%5D+%5BAeronaut%5D) 2 [Ringwarden Owl](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRingwarden%5D+%5BOwl%5D) 1 [Scrapskin Drake](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapskin%5D+%5BDrake%5D) 1 [Separatist Voidmage](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeparatist%5D+%5BVoidmage%5D) 1 [Tower Geist](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGeist%5D) 1 [Whirler Rogue](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 1 [Fetid Imp](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BImp%5D) 2 [Nantuko Husk](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 2 [Shambling Ghoul](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BGhoul%5D) 
-
-##### Sorcery (5)
-
-1 [Dark Petition](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BPetition%5D) 1 [Eyeblight Massacre](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeblight%5D+%5BMassacre%5D) 1 [Languish](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D) 2 [Reave Soul](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReave%5D+%5BSoul%5D) 
-
-##### Instant (4)
-
-1 [Disperse](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisperse%5D) 1 [Send to Sleep](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSend%5D+%5Bto%5D+%5BSleep%5D) 2 [Unholy Hunger](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BHunger%5D) 
-
-##### Artifact (1)
-
-1 [Throwing Knife](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrowing%5D+%5BKnife%5D) 
-
-##### Enchantment (1)
-
-1 [Claustrophobia](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClaustrophobia%5D) 
-
-##### Land (17)
-
-8 [Island](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Sideboard (19)
-
-1 [Helm of the Gods](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 1 [Runed Servitor](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BServitor%5D) 1 [Artificer's Epiphany](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificer%5D+%5BEpiphany%5D) 1 [Calculated Dismissal](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalculated%5D+%5BDismissal%5D) 1 [Negate](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Infernal Scarring](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BScarring%5D) 1 [Necromantic Summons](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromantic%5D+%5BSummons%5D) 1 [Nightsnare](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightsnare%5D) 1 [Screeching Skaab](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSkaab%5D) 1 [Rabid Bloodsucker](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BBloodsucker%5D) 1 [Returned Centaur](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BCentaur%5D) 1 [Revenant](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D) 1 [Shadows of the Past](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadows%5D+%5Bof%5D+%5Bthe%5D+%5BPast%5D) 1 [Tainted Remedy](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BRemedy%5D) 3 [Thornbow Archer](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornbow%5D+%5BArcher%5D) 1 [Tormented Thoughts](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BThoughts%5D) 1 [Weight of the Underworld](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeight%5D+%5Bof%5D+%5Bthe%5D+%5BUnderworld%5D) 
-
-##### Blue (14)
-
-1 [Aspiring Aeronaut](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspiring%5D+%5BAeronaut%5D) 1 [Claustrophobia](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClaustrophobia%5D) 1 [Disperse](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisperse%5D) 2 [Ringwarden Owl](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRingwarden%5D+%5BOwl%5D) 1 [Scrapskin Drake](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapskin%5D+%5BDrake%5D) 1 [Send to Sleep](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSend%5D+%5Bto%5D+%5BSleep%5D) 1 [Separatist Voidmage](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeparatist%5D+%5BVoidmage%5D) 1 [Tower Geist](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGeist%5D) 1 [Whirler Rogue](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 1 [Artificer's Epiphany](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificer%5D+%5BEpiphany%5D) 1 [Calculated Dismissal](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalculated%5D+%5BDismissal%5D) 1 [Negate](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Screeching Skaab](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSkaab%5D) 
-
-##### Black (25)
-
-1 [Dark Petition](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BPetition%5D) 1 [Eyeblight Massacre](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeblight%5D+%5BMassacre%5D) 1 [Fetid Imp](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BImp%5D) 1 [Languish](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D) 2 [Nantuko Husk](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 2 [Reave Soul](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReave%5D+%5BSoul%5D) 2 [Shambling Ghoul](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BGhoul%5D) 2 [Unholy Hunger](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BHunger%5D) 1 [Infernal Scarring](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BScarring%5D) 1 [Necromantic Summons](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromantic%5D+%5BSummons%5D) 1 [Nightsnare](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightsnare%5D) 1 [Rabid Bloodsucker](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BBloodsucker%5D) 1 [Returned Centaur](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BCentaur%5D) 1 [Revenant](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D) 1 [Shadows of the Past](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadows%5D+%5Bof%5D+%5Bthe%5D+%5BPast%5D) 1 [Tainted Remedy](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BRemedy%5D) 3 [Thornbow Archer](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornbow%5D+%5BArcher%5D) 1 [Tormented Thoughts](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BThoughts%5D) 1 [Weight of the Underworld](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeight%5D+%5Bof%5D+%5Bthe%5D+%5BUnderworld%5D) 
-
-##### Colorless (20)
-
-8 [Island](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Throwing Knife](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrowing%5D+%5BKnife%5D) 1 [Helm of the Gods](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 1 [Runed Servitor](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BServitor%5D) 
-
-59 Cards 
-
-##### 1 (4)
-
-1 [Helm of the Gods](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 3 [Thornbow Archer](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornbow%5D+%5BArcher%5D) 
-
-##### 2 (13)
-
-1 [Throwing Knife](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrowing%5D+%5BKnife%5D) 1 [Disperse](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisperse%5D) 1 [Send to Sleep](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSend%5D+%5Bto%5D+%5BSleep%5D) 1 [Fetid Imp](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BImp%5D) 2 [Reave Soul](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReave%5D+%5BSoul%5D) 2 [Shambling Ghoul](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BGhoul%5D) 1 [Runed Servitor](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BServitor%5D) 1 [Negate](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Infernal Scarring](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BScarring%5D) 1 [Screeching Skaab](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSkaab%5D) 1 [Shadows of the Past](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadows%5D+%5Bof%5D+%5Bthe%5D+%5BPast%5D) 
-
-##### 3 (8)
-
-1 [Claustrophobia](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClaustrophobia%5D) 1 [Scrapskin Drake](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapskin%5D+%5BDrake%5D) 2 [Nantuko Husk](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 1 [Artificer's Epiphany](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificer%5D+%5BEpiphany%5D) 1 [Calculated Dismissal](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalculated%5D+%5BDismissal%5D) 1 [Tainted Remedy](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BRemedy%5D) 1 [Tormented Thoughts](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BThoughts%5D) 
-
-##### 4 (9)
-
-1 [Aspiring Aeronaut](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspiring%5D+%5BAeronaut%5D) 1 [Separatist Voidmage](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeparatist%5D+%5BVoidmage%5D) 1 [Tower Geist](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGeist%5D) 1 [Whirler Rogue](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 1 [Eyeblight Massacre](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeblight%5D+%5BMassacre%5D) 1 [Languish](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D) 1 [Nightsnare](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightsnare%5D) 1 [Returned Centaur](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BCentaur%5D) 1 [Weight of the Underworld](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeight%5D+%5Bof%5D+%5Bthe%5D+%5BUnderworld%5D) 
-
-##### 5 (8)
-
-2 [Ringwarden Owl](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRingwarden%5D+%5BOwl%5D) 1 [Dark Petition](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BPetition%5D) 2 [Unholy Hunger](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BHunger%5D) 1 [Necromantic Summons](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromantic%5D+%5BSummons%5D) 1 [Rabid Bloodsucker](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BBloodsucker%5D) 1 [Revenant](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D) 
-
-42 Cards 
-
-##### Common (46)
-
-8 [Island](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Aspiring Aeronaut](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspiring%5D+%5BAeronaut%5D) 1 [Claustrophobia](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClaustrophobia%5D) 1 [Disperse](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisperse%5D) 2 [Ringwarden Owl](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRingwarden%5D+%5BOwl%5D) 1 [Scrapskin Drake](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapskin%5D+%5BDrake%5D) 1 [Send to Sleep](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSend%5D+%5Bto%5D+%5BSleep%5D) 1 [Separatist Voidmage](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeparatist%5D+%5BVoidmage%5D) 1 [Fetid Imp](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BImp%5D) 2 [Nantuko Husk](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 2 [Reave Soul](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReave%5D+%5BSoul%5D) 2 [Shambling Ghoul](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BGhoul%5D) 2 [Unholy Hunger](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BHunger%5D) 1 [Artificer's Epiphany](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificer%5D+%5BEpiphany%5D) 1 [Calculated Dismissal](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalculated%5D+%5BDismissal%5D) 1 [Negate](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Infernal Scarring](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BScarring%5D) 1 [Nightsnare](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightsnare%5D) 1 [Screeching Skaab](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSkaab%5D) 1 [Rabid Bloodsucker](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BBloodsucker%5D) 1 [Returned Centaur](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BCentaur%5D) 3 [Thornbow Archer](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornbow%5D+%5BArcher%5D) 1 [Weight of the Underworld](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeight%5D+%5Bof%5D+%5Bthe%5D+%5BUnderworld%5D) 
-
-##### Uncommon (9)
-
-1 [Throwing Knife](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrowing%5D+%5BKnife%5D) 1 [Tower Geist](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGeist%5D) 1 [Whirler Rogue](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 1 [Eyeblight Massacre](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeblight%5D+%5BMassacre%5D) 1 [Runed Servitor](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BServitor%5D) 1 [Necromantic Summons](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromantic%5D+%5BSummons%5D) 1 [Revenant](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D) 1 [Shadows of the Past](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadows%5D+%5Bof%5D+%5Bthe%5D+%5BPast%5D) 1 [Tormented Thoughts](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BThoughts%5D) 
-
-##### Rare (4)
-
-1 [Dark Petition](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BPetition%5D) 1 [Languish](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D) 1 [Helm of the Gods](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 1 [Tainted Remedy](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BRemedy%5D) 
-
-59 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20150809000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Husk)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ringwarden+Owl)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tower+Geist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shambling+Ghoul)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Separatist+Voidmage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Claustrophobia)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="ng_soon_lyes_day__draft__blue_black">
+<h2>Ng Soon Lye’s Day 2 Draft 1 (Blue Black)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspiring%5D+%5BAeronaut%5D">Aspiring Aeronaut</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRingwarden%5D+%5BOwl%5D">Ringwarden Owl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapskin%5D+%5BDrake%5D">Scrapskin Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeparatist%5D+%5BVoidmage%5D">Separatist Voidmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGeist%5D">Tower Geist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D">Whirler Rogue</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BImp%5D">Fetid Imp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D">Nantuko Husk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BGhoul%5D">Shambling Ghoul</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BPetition%5D">Dark Petition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeblight%5D+%5BMassacre%5D">Eyeblight Massacre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D">Languish</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReave%5D+%5BSoul%5D">Reave Soul</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisperse%5D">Disperse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSend%5D+%5Bto%5D+%5BSleep%5D">Send to Sleep</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BHunger%5D">Unholy Hunger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrowing%5D+%5BKnife%5D">Throwing Knife</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClaustrophobia%5D">Claustrophobia</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (19)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D">Helm of the Gods</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BServitor%5D">Runed Servitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificer%5D+%5BEpiphany%5D">Artificer's Epiphany</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalculated%5D+%5BDismissal%5D">Calculated Dismissal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BScarring%5D">Infernal Scarring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromantic%5D+%5BSummons%5D">Necromantic Summons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightsnare%5D">Nightsnare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSkaab%5D">Screeching Skaab</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BBloodsucker%5D">Rabid Bloodsucker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BCentaur%5D">Returned Centaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D">Revenant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadows%5D+%5Bof%5D+%5Bthe%5D+%5BPast%5D">Shadows of the Past</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BRemedy%5D">Tainted Remedy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornbow%5D+%5BArcher%5D">Thornbow Archer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BThoughts%5D">Tormented Thoughts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeight%5D+%5Bof%5D+%5Bthe%5D+%5BUnderworld%5D">Weight of the Underworld</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 "The deck is lacking in bombs, even though I have a lot of removal spells. Perhaps a finisher like [Kothophed, Soul Hoarder](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kothophed%2C+Soul+Hoarder) or [Alhammarret, High Arbiter](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alhammarret%2C+High+Arbiter) would push it towards being a 3-0 deck."
 

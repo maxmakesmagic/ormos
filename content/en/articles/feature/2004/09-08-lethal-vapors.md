@@ -159,109 +159,63 @@ Losing a single turn can be bad enough, but when you can potentially get hit by 
 
 Here is a sample Black/White Vapors deck, using some of the ideas I've talked about:
 
-#### Standard Salt and Pepper Vapors
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-3 [Bane of the Living](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 3 [Twisted Abomination](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 3 [Eternal Dragon](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 
-
-##### Sorcery (11)
-
-4 [Wrath of God](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Night's Whisper](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 2 [Beacon of Unrest](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BUnrest%5D) 2 [Decree of Justice](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BJustice%5D) 
-
-##### Instant (9)
-
-3 [Smother](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 3 [Wing Shards](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D) 3 [Pulse of the Fields](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 
-
-##### Artifact (4)
-
-4 [Chrome Mox](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-##### Enchantment (4)
-
-4 [Lethal Vapors](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 
-
-##### Land (23)
-
-3 [Stalking Stones](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 2 [Temple of the False God](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 7 [Swamp](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Plains](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (15)
-
-3 [Eternal Dragon](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 4 [Wrath of God](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Wing Shards](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D) 3 [Pulse of the Fields](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 2 [Decree of Justice](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BJustice%5D) 
-
-##### Black (18)
-
-3 [Bane of the Living](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 3 [Twisted Abomination](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 4 [Lethal Vapors](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 3 [Smother](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 3 [Night's Whisper](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 2 [Beacon of Unrest](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BUnrest%5D) 
-
-##### Colorless (27)
-
-3 [Stalking Stones](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 2 [Temple of the False God](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 7 [Swamp](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Plains](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Chrome Mox](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-60 Cards 
-
-##### 2 (6)
-
-3 [Smother](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 3 [Night's Whisper](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 
-
-##### 3 (6)
-
-3 [Wing Shards](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D) 3 [Pulse of the Fields](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 
-
-##### 4 (13)
-
-3 [Bane of the Living](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 4 [Lethal Vapors](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 4 [Wrath of God](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Decree of Justice](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BJustice%5D) 
-
-##### 5 (2)
-
-2 [Beacon of Unrest](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BUnrest%5D) 
-
-##### 6 (3)
-
-3 [Twisted Abomination](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-##### 7 (3)
-
-3 [Eternal Dragon](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 
-
-33 Cards 
-
-##### Common (22)
-
-7 [Swamp](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Plains](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Twisted Abomination](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 3 [Night's Whisper](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 
-
-##### Uncommon (13)
-
-3 [Stalking Stones](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 2 [Temple of the False God](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 3 [Smother](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 3 [Wing Shards](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D) 
-
-##### Rare (25)
-
-3 [Bane of the Living](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 3 [Eternal Dragon](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 4 [Lethal Vapors](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 4 [Wrath of God](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Pulse of the Fields](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 2 [Beacon of Unrest](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BUnrest%5D) 2 [Decree of Justice](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BJustice%5D) 4 [Chrome Mox](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stalking+Stones)
-
-[Deal Another Hand](https://web.archive.org/web/20040908000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pulse+of+the+Fields)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twisted+Abomination)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wrath+of+God)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Dragon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Dragon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stalking Stones";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Temple of the False God";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bane of the Living";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Twisted Abomination";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Eternal Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lethal Vapors";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Smother";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Wing Shards";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Pulse of the Fields";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Beacon of Unrest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Decree of Justice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Chrome Mox";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="standard_salt_and_pepper_vapors">
+<h2>Standard Salt and Pepper Vapors</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D">Bane of the Living</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D">Twisted Abomination</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D">Eternal Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D">Night's Whisper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BUnrest%5D">Beacon of Unrest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BJustice%5D">Decree of Justice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D">Smother</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D">Wing Shards</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D">Pulse of the Fields</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D">Chrome Mox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D">Lethal Vapors</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D">Stalking Stones</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D">Temple of the False God</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck has a lot of tools to make use of the [Lethal Vapors](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lethal+Vapors). It runs a bunch of elim spells to take care of creatures on the table. [Twisted Abomination](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination) and [Eternal Dragon](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon) can both turn into land when they aren't useful or be cast when they are useful. [Decree of Justice](https://web.archive.org/web/20040908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice+) can be used for a bunch of surprise blockers (or perhaps killers), and in a late game situation can really punish someone for giving you an extra turn (“I get a free turn? Okay, I'll make four 4/4 flying Angels. Okay, on my next turn, I'll attack.”)
 

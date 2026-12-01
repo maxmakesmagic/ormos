@@ -116,7 +116,33 @@ Below, you'll find the latest packets and cards that have been added to *Jump In
 
 *(Editor's Note: Card images displayed in the packet lists below may be of versions not present in this product. These packet lists are not card-for-card product displays but instead represent the cards you can find in each packet.)*
 
-1 Jem Lightfoote, Sky Explorer 1 Wrangler of the Damned 1 Prairie Dog 1 Emergent Haunting 1 Canyon Crab 1 Mystical Tether 1 Stoic Sphinx 1 Inventive Wingsmith 1 Djinn of Fool's Fall 1 Geyser Drake 1 Failed Fording 1 Lonely Arroyo
+<section class="archive-deck" data-deck>
+<h2>Patience</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jem+Lightfoote%2C+Sky+Explorer">Jem Lightfoote, Sky Explorer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrangler+of+the+Damned">Wrangler of the Damned</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prairie+Dog">Prairie Dog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Emergent+Haunting">Emergent Haunting</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Canyon+Crab">Canyon Crab</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mystical+Tether">Mystical Tether</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stoic+Sphinx">Stoic Sphinx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inventive+Wingsmith">Inventive Wingsmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Djinn+of+Fool%27s+Fall">Djinn of Fool's Fall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geyser+Drake">Geyser Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Failed+Fording">Failed Fording</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lonely+Arroyo">Lonely Arroyo</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Detectives Packet Variability
 
@@ -124,7 +150,33 @@ Detectives Packet Variability
 
 * * *
 
-1 Lazav, Familiar Stranger 1 Intimidation Campaign 1 Blood Hustler 1 Marauding Sphinx 1 Rattleback Apothecary 1 Duelist of the Mind 1 Harrier Strix 1 Spring Splasher 1 Raven of Fell Omens 1 Soured Springs 1 Skulduggery 1 Consuming Ashes
+<section class="archive-deck" data-deck>
+<h2>Crimes</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lazav%2C+Familiar+Stranger">Lazav, Familiar Stranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Intimidation+Campaign">Intimidation Campaign</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Hustler">Blood Hustler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marauding+Sphinx">Marauding Sphinx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rattleback+Apothecary">Rattleback Apothecary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duelist+of+the+Mind">Duelist of the Mind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harrier+Strix">Harrier Strix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spring+Splasher">Spring Splasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raven+of+Fell+Omens">Raven of Fell Omens</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soured+Springs">Soured Springs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skulduggery">Skulduggery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Consuming+Ashes">Consuming Ashes</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Detectives Packet Variability
 
@@ -132,7 +184,33 @@ Detectives Packet Variability
 
 * * *
 
-1 Vial Smasher, Gleeful Grenadier 1 At Knifepoint 1 Rakish Crew 1 Hellspur Brute 1 Shoot the Sheriff 1 Laughing Jasper Flint 1 Outlaws' Fury 1 Deadeye Duelist 1 Discerning Peddler 1 Rodeo Pyromancers 1 Vault Plunderer 1 Jagged Barrens
+<section class="archive-deck" data-deck>
+<h2>Outlaws</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vial+Smasher%2C+Gleeful+Grenadier">Vial Smasher, Gleeful Grenadier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=At+Knifepoint">At Knifepoint</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rakish+Crew">Rakish Crew</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hellspur+Brute">Hellspur Brute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shoot+the+Sheriff">Shoot the Sheriff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Laughing+Jasper+Flint">Laughing Jasper Flint</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Outlaws%27+Fury">Outlaws' Fury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deadeye+Duelist">Deadeye Duelist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Discerning+Peddler">Discerning Peddler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rodeo+Pyromancers">Rodeo Pyromancers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vault+Plunderer">Vault Plunderer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jagged+Barrens">Jagged Barrens</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Detectives Packet Variability
 
@@ -140,7 +218,33 @@ Detectives Packet Variability
 
 * * *
 
-1 Jolene, Plundering Pugilist 1 Cactusfolk Sureshot 1 Ferocification 1 Scalestorm Summoner 1 Beastbond Outcaster 1 Quick Draw 1 Terror of the Peaks 1 Explosive Derailment 1 Tumbleweed Rising 1 Hardbristle Bandit 1 Bristlepack Sentry 1 Bristling Backwoods
+<section class="archive-deck" data-deck>
+<h2>Power</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jolene%2C+Plundering+Pugilist">Jolene, Plundering Pugilist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cactusfolk+Sureshot">Cactusfolk Sureshot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ferocification">Ferocification</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalestorm+Summoner">Scalestorm Summoner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beastbond+Outcaster">Beastbond Outcaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quick+Draw">Quick Draw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terror+of+the+Peaks">Terror of the Peaks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Explosive+Derailment">Explosive Derailment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tumbleweed+Rising">Tumbleweed Rising</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hardbristle+Bandit">Hardbristle Bandit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bristlepack+Sentry">Bristlepack Sentry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bristling+Backwoods">Bristling Backwoods</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Detectives Packet Variability
 
@@ -148,7 +252,33 @@ Detectives Packet Variability
 
 * * *
 
-1 Miriam, Herd Whisperer 1 Congregation Gryff 1 Intrepid Stablemaster 1 Shepherd of the Clouds 1 Frontier Seeker 1 Seraphic Steed 1 Steer Clear 1 Creosote Heath 1 Throw from the Saddle 1 Sterling Keykeeper 1 Bridled Bighorn 1 Trained Arynx
+<section class="archive-deck" data-deck>
+<h2>Mounts</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Miriam%2C+Herd+Whisperer">Miriam, Herd Whisperer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Congregation+Gryff">Congregation Gryff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Intrepid+Stablemaster">Intrepid Stablemaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shepherd+of+the+Clouds">Shepherd of the Clouds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frontier+Seeker">Frontier Seeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seraphic+Steed">Seraphic Steed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steer+Clear">Steer Clear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Creosote+Heath">Creosote Heath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Throw+from+the+Saddle">Throw from the Saddle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sterling+Keykeeper">Sterling Keykeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bridled+Bighorn">Bridled Bighorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trained+Arynx">Trained Arynx</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Detectives Packet Variability
 
@@ -156,7 +286,33 @@ Detectives Packet Variability
 
 * * *
 
-1 Getaway Glamer 1 Another Round 1 Lassoed by the Law 1 Prosperity Tycoon 1 Sheriff of Safe Passage 1 Nurturing Pixie 1 Armored Armadillo 1 Sterling Supplier 1 Holy Cow 1 Celebrity Fencer 1 Take Up the Shield 1 Oasis Gardener
+<section class="archive-deck" data-deck>
+<h2>Entering</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Getaway+Glamer">Getaway Glamer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Another+Round">Another Round</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lassoed+by+the+Law">Lassoed by the Law</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prosperity+Tycoon">Prosperity Tycoon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sheriff+of+Safe+Passage">Sheriff of Safe Passage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nurturing+Pixie">Nurturing Pixie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Armored+Armadillo">Armored Armadillo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sterling+Supplier">Sterling Supplier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Holy+Cow">Holy Cow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Celebrity+Fencer">Celebrity Fencer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Take+Up+the+Shield">Take Up the Shield</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oasis+Gardener">Oasis Gardener</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Detectives Packet Variability
 
@@ -164,7 +320,33 @@ Detectives Packet Variability
 
 * * *
 
-1 Shackle Slinger 1 Outlaw Stitcher 1 This Town Ain't Big Enough 1 Archmage's Newt 1 Slickshot Lockpicker 1 Visage Bandit 1 Razzle-Dazzler 1 Spring Splasher 1 Loan Shark 1 Out Cold 1 Failed Fording 1 Take the Fall
+<section class="archive-deck" data-deck>
+<h2>Casting</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shackle+Slinger">Shackle Slinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Outlaw+Stitcher">Outlaw Stitcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=This+Town+Ain%27t+Big+Enough">This Town Ain't Big Enough</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Archmage%27s+Newt">Archmage's Newt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slickshot+Lockpicker">Slickshot Lockpicker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Visage+Bandit">Visage Bandit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razzle-Dazzler">Razzle-Dazzler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spring+Splasher">Spring Splasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loan+Shark">Loan Shark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Out+Cold">Out Cold</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Failed+Fording">Failed Fording</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Take+the+Fall">Take the Fall</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Detectives Packet Variability
 
@@ -172,7 +354,33 @@ Detectives Packet Variability
 
 * * *
 
-1 Kaervek, the Punisher 1 Hollow Marauder 1 Unscrupulous Contractor 1 Rictus Robber 1 Forsaken Miner 1 Unfortunate Accident 1 Boneyard Desecrator 1 Fake Your Own Death 1 Nezumi Linkbreaker 1 Mourner's Surprise 1 Vault Plunderer 1 Desert's Due
+<section class="archive-deck" data-deck>
+<h2>Graveyard</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kaervek%2C+the+Punisher">Kaervek, the Punisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hollow+Marauder">Hollow Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unscrupulous+Contractor">Unscrupulous Contractor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rictus+Robber">Rictus Robber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forsaken+Miner">Forsaken Miner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unfortunate+Accident">Unfortunate Accident</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boneyard+Desecrator">Boneyard Desecrator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fake+Your+Own+Death">Fake Your Own Death</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nezumi+Linkbreaker">Nezumi Linkbreaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mourner%27s+Surprise">Mourner's Surprise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vault+Plunderer">Vault Plunderer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Desert%27s+Due">Desert's Due</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Detectives Packet Variability
 
@@ -180,7 +388,33 @@ Detectives Packet Variability
 
 * * *
 
-1 Magda, the Hoardmaster 1 Luxurious Locomotive 1 Redrock Sentinel 1 Gila Courser 1 Return the Favor 1 Resilient Roadrunner 1 Scorching Shot 1 Iron-Fist Pulverizer 1 Reckless Lackey 1 Rodeo Pyromancers 1 Trick Shot 1 Mine Raider
+<section class="archive-deck" data-deck>
+<h2>Treasured</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magda%2C+the+Hoardmaster">Magda, the Hoardmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Luxurious+Locomotive">Luxurious Locomotive</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Redrock+Sentinel">Redrock Sentinel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gila+Courser">Gila Courser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Return+the+Favor">Return the Favor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Resilient+Roadrunner">Resilient Roadrunner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scorching+Shot">Scorching Shot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Iron-Fist+Pulverizer">Iron-Fist Pulverizer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Lackey">Reckless Lackey</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rodeo+Pyromancers">Rodeo Pyromancers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trick+Shot">Trick Shot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mine+Raider">Mine Raider</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Detectives Packet Variability
 
@@ -188,7 +422,33 @@ Detectives Packet Variability
 
 * * *
 
-1 Bristly Bill, Spine Sower 1 Raucous Entertainer 1 Trash the Town 1 Giant Beaver 1 Freestrider Commando 1 Betrayal at the Vault 1 Aloe Alchemist 1 Outcaster Greenblade 1 Throw from the Saddle 1 Ankle Biter 1 Cactarantula 1 Spinewoods Paladin
+<section class="archive-deck" data-deck>
+<h2>Frontier</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bristly+Bill%2C+Spine+Sower">Bristly Bill, Spine Sower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raucous+Entertainer">Raucous Entertainer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trash+the+Town">Trash the Town</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Beaver">Giant Beaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Freestrider+Commando">Freestrider Commando</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Betrayal+at+the+Vault">Betrayal at the Vault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aloe+Alchemist">Aloe Alchemist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Outcaster+Greenblade">Outcaster Greenblade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Throw+from+the+Saddle">Throw from the Saddle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ankle+Biter">Ankle Biter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cactarantula">Cactarantula</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spinewoods+Paladin">Spinewoods Paladin</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Detectives Packet Variability
 

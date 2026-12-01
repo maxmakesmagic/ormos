@@ -59,199 +59,107 @@ While word on the street is that *Theros* Block Constructed has less Limited cro
 
 For example, let's take a look at White-Blue Heroic. Here is Craig Wescoe's white-blue draft deck from the first three rounds. 
 
-#### Craig Wescoe, White-Blue
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Nimbus Naiad](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 3 [Battlewise Hoplite](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 2 [Daxos of Meletis](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaxos%5D+%5Bof%5D+%5BMeletis%5D) 1 [Ephara, God of the Polis](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BPolis%5D) 1 [Akroan Skyguard](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 1 [Elite Skirmisher](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Chorus of the Tides](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 1 [Meletis Astronomer](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeletis%5D+%5BAstronomer%5D) 1 [Siren of the Fanged Coast](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5Bof%5D+%5Bthe%5D+%5BFanged%5D+%5BCoast%5D) 1 [Akroan Mastiff](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BMastiff%5D) 1 [Daring Thief](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BThief%5D) 1 [Sigiled Starfish](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BStarfish%5D) 1 [Whitewater Naiads](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhitewater%5D+%5BNaiads%5D) 
-
-##### Instant (4)
-
-1 [Triton Tactics](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BTactics%5D) 1 [Voyage's End](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 1 [Acolyte's Reward](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5BReward%5D) 1 [Sudden Storm](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 
-
-##### Enchantment (3)
-
-1 [Aqueous Form](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAqueous%5D+%5BForm%5D) 1 [Stratus Walk](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 1 [Mortal Obstinacy](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BObstinacy%5D) 
-
-##### Land (17)
-
-9 [Island](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Plains](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (5)
-
-1 [Akroan Skyguard](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 1 [Elite Skirmisher](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Akroan Mastiff](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BMastiff%5D) 1 [Acolyte's Reward](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5BReward%5D) 1 [Mortal Obstinacy](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BObstinacy%5D) 
-
-##### Blue (12)
-
-1 [Nimbus Naiad](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 1 [Chorus of the Tides](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 1 [Meletis Astronomer](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeletis%5D+%5BAstronomer%5D) 1 [Siren of the Fanged Coast](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5Bof%5D+%5Bthe%5D+%5BFanged%5D+%5BCoast%5D) 1 [Daring Thief](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BThief%5D) 1 [Sigiled Starfish](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BStarfish%5D) 1 [Whitewater Naiads](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhitewater%5D+%5BNaiads%5D) 1 [Aqueous Form](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAqueous%5D+%5BForm%5D) 1 [Triton Tactics](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BTactics%5D) 1 [Voyage's End](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 1 [Stratus Walk](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 1 [Sudden Storm](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 
-
-##### Multi colored (6)
-
-3 [Battlewise Hoplite](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 2 [Daxos of Meletis](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaxos%5D+%5Bof%5D+%5BMeletis%5D) 1 [Ephara, God of the Polis](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BPolis%5D) 
-
-##### Colorless (17)
-
-9 [Island](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Plains](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Aqueous Form](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAqueous%5D+%5BForm%5D) 1 [Triton Tactics](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BTactics%5D) 1 [Mortal Obstinacy](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BObstinacy%5D) 
-
-##### 2 (9)
-
-3 [Battlewise Hoplite](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 1 [Akroan Skyguard](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 1 [Meletis Astronomer](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeletis%5D+%5BAstronomer%5D) 1 [Sigiled Starfish](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BStarfish%5D) 1 [Voyage's End](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 1 [Acolyte's Reward](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5BReward%5D) 1 [Stratus Walk](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 
-
-##### 3 (5)
-
-1 [Nimbus Naiad](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 2 [Daxos of Meletis](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaxos%5D+%5Bof%5D+%5BMeletis%5D) 1 [Elite Skirmisher](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Daring Thief](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BThief%5D) 
-
-##### 4 (4)
-
-1 [Ephara, God of the Polis](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BPolis%5D) 1 [Chorus of the Tides](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 1 [Akroan Mastiff](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BMastiff%5D) 1 [Sudden Storm](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 
-
-##### 5 (2)
-
-1 [Siren of the Fanged Coast](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5Bof%5D+%5Bthe%5D+%5BFanged%5D+%5BCoast%5D) 1 [Whitewater Naiads](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhitewater%5D+%5BNaiads%5D) 
-
-23 Cards 
-
-##### Common (27)
-
-9 [Island](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Plains](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Nimbus Naiad](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 1 [Akroan Skyguard](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 1 [Elite Skirmisher](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Chorus of the Tides](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 1 [Akroan Mastiff](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BMastiff%5D) 1 [Aqueous Form](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAqueous%5D+%5BForm%5D) 1 [Voyage's End](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 1 [Stratus Walk](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 1 [Sudden Storm](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 1 [Mortal Obstinacy](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BObstinacy%5D) 
-
-##### Uncommon (9)
-
-3 [Battlewise Hoplite](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 1 [Meletis Astronomer](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeletis%5D+%5BAstronomer%5D) 1 [Siren of the Fanged Coast](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5Bof%5D+%5Bthe%5D+%5BFanged%5D+%5BCoast%5D) 1 [Sigiled Starfish](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BStarfish%5D) 1 [Whitewater Naiads](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhitewater%5D+%5BNaiads%5D) 1 [Triton Tactics](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BTactics%5D) 1 [Acolyte's Reward](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5BReward%5D) 
-
-##### Rare (3)
-
-2 [Daxos of Meletis](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaxos%5D+%5Bof%5D+%5BMeletis%5D) 1 [Daring Thief](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BThief%5D) 
-
-##### Mythic (1)
-
-1 [Ephara, God of the Polis](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BPolis%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20140516000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elite+Skirmisher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stratus+Walk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Triton+Tactics)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nimbus Naiad";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Battlewise Hoplite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Daxos of Meletis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ephara, God of the Polis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Akroan Skyguard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elite Skirmisher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Chorus of the Tides";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Meletis Astronomer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Siren of the Fanged Coast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Akroan Mastiff";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Daring Thief";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sigiled Starfish";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Whitewater Naiads";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Aqueous Form";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Triton Tactics";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Voyage's End";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Acolyte's Reward";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Stratus Walk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sudden Storm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mortal Obstinacy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="craig_wescoe_white-blue">
+<h2>Craig Wescoe, White-Blue</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D">Nimbus Naiad</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D">Battlewise Hoplite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaxos%5D+%5Bof%5D+%5BMeletis%5D">Daxos of Meletis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BPolis%5D">Ephara, God of the Polis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D">Akroan Skyguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D">Elite Skirmisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D">Chorus of the Tides</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeletis%5D+%5BAstronomer%5D">Meletis Astronomer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5Bof%5D+%5Bthe%5D+%5BFanged%5D+%5BCoast%5D">Siren of the Fanged Coast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BMastiff%5D">Akroan Mastiff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BThief%5D">Daring Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BStarfish%5D">Sigiled Starfish</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhitewater%5D+%5BNaiads%5D">Whitewater Naiads</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BTactics%5D">Triton Tactics</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D">Voyage's End</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5BReward%5D">Acolyte's Reward</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D">Sudden Storm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAqueous%5D+%5BForm%5D">Aqueous Form</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D">Stratus Walk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BObstinacy%5D">Mortal Obstinacy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Now take a look at a generic White-Blue Heroic deck one player (no, we won't say who—we've even changed up a few cards just to keep things a bit hazy) registered for the Constructed portion of this weekend's tournament.
 
-#### Untitled Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Battlewise Hoplite](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLagonna-Band%5D+%5BTrailblazer%5D) 4 [Hero of Iroas](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BIroas%5D) 3 [Brimaz, King of Oreskos](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimaz,%5D+%5BKing%5D+%5Bof%5D+%5BOreskos%5D) 2 [Fabled Hero](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabled%5D+%5BHero%5D) 
-
-##### Instant (4)
-
-4 [Gods Willing](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 
-
-##### Enchantment (18)
-
-4 [Aqueous Form](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAqueous%5D+%5BForm%5D) 2 [Stratus Walk](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 4 [Mortal Obstinacy](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BObstinacy%5D) 4 [Ordeal of Thassa](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BThassa%5D) 4 [Ordeal of Heliod](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BHeliod%5D) 
-
-##### Land (21)
-
-4 [Mana Confluence](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 4 [Temple of Enlightenment](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 2 [Temple of Silence](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 4 [Island](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (25)
-
-4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLagonna-Band%5D+%5BTrailblazer%5D) 4 [Hero of Iroas](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BIroas%5D) 3 [Brimaz, King of Oreskos](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimaz,%5D+%5BKing%5D+%5Bof%5D+%5BOreskos%5D) 2 [Fabled Hero](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabled%5D+%5BHero%5D) 4 [Gods Willing](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 4 [Mortal Obstinacy](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BObstinacy%5D) 4 [Ordeal of Heliod](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BHeliod%5D) 
-
-##### Blue (10)
-
-4 [Aqueous Form](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAqueous%5D+%5BForm%5D) 2 [Stratus Walk](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 4 [Ordeal of Thassa](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BThassa%5D) 
-
-##### Multi colored (4)
-
-4 [Battlewise Hoplite](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 
-
-##### Colorless (21)
-
-4 [Mana Confluence](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 4 [Temple of Enlightenment](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 2 [Temple of Silence](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 4 [Island](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (16)
-
-4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLagonna-Band%5D+%5BTrailblazer%5D) 4 [Aqueous Form](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAqueous%5D+%5BForm%5D) 4 [Gods Willing](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 4 [Mortal Obstinacy](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BObstinacy%5D) 
-
-##### 2 (18)
-
-4 [Battlewise Hoplite](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 4 [Hero of Iroas](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BIroas%5D) 2 [Stratus Walk](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 4 [Ordeal of Thassa](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BThassa%5D) 4 [Ordeal of Heliod](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BHeliod%5D) 
-
-##### 3 (5)
-
-3 [Brimaz, King of Oreskos](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimaz,%5D+%5BKing%5D+%5Bof%5D+%5BOreskos%5D) 2 [Fabled Hero](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabled%5D+%5BHero%5D) 
-
-39 Cards 
-
-##### Common (25)
-
-4 [Island](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLagonna-Band%5D+%5BTrailblazer%5D) 4 [Aqueous Form](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAqueous%5D+%5BForm%5D) 2 [Stratus Walk](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 4 [Mortal Obstinacy](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BObstinacy%5D) 
-
-##### Uncommon (12)
-
-4 [Battlewise Hoplite](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 4 [Ordeal of Thassa](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BThassa%5D) 4 [Ordeal of Heliod](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BHeliod%5D) 
-
-##### Rare (16)
-
-4 [Temple of Enlightenment](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 2 [Temple of Silence](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 4 [Hero of Iroas](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BIroas%5D) 2 [Fabled Hero](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabled%5D+%5BHero%5D) 4 [Gods Willing](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 
-
-##### Mythic (7)
-
-4 [Mana Confluence](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 3 [Brimaz, King of Oreskos](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimaz,%5D+%5BKing%5D+%5Bof%5D+%5BOreskos%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Confluence)
-
-[Deal Another Hand](https://web.archive.org/web/20140516000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lagonna-Band+Trailblazer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlewise+Hoplite)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mortal+Obstinacy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero+of+Iroas)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mortal+Obstinacy)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mana Confluence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Temple of Enlightenment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Temple of Silence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Battlewise Hoplite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Lagonna-Band Trailblazer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hero of Iroas";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Brimaz, King of Oreskos";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fabled Hero";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Aqueous Form";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Stratus Walk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gods Willing";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mortal Obstinacy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ordeal of Thassa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ordeal of Heliod";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="untitled_deck">
+<h2>Untitled Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D">Battlewise Hoplite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLagonna-Band%5D+%5BTrailblazer%5D">Lagonna-Band Trailblazer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BIroas%5D">Hero of Iroas</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimaz,%5D+%5BKing%5D+%5Bof%5D+%5BOreskos%5D">Brimaz, King of Oreskos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabled%5D+%5BHero%5D">Fabled Hero</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D">Gods Willing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAqueous%5D+%5BForm%5D">Aqueous Form</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D">Stratus Walk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BObstinacy%5D">Mortal Obstinacy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BThassa%5D">Ordeal of Thassa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BHeliod%5D">Ordeal of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D">Mana Confluence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D">Temple of Enlightenment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D">Temple of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There are more than superficial similarities between the two decks. [Battlewise Hoplite](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Hoplite) is a key component of both decks, and ways to get creatures through (note the [Stratus Walk](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stratus+Walk)s and [Aqueous Form](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form)s) that also happen to target are also important. 
 

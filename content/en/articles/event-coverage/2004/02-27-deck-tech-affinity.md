@@ -65,105 +65,68 @@ Translated By 森 慶太
 
 《アクローマの復讐/[Akroma's Vengeance](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance)》という強大な天敵がいるにもかかわらず、今日のスタンダード･シーンで親和というアーキタイプは何度と無く成功をおさめています。ここで昨日の Last Chance Qualifier(直前最終予選)を見事に勝ち上がったデッキリストを見てみましょう。
 
-#### Hideaki Maeba
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Disciple of the Vault](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 4 [Myr Enforcer](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BEnforcer%5D) 4 [Frogmite](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D) 4 [Arcbound Ravager](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BRavager%5D) 4 [Ornithopter](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 2 [Arcbound Worker](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BWorker%5D) 1 [Slobad, Goblin Tinkerer](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlobad,%5D+%5BGoblin%5D+%5BTinkerer%5D) 
-
-##### Instant (7)
-
-4 [Shrapnel Blast](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 3 [Mana Leak](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Artifact (14)
-
-2 [Scale of Chiss-Goria](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScale%5D+%5Bof%5D+%5BChiss-Goria%5D) 4 [Skullclamp](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 4 [Tooth of Chiss-Goria](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Bof%5D+%5BChiss-Goria%5D) 4 [Welding Jar](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BJar%5D) 
-
-##### Land (16)
-
-3 [Glimmervoid](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D) 4 [Great Furnace](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Vault of Whispers](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 1 [Darksteel Citadel](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Glimmervoid](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D) 3 [Darksteel Citadel](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 1 [Arcbound Worker](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BWorker%5D) 2 [Slobad, Goblin Tinkerer](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlobad,%5D+%5BGoblin%5D+%5BTinkerer%5D) 3 [Stabilizer](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStabilizer%5D) 2 [Sulfuric Vortex](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 3 [Electrostatic Bolt](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 
-
-##### Blue (3)
-
-3 [Mana Leak](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Black (4)
-
-4 [Disciple of the Vault](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 
-
-##### Red (12)
-
-3 [Slobad, Goblin Tinkerer](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlobad,%5D+%5BGoblin%5D+%5BTinkerer%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 2 [Sulfuric Vortex](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 3 [Electrostatic Bolt](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 
-
-##### Colorless (56)
-
-4 [Glimmervoid](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D) 4 [Great Furnace](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Vault of Whispers](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Darksteel Citadel](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Myr Enforcer](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BEnforcer%5D) 4 [Frogmite](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D) 4 [Arcbound Ravager](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BRavager%5D) 4 [Ornithopter](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 3 [Arcbound Worker](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BWorker%5D) 2 [Scale of Chiss-Goria](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScale%5D+%5Bof%5D+%5BChiss-Goria%5D) 4 [Skullclamp](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 4 [Tooth of Chiss-Goria](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Bof%5D+%5BChiss-Goria%5D) 4 [Welding Jar](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BJar%5D) 3 [Stabilizer](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStabilizer%5D) 
-
-75 Cards 
-
-##### 1 (14)
-
-4 [Disciple of the Vault](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 3 [Arcbound Worker](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BWorker%5D) 4 [Skullclamp](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 3 [Electrostatic Bolt](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 
-
-##### 2 (17)
-
-4 [Arcbound Ravager](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BRavager%5D) 3 [Slobad, Goblin Tinkerer](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlobad,%5D+%5BGoblin%5D+%5BTinkerer%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 3 [Mana Leak](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 3 [Stabilizer](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStabilizer%5D) 
-
-##### 3 (8)
-
-2 [Scale of Chiss-Goria](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScale%5D+%5Bof%5D+%5BChiss-Goria%5D) 4 [Tooth of Chiss-Goria](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Bof%5D+%5BChiss-Goria%5D) 2 [Sulfuric Vortex](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 
-
-##### 4 (4)
-
-4 [Frogmite](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D) 
-
-##### 7 (4)
-
-4 [Myr Enforcer](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BEnforcer%5D) 
-
-47 Cards 
-
-##### Common (43)
-
-4 [Great Furnace](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Vault of Whispers](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Disciple of the Vault](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 4 [Myr Enforcer](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BEnforcer%5D) 4 [Frogmite](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D) 3 [Arcbound Worker](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BWorker%5D) 2 [Scale of Chiss-Goria](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScale%5D+%5Bof%5D+%5BChiss-Goria%5D) 4 [Tooth of Chiss-Goria](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Bof%5D+%5BChiss-Goria%5D) 3 [Mana Leak](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Welding Jar](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BJar%5D) 3 [Electrostatic Bolt](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 
-
-##### Uncommon (16)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Ornithopter](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 4 [Skullclamp](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 
-
-##### Rare (16)
-
-4 [Glimmervoid](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D) 4 [Arcbound Ravager](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BRavager%5D) 3 [Slobad, Goblin Tinkerer](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlobad,%5D+%5BGoblin%5D+%5BTinkerer%5D) 3 [Stabilizer](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStabilizer%5D) 2 [Sulfuric Vortex](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glimmervoid)
-
-[Deal Another Hand](https://web.archive.org/web/20040227000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ornithopter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disciple+of+the+Vault)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scale+of+Chiss-Goria)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Welding+Jar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vault+of+Whispers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullclamp)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glimmervoid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Great Furnace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vault of Whispers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seat of the Synod";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Darksteel Citadel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Disciple of the Vault";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Myr Enforcer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Frogmite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Arcbound Ravager";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ornithopter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Arcbound Worker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Slobad, Goblin Tinkerer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Shrapnel Blast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Scale of Chiss-Goria";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Skullclamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Tooth of Chiss-Goria";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Welding Jar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Stabilizer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sulfuric Vortex";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Electrostatic Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="hideaki_maeba">
+<h2>Hideaki Maeba</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D">Disciple of the Vault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BEnforcer%5D">Myr Enforcer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D">Frogmite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BRavager%5D">Arcbound Ravager</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D">Ornithopter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BWorker%5D">Arcbound Worker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlobad,%5D+%5BGoblin%5D+%5BTinkerer%5D">Slobad, Goblin Tinkerer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D">Shrapnel Blast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (14)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScale%5D+%5Bof%5D+%5BChiss-Goria%5D">Scale of Chiss-Goria</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D">Skullclamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Bof%5D+%5BChiss-Goria%5D">Tooth of Chiss-Goria</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BJar%5D">Welding Jar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D">Glimmervoid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D">Great Furnace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D">Vault of Whispers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D">Seat of the Synod</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D">Darksteel Citadel</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D">Glimmervoid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D">Darksteel Citadel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BWorker%5D">Arcbound Worker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlobad,%5D+%5BGoblin%5D+%5BTinkerer%5D">Slobad, Goblin Tinkerer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStabilizer%5D">Stabilizer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D">Sulfuric Vortex</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D">Electrostatic Bolt</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

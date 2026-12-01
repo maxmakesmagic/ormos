@@ -116,97 +116,55 @@ I'm trying to remember how I came up with the idea for pairing [Genesis Chamber]
 
 I think about this time I started working on team decks with next week's mystery guest (more on this later!) and [Genesis Chamber](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber) was mentioned. We didn't end up choosing the [Genesis Chamber](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber) route, but I filed the idea away and started thinking about a Kokusho-Chamber deck that could sacrifice its creatures. Eventually I found [Death Pit Offering](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Pit+Offering), which made my Myr tokens better than everyone else's, plus [Life/Death](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life%2FDeath) to a) give myself an army of 3/3 land and b) keep the creatures flowing from my graveyard. The deck came together beautifully, and this is what I started playing:
 
-#### Life And Death
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Ashen-Skin Zubera](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 4 [Dripping-Tongue Zubera](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Caller of the Claw](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 4 [Eternal Witness](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Kokusho, the Evening Star](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 
-
-##### Artifact (4)
-
-4 [Genesis Chamber](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 
-
-##### Enchantment (4)
-
-4 [Death Pit Offering](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BPit%5D+%5BOffering%5D) 
-
-##### Land (24)
-
-7 [Forest](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Tainted Wood](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D) 2 [Terminal Moraine](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminal%5D+%5BMoraine%5D) 
-
-##### Other (4)
-
-4 Life/Death 
-
-60 Cards 
-
-##### Black (12)
-
-4 [Ashen-Skin Zubera](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 4 [Kokusho, the Evening Star](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 4 [Death Pit Offering](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BPit%5D+%5BOffering%5D) 
-
-##### Green (16)
-
-4 [Dripping-Tongue Zubera](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Caller of the Claw](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 4 [Eternal Witness](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 
-
-##### Colorless (32)
-
-7 [Forest](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Tainted Wood](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D) 2 [Terminal Moraine](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminal%5D+%5BMoraine%5D) 4 [Genesis Chamber](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 4 Life/Death 
-
-60 Cards 
-
-##### 2 (16)
-
-4 [Ashen-Skin Zubera](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 4 [Dripping-Tongue Zubera](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Genesis Chamber](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 
-
-##### 3 (8)
-
-4 [Caller of the Claw](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 4 [Eternal Witness](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 
-
-##### 4 (4)
-
-4 [Death Pit Offering](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BPit%5D+%5BOffering%5D) 
-
-##### 6 (4)
-
-4 [Kokusho, the Evening Star](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 
-
-32 Cards 
-
-##### Common (30)
-
-7 [Forest](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Ashen-Skin Zubera](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 4 [Dripping-Tongue Zubera](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 Life/Death 
-
-##### Uncommon (14)
-
-4 [Tainted Wood](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D) 2 [Terminal Moraine](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminal%5D+%5BMoraine%5D) 4 [Eternal Witness](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Genesis Chamber](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 
-
-##### Rare (16)
-
-4 [Llanowar Wastes](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Caller of the Claw](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 4 [Kokusho, the Evening Star](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 4 [Death Pit Offering](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BPit%5D+%5BOffering%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20050125000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Death+Pit+Offering)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis+Chamber)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Death+Pit+Offering)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tainted Wood";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Terminal Moraine";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ashen-Skin Zubera";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Dripping-Tongue Zubera";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Caller of the Claw";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eternal Witness";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kokusho, the Evening Star";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Genesis Chamber";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Death Pit Offering";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="life_and_death">
+<h2>Life And Death</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D">Ashen-Skin Zubera</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D">Dripping-Tongue Zubera</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D">Caller of the Claw</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D">Kokusho, the Evening Star</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D">Genesis Chamber</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BPit%5D+%5BOffering%5D">Death Pit Offering</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D">Tainted Wood</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminal%5D+%5BMoraine%5D">Terminal Moraine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Life%2FDeath">Life/Death</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Theoretically speaking, it's cool to have a Zubera army that gets sacrificed to [Death Pit Offering](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Pit+Offering), especially if some of them are [Dripping-Tongue Zubera](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dripping-Tongue+Zubera). So far, though, in about a dozen games this has never really happened. I have also never been able to generate a massive number of 4/4 Bear tokens, though again this should be theoretically possible.
 

@@ -164,19 +164,56 @@ Chambers' picks in all caps, other key cards listed.
 
 This is the main deck that he decided to play in the end after about 30 seconds of deck building:
 
-Adam Chambers
-
-Draft 1, 2005 U.S. Nationals
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604024614/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/usnat05/feat3&decknum=1)
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130703001104/https://www.wizards.com/magic/mtgeventusnat05feat3x1.dek?x=mtgevent/usnat05/feat3&decknum=1)
-
-  
-
-<table><tbody><tr><td colspan="2"><p>Main Deck</p><p>40 cards&#10;									</p></td><td></td></tr><tr><td>8 &#10;&#10;		<a>Island</a><br>10 &#10;&#10;		<a>Swamp</a><br><hr>18 lands<br><br>1 &#10;&#10;		<a>Crawling Filth</a><br>1 &#10;&#10;		<a>Deathmask Nezumi</a><br>1 &#10;&#10;		<a>Ghost-Lit Stalker</a><br>1 &#10;&#10;		<a>Hired Muscle</a><br>1 &#10;&#10;		<a>Kami of Empty Graves</a><br>1 &#10;&#10;		<a>Kami of the Waning Moon</a><br>1 &#10;&#10;		<a>Kiku, Night's Flower</a><br>1 &#10;&#10;		<a>Kuro's Taken</a><br>1 &#10;&#10;		<a>Mistblade Shinobi</a><br>1 &#10;&#10;		<a>Nezumi Graverobber</a><br>1 &#10;&#10;		<a>Ninja of the Deep Hours</a><br>2 &#10;&#10;		<a>Quillmane Baku</a><br>1 &#10;&#10;		<a>Skullsnatcher</a><br>1 &#10;&#10;		<a>Takenuma Bleeder</a><br>1 &#10;&#10;		<a>Teller of Tales</a><br><hr>16 creatures<br><br></td><td>1 &#10;&#10;		<a>Hisoka's Defiance</a><br>1 &#10;&#10;		<a>Kagemaro's Clutch</a><br>1 &#10;&#10;		<a>No-Dachi</a><br>1 &#10;&#10;		<a>Phantom Wings</a><br>1 &#10;&#10;		<a>Rend Spirit</a><br>1 &#10;&#10;		<a>Sink into Takenuma</a><br><hr>6 other spells<br><br></td><td><div></div></td></tr></tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Adam Chambers</h2>
+<p class="archive-deck-subtitle">Draft 1, 2005 U.S. Nationals</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crawling+Filth">Crawling Filth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathmask+Nezumi">Deathmask Nezumi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghost-Lit+Stalker">Ghost-Lit Stalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hired+Muscle">Hired Muscle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+of+Empty+Graves">Kami of Empty Graves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+of+the+Waning+Moon">Kami of the Waning Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kiku%2C+Night%27s+Flower">Kiku, Night's Flower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kuro%27s+Taken">Kuro's Taken</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mistblade+Shinobi">Mistblade Shinobi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nezumi+Graverobber">Nezumi Graverobber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ninja+of+the+Deep+Hours">Ninja of the Deep Hours</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quillmane+Baku">Quillmane Baku</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skullsnatcher">Skullsnatcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Takenuma+Bleeder">Takenuma Bleeder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teller+of+Tales">Teller of Tales</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hisoka%27s+Defiance">Hisoka's Defiance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kagemaro%27s+Clutch">Kagemaro's Clutch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=No-Dachi">No-Dachi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantom+Wings">Phantom Wings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rend+Spirit">Rend Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sink+into+Takenuma">Sink into Takenuma</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgeventusnat05feat3x1.dek?x=mtgevent/usnat05/feat3&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
 

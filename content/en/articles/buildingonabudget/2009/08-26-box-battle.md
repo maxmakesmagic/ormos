@@ -168,20 +168,48 @@ Once we had opened the whole box we organized the cards by color and started to 
 
 *Alara Reborn* is filled with a lot of fun and exciting cards for this archetype. We opened two Knight of New Alara and decided that we wanted to play the maximum number of 'Blades. The first cards in the deck were four Naya Hushblade, four Bant Sureblade, and two Knight of New Alara. We were lucky enough to open four Behemoth Sledges, and those seemed like obvious inclusions in our creation. I looked through the other cards we had opened and found three copies of Marisi's Twinclaws. The prospect of equipping a Twinclaws with a Behemoth Sledge seemed pretty exciting, and our deck was starting to take shape. I was sure the deck needed some spot removal, so we added a playset of Crystallizations. I wanted to maximize the number of two-drops we played, so I added four Qasali Pridemage and two Knotvine Paladin to the mix. Once the deck was done, it looked like this:
 
-Green-White Aggro 
-
-Alara Reborn Box Deck
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090826000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/boab/53&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20090826000000/http://www.wizards.com/magic/mtgdailyboab53x1.dek?x=mtg/daily/boab/53&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>9 &#10;&#10;		<a>Forest</a><br>9 &#10;&#10;		<a>Plains</a><br><hr>18 lands<br><br>4 &#10;&#10;		<a>Bant Sureblade</a><br>1 &#10;&#10;		<a>Dauntless Escort</a><br>2 &#10;&#10;		<a>Knight of New Alara</a><br>2 &#10;&#10;		<a>Knotvine Paladin</a><br>3 &#10;&#10;		<a>Leonin Armorguard</a><br>3 &#10;&#10;		<a>Marisi's Twinclaws</a><br>3 &#10;&#10;		<a>Messenger Falcons</a><br>4 &#10;&#10;		<a>Naya Hushblade</a><br>4 &#10;&#10;		<a>Qasali Pridemage</a><br><hr>26 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Behemoth Sledge</a><br>4 &#10;&#10;		<a>Crystallization</a><br>4 &#10;&#10;		<a>Sigil of the Nayan Gods</a><br>4 &#10;&#10;		<a>Wildfield Borderpost</a><br><hr>16 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Green-White Aggro</h2>
+<p class="archive-deck-subtitle">Alara Reborn Box Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>26 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bant+Sureblade">Bant Sureblade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dauntless+Escort">Dauntless Escort</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Knight+of+New+Alara">Knight of New Alara</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Knotvine+Paladin">Knotvine Paladin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Armorguard">Leonin Armorguard</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marisi%27s+Twinclaws">Marisi's Twinclaws</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Messenger+Falcons">Messenger Falcons</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naya+Hushblade">Naya Hushblade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Qasali+Pridemage">Qasali Pridemage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Behemoth+Sledge">Behemoth Sledge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crystallization">Crystallization</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sigil+of+the+Nayan+Gods">Sigil of the Nayan Gods</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wildfield+Borderpost">Wildfield Borderpost</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyboab53x1.dek?x=mtg/daily/boab/53&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -200,20 +228,49 @@ The green-white deck looked really solid. It had a lot of cards that need to be 
 
 We were pretty excited about the Borderpost into 'Blade play and decided to continue the theme here. Our first cards were four of each applicable Borderpost, four Jund Hackblade, and four Grixis Grimblade. We had a lot of bombs to work with and I wanted to make sure we could fit all of them. I decided the deck was bomb dependent enough to play four Vengeful Rebirth, but a deck like that requires a lot of mana. I decided the card advantage that we accrued through cards like Lavalanche and Vengeful Rebirth was enough to warrant a deck with nineteen land and eight Borderposts. Once we were done putting this one together it looked like this:
 
-Jund Board Control 
-
-Alara Reborn Box Deck
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090902232642/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/boab/53&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20090826000000/http://www.wizards.com/magic/mtgdailyboab53x2.dek?x=mtg/daily/boab/53&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>6 &#10;&#10;		<a>Forest</a><br>7 &#10;&#10;		<a>Mountain</a><br>6 &#10;&#10;		<a>Swamp</a><br><hr>19 lands<br><br>2 &#10;&#10;		<a>Dragon Broodmother</a><br>4 &#10;&#10;		<a>Grixis Grimblade</a><br>4 &#10;&#10;		<a>Jund Hackblade</a><br>1 &#10;&#10;		<a>Karrthus, Tyrant of Jund</a><br>1 &#10;&#10;		<a>Madrush Cyclops</a><br>4 &#10;&#10;		<a>Putrid Leech</a><br>4 &#10;&#10;		<a>Rhox Brute</a><br><hr>20 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Firewild Borderpost</a><br>1 &#10;&#10;		<a>Lavalanche</a><br>4 &#10;&#10;		<a>Slave of Bolas</a><br>4 &#10;&#10;		<a>Terminate</a><br>4 &#10;&#10;		<a>Veinfire Borderpost</a><br>4 &#10;&#10;		<a>Vengeful Rebirth</a><br><hr>21 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Jund Board Control</h2>
+<p class="archive-deck-subtitle">Alara Reborn Box Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>19 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragon+Broodmother">Dragon Broodmother</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grixis+Grimblade">Grixis Grimblade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jund+Hackblade">Jund Hackblade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karrthus%2C+Tyrant+of+Jund">Karrthus, Tyrant of Jund</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Madrush+Cyclops">Madrush Cyclops</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Putrid+Leech">Putrid Leech</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rhox+Brute">Rhox Brute</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>21 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firewild+Borderpost">Firewild Borderpost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lavalanche">Lavalanche</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slave+of+Bolas">Slave of Bolas</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terminate">Terminate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veinfire+Borderpost">Veinfire Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vengeful+Rebirth">Vengeful Rebirth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyboab53x2.dek?x=mtg/daily/boab/53&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -232,20 +289,49 @@ Once the deck was completed, Ben and Dylan were pretty convinced it was nuts. I 
 
 This deck was also packed with some really nice spells at the top end of the curve. The first thing I thought about when I was building this deck was the list that Brian Kibler used to make the Top 8 of [Pro Tour–Honolulu](/en/events/2009/pthon09/mitamura-finds-gold-in-paradise). I tried my best to replicate that type of strategy while adding a Soul Manipulation package, and I came up with the following list:
 
-Esper Aggro 
-
-Alara Reborn Box Deck
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090902232648/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/boab/53&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20090826000000/http://www.wizards.com/magic/mtgdailyboab53x3.dek?x=mtg/daily/boab/53&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Island</a><br>6 &#10;&#10;		<a>Plains</a><br>6 &#10;&#10;		<a>Swamp</a><br><hr>16 lands<br><br>4 &#10;&#10;		<a>Architects of Will</a><br>4 &#10;&#10;		<a>Arsenal Thresher</a><br>1 &#10;&#10;		<a>Enigma Sphinx</a><br>4 &#10;&#10;		<a>Esper Stormblade</a><br>4 &#10;&#10;		<a>Ethersworn Shieldmage</a><br>4 &#10;&#10;		<a>Glassdust Hulk</a><br>1 &#10;&#10;		<a>Sphinx of the Steel Wind</a><br><hr>22 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Deny Reality</a><br>4 &#10;&#10;		<a>Fieldmist Borderpost</a><br>4 &#10;&#10;		<a>Mistvein Borderpost</a><br>4 &#10;&#10;		<a>Slave of Bolas</a><br>4 &#10;&#10;		<a>Soul Manipulation</a><br>3 &#10;&#10;		<a>Thopter Foundry</a><br><hr>22 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Esper Aggro</h2>
+<p class="archive-deck-subtitle">Alara Reborn Box Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>16 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Architects+of+Will">Architects of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arsenal+Thresher">Arsenal Thresher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Enigma+Sphinx">Enigma Sphinx</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Esper+Stormblade">Esper Stormblade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ethersworn+Shieldmage">Ethersworn Shieldmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glassdust+Hulk">Glassdust Hulk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sphinx+of+the+Steel+Wind">Sphinx of the Steel Wind</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deny+Reality">Deny Reality</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fieldmist+Borderpost">Fieldmist Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mistvein+Borderpost">Mistvein Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slave+of+Bolas">Slave of Bolas</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soul+Manipulation">Soul Manipulation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thopter+Foundry">Thopter Foundry</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyboab53x3.dek?x=mtg/daily/boab/53&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -320,20 +406,47 @@ Happy brewing!
 
 ### Bonus!
 
-Knightfall 
-
-Standard
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090902232654/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/boab/53&decknum=4) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20090826000000/http://www.wizards.com/magic/mtgdailyboab53x4.dek?x=mtg/daily/boab/53&decknum=4) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>Forest</a><br>11 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Wooded Bastion</a><br><hr>18 lands<br><br>4 &#10;&#10;		<a>Kinsbaile Cavalier</a><br>4 &#10;&#10;		<a>Knight of Meadowgrain</a><br>4 &#10;&#10;		<a>Knight of the White Orchid</a><br>4 &#10;&#10;		<a>Knotvine Paladin</a><br>4 &#10;&#10;		<a>Reveillark</a><br>4 &#10;&#10;		<a>Steward of Valeron</a><br>2 &#10;&#10;		<a>Stillmoon Cavalier</a><br>4 &#10;&#10;		<a>Wilt-Leaf Liege</a><br><hr>30 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Harm's Way</a><br>4 &#10;&#10;		<a>Path to Exile</a><br>4 &#10;&#10;		<a>Wildfield Borderpost</a><br><hr>12 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Knightfall</h2>
+<p class="archive-deck-subtitle">Standard</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wooded+Bastion">Wooded Bastion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>30 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kinsbaile+Cavalier">Kinsbaile Cavalier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Knight+of+Meadowgrain">Knight of Meadowgrain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Knight+of+the+White+Orchid">Knight of the White Orchid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Knotvine+Paladin">Knotvine Paladin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reveillark">Reveillark</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steward+of+Valeron">Steward of Valeron</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stillmoon+Cavalier">Stillmoon Cavalier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wilt-Leaf+Liege">Wilt-Leaf Liege</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harm%27s+Way">Harm's Way</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Path+to+Exile">Path to Exile</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wildfield+Borderpost">Wildfield Borderpost</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyboab53x4.dek?x=mtg/daily/boab/53&amp;decknum=4">Download Magic Online deck</a></p>
+</section>
 
   
  

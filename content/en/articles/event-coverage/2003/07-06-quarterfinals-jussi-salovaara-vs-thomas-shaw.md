@@ -125,210 +125,133 @@ No mulligans. The first play is a [Duress](https://web.archive.org/web/200307060
 
 Raphael Levy shows up and tells Jussi that he could have secured his win in the second game. After Echoes number two, Jussi could have just stopped drawing cards with Grotto and played a Zombie each turn as it dies to Plague. This would have meant that [Persecute](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute)-Echoes would never get enough different cards from Jussi's deck. In my opinion that is quite the neat trick.
 
-#### Jussi Salovaara
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Graveborn Muse](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 4 [Withered Wretch](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nantuko Shade](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 2 [Mesmeric Fiend](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BFiend%5D) 2 [Faceless Butcher](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 
-
-##### Sorcery (12)
-
-2 [Chainer's Edict](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 2 [Corrupt](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Duress](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Cabal Therapy](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 
-
-##### Instant (4)
-
-4 [Smother](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 
-
-##### Land (24)
-
-2 [Unholy Grotto](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BGrotto%5D) 22 [Swamp](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Faceless Butcher](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 2 [Chainer's Edict](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 1 [Corrupt](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 2 [Engineered Plague](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 2 [Mind Sludge](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 2 [Haunting Echoes](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 2 [Cabal Coffers](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 2 [Visara the Dreadful](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisara%5D+%5Bthe%5D+%5BDreadful%5D) 
-
-##### Black (49)
-
-4 [Graveborn Muse](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 4 [Withered Wretch](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nantuko Shade](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 2 [Mesmeric Fiend](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BFiend%5D) 4 [Faceless Butcher](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 4 [Smother](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 4 [Chainer's Edict](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 3 [Corrupt](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Duress](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Cabal Therapy](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 2 [Engineered Plague](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 2 [Mind Sludge](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 2 [Haunting Echoes](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 2 [Visara the Dreadful](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisara%5D+%5Bthe%5D+%5BDreadful%5D) 
-
-##### Colorless (26)
-
-2 [Unholy Grotto](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BGrotto%5D) 22 [Swamp](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Cabal Coffers](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Duress](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Cabal Therapy](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 
-
-##### 2 (18)
-
-4 [Withered Wretch](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nantuko Shade](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 2 [Mesmeric Fiend](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BFiend%5D) 4 [Smother](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 4 [Chainer's Edict](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 
-
-##### 3 (6)
-
-4 [Rotlung Reanimator](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 2 [Engineered Plague](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 
-
-##### 4 (8)
-
-4 [Graveborn Muse](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 4 [Faceless Butcher](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 
-
-##### 5 (4)
-
-2 [Mind Sludge](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 2 [Haunting Echoes](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 
-
-##### 6 (5)
-
-3 [Corrupt](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 2 [Visara the Dreadful](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisara%5D+%5Bthe%5D+%5BDreadful%5D) 
-
-49 Cards 
-
-##### Common (30)
-
-4 [Faceless Butcher](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 4 [Duress](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 22 [Swamp](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (25)
-
-4 [Withered Wretch](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 2 [Mesmeric Fiend](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BFiend%5D) 4 [Smother](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 4 [Chainer's Edict](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 3 [Corrupt](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Cabal Therapy](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 2 [Engineered Plague](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 2 [Mind Sludge](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 
-
-##### Rare (18)
-
-4 [Graveborn Muse](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 4 [Nantuko Shade](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 2 [Unholy Grotto](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BGrotto%5D) 2 [Haunting Echoes](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 2 [Visara the Dreadful](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisara%5D+%5Bthe%5D+%5BDreadful%5D) 
-
-##### Mythic (2)
-
-2 [Cabal Coffers](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Graveborn+Muse)
-
-[Deal Another Hand](https://web.archive.org/web/20030706000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Graveborn+Muse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Therapy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Corrupt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chainer%27s+Edict)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Graveborn Muse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Withered Wretch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Nantuko Shade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rotlung Reanimator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mesmeric Fiend";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Faceless Butcher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Smother";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chainer's Edict";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Corrupt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Therapy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Unholy Grotto";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Engineered Plague";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mind Sludge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Haunting Echoes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Coffers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Visara the Dreadful";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
-
-#### Thomas Shaw
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-2 [Twisted Abomination](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 3 [Undead Gladiator](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BGladiator%5D) 1 [Visara the Dreadful](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisara%5D+%5Bthe%5D+%5BDreadful%5D) 
-
-##### Sorcery (21)
-
-3 [Corrupt](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Mutilate](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 4 [Chainer's Edict](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 3 [Duress](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 1 [Innocent Blood](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 1 [Haunting Echoes](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 1 [Mind Sludge](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 
-
-##### Instant (6)
-
-4 [Smother](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 2 [Skeletal Scrying](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### Artifact (1)
-
-1 [Ensnaring Bridge](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 
-
-##### Enchantment (1)
-
-1 [Engineered Plague](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 
-
-##### Land (25)
-
-3 [Cabal Coffers](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 22 [Swamp](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Visara the Dreadful](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisara%5D+%5Bthe%5D+%5BDreadful%5D) 1 [Duress](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Haunting Echoes](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 2 [Engineered Plague](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 3 [Graveborn Muse](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 3 [Persecute](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 4 [Nantuko Shade](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 
-
-##### Black (49)
-
-2 [Twisted Abomination](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 3 [Undead Gladiator](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BGladiator%5D) 2 [Visara the Dreadful](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisara%5D+%5Bthe%5D+%5BDreadful%5D) 3 [Corrupt](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Mutilate](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 4 [Chainer's Edict](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Duress](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Smother](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Skeletal Scrying](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 1 [Innocent Blood](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 2 [Haunting Echoes](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 1 [Mind Sludge](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 3 [Engineered Plague](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 3 [Graveborn Muse](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 3 [Persecute](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 4 [Nantuko Shade](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 
-
-##### Colorless (26)
-
-1 [Ensnaring Bridge](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 3 [Cabal Coffers](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 22 [Swamp](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-4 [Duress](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 2 [Skeletal Scrying](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 1 [Innocent Blood](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 
-
-##### 2 (12)
-
-4 [Chainer's Edict](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Smother](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 4 [Nantuko Shade](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 
-
-##### 3 (7)
-
-3 [Undead Gladiator](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BGladiator%5D) 1 [Ensnaring Bridge](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 3 [Engineered Plague](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 
-
-##### 4 (14)
-
-4 [Mutilate](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Graveborn Muse](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 3 [Persecute](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 
-
-##### 5 (3)
-
-2 [Haunting Echoes](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 1 [Mind Sludge](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 
-
-##### 6 (7)
-
-2 [Twisted Abomination](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 2 [Visara the Dreadful](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisara%5D+%5Bthe%5D+%5BDreadful%5D) 3 [Corrupt](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-50 Cards 
-
-##### Common (29)
-
-2 [Twisted Abomination](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 4 [Duress](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Innocent Blood](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 22 [Swamp](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (24)
-
-3 [Undead Gladiator](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BGladiator%5D) 3 [Corrupt](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Chainer's Edict](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Smother](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Skeletal Scrying](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 1 [Mind Sludge](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 3 [Engineered Plague](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 
-
-##### Rare (18)
-
-2 [Visara the Dreadful](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisara%5D+%5Bthe%5D+%5BDreadful%5D) 4 [Mutilate](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 2 [Haunting Echoes](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 3 [Graveborn Muse](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 3 [Persecute](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 4 [Nantuko Shade](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 
-
-##### Mythic (4)
-
-1 [Ensnaring Bridge](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 3 [Cabal Coffers](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twisted+Abomination)
-
-[Deal Another Hand](https://web.archive.org/web/20030706000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chainer%27s+Edict)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Corrupt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Sludge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Twisted Abomination";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Undead Gladiator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Visara the Dreadful";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Corrupt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mutilate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chainer's Edict";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Smother";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skeletal Scrying";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ensnaring Bridge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Innocent Blood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Haunting Echoes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mind Sludge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Engineered Plague";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Coffers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Graveborn Muse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Persecute";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Nantuko Shade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}}
+<section class="archive-deck" data-deck id="jussi_salovaara">
+<h2>Jussi Salovaara</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D">Graveborn Muse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D">Withered Wretch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D">Nantuko Shade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D">Rotlung Reanimator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BFiend%5D">Mesmeric Fiend</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D">Faceless Butcher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D">Chainer's Edict</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D">Cabal Therapy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D">Smother</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BGrotto%5D">Unholy Grotto</a></li>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D">Faceless Butcher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D">Chainer's Edict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D">Engineered Plague</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D">Mind Sludge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D">Haunting Echoes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisara%5D+%5Bthe%5D+%5BDreadful%5D">Visara the Dreadful</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="thomas_shaw">
+<h2>Thomas Shaw</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D">Twisted Abomination</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BGladiator%5D">Undead Gladiator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisara%5D+%5Bthe%5D+%5BDreadful%5D">Visara the Dreadful</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D">Mutilate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D">Chainer's Edict</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D">Innocent Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D">Haunting Echoes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D">Mind Sludge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D">Smother</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D">Skeletal Scrying</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D">Ensnaring Bridge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D">Engineered Plague</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisara%5D+%5Bthe%5D+%5BDreadful%5D">Visara the Dreadful</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D">Haunting Echoes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D">Engineered Plague</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D">Graveborn Muse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D">Persecute</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D">Nantuko Shade</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

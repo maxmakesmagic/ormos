@@ -144,130 +144,75 @@ The deck also plays eleven Wrath effects. Creatures are not sticking around agai
 
 But the real kicker here is [Verdant Crescendo](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Crescendo). I had to look it up too. It's from the Nissa Planeswalker Deck, as is [Nissa, Nature's Artisan](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Nature%27s+Artisan). I'm not sure if this player decided they were powerful or if they just wanted to build with them, but this has to be the first time I've seen them in a decklist anywhere. Either way—challenge accepted and completed!
 
-#### Green-White Energy Delirium Control
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Nissa, Nature's Artisan](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BNature%5D+%5BArtisan%5D) 
-
-##### Creature (4)
-
-3 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 1 [Emrakul, the Promised End](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BPromised%5D+%5BEnd%5D) 
-
-##### Sorcery (19)
-
-4 [Attune with Aether](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 4 [Verdant Crescendo](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCrescendo%5D) 4 [Fumigate](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 4 [Planar Outburst](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 3 [Descend upon the Sinful](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescend%5D+%5Bupon%5D+%5Bthe%5D+%5BSinful%5D) 
-
-##### Artifact (11)
-
-4 [Aetherworks Marvel](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherworks%5D+%5BMarvel%5D) 3 [Dynavolt Tower](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDynavolt%5D+%5BTower%5D) 4 [Woodweaver's Puzzleknot](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodweaver%5D+%5BPuzzleknot%5D) 
-
-##### Enchantment (4)
-
-4 [Consulate Surveillance](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsulate%5D+%5BSurveillance%5D) 
-
-##### Land (24)
-
-4 [Evolving Wilds](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 4 [Aether Hub](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 3 [Canopy Vista](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 2 [Inventors' Fair](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D) 1 [Fortified Village](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BVillage%5D) 5 [Forest](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-64 Cards 
-
-##### Sideboard (14)
-
-3 [Reality Smasher](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D) 3 [Thought-Knot Seer](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 4 [Appetite for the Unnatural](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAppetite%5D+%5Bfor%5D+%5Bthe%5D+%5BUnnatural%5D) 1 [Kozilek, the Great Distortion](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek,%5D+%5Bthe%5D+%5BGreat%5D+%5BDistortion%5D) 2 [Sigarda, Heron's Grace](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigarda,%5D+%5BHeron%5D+%5BGrace%5D) 1 [Void Winnower](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D+%5BWinnower%5D) 
-
-##### White (15)
-
-4 [Fumigate](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 4 [Planar Outburst](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 3 [Descend upon the Sinful](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescend%5D+%5Bupon%5D+%5Bthe%5D+%5BSinful%5D) 4 [Consulate Surveillance](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsulate%5D+%5BSurveillance%5D) 
-
-##### Green (14)
-
-2 [Nissa, Nature's Artisan](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BNature%5D+%5BArtisan%5D) 4 [Attune with Aether](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 4 [Verdant Crescendo](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCrescendo%5D) 4 [Appetite for the Unnatural](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAppetite%5D+%5Bfor%5D+%5Bthe%5D+%5BUnnatural%5D) 
-
-##### Multi colored (2)
-
-2 [Sigarda, Heron's Grace](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigarda,%5D+%5BHeron%5D+%5BGrace%5D) 
-
-##### Colorless (47)
-
-4 [Aetherworks Marvel](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherworks%5D+%5BMarvel%5D) 3 [Dynavolt Tower](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDynavolt%5D+%5BTower%5D) 4 [Woodweaver's Puzzleknot](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodweaver%5D+%5BPuzzleknot%5D) 3 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 1 [Emrakul, the Promised End](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BPromised%5D+%5BEnd%5D) 4 [Evolving Wilds](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 4 [Aether Hub](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 3 [Canopy Vista](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 2 [Inventors' Fair](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D) 1 [Fortified Village](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BVillage%5D) 5 [Forest](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Reality Smasher](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D) 3 [Thought-Knot Seer](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 1 [Kozilek, the Great Distortion](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek,%5D+%5Bthe%5D+%5BGreat%5D+%5BDistortion%5D) 1 [Void Winnower](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D+%5BWinnower%5D) 
-
-78 Cards 
-
-##### 1 (4)
-
-4 [Attune with Aether](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 
-
-##### 2 (4)
-
-4 [Woodweaver's Puzzleknot](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodweaver%5D+%5BPuzzleknot%5D) 
-
-##### 3 (7)
-
-3 [Dynavolt Tower](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDynavolt%5D+%5BTower%5D) 4 [Appetite for the Unnatural](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAppetite%5D+%5Bfor%5D+%5Bthe%5D+%5BUnnatural%5D) 
-
-##### 4 (15)
-
-4 [Aetherworks Marvel](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherworks%5D+%5BMarvel%5D) 4 [Verdant Crescendo](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCrescendo%5D) 4 [Consulate Surveillance](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsulate%5D+%5BSurveillance%5D) 3 [Thought-Knot Seer](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 
-
-##### 5 (13)
-
-4 [Fumigate](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 4 [Planar Outburst](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 3 [Reality Smasher](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D) 2 [Sigarda, Heron's Grace](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigarda,%5D+%5BHeron%5D+%5BGrace%5D) 
-
-##### 6 (5)
-
-2 [Nissa, Nature's Artisan](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BNature%5D+%5BArtisan%5D) 3 [Descend upon the Sinful](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescend%5D+%5Bupon%5D+%5Bthe%5D+%5BSinful%5D) 
-
-##### 9 (1)
-
-1 [Void Winnower](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D+%5BWinnower%5D) 
-
-##### 10 (4)
-
-3 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 1 [Kozilek, the Great Distortion](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek,%5D+%5Bthe%5D+%5BGreat%5D+%5BDistortion%5D) 
-
-##### 13 (1)
-
-1 [Emrakul, the Promised End](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BPromised%5D+%5BEnd%5D) 
-
-54 Cards 
-
-##### Common (26)
-
-4 [Woodweaver's Puzzleknot](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodweaver%5D+%5BPuzzleknot%5D) 4 [Attune with Aether](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 4 [Evolving Wilds](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 5 [Forest](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Appetite for the Unnatural](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAppetite%5D+%5Bfor%5D+%5Bthe%5D+%5BUnnatural%5D) 
-
-##### Uncommon (8)
-
-4 [Consulate Surveillance](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsulate%5D+%5BSurveillance%5D) 4 [Aether Hub](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 
-
-##### Rare (24)
-
-3 [Dynavolt Tower](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDynavolt%5D+%5BTower%5D) 4 [Verdant Crescendo](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCrescendo%5D) 4 [Fumigate](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 4 [Planar Outburst](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 2 [Inventors' Fair](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D) 1 [Fortified Village](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BVillage%5D) 3 [Reality Smasher](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D) 3 [Thought-Knot Seer](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 
-
-##### Mythic (20)
-
-2 [Nissa, Nature's Artisan](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BNature%5D+%5BArtisan%5D) 4 [Aetherworks Marvel](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherworks%5D+%5BMarvel%5D) 3 [Descend upon the Sinful](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescend%5D+%5Bupon%5D+%5Bthe%5D+%5BSinful%5D) 3 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 1 [Emrakul, the Promised End](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BPromised%5D+%5BEnd%5D) 3 [Canopy Vista](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 1 [Kozilek, the Great Distortion](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek,%5D+%5Bthe%5D+%5BGreat%5D+%5BDistortion%5D) 2 [Sigarda, Heron's Grace](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigarda,%5D+%5BHeron%5D+%5BGrace%5D) 1 [Void Winnower](https://web.archive.org/web/20161130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D+%5BWinnower%5D) 
-
-78 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Nature%27s+Artisan)
-
-[Deal Another Hand](https://web.archive.org/web/20161130000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consulate+Surveillance)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fumigate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Planar+Outburst)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodweaver%27s+Puzzleknot)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodweaver%27s+Puzzleknot)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emrakul%2C+the+Promised+End)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aetherworks+Marvel)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Nissa, Nature's Artisan";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Aetherworks Marvel";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dynavolt Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Woodweaver's Puzzleknot";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Attune with Aether";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Verdant Crescendo";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fumigate";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Planar Outburst";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Descend upon the Sinful";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Consulate Surveillance";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Ulamog, the Ceaseless Hunger";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Emrakul, the Promised End";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Aether Hub";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Canopy Vista";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Inventors' Fair";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fortified Village";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reality Smasher";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thought-Knot Seer";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Appetite for the Unnatural";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:29:"Kozilek, the Great Distortion";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Sigarda, Heron's Grace";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Void Winnower";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="green-white_energy_delirium_control">
+<h2>Green-White Energy Delirium Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (64)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BNature%5D+%5BArtisan%5D">Nissa, Nature's Artisan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D">Ulamog, the Ceaseless Hunger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BPromised%5D+%5BEnd%5D">Emrakul, the Promised End</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D">Attune with Aether</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCrescendo%5D">Verdant Crescendo</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D">Fumigate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D">Planar Outburst</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescend%5D+%5Bupon%5D+%5Bthe%5D+%5BSinful%5D">Descend upon the Sinful</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherworks%5D+%5BMarvel%5D">Aetherworks Marvel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDynavolt%5D+%5BTower%5D">Dynavolt Tower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodweaver%5D+%5BPuzzleknot%5D">Woodweaver's Puzzleknot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsulate%5D+%5BSurveillance%5D">Consulate Surveillance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D">Aether Hub</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D">Canopy Vista</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D">Inventors' Fair</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BVillage%5D">Fortified Village</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (14)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D">Reality Smasher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D">Thought-Knot Seer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAppetite%5D+%5Bfor%5D+%5Bthe%5D+%5BUnnatural%5D">Appetite for the Unnatural</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek,%5D+%5Bthe%5D+%5BGreat%5D+%5BDistortion%5D">Kozilek, the Great Distortion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigarda,%5D+%5BHeron%5D+%5BGrace%5D">Sigarda, Heron's Grace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D+%5BWinnower%5D">Void Winnower</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

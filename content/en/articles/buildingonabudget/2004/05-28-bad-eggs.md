@@ -262,14 +262,43 @@ Magicthegathering.com has been throwing around a lot of combo terms lately, cogs
 
 Today's deck uses a similar concept but in a more machine like fashion for machine week. Cogs are great for running through your deck, and engines are great for turning events into effects. This is how Bad Eggs was formed. This deck is actually an older deck that I am revisiting for this week. It is legal on ***Magic** Online* Extended, but not standard. Either way it isn't really a tournament powerhouse. It is more to illustrate a point and maybe have a little fun with your opponents, since you will be defeating them with really bad cards…Nate Heiss style. I forget exactly where the roots of this deck come from, but I believe it was the English – only they could manage to make a combo deck that was Red and Green.
 
-Building on a Budget: Bad Eggs 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20040528000000/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/nh16&decknum=1) [![Download this deck as a Magic Online .dec file](https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif)](https://web.archive.org/web/20040528000000/https://www.wizards.com/magic/decks/BoaB_052804_badeggs2.dec) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td colspan="3">&#10;            <p>Main Deck</p>&#10;            <p>60 cards&#10;                    </p>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>13 &#10;                      <a>Forest</a><br>7 &#10;                      <a>Swamp</a><br><hr>20 lands</td>&#10;          <td>4 &#10;                      <a>Disciple of the Vault</a><br><hr>4 creatures</td>&#10;          <td>4 &#10;                      <a>Darkwater Egg</a><br>4 &#10;                      <a>Moment's Peace</a><br>4 &#10;                      <a>Mossfire Egg</a><br>4 &#10;                      <a>Nantuko Shrine</a><br>4 &#10;                      <a>Pyrite Spellbomb</a><br>4 &#10;                      <a>Shadowblood Egg</a><br>4 &#10;                      <a>Skycloud Egg</a><br>4 &#10;                      <a>Sunbeam Spellbomb</a><br>4 &#10;                      <a>Sungrass Egg</a><br><hr>36 other spells</td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Building on a Budget: Bad Eggs</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>20 lands</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disciple+of+the+Vault">Disciple of the Vault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>36 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darkwater+Egg">Darkwater Egg</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moment%27s+Peace">Moment's Peace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mossfire+Egg">Mossfire Egg</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nantuko+Shrine">Nantuko Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyrite+Spellbomb">Pyrite Spellbomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shadowblood+Egg">Shadowblood Egg</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skycloud+Egg">Skycloud Egg</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunbeam+Spellbomb">Sunbeam Spellbomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sungrass+Egg">Sungrass Egg</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  

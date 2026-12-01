@@ -104,107 +104,53 @@ Here's what I came up with. With [Temur Ascendancy](https://web.archive.org/web/
 
 This combo has a lot of pieces, so I looked for ways to search for them or add redundancy. [Idyllic Tutor](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Idyllic+Tutor) was an obvious choice, as everything but the Mystic is an enchantment. Since there are four different enchantments involved, I also included [Plea for Guidance](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plea+for+Guidance). To give [Elvish Mystic](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) some backup, I added both [Llanowar Elves](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) and [Fyndhorn Elves](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fyndhorn+Elves). This should guarantee you'll draw at least one, and will usually give you a backup in case your opponent kills the first. The Elves also have the additional benefit of accelerating your game plan, allowing you to cast expensive cards like [Plea for Guidance](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plea+for+Guidance) a turn or two early.
 
-#### Temur Mortuary
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Llanowar Elves](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Fyndhorn Elves](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D) 
-
-##### Sorcery (8)
-
-4 [Idyllic Tutor](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 4 [Plea for Guidance](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlea%5D+%5Bfor%5D+%5BGuidance%5D) 
-
-##### Enchantment (16)
-
-4 [Temur Ascendancy](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 4 [Collective Blessing](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BBlessing%5D) 4 [Mortuary](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D) 4 [Goblin Bombardment](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 
-
-##### Land (24)
-
-4 [Vivid Grove](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 4 [Reflecting Pool](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 3 [Jungle Shrine](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D) 3 [Seaside Citadel](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 3 [Sandsteppe Citadel](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 4 [Forest](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Plains](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Crumbling Necropolis](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Idyllic Tutor](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 4 [Plea for Guidance](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlea%5D+%5Bfor%5D+%5BGuidance%5D) 
-
-##### Black (4)
-
-4 [Mortuary](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D) 
-
-##### Red (4)
-
-4 [Goblin Bombardment](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 
-
-##### Green (12)
-
-4 [Llanowar Elves](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Fyndhorn Elves](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D) 
-
-##### Multi colored (8)
-
-4 [Temur Ascendancy](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 4 [Collective Blessing](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BBlessing%5D) 
-
-##### Colorless (24)
-
-4 [Vivid Grove](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 4 [Reflecting Pool](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 3 [Jungle Shrine](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D) 3 [Seaside Citadel](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 3 [Sandsteppe Citadel](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 4 [Forest](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Plains](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Crumbling Necropolis](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Llanowar Elves](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Fyndhorn Elves](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D) 
-
-##### 2 (4)
-
-4 [Goblin Bombardment](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 
-
-##### 3 (8)
-
-4 [Temur Ascendancy](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 4 [Idyllic Tutor](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 
-
-##### 4 (4)
-
-4 [Mortuary](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D) 
-
-##### 6 (8)
-
-4 [Collective Blessing](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BBlessing%5D) 4 [Plea for Guidance](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlea%5D+%5Bfor%5D+%5BGuidance%5D) 
-
-36 Cards 
-
-##### Common (17)
-
-4 [Llanowar Elves](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Fyndhorn Elves](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D) 4 [Forest](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Plains](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (19)
-
-4 [Goblin Bombardment](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 4 [Vivid Grove](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 3 [Jungle Shrine](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D) 3 [Seaside Citadel](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 3 [Sandsteppe Citadel](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 2 [Crumbling Necropolis](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 
-
-##### Rare (24)
-
-4 [Temur Ascendancy](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 4 [Collective Blessing](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BBlessing%5D) 4 [Idyllic Tutor](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 4 [Mortuary](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D) 4 [Plea for Guidance](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlea%5D+%5Bfor%5D+%5BGuidance%5D) 4 [Reflecting Pool](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temur+Ascendancy)
-
-[Deal Another Hand](https://web.archive.org/web/20150223000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Bombardment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sandsteppe+Citadel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plea+for+Guidance)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Grove)
+<section class="archive-deck" data-deck id="temur_mortuary">
+<h2>Temur Mortuary</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D">Fyndhorn Elves</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D">Idyllic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlea%5D+%5Bfor%5D+%5BGuidance%5D">Plea for Guidance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D">Temur Ascendancy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BBlessing%5D">Collective Blessing</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D">Mortuary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D">Goblin Bombardment</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D">Vivid Grove</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D">Reflecting Pool</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D">Jungle Shrine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D">Seaside Citadel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D">Sandsteppe Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D">Crumbling Necropolis</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 
@@ -232,95 +178,55 @@ Since you can't always rely on drawing two copies of the same creature, I added 
 
 I wanted some backup for Animar as well, but I wanted to avoid adding even more tutors if I could. Therefore, I decided to add in another combo that would use [Edgewalker](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edgewalker) and [Cloudstone Curio](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone+Curio). Having [Tangleroot](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangleroot) on the battlefield will allow you to loop your creatures for free, just like Animar would. However, it doesn't provide a win condition. Since [Fabricate](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabricate) already gives the deck a way to search for artifacts, I decided to direct my focus there. [Genesis Chamber](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber) seemed like a solid choice. It only costs two mana, and can use the [Cloudstone Curio](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone+Curio) loop to create an arbitrarily large army of Myr tokens.
 
-#### Cloudwalker Curio
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Animar, Soul of Elements](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimar,%5D+%5BSoul%5D+%5Bof%5D+%5BElements%5D) 4 [Ragemonger](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagemonger%5D) 4 [Edgewalker](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdgewalker%5D) 
-
-##### Sorcery (8)
-
-4 [Bifurcate](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBifurcate%5D) 4 [Fabricate](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 
-
-##### Artifact (16)
-
-4 [Cloudstone Curio](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudstone%5D+%5BCurio%5D) 4 [Tangleroot](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangleroot%5D) 4 [Chromatic Lantern](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 4 [Genesis Chamber](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 
-
-##### Land (24)
-
-4 [Mana Confluence](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 2 [Reflecting Pool](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Evolving Wilds](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 2 [Forest](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Plains](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Mountain](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Blue (4)
-
-4 [Fabricate](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 
-
-##### Green (4)
-
-4 [Bifurcate](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBifurcate%5D) 
-
-##### Multi colored (12)
-
-4 [Animar, Soul of Elements](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimar,%5D+%5BSoul%5D+%5Bof%5D+%5BElements%5D) 4 [Ragemonger](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagemonger%5D) 4 [Edgewalker](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdgewalker%5D) 
-
-##### Colorless (40)
-
-4 [Cloudstone Curio](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudstone%5D+%5BCurio%5D) 4 [Tangleroot](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangleroot%5D) 4 [Chromatic Lantern](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 4 [Genesis Chamber](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 4 [Mana Confluence](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 2 [Reflecting Pool](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Evolving Wilds](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 2 [Forest](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Plains](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Mountain](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### 2 (4)
-
-4 [Genesis Chamber](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 
-
-##### 3 (28)
-
-4 [Animar, Soul of Elements](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimar,%5D+%5BSoul%5D+%5Bof%5D+%5BElements%5D) 4 [Ragemonger](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagemonger%5D) 4 [Cloudstone Curio](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudstone%5D+%5BCurio%5D) 4 [Edgewalker](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdgewalker%5D) 4 [Fabricate](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Tangleroot](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangleroot%5D) 4 [Chromatic Lantern](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 
-
-##### 4 (4)
-
-4 [Bifurcate](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBifurcate%5D) 
-
-36 Cards 
-
-##### Common (16)
-
-4 [Evolving Wilds](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 2 [Forest](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Plains](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Mountain](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-##### Uncommon (18)
-
-4 [Ragemonger](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagemonger%5D) 4 [Edgewalker](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdgewalker%5D) 4 [Fabricate](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Genesis Chamber](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 
-
-##### Rare (18)
-
-4 [Cloudstone Curio](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudstone%5D+%5BCurio%5D) 4 [Bifurcate](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBifurcate%5D) 4 [Tangleroot](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangleroot%5D) 4 [Chromatic Lantern](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 2 [Reflecting Pool](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 
-
-##### Mythic (8)
-
-4 [Animar, Soul of Elements](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimar,%5D+%5BSoul%5D+%5Bof%5D+%5BElements%5D) 4 [Mana Confluence](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Animar%2C+Soul+of+Elements)
-
-[Deal Another Hand](https://web.archive.org/web/20150223000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ragemonger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromatic+Lantern)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bifurcate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="cloudwalker_curio">
+<h2>Cloudwalker Curio</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimar,%5D+%5BSoul%5D+%5Bof%5D+%5BElements%5D">Animar, Soul of Elements</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagemonger%5D">Ragemonger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdgewalker%5D">Edgewalker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBifurcate%5D">Bifurcate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D">Fabricate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudstone%5D+%5BCurio%5D">Cloudstone Curio</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangleroot%5D">Tangleroot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D">Chromatic Lantern</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D">Genesis Chamber</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D">Mana Confluence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D">Reflecting Pool</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 

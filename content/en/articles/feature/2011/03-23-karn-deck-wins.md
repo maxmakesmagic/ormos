@@ -68,105 +68,65 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### Kai Budde's Karn Deck Wins
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-3 [Masticore](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 1 [Karn, Silver Golem](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn,%5D+%5BSilver%5D+%5BGolem%5D) 4 [Covetous Dragon](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovetous%5D+%5BDragon%5D) 
-
-##### Sorcery (4)
-
-4 [Wildfire](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfire%5D) 
-
-##### Artifact (28)
-
-4 [Cursed Scroll](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 4 [Fire Diamond](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 4 [Grim Monolith](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BMonolith%5D) 2 [Mishra's Helix](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 4 [Temporal Aperture](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAperture%5D) 4 [Thran Dynamo](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 4 [Voltaic Key](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BKey%5D) 2 [Worn Powerstone](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorn%5D+%5BPowerstone%5D) 
-
-##### Land (20)
-
-3 [Ancient Tomb](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BTomb%5D) 4 [City of Traitors](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BTraitors%5D) 13 [Mountain](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Mishra's Helix](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 2 [Boil](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoil%5D) 3 [Earthquake](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthquake%5D) 2 [Rack and Ruin](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRack%5D+%5Band%5D+%5BRuin%5D) 2 [Shattering Pulse](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BPulse%5D) 4 [Spellshock](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellshock%5D) 1 [Phyrexian Processor](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BProcessor%5D) 
-
-##### Red (21)
-
-4 [Covetous Dragon](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovetous%5D+%5BDragon%5D) 4 [Wildfire](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfire%5D) 2 [Boil](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoil%5D) 3 [Earthquake](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthquake%5D) 2 [Rack and Ruin](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRack%5D+%5Band%5D+%5BRuin%5D) 2 [Shattering Pulse](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BPulse%5D) 4 [Spellshock](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellshock%5D) 
-
-##### Colorless (54)
-
-3 [Ancient Tomb](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BTomb%5D) 4 [City of Traitors](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BTraitors%5D) 13 [Mountain](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Masticore](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 1 [Karn, Silver Golem](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn,%5D+%5BSilver%5D+%5BGolem%5D) 4 [Cursed Scroll](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 4 [Fire Diamond](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 4 [Grim Monolith](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BMonolith%5D) 3 [Mishra's Helix](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 4 [Temporal Aperture](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAperture%5D) 4 [Thran Dynamo](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 4 [Voltaic Key](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BKey%5D) 2 [Worn Powerstone](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorn%5D+%5BPowerstone%5D) 1 [Phyrexian Processor](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BProcessor%5D) 
-
-75 Cards 
-
-##### 1 (11)
-
-4 [Cursed Scroll](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 4 [Voltaic Key](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BKey%5D) 3 [Earthquake](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthquake%5D) 
-
-##### 2 (14)
-
-4 [Fire Diamond](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 4 [Grim Monolith](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BMonolith%5D) 4 [Temporal Aperture](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAperture%5D) 2 [Shattering Pulse](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BPulse%5D) 
-
-##### 3 (8)
-
-2 [Worn Powerstone](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorn%5D+%5BPowerstone%5D) 2 [Rack and Ruin](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRack%5D+%5Band%5D+%5BRuin%5D) 4 [Spellshock](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellshock%5D) 
-
-##### 4 (10)
-
-3 [Masticore](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 4 [Thran Dynamo](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 2 [Boil](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoil%5D) 1 [Phyrexian Processor](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BProcessor%5D) 
-
-##### 5 (8)
-
-1 [Karn, Silver Golem](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn,%5D+%5BSilver%5D+%5BGolem%5D) 4 [Covetous Dragon](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovetous%5D+%5BDragon%5D) 3 [Mishra's Helix](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 
-
-##### 6 (4)
-
-4 [Wildfire](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfire%5D) 
-
-55 Cards 
-
-##### Common (17)
-
-13 [Mountain](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Boil](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoil%5D) 2 [Shattering Pulse](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BPulse%5D) 
-
-##### Uncommon (20)
-
-4 [Fire Diamond](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 4 [Thran Dynamo](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 4 [Voltaic Key](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BKey%5D) 2 [Worn Powerstone](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorn%5D+%5BPowerstone%5D) 2 [Rack and Ruin](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRack%5D+%5Band%5D+%5BRuin%5D) 4 [Spellshock](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellshock%5D) 
-
-##### Rare (31)
-
-4 [City of Traitors](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BTraitors%5D) 3 [Masticore](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 1 [Karn, Silver Golem](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn,%5D+%5BSilver%5D+%5BGolem%5D) 4 [Covetous Dragon](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovetous%5D+%5BDragon%5D) 4 [Grim Monolith](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BMonolith%5D) 3 [Mishra's Helix](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 4 [Temporal Aperture](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAperture%5D) 4 [Wildfire](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfire%5D) 3 [Earthquake](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthquake%5D) 1 [Phyrexian Processor](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BProcessor%5D) 
-
-##### Mythic (7)
-
-3 [Ancient Tomb](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BTomb%5D) 4 [Cursed Scroll](https://web.archive.org/web/20110323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Tomb)
-
-[Deal Another Hand](https://web.archive.org/web/20110323000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Tomb)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Traitors)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Covetous+Dragon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karn%2C+Silver+Golem)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ancient Tomb";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"City of Traitors";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Masticore";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Karn, Silver Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Covetous Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cursed Scroll";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fire Diamond";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grim Monolith";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mishra's Helix";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Temporal Aperture";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Thran Dynamo";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Voltaic Key";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Worn Powerstone";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Wildfire";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Boil";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Earthquake";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rack and Ruin";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Shattering Pulse";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Spellshock";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Phyrexian Processor";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="kai_buddes_karn_deck_wins">
+<h2>Kai Budde's Karn Deck Wins</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D">Masticore</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn,%5D+%5BSilver%5D+%5BGolem%5D">Karn, Silver Golem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovetous%5D+%5BDragon%5D">Covetous Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfire%5D">Wildfire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D">Cursed Scroll</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D">Fire Diamond</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BMonolith%5D">Grim Monolith</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D">Mishra's Helix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAperture%5D">Temporal Aperture</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D">Thran Dynamo</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BKey%5D">Voltaic Key</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorn%5D+%5BPowerstone%5D">Worn Powerstone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BTomb%5D">Ancient Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BTraitors%5D">City of Traitors</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D">Mishra's Helix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoil%5D">Boil</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthquake%5D">Earthquake</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRack%5D+%5Band%5D+%5BRuin%5D">Rack and Ruin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BPulse%5D">Shattering Pulse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellshock%5D">Spellshock</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BProcessor%5D">Phyrexian Processor</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

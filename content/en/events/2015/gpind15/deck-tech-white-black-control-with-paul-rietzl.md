@@ -82,112 +82,78 @@ While the power of a given card in Rietzl’s list may not be sky-high, they com
 
 “That’s the best part of the deck,” he explained. “It’s a midrange deck so you’re playing a true 75 rather than 60-card deck. If you’re against an aggressive deck you can bring in [Arashin Cleric](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashin+Cleric), and if everyone is playing [Languish](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) you can board out your creatures or not start the Seekers. You can bring in [Monastery Mentor](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor) when you want it. It very much can be made to fit what you need, and I think it’s good in this metagame.”
 
-#### White-Black Control — Paul Rietzl 
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (8)
-
-3 [Gideon, Ally of Zendikar](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 3 [Ob Nixilis Reignited](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis%5D+%5BReignited%5D) 2 [Sorin, Solemn Visitor](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin,%5D+%5BSolemn%5D+%5BVisitor%5D) 
-
-##### Creature (8)
-
-4 [Hangarback Walker](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 4 [Seeker of the Way](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 
-
-##### Sorcery (8)
-
-3 [Duress](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Read the Bones](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 1 [Ruinous Path](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 
-
-##### Instant (4)
-
-3 [Secure the Wastes](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 1 [Utter End](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtter%5D+%5BEnd%5D) 
-
-##### Enchantment (6)
-
-4 [Silkwrap](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkwrap%5D) 2 [Stasis Snare](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### Land (26)
-
-2 [Blighted Fen](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BFen%5D) 1 [Blighted Steppe](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BSteppe%5D) 4 [Caves of Koilos](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [Scoured Barrens](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D) 4 [Shambling Vent](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BVent%5D) 7 [Plains](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Swamp](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Duress](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Utter End](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtter%5D+%5BEnd%5D) 1 [Self-Inflicted Wound](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Inflicted%5D+%5BWound%5D) 1 [Monastery Mentor](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BMentor%5D) 2 [Planar Outburst](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 2 [Surge of Righteousness](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5Bof%5D+%5BRighteousness%5D) 2 [Transgress the Mind](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 2 [Ultimate Price](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUltimate%5D+%5BPrice%5D) 3 [Wingmate Roc](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingmate%5D+%5BRoc%5D) 
-
-##### White (24)
-
-3 [Gideon, Ally of Zendikar](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 3 [Secure the Wastes](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 4 [Silkwrap](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkwrap%5D) 2 [Stasis Snare](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 4 [Seeker of the Way](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 1 [Monastery Mentor](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BMentor%5D) 2 [Planar Outburst](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 2 [Surge of Righteousness](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5Bof%5D+%5BRighteousness%5D) 3 [Wingmate Roc](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingmate%5D+%5BRoc%5D) 
-
-##### Black (15)
-
-4 [Duress](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Ob Nixilis Reignited](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis%5D+%5BReignited%5D) 4 [Read the Bones](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 1 [Ruinous Path](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 1 [Self-Inflicted Wound](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Inflicted%5D+%5BWound%5D) 2 [Ultimate Price](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUltimate%5D+%5BPrice%5D) 
-
-##### Multi colored (4)
-
-2 [Sorin, Solemn Visitor](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin,%5D+%5BSolemn%5D+%5BVisitor%5D) 2 [Utter End](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtter%5D+%5BEnd%5D) 
-
-##### Colorless (32)
-
-4 [Hangarback Walker](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 2 [Blighted Fen](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BFen%5D) 1 [Blighted Steppe](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BSteppe%5D) 4 [Caves of Koilos](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [Scoured Barrens](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D) 4 [Shambling Vent](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BVent%5D) 7 [Plains](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Swamp](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Transgress the Mind](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-4 [Duress](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Secure the Wastes](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 
-
-##### 2 (15)
-
-4 [Silkwrap](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkwrap%5D) 4 [Seeker of the Way](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 1 [Self-Inflicted Wound](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Inflicted%5D+%5BWound%5D) 2 [Surge of Righteousness](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5Bof%5D+%5BRighteousness%5D) 2 [Transgress the Mind](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 2 [Ultimate Price](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUltimate%5D+%5BPrice%5D) 
-
-##### 3 (8)
-
-4 [Read the Bones](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 1 [Ruinous Path](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 2 [Stasis Snare](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 1 [Monastery Mentor](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BMentor%5D) 
-
-##### 4 (7)
-
-3 [Gideon, Ally of Zendikar](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 2 [Sorin, Solemn Visitor](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin,%5D+%5BSolemn%5D+%5BVisitor%5D) 2 [Utter End](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtter%5D+%5BEnd%5D) 
-
-##### 5 (8)
-
-3 [Ob Nixilis Reignited](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis%5D+%5BReignited%5D) 2 [Planar Outburst](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 3 [Wingmate Roc](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingmate%5D+%5BRoc%5D) 
-
-45 Cards 
-
-##### Common (23)
-
-4 [Duress](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Read the Bones](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 4 [Scoured Barrens](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D) 7 [Plains](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Swamp](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (20)
-
-4 [Silkwrap](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkwrap%5D) 2 [Stasis Snare](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 4 [Seeker of the Way](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 2 [Blighted Fen](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BFen%5D) 1 [Blighted Steppe](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BSteppe%5D) 1 [Self-Inflicted Wound](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Inflicted%5D+%5BWound%5D) 2 [Surge of Righteousness](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5Bof%5D+%5BRighteousness%5D) 2 [Transgress the Mind](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 2 [Ultimate Price](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUltimate%5D+%5BPrice%5D) 
-
-##### Rare (20)
-
-1 [Ruinous Path](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 3 [Secure the Wastes](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 2 [Utter End](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtter%5D+%5BEnd%5D) 4 [Hangarback Walker](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 4 [Caves of Koilos](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [Shambling Vent](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BVent%5D) 2 [Planar Outburst](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 
-
-##### Mythic (12)
-
-3 [Gideon, Ally of Zendikar](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 3 [Ob Nixilis Reignited](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis%5D+%5BReignited%5D) 2 [Sorin, Solemn Visitor](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin,%5D+%5BSolemn%5D+%5BVisitor%5D) 1 [Monastery Mentor](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BMentor%5D) 3 [Wingmate Roc](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingmate%5D+%5BRoc%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-
-[Deal Another Hand](https://web.archive.org/web/20151101000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secure+the+Wastes)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stasis+Snare)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scoured+Barrens)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hangarback+Walker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="white-black_control__paul_rietzl">
+<h2>White-Black Control — Paul Rietzl</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D">Gideon, Ally of Zendikar</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis%5D+%5BReignited%5D">Ob Nixilis Reignited</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin,%5D+%5BSolemn%5D+%5BVisitor%5D">Sorin, Solemn Visitor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D">Hangarback Walker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D">Seeker of the Way</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D">Read the Bones</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D">Ruinous Path</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D">Secure the Wastes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtter%5D+%5BEnd%5D">Utter End</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkwrap%5D">Silkwrap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D">Stasis Snare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BFen%5D">Blighted Fen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BSteppe%5D">Blighted Steppe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D">Caves of Koilos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D">Scoured Barrens</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BVent%5D">Shambling Vent</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtter%5D+%5BEnd%5D">Utter End</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Inflicted%5D+%5BWound%5D">Self-Inflicted Wound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BMentor%5D">Monastery Mentor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D">Planar Outburst</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5Bof%5D+%5BRighteousness%5D">Surge of Righteousness</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D">Transgress the Mind</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUltimate%5D+%5BPrice%5D">Ultimate Price</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingmate%5D+%5BRoc%5D">Wingmate Roc</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

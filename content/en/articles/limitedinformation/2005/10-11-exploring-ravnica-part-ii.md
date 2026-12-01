@@ -126,103 +126,60 @@ The other Dredge common that has useful applications is [Stinkweed Imp](https://
 
 Here's a solid 3-0 Golgari deck:
 
-#### Golgari Draft Deck
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Elves of Deep Shadow](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElves%5D+%5Bof%5D+%5BDeep%5D+%5BShadow%5D) 1 [Elvish Skysweeper](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BSkysweeper%5D) 1 [Transluminant](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 1 [Golgari Guildmage](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Stinkweed Imp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 2 [Shambling Shell](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 2 [Dimir House Guard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Greater Mossdog](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Keening Banshee](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BBanshee%5D) 1 [Nullmage Shepherd](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Vulturous Zombie](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulturous%5D+%5BZombie%5D) 1 [Bramble Elemental](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Siege Wurm](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BWurm%5D) 
-
-##### Instant (3)
-
-1 [Disembowel](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 1 [Last Gasp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 
-
-##### Enchantment (2)
-
-1 [Clinging Darkness](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 1 [Strands of Undeath](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 
-
-##### Land (17)
-
-9 [Forest](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Golgari Rot Farm](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 
-
-40 Cards 
-
-##### Black (8)
-
-1 [Stinkweed Imp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 2 [Dimir House Guard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Keening Banshee](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BBanshee%5D) 1 [Disembowel](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 1 [Last Gasp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Clinging Darkness](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 1 [Strands of Undeath](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 
-
-##### Green (8)
-
-1 [Elves of Deep Shadow](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElves%5D+%5Bof%5D+%5BDeep%5D+%5BShadow%5D) 1 [Elvish Skysweeper](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BSkysweeper%5D) 1 [Transluminant](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Greater Mossdog](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Nullmage Shepherd](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 1 [Bramble Elemental](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Siege Wurm](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BWurm%5D) 
-
-##### Multi colored (7)
-
-1 [Golgari Guildmage](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 2 [Shambling Shell](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Vulturous Zombie](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulturous%5D+%5BZombie%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 
-
-##### Colorless (17)
-
-9 [Forest](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Golgari Rot Farm](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Elves of Deep Shadow](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElves%5D+%5Bof%5D+%5BDeep%5D+%5BShadow%5D) 1 [Elvish Skysweeper](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BSkysweeper%5D) 1 [Disembowel](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### 2 (4)
-
-1 [Transluminant](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 1 [Golgari Guildmage](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 1 [Last Gasp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Clinging Darkness](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 
-
-##### 3 (5)
-
-1 [Centaur Safeguard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Stinkweed Imp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 2 [Shambling Shell](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 
-
-##### 4 (7)
-
-2 [Dimir House Guard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Greater Mossdog](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Keening Banshee](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BBanshee%5D) 1 [Nullmage Shepherd](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 1 [Strands of Undeath](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 
-
-##### 5 (3)
-
-1 [Golgari Rotwurm](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Vulturous Zombie](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulturous%5D+%5BZombie%5D) 1 [Bramble Elemental](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 
-
-##### 7 (1)
-
-1 [Siege Wurm](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BWurm%5D) 
-
-23 Cards 
-
-##### Common (35)
-
-9 [Forest](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Golgari Rot Farm](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 1 [Elvish Skysweeper](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BSkysweeper%5D) 1 [Transluminant](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Stinkweed Imp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 2 [Shambling Shell](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 2 [Dimir House Guard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Greater Mossdog](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Bramble Elemental](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Siege Wurm](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BWurm%5D) 1 [Disembowel](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 1 [Last Gasp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Clinging Darkness](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 1 [Strands of Undeath](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 
-
-##### Uncommon (4)
-
-1 [Elves of Deep Shadow](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElves%5D+%5Bof%5D+%5BDeep%5D+%5BShadow%5D) 1 [Golgari Guildmage](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 1 [Keening Banshee](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BBanshee%5D) 1 [Nullmage Shepherd](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D) 
-
-##### Rare (1)
-
-1 [Vulturous Zombie](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulturous%5D+%5BZombie%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20051011000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golgari+Brownscale)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golgari+Rotwurm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disembowel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stinkweed+Imp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elves+of+Deep+Shadow)
+<section class="archive-deck" data-deck id="golgari_draft_deck">
+<h2>Golgari Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElves%5D+%5Bof%5D+%5BDeep%5D+%5BShadow%5D">Elves of Deep Shadow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BSkysweeper%5D">Elvish Skysweeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D">Transluminant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D">Golgari Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D">Centaur Safeguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D">Golgari Brownscale</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D">Shambling Shell</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D">Dimir House Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D">Greater Mossdog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BBanshee%5D">Keening Banshee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BShepherd%5D">Nullmage Shepherd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D">Golgari Rotwurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulturous%5D+%5BZombie%5D">Vulturous Zombie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D">Bramble Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BWurm%5D">Siege Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D">Disembowel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D">Gaze of the Gorgon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D">Clinging Darkness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D">Strands of Undeath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D">Golgari Rot Farm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 As you can see, there's no real funny business here. Just a bunch of solid creatures, a good mana curve and some cheap removal spells. Pretty much the best draw you can get with this deck is turn one Elf, turn two [Shambling Shell](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Shell), turn three Mossdog, turn four Rotwurm. That's your ideal opening and those are the commons that get valued highly because of that. The Golgari decks that have been successful for me don't spend time messing around with Saprolings or trying to splash a third colour, they just play efficient creatures that hit the opponent hard and fast. You've then got the [Dimir House Guard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+House+Guard) and Rotwurms to finish any opponent off who successfully stabilises the ground.
 
@@ -240,103 +197,65 @@ You really do have to focus on drafting a specific style of deck when drafting D
 
 Here's an example of a typical evasive Dimir deck:
 
-#### Evasive Dimir Draft Deck
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Dimir Infiltrator](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 2 [Roofstalker Wight](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoofstalker%5D+%5BWight%5D) 1 [Surveilling Sprite](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurveilling%5D+%5BSprite%5D) 1 [Terraformer](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerraformer%5D) 1 [Drift of Phantasms](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 1 [Snapping Drake](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BDrake%5D) 1 [Dimir House Guard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Keening Banshee](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BBanshee%5D) 1 [Mausoleum Turnkey](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BTurnkey%5D) 2 [Tattered Drake](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattered%5D+%5BDrake%5D) 1 [Netherborn Phalanx](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetherborn%5D+%5BPhalanx%5D) 1 [Vedalken Dismisser](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 
-
-##### Sorcery (3)
-
-1 [Compulsive Research](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 1 [Consult the Necrosages](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 1 [Twisted Justice](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BJustice%5D) 
-
-##### Instant (4)
-
-1 [Disembowel](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 1 [Peel from Reality](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 1 [Remand](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 
-
-##### Enchantment (2)
-
-1 [Halcyon Glaze](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalcyon%5D+%5BGlaze%5D) 1 [Clinging Darkness](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 
-
-##### Land (17)
-
-8 [Island](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Dimir Aqueduct](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 
-
-40 Cards 
-
-##### Blue (11)
-
-1 [Surveilling Sprite](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurveilling%5D+%5BSprite%5D) 1 [Terraformer](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerraformer%5D) 1 [Drift of Phantasms](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 1 [Snapping Drake](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BDrake%5D) 2 [Tattered Drake](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattered%5D+%5BDrake%5D) 1 [Vedalken Dismisser](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 1 [Halcyon Glaze](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalcyon%5D+%5BGlaze%5D) 1 [Peel from Reality](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 1 [Remand](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 1 [Compulsive Research](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### Black (8)
-
-2 [Roofstalker Wight](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoofstalker%5D+%5BWight%5D) 1 [Dimir House Guard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Keening Banshee](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BBanshee%5D) 1 [Mausoleum Turnkey](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BTurnkey%5D) 1 [Netherborn Phalanx](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetherborn%5D+%5BPhalanx%5D) 1 [Disembowel](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 1 [Clinging Darkness](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 
-
-##### Multi colored (4)
-
-1 [Dimir Infiltrator](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 1 [Consult the Necrosages](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 1 [Twisted Justice](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BJustice%5D) 
-
-##### Colorless (17)
-
-8 [Island](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Dimir Aqueduct](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Disembowel](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### 2 (7)
-
-1 [Dimir Infiltrator](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 2 [Roofstalker Wight](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoofstalker%5D+%5BWight%5D) 1 [Surveilling Sprite](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurveilling%5D+%5BSprite%5D) 1 [Clinging Darkness](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 1 [Peel from Reality](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 1 [Remand](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### 3 (5)
-
-1 [Terraformer](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerraformer%5D) 1 [Drift of Phantasms](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 1 [Halcyon Glaze](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalcyon%5D+%5BGlaze%5D) 1 [Compulsive Research](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 1 [Consult the Necrosages](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 
-
-##### 4 (5)
-
-1 [Snapping Drake](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BDrake%5D) 1 [Dimir House Guard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Keening Banshee](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BBanshee%5D) 1 [Mausoleum Turnkey](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BTurnkey%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 
-
-##### 5 (2)
-
-2 [Tattered Drake](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattered%5D+%5BDrake%5D) 
-
-##### 6 (3)
-
-1 [Netherborn Phalanx](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetherborn%5D+%5BPhalanx%5D) 1 [Vedalken Dismisser](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 1 [Twisted Justice](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BJustice%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-8 [Island](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Dimir Infiltrator](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 2 [Roofstalker Wight](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoofstalker%5D+%5BWight%5D) 1 [Surveilling Sprite](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurveilling%5D+%5BSprite%5D) 1 [Terraformer](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerraformer%5D) 1 [Drift of Phantasms](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 1 [Snapping Drake](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BDrake%5D) 1 [Dimir House Guard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 2 [Tattered Drake](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattered%5D+%5BDrake%5D) 1 [Vedalken Dismisser](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 1 [Disembowel](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 1 [Clinging Darkness](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 1 [Peel from Reality](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 1 [Compulsive Research](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 1 [Consult the Necrosages](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 
-
-##### Uncommon (7)
-
-1 [Dimir Aqueduct](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 1 [Keening Banshee](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BBanshee%5D) 1 [Mausoleum Turnkey](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BTurnkey%5D) 1 [Netherborn Phalanx](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetherborn%5D+%5BPhalanx%5D) 1 [Halcyon Glaze](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalcyon%5D+%5BGlaze%5D) 1 [Remand](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 1 [Twisted Justice](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BJustice%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20051011000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disembowel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twisted+Justice)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Halcyon+Glaze)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Infiltrator)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tattered+Drake)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="evasive_dimir_draft_deck">
+<h2>Evasive Dimir Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D">Dimir Infiltrator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoofstalker%5D+%5BWight%5D">Roofstalker Wight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurveilling%5D+%5BSprite%5D">Surveilling Sprite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerraformer%5D">Terraformer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D">Drift of Phantasms</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BDrake%5D">Snapping Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D">Dimir House Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BBanshee%5D">Keening Banshee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BTurnkey%5D">Mausoleum Turnkey</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattered%5D+%5BDrake%5D">Tattered Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetherborn%5D+%5BPhalanx%5D">Netherborn Phalanx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D">Vedalken Dismisser</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D">Compulsive Research</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D">Consult the Necrosages</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BJustice%5D">Twisted Justice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D">Disembowel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D">Peel from Reality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D">Remand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D">Gaze of the Gorgon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalcyon%5D+%5BGlaze%5D">Halcyon Glaze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D">Clinging Darkness</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This style of deck can be tricky to draft as it's very much a tempo deck. It's creatures aren't usually going to be better than your opponents so you need to win the game before this actually matters. Tempo cards like [Vedalken Dismisser](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Dismisser) and [Remand](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) are important, as is having access to the cheap spells like [Clinging Darkness](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clinging+Darkness) and [Peel from Reality](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peel+from+Reality). [Twisted Justice](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Justice) might be weak in the above deck, but it was the best alternative available in this particular deck.
 
@@ -360,99 +279,69 @@ The Transmute mechanic actually has a bit more play here as you can Transmute [D
 
 Your decent Dimir milling decks should end up looking something like this:
 
-#### Milling Dimir Draft Deck
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Dimir Guildmage](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 1 [Dimir Infiltrator](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 2 [Drift of Phantasms](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 1 [Lurking Informant](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 1 [Surveilling Sprite](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurveilling%5D+%5BSprite%5D) 1 [Terraformer](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerraformer%5D) 1 [Dimir House Guard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 2 [Vedalken Entrancer](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 2 [Tidewater Minion](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewater%5D+%5BMinion%5D) 1 [Belltower Sphinx](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelltower%5D+%5BSphinx%5D) 1 [Tattered Drake](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattered%5D+%5BDrake%5D) 
-
-##### Sorcery (4)
-
-1 [Compulsive Research](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 1 [Consult the Necrosages](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 1 [Brainspoil](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 1 [Psychic Drain](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-##### Instant (2)
-
-1 [Last Gasp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Induce Paranoia](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 
-
-##### Artifact (1)
-
-1 [Dimir Signet](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-##### Enchantment (2)
-
-1 [Clinging Darkness](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 1 [Stasis Cell](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BCell%5D) 
-
-##### Land (17)
-
-8 [Island](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Duskmantle, House of Shadow](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D) 
-
-40 Cards 
-
-##### Blue (13)
-
-2 [Drift of Phantasms](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 1 [Surveilling Sprite](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurveilling%5D+%5BSprite%5D) 1 [Terraformer](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerraformer%5D) 2 [Vedalken Entrancer](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 2 [Tidewater Minion](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewater%5D+%5BMinion%5D) 1 [Belltower Sphinx](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelltower%5D+%5BSphinx%5D) 1 [Tattered Drake](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattered%5D+%5BDrake%5D) 1 [Compulsive Research](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 1 [Induce Paranoia](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 1 [Stasis Cell](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BCell%5D) 
-
-##### Black (4)
-
-1 [Dimir House Guard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Last Gasp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Clinging Darkness](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 1 [Brainspoil](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Multi colored (5)
-
-1 [Dimir Guildmage](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 1 [Dimir Infiltrator](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 1 [Lurking Informant](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 1 [Consult the Necrosages](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 1 [Psychic Drain](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-##### Colorless (18)
-
-8 [Island](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Duskmantle, House of Shadow](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D) 1 [Dimir Signet](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-40 Cards 
-
-##### 2 (8)
-
-1 [Dimir Guildmage](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 1 [Dimir Infiltrator](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 1 [Lurking Informant](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 1 [Surveilling Sprite](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurveilling%5D+%5BSprite%5D) 1 [Dimir Signet](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Last Gasp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Clinging Darkness](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 1 [Psychic Drain](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-##### 3 (5)
-
-2 [Drift of Phantasms](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 1 [Terraformer](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerraformer%5D) 1 [Compulsive Research](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 1 [Consult the Necrosages](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 
-
-##### 4 (4)
-
-1 [Dimir House Guard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 2 [Vedalken Entrancer](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 1 [Induce Paranoia](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 
-
-##### 5 (6)
-
-2 [Tidewater Minion](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewater%5D+%5BMinion%5D) 1 [Belltower Sphinx](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelltower%5D+%5BSphinx%5D) 1 [Tattered Drake](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattered%5D+%5BDrake%5D) 1 [Stasis Cell](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BCell%5D) 1 [Brainspoil](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-23 Cards 
-
-##### Common (36)
-
-8 [Island](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Dimir Infiltrator](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 2 [Drift of Phantasms](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 1 [Lurking Informant](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 1 [Surveilling Sprite](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurveilling%5D+%5BSprite%5D) 1 [Terraformer](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerraformer%5D) 1 [Dimir House Guard](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 2 [Vedalken Entrancer](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 2 [Tidewater Minion](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewater%5D+%5BMinion%5D) 1 [Tattered Drake](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattered%5D+%5BDrake%5D) 1 [Dimir Signet](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Last Gasp](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Clinging Darkness](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 1 [Compulsive Research](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 1 [Consult the Necrosages](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 1 [Induce Paranoia](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 1 [Stasis Cell](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BCell%5D) 1 [Brainspoil](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Uncommon (4)
-
-1 [Duskmantle, House of Shadow](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D) 1 [Dimir Guildmage](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 1 [Belltower Sphinx](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelltower%5D+%5BSphinx%5D) 1 [Psychic Drain](https://web.archive.org/web/20051011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20051011000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duskmantle%2C+House+of+Shadow)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stasis+Cell)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainspoil)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Signet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Psychic+Drain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Induce+Paranoia)
+<section class="archive-deck" data-deck id="milling_dimir_draft_deck">
+<h2>Milling Dimir Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D">Dimir Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D">Dimir Infiltrator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D">Drift of Phantasms</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D">Lurking Informant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurveilling%5D+%5BSprite%5D">Surveilling Sprite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerraformer%5D">Terraformer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D">Dimir House Guard</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D">Vedalken Entrancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewater%5D+%5BMinion%5D">Tidewater Minion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelltower%5D+%5BSphinx%5D">Belltower Sphinx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattered%5D+%5BDrake%5D">Tattered Drake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D">Compulsive Research</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D">Consult the Necrosages</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D">Brainspoil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D">Psychic Drain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D">Induce Paranoia</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D">Dimir Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D">Clinging Darkness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BCell%5D">Stasis Cell</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D">Duskmantle, House of Shadow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 That concludes the initial look at the four guilds and the sorts of decks you might expect to see in the first few weeks of drafting with *Ravnica*. I'm sure new deck types will emerge over time but this is what we can expect for now. 
 

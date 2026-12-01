@@ -83,85 +83,42 @@ Hello and welcome to Infect Week here on **magicthegathering.com**. Last week I 
 
 The Phyrexia! did particularly well. To be honest, I hadn't played many games with the deck when I initially wrote about it. All the positive feedback made me take a second look at this poison deck that pursues quick victories with reckless abandon. Let's take a look at the list.
 
-#### Phyrexia!
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 2 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Putrefax](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefax%5D) 
-
-##### Instant (16)
-
-4 [Primal Bellow](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBellow%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 
-
-##### Land (26)
-
-4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 22 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (26)
-
-4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 2 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Putrefax](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefax%5D) 4 [Primal Bellow](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBellow%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 
-
-##### Colorless (34)
-
-4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 22 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 
-
-60 Cards 
-
-##### 1 (16)
-
-4 [Primal Bellow](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBellow%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 
-
-##### 2 (12)
-
-4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 
-
-##### 3 (2)
-
-2 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 
-
-##### 5 (4)
-
-4 [Putrefax](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefax%5D) 
-
-34 Cards 
-
-##### Common (48)
-
-4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 22 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 2 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 
-
-##### Uncommon (8)
-
-4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Primal Bellow](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBellow%5D) 
-
-##### Rare (4)
-
-4 [Putrefax](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefax%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teetering+Peaks)
-
-[Deal Another Hand](https://web.archive.org/web/20101103000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Groundswell)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teetering+Peaks)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Primal+Bellow)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blight+Mamba)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cystbearer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Groundswell)
-
-a:11:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Teetering Peaks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Necropede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ichorclaw Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Blight Mamba";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Cystbearer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Putrefax";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Primal Bellow";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vines of Vastwood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Groundswell";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="phyrexia">
+<h2>Phyrexia!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D">Necropede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D">Ichorclaw Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D">Blight Mamba</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D">Cystbearer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefax%5D">Putrefax</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBellow%5D">Primal Bellow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D">Vines of Vastwood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D">Groundswell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D">Giant Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D">Teetering Peaks</a></li>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -177,81 +134,42 @@ I played some more matches and was continually impressed with the deck. There we
 
 Two cards were always less impressive than one might expect. [Putrefax](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefax) and [Primal Bellow](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Bellow) never seemed as good as the rest of the cards. I decided that I should try to play with some more infect creatures to make the deck mulligan less. I also wanted to play a few games with [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey%27s+Vengeance) and see how it went. Here's the list I played.
 
-#### All-In-Fect
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 4 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Corpse Cur](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 
-
-##### Instant (16)
-
-4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 
-
-##### Land (24)
-
-4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 20 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (24)
-
-4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 4 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 
-
-##### Colorless (36)
-
-4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 20 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 4 [Corpse Cur](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 
-
-60 Cards 
-
-##### 1 (16)
-
-4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 
-
-##### 2 (12)
-
-4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 
-
-##### 3 (4)
-
-4 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 
-
-##### 4 (4)
-
-4 [Corpse Cur](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 
-
-36 Cards 
-
-##### Common (56)
-
-4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 20 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 4 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Corpse Cur](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 
-
-##### Uncommon (4)
-
-4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teetering+Peaks)
-
-[Deal Another Hand](https://web.archive.org/web/20101103000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Groundswell)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blight+Mamba)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Growth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prey%27s+Vengeance)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:11:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Teetering Peaks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Blight Mamba";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Necropede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ichorclaw Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Cystbearer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Corpse Cur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vines of Vastwood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Groundswell";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Prey's Vengeance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="all-in-fect">
+<h2>All-In-Fect</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D">Blight Mamba</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D">Necropede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D">Ichorclaw Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D">Cystbearer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D">Corpse Cur</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D">Vines of Vastwood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D">Groundswell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D">Giant Growth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D">Prey's Vengeance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D">Teetering Peaks</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -267,81 +185,43 @@ It still didn't feel right, though. [Cystbearer](https://web.archive.org/web/201
 
 One of my opponents suggested that I try playing with [Smoldering Spires](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smoldering+Spires). I played a few games with the following list in an effort to test that particular land.
 
-#### All-In-Fect
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 3 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Corpse Cur](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 
-
-##### Instant (16)
-
-4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 
-
-##### Land (25)
-
-4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Smoldering Spires](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D) 17 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (23)
-
-4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 3 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 
-
-##### Colorless (37)
-
-4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Smoldering Spires](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D) 17 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 4 [Corpse Cur](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 
-
-60 Cards 
-
-##### 1 (16)
-
-4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 
-
-##### 2 (12)
-
-4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 
-
-##### 3 (3)
-
-3 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 
-
-##### 4 (4)
-
-4 [Corpse Cur](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 
-
-35 Cards 
-
-##### Common (56)
-
-4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Smoldering Spires](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D) 17 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 3 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Corpse Cur](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 
-
-##### Uncommon (4)
-
-4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teetering+Peaks)
-
-[Deal Another Hand](https://web.archive.org/web/20101103000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Corpse+Cur)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropede)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Groundswell)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Corpse+Cur)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vines+of+Vastwood)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:12:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Teetering Peaks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Smoldering Spires";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Blight Mamba";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Necropede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ichorclaw Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Cystbearer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Corpse Cur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vines of Vastwood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Groundswell";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Prey's Vengeance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="all-in-fect">
+<h2>All-In-Fect</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D">Blight Mamba</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D">Necropede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D">Ichorclaw Myr</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D">Cystbearer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D">Corpse Cur</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D">Vines of Vastwood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D">Groundswell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D">Giant Growth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D">Prey's Vengeance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D">Teetering Peaks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D">Smoldering Spires</a></li>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -364,89 +244,49 @@ I proceeded to lose this game because my opponent had a 4-toughness creature tha
 
  
 
-#### All-In-Fect
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 
-
-##### Sorcery (4)
-
-4 [Flame Slash](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 
-
-##### Instant (16)
-
-4 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 
-
-##### Land (24)
-
-4 [Copperline Gorge](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D) 4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Smoldering Spires](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D) 12 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Red (4)
-
-4 [Flame Slash](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 
-
-##### Green (24)
-
-4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 4 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 
-
-##### Colorless (32)
-
-4 [Copperline Gorge](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D) 4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Smoldering Spires](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D) 12 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 
-
-60 Cards 
-
-##### 1 (20)
-
-4 [Flame Slash](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 4 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 
-
-##### 2 (12)
-
-4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 
-
-##### 3 (4)
-
-4 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 
-
-36 Cards 
-
-##### Common (52)
-
-4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Smoldering Spires](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D) 12 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 4 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Flame Slash](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 4 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 
-
-##### Uncommon (4)
-
-4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 
-
-##### Mythic (4)
-
-4 [Copperline Gorge](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Copperline+Gorge)
-
-[Deal Another Hand](https://web.archive.org/web/20101103000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropede)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Groundswell)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Growth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teetering+Peaks)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flame+Slash)
-
-a:13:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Copperline Gorge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Teetering Peaks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Smoldering Spires";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ichorclaw Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Blight Mamba";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Necropede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Cystbearer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Flame Slash";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Prey's Vengeance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Groundswell";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vines of Vastwood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="all-in-fect">
+<h2>All-In-Fect</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D">Ichorclaw Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D">Blight Mamba</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D">Necropede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D">Cystbearer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D">Flame Slash</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D">Prey's Vengeance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D">Giant Growth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D">Groundswell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D">Vines of Vastwood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D">Copperline Gorge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D">Teetering Peaks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D">Smoldering Spires</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -460,93 +300,56 @@ This list did shockingly well against everything except mono-red. It managed to 
 
 I immediately went back into deck-building mode and came up with the following list:
 
-#### All-In-Fect
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 3 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 
-
-##### Sorcery (5)
-
-4 [Assault Strobe](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BStrobe%5D) 1 [Flame Slash](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 
-
-##### Instant (15)
-
-4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 3 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 
-
-##### Enchantment (2)
-
-2 [Boar Umbra](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 
-
-##### Land (23)
-
-4 [Copperline Gorge](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D) 4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Smoldering Spires](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D) 11 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Red (5)
-
-4 [Assault Strobe](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BStrobe%5D) 1 [Flame Slash](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 
-
-##### Green (24)
-
-4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 3 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 3 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 2 [Boar Umbra](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 
-
-##### Colorless (31)
-
-4 [Copperline Gorge](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D) 4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Smoldering Spires](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D) 11 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 
-
-60 Cards 
-
-##### 1 (20)
-
-4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Assault Strobe](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BStrobe%5D) 3 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 1 [Flame Slash](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 
-
-##### 2 (12)
-
-4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 
-
-##### 3 (5)
-
-3 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 2 [Boar Umbra](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 
-
-37 Cards 
-
-##### Common (50)
-
-4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Smoldering Spires](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D) 11 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 3 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Assault Strobe](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BStrobe%5D) 3 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 1 [Flame Slash](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 
-
-##### Uncommon (6)
-
-4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 2 [Boar Umbra](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 
-
-##### Mythic (4)
-
-4 [Copperline Gorge](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Copperline+Gorge)
-
-[Deal Another Hand](https://web.archive.org/web/20101103000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boar+Umbra)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropede)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boar+Umbra)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Assault+Strobe)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Copperline Gorge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Teetering Peaks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Smoldering Spires";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Blight Mamba";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Cystbearer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Necropede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ichorclaw Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Groundswell";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vines of Vastwood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Assault Strobe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Prey's Vengeance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Flame Slash";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Boar Umbra";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="all-in-fect">
+<h2>All-In-Fect</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D">Blight Mamba</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D">Cystbearer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D">Necropede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D">Ichorclaw Myr</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BStrobe%5D">Assault Strobe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D">Flame Slash</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D">Giant Growth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D">Groundswell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D">Vines of Vastwood</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D">Prey's Vengeance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D">Boar Umbra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D">Copperline Gorge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D">Teetering Peaks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D">Smoldering Spires</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -584,109 +387,70 @@ I continued to play games with this version of the deck and I was repeatedly imp
 
 Unfortunately, sideboarding with this type of deck is very scary. It's hard to take cards out when you have such a focused strategy. The sideboard may look mismatched, but I'll explain my choices afterward. Here's the full 75 I would play today:
 
-#### All-In-Fect
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 2 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 
-
-##### Sorcery (6)
-
-4 [Assault Strobe](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BStrobe%5D) 2 [Flame Slash](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 
-
-##### Instant (15)
-
-4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 3 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 
-
-##### Enchantment (2)
-
-2 [Boar Umbra](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 
-
-##### Land (23)
-
-4 [Copperline Gorge](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D) 4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Smoldering Spires](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D) 11 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 1 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 2 [Flame Slash](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 4 [Corpse Cur](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 2 [Bear Umbra](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BUmbra%5D) 3 [Putrefax](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefax%5D) 
-
-##### Red (8)
-
-4 [Assault Strobe](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BStrobe%5D) 4 [Flame Slash](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 
-
-##### Green (31)
-
-4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 4 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 2 [Boar Umbra](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 2 [Bear Umbra](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BUmbra%5D) 3 [Putrefax](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefax%5D) 
-
-##### Colorless (36)
-
-4 [Copperline Gorge](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D) 4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Smoldering Spires](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D) 12 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 4 [Corpse Cur](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 
-
-75 Cards 
-
-##### 1 (24)
-
-4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Assault Strobe](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BStrobe%5D) 4 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 4 [Flame Slash](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 
-
-##### 2 (12)
-
-4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 
-
-##### 3 (6)
-
-4 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 2 [Boar Umbra](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 
-
-##### 4 (6)
-
-4 [Corpse Cur](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 2 [Bear Umbra](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BUmbra%5D) 
-
-##### 5 (3)
-
-3 [Putrefax](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefax%5D) 
-
-51 Cards 
-
-##### Common (60)
-
-4 [Teetering Peaks](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Smoldering Spires](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D) 12 [Forest](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Blight Mamba](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D) 4 [Cystbearer](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 4 [Ichorclaw Myr](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 4 [Giant Growth](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Groundswell](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Vines of Vastwood](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 4 [Assault Strobe](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BStrobe%5D) 4 [Prey's Vengeance](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D) 4 [Flame Slash](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 4 [Corpse Cur](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 
-
-##### Uncommon (6)
-
-4 [Necropede](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 2 [Boar Umbra](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 
-
-##### Rare (5)
-
-2 [Bear Umbra](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BUmbra%5D) 3 [Putrefax](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefax%5D) 
-
-##### Mythic (4)
-
-4 [Copperline Gorge](https://web.archive.org/web/20101103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Copperline+Gorge)
-
-[Deal Another Hand](https://web.archive.org/web/20101103000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vines+of+Vastwood)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teetering+Peaks)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smoldering+Spires)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vines+of+Vastwood)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prey%27s+Vengeance)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropede)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Copperline Gorge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Teetering Peaks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Smoldering Spires";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Blight Mamba";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Cystbearer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Necropede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ichorclaw Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Groundswell";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vines of Vastwood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Assault Strobe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Prey's Vengeance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Flame Slash";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Boar Umbra";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Corpse Cur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Bear Umbra";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Putrefax";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="all-in-fect">
+<h2>All-In-Fect</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlight%5D+%5BMamba%5D">Blight Mamba</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D">Cystbearer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D">Necropede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D">Ichorclaw Myr</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BStrobe%5D">Assault Strobe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D">Flame Slash</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D">Giant Growth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D">Groundswell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D">Vines of Vastwood</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D">Prey's Vengeance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D">Boar Umbra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D">Copperline Gorge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D">Teetering Peaks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D">Smoldering Spires</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D">Cystbearer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BVengeance%5D">Prey's Vengeance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D">Flame Slash</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D">Corpse Cur</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BUmbra%5D">Bear Umbra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefax%5D">Putrefax</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 

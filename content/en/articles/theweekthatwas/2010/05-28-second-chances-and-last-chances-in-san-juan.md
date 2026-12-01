@@ -145,121 +145,78 @@ Ben Seck qualified for this Pro Tour at the public events during PT San Diego. P
 
 "I played the Aggro Spread 'Em deck that I ended up playing in the main event—there's a deck tech on it in the event coverage," said the notoriously out-of-the-box deck designer of his GPT weapon of choice. "I wanted to play [Spreading Seas](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) and I spent the last few weeks experimenting with different ways to do that. I ended up with this blue/green/red tempo deck; I liked the idea of being able to keep the slower decks like Jund and White-Blue Control variants off of their plans while steadily advancing my own by using [Lotus Cobra](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) and [Nest Invader](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nest+Invader) to power out cycled [Resounding Wave](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resounding+Wave)s and early [Roiling Terrain](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roiling+Terrain)s. With 4 [Lightning Bolt](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) main and a few tools in the board, the deck smoothly assumes a board-control position." 
 
-#### Billy Moreno
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Jace, the Mind Sculptor](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5Bthe%5D+%5BMind%5D+%5BSculptor%5D) 
-
-##### Creature (16)
-
-4 [Lotus Cobra](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BCobra%5D) 4 [Nest Invader](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 4 [Bloodbraid Elf](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodbraid%5D+%5BElf%5D) 2 [Siege-Gang Commander](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 2 [Acidic Slime](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 
-
-##### Sorcery (4)
-
-4 [Roiling Terrain](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BTerrain%5D) 
-
-##### Instant (8)
-
-4 [Lightning Bolt](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Resounding Wave](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BWave%5D) 
-
-##### Enchantment (4)
-
-4 [Spreading Seas](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BSeas%5D) 
-
-##### Land (25)
-
-4 [Raging Ravine](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D) 4 [Misty Rainforest](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Scalding Tarn](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 3 [Tectonic Edge](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTectonic%5D+%5BEdge%5D) 3 [Island](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Rootbound Crag](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 2 [Forest](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Cunning Sparkmage](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BSparkmage%5D) 3 [Basilisk Collar](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilisk%5D+%5BCollar%5D) 1 [Burst Lightning](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 2 [Spellbreaker Behemoth](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbreaker%5D+%5BBehemoth%5D) 2 [Oracle of Mul Daya](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOracle%5D+%5Bof%5D+%5BMul%5D+%5BDaya%5D) 2 [Mold Shambler](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMold%5D+%5BShambler%5D) 1 [Mind Control](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BControl%5D) 
-
-##### Blue (12)
-
-4 [Spreading Seas](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BSeas%5D) 4 [Resounding Wave](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BWave%5D) 3 [Jace, the Mind Sculptor](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5Bthe%5D+%5BMind%5D+%5BSculptor%5D) 1 [Mind Control](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BControl%5D) 
-
-##### Red (15)
-
-2 [Siege-Gang Commander](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 4 [Lightning Bolt](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Roiling Terrain](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BTerrain%5D) 4 [Cunning Sparkmage](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BSparkmage%5D) 1 [Burst Lightning](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 
-
-##### Green (14)
-
-4 [Lotus Cobra](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BCobra%5D) 4 [Nest Invader](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 2 [Acidic Slime](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 2 [Oracle of Mul Daya](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOracle%5D+%5Bof%5D+%5BMul%5D+%5BDaya%5D) 2 [Mold Shambler](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMold%5D+%5BShambler%5D) 
-
-##### Multi colored (6)
-
-4 [Bloodbraid Elf](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodbraid%5D+%5BElf%5D) 2 [Spellbreaker Behemoth](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbreaker%5D+%5BBehemoth%5D) 
-
-##### Colorless (28)
-
-4 [Raging Ravine](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D) 4 [Misty Rainforest](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Scalding Tarn](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 3 [Tectonic Edge](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTectonic%5D+%5BEdge%5D) 3 [Island](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Rootbound Crag](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 2 [Forest](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Basilisk Collar](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilisk%5D+%5BCollar%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Lightning Bolt](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 3 [Basilisk Collar](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilisk%5D+%5BCollar%5D) 1 [Burst Lightning](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 
-
-##### 2 (12)
-
-4 [Lotus Cobra](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BCobra%5D) 4 [Nest Invader](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 4 [Spreading Seas](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BSeas%5D) 
-
-##### 3 (8)
-
-4 [Resounding Wave](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BWave%5D) 4 [Cunning Sparkmage](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BSparkmage%5D) 
-
-##### 4 (17)
-
-4 [Bloodbraid Elf](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodbraid%5D+%5BElf%5D) 4 [Roiling Terrain](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BTerrain%5D) 3 [Jace, the Mind Sculptor](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5Bthe%5D+%5BMind%5D+%5BSculptor%5D) 2 [Spellbreaker Behemoth](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbreaker%5D+%5BBehemoth%5D) 2 [Oracle of Mul Daya](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOracle%5D+%5Bof%5D+%5BMul%5D+%5BDaya%5D) 2 [Mold Shambler](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMold%5D+%5BShambler%5D) 
-
-##### 5 (5)
-
-2 [Siege-Gang Commander](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 2 [Acidic Slime](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 1 [Mind Control](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BControl%5D) 
-
-50 Cards 
-
-##### Common (30)
-
-3 [Island](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Forest](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Nest Invader](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 4 [Lightning Bolt](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Spreading Seas](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BSeas%5D) 4 [Resounding Wave](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BWave%5D) 4 [Roiling Terrain](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BTerrain%5D) 1 [Burst Lightning](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 2 [Mold Shambler](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMold%5D+%5BShambler%5D) 
-
-##### Uncommon (11)
-
-4 [Bloodbraid Elf](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodbraid%5D+%5BElf%5D) 2 [Acidic Slime](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 4 [Cunning Sparkmage](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BSparkmage%5D) 1 [Mind Control](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BControl%5D) 
-
-##### Rare (28)
-
-4 [Raging Ravine](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D) 4 [Misty Rainforest](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Scalding Tarn](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 3 [Rootbound Crag](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 4 [Lotus Cobra](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BCobra%5D) 2 [Siege-Gang Commander](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 3 [Basilisk Collar](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilisk%5D+%5BCollar%5D) 2 [Spellbreaker Behemoth](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbreaker%5D+%5BBehemoth%5D) 2 [Oracle of Mul Daya](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOracle%5D+%5Bof%5D+%5BMul%5D+%5BDaya%5D) 
-
-##### Mythic (6)
-
-3 [Tectonic Edge](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTectonic%5D+%5BEdge%5D) 3 [Jace, the Mind Sculptor](https://web.archive.org/web/20100528000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5Bthe%5D+%5BMind%5D+%5BSculptor%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raging+Ravine)
-
-[Deal Another Hand](https://web.archive.org/web/20100528000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tectonic+Edge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Siege-Gang+Commander)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raging+Ravine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodbraid+Elf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+the+Mind+Sculptor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Cobra)
-
-a:25:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Raging Ravine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Misty Rainforest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tectonic Edge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rootbound Crag";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lotus Cobra";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nest Invader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bloodbraid Elf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Siege-Gang Commander";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Acidic Slime";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spreading Seas";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Resounding Wave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Roiling Terrain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Jace, the Mind Sculptor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cunning Sparkmage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Basilisk Collar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Burst Lightning";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Spellbreaker Behemoth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Oracle of Mul Daya";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mold Shambler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mind Control";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="billy_moreno">
+<h2>Billy Moreno</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5Bthe%5D+%5BMind%5D+%5BSculptor%5D">Jace, the Mind Sculptor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BCobra%5D">Lotus Cobra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D">Nest Invader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodbraid%5D+%5BElf%5D">Bloodbraid Elf</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D">Siege-Gang Commander</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D">Acidic Slime</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BTerrain%5D">Roiling Terrain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BWave%5D">Resounding Wave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BSeas%5D">Spreading Seas</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D">Raging Ravine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTectonic%5D+%5BEdge%5D">Tectonic Edge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D">Rootbound Crag</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BSparkmage%5D">Cunning Sparkmage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilisk%5D+%5BCollar%5D">Basilisk Collar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D">Burst Lightning</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbreaker%5D+%5BBehemoth%5D">Spellbreaker Behemoth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOracle%5D+%5Bof%5D+%5BMul%5D+%5BDaya%5D">Oracle of Mul Daya</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMold%5D+%5BShambler%5D">Mold Shambler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BControl%5D">Mind Control</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

@@ -184,18 +184,50 @@ Kalitas, Bloodchief of Ghet and Geth, Lord of the Vault are two examples of the 
 
 What's the perfect land for this deck? Crypt of Agadeem, as an obvious black mana-ramper. What's an interesting discarder for this deck? Thought Gorger, which plays here as an alternate four-drop, setting the stage for Ooze shenanigans. Mire's Toll, while being a one-shot discarder, has the advantage of being cheap and (obviously) harassing your opponent in the early game. Finally Reckless Scholar splashes in (along with some countermagic and draw.)
 
-Black and Blooze 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20101124184303/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/ftl/108&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20100916000000/http://www.wizards.com/magic/mtgdailyftl108x1.dek?x=mtg/daily/ftl/108&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>2 &#10;&#10;		<a>Creeping Tar Pit</a><br>2 &#10;&#10;		<a>Crypt of Agadeem</a><br>4 &#10;&#10;		<a>Drowned Catacomb</a><br>14 &#10;&#10;		<a>Swamp</a><br><hr>22 lands<br><br>2 &#10;&#10;		<a>Drana, Kalastria Bloodchief</a><br>2 &#10;&#10;		<a>Geth, Lord of the Vault</a><br>2 &#10;&#10;		<a>Kalitas, Bloodchief of Ghet</a><br>4 &#10;&#10;		<a>Nantuko Shade</a><br>4 &#10;&#10;		<a>Necrotic Ooze</a><br>2 &#10;&#10;		<a>Nirkana Revenant</a><br>2 &#10;&#10;		<a>Pestilence Demon</a><br>4 &#10;&#10;		<a>Reckless Scholar</a><br>2 &#10;&#10;		<a>Skeletal Wurm</a><br>2 &#10;&#10;		<a>Skithiryx, the Blight Wurm</a><br>2 &#10;&#10;		<a>Thought Gorger</a><br><hr>28 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Foresee</a><br>4 &#10;&#10;		<a>Mana Leak</a><br>4 &#10;&#10;		<a>Mire's Toll</a><br><hr>10 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Black and Blooze</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Creeping+Tar+Pit">Creeping Tar Pit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crypt+of+Agadeem">Crypt of Agadeem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drowned+Catacomb">Drowned Catacomb</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drana%2C+Kalastria+Bloodchief">Drana, Kalastria Bloodchief</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geth%2C+Lord+of+the+Vault">Geth, Lord of the Vault</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kalitas%2C+Bloodchief+of+Ghet">Kalitas, Bloodchief of Ghet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nantuko+Shade">Nantuko Shade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necrotic+Ooze">Necrotic Ooze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nirkana+Revenant">Nirkana Revenant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pestilence+Demon">Pestilence Demon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Scholar">Reckless Scholar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skeletal+Wurm">Skeletal Wurm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skithiryx%2C+the+Blight+Wurm">Skithiryx, the Blight Wurm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thought+Gorger">Thought Gorger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Foresee">Foresee</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mire%27s+Toll">Mire's Toll</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyftl108x1.dek?x=mtg/daily/ftl/108&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -216,18 +248,48 @@ Here's another Standard deck, this time adding green to the spicy blue and black
 
 Agadeem Occultist offers reanimation options. Vastwood Animist lets your land enter the fray. Harabaz Druid is a top-notch mana-ramper, and with enough Allies on the battlefield, Crab Umbra can turn it into infinite mana. Bala Ged Thief is an Ally that can both frazzle your opponent's development and stock your graveyard with activated ability dudes for Necrotic Ooze. Halimar Excavator provides milling, which as I mentioned before is a great plan with an Ooze out. Overall, another straightforward kind of deck, this time a green-blue-black Ally deck that uses Necrotic Ooze to keep the activated ability ratio strong.
 
-Activated Allies 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20101124183801/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/ftl/108&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20100916000000/http://www.wizards.com/magic/mtgdailyftl108x2.dek?x=mtg/daily/ftl/108&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>63 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Drowned Catacomb</a><br>3 &#10;&#10;		<a>Forest</a><br>3 &#10;&#10;		<a>Island</a><br>8 &#10;&#10;		<a>Swamp</a><br>4 &#10;&#10;		<a>Verdant Catacombs</a><br><hr>22 lands<br><br>4 &#10;&#10;		<a>Agadeem Occultist</a><br>4 &#10;&#10;		<a>Bala Ged Thief</a><br>4 &#10;&#10;		<a>Bojuka Brigand</a><br>3 &#10;&#10;		<a>Geth, Lord of the Vault</a><br>4 &#10;&#10;		<a>Halimar Excavator</a><br>4 &#10;&#10;		<a>Harabaz Druid</a><br>4 &#10;&#10;		<a>Necrotic Ooze</a><br>3 &#10;&#10;		<a>Sea Gate Loremaster</a><br>4 &#10;&#10;		<a>Vastwood Animist</a><br><hr>34 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Crab Umbra</a><br>4 &#10;&#10;		<a>Exsanguinate</a><br><hr>7 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Activated Allies</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (63)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drowned+Catacomb">Drowned Catacomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>34 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Agadeem+Occultist">Agadeem Occultist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bala+Ged+Thief">Bala Ged Thief</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bojuka+Brigand">Bojuka Brigand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geth%2C+Lord+of+the+Vault">Geth, Lord of the Vault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Halimar+Excavator">Halimar Excavator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harabaz+Druid">Harabaz Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necrotic+Ooze">Necrotic Ooze</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sea+Gate+Loremaster">Sea Gate Loremaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vastwood+Animist">Vastwood Animist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crab+Umbra">Crab Umbra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exsanguinate">Exsanguinate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyftl108x2.dek?x=mtg/daily/ftl/108&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  

@@ -99,210 +99,119 @@ Brian was now the only undefeated player and it was extremely likely he would be
 
 **Final Result:** Brian - 2 Dave - 1
 
-#### Brian Kibler US Nationals Feature Match 1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Dawning Purist](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawning%5D+%5BPurist%5D) 2 [Dive Bomber](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BBomber%5D) 1 [Gustcloak Harrier](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGustcloak%5D+%5BHarrier%5D) 1 [Gluttonous Zombie](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGluttonous%5D+%5BZombie%5D) 1 [Screeching Buzzard](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BBuzzard%5D) 1 [Aven Warhawk](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWarhawk%5D) 1 [Daru Sanctifier](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BSanctifier%5D) 1 [Daru Stinger](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BStinger%5D) 1 [Deftblade Elite](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 1 [Starlight Invoker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlight%5D+%5BInvoker%5D) 1 [Whipgrass Entangler](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipgrass%5D+%5BEntangler%5D) 1 [Dragonstalker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonstalker%5D) 1 [Eternal Dragon](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 1 [Death's-Head Buzzard](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath-Head%5D+%5BBuzzard%5D) 1 [Twisted Abomination](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-##### Sorcery (1)
-
-1 [Decree of Pain](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BPain%5D) 
-
-##### Instant (1)
-
-1 [Chill Haunting](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D+%5BHaunting%5D) 
-
-##### Land (10)
-
-10 [Plains](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Other (12)
-
-8 Swamps 1 Gustcloak Sentinal 1 Lowland Trakcer 1 Skinthingger 1 Astral Steed 
-
-40 Cards 
-
-##### White (12)
-
-1 [Dawning Purist](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawning%5D+%5BPurist%5D) 2 [Dive Bomber](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BBomber%5D) 1 [Gustcloak Harrier](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGustcloak%5D+%5BHarrier%5D) 1 [Aven Warhawk](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWarhawk%5D) 1 [Daru Sanctifier](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BSanctifier%5D) 1 [Daru Stinger](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BStinger%5D) 1 [Deftblade Elite](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 1 [Starlight Invoker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlight%5D+%5BInvoker%5D) 1 [Whipgrass Entangler](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipgrass%5D+%5BEntangler%5D) 1 [Dragonstalker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonstalker%5D) 1 [Eternal Dragon](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 
-
-##### Black (6)
-
-1 [Gluttonous Zombie](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGluttonous%5D+%5BZombie%5D) 1 [Screeching Buzzard](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BBuzzard%5D) 1 [Death's-Head Buzzard](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath-Head%5D+%5BBuzzard%5D) 1 [Twisted Abomination](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 1 [Chill Haunting](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D+%5BHaunting%5D) 1 [Decree of Pain](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BPain%5D) 
-
-##### Colorless (22)
-
-10 [Plains](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 Swamps 1 Gustcloak Sentinal 1 Lowland Trakcer 1 Skinthingger 1 Astral Steed 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Deftblade Elite](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 
-
-##### 2 (2)
-
-1 [Starlight Invoker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlight%5D+%5BInvoker%5D) 1 [Chill Haunting](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D+%5BHaunting%5D) 
-
-##### 3 (4)
-
-1 [Dawning Purist](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawning%5D+%5BPurist%5D) 1 [Gustcloak Harrier](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGustcloak%5D+%5BHarrier%5D) 1 [Whipgrass Entangler](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipgrass%5D+%5BEntangler%5D) 1 [Death's-Head Buzzard](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath-Head%5D+%5BBuzzard%5D) 
-
-##### 4 (5)
-
-2 [Dive Bomber](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BBomber%5D) 1 [Screeching Buzzard](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BBuzzard%5D) 1 [Daru Sanctifier](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BSanctifier%5D) 1 [Daru Stinger](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BStinger%5D) 
-
-##### 5 (3)
-
-1 [Gluttonous Zombie](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGluttonous%5D+%5BZombie%5D) 1 [Aven Warhawk](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWarhawk%5D) 1 [Dragonstalker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonstalker%5D) 
-
-##### 6 (1)
-
-1 [Twisted Abomination](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-##### 7 (1)
-
-1 [Eternal Dragon](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 
-
-##### 8 (1)
-
-1 [Decree of Pain](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BPain%5D) 
-
-18 Cards 
-
-##### Common (32)
-
-10 [Plains](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 Swamps 2 [Dive Bomber](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BBomber%5D) 1 [Gustcloak Harrier](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGustcloak%5D+%5BHarrier%5D) 1 Gustcloak Sentinal 1 [Screeching Buzzard](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BBuzzard%5D) 1 [Daru Sanctifier](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BSanctifier%5D) 1 [Daru Stinger](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BStinger%5D) 1 [Deftblade Elite](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 1 Lowland Trakcer 1 [Whipgrass Entangler](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipgrass%5D+%5BEntangler%5D) 1 Skinthingger 1 Astral Steed 1 [Death's-Head Buzzard](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath-Head%5D+%5BBuzzard%5D) 1 [Twisted Abomination](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-##### Uncommon (6)
-
-1 [Dawning Purist](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawning%5D+%5BPurist%5D) 1 [Gluttonous Zombie](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGluttonous%5D+%5BZombie%5D) 1 [Aven Warhawk](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWarhawk%5D) 1 [Starlight Invoker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlight%5D+%5BInvoker%5D) 1 [Dragonstalker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonstalker%5D) 1 [Chill Haunting](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D+%5BHaunting%5D) 
-
-##### Rare (2)
-
-1 [Eternal Dragon](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 1 [Decree of Pain](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BPain%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20030628000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dawning+Purist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Dragon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dive+Bomber)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dawning Purist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dive Bomber";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gustcloak Harrier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gluttonous Zombie";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Screeching Buzzard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Aven Warhawk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Daru Sanctifier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Daru Stinger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Deftblade Elite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Starlight Invoker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Whipgrass Entangler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dragonstalker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Eternal Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Death's-Head Buzzard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Twisted Abomination";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chill Haunting";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Decree of Pain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
-
-#### David Humpherys US Nationals Feature Match 1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Daru Healer](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BHealer%5D) 1 [Daunting Defender](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaunting%5D+%5BDefender%5D) 1 [Aven Warhawk](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWarhawk%5D) 2 [Daru Sanctifier](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BSanctifier%5D) 1 [Deftblade Elite](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 1 [Stoic Champion](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BChampion%5D) 1 [Gempalm Avenger](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 1 [Goblin Dynamo](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDynamo%5D) 1 [Aven Farseer](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFarseer%5D) 1 [Aven Liberator](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BLiberator%5D) 1 [Noble Templar](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BTemplar%5D) 2 [Zealous Inquisitor](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BInquisitor%5D) 1 [Chartooth Cougar](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChartooth%5D+%5BCougar%5D) 1 [White Knight](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 1 [Wingbeat Warrior](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingbeat%5D+%5BWarrior%5D) 
-
-##### Sorcery (1)
-
-1 [Slice and Dice](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-##### Instant (2)
-
-1 [Wing Shards](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D) 1 [Inspirit](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspirit%5D) 
-
-##### Land (12)
-
-12 [Plains](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Other (8)
-
-6 Mountains 1 Grassland Crusdaer 1 Frontline Stratigist 
-
-40 Cards 
-
-##### White (17)
-
-1 [Daru Healer](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BHealer%5D) 1 [Daunting Defender](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaunting%5D+%5BDefender%5D) 1 [Aven Warhawk](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWarhawk%5D) 2 [Daru Sanctifier](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BSanctifier%5D) 1 [Deftblade Elite](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 1 [Stoic Champion](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BChampion%5D) 1 [Gempalm Avenger](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 1 [Aven Farseer](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFarseer%5D) 1 [Aven Liberator](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BLiberator%5D) 1 [Noble Templar](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BTemplar%5D) 2 [Zealous Inquisitor](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BInquisitor%5D) 1 [White Knight](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 1 [Wingbeat Warrior](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingbeat%5D+%5BWarrior%5D) 1 [Wing Shards](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D) 1 [Inspirit](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspirit%5D) 
-
-##### Red (3)
-
-1 [Goblin Dynamo](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDynamo%5D) 1 [Chartooth Cougar](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChartooth%5D+%5BCougar%5D) 1 [Slice and Dice](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-##### Colorless (20)
-
-12 [Plains](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 Mountains 1 Grassland Crusdaer 1 Frontline Stratigist 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Deftblade Elite](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 
-
-##### 2 (3)
-
-1 [Stoic Champion](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BChampion%5D) 1 [Aven Farseer](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFarseer%5D) 1 [White Knight](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 
-
-##### 3 (6)
-
-1 [Daru Healer](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BHealer%5D) 2 [Zealous Inquisitor](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BInquisitor%5D) 1 [Wingbeat Warrior](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingbeat%5D+%5BWarrior%5D) 1 [Wing Shards](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D) 1 [Inspirit](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspirit%5D) 
-
-##### 4 (3)
-
-2 [Daru Sanctifier](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BSanctifier%5D) 1 [Aven Liberator](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BLiberator%5D) 
-
-##### 5 (2)
-
-1 [Daunting Defender](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaunting%5D+%5BDefender%5D) 1 [Aven Warhawk](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWarhawk%5D) 
-
-##### 6 (4)
-
-1 [Gempalm Avenger](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 1 [Noble Templar](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BTemplar%5D) 1 [Chartooth Cougar](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChartooth%5D+%5BCougar%5D) 1 [Slice and Dice](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-##### 7 (1)
-
-1 [Goblin Dynamo](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDynamo%5D) 
-
-20 Cards 
-
-##### Common (31)
-
-12 [Plains](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 Mountains 1 [Daru Healer](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BHealer%5D) 1 [Daunting Defender](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaunting%5D+%5BDefender%5D) 1 Grassland Crusdaer 2 [Daru Sanctifier](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BSanctifier%5D) 1 [Deftblade Elite](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 1 [Gempalm Avenger](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 1 [Aven Farseer](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFarseer%5D) 1 [Aven Liberator](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BLiberator%5D) 1 Frontline Stratigist 1 [Noble Templar](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BTemplar%5D) 1 [Chartooth Cougar](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChartooth%5D+%5BCougar%5D) 1 [Wingbeat Warrior](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingbeat%5D+%5BWarrior%5D) 
-
-##### Uncommon (9)
-
-1 [Aven Warhawk](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWarhawk%5D) 1 [Stoic Champion](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BChampion%5D) 1 [Goblin Dynamo](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDynamo%5D) 2 [Zealous Inquisitor](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BInquisitor%5D) 1 [White Knight](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 1 [Wing Shards](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D) 1 [Inspirit](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspirit%5D) 1 [Slice and Dice](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20030628000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wing+Shards)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aven+Farseer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stoic+Champion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aven+Liberator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=White+Knight)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Daru Healer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Daunting Defender";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Aven Warhawk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Daru Sanctifier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Deftblade Elite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Stoic Champion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gempalm Avenger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Goblin Dynamo";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Aven Farseer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Aven Liberator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Noble Templar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Zealous Inquisitor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chartooth Cougar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"White Knight";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wingbeat Warrior";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Wing Shards";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Inspirit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Slice and Dice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}}
+<section class="archive-deck" data-deck id="brian_kibler_us_nationals_feature_match_">
+<h2>Brian Kibler US Nationals Feature Match 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawning%5D+%5BPurist%5D">Dawning Purist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BBomber%5D">Dive Bomber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGustcloak%5D+%5BHarrier%5D">Gustcloak Harrier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGluttonous%5D+%5BZombie%5D">Gluttonous Zombie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BBuzzard%5D">Screeching Buzzard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWarhawk%5D">Aven Warhawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BSanctifier%5D">Daru Sanctifier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BStinger%5D">Daru Stinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D">Deftblade Elite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlight%5D+%5BInvoker%5D">Starlight Invoker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipgrass%5D+%5BEntangler%5D">Whipgrass Entangler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonstalker%5D">Dragonstalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D">Eternal Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath-Head%5D+%5BBuzzard%5D">Death's-Head Buzzard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D">Twisted Abomination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BPain%5D">Decree of Pain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D+%5BHaunting%5D">Chill Haunting</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (10)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (12)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamps">Swamps</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gustcloak+Sentinal">Gustcloak Sentinal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lowland+Trakcer">Lowland Trakcer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skinthingger">Skinthingger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Astral+Steed">Astral Steed</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="david_humpherys_us_nationals_feature_match_">
+<h2>David Humpherys US Nationals Feature Match 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BHealer%5D">Daru Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaunting%5D+%5BDefender%5D">Daunting Defender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWarhawk%5D">Aven Warhawk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BSanctifier%5D">Daru Sanctifier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D">Deftblade Elite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BChampion%5D">Stoic Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D">Gempalm Avenger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDynamo%5D">Goblin Dynamo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFarseer%5D">Aven Farseer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BLiberator%5D">Aven Liberator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BTemplar%5D">Noble Templar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BInquisitor%5D">Zealous Inquisitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChartooth%5D+%5BCougar%5D">Chartooth Cougar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D">White Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingbeat%5D+%5BWarrior%5D">Wingbeat Warrior</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D">Slice and Dice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D">Wing Shards</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspirit%5D">Inspirit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (12)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (8)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountains">Mountains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grassland+Crusdaer">Grassland Crusdaer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frontline+Stratigist">Frontline Stratigist</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

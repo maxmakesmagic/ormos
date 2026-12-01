@@ -143,109 +143,62 @@ Anton Jonsson is one of the few pro players who decided to make the trip to Lisb
 
 Opening the second booster revealed a Nezumi Cutthoat and a [Cage of Hands](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cage+of+Hands), he took the Cutthroat. The next booster netted him another black flyer in the form of [He Who Hungers](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=He+Who+Hungers). With his soulshifting spirits he decided a [Devouring Greed](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Greed), revealed to him in the next booster, would make a nice addition to his deck. The fourth pick he got a better end-game dominator than the Pitlord in the form of [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tatsumasa%2C+the+Dragon%27s+Fang), taking it over a Indominable Will. The Betrayers booster netted him another end game card in [Oyobi, Who Split the Heavens](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oyobi%2C+Who+Split+the+Heavens). Picking up three Kamis of False Hope, two [Okiba-Gang Shinobi](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi) and a Throatslitter whiloe the Betrayers boosters where going around the table to finish his deck.
 
-#### Anton Jonsson
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-2 [Harsh Deceiver](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Kami of the Palace Fields](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BPalace%5D+%5BFields%5D) 1 [Kitsune Blademaster](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 1 [Lantern Kami](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BKami%5D) 2 [Scuttling Death](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttling%5D+%5BDeath%5D) 1 [Nezumi Cutthroat](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BCutthroat%5D) 1 [He Who Hungers](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 1 [Thief of Hope](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 2 [Kami of False Hope](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BFalse%5D+%5BHope%5D) 1 [Oyobi, Who Split the Heavens](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOyobi,%5D+%5BWho%5D+%5BSplit%5D+%5Bthe%5D+%5BHeavens%5D) 1 [Split-Tail Miko](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplit-Tail%5D+%5BMiko%5D) 1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Pus Kami](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPus%5D+%5BKami%5D) 1 [Throat Slitter](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 
-
-##### Sorcery (1)
-
-1 [Devouring Greed](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BGreed%5D) 
-
-##### Artifact (2)
-
-1 [Hankyu](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHankyu%5D) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 
-
-##### Enchantment (2)
-
-1 [Honden of Night's Reach](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 1 [Honden of Cleansing Fire](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BCleansing%5D+%5BFire%5D) 
-
-##### Land (18)
-
-9 [Plains](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### White (10)
-
-2 [Harsh Deceiver](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Kami of the Palace Fields](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BPalace%5D+%5BFields%5D) 1 [Kitsune Blademaster](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 1 [Lantern Kami](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BKami%5D) 2 [Kami of False Hope](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BFalse%5D+%5BHope%5D) 1 [Oyobi, Who Split the Heavens](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOyobi,%5D+%5BWho%5D+%5BSplit%5D+%5Bthe%5D+%5BHeavens%5D) 1 [Split-Tail Miko](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplit-Tail%5D+%5BMiko%5D) 1 [Honden of Cleansing Fire](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BCleansing%5D+%5BFire%5D) 
-
-##### Black (10)
-
-2 [Scuttling Death](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttling%5D+%5BDeath%5D) 1 [Nezumi Cutthroat](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BCutthroat%5D) 1 [He Who Hungers](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 1 [Thief of Hope](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Pus Kami](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPus%5D+%5BKami%5D) 1 [Throat Slitter](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 1 [Devouring Greed](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BGreed%5D) 1 [Honden of Night's Reach](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 
-
-##### Colorless (20)
-
-9 [Plains](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Hankyu](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHankyu%5D) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 
-
-40 Cards 
-
-##### 1 (4)
-
-1 [Lantern Kami](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BKami%5D) 2 [Kami of False Hope](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BFalse%5D+%5BHope%5D) 1 [Hankyu](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHankyu%5D) 
-
-##### 2 (2)
-
-1 [Nezumi Cutthroat](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BCutthroat%5D) 1 [Split-Tail Miko](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplit-Tail%5D+%5BMiko%5D) 
-
-##### 3 (2)
-
-1 [Kitsune Blademaster](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 1 [Thief of Hope](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 
-
-##### 4 (5)
-
-2 [Harsh Deceiver](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Devouring Greed](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BGreed%5D) 1 [Honden of Night's Reach](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 1 [Honden of Cleansing Fire](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BCleansing%5D+%5BFire%5D) 
-
-##### 5 (5)
-
-2 [Scuttling Death](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttling%5D+%5BDeath%5D) 1 [He Who Hungers](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Throat Slitter](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 
-
-##### 6 (2)
-
-1 [Kami of the Palace Fields](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BPalace%5D+%5BFields%5D) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 
-
-##### 7 (2)
-
-1 [Oyobi, Who Split the Heavens](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOyobi,%5D+%5BWho%5D+%5BSplit%5D+%5Bthe%5D+%5BHeavens%5D) 1 [Pus Kami](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPus%5D+%5BKami%5D) 
-
-22 Cards 
-
-##### Common (30)
-
-9 [Plains](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Harsh Deceiver](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Kitsune Blademaster](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 1 [Lantern Kami](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BKami%5D) 2 [Scuttling Death](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttling%5D+%5BDeath%5D) 1 [Nezumi Cutthroat](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BCutthroat%5D) 1 [Thief of Hope](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 2 [Kami of False Hope](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BFalse%5D+%5BHope%5D) 1 [Split-Tail Miko](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplit-Tail%5D+%5BMiko%5D) 1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 
-
-##### Uncommon (7)
-
-1 [Kami of the Palace Fields](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BPalace%5D+%5BFields%5D) 1 [Pus Kami](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPus%5D+%5BKami%5D) 1 [Throat Slitter](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 1 [Devouring Greed](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BGreed%5D) 1 [Honden of Night's Reach](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 1 [Honden of Cleansing Fire](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BCleansing%5D+%5BFire%5D) 1 [Hankyu](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHankyu%5D) 
-
-##### Rare (3)
-
-1 [He Who Hungers](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 1 [Oyobi, Who Split the Heavens](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOyobi,%5D+%5BWho%5D+%5BSplit%5D+%5Bthe%5D+%5BHeavens%5D) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20050424000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kami+of+False+Hope)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Throat+Slitter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oyobi%2C+Who+Split+the+Heavens)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Harsh Deceiver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kami of the Palace Fields";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kitsune Blademaster";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Lantern Kami";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Scuttling Death";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Cutthroat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"He Who Hungers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thief of Hope";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kami of False Hope";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Oyobi, Who Split the Heavens";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Split-Tail Miko";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Okiba-Gang Shinobi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pus Kami";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Throat Slitter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Devouring Greed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Honden of Night's Reach";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Honden of Cleansing Fire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Hankyu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Tatsumasa, the Dragon's Fang";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="anton_jonsson">
+<h2>Anton Jonsson</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D">Harsh Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BPalace%5D+%5BFields%5D">Kami of the Palace Fields</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D">Kitsune Blademaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BKami%5D">Lantern Kami</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttling%5D+%5BDeath%5D">Scuttling Death</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BCutthroat%5D">Nezumi Cutthroat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D">He Who Hungers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D">Thief of Hope</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BFalse%5D+%5BHope%5D">Kami of False Hope</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOyobi,%5D+%5BWho%5D+%5BSplit%5D+%5Bthe%5D+%5BHeavens%5D">Oyobi, Who Split the Heavens</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplit-Tail%5D+%5BMiko%5D">Split-Tail Miko</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D">Okiba-Gang Shinobi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPus%5D+%5BKami%5D">Pus Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D">Throat Slitter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BGreed%5D">Devouring Greed</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHankyu%5D">Hankyu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D">Tatsumasa, the Dragon's Fang</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D">Honden of Night's Reach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BCleansing%5D+%5BFire%5D">Honden of Cleansing Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
   

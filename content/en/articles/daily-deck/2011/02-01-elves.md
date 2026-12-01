@@ -81,18 +81,47 @@ render_recovery:
   - Lead the Stampede
   occurrences: 16
 ---
-Elves 
-
-Standard
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20110201000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/637&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td colspan="2">&#10;                    <p>Main Deck</p>&#10;                    <p>60 cards&#10;														</p>&#10;                  </td>&#10;                </tr>&#10;                <tr>&#10;                  <td>16 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Oran-Rief, the Vastwood</a><br><hr>20 lands<br><br><br>4 &#10;&#10;		<a>Arbor Elf</a><br>1 &#10;&#10;		<a>Copperhorn Scout</a><br>4 &#10;&#10;		<a>Elvish Archdruid</a><br>3 &#10;&#10;		<a>Ezuri, Renegade Leader</a><br>4 &#10;&#10;		<a>Fauna Shaman</a><br>4 &#10;&#10;		<a>Joraga Treespeaker</a><br>4 &#10;&#10;		<a>Joraga Warcaller</a><br>2 &#10;&#10;		<a>Leatherback Baloth</a><br>4 &#10;&#10;		<a>Llanowar Elves</a><br>1 &#10;&#10;		<a>Molten-Tail Masticore</a><br>4 &#10;&#10;		<a>Vengevine</a><br><hr>35 creatures</td>&#10;                  <td>1 &#10;&#10;		<a>Eldrazi Monument</a><br>4 &#10;&#10;		<a>Lead the Stampede</a><br><hr>5 other spells</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://qagatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Elves</h2>
+<p class="archive-deck-subtitle">Standard</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>20 lands</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oran-Rief%2C+the+Vastwood">Oran-Rief, the Vastwood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>35 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arbor+Elf">Arbor Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Copperhorn+Scout">Copperhorn Scout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Archdruid">Elvish Archdruid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ezuri%2C+Renegade+Leader">Ezuri, Renegade Leader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fauna+Shaman">Fauna Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Joraga+Treespeaker">Joraga Treespeaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Joraga+Warcaller">Joraga Warcaller</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leatherback+Baloth">Leatherback Baloth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molten-Tail+Masticore">Molten-Tail Masticore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vengevine">Vengevine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>5 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eldrazi+Monument">Eldrazi Monument</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lead+the+Stampede">Lead the Stampede</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  

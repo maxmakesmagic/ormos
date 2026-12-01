@@ -135,101 +135,51 @@ Without further ado, here are the decks from the challenge that I'd like to disc
 
 ### [Deck #1: Hostility Burn Control (Guardian Phoenix, 18.3 Tickets)](http://forums.gleemax.com/showpost.php?p=14445090&postcount=11)
 
-#### Guardian Phoenix's Hostility Burn Control
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-##### Sorcery (8)
-
-4 [Incendiary Command](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BCommand%5D) 4 [Disintegrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 
-
-##### Instant (16)
-
-4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Lash Out](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 4 [Sulfurous Blast](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 4 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 
-
-##### Artifact (8)
-
-4 [Gauntlet of Power](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 4 [Mind Stone](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 
-
-##### Land (24)
-
-24 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (28)
-
-4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Lash Out](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 4 [Sulfurous Blast](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 4 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 4 [Incendiary Command](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BCommand%5D) 4 [Disintegrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 
-
-##### Colorless (32)
-
-24 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Gauntlet of Power](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 4 [Mind Stone](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Disintegrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 
-
-##### 2 (12)
-
-4 [Mind Stone](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Lash Out](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 
-
-##### 4 (4)
-
-4 [Sulfurous Blast](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 
-
-##### 5 (12)
-
-4 [Gauntlet of Power](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 4 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 4 [Incendiary Command](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BCommand%5D) 
-
-##### 6 (4)
-
-4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-36 Cards 
-
-##### Common (40)
-
-24 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Mind Stone](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Lash Out](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 4 [Disintegrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 
-
-##### Uncommon (4)
-
-4 [Sulfurous Blast](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 
-
-##### Rare (12)
-
-4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 4 [Incendiary Command](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BCommand%5D) 
-
-##### Mythic (4)
-
-4 [Gauntlet of Power](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20071205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Stone)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disintegrate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beacon+of+Destruction)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfurous+Blast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incendiary+Command)
-
-a:10:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gauntlet of Power";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mind Stone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Lash Out";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sulfurous Blast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beacon of Destruction";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Incendiary Command";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Disintegrate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="guardian_phoenixs_hostility_burn_control">
+<h2>Guardian Phoenix's Hostility Burn Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BCommand%5D">Incendiary Command</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D">Disintegrate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D">Lash Out</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D">Sulfurous Blast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D">Beacon of Destruction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D">Gauntlet of Power</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D">Mind Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Guardian Phoenix Says: *"The ideal play for this deck is [Mind Stone](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone) to accelerate into a turn 4 [Gauntlet of Power](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet+of+Power). Add a fifth [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) turn 5, you've got 11 mana, which enough for [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility) and any one of the last 3 burn spells listed. The important aspect with those is that they'll hit for at least 4, which turns into 4 4/2's (Gauntlet, remember), plus the 7/7 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility), and you win from nowhere with 23 points of damage. (Just remember to not [Pyroclasm](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) with the Command, that will kill your newly created guys.)* 
 
@@ -241,105 +191,54 @@ Ben Says: I intentionally did not include mass-removal spells that only hit crea
 
 ### [Deck #2: Suspend Antics (SparkElemental FTW, 25.5 tickets)](http://forums.gleemax.com/showpost.php?p=14445345&postcount=18)
 
-#### SparkELemental FTW's Suspend Antics
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Rift Elemental](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BElemental%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 
-
-##### Sorcery (10)
-
-4 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Arc Blade](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BBlade%5D) 2 [Wheel of Fate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWheel%5D+%5Bof%5D+%5BFate%5D) 
-
-##### Instant (6)
-
-3 [Twincast](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 3 [Reiterate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiterate%5D) 
-
-##### Artifact (4)
-
-4 [Lotus Bloom](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 
-
-##### Land (24)
-
-15 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Island](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Vivid Crag](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D) 
-
-60 Cards 
-
-##### Blue (7)
-
-4 [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 3 [Twincast](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 
-
-##### Red (25)
-
-4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Rift Elemental](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BElemental%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 3 [Reiterate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiterate%5D) 4 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Arc Blade](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BBlade%5D) 2 [Wheel of Fate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWheel%5D+%5Bof%5D+%5BFate%5D) 
-
-##### Colorless (28)
-
-15 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Island](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Vivid Crag](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D) 4 [Lotus Bloom](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Rift Elemental](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BElemental%5D) 
-
-##### 2 (7)
-
-4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 3 [Twincast](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 
-
-##### 3 (7)
-
-3 [Reiterate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiterate%5D) 4 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### 5 (8)
-
-4 [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 4 [Arc Blade](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BBlade%5D) 
-
-##### 6 (4)
-
-4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-30 Cards 
-
-##### Common (32)
-
-15 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Island](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Rift Elemental](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BElemental%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Uncommon (12)
-
-4 [Vivid Crag](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D) 4 [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 4 [Arc Blade](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BBlade%5D) 
-
-##### Rare (14)
-
-4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 3 [Twincast](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 3 [Reiterate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiterate%5D) 4 [Lotus Bloom](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 
-
-##### Mythic (2)
-
-2 [Wheel of Fate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWheel%5D+%5Bof%5D+%5BFate%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20071205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Bloom)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulldrifter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rift+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulldrifter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:13:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Vivid Crag";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rift Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Smokebraider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mulldrifter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Twincast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Reiterate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rift Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arc Blade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lotus Bloom";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wheel of Fate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="sparkelemental_ftws_suspend_antics">
+<h2>SparkELemental FTW's Suspend Antics</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BElemental%5D">Rift Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D">Smokebraider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D">Mulldrifter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D">Rift Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BBlade%5D">Arc Blade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWheel%5D+%5Bof%5D+%5BFate%5D">Wheel of Fate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D">Twincast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiterate%5D">Reiterate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D">Lotus Bloom</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D">Vivid Crag</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 SparkElemental FTW says: *"Lots of suspend with no storm? No problem! Time it right to get a suspend spell (like [Arc Blade](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Blade)) and a copy spell ([Twincast](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twincast) or [Reiterate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reiterate)) to match up with [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility) and [Rift Elemental](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Elemental). It might be best to just Evoke [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)s early to draw into more cards. This is a bit rough but that makes it all the better to evolve!"* 
 
@@ -347,101 +246,50 @@ Ben Says: This is one of those decks that is slightly light on [Smokebraider](ht
 
 ### [Deck #3: R/G Elemental Beatdown (EnigmaticMTG, 27.5 Tickets)](http://forums.gleemax.com/showpost.php?p=14445430&postcount=22)
 
-#### EnigmaticMTG's Red-Green Elemental Beatdown
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Spark Elemental](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BElemental%5D) 4 [Incandescent Soulstoke](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Timbermare](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimbermare%5D) 4 [Groundbreaker](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundbreaker%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 
-
-##### Sorcery (8)
-
-4 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Rampant Growth](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### Instant (6)
-
-2 [Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### Land (22)
-
-11 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Grove of the Burnwillows](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 7 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Red (26)
-
-4 [Spark Elemental](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BElemental%5D) 4 [Incandescent Soulstoke](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 2 [Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### Green (12)
-
-4 [Timbermare](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimbermare%5D) 4 [Groundbreaker](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundbreaker%5D) 4 [Rampant Growth](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### Colorless (22)
-
-11 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Grove of the Burnwillows](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 7 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Spark Elemental](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BElemental%5D) 2 [Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### 2 (12)
-
-4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Rampant Growth](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### 3 (12)
-
-4 [Incandescent Soulstoke](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 4 [Groundbreaker](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundbreaker%5D) 4 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### 4 (4)
-
-4 [Timbermare](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimbermare%5D) 
-
-##### 6 (4)
-
-4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-38 Cards 
-
-##### Common (38)
-
-11 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 7 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 2 [Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Rampant Growth](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### Uncommon (8)
-
-4 [Spark Elemental](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BElemental%5D) 4 [Incandescent Soulstoke](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 
-
-##### Rare (12)
-
-4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Timbermare](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimbermare%5D) 4 [Groundbreaker](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundbreaker%5D) 
-
-##### Mythic (2)
-
-2 [Grove of the Burnwillows](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20071205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rift+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incandescent+Soulstoke)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smokebraider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hostility)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spark+Elemental)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Grove of the Burnwillows";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Spark Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Incandescent Soulstoke";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Timbermare";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Groundbreaker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Smokebraider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rift Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rampant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="enigmaticmtgs_red-green_elemental_beatdown">
+<h2>EnigmaticMTG's Red-Green Elemental Beatdown</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BElemental%5D">Spark Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D">Incandescent Soulstoke</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimbermare%5D">Timbermare</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundbreaker%5D">Groundbreaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D">Smokebraider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D">Rift Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D">Grove of the Burnwillows</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 EngimaticMTG says: " *Basically you get out the [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility) ASAP, and burn sure. But the back up plan includes the useage of [Groundbreaker](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Groundbreaker) and [Timbermare](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timbermare).....[Timbermare](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timbermare) makes the cut simply because [Incandescent Soulstoke](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incandescent+Soulstoke) can bring it out EoT against an aggro deck and you have a free attack phase. Imagine this, Incandescent in play, EoT (opponent's turn) you bring out [Timbermare](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timbermare) and tap them out. Your turn you Incandescent out a [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility) using mana from a [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider). Use you're hopefully at least 3 mana available and burn your opponent for we'll say 4. You just got 4 4/2's with Haste, a 7/7th Haste.....and your opponent can't block.....can you say DEAD! Good game!"* 
 
@@ -449,109 +297,64 @@ Ben Says: If given a choice between [Karplusan Forest](https://web.archive.org/w
 
 ### [Deck #4: Volute Burn (Thorgan, 12.89 tickets)](http://forums.gleemax.com/showpost.php?p=14445666&postcount=32)
 
-#### Throgan's Hostile Volute
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Looter il-Kor](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 2 [Sparkspitter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkspitter%5D) 2 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-##### Sorcery (7)
-
-2 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 2 [Thunderblade Charge](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderblade%5D+%5BCharge%5D) 2 [Arc Blade](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BBlade%5D) 1 [Conflagrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 
-
-##### Instant (16)
-
-3 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 2 [Think Twice](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Fiery Temper](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Sulfurous Blast](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 4 [Careful Consideration](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### Artifact (4)
-
-4 [Mind Stone](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 
-
-##### Enchantment (2)
-
-2 [Spellweaver Volute](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BVolute%5D) 
-
-##### Land (23)
-
-9 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Island](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Ghitu Encampment](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D) 
-
-60 Cards 
-
-##### Blue (12)
-
-4 [Looter il-Kor](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 2 [Think Twice](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Careful Consideration](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 2 [Spellweaver Volute](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BVolute%5D) 
-
-##### Red (21)
-
-2 [Sparkspitter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkspitter%5D) 2 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 3 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Fiery Temper](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Sulfurous Blast](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 2 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 2 [Thunderblade Charge](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderblade%5D+%5BCharge%5D) 2 [Arc Blade](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BBlade%5D) 1 [Conflagrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 
-
-##### Colorless (27)
-
-9 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Island](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Ghitu Encampment](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D) 4 [Mind Stone](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 
-
-60 Cards 
-
-##### 1 (1)
-
-1 [Conflagrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 
-
-##### 2 (13)
-
-4 [Looter il-Kor](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 3 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 2 [Think Twice](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Mind Stone](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 
-
-##### 3 (10)
-
-2 [Sparkspitter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkspitter%5D) 4 [Fiery Temper](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 2 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 2 [Thunderblade Charge](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderblade%5D+%5BCharge%5D) 
-
-##### 4 (7)
-
-3 [Sulfurous Blast](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 4 [Careful Consideration](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### 5 (4)
-
-2 [Spellweaver Volute](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BVolute%5D) 2 [Arc Blade](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BBlade%5D) 
-
-##### 6 (2)
-
-2 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-37 Cards 
-
-##### Common (41)
-
-9 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Island](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Looter il-Kor](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 3 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 2 [Think Twice](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Fiery Temper](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Mind Stone](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 2 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Uncommon (13)
-
-1 [Ghitu Encampment](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D) 2 [Sparkspitter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkspitter%5D) 3 [Sulfurous Blast](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 4 [Careful Consideration](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 2 [Arc Blade](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BBlade%5D) 1 [Conflagrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 
-
-##### Rare (6)
-
-2 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 2 [Thunderblade Charge](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderblade%5D+%5BCharge%5D) 2 [Spellweaver Volute](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BVolute%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20071205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Think+Twice)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiery+Temper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiery+Temper)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ghitu Encampment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Looter il-Kor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sparkspitter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Think Twice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiery Temper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sulfurous Blast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Careful Consideration";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mind Stone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rift Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thunderblade Charge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Spellweaver Volute";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arc Blade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Conflagrate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="throgans_hostile_volute">
+<h2>Throgan's Hostile Volute</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D">Looter il-Kor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkspitter%5D">Sparkspitter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D">Rift Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderblade%5D+%5BCharge%5D">Thunderblade Charge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BBlade%5D">Arc Blade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D">Conflagrate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D">Think Twice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D">Sulfurous Blast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D">Careful Consideration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D">Mind Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BVolute%5D">Spellweaver Volute</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D">Ghitu Encampment</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Thorgan says: " *Massive amounts of card draw - [Careful Consideration](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration), [Think Twice](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice) and [Looter il-Kor](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looter+il-Kor) - thin out your deck and draw you towards other spells while dumping excess lands, [Fiery Temper](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper)s, [Thunderblade Charge](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderblade+Charge)s, more [Think Twice](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice), or even Hostiles into the grave (yes, I actually take advantage of [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility)‘s 3rd line of text, although I'd prefer a more productive discard. At least I don't get decked!).* 
 
@@ -567,101 +370,55 @@ Ben says: If this is a Volute Deck, why aren't there more [Spellweaver Volute](h
 
 ### [Deck #5: Counterburn! (randommaster, 17.1 Tickets)](http://forums.gleemax.com/showpost.php?p=14445778&postcount=37)
 
-#### randommaster's Counterburn
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-3 [Incandescent Soulstoke](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 4 [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 2 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 
-
-##### Sorcery (6)
-
-2 [Disintegrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 4 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Instant (12)
-
-4 [Rune Snag](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 [Delay](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### Land (22)
-
-12 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Island](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-##### Other (3)
-
-3 Aethersnipe 
-
-60 Cards 
-
-##### Blue (12)
-
-4 [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 4 [Rune Snag](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 [Delay](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 
-
-##### Red (23)
-
-3 [Incandescent Soulstoke](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 2 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 2 [Disintegrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Colorless (25)
-
-12 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Island](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 Aethersnipe 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 2 [Disintegrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 
-
-##### 2 (16)
-
-4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Rune Snag](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 [Delay](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### 3 (7)
-
-3 [Incandescent Soulstoke](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 4 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### 5 (4)
-
-4 [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 
-
-##### 6 (2)
-
-2 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-35 Cards 
-
-##### Common (43)
-
-12 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Island](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 3 Aethersnipe 2 [Disintegrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 4 [Rune Snag](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Uncommon (15)
-
-3 [Incandescent Soulstoke](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 4 [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Delay](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 
-
-##### Rare (2)
-
-2 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20071205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incandescent+Soulstoke)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incinerate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Incandescent Soulstoke";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mulldrifter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Smokebraider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Flamekin Harbinger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Disintegrate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rune Snag";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Delay";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rift Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="randommasters_counterburn">
+<h2>randommaster's Counterburn</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D">Incandescent Soulstoke</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D">Mulldrifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D">Smokebraider</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D">Flamekin Harbinger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D">Disintegrate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D">Rift Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D">Rune Snag</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D">Delay</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethersnipe">Aethersnipe</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Randommaster says: " *The strategy for this deck is to play Flamekin Harbringer or [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider) in the early turns and then lead into bigger creatures. The creatures are supported by burn and counterspells. When you drop [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility), either through smokebraider or EoT Soulstoke activation, you can then direct your burn directly at the opponent for lots of hasty elementals. The [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)s can evade most defenders and can quickly lower a player into burn range. There are only two [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility)‘s in the deck because of the four Harbringers amd [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)s that will help you dig through your deck.* 
 
@@ -683,105 +440,60 @@ Ben says: I think this deck is slightly short on mana – only 20 lands that sti
 
 ### [Deck #6: Wild Pair (Buttered Toad, 16.96 tickets)](http://forums.gleemax.com/showpost.php?p=14445792&postcount=38)
 
-#### Buttered\_Toad's Wild Pair
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 2 [Vigor](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 2 [Nova Chaser](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 
-
-##### Sorcery (2)
-
-2 [Hurricane](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 
-
-##### Instant (11)
-
-4 [Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 3 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 
-
-##### Artifact (4)
-
-4 [Prismatic Lens](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### Enchantment (4)
-
-4 [Wild Pair](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BPair%5D) 
-
-##### Land (23)
-
-14 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Red (25)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 2 [Nova Chaser](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 4 [Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 3 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 
-
-##### Green (8)
-
-2 [Vigor](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 2 [Hurricane](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 4 [Wild Pair](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BPair%5D) 
-
-##### Colorless (27)
-
-14 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Prismatic Lens](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-60 Cards 
-
-##### 1 (10)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Hurricane](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 
-
-##### 2 (12)
-
-4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Prismatic Lens](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### 4 (2)
-
-2 [Nova Chaser](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 
-
-##### 5 (3)
-
-3 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 
-
-##### 6 (10)
-
-4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 2 [Vigor](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 4 [Wild Pair](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BPair%5D) 
-
-37 Cards 
-
-##### Common (39)
-
-14 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Prismatic Lens](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### Uncommon (4)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 
-
-##### Rare (17)
-
-4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 2 [Vigor](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 2 [Nova Chaser](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 3 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 2 [Hurricane](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 4 [Wild Pair](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BPair%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20071205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incinerate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beacon+of+Destruction)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smokebraider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Flamekin Harbinger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Smokebraider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Vigor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Nova Chaser";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beacon of Destruction";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hurricane";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wild Pair";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Prismatic Lens";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="buttered_toads_wild_pair">
+<h2>Buttered_Toad's Wild Pair</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D">Flamekin Harbinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D">Smokebraider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D">Vigor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D">Nova Chaser</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D">Hurricane</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D">Beacon of Destruction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D">Prismatic Lens</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BPair%5D">Wild Pair</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Buttered Toad says: " *3/1s sure are fragile... That's why [Vigor](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor) comes in to give [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility) and pals a big hug!* 
 
@@ -793,97 +505,50 @@ Ben says: I'm glad that other people noticed that in addition to [Vigor](https:/
 
 ### [Deck #7: Scryb and Force (King Speen, 29.9 Tickets)](http://forums.gleemax.com/showpost.php?p=14446276&postcount=53)
 
-#### King Speen's eleMental
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-2 [Birds of Paradise](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 2 [Gemhide Sliver](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Scryb Ranger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Spectral Force](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 4 [Timbermare](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimbermare%5D) 3 [Lightning Serpent](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BSerpent%5D) 
-
-##### Sorcery (6)
-
-4 [Harmonize](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 2 [Blaze](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 
-
-##### Instant (4)
-
-4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### Land (23)
-
-3 [Fungal Reaches](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D) 10 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (17)
-
-4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 3 [Lightning Serpent](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BSerpent%5D) 2 [Blaze](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### Green (20)
-
-2 [Birds of Paradise](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 2 [Gemhide Sliver](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 4 [Scryb Ranger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 4 [Spectral Force](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 4 [Timbermare](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimbermare%5D) 4 [Harmonize](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### Colorless (23)
-
-3 [Fungal Reaches](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D) 10 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-2 [Birds of Paradise](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Lightning Serpent](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BSerpent%5D) 2 [Blaze](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 
-
-##### 2 (14)
-
-2 [Gemhide Sliver](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 4 [Scryb Ranger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### 4 (8)
-
-4 [Timbermare](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimbermare%5D) 4 [Harmonize](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### 5 (4)
-
-4 [Spectral Force](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 
-
-##### 6 (4)
-
-4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-37 Cards 
-
-##### Common (30)
-
-10 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Gemhide Sliver](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### Uncommon (13)
-
-3 [Fungal Reaches](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D) 4 [Scryb Ranger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 4 [Harmonize](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 2 [Blaze](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 
-
-##### Rare (17)
-
-2 [Birds of Paradise](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Spectral Force](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 4 [Timbermare](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimbermare%5D) 3 [Lightning Serpent](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BSerpent%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fungal+Reaches)
-
-[Deal Another Hand](https://web.archive.org/web/20071205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemhide+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timbermare)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harmonize)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fungal Reaches";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gemhide Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Scryb Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Smokebraider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spectral Force";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Timbermare";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lightning Serpent";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Harmonize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Blaze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="king_speens_elemental">
+<h2>King Speen's eleMental</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D">Gemhide Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D">Scryb Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D">Smokebraider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D">Spectral Force</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimbermare%5D">Timbermare</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BSerpent%5D">Lightning Serpent</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D">Harmonize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D">Blaze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D">Fungal Reaches</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 King Speen says: "*This version goes more down the elemental route using smokebraiders to power out elemental fat including supercharged lightning serpents. I had some spare tickets so 2 gemhides got upgraded to BoPs."*
 
@@ -891,109 +556,60 @@ Ben says: This deck is capable of pumping out some seriously insane mana early i
 
 ### [Deck #8: Hostility-a-tog (thickasabrick, 28.63 tickets)](http://forums.gleemax.com/showpost.php?p=14446857&postcount=67)
 
-#### thickasabrick's Hostility-a-Tog
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Quirion Dryad](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BDryad%5D) 2 [Vigor](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 3 [Radha, Heir to Keld](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadha,%5D+%5BHeir%5D+%5Bto%5D+%5BKeld%5D) 3 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 
-
-##### Sorcery (8)
-
-4 [Disintegrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 2 [Browbeat](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 2 [Harmonize](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### Instant (4)
-
-4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### Enchantment (4)
-
-4 [Fertile Ground](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 
-
-##### Land (24)
-
-13 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-##### Tribal instant (4)
-
-4 [Tarfire](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-59 Cards 
-
-##### Red (20)
-
-3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 3 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Disintegrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 4 [Tarfire](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 2 [Browbeat](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 
-
-##### Green (12)
-
-4 [Quirion Dryad](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BDryad%5D) 2 [Vigor](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 2 [Harmonize](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Fertile Ground](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 
-
-##### Multi colored (3)
-
-3 [Radha, Heir to Keld](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadha,%5D+%5BHeir%5D+%5Bto%5D+%5BKeld%5D) 
-
-##### Colorless (24)
-
-13 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-59 Cards 
-
-##### 1 (11)
-
-3 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Disintegrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 4 [Tarfire](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-##### 2 (15)
-
-4 [Quirion Dryad](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BDryad%5D) 3 [Radha, Heir to Keld](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadha,%5D+%5BHeir%5D+%5Bto%5D+%5BKeld%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Fertile Ground](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 
-
-##### 3 (2)
-
-2 [Browbeat](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 
-
-##### 4 (2)
-
-2 [Harmonize](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### 6 (5)
-
-2 [Vigor](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-35 Cards 
-
-##### Common (40)
-
-13 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Disintegrate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 4 [Tarfire](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 4 [Fertile Ground](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 
-
-##### Uncommon (11)
-
-4 [Quirion Dryad](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BDryad%5D) 3 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 2 [Browbeat](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 2 [Harmonize](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### Rare (8)
-
-2 [Vigor](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 3 [Radha, Heir to Keld](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadha,%5D+%5BHeir%5D+%5Bto%5D+%5BKeld%5D) 
-
-59 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20071205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fertile+Ground)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarfire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incinerate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Radha%2C+Heir+to+Keld)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Quirion Dryad";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Vigor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Radha, Heir to Keld";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Flamekin Harbinger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Disintegrate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Tarfire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Browbeat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Harmonize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fertile Ground";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="thickasabricks_hostility-a-tog">
+<h2>thickasabrick's Hostility-a-Tog</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (59)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BDryad%5D">Quirion Dryad</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D">Vigor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadha,%5D+%5BHeir%5D+%5Bto%5D+%5BKeld%5D">Radha, Heir to Keld</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D">Flamekin Harbinger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D">Disintegrate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D">Browbeat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D">Harmonize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D">Fertile Ground</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D">Tarfire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Thickasabrick says: " *Looking at the list of available cards I saw an old favorite of mine that no one else has build around: [Quirion Dryad](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Dryad). I've played "Gro" decks in basically every format, and this was a chance to try out a new version.* 
 
@@ -1007,97 +623,53 @@ Ben says: One of the problems with a pure burn deck is that, as mentioned earlie
 
 ### [Deck #9: Storm (ed\_ification, 29.66 tickets)](http://forums.gleemax.com/showpost.php?p=14446993&postcount=71)
 
-#### ed\_ification's Storm
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Grinning Ignus](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BIgnus%5D) 
-
-##### Sorcery (18)
-
-4 [Ignite Memories](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnite%5D+%5BMemories%5D) 4 [Browbeat](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 4 [Rite of Flame](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BFlame%5D) 4 [Arc Blade](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BBlade%5D) 2 [Thunderblade Charge](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderblade%5D+%5BCharge%5D) 
-
-##### Instant (2)
-
-2 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 
-
-##### Artifact (4)
-
-4 [Lotus Bloom](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 
-
-##### Land (21)
-
-21 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (35)
-
-3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Grinning Ignus](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BIgnus%5D) 4 [Ignite Memories](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnite%5D+%5BMemories%5D) 4 [Browbeat](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 4 [Rite of Flame](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BFlame%5D) 2 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 4 [Arc Blade](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BBlade%5D) 2 [Thunderblade Charge](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderblade%5D+%5BCharge%5D) 
-
-##### Colorless (25)
-
-21 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Lotus Bloom](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Rite of Flame](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BFlame%5D) 
-
-##### 2 (4)
-
-4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 
-
-##### 3 (10)
-
-4 [Grinning Ignus](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BIgnus%5D) 4 [Browbeat](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 2 [Thunderblade Charge](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderblade%5D+%5BCharge%5D) 
-
-##### 5 (10)
-
-4 [Ignite Memories](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnite%5D+%5BMemories%5D) 2 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 4 [Arc Blade](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BBlade%5D) 
-
-##### 6 (3)
-
-3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-35 Cards 
-
-##### Common (29)
-
-21 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Rite of Flame](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BFlame%5D) 
-
-##### Uncommon (20)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Grinning Ignus](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BIgnus%5D) 4 [Ignite Memories](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnite%5D+%5BMemories%5D) 4 [Browbeat](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 4 [Arc Blade](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BBlade%5D) 
-
-##### Rare (11)
-
-3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Lotus Bloom](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 2 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 2 [Thunderblade Charge](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderblade%5D+%5BCharge%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20071205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hostility)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grinning+Ignus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smokebraider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rite+of+Flame)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Browbeat)
-
-a:12:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"21";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Flamekin Harbinger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Smokebraider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grinning Ignus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lotus Bloom";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ignite Memories";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Browbeat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rite of Flame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beacon of Destruction";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arc Blade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thunderblade Charge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="ed_ifications_storm">
+<h2>ed_ification's Storm</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D">Flamekin Harbinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D">Smokebraider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BIgnus%5D">Grinning Ignus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnite%5D+%5BMemories%5D">Ignite Memories</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D">Browbeat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BFlame%5D">Rite of Flame</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BBlade%5D">Arc Blade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderblade%5D+%5BCharge%5D">Thunderblade Charge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D">Beacon of Destruction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D">Lotus Bloom</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="21"><span class="archive-deck-quantity">21</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Ed\_ification says: " *How it performs: With a nuts draw, the deck can manage a turn 1 [Ignite Memories](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ignite+Memories) kill ([Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), 3 [Rite of Flame](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Flame), [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider), Ignite), which got me pretty excited since I rarely design decks to do so (I play mostly casual).* 
 
@@ -1111,97 +683,52 @@ Ben says: If you're going with the storm route, you might want to consider [Pyro
 
 ### [Deck #10: Elemental Beatdown (jerubbaal07, 23.6 tickets)](http://forums.gleemax.com/showpost.php?p=14447236&postcount=75)
 
-#### jerubbaal07's Elemental Beatdown
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Flamekin Bladewhirl](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BBladewhirl%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Inner-Flame Acolyte](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner-Flame%5D+%5BAcolyte%5D) 4 [Nova Chaser](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-##### Instant (8)
-
-4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Artifact (4)
-
-4 [Lotus Bloom](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 
-
-##### Land (20)
-
-20 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Tribal instant (4)
-
-4 [Tarfire](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-60 Cards 
-
-##### Red (36)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Flamekin Bladewhirl](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BBladewhirl%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Inner-Flame Acolyte](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner-Flame%5D+%5BAcolyte%5D) 4 [Nova Chaser](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Tarfire](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-##### Colorless (24)
-
-20 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Lotus Bloom](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 
-
-60 Cards 
-
-##### 1 (16)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Flamekin Bladewhirl](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BBladewhirl%5D) 4 [Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Tarfire](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-##### 2 (8)
-
-4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### 3 (4)
-
-4 [Inner-Flame Acolyte](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner-Flame%5D+%5BAcolyte%5D) 
-
-##### 4 (4)
-
-4 [Nova Chaser](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 
-
-##### 6 (4)
-
-4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-36 Cards 
-
-##### Common (40)
-
-20 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Inner-Flame Acolyte](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner-Flame%5D+%5BAcolyte%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Tarfire](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-##### Uncommon (8)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Flamekin Bladewhirl](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BBladewhirl%5D) 
-
-##### Rare (12)
-
-4 [Nova Chaser](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 4 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Lotus Bloom](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20071205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamekin+Bladewhirl)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smokebraider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarfire)
-
-a:11:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Flamekin Harbinger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Flamekin Bladewhirl";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Smokebraider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Inner-Flame Acolyte";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Nova Chaser";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Tarfire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lotus Bloom";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="jerubbaals_elemental_beatdown">
+<h2>jerubbaal07's Elemental Beatdown</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D">Flamekin Harbinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BBladewhirl%5D">Flamekin Bladewhirl</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D">Smokebraider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner-Flame%5D+%5BAcolyte%5D">Inner-Flame Acolyte</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D">Nova Chaser</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D">Lotus Bloom</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D">Tarfire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Jerubbaal07 says: " *Hurrah for 4-ofs. The deck attempts to go big turn 4 when the bloom comes off, allowing you to both play hostility and burn spells in the same turn. Otherwise, the deck has plenty of early game and good beats. Try doing something like turn 3 [Nova Chaser](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nova+Chaser) off [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider), then evoke the Acolyte. Good times. The Harbinger is obscene with the chaser, you can basically play all the Chasers in your deck, if your opponent keeps answering him. I'd ideally like to be packing more burn, but none of it is efficient enough to cast on the same turn as [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility). If [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility) sticks around for more than a turn, you're winning anyway. The only exciting tech which I really like is the Bloom, which accounts for most of the deck's tickets. I think it really makes the deck more explosive without sacrificing the early game* ."
 
@@ -1209,109 +736,60 @@ Ben says: This one is just pure beatdown from turn one onwards. I'd probably lik
 
 ### [Deck #11: X-Burn (Blacker Lotus, 26.77 tickets)](http://forums.gleemax.com/showpost.php?p=14448502&postcount=105)
 
-#### blacker\_lotus's X-Burn
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Seedborn Muse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 
-
-##### Sorcery (14)
-
-4 [Blaze](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 3 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 3 [Harmonize](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### Instant (4)
-
-4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### Artifact (4)
-
-4 [Gauntlet of Might](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BMight%5D) 
-
-##### Enchantment (8)
-
-4 [Fertile Ground](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 4 [Upwelling](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpwelling%5D) 
-
-##### Land (23)
-
-2 [Karplusan Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 11 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Red (14)
-
-3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Blaze](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 3 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Green (19)
-
-4 [Seedborn Muse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 4 [Fertile Ground](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 4 [Upwelling](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpwelling%5D) 3 [Harmonize](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### Colorless (27)
-
-2 [Karplusan Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 11 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Gauntlet of Might](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BMight%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Blaze](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 
-
-##### 2 (8)
-
-4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Fertile Ground](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 
-
-##### 3 (7)
-
-4 [Search for Tomorrow](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 3 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### 4 (11)
-
-4 [Gauntlet of Might](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BMight%5D) 4 [Upwelling](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpwelling%5D) 3 [Harmonize](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### 5 (4)
-
-4 [Seedborn Muse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 
-
-##### 6 (3)
-
-3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-37 Cards 
-
-##### Common (36)
-
-2 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 11 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 4 [Fertile Ground](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 3 [Rift Bolt](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Uncommon (7)
-
-4 [Blaze](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 3 [Harmonize](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### Rare (17)
-
-2 [Karplusan Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Seedborn Muse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 4 [Gauntlet of Might](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BMight%5D) 4 [Upwelling](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpwelling%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karplusan+Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20071205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fertile+Ground)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harmonize)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rift+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blaze)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harmonize)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Karplusan Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Seedborn Muse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gauntlet of Might";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Blaze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Search for Tomorrow";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fertile Ground";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Upwelling";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rift Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Harmonize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="blacker_lotuss_x-burn">
+<h2>blacker_lotus's X-Burn</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D">Seedborn Muse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D">Blaze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D">Search for Tomorrow</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D">Rift Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D">Harmonize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BMight%5D">Gauntlet of Might</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D">Fertile Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpwelling%5D">Upwelling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D">Karplusan Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Blacker Lotus says: " *The deck abuses the interaction between Seedborn muse + [Upwelling](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upwelling), using [Gauntlet of Power](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet+of+Power) to power up the mana and make a big blaze. actually, it doesn't need to be a so big blaze, because hostility will make all the damage into creatures.* 
 
@@ -1321,101 +799,52 @@ Ben says: This is the type of deck that can go from being wrecked to winning the
 
 ### [Deck #12: Pickles Lock (Spongy\_Pengwin, 29.6 Tickets)](http://forums.gleemax.com/showpost.php?p=14449046&postcount=114)
 
-#### Spongy\_Pengwin's Pickles Lock
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-1 [Ashling the Pilgrim](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshling%5D+%5Bthe%5D+%5BPilgrim%5D) 4 [Incandescent Soulstoke](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 4 [Vesuvan Shapeshifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 1 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 2 [Brine Elemental](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 1 [Nova Chaser](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 
-
-##### Instant (10)
-
-2 [Familiar's Ruse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFamiliar%5D+%5BRuse%5D) 4 [Rune Snag](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### Land (24)
-
-10 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Island](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-##### Other (1)
-
-1 Aethersnipe 
-
-60 Cards 
-
-##### Blue (16)
-
-4 [Vesuvan Shapeshifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 2 [Brine Elemental](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 4 [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 2 [Familiar's Ruse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFamiliar%5D+%5BRuse%5D) 4 [Rune Snag](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 
-
-##### Red (19)
-
-1 [Ashling the Pilgrim](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshling%5D+%5Bthe%5D+%5BPilgrim%5D) 4 [Incandescent Soulstoke](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 1 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 1 [Nova Chaser](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### Colorless (25)
-
-10 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Island](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 Aethersnipe 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 
-
-##### 2 (15)
-
-1 [Ashling the Pilgrim](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshling%5D+%5Bthe%5D+%5BPilgrim%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 2 [Familiar's Ruse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFamiliar%5D+%5BRuse%5D) 4 [Rune Snag](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### 3 (4)
-
-4 [Incandescent Soulstoke](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 
-
-##### 4 (1)
-
-1 [Nova Chaser](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 
-
-##### 5 (8)
-
-4 [Vesuvan Shapeshifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 4 [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 
-
-##### 6 (3)
-
-1 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 2 [Brine Elemental](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 
-
-35 Cards 
-
-##### Common (37)
-
-10 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Island](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 1 Aethersnipe 4 [Rune Snag](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### Uncommon (16)
-
-4 [Incandescent Soulstoke](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 2 [Brine Elemental](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 4 [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 2 [Familiar's Ruse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFamiliar%5D+%5BRuse%5D) 
-
-##### Rare (7)
-
-1 [Ashling the Pilgrim](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshling%5D+%5Bthe%5D+%5BPilgrim%5D) 4 [Vesuvan Shapeshifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 1 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Nova Chaser](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20071205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulldrifter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashling+the+Pilgrim)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamekin+Harbinger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rune+Snag)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ashling the Pilgrim";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Incandescent Soulstoke";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Vesuvan Shapeshifter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Smokebraider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Brine Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Flamekin Harbinger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mulldrifter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Nova Chaser";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Familiar's Ruse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rune Snag";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="spongy_pengwins_pickles_lock">
+<h2>Spongy_Pengwin's Pickles Lock</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshling%5D+%5Bthe%5D+%5BPilgrim%5D">Ashling the Pilgrim</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D">Incandescent Soulstoke</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D">Vesuvan Shapeshifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D">Smokebraider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D">Brine Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D">Flamekin Harbinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D">Mulldrifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D">Nova Chaser</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFamiliar%5D+%5BRuse%5D">Familiar's Ruse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D">Rune Snag</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethersnipe">Aethersnipe</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Spongy\_Pengwin says: " *This deck works by killing with either [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility) / [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) the [Brine Elemental](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental) / [Vesuvan Shapeshifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter) combo (edit: I'm surprised I haven't seen anyone use the Pickles lock yet). Even though this is mainly a control deck, each kill can come out as early as turn four with the help of [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamekin+Harbinger), [Smokebraider](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider), and/or [Incandescent Soulstoke](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incandescent+Soulstoke). [Flamekin Harbinger](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamekin+Harbinger) can also fetch a singleton copy of Ashling for board sweeping (of, say, unblockable creautures), [Nova Chaser](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nova+Chaser) against decks with no spot removal (it's just nuts with the harbinger to champion), or AEthersnipe for permanent removal. [Mulldrifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)s give you four copies of card drawing while [Rune Snag](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune+Snag) and [Familiar's Ruse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Familiar%27s+Ruse) stall for time. [Familiar's Ruse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Familiar%27s+Ruse) as well as [Vesuvan Shapeshifter](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter) are great with CIP creatures. They let you do any number of things including drawing extra cards, returning and countering extra permanents, or simply pumping your elementals further with the Soulstoke. The deck has a variety of synergies among CIP effects, elementals, and tutors, and these make it very versatile."* 
 
@@ -1423,101 +852,57 @@ Ben says: I threw in the [Brine Elemental](https://web.archive.org/web/200712050
 
 ### [Deck #13: Braid of Fire Upkeep (Rallius, 29.81 tickets)](http://forums.gleemax.com/showpost.php?p=14450461&postcount=139)
 
-#### Rallius's Braid of Fire
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-4 [Ashling the Pilgrim](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshling%5D+%5Bthe%5D+%5BPilgrim%5D) 3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-##### Sorcery (3)
-
-3 [Molten Disaster](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 
-
-##### Instant (19)
-
-4 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 2 [Squall Line](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Lash Out](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 2 [Sudden Impact](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BImpact%5D) 3 [Sudden Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 
-
-##### Enchantment (8)
-
-4 [Rites of Flourishing](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BFlourishing%5D) 4 [Braid of Fire](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraid%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Land (23)
-
-4 [Fungal Reaches](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 9 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Ghitu Encampment](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D) 
-
-60 Cards 
-
-##### Red (31)
-
-4 [Ashling the Pilgrim](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshling%5D+%5Bthe%5D+%5BPilgrim%5D) 3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Braid of Fire](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraid%5D+%5Bof%5D+%5BFire%5D) 4 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 3 [Molten Disaster](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Lash Out](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 2 [Sudden Impact](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BImpact%5D) 3 [Sudden Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 
-
-##### Green (6)
-
-4 [Rites of Flourishing](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BFlourishing%5D) 2 [Squall Line](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 
-
-##### Colorless (23)
-
-4 [Fungal Reaches](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 9 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Ghitu Encampment](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D) 
-
-60 Cards 
-
-##### 2 (24)
-
-4 [Ashling the Pilgrim](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshling%5D+%5Bthe%5D+%5BPilgrim%5D) 4 [Braid of Fire](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraid%5D+%5Bof%5D+%5BFire%5D) 2 [Squall Line](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 3 [Molten Disaster](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Lash Out](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 3 [Sudden Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 
-
-##### 3 (4)
-
-4 [Rites of Flourishing](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BFlourishing%5D) 
-
-##### 4 (2)
-
-2 [Sudden Impact](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BImpact%5D) 
-
-##### 5 (4)
-
-4 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 
-
-##### 6 (3)
-
-3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-37 Cards 
-
-##### Common (23)
-
-3 [Terramorphic Expanse](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 9 [Mountain](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Forest](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Incinerate](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Lash Out](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 
-
-##### Uncommon (13)
-
-4 [Fungal Reaches](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D) 4 [Ghitu Encampment](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D) 2 [Sudden Impact](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BImpact%5D) 3 [Sudden Shock](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 
-
-##### Rare (24)
-
-4 [Ashling the Pilgrim](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshling%5D+%5Bthe%5D+%5BPilgrim%5D) 3 [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Rites of Flourishing](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BFlourishing%5D) 4 [Braid of Fire](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraid%5D+%5Bof%5D+%5BFire%5D) 4 [Beacon of Destruction](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 2 [Squall Line](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 3 [Molten Disaster](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fungal+Reaches)
-
-[Deal Another Hand](https://web.archive.org/web/20071205000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashling+the+Pilgrim)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lash+Out)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Braid+of+Fire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fungal+Reaches)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fungal Reaches";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ghitu Encampment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ashling the Pilgrim";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Rites of Flourishing";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Braid of Fire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beacon of Destruction";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Squall Line";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Molten Disaster";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Lash Out";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sudden Impact";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sudden Shock";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="ralliuss_braid_of_fire">
+<h2>Rallius's Braid of Fire</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshling%5D+%5Bthe%5D+%5BPilgrim%5D">Ashling the Pilgrim</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D">Molten Disaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D">Beacon of Destruction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D">Squall Line</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D">Lash Out</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BImpact%5D">Sudden Impact</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D">Sudden Shock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BFlourishing%5D">Rites of Flourishing</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraid%5D+%5Bof%5D+%5BFire%5D">Braid of Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BReaches%5D">Fungal Reaches</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D">Ghitu Encampment</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Rallius says: " *This deck attemps to gain an advantage by having an arsenal of instant speed spells at the player's disposal that can be utilized at a minimal tempo cost via 4 braids of fire. What, you say that braid of fire has just as good of a chance to kill its owner as it does enable that individual to do something effective? Well, there are several mana sink outlets to avoid burn. Ghitu encampment can be repeatedly activated to become a creature many times over. You can grab 0 mana from fungal reaches as many times as your heart desires. Lastly, it can be used to pump ashling, as he can quickly get out of control gaining 2 +1/+1 counters both on your turn and your opponent's. Ashling can also be a solid defender and strong finisher after you've expended all of your direct damage. [Hostility](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility) will shine in combination with any of your 22 spells that can potentially deal dome damage. If using all of that potential mana still has anyone concerned, then you can rely on drawing beacons with some amount of consistency as they reshuffle after use and you're drawing two cards a turn with rites of flourishing. [Squall](https://web.archive.org/web/20071205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squall) line can be an effective finisher with your upkeep mana, and several split second spells lend the deck some versatility against control. Rites of flourishing, along with braid of fire, are perhaps the most important cards for this deck's success. I originally began deck design using howling mines, but decided to omit them as a result of not being able to resolve a personal conflict of spending a third of my available fiscal resources on a playset of howling mines (2.5 each). It doesn't hurt that it enables useful, split-second molten disasters and plays involving hostility that much quicker as a virtue of dropping lands at an increased pace. I found lash out to be a solid contributer as approx. 38% you're also dealing dome damage that will trigger hostility."* 
 

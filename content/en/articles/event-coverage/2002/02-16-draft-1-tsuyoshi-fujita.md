@@ -65,102 +65,61 @@ When he cracked his *Torment*, Fujita saw Chainer staring back at him. He shook 
 
 After a third-pick [Deep Analysis](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) things went downhill fast. He ended up with a stack of Liquifies. [Stern Judge](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stern+Judge) was the only pick of note. He spent most of pack three just shaking his head in bemusement. He kept on shaking through construction, where he stitched together this monstroity. He was not confident in his chances.
 
-#### Tsuyoshi Fujita
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-1 [Aven Flock](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFlock%5D) 1 [Blessed Orator](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BOrator%5D) 1 [Aven Fisher](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFisher%5D) 1 [Puppeteer](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 
-
-##### Sorcery (2)
-
-1 [Concentrate](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcentrate%5D) 1 [Deep Analysis](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 
-
-##### Instant (6)
-
-1 [Rites of Refusal](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BRefusal%5D) 1 [Moment's Peace](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 2 [Refresh](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefresh%5D) 1 [Liquify](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiquify%5D) 1 [Obsessive Search](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 
-
-##### Enchantment (2)
-
-1 [Think Tank](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTank%5D) 1 [Seton's Desire](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BDesire%5D) 
-
-##### Land (16)
-
-7 [Forest](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Other (2)
-
-1 Odyssey block Booster Draft 1 Far Wandering 
-
-32 Cards 
-
-##### White (2)
-
-1 [Aven Flock](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFlock%5D) 1 [Blessed Orator](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BOrator%5D) 
-
-##### Blue (8)
-
-1 [Aven Fisher](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFisher%5D) 1 [Puppeteer](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 1 [Concentrate](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcentrate%5D) 1 [Rites of Refusal](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BRefusal%5D) 1 [Think Tank](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTank%5D) 1 [Deep Analysis](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 1 [Liquify](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiquify%5D) 1 [Obsessive Search](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 
-
-##### Green (4)
-
-1 [Moment's Peace](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 2 [Refresh](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefresh%5D) 1 [Seton's Desire](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BDesire%5D) 
-
-##### Colorless (18)
-
-1 Odyssey block Booster Draft 7 [Forest](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 Far Wandering 
-
-32 Cards 
-
-##### 1 (1)
-
-1 [Obsessive Search](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 
-
-##### 2 (2)
-
-1 [Rites of Refusal](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BRefusal%5D) 1 [Moment's Peace](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 
-
-##### 3 (6)
-
-1 [Puppeteer](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 1 [Think Tank](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTank%5D) 2 [Refresh](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefresh%5D) 1 [Seton's Desire](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BDesire%5D) 1 [Liquify](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiquify%5D) 
-
-##### 4 (4)
-
-1 [Blessed Orator](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BOrator%5D) 1 [Aven Fisher](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFisher%5D) 1 [Concentrate](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcentrate%5D) 1 [Deep Analysis](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 
-
-##### 5 (1)
-
-1 [Aven Flock](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFlock%5D) 
-
-14 Cards 
-
-##### Common (28)
-
-1 Odyssey block Booster Draft 7 [Forest](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Aven Flock](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFlock%5D) 1 [Aven Fisher](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFisher%5D) 1 [Rites of Refusal](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BRefusal%5D) 1 [Moment's Peace](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 2 [Refresh](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefresh%5D) 1 [Seton's Desire](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BDesire%5D) 1 [Deep Analysis](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 1 [Liquify](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiquify%5D) 1 [Obsessive Search](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 1 Far Wandering 
-
-##### Uncommon (4)
-
-1 [Blessed Orator](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BOrator%5D) 1 [Puppeteer](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 1 [Concentrate](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcentrate%5D) 1 [Think Tank](https://web.archive.org/web/20020216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTank%5D) 
-
-32 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Odyssey+block+Booster+Draft)
-
-[Deal Another Hand](https://web.archive.org/web/20020216000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Refresh)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blessed+Orator)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Aven Flock";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blessed Orator";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Aven Fisher";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Puppeteer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Concentrate";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rites of Refusal";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Think Tank";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Moment's Peace";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Refresh";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Seton's Desire";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Deep Analysis";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Liquify";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Obsessive Search";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}}
+<section class="archive-deck" data-deck id="tsuyoshi_fujita">
+<h2>Tsuyoshi Fujita</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (32)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFlock%5D">Aven Flock</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BOrator%5D">Blessed Orator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFisher%5D">Aven Fisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D">Puppeteer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcentrate%5D">Concentrate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D">Deep Analysis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BRefusal%5D">Rites of Refusal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D">Moment's Peace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefresh%5D">Refresh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiquify%5D">Liquify</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D">Obsessive Search</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTank%5D">Think Tank</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BDesire%5D">Seton's Desire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Odyssey+block+Booster+Draft">Odyssey block Booster Draft</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Far+Wandering">Far Wandering</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

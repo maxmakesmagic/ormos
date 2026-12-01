@@ -155,108 +155,71 @@ These days, who has that kind of time? Might as well go as fast as possible to s
 
 Will we see more of this deck in [Detroit](https://web.archive.org/web/20160303000000/http://magic.wizards.com/en/premierplay/grandprix/fact-sheet-gpdet16)? Maybe in [Melbourne](https://web.archive.org/web/20160303000000/http://magic.wizards.com/en/premierplay/grandprix/fact-sheet-gpmel16)? Could it blossom in [Bologna](/en/events/2016/gpbol16/grand-prix-bologna-2016-fact-sheet)? We'll find out this weekend!
 
-#### Charmed\_Life's Scapeshift—5-0 Modern League
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-3 [Courser of Kruphix](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Primeval Titan](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BTitan%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### Sorcery (13)
-
-4 [Scapeshift](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScapeshift%5D) 2 [Explore](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplore%5D) 2 [Farseek](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 1 [Primal Command](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BCommand%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 
-
-##### Instant (5)
-
-1 [Beast Within](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BWithin%5D) 4 [Lightning Bolt](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Enchantment (4)
-
-4 [Khalni Heart Expedition](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BHeart%5D+%5BExpedition%5D) 
-
-##### Land (27)
-
-4 [Cinder Glade](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 3 [Forest](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Stomping Ground](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Valakut, the Molten Pinnacle](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut,%5D+%5Bthe%5D+%5BMolten%5D+%5BPinnacle%5D) 2 [Windswept Heath](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 4 [Wooded Foothills](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Beast Within](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BWithin%5D) 2 [Ancient Grudge](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 3 [Anger of the Gods](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 2 [Crumble to Dust](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumble%5D+%5Bto%5D+%5BDust%5D) 1 [Nature's Claim](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BClaim%5D) 1 [Obstinate Baloth](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObstinate%5D+%5BBaloth%5D) 2 [Sudden Shock](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 2 [Tormod's Crypt](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 
-
-##### Red (11)
-
-4 [Lightning Bolt](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Ancient Grudge](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 3 [Anger of the Gods](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 2 [Sudden Shock](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 
-
-##### Green (33)
-
-4 [Scapeshift](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScapeshift%5D) 3 [Courser of Kruphix](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Primeval Titan](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BTitan%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 2 [Explore](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplore%5D) 2 [Farseek](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 1 [Primal Command](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BCommand%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 3 [Beast Within](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BWithin%5D) 4 [Khalni Heart Expedition](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BHeart%5D+%5BExpedition%5D) 1 [Nature's Claim](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BClaim%5D) 1 [Obstinate Baloth](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObstinate%5D+%5BBaloth%5D) 
-
-##### Colorless (31)
-
-4 [Cinder Glade](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 3 [Forest](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Stomping Ground](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Valakut, the Molten Pinnacle](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut,%5D+%5Bthe%5D+%5BMolten%5D+%5BPinnacle%5D) 2 [Windswept Heath](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 4 [Wooded Foothills](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 2 [Crumble to Dust](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumble%5D+%5Bto%5D+%5BDust%5D) 2 [Tormod's Crypt](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 
-
-75 Cards 
-
-##### 1 (5)
-
-4 [Lightning Bolt](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 1 [Nature's Claim](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BClaim%5D) 
-
-##### 2 (16)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 2 [Explore](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplore%5D) 2 [Farseek](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 4 [Khalni Heart Expedition](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BHeart%5D+%5BExpedition%5D) 2 [Ancient Grudge](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 2 [Sudden Shock](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 
-
-##### 3 (13)
-
-3 [Courser of Kruphix](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 3 [Beast Within](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BWithin%5D) 3 [Anger of the Gods](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 
-
-##### 4 (7)
-
-4 [Scapeshift](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScapeshift%5D) 2 [Crumble to Dust](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumble%5D+%5Bto%5D+%5BDust%5D) 1 [Obstinate Baloth](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObstinate%5D+%5BBaloth%5D) 
-
-##### 5 (1)
-
-1 [Primal Command](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BCommand%5D) 
-
-##### 6 (4)
-
-4 [Primeval Titan](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BTitan%5D) 
-
-46 Cards 
-
-##### Common (30)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 2 [Explore](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplore%5D) 2 [Farseek](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 4 [Khalni Heart Expedition](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BHeart%5D+%5BExpedition%5D) 3 [Forest](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Ancient Grudge](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 1 [Nature's Claim](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BClaim%5D) 
-
-##### Uncommon (13)
-
-3 [Beast Within](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BWithin%5D) 4 [Lightning Bolt](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Crumble to Dust](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumble%5D+%5Bto%5D+%5BDust%5D) 2 [Sudden Shock](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 2 [Tormod's Crypt](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 
-
-##### Rare (16)
-
-4 [Scapeshift](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScapeshift%5D) 3 [Courser of Kruphix](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 1 [Primal Command](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BCommand%5D) 4 [Valakut, the Molten Pinnacle](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut,%5D+%5Bthe%5D+%5BMolten%5D+%5BPinnacle%5D) 3 [Anger of the Gods](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 1 [Obstinate Baloth](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObstinate%5D+%5BBaloth%5D) 
-
-##### Mythic (16)
-
-4 [Primeval Titan](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BTitan%5D) 4 [Cinder Glade](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 2 [Stomping Ground](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 2 [Windswept Heath](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 4 [Wooded Foothills](https://web.archive.org/web/20160303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift)
-
-[Deal Another Hand](https://web.archive.org/web/20160303000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Courser+of+Kruphix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Farseek)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="charmed_lifes_scapeshift-_modern_league">
+<h2>Charmed_Life's Scapeshift—5-0 Modern League</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BTitan%5D">Primeval Titan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScapeshift%5D">Scapeshift</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplore%5D">Explore</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D">Farseek</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BCommand%5D">Primal Command</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D">Search for Tomorrow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BWithin%5D">Beast Within</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BHeart%5D+%5BExpedition%5D">Khalni Heart Expedition</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D">Cinder Glade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut,%5D+%5Bthe%5D+%5BMolten%5D+%5BPinnacle%5D">Valakut, the Molten Pinnacle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BWithin%5D">Beast Within</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D">Ancient Grudge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D">Anger of the Gods</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumble%5D+%5Bto%5D+%5BDust%5D">Crumble to Dust</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BClaim%5D">Nature's Claim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObstinate%5D+%5BBaloth%5D">Obstinate Baloth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D">Sudden Shock</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D">Tormod's Crypt</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

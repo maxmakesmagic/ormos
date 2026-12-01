@@ -88,7 +88,58 @@ render_recovery:
 ---
 OK so here's the scenario. You've played a blinder and you're lying in tenth place going into the final draft. You know you need a minimum of 2-1 to make the top eight. After building your deck with the best cards available to you this is the list you come up with. The question is would you feel comfortable of your chances?
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg">&#10;    </td>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td colspan="3">&#10;            <p>&#10;              <b>&#10;                &#10;                  Kai Budde&#10;                &#10;              </b>&#10;              <br></p>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;        </td></tr>&#10;        <tr>&#10;          <td colspan="2">&#10;            <b>Main Deck</b>&#10;          </td>&#10;          <td>&#10;            <b>Sideboard</b>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>&#10;            <pre>              &#10;                &#10;8 <a>Forest</a>&#10;6 <a>Island</a>&#10;1 <a>Mountain</a>&#10;1 <a>Plains</a>&#10;1 <a>Timberland Ruins</a>&#10;                <br>&#10;                &#10;1 <a>Hallowed Healer</a>&#10;1 <a>Aven Fisher</a>&#10;1 <a>Balshan Griffin</a>&#10;1 <a>Bomb Squad</a>&#10;1 <a>Cartographer</a>&#10;1 <a>Diligent Farmhand</a>&#10;1 <a>Krosan Archer</a>&#10;1 <a>Krosan Avenger</a>&#10;1 <a>Metamorphic Wurm</a>&#10;1 <a>Possessed Aven</a>&#10;2 <a>Basking Rootwalla</a>&#10;1 <a>Centaur Veteran</a>&#10;1 <a>Krosan Restorer</a>&#10;1 <a>Nantuko Blightcutter</a>&#10;              &#10;            </pre>&#10;          </td>&#10;          <td>&#10;            <pre>              &#10;                &#10;1 <a>Skycloud Egg</a>&#10;1 <a>Shelter</a>&#10;1 <a>Repel</a>&#10;1 <a>Rites of Spring</a>&#10;1 <a>Roar of the Wurm</a>&#10;1 <a>Circular Logic</a>&#10;1 <a>Ghostly Wings</a>&#10;1 <a>Acorn Harvest</a>&#10;              &#10;            </pre>&#10;          </td>&#10;          <td>&#10;            <pre>              &#10;                &#10;              &#10;            </pre>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Kai Budde</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Timberland+Ruins">Timberland Ruins</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Healer">Hallowed Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aven+Fisher">Aven Fisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Balshan+Griffin">Balshan Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bomb+Squad">Bomb Squad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cartographer">Cartographer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Diligent+Farmhand">Diligent Farmhand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Archer">Krosan Archer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Avenger">Krosan Avenger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Metamorphic+Wurm">Metamorphic Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Possessed+Aven">Possessed Aven</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basking+Rootwalla">Basking Rootwalla</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Centaur+Veteran">Centaur Veteran</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Restorer">Krosan Restorer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nantuko+Blightcutter">Nantuko Blightcutter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skycloud+Egg">Skycloud Egg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shelter">Shelter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Repel">Repel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rites+of+Spring">Rites of Spring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roar+of+the+Wurm">Roar of the Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circular+Logic">Circular Logic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghostly+Wings">Ghostly Wings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Acorn+Harvest">Acorn Harvest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 If you're anyone except Kai Budde then probably not and he wasn't particularly happy either.
 

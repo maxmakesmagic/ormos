@@ -101,93 +101,52 @@ This deck's ability to be competitive is heavily dependent on the metagame. If p
 
 Without further ado, here's my latest build:
 
-#### New York Eggs
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (14)
-
-4 [Preordain](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 4 [Reshape](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReshape%5D) 4 [Edge of Autumn](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5BAutumn%5D) 2 [Ponder](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### Instant (9)
-
-4 [Second Sunrise](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BSunrise%5D) 4 [Noxious Revival](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BRevival%5D) 1 [Reclaim](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaim%5D) 
-
-##### Artifact (22)
-
-4 [Chromatic Star](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Chromatic Sphere](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Conjurer's Bauble](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConjurer%5D+%5BBauble%5D) 4 [Lotus Bloom](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 1 [Pyrite Spellbomb](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 1 [Sunbeam Spellbomb](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunbeam%5D+%5BSpellbomb%5D) 4 [Elsewhere Flask](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElsewhere%5D+%5BFlask%5D) 
-
-##### Land (15)
-
-4 [Ghost Quarter](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 11 [Island](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### White (4)
-
-4 [Second Sunrise](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BSunrise%5D) 
-
-##### Blue (10)
-
-4 [Preordain](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 4 [Reshape](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReshape%5D) 2 [Ponder](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### Green (9)
-
-4 [Noxious Revival](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BRevival%5D) 1 [Reclaim](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaim%5D) 4 [Edge of Autumn](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5BAutumn%5D) 
-
-##### Colorless (37)
-
-4 [Ghost Quarter](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 11 [Island](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Chromatic Star](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Chromatic Sphere](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Conjurer's Bauble](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConjurer%5D+%5BBauble%5D) 4 [Lotus Bloom](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 1 [Pyrite Spellbomb](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 1 [Sunbeam Spellbomb](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunbeam%5D+%5BSpellbomb%5D) 4 [Elsewhere Flask](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElsewhere%5D+%5BFlask%5D) 
-
-60 Cards 
-
-##### 1 (25)
-
-4 [Preordain](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 4 [Chromatic Star](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Chromatic Sphere](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Conjurer's Bauble](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConjurer%5D+%5BBauble%5D) 1 [Pyrite Spellbomb](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 1 [Sunbeam Spellbomb](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunbeam%5D+%5BSpellbomb%5D) 4 [Noxious Revival](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BRevival%5D) 1 [Reclaim](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaim%5D) 2 [Ponder](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### 2 (12)
-
-4 [Elsewhere Flask](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElsewhere%5D+%5BFlask%5D) 4 [Reshape](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReshape%5D) 4 [Edge of Autumn](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5BAutumn%5D) 
-
-##### 3 (4)
-
-4 [Second Sunrise](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BSunrise%5D) 
-
-41 Cards 
-
-##### Common (40)
-
-11 [Island](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Preordain](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 4 [Chromatic Star](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Chromatic Sphere](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Conjurer's Bauble](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConjurer%5D+%5BBauble%5D) 1 [Pyrite Spellbomb](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 1 [Sunbeam Spellbomb](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunbeam%5D+%5BSpellbomb%5D) 4 [Elsewhere Flask](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElsewhere%5D+%5BFlask%5D) 1 [Reclaim](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaim%5D) 4 [Edge of Autumn](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5BAutumn%5D) 2 [Ponder](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### Uncommon (8)
-
-4 [Ghost Quarter](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 4 [Noxious Revival](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BRevival%5D) 
-
-##### Rare (12)
-
-4 [Lotus Bloom](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 4 [Reshape](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReshape%5D) 4 [Second Sunrise](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BSunrise%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghost+Quarter)
-
-[Deal Another Hand](https://web.archive.org/web/20110817000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reshape)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Bloom)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reshape)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Second+Sunrise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noxious+Revival)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ghost Quarter";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Preordain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chromatic Star";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chromatic Sphere";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Conjurer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lotus Bloom";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Pyrite Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sunbeam Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Elsewhere Flask";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Reshape";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Second Sunrise";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Noxious Revival";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Reclaim";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Edge of Autumn";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="new_york_eggs">
+<h2>New York Eggs</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D">Preordain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReshape%5D">Reshape</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5BAutumn%5D">Edge of Autumn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BSunrise%5D">Second Sunrise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BRevival%5D">Noxious Revival</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaim%5D">Reclaim</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D">Chromatic Star</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D">Chromatic Sphere</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConjurer%5D+%5BBauble%5D">Conjurer's Bauble</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D">Lotus Bloom</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D">Pyrite Spellbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunbeam%5D+%5BSpellbomb%5D">Sunbeam Spellbomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElsewhere%5D+%5BFlask%5D">Elsewhere Flask</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D">Ghost Quarter</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

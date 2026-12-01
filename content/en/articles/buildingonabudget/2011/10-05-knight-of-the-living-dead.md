@@ -97,93 +97,54 @@ I started to think about it, and I quickly realized that [Phyrexian Crusader](ht
 
 Let's start with a decklist that tries to make full, flavorful use of [Phyrexian Crusader](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Crusader), [Endless Ranks of the Dead](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Ranks+of+the+Dead), and the rest of the Standard Zombie crew.
 
-#### Endless Zombies
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-3 [Skinrender](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinrender%5D) 4 [Diregraf Ghoul](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BGhoul%5D) 4 [Cemetery Reaper](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BReaper%5D) 4 [Ghoulraiser](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoulraiser%5D) 4 [Phyrexian Crusader](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BCrusader%5D) 
-
-##### Sorcery (10)
-
-4 [Distress](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 3 [Sign in Blood](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 3 [Despise](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 
-
-##### Instant (5)
-
-1 [Go for the Throat](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 3 [Geth's Verdict](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BVerdict%5D) 1 [Doom Blade](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Enchantment (2)
-
-2 [Endless Ranks of the Dead](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BRanks%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 
-
-##### Land (24)
-
-24 [Swamp](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (36)
-
-3 [Skinrender](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinrender%5D) 4 [Diregraf Ghoul](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BGhoul%5D) 4 [Cemetery Reaper](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BReaper%5D) 4 [Ghoulraiser](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoulraiser%5D) 4 [Phyrexian Crusader](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BCrusader%5D) 4 [Distress](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 1 [Go for the Throat](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 3 [Sign in Blood](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 3 [Geth's Verdict](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BVerdict%5D) 1 [Doom Blade](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 3 [Despise](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 2 [Endless Ranks of the Dead](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BRanks%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 
-
-##### Colorless (24)
-
-24 [Swamp](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Diregraf Ghoul](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BGhoul%5D) 3 [Despise](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 
-
-##### 2 (12)
-
-4 [Distress](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 1 [Go for the Throat](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 3 [Sign in Blood](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 3 [Geth's Verdict](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BVerdict%5D) 1 [Doom Blade](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### 3 (12)
-
-4 [Cemetery Reaper](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BReaper%5D) 4 [Ghoulraiser](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoulraiser%5D) 4 [Phyrexian Crusader](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BCrusader%5D) 
-
-##### 4 (5)
-
-3 [Skinrender](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinrender%5D) 2 [Endless Ranks of the Dead](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BRanks%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 
-
-36 Cards 
-
-##### Common (35)
-
-24 [Swamp](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Ghoulraiser](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoulraiser%5D) 4 [Distress](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 3 [Geth's Verdict](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BVerdict%5D) 
-
-##### Uncommon (11)
-
-3 [Skinrender](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinrender%5D) 4 [Diregraf Ghoul](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BGhoul%5D) 1 [Go for the Throat](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 3 [Despise](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 
-
-##### Rare (14)
-
-4 [Cemetery Reaper](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BReaper%5D) 4 [Phyrexian Crusader](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BCrusader%5D) 3 [Sign in Blood](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 1 [Doom Blade](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 2 [Endless Ranks of the Dead](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BRanks%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20111005000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sign+in+Blood)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diregraf+Ghoul)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doom+Blade)
-
-a:13:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Skinrender";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diregraf Ghoul";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cemetery Reaper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ghoulraiser";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Phyrexian Crusader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Distress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Go for the Throat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sign in Blood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Geth's Verdict";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Despise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Endless Ranks of the Dead";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="endless_zombies">
+<h2>Endless Zombies</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinrender%5D">Skinrender</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BGhoul%5D">Diregraf Ghoul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BReaper%5D">Cemetery Reaper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoulraiser%5D">Ghoulraiser</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BCrusader%5D">Phyrexian Crusader</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D">Distress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D">Sign in Blood</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D">Despise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D">Go for the Throat</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BVerdict%5D">Geth's Verdict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BRanks%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D">Endless Ranks of the Dead</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -238,93 +199,53 @@ I was impressed both with this deck's flavor and with it ability to compete reas
 
 Here's the list I switched to:
 
-#### Lashwrithe Zombies
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-3 [Skinrender](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinrender%5D) 4 [Diregraf Ghoul](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BGhoul%5D) 4 [Cemetery Reaper](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BReaper%5D) 4 [Ghoulraiser](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoulraiser%5D) 4 [Phyrexian Crusader](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BCrusader%5D) 
-
-##### Sorcery (10)
-
-4 [Distress](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 3 [Sign in Blood](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 3 [Despise](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 
-
-##### Instant (4)
-
-1 [Go for the Throat](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 3 [Geth's Verdict](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BVerdict%5D) 
-
-##### Artifact (3)
-
-3 [Lashwrithe](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLashwrithe%5D) 
-
-##### Land (24)
-
-24 [Swamp](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (33)
-
-3 [Skinrender](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinrender%5D) 4 [Diregraf Ghoul](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BGhoul%5D) 4 [Cemetery Reaper](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BReaper%5D) 4 [Ghoulraiser](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoulraiser%5D) 4 [Phyrexian Crusader](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BCrusader%5D) 4 [Distress](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 1 [Go for the Throat](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 3 [Sign in Blood](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 3 [Geth's Verdict](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BVerdict%5D) 3 [Despise](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 
-
-##### Colorless (27)
-
-24 [Swamp](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Lashwrithe](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLashwrithe%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Diregraf Ghoul](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BGhoul%5D) 3 [Despise](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 
-
-##### 2 (11)
-
-4 [Distress](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 1 [Go for the Throat](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 3 [Sign in Blood](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 3 [Geth's Verdict](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BVerdict%5D) 
-
-##### 3 (12)
-
-4 [Cemetery Reaper](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BReaper%5D) 4 [Ghoulraiser](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoulraiser%5D) 4 [Phyrexian Crusader](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BCrusader%5D) 
-
-##### 4 (6)
-
-3 [Skinrender](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinrender%5D) 3 [Lashwrithe](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLashwrithe%5D) 
-
-36 Cards 
-
-##### Common (35)
-
-24 [Swamp](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Ghoulraiser](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoulraiser%5D) 4 [Distress](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 3 [Geth's Verdict](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BVerdict%5D) 
-
-##### Uncommon (11)
-
-3 [Skinrender](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinrender%5D) 4 [Diregraf Ghoul](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BGhoul%5D) 1 [Go for the Throat](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 3 [Despise](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 
-
-##### Rare (14)
-
-4 [Cemetery Reaper](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BReaper%5D) 4 [Phyrexian Crusader](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BCrusader%5D) 3 [Sign in Blood](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 3 [Lashwrithe](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLashwrithe%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20111005000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skinrender)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Crusader)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sign+in+Blood)
-
-a:12:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Skinrender";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diregraf Ghoul";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cemetery Reaper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ghoulraiser";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Phyrexian Crusader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Distress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Go for the Throat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sign in Blood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Geth's Verdict";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Despise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Lashwrithe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="lashwrithe_zombies">
+<h2>Lashwrithe Zombies</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinrender%5D">Skinrender</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BGhoul%5D">Diregraf Ghoul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BReaper%5D">Cemetery Reaper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoulraiser%5D">Ghoulraiser</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BCrusader%5D">Phyrexian Crusader</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D">Distress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D">Sign in Blood</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D">Despise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D">Go for the Throat</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BVerdict%5D">Geth's Verdict</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLashwrithe%5D">Lashwrithe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -334,105 +255,55 @@ The new version of the deck was much better than the previous version. However, 
 
 With that in mind, I decided to explore a [Phyrexian Crusader](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Crusader) / [Lashwrithe](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lashwrithe) poison deck without the Zombie tribal component.
 
-#### Phyrexian Crusade
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-4 [Phyrexian Crusader](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BCrusader%5D) 3 [Skithiryx, the Blight Dragon](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkithiryx,%5D+%5Bthe%5D+%5BBlight%5D+%5BDragon%5D) 
-
-##### Sorcery (14)
-
-3 [Despise](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 3 [Distress](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 4 [Sign in Blood](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 4 [Tezzeret's Gambit](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5BGambit%5D) 
-
-##### Instant (7)
-
-3 [Geth's Verdict](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BVerdict%5D) 2 [Tribute to Hunger](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 1 [Go for the Throat](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 1 [Doom Blade](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Artifact (7)
-
-4 [Contagion Clasp](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D+%5BClasp%5D) 3 [Tumble Magnet](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTumble%5D+%5BMagnet%5D) 
-
-##### Land (25)
-
-21 [Swamp](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Inkmoth Nexus](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkmoth%5D+%5BNexus%5D) 
-
-60 Cards 
-
-##### Blue (4)
-
-4 [Tezzeret's Gambit](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5BGambit%5D) 
-
-##### Black (24)
-
-4 [Phyrexian Crusader](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BCrusader%5D) 3 [Skithiryx, the Blight Dragon](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkithiryx,%5D+%5Bthe%5D+%5BBlight%5D+%5BDragon%5D) 3 [Despise](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 3 [Distress](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 4 [Sign in Blood](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 3 [Geth's Verdict](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BVerdict%5D) 2 [Tribute to Hunger](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 1 [Go for the Throat](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 1 [Doom Blade](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Colorless (32)
-
-21 [Swamp](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Inkmoth Nexus](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkmoth%5D+%5BNexus%5D) 4 [Contagion Clasp](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D+%5BClasp%5D) 3 [Tumble Magnet](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTumble%5D+%5BMagnet%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Despise](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 
-
-##### 2 (16)
-
-4 [Contagion Clasp](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D+%5BClasp%5D) 3 [Distress](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 4 [Sign in Blood](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 3 [Geth's Verdict](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BVerdict%5D) 1 [Go for the Throat](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 1 [Doom Blade](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### 3 (9)
-
-4 [Phyrexian Crusader](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BCrusader%5D) 3 [Tumble Magnet](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTumble%5D+%5BMagnet%5D) 2 [Tribute to Hunger](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 
-
-##### 4 (4)
-
-4 [Tezzeret's Gambit](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5BGambit%5D) 
-
-##### 5 (3)
-
-3 [Skithiryx, the Blight Dragon](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkithiryx,%5D+%5Bthe%5D+%5BBlight%5D+%5BDragon%5D) 
-
-35 Cards 
-
-##### Common (31)
-
-21 [Swamp](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Contagion Clasp](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D+%5BClasp%5D) 3 [Distress](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 3 [Geth's Verdict](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BVerdict%5D) 
-
-##### Uncommon (9)
-
-3 [Tumble Magnet](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTumble%5D+%5BMagnet%5D) 3 [Despise](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 2 [Tribute to Hunger](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 1 [Go for the Throat](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 
-
-##### Rare (17)
-
-4 [Inkmoth Nexus](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkmoth%5D+%5BNexus%5D) 4 [Phyrexian Crusader](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BCrusader%5D) 4 [Sign in Blood](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 1 [Doom Blade](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 4 [Tezzeret's Gambit](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5BGambit%5D) 
-
-##### Mythic (3)
-
-3 [Skithiryx, the Blight Dragon](https://web.archive.org/web/20111005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkithiryx,%5D+%5Bthe%5D+%5BBlight%5D+%5BDragon%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20111005000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Crusader)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Despise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tumble+Magnet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Geth%27s+Verdict)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Crusader)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"21";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Inkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Phyrexian Crusader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Skithiryx, the Blight Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Contagion Clasp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tumble Magnet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Despise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Distress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sign in Blood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Geth's Verdict";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tribute to Hunger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Go for the Throat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tezzeret's Gambit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="phyrexian_crusade">
+<h2>Phyrexian Crusade</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BCrusader%5D">Phyrexian Crusader</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkithiryx,%5D+%5Bthe%5D+%5BBlight%5D+%5BDragon%5D">Skithiryx, the Blight Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D">Despise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D">Distress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D">Sign in Blood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5BGambit%5D">Tezzeret's Gambit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BVerdict%5D">Geth's Verdict</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D">Tribute to Hunger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D">Go for the Throat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D+%5BClasp%5D">Contagion Clasp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTumble%5D+%5BMagnet%5D">Tumble Magnet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="21"><span class="archive-deck-quantity">21</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkmoth%5D+%5BNexus%5D">Inkmoth Nexus</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

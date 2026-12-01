@@ -233,20 +233,103 @@ Having a reasonable mana curve was important to him as he felt the deck was bad 
 
 "I think I can go 4-2 but hopefully 5-1," he concluded as he got down to registering his starting configuration with less that five minutes left in the allotted time to build. 
 
-Shingou Kurihara - Day One Card Pool 
-
-Grand Prix Daytona - Lorwyn Sealed Deck
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604074831/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/gpday07/blog1&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130702033026/http://www.wizards.com/magic/mtgeventgpday07blog1x1.dek?x=mtgevent/gpday07/blog1&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>75 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>1 &#10;&#10;		<a>Gilt-Leaf Palace</a><br>1 &#10;&#10;		<a>Vivid Crag</a><br>1 &#10;&#10;		<a>Vivid Creek</a><br><hr>3 lands<br><br>1 &#10;&#10;		<a>Aethersnipe</a><br>1 &#10;&#10;		<a>Avian Changeling</a><br>1 &#10;&#10;		<a>Battlewand Oak</a><br>2 &#10;&#10;		<a>Blind-Spot Giant</a><br>1 &#10;&#10;		<a>Bog Hoodlums</a><br>1 &#10;&#10;		<a>Boggart Sprite-Chaser</a><br>1 &#10;&#10;		<a>Bog-Strider Ash</a><br>1 &#10;&#10;		<a>Briarhorn</a><br>1 &#10;&#10;		<a>Cloudcrown Oak</a><br>1 &#10;&#10;		<a>Dauntless Dourbark</a><br>1 &#10;&#10;		<a>Dread</a><br>1 &#10;&#10;		<a>Dreamspoiler Witches</a><br>1 &#10;&#10;		<a>Exiled Boggart</a><br>1 &#10;&#10;		<a>Flamekin Brawler</a><br>1 &#10;&#10;		<a>Gilt-Leaf Seer</a><br>1 &#10;&#10;		<a>Glen Elendra Pranksters</a><br>1 &#10;&#10;		<a>Hearthcage Giant</a><br>1 &#10;&#10;		<a>Inkfathom Divers</a><br>1 &#10;&#10;		<a>Inner-Flame Acolyte</a><br>1 &#10;&#10;		<a>Inner-Flame Igniter</a><br>1 &#10;&#10;		<a>Kinsbaile Balloonist</a><br>1 &#10;&#10;		<a>Kithkin Harbinger</a><br>1 &#10;&#10;		<a>Knucklebone Witch</a><br>1 &#10;&#10;		<a>Lairwatch Giant</a><br>1 &#10;&#10;		<a>Lowland Oaf</a><br>1 &#10;&#10;		<a>Merrow Reejerey</a><br>1 &#10;&#10;		<a>Moonglove Winnower</a><br>1 &#10;&#10;		<a>Nath's Elite</a><br>2 &#10;&#10;		<a>Paperfin Rascal</a><br>1 &#10;&#10;		<a>Plover Knights</a><br>1 &#10;&#10;		<a>Quill-Slinger Boggart</a><br>1 &#10;&#10;		<a>Silvergill Adept</a><br>1 &#10;&#10;		<a>Silvergill Douser</a><br>1 &#10;&#10;		<a>Skeletal Changeling</a><br>1 &#10;&#10;		<a>Smokebraider</a><br>1 &#10;&#10;		<a>Spellstutter Sprite</a><br>1 &#10;&#10;		<a>Spiderwig Boggart</a><br>1 &#10;&#10;		<a>Springjack Knight</a><br>1 &#10;&#10;		<a>Thorntooth Witch</a><br>1 &#10;&#10;		<a>Thundercloud Shaman</a><br>1 &#10;&#10;		<a>Tideshaper Mystic</a><br>1 &#10;&#10;		<a>Treefolk Harbinger</a><br>1 &#10;&#10;		<a>Warren Pilferers</a><br>1 &#10;&#10;		<a>Wellgabber Apothecary</a><br>1 &#10;&#10;		<a>Wydwen, the Biting Gale</a><br><hr>47 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Blades of Velis Vel</a><br>2 &#10;&#10;		<a>Boggart Birth Rite</a><br>1 &#10;&#10;		<a>Eyeblight's Ending</a><br>1 &#10;&#10;		<a>Fistful of Force</a><br>2 &#10;&#10;		<a>Heal the Scars</a><br>1 &#10;&#10;		<a>Hoarder's Greed</a><br>1 &#10;&#10;		<a>Hurly-Burly</a><br>1 &#10;&#10;		<a>Lammastide Weave</a><br>1 &#10;&#10;		<a>Moonglove Extract</a><br>1 &#10;&#10;		<a>Needle Drop</a><br>1 &#10;&#10;		<a>Peppersmoke</a><br>1 &#10;&#10;		<a>Pollen Lullaby</a><br>1 &#10;&#10;		<a>Ponder</a><br>1 &#10;&#10;		<a>Prowess of the Fair</a><br>1 &#10;&#10;		<a>Rootgrapple</a><br>1 &#10;&#10;		<a>Runed Stalactite</a><br>1 &#10;&#10;		<a>Spring Cleaning</a><br>1 &#10;&#10;		<a>Surge of Thoughtweft</a><br>2 &#10;&#10;		<a>Tarfire</a><br>1 &#10;&#10;		<a>Triclopean Sight</a><br>1 &#10;&#10;		<a>Wanderer's Twig</a><br>1 &#10;&#10;		<a>Zephyr Net</a><br><hr>25 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;            </div></td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Shingou Kurihara - Day One Card Pool</h2>
+<p class="archive-deck-subtitle">Grand Prix Daytona - Lorwyn Sealed Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (75)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>3 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gilt-Leaf+Palace">Gilt-Leaf Palace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivid+Crag">Vivid Crag</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivid+Creek">Vivid Creek</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>47 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethersnipe">Aethersnipe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avian+Changeling">Avian Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battlewand+Oak">Battlewand Oak</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blind-Spot+Giant">Blind-Spot Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bog+Hoodlums">Bog Hoodlums</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boggart+Sprite-Chaser">Boggart Sprite-Chaser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bog-Strider+Ash">Bog-Strider Ash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Briarhorn">Briarhorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudcrown+Oak">Cloudcrown Oak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dauntless+Dourbark">Dauntless Dourbark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dread">Dread</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dreamspoiler+Witches">Dreamspoiler Witches</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exiled+Boggart">Exiled Boggart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flamekin+Brawler">Flamekin Brawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gilt-Leaf+Seer">Gilt-Leaf Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glen+Elendra+Pranksters">Glen Elendra Pranksters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hearthcage+Giant">Hearthcage Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inkfathom+Divers">Inkfathom Divers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inner-Flame+Acolyte">Inner-Flame Acolyte</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inner-Flame+Igniter">Inner-Flame Igniter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kinsbaile+Balloonist">Kinsbaile Balloonist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kithkin+Harbinger">Kithkin Harbinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Knucklebone+Witch">Knucklebone Witch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lairwatch+Giant">Lairwatch Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lowland+Oaf">Lowland Oaf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merrow+Reejerey">Merrow Reejerey</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moonglove+Winnower">Moonglove Winnower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nath%27s+Elite">Nath's Elite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Paperfin+Rascal">Paperfin Rascal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plover+Knights">Plover Knights</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quill-Slinger+Boggart">Quill-Slinger Boggart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silvergill+Adept">Silvergill Adept</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silvergill+Douser">Silvergill Douser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skeletal+Changeling">Skeletal Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smokebraider">Smokebraider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellstutter+Sprite">Spellstutter Sprite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spiderwig+Boggart">Spiderwig Boggart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Springjack+Knight">Springjack Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thorntooth+Witch">Thorntooth Witch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thundercloud+Shaman">Thundercloud Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tideshaper+Mystic">Tideshaper Mystic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Treefolk+Harbinger">Treefolk Harbinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Warren+Pilferers">Warren Pilferers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wellgabber+Apothecary">Wellgabber Apothecary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wydwen%2C+the+Biting+Gale">Wydwen, the Biting Gale</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>25 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blades+of+Velis+Vel">Blades of Velis Vel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boggart+Birth+Rite">Boggart Birth Rite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eyeblight%27s+Ending">Eyeblight's Ending</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fistful+of+Force">Fistful of Force</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heal+the+Scars">Heal the Scars</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hoarder%27s+Greed">Hoarder's Greed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hurly-Burly">Hurly-Burly</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lammastide+Weave">Lammastide Weave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moonglove+Extract">Moonglove Extract</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Needle+Drop">Needle Drop</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Peppersmoke">Peppersmoke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pollen+Lullaby">Pollen Lullaby</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ponder">Ponder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prowess+of+the+Fair">Prowess of the Fair</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rootgrapple">Rootgrapple</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Runed+Stalactite">Runed Stalactite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spring+Cleaning">Spring Cleaning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surge+of+Thoughtweft">Surge of Thoughtweft</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarfire">Tarfire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Triclopean+Sight">Triclopean Sight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wanderer%27s+Twig">Wanderer's Twig</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zephyr+Net">Zephyr Net</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgeventgpday07blog1x1.dek?x=mtgevent/gpday07/blog1&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  

@@ -81,101 +81,46 @@ Err, apologies for the derailed train of thought, but you never know . . .
 
 *Anyway*, back to my point about blue-red. It definitely has potential. Here's a quick main deck that I threw together that can really harness the power of Enigma Drake while being a decent contender.
 
-#### Blue-Red Enigma Contender
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Torrential Gearhulk](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D) 4 [Enigma Drake](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnigma%5D+%5BDrake%5D) 
-
-##### Instant (26)
-
-4 [Glimmer of Genius](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmer%5D+%5Bof%5D+%5BGenius%5D) 4 [Disallow](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisallow%5D) 4 [Anticipate](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 4 [Galvanic Bombardment](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 2 [Shock](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Negate](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Brutal Expulsion](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BExpulsion%5D) 
-
-##### Land (26)
-
-4 [Wandering Fumarole](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D) 4 [Spirebluff Canal](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D) 5 [Mountain](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Island](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Aether Hub](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 
-
-60 Cards 
-
-##### Blue (18)
-
-4 [Torrential Gearhulk](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D) 4 [Glimmer of Genius](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmer%5D+%5Bof%5D+%5BGenius%5D) 4 [Disallow](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisallow%5D) 4 [Anticipate](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 2 [Negate](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Red (10)
-
-4 [Harnessed Lightning](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 4 [Galvanic Bombardment](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 2 [Shock](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Multi colored (4)
-
-4 [Enigma Drake](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnigma%5D+%5BDrake%5D) 
-
-##### Colorless (28)
-
-4 [Wandering Fumarole](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D) 4 [Spirebluff Canal](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D) 5 [Mountain](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Island](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Aether Hub](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 2 [Brutal Expulsion](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BExpulsion%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Galvanic Bombardment](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 2 [Shock](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### 2 (10)
-
-4 [Anticipate](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 2 [Negate](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### 3 (8)
-
-4 [Enigma Drake](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnigma%5D+%5BDrake%5D) 4 [Disallow](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisallow%5D) 
-
-##### 4 (6)
-
-4 [Glimmer of Genius](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmer%5D+%5Bof%5D+%5BGenius%5D) 2 [Brutal Expulsion](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BExpulsion%5D) 
-
-##### 6 (4)
-
-4 [Torrential Gearhulk](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D) 
-
-34 Cards 
-
-##### Common (26)
-
-5 [Mountain](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Island](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Anticipate](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 4 [Galvanic Bombardment](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 2 [Shock](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Negate](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Uncommon (16)
-
-4 [Enigma Drake](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnigma%5D+%5BDrake%5D) 4 [Glimmer of Genius](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmer%5D+%5Bof%5D+%5BGenius%5D) 4 [Aether Hub](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 
-
-##### Rare (14)
-
-4 [Wandering Fumarole](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D) 4 [Spirebluff Canal](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D) 4 [Disallow](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisallow%5D) 2 [Brutal Expulsion](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BExpulsion%5D) 
-
-##### Mythic (4)
-
-4 [Torrential Gearhulk](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Torrential+Gearhulk)
-
-[Deal Another Hand](https://web.archive.org/web/20170412000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aether+Hub)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brutal+Expulsion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Torrential+Gearhulk)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spirebluff+Canal)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spirebluff+Canal)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Torrential Gearhulk";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Enigma Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Wandering Fumarole";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spirebluff Canal";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Glimmer of Genius";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Disallow";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Aether Hub";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Anticipate";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Harnessed Lightning";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Galvanic Bombardment";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Negate";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brutal Expulsion";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="blue-red_enigma_contender">
+<h2>Blue-Red Enigma Contender</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D">Torrential Gearhulk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnigma%5D+%5BDrake%5D">Enigma Drake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmer%5D+%5Bof%5D+%5BGenius%5D">Glimmer of Genius</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisallow%5D">Disallow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D">Anticipate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D">Harnessed Lightning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D">Galvanic Bombardment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BExpulsion%5D">Brutal Expulsion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D">Wandering Fumarole</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D">Spirebluff Canal</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D">Aether Hub</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Of course, *Amonkhet* might provide some more spicy additions to the deck, but this definitely seems like a fine rough draft if you're looking for one! While the Constructed applications are plausible, though not very likely, Enigma Drake has a vastly higher potential in a Limited environment. A 4-toughness flier for only three mana is a great deal, as it provides early defensive capabilities that can become a potent piece of flying power in the penultimate stage of the game. Your instant and sorcery count will generally have to be higher than you're used to for this card to shine in a game of Limited, but it doesn't take much to turn this from an [Angelic Wall](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Wall) into an [Azure Drake](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Drake). At three mana, that should serve you just fine.
 

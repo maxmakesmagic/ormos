@@ -568,113 +568,69 @@ To review, here's what I drafted:
 
 And here's my final deck list:
 
-#### Steve Sadin's Draft Simulator Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Ajani Goldmane](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BGoldmane%5D) 
-
-##### Creature (12)
-
-1 [Viscera Seer](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 1 [Blinding Mage](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 1 [Stormfront Pegasus](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 1 [Ajani's Pridemate](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPridemate%5D) 1 [Wild Griffin](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGriffin%5D) 2 [Roc Egg](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Cloud Crusader](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BCrusader%5D) 2 [Assault Griffin](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BGriffin%5D) 1 [Nightwing Shade](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightwing%5D+%5BShade%5D) 1 [Grave Titan](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BTitan%5D) 
-
-##### Sorcery (4)
-
-1 [Deathmark](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmark%5D) 1 [Sign in Blood](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 1 [Mind Rot](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Instant (3)
-
-1 [Condemn](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 1 [Celestial Purge](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BPurge%5D) 1 [Doom Blade](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Enchantment (2)
-
-1 [Quag Sickness](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BSickness%5D) 1 [Armored Ascension](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BAscension%5D) 
-
-##### Land (18)
-
-9 [Plains](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mystifying Maze](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystifying%5D+%5BMaze%5D) 
-
-40 Cards 
-
-##### White (13)
-
-1 [Blinding Mage](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 1 [Stormfront Pegasus](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 1 [Ajani's Pridemate](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPridemate%5D) 1 [Wild Griffin](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGriffin%5D) 2 [Roc Egg](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Cloud Crusader](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BCrusader%5D) 2 [Assault Griffin](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BGriffin%5D) 1 [Condemn](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 1 [Celestial Purge](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BPurge%5D) 1 [Ajani Goldmane](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BGoldmane%5D) 1 [Armored Ascension](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BAscension%5D) 
-
-##### Black (9)
-
-1 [Viscera Seer](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 1 [Nightwing Shade](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightwing%5D+%5BShade%5D) 1 [Grave Titan](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BTitan%5D) 1 [Deathmark](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmark%5D) 1 [Sign in Blood](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 1 [Doom Blade](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 1 [Quag Sickness](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BSickness%5D) 1 [Mind Rot](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Colorless (18)
-
-9 [Plains](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mystifying Maze](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystifying%5D+%5BMaze%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Viscera Seer](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 1 [Deathmark](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmark%5D) 1 [Condemn](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 
-
-##### 2 (6)
-
-1 [Blinding Mage](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 1 [Stormfront Pegasus](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 1 [Ajani's Pridemate](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPridemate%5D) 1 [Celestial Purge](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BPurge%5D) 1 [Sign in Blood](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 1 [Doom Blade](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### 3 (5)
-
-1 [Wild Griffin](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGriffin%5D) 2 [Roc Egg](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Quag Sickness](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BSickness%5D) 1 [Mind Rot](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 
-
-##### 4 (6)
-
-1 [Cloud Crusader](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BCrusader%5D) 2 [Assault Griffin](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BGriffin%5D) 1 [Ajani Goldmane](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BGoldmane%5D) 1 [Armored Ascension](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BAscension%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### 5 (1)
-
-1 [Nightwing Shade](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightwing%5D+%5BShade%5D) 
-
-##### 6 (1)
-
-1 [Grave Titan](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BTitan%5D) 
-
-22 Cards 
-
-##### Common (28)
-
-9 [Plains](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Viscera Seer](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 1 [Blinding Mage](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 1 [Stormfront Pegasus](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 1 [Ajani's Pridemate](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPridemate%5D) 1 [Wild Griffin](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGriffin%5D) 1 [Cloud Crusader](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BCrusader%5D) 2 [Assault Griffin](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BGriffin%5D) 1 [Nightwing Shade](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightwing%5D+%5BShade%5D) 1 [Quag Sickness](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BSickness%5D) 1 [Mind Rot](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 
-
-##### Uncommon (7)
-
-2 [Roc Egg](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Deathmark](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmark%5D) 1 [Condemn](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 1 [Celestial Purge](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BPurge%5D) 1 [Armored Ascension](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BAscension%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Rare (3)
-
-1 [Mystifying Maze](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystifying%5D+%5BMaze%5D) 1 [Sign in Blood](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 1 [Doom Blade](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Mythic (2)
-
-1 [Grave Titan](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BTitan%5D) 1 [Ajani Goldmane](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BGoldmane%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20100803000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stormfront+Pegasus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Assault+Griffin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nightwing+Shade)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mystifying Maze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Viscera Seer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blinding Mage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Stormfront Pegasus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ajani's Pridemate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wild Griffin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Roc Egg";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cloud Crusader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Assault Griffin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nightwing Shade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Grave Titan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Deathmark";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Condemn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Celestial Purge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sign in Blood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Quag Sickness";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mind Rot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ajani Goldmane";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Armored Ascension";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="steve_sadins_draft_simulator_deck">
+<h2>Steve Sadin's Draft Simulator Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BGoldmane%5D">Ajani Goldmane</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D">Viscera Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D">Blinding Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D">Stormfront Pegasus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPridemate%5D">Ajani's Pridemate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGriffin%5D">Wild Griffin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D">Roc Egg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BCrusader%5D">Cloud Crusader</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BGriffin%5D">Assault Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightwing%5D+%5BShade%5D">Nightwing Shade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BTitan%5D">Grave Titan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmark%5D">Deathmark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D">Sign in Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D">Mind Rot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D">Condemn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BPurge%5D">Celestial Purge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BSickness%5D">Quag Sickness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BAscension%5D">Armored Ascension</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystifying%5D+%5BMaze%5D">Mystifying Maze</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

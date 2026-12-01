@@ -593,7 +593,45 @@ Haakon does his best work when he wakes up on the right side of the grumper, so 
 
 Each time I reanimate Haakon, or one of his freshly be-knighted minions, I like to say, “Wise fwom your gwaves!” as a tribute to the Sega Genesis&gt; “Classic,” *Altered Beast*. This is an incredibly fun thing to do, although your opponent might find it a touch annoying when you say it thirty-five times in the middle of your “infinite” loop.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Dead of Knight – Extended Legal</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20070903072808/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm33&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060823000000/http://wizards.com/magic/decks/cm33_deadofknight.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>20 &#10;                            <a>Swamp</a><br>2 &#10;                            <a>Cabal Coffers</a><br>1 &#10;                            <a>Miren, the Moaning Well</a><br><hr>23 lands</td>&#10;<td>4 &#10;                            <a>Ornithopter</a><br>4 &#10;                            <a>Stromgald Crusader</a><br>3 &#10;                            <a>Nantuko Husk</a><br>4 &#10;                            <a>Haakon, Stromgald Scourge</a><br>1 &#10;                            <a>Filth</a><br><hr>16 creatures</td>&#10;<td>4 &#10;                            <a>Ashes of the Fallen</a><br>4 &#10;                            <a>Buried Alive</a><br>4 &#10;                            <a>Night's Whisper</a><br>4 &#10;                            <a>Consume Spirit</a><br>3 &#10;                            <a>Phyrexian Altar</a><br>2 &#10;                            <a>Last Rites</a><br><hr>21 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Dead of Knight – Extended Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cabal+Coffers">Cabal Coffers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Miren%2C+the+Moaning+Well">Miren, the Moaning Well</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ornithopter">Ornithopter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stromgald+Crusader">Stromgald Crusader</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nantuko+Husk">Nantuko Husk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Haakon%2C+Stromgald+Scourge">Haakon, Stromgald Scourge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Filth">Filth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>21 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ashes+of+the+Fallen">Ashes of the Fallen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Buried+Alive">Buried Alive</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Night%27s+Whisper">Night's Whisper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Consume+Spirit">Consume Spirit</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phyrexian+Altar">Phyrexian Altar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Last+Rites">Last Rites</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 As always, this is just one possible way to build the deck. It's a little less dependent on Ashes of the Fallen than a purer combo version. If need be, the deck like a cross between a watered-down aggro deck and a watered-down control deck. Haakon and Stromgald Crusader will ensure that you don't run out of threats, even if your opponent destroys your Ashes, and you can always just send a huge Cabal Coffers-fueled Consume Spirit to the dome if the game goes long enough.
 
@@ -621,7 +659,48 @@ Sweet!
 
 The creature suite is almost identical to Geo's version, but I changed the rest of the deck significantly. You really want to play Sheltering Ancient, so to help make sure that you get one, I included a full set of Muddle the Mixtures. You can either Transmute for an Ancient early, or protect it from removal late. Just in case your Cytoplast Manipulators are busy manipulating cytoplast somewhere other than on your playmat, you can use Frozen Solid, Mystic Restraints, and Freed from the Real to prevent the creatures you'll be enhancing with Sheltering Ancient from getting out of hand. Freed from the Real can be used as a sort of Pacifism-with-an-upkeep, but you can also suit up your Cytoplast Manipulator and start to steal more than one creature per turn. Plaxcaster Frogling does what any good frog should do, and protects your counter-laden creatures from opposing spot removal.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Let it Tree – Standard Legal</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604143210/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm33&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060823000000/http://wizards.com/magic/decks/cm33_letittree.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Island</a><br>2 &#10;                            <a>Forest</a><br>4 &#10;                            <a>Yavimaya Coast</a><br>4 &#10;                            <a>Breeding Pool</a><br>4 &#10;                            <a>Simic Growth Chamber</a><br>4 &#10;                            <a>Forbidden Orchard</a><br><hr>22 lands</td>&#10;<td>4 &#10;                            <a>Simic Initiate</a><br>4 &#10;                            <a>Simic Guildmage</a><br>4 &#10;                            <a>Coiling Oracle</a><br>4 &#10;                            <a>Sheltering Ancient</a><br>4 &#10;                            <a>Plaxcaster Frogling</a><br>4 &#10;                            <a>Cytoplast Manipulator</a><br><hr>24 creatures</td>&#10;<td>4 &#10;                            <a>Muddle the Mixture</a><br>4 &#10;                            <a>Frozen Solid</a><br>2 &#10;                            <a>Freed from the Real</a><br>2 &#10;                            <a>Mystic Restraints</a><br>2 &#10;                            <a>Moldervine Cloak</a><br><hr>14 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Let it Tree – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yavimaya+Coast">Yavimaya Coast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breeding+Pool">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Simic+Growth+Chamber">Simic Growth Chamber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forbidden+Orchard">Forbidden Orchard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Simic+Initiate">Simic Initiate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Simic+Guildmage">Simic Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coiling+Oracle">Coiling Oracle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sheltering+Ancient">Sheltering Ancient</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plaxcaster+Frogling">Plaxcaster Frogling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cytoplast+Manipulator">Cytoplast Manipulator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Muddle+the+Mixture">Muddle the Mixture</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frozen+Solid">Frozen Solid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Freed+from+the+Real">Freed from the Real</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mystic+Restraints">Mystic Restraints</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moldervine+Cloak">Moldervine Cloak</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Primal Surge
 
@@ -631,7 +710,47 @@ One of the neat things about *Coldsnap* is that it was designed with Limited in 
 
 A few weeks ago, I paired Surging Sentinels with the library-stacking Congregation at Dawn, which made the odds of hitting more Sentinels with your Ripples a little more likely (say, 100% likely). Believe it or not, Ripley, you can actually pull off a very similar trick with the other Surging cards. How? I'm looking at you, Insidious Dreams from *Torment*. Like a super-powered Vampiric Tutor, you can, for example, put all of your Surging Flames on top of your library. All it will cost you is your hand. To lessen the severity of this, I've turned to another set of would-be “Collect Me's”, the Bursts from *Odyssey*. Flame Burst and Aether Burst join *Coldsnap*'s Rune Snag to form a trio of controllish spells that, like Haakon, don't really mind being in the graveyard. That just means that the next one that comes along will be even better! To replenish your hand, Deep Analysis seemed ideal, since it also works well, almost twice as well, in your graveyard. Reito Lantern, meanwhile, allows you to restock your library with your Surging spells, which means that you can pull off the Insidious Dreams trick multiple times in a single game. Garza Zol, Plague Queen is a fine finisher and fits the colour scheme, but mostly I used her because she's new. If you give this deck a whirl, feel free to swap her out for some other creature, like Crosis, the Purger or even Cognivore.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Surge Protector – Extended Legal</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604143212/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm33&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060823000000/http://wizards.com/magic/decks/cm33_surgeprotector.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>5 &#10;                            <a>Swamp</a><br>6 &#10;                            <a>Mountain</a><br>6 &#10;                            <a>Island</a><br>3 &#10;                            <a>Dimir Aqueduct</a><br>2 &#10;                            <a>Rakdos Carnarium</a><br>2 &#10;                            <a>Izzet Boilerworks</a><br><hr>24 lands</td>&#10;<td>3 &#10;                            <a>Garza Zol, Plague Queen</a><br><hr>3 creatures</td>&#10;<td>4 &#10;                            <a>Rune Snag</a><br>4 &#10;                            <a>Aether Burst</a><br>4 &#10;                            <a>Flame Burst</a><br>4 &#10;                            <a>Surging Dementia</a><br>4 &#10;                            <a>Surging Flame</a><br>4 &#10;                            <a>Surging Aether</a><br>4 &#10;                            <a>Insidious Dreams</a><br>4 &#10;                            <a>Deep Analysis</a><br>1 &#10;                            <a>Reito Lantern</a><br><hr>33 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Surge Protector – Extended Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dimir+Aqueduct">Dimir Aqueduct</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rakdos+Carnarium">Rakdos Carnarium</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Boilerworks">Izzet Boilerworks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>3 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Garza+Zol%2C+Plague+Queen">Garza Zol, Plague Queen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>33 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rune+Snag">Rune Snag</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Burst">Aether Burst</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Burst">Flame Burst</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surging+Dementia">Surging Dementia</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surging+Flame">Surging Flame</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surging+Aether">Surging Aether</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Insidious+Dreams">Insidious Dreams</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deep+Analysis">Deep Analysis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reito+Lantern">Reito Lantern</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until next time, have fun collecting!
 

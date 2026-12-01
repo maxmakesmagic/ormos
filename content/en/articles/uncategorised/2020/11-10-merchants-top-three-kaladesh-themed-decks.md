@@ -81,105 +81,58 @@ Many archetypes are enabled by the cards being added to Historic with *Kaladesh 
 
 ## Mardu Vehicles Aggro
 
-#### Mardu Vehicles
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Gideon, Ally of Zendikar](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### Creature (23)
-
-4 [Toolcraft Exemplar](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToolcraft%5D+%5BExemplar%5D) 4 [Kari Zev, Skyship Raider](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 4 [Inventor's Apprentice](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventor%5D+%5BApprentice%5D) 4 [Scrapheap Scrounger](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 4 [Veteran Motorist](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BMotorist%5D) 3 [Depala, Pilot Exemplar](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDepala,%5D+%5BPilot%5D+%5BExemplar%5D) 
-
-##### Instant (6)
-
-2 [Unlicensed Disintegration](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 
-
-##### Artifact (10)
-
-4 [Heart of Kiran](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BKiran%5D) 3 [Aethersphere Harvester](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 3 [Cultivator's Caravan](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivator%5D+%5BCaravan%5D) 
-
-##### Land (20)
-
-4 [Plains](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Concealed Courtyard](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcealed%5D+%5BCourtyard%5D) 4 [Inspiring Vantage](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D) 4 [Aether Hub](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 
-
-61 Cards 
-
-##### White (6)
-
-4 [Toolcraft Exemplar](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToolcraft%5D+%5BExemplar%5D) 2 [Gideon, Ally of Zendikar](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### Red (12)
-
-4 [Kari Zev, Skyship Raider](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 4 [Inventor's Apprentice](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventor%5D+%5BApprentice%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 
-
-##### Multi colored (9)
-
-4 [Veteran Motorist](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BMotorist%5D) 3 [Depala, Pilot Exemplar](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDepala,%5D+%5BPilot%5D+%5BExemplar%5D) 2 [Unlicensed Disintegration](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 
-
-##### Colorless (34)
-
-4 [Scrapheap Scrounger](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 4 [Heart of Kiran](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BKiran%5D) 3 [Aethersphere Harvester](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 3 [Cultivator's Caravan](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivator%5D+%5BCaravan%5D) 4 [Plains](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Concealed Courtyard](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcealed%5D+%5BCourtyard%5D) 4 [Inspiring Vantage](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D) 4 [Aether Hub](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 
-
-61 Cards 
-
-##### 1 (8)
-
-4 [Toolcraft Exemplar](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToolcraft%5D+%5BExemplar%5D) 4 [Inventor's Apprentice](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventor%5D+%5BApprentice%5D) 
-
-##### 2 (20)
-
-4 [Kari Zev, Skyship Raider](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 4 [Scrapheap Scrounger](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 4 [Veteran Motorist](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BMotorist%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 4 [Heart of Kiran](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BKiran%5D) 
-
-##### 3 (11)
-
-3 [Depala, Pilot Exemplar](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDepala,%5D+%5BPilot%5D+%5BExemplar%5D) 2 [Unlicensed Disintegration](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 3 [Aethersphere Harvester](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 3 [Cultivator's Caravan](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivator%5D+%5BCaravan%5D) 
-
-##### 4 (2)
-
-2 [Gideon, Ally of Zendikar](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 
-
-41 Cards 
-
-##### Common (8)
-
-4 [Plains](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (18)
-
-4 [Inventor's Apprentice](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventor%5D+%5BApprentice%5D) 4 [Veteran Motorist](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BMotorist%5D) 2 [Unlicensed Disintegration](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 4 [Aether Hub](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 
-
-##### Rare (29)
-
-4 [Toolcraft Exemplar](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToolcraft%5D+%5BExemplar%5D) 4 [Kari Zev, Skyship Raider](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 4 [Scrapheap Scrounger](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 3 [Depala, Pilot Exemplar](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDepala,%5D+%5BPilot%5D+%5BExemplar%5D) 3 [Aethersphere Harvester](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 3 [Cultivator's Caravan](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivator%5D+%5BCaravan%5D) 4 [Concealed Courtyard](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcealed%5D+%5BCourtyard%5D) 4 [Inspiring Vantage](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D) 
-
-##### Mythic (6)
-
-2 [Gideon, Ally of Zendikar](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 4 [Heart of Kiran](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BKiran%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Toolcraft+Exemplar)
-
-[Deal Another Hand](https://web.archive.org/web/20201110000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inspiring+Vantage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cultivator%27s+Caravan)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scrapheap+Scrounger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aether+Hub)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Concealed+Courtyard)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Veteran+Motorist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kari+Zev%2C+Skyship+Raider)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Toolcraft Exemplar";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kari Zev, Skyship Raider";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Inventor's Apprentice";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Scrapheap Scrounger";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Veteran Motorist";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Depala, Pilot Exemplar";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Unlicensed Disintegration";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Harnessed Lightning";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Gideon, Ally of Zendikar";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Heart of Kiran";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Aethersphere Harvester";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Cultivator's Caravan";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Concealed Courtyard";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Inspiring Vantage";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Aether Hub";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="mardu_vehicles">
+<h2>Mardu Vehicles</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D">Gideon, Ally of Zendikar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToolcraft%5D+%5BExemplar%5D">Toolcraft Exemplar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D">Kari Zev, Skyship Raider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventor%5D+%5BApprentice%5D">Inventor's Apprentice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D">Scrapheap Scrounger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BMotorist%5D">Veteran Motorist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDepala,%5D+%5BPilot%5D+%5BExemplar%5D">Depala, Pilot Exemplar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D">Unlicensed Disintegration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D">Harnessed Lightning</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BKiran%5D">Heart of Kiran</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D">Aethersphere Harvester</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivator%5D+%5BCaravan%5D">Cultivator's Caravan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcealed%5D+%5BCourtyard%5D">Concealed Courtyard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D">Inspiring Vantage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D">Aether Hub</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I've opted to highlight a purer Vehicles build, straying away from the blue-red Chandra-infused list we became familiar with toward the end of the set's legality. This list uses a pair of powerful one-drops and highly synergistic creatures in [Depala, Pilot Exemplar](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Depala%2C+Pilot+Exemplar) and [Veteran Motorist](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist) to turn out aggressive creatures into resources for crewing even mightier Vehicles.
 
@@ -199,93 +152,51 @@ One of the beneficial aspects of this archetype is not being a one-trick pony. O
 
 ## Chandra Ramunap Red
 
-#### Chandra Ramunap Red
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Chandra, Torch of Defiance](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 
-
-##### Creature (24)
-
-4 [Soul-Scar Mage](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul-Scar%5D+%5BMage%5D) 4 [Bomat Courier](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 4 [Earthshaker Khenra](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthshaker%5D+%5BKhenra%5D) 3 [Ahn-Crop Crasher](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAhn-Crop%5D+%5BCrasher%5D) 3 [Kari Zev, Skyship Raider](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 2 [Rampaging Ferocidon](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BFerocidon%5D) 4 [Hazoret the Fervent](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 
-
-##### Instant (10)
-
-2 [Abrade](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 4 [Lightning Strike](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Shock](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Land (24)
-
-14 [Mountain](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Ramunap Ruins](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamunap%5D+%5BRuins%5D) 2 [Scavenger Grounds](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenger%5D+%5BGrounds%5D) 4 [Sunscorched Desert](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscorched%5D+%5BDesert%5D) 
-
-60 Cards 
-
-##### Red (32)
-
-4 [Soul-Scar Mage](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul-Scar%5D+%5BMage%5D) 4 [Earthshaker Khenra](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthshaker%5D+%5BKhenra%5D) 3 [Ahn-Crop Crasher](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAhn-Crop%5D+%5BCrasher%5D) 3 [Kari Zev, Skyship Raider](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 2 [Rampaging Ferocidon](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BFerocidon%5D) 2 [Chandra, Torch of Defiance](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 4 [Hazoret the Fervent](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 2 [Abrade](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 4 [Lightning Strike](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Shock](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Colorless (28)
-
-4 [Bomat Courier](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 14 [Mountain](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Ramunap Ruins](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamunap%5D+%5BRuins%5D) 2 [Scavenger Grounds](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenger%5D+%5BGrounds%5D) 4 [Sunscorched Desert](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscorched%5D+%5BDesert%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Soul-Scar Mage](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul-Scar%5D+%5BMage%5D) 4 [Bomat Courier](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 4 [Shock](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### 2 (13)
-
-4 [Earthshaker Khenra](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthshaker%5D+%5BKhenra%5D) 3 [Kari Zev, Skyship Raider](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 2 [Abrade](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 4 [Lightning Strike](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 
-
-##### 3 (5)
-
-3 [Ahn-Crop Crasher](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAhn-Crop%5D+%5BCrasher%5D) 2 [Rampaging Ferocidon](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BFerocidon%5D) 
-
-##### 4 (6)
-
-2 [Chandra, Torch of Defiance](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 4 [Hazoret the Fervent](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 
-
-36 Cards 
-
-##### Common (26)
-
-4 [Lightning Strike](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Shock](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 14 [Mountain](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sunscorched Desert](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscorched%5D+%5BDesert%5D) 
-
-##### Uncommon (9)
-
-3 [Ahn-Crop Crasher](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAhn-Crop%5D+%5BCrasher%5D) 2 [Abrade](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 4 [Ramunap Ruins](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamunap%5D+%5BRuins%5D) 
-
-##### Rare (19)
-
-4 [Soul-Scar Mage](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul-Scar%5D+%5BMage%5D) 4 [Bomat Courier](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 4 [Earthshaker Khenra](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthshaker%5D+%5BKhenra%5D) 3 [Kari Zev, Skyship Raider](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 2 [Rampaging Ferocidon](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BFerocidon%5D) 2 [Scavenger Grounds](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenger%5D+%5BGrounds%5D) 
-
-##### Mythic (6)
-
-2 [Chandra, Torch of Defiance](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 4 [Hazoret the Fervent](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul-Scar+Mage)
-
-[Deal Another Hand](https://web.archive.org/web/20201110000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abrade)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ramunap+Ruins)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hazoret+the+Fervent)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ahn-Crop+Crasher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ramunap+Ruins)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Soul-Scar Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Bomat Courier";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Earthshaker Khenra";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ahn-Crop Crasher";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kari Zev, Skyship Raider";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rampaging Ferocidon";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Chandra, Torch of Defiance";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Hazoret the Fervent";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Abrade";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lightning Strike";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ramunap Ruins";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scavenger Grounds";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sunscorched Desert";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="chandra_ramunap_red">
+<h2>Chandra Ramunap Red</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D">Chandra, Torch of Defiance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul-Scar%5D+%5BMage%5D">Soul-Scar Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D">Bomat Courier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthshaker%5D+%5BKhenra%5D">Earthshaker Khenra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAhn-Crop%5D+%5BCrasher%5D">Ahn-Crop Crasher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D">Kari Zev, Skyship Raider</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BFerocidon%5D">Rampaging Ferocidon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D">Hazoret the Fervent</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D">Abrade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamunap%5D+%5BRuins%5D">Ramunap Ruins</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenger%5D+%5BGrounds%5D">Scavenger Grounds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscorched%5D+%5BDesert%5D">Sunscorched Desert</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Mono-red is an archetype many would associate more with *Amonkhet* than *Kaladesh* in this era. But I'd argue that with the return of one of the best one-drops and top-ends available to the archetype, *Kaladesh* and its impression on Red Deck Wins is well worth talking about.
 
@@ -301,113 +212,62 @@ Chandra makes her glorious entrance into Historic. Of course, this is far from t
 
 ## White-Blue Refurbished Gifts
 
-#### White-Blue Refurbished Gifts
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Minister of Inquiries](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BInquiries%5D) 4 [Champion of Wits](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5BWits%5D) 2 [Shalai, Voice of Plenty](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShalai,%5D+%5BVoice%5D+%5Bof%5D+%5BPlenty%5D) 4 [Angel of Invention](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BInvention%5D) 
-
-##### Sorcery (16)
-
-4 [Chart a Course](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChart%5D+%5Ba%5D+%5BCourse%5D) 4 [Strategic Planning](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrategic%5D+%5BPlanning%5D) 4 [Refurbish](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefurbish%5D) 2 [Wrath of God](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Fumigate](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 
-
-##### Artifact (4)
-
-4 [God-Pharaoh's Gift](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Pharaoh%5D+%5BGift%5D) 
-
-##### Enchantment (2)
-
-2 [Authority of the Consuls](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuthority%5D+%5Bof%5D+%5Bthe%5D+%5BConsuls%5D) 
-
-##### Land (20)
-
-7 [Island](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Plains](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Glacial Fortress](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 3 [Irrigated Farmland](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D) 
-
-##### Other (4)
-
-4 Inpu Rivulet 
-
-60 Cards 
-
-##### White (16)
-
-2 [Shalai, Voice of Plenty](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShalai,%5D+%5BVoice%5D+%5Bof%5D+%5BPlenty%5D) 4 [Angel of Invention](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BInvention%5D) 2 [Authority of the Consuls](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuthority%5D+%5Bof%5D+%5Bthe%5D+%5BConsuls%5D) 4 [Refurbish](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefurbish%5D) 2 [Wrath of God](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Fumigate](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 
-
-##### Blue (16)
-
-4 [Minister of Inquiries](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BInquiries%5D) 4 [Champion of Wits](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5BWits%5D) 4 [Chart a Course](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChart%5D+%5Ba%5D+%5BCourse%5D) 4 [Strategic Planning](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrategic%5D+%5BPlanning%5D) 
-
-##### Colorless (28)
-
-4 [God-Pharaoh's Gift](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Pharaoh%5D+%5BGift%5D) 7 [Island](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Plains](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Glacial Fortress](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 4 Inpu Rivulet 3 [Irrigated Farmland](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Minister of Inquiries](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BInquiries%5D) 2 [Authority of the Consuls](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuthority%5D+%5Bof%5D+%5Bthe%5D+%5BConsuls%5D) 
-
-##### 2 (8)
-
-4 [Chart a Course](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChart%5D+%5Ba%5D+%5BCourse%5D) 4 [Strategic Planning](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrategic%5D+%5BPlanning%5D) 
-
-##### 3 (4)
-
-4 [Champion of Wits](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5BWits%5D) 
-
-##### 4 (8)
-
-2 [Shalai, Voice of Plenty](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShalai,%5D+%5BVoice%5D+%5Bof%5D+%5BPlenty%5D) 4 [Refurbish](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefurbish%5D) 2 [Wrath of God](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### 5 (6)
-
-4 [Angel of Invention](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BInvention%5D) 2 [Fumigate](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 
-
-##### 7 (4)
-
-4 [God-Pharaoh's Gift](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Pharaoh%5D+%5BGift%5D) 
-
-36 Cards 
-
-##### Common (21)
-
-4 [Strategic Planning](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrategic%5D+%5BPlanning%5D) 7 [Island](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Plains](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 Inpu Rivulet 
-
-##### Uncommon (12)
-
-4 [Minister of Inquiries](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BInquiries%5D) 4 [Chart a Course](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChart%5D+%5Ba%5D+%5BCourse%5D) 4 [Refurbish](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefurbish%5D) 
-
-##### Rare (23)
-
-4 [Champion of Wits](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5BWits%5D) 2 [Shalai, Voice of Plenty](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShalai,%5D+%5BVoice%5D+%5Bof%5D+%5BPlenty%5D) 2 [Authority of the Consuls](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuthority%5D+%5Bof%5D+%5Bthe%5D+%5BConsuls%5D) 2 [Wrath of God](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Fumigate](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 4 [God-Pharaoh's Gift](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Pharaoh%5D+%5BGift%5D) 4 [Glacial Fortress](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 3 [Irrigated Farmland](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D) 
-
-##### Mythic (4)
-
-4 [Angel of Invention](https://web.archive.org/web/20201110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BInvention%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Minister+of+Inquiries)
-
-[Deal Another Hand](https://web.archive.org/web/20201110000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wrath+of+God)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Minister+of+Inquiries)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angel+of+Invention)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chart+a+Course)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Minister of Inquiries";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Champion of Wits";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Shalai, Voice of Plenty";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Angel of Invention";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Authority of the Consuls";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chart a Course";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Strategic Planning";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Refurbish";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fumigate";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"God-Pharaoh's Gift";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Glacial Fortress";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Irrigated Farmland";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="white-blue_refurbished_gifts">
+<h2>White-Blue Refurbished Gifts</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BInquiries%5D">Minister of Inquiries</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5BWits%5D">Champion of Wits</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShalai,%5D+%5BVoice%5D+%5Bof%5D+%5BPlenty%5D">Shalai, Voice of Plenty</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BInvention%5D">Angel of Invention</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChart%5D+%5Ba%5D+%5BCourse%5D">Chart a Course</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrategic%5D+%5BPlanning%5D">Strategic Planning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRefurbish%5D">Refurbish</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D">Fumigate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Pharaoh%5D+%5BGift%5D">God-Pharaoh's Gift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuthority%5D+%5Bof%5D+%5Bthe%5D+%5BConsuls%5D">Authority of the Consuls</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D">Glacial Fortress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D">Irrigated Farmland</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inpu+Rivulet">Inpu Rivulet</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Our final deck is cheating a little bit, as the deck's namesake does indeed come from *Amonkhet*, but it is *Kaladesh* that gives us the backbone of the deck and makes it work.
 

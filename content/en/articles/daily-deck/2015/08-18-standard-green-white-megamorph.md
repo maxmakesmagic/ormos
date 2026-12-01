@@ -79,100 +79,66 @@ Green-White Megamorph is a fairly straight-forward deck. It's similar to most ot
 
 This deck is not by any means fast. Most of your creatures are morphs, which aren't very efficient as 2/2s for three. However, this deck is capable of curving out with a fast draw. [Fleecemane Lion](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) into [Deathmist Raptor](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) into [Boon Satyr](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) is a draw that most decks will have a hard time dealing with. If you don't get your fast draw, even your slowest draw can grind your opponent out. Over half of the spells in the deck provide card advantage in some way, whether it's [Den Protector](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) regrowing a card for you or [Dromoka's Command](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) gaining you value off of two modes.
 
-#### Loren Eakin's Green-White Megamorph
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Ajani, Mentor of Heroes](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani,%5D+%5BMentor%5D+%5Bof%5D+%5BHeroes%5D) 
-
-##### Creature (28)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 2 [Warden of the First Tree](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarden%5D+%5Bof%5D+%5Bthe%5D+%5BFirst%5D+%5BTree%5D) 4 [Fleecemane Lion](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleecemane%5D+%5BLion%5D) 4 [Den Protector](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 4 [Deathmist Raptor](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmist%5D+%5BRaptor%5D) 2 [Hidden Dragonslayer](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BDragonslayer%5D) 3 [Boon Satyr](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BSatyr%5D) 3 [Nissa, Vastwood Seer](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 2 [Courser of Kruphix](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 
-
-##### Instant (6)
-
-3 [Dromoka's Command](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 3 [Valorous Stance](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 
-
-##### Land (24)
-
-4 [Windswept Heath](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 4 [Temple of Plenty](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 1 [Mana Confluence](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 8 [Forest](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Plains](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Blossoming Sands](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BSands%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Dromoka's Command](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 1 [Valorous Stance](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 2 [Arashin Cleric](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashin%5D+%5BCleric%5D) 2 [Unravel the Æther](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnravel%5D+%5Bthe%5D+%5B%C3%86ther%5D) 4 [Hangarback Walker](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 2 [Evolutionary Leap](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D) 1 [Glare of Heresy](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D) 2 [Tragic Arrogance](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BArrogance%5D) 
-
-##### White (11)
-
-2 [Hidden Dragonslayer](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BDragonslayer%5D) 4 [Valorous Stance](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 2 [Arashin Cleric](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashin%5D+%5BCleric%5D) 1 [Glare of Heresy](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D) 2 [Tragic Arrogance](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BArrogance%5D) 
-
-##### Green (26)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 2 [Warden of the First Tree](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarden%5D+%5Bof%5D+%5Bthe%5D+%5BFirst%5D+%5BTree%5D) 4 [Den Protector](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 4 [Deathmist Raptor](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmist%5D+%5BRaptor%5D) 3 [Boon Satyr](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BSatyr%5D) 3 [Nissa, Vastwood Seer](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 2 [Courser of Kruphix](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 2 [Unravel the Æther](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnravel%5D+%5Bthe%5D+%5B%C3%86ther%5D) 2 [Evolutionary Leap](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D) 
-
-##### Multi colored (10)
-
-2 [Ajani, Mentor of Heroes](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani,%5D+%5BMentor%5D+%5Bof%5D+%5BHeroes%5D) 4 [Fleecemane Lion](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleecemane%5D+%5BLion%5D) 4 [Dromoka's Command](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 
-
-##### Colorless (28)
-
-4 [Windswept Heath](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 4 [Temple of Plenty](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 1 [Mana Confluence](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 8 [Forest](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Plains](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Blossoming Sands](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BSands%5D) 4 [Hangarback Walker](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 
-
-75 Cards 
-
-##### 1 (6)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 2 [Warden of the First Tree](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarden%5D+%5Bof%5D+%5Bthe%5D+%5BFirst%5D+%5BTree%5D) 
-
-##### 2 (25)
-
-4 [Fleecemane Lion](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleecemane%5D+%5BLion%5D) 4 [Den Protector](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 2 [Hidden Dragonslayer](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BDragonslayer%5D) 4 [Dromoka's Command](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 4 [Valorous Stance](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 2 [Arashin Cleric](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashin%5D+%5BCleric%5D) 2 [Unravel the Æther](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnravel%5D+%5Bthe%5D+%5B%C3%86ther%5D) 2 [Evolutionary Leap](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D) 1 [Glare of Heresy](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D) 
-
-##### 3 (12)
-
-4 [Deathmist Raptor](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmist%5D+%5BRaptor%5D) 3 [Boon Satyr](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BSatyr%5D) 3 [Nissa, Vastwood Seer](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 2 [Courser of Kruphix](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 
-
-##### 5 (4)
-
-2 [Ajani, Mentor of Heroes](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani,%5D+%5BMentor%5D+%5Bof%5D+%5BHeroes%5D) 2 [Tragic Arrogance](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BArrogance%5D) 
-
-47 Cards 
-
-##### Common (21)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 8 [Forest](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Plains](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Blossoming Sands](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BSands%5D) 2 [Arashin Cleric](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashin%5D+%5BCleric%5D) 
-
-##### Uncommon (7)
-
-4 [Valorous Stance](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 2 [Unravel the Æther](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnravel%5D+%5Bthe%5D+%5B%C3%86ther%5D) 1 [Glare of Heresy](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D) 
-
-##### Rare (36)
-
-4 [Fleecemane Lion](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleecemane%5D+%5BLion%5D) 4 [Den Protector](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 2 [Hidden Dragonslayer](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BDragonslayer%5D) 3 [Boon Satyr](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BSatyr%5D) 2 [Courser of Kruphix](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Dromoka's Command](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 4 [Windswept Heath](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 4 [Temple of Plenty](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 1 [Mana Confluence](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 4 [Hangarback Walker](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 2 [Evolutionary Leap](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D) 2 [Tragic Arrogance](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BArrogance%5D) 
-
-##### Mythic (11)
-
-2 [Ajani, Mentor of Heroes](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani,%5D+%5BMentor%5D+%5Bof%5D+%5BHeroes%5D) 2 [Warden of the First Tree](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarden%5D+%5Bof%5D+%5Bthe%5D+%5BFirst%5D+%5BTree%5D) 4 [Deathmist Raptor](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmist%5D+%5BRaptor%5D) 3 [Nissa, Vastwood Seer](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani%2C+Mentor+of+Heroes)
-
-[Deal Another Hand](https://web.archive.org/web/20150818000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dromoka%27s+Command)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Plenty)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fleecemane+Lion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Valorous+Stance)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warden+of+the+First+Tree)
+<section class="archive-deck" data-deck id="loren_eakins_green-white_megamorph">
+<h2>Loren Eakin's Green-White Megamorph</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani,%5D+%5BMentor%5D+%5Bof%5D+%5BHeroes%5D">Ajani, Mentor of Heroes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarden%5D+%5Bof%5D+%5Bthe%5D+%5BFirst%5D+%5BTree%5D">Warden of the First Tree</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleecemane%5D+%5BLion%5D">Fleecemane Lion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D">Den Protector</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmist%5D+%5BRaptor%5D">Deathmist Raptor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BDragonslayer%5D">Hidden Dragonslayer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BSatyr%5D">Boon Satyr</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D">Nissa, Vastwood Seer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D">Dromoka's Command</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D">Valorous Stance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D">Temple of Plenty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D">Mana Confluence</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BSands%5D">Blossoming Sands</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D">Dromoka's Command</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D">Valorous Stance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashin%5D+%5BCleric%5D">Arashin Cleric</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnravel%5D+%5Bthe%5D+%5B%C3%86ther%5D">Unravel the Æther</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D">Hangarback Walker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D">Evolutionary Leap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BHeresy%5D">Glare of Heresy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BArrogance%5D">Tragic Arrogance</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

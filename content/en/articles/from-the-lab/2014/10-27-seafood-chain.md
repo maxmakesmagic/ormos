@@ -114,107 +114,59 @@ Reef Worm could use a little backup, and the first card that came to mind was [M
 
 To make sure you have another creature, I've added in [Birds of Paradise](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and [Sylvan Caryatid](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid). Those two will also make sure you have the colors of mana you need and make it a bit easier to cast the more expensive spells in the deck. That leaves room for one more card, and I couldn't resist tossing in a few copies of [Impulse](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse). Its ability to dig through your deck for the exact card you need is pretty impressive and two mana isn't much to ask for that kind of utility.
 
-#### Warstorm Reef
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141027000000/http://magic.wizards.com/en/decklist/deck-list-a84e3e929fb8a9473b9646dcc3500a4e?n=Warstorm%20Reef)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Reef Worm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BWorm%5D) 4 [Mitotic Slime](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMitotic%5D+%5BSlime%5D) 4 [Birds of Paradise](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 
-
-##### Instant (4)
-
-4 [Impulse](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 
-
-##### Artifact (4)
-
-4 [Blasting Station](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 
-
-##### Enchantment (12)
-
-4 [Goblin Bombardment](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 4 [Pandemonium](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 4 [Warstorm Surge](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarstorm%5D+%5BSurge%5D) 
-
-##### Land (24)
-
-3 [Breeding Pool](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 3 [Stomping Ground](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Steam Vents](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Wooded Foothills](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 3 [Frontier Bivouac](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D) 2 [Forest](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Misty Rainforest](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 
-
-60 Cards 
-
-##### Blue (8)
-
-4 [Reef Worm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BWorm%5D) 4 [Impulse](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 
-
-##### Red (12)
-
-4 [Goblin Bombardment](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 4 [Pandemonium](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 4 [Warstorm Surge](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarstorm%5D+%5BSurge%5D) 
-
-##### Green (12)
-
-4 [Mitotic Slime](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMitotic%5D+%5BSlime%5D) 4 [Birds of Paradise](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 
-
-##### Colorless (28)
-
-4 [Blasting Station](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 3 [Breeding Pool](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 3 [Stomping Ground](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Steam Vents](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Wooded Foothills](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 3 [Frontier Bivouac](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D) 2 [Forest](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Misty Rainforest](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Birds of Paradise](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 
-
-##### 2 (12)
-
-4 [Goblin Bombardment](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Impulse](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 
-
-##### 3 (4)
-
-4 [Blasting Station](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 
-
-##### 4 (8)
-
-4 [Reef Worm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BWorm%5D) 4 [Pandemonium](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-##### 5 (4)
-
-4 [Mitotic Slime](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMitotic%5D+%5BSlime%5D) 
-
-##### 6 (4)
-
-4 [Warstorm Surge](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarstorm%5D+%5BSurge%5D) 
-
-36 Cards 
-
-##### Common (10)
-
-4 [Impulse](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 2 [Forest](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (11)
-
-4 [Goblin Bombardment](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 4 [Blasting Station](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 3 [Frontier Bivouac](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D) 
-
-##### Rare (39)
-
-4 [Reef Worm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BWorm%5D) 4 [Pandemonium](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 4 [Mitotic Slime](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMitotic%5D+%5BSlime%5D) 4 [Warstorm Surge](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarstorm%5D+%5BSurge%5D) 4 [Birds of Paradise](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 3 [Breeding Pool](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 3 [Stomping Ground](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Steam Vents](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Wooded Foothills](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Misty Rainforest](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reef+Worm)
-
-[Deal Another Hand](https://web.archive.org/web/20141027000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warstorm+Surge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Bombardment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misty+Rainforest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mitotic+Slime)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
+<section class="archive-deck" data-deck id="warstorm_reef">
+<h2>Warstorm Reef</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BWorm%5D">Reef Worm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMitotic%5D+%5BSlime%5D">Mitotic Slime</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D">Sylvan Caryatid</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D">Impulse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D">Blasting Station</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D">Goblin Bombardment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D">Pandemonium</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarstorm%5D+%5BSurge%5D">Warstorm Surge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D">Frontier Bivouac</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Lone Survivor
 
@@ -238,111 +190,57 @@ This is essentially a control deck, so I've also included a few counterspells to
 
 [Preordain](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) does a lot of work smoothing out your draws, making sure you hit your land drops or finding a Wrath when you need one. For late-game card advantage, it doesn't get much better than [Sphinx's Revelation](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation). The card can also help maintain your life total if you don't want to clear the board just yet.
 
-#### Reef Worm Control
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141027000000/http://magic.wizards.com/en/decklist/deck-list-37d7d7030b81689009c49b3f73a696b6?n=Reef%20Worm%20Control)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-4 [Reef Worm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BWorm%5D) 2 [Phantasmal Image](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BImage%5D) 4 [Penumbra Wurm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BWurm%5D) 
-
-##### Sorcery (13)
-
-3 [Day of Judgment](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 4 [Wrath of God](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Planar Cleansing](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BCleansing%5D) 4 [Preordain](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 
-
-##### Instant (12)
-
-4 [Mana Leak](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 2 [Dissolve](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissolve%5D) 4 [Absorb](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D) 2 [Sphinx's Revelation](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BRevelation%5D) 
-
-##### Land (25)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 2 [Mystic Gate](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BGate%5D) 4 [Flooded Grove](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BGrove%5D) 2 [Breeding Pool](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Temple Garden](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Flooded Strand](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 3 [Island](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Misty Rainforest](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 1 [Forest](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### White (9)
-
-3 [Day of Judgment](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 4 [Wrath of God](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Planar Cleansing](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BCleansing%5D) 
-
-##### Blue (16)
-
-4 [Reef Worm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BWorm%5D) 2 [Phantasmal Image](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BImage%5D) 4 [Preordain](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 4 [Mana Leak](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 2 [Dissolve](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissolve%5D) 
-
-##### Green (4)
-
-4 [Penumbra Wurm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BWurm%5D) 
-
-##### Multi colored (6)
-
-4 [Absorb](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D) 2 [Sphinx's Revelation](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BRevelation%5D) 
-
-##### Colorless (25)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 2 [Mystic Gate](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BGate%5D) 4 [Flooded Grove](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BGrove%5D) 2 [Breeding Pool](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Temple Garden](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Flooded Strand](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 3 [Island](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Misty Rainforest](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 1 [Forest](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Preordain](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 
-
-##### 2 (6)
-
-2 [Phantasmal Image](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BImage%5D) 4 [Mana Leak](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### 3 (8)
-
-2 [Dissolve](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissolve%5D) 4 [Absorb](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D) 2 [Sphinx's Revelation](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BRevelation%5D) 
-
-##### 4 (11)
-
-4 [Reef Worm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BWorm%5D) 3 [Day of Judgment](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 4 [Wrath of God](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### 6 (2)
-
-2 [Planar Cleansing](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BCleansing%5D) 
-
-##### 7 (4)
-
-4 [Penumbra Wurm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BWurm%5D) 
-
-35 Cards 
-
-##### Common (13)
-
-4 [Preordain](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 4 [Mana Leak](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 3 [Island](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Forest](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Uncommon (2)
-
-2 [Dissolve](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissolve%5D) 
-
-##### Rare (39)
-
-4 [Reef Worm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BWorm%5D) 2 [Phantasmal Image](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BImage%5D) 4 [Penumbra Wurm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BWurm%5D) 3 [Day of Judgment](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 2 [Planar Cleansing](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BCleansing%5D) 4 [Absorb](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D) 4 [Hallowed Fountain](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 2 [Mystic Gate](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BGate%5D) 4 [Flooded Grove](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BGrove%5D) 2 [Breeding Pool](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Temple Garden](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Flooded Strand](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 3 [Misty Rainforest](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 
-
-##### Mythic (6)
-
-4 [Wrath of God](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Sphinx's Revelation](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BRevelation%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reef+Worm)
-
-[Deal Another Hand](https://web.archive.org/web/20141027000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wrath+of+God)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phantasmal+Image)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reef+Worm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissolve)
+<section class="archive-deck" data-deck id="reef_worm_control">
+<h2>Reef Worm Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BWorm%5D">Reef Worm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BImage%5D">Phantasmal Image</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BWurm%5D">Penumbra Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (13)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D">Day of Judgment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BCleansing%5D">Planar Cleansing</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D">Preordain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissolve%5D">Dissolve</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D">Absorb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BRevelation%5D">Sphinx's Revelation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D">Hallowed Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BGate%5D">Mystic Gate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BGrove%5D">Flooded Grove</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Reefs and Shamans
 
@@ -370,111 +268,70 @@ To deal with any problematic creatures on your opponent's side of the battlefiel
 
 Once you have a Kiki-Jiki up and running, [Duplicant](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant) can make sure your opponent never gets another creature again. You can exile something every turn, and it doesn't come back when [Duplicant](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant) dies. Finally, [Fabricate](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabricate) can search for any of the singleton artifacts in the deck, making sure you're prepared for any situation.
 
-#### Early Rukh Gets the Worm
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141027000000/http://magic.wizards.com/en/decklist/deck-list-0754a9aa1f901796e4d3b32af9456d5f?n=Early%20Rukh%20Gets%20the%20Worm)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 4 [Reef Worm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BWorm%5D) 4 [Blade Splicer](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BSplicer%5D) 4 [Rukh Egg](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRukh%5D+%5BEgg%5D) 4 [Roc Egg](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Wurmcoil Engine](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWurmcoil%5D+%5BEngine%5D) 1 [Duplicant](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 
-
-##### Sorcery (4)
-
-4 [Fabricate](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 
-
-##### Instant (4)
-
-4 [Swords to Plowshares](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### Artifact (2)
-
-1 [Mimic Vat](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 1 [Ashnod's Altar](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 
-
-##### Enchantment (4)
-
-4 [Splinter Twin](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D+%5BTwin%5D) 
-
-##### Land (24)
-
-2 [Phyrexian Tower](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D) 4 [High Market](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BMarket%5D) 2 [Mystic Monastery](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D) 3 [Rugged Prairie](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 2 [Cascade Bluffs](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D) 2 [Steam Vents](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 2 [Sacred Foundry](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 2 [Arid Mesa](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 2 [Scalding Tarn](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Mountain](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Island](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### White (12)
-
-4 [Blade Splicer](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BSplicer%5D) 4 [Roc Egg](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### Blue (8)
-
-4 [Reef Worm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BWorm%5D) 4 [Fabricate](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 
-
-##### Red (12)
-
-4 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 4 [Rukh Egg](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRukh%5D+%5BEgg%5D) 4 [Splinter Twin](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D+%5BTwin%5D) 
-
-##### Colorless (28)
-
-1 [Wurmcoil Engine](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWurmcoil%5D+%5BEngine%5D) 1 [Mimic Vat](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 1 [Duplicant](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 1 [Ashnod's Altar](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 2 [Phyrexian Tower](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D) 4 [High Market](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BMarket%5D) 2 [Mystic Monastery](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D) 3 [Rugged Prairie](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 2 [Cascade Bluffs](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D) 2 [Steam Vents](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 2 [Sacred Foundry](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 2 [Arid Mesa](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 2 [Scalding Tarn](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Mountain](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Island](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Swords to Plowshares](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### 3 (14)
-
-4 [Blade Splicer](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BSplicer%5D) 4 [Roc Egg](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Mimic Vat](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 4 [Fabricate](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 1 [Ashnod's Altar](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 
-
-##### 4 (12)
-
-4 [Reef Worm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BWorm%5D) 4 [Rukh Egg](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRukh%5D+%5BEgg%5D) 4 [Splinter Twin](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D+%5BTwin%5D) 
-
-##### 5 (4)
-
-4 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 
-
-##### 6 (2)
-
-1 [Wurmcoil Engine](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWurmcoil%5D+%5BEngine%5D) 1 [Duplicant](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 
-
-36 Cards 
-
-##### Common (7)
-
-4 [Rukh Egg](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRukh%5D+%5BEgg%5D) 1 [Mountain](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Island](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (14)
-
-4 [Roc Egg](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 4 [Fabricate](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 2 [Mystic Monastery](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D) 
-
-##### Rare (34)
-
-4 [Reef Worm](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BWorm%5D) 4 [Blade Splicer](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BSplicer%5D) 4 [Splinter Twin](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D+%5BTwin%5D) 1 [Mimic Vat](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 1 [Duplicant](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 1 [Ashnod's Altar](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 2 [Phyrexian Tower](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D) 4 [High Market](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BMarket%5D) 3 [Rugged Prairie](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 2 [Cascade Bluffs](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D) 2 [Steam Vents](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 2 [Sacred Foundry](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 2 [Arid Mesa](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 2 [Scalding Tarn](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 
-
-##### Mythic (5)
-
-4 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 1 [Wurmcoil Engine](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWurmcoil%5D+%5BEngine%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki%2C+Mirror+Breaker)
-
-[Deal Another Hand](https://web.archive.org/web/20141027000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rugged+Prairie)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rugged+Prairie)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reef+Worm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fabricate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalding+Tarn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=High+Market)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steam+Vents)
+<section class="archive-deck" data-deck id="early_rukh_gets_the_worm">
+<h2>Early Rukh Gets the Worm</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D">Kiki-Jiki, Mirror Breaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BWorm%5D">Reef Worm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BSplicer%5D">Blade Splicer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRukh%5D+%5BEgg%5D">Rukh Egg</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D">Roc Egg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWurmcoil%5D+%5BEngine%5D">Wurmcoil Engine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D">Duplicant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D">Fabricate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D">Swords to Plowshares</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D">Mimic Vat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D">Ashnod's Altar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D+%5BTwin%5D">Splinter Twin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D">Phyrexian Tower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BMarket%5D">High Market</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D">Mystic Monastery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D">Rugged Prairie</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D">Cascade Bluffs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D">Arid Mesa</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Eye of the Dragon
 

@@ -68,117 +68,89 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### Bertrand Lestree's 1994 Goodness
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-3 [Argothian Pixies](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BPixies%5D) 3 [Birds of Paradise](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Kird Ape](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BApe%5D) 2 [Whirling Dervish](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirling%5D+%5BDervish%5D) 
-
-##### Sorcery (13)
-
-4 [Chain Lightning](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5BLightning%5D) 1 [Channel](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D) 1 [Demonic Tutor](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 4 [Fireball](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 1 [Mind Twist](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BTwist%5D) 1 [Regrowth](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegrowth%5D) 1 [Time Walk](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BWalk%5D) 
-
-##### Instant (7)
-
-1 [Ancestral Recall](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BRecall%5D) 4 [Lightning Bolt](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Psionic Blast](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BBlast%5D) 
-
-##### Artifact (7)
-
-1 [Black Lotus](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BLotus%5D) 1 [Chaos Orb](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChaos%5D+%5BOrb%5D) 1 [Icy Manipulator](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Mox Emerald](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BEmerald%5D) 1 [Mox Jet](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BJet%5D) 1 [Mox Ruby](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BRuby%5D) 1 [Mox Sapphire](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BSapphire%5D) 
-
-##### Enchantment (1)
-
-1 [Control Magic](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 
-
-##### Land (20)
-
-2 [Bayou](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 2 [City of Brass](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Mishra's Factory](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D) 4 [Taiga](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 4 [Tropical Island](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 4 [Volcanic Island](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Control Magic](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 1 [City in a Bottle](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bin%5D+%5Ba%5D+%5BBottle%5D) 3 [Disintegrate](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 1 [Flashfires](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfires%5D) 1 [Forcefield](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForcefield%5D) 2 [Lifeforce](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifeforce%5D) 4 [Serendib Efreet](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerendib%5D+%5BEfreet%5D) 2 [Tsunami](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTsunami%5D) 
-
-##### Blue (10)
-
-1 [Ancestral Recall](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BRecall%5D) 2 [Control Magic](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 2 [Psionic Blast](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BBlast%5D) 1 [Time Walk](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BWalk%5D) 4 [Serendib Efreet](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerendib%5D+%5BEfreet%5D) 
-
-##### Black (2)
-
-1 [Demonic Tutor](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 1 [Mind Twist](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BTwist%5D) 
-
-##### Red (20)
-
-4 [Kird Ape](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BApe%5D) 4 [Chain Lightning](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5BLightning%5D) 4 [Fireball](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 4 [Lightning Bolt](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 3 [Disintegrate](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 1 [Flashfires](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfires%5D) 
-
-##### Green (14)
-
-3 [Argothian Pixies](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BPixies%5D) 3 [Birds of Paradise](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 2 [Whirling Dervish](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirling%5D+%5BDervish%5D) 1 [Channel](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D) 1 [Regrowth](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegrowth%5D) 2 [Lifeforce](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifeforce%5D) 2 [Tsunami](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTsunami%5D) 
-
-##### Colorless (29)
-
-2 [Bayou](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 2 [City of Brass](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Mishra's Factory](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D) 4 [Taiga](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 4 [Tropical Island](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 4 [Volcanic Island](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 1 [Black Lotus](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BLotus%5D) 1 [Chaos Orb](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChaos%5D+%5BOrb%5D) 1 [Icy Manipulator](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Mox Emerald](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BEmerald%5D) 1 [Mox Jet](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BJet%5D) 1 [Mox Ruby](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BRuby%5D) 1 [Mox Sapphire](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BSapphire%5D) 1 [City in a Bottle](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bin%5D+%5Ba%5D+%5BBottle%5D) 1 [Forcefield](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForcefield%5D) 
-
-75 Cards 
-
-##### 1 (24)
-
-3 [Birds of Paradise](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Kird Ape](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BApe%5D) 1 [Ancestral Recall](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BRecall%5D) 4 [Chain Lightning](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5BLightning%5D) 4 [Fireball](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 4 [Lightning Bolt](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 1 [Mind Twist](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BTwist%5D) 3 [Disintegrate](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 
-
-##### 2 (13)
-
-3 [Argothian Pixies](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BPixies%5D) 2 [Whirling Dervish](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirling%5D+%5BDervish%5D) 1 [Channel](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D) 1 [Chaos Orb](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChaos%5D+%5BOrb%5D) 1 [Demonic Tutor](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 1 [Regrowth](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegrowth%5D) 1 [Time Walk](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BWalk%5D) 1 [City in a Bottle](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bin%5D+%5Ba%5D+%5BBottle%5D) 2 [Lifeforce](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifeforce%5D) 
-
-##### 3 (7)
-
-2 [Psionic Blast](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BBlast%5D) 1 [Forcefield](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForcefield%5D) 4 [Serendib Efreet](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerendib%5D+%5BEfreet%5D) 
-
-##### 4 (6)
-
-2 [Control Magic](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 1 [Icy Manipulator](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Flashfires](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfires%5D) 2 [Tsunami](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTsunami%5D) 
-
-50 Cards 
-
-##### Common (18)
-
-3 [Argothian Pixies](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BPixies%5D) 2 [Whirling Dervish](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirling%5D+%5BDervish%5D) 1 [Ancestral Recall](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BRecall%5D) 1 [Black Lotus](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BLotus%5D) 1 [Mind Twist](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BTwist%5D) 1 [Mox Emerald](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BEmerald%5D) 1 [Mox Jet](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BJet%5D) 1 [Mox Ruby](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BRuby%5D) 1 [Mox Sapphire](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BSapphire%5D) 2 [Psionic Blast](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BBlast%5D) 1 [Time Walk](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BWalk%5D) 3 [Disintegrate](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D) 
-
-##### Uncommon (22)
-
-4 [Mishra's Factory](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D) 4 [Kird Ape](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BApe%5D) 4 [Chain Lightning](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5BLightning%5D) 4 [Fireball](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 1 [Icy Manipulator](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 4 [Lightning Bolt](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 1 [Flashfires](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfires%5D) 
-
-##### Rare (32)
-
-2 [Bayou](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 2 [City of Brass](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Taiga](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 4 [Tropical Island](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 4 [Volcanic Island](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 3 [Birds of Paradise](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 1 [Chaos Orb](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChaos%5D+%5BOrb%5D) 2 [Control Magic](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 1 [Regrowth](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegrowth%5D) 1 [Forcefield](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForcefield%5D) 2 [Lifeforce](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifeforce%5D) 4 [Serendib Efreet](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerendib%5D+%5BEfreet%5D) 2 [Tsunami](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTsunami%5D) 
-
-##### Mythic (3)
-
-1 [Channel](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D) 1 [Demonic Tutor](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 1 [City in a Bottle](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bin%5D+%5Ba%5D+%5BBottle%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bayou)
-
-[Deal Another Hand](https://web.archive.org/web/20080929000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%27s+Factory)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Icy+Manipulator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Regrowth)
-
-a:35:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Bayou";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mishra's Factory";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Taiga";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tropical Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Argothian Pixies";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Kird Ape";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Whirling Dervish";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ancestral Recall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Black Lotus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chain Lightning";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Channel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Chaos Orb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Control Magic";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fireball";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Icy Manipulator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mind Twist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mox Emerald";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Mox Jet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mox Ruby";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mox Sapphire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Psionic Blast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Regrowth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Time Walk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"City in a Bottle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Disintegrate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:30;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Flashfires";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:31;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Forcefield";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:32;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Lifeforce";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:33;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serendib Efreet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:34;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Tsunami";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="bertrand_lestrees__goodness">
+<h2>Bertrand Lestree's 1994 Goodness</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BPixies%5D">Argothian Pixies</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BApe%5D">Kird Ape</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirling%5D+%5BDervish%5D">Whirling Dervish</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5BLightning%5D">Chain Lightning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D">Channel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D">Demonic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D">Fireball</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BTwist%5D">Mind Twist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegrowth%5D">Regrowth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BWalk%5D">Time Walk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BRecall%5D">Ancestral Recall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BBlast%5D">Psionic Blast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BLotus%5D">Black Lotus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChaos%5D+%5BOrb%5D">Chaos Orb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D">Icy Manipulator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BEmerald%5D">Mox Emerald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BJet%5D">Mox Jet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BRuby%5D">Mox Ruby</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BSapphire%5D">Mox Sapphire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D">Control Magic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D">Bayou</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D">Mishra's Factory</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D">Taiga</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D">Tropical Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D">Volcanic Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D">Control Magic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bin%5D+%5Ba%5D+%5BBottle%5D">City in a Bottle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisintegrate%5D">Disintegrate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfires%5D">Flashfires</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForcefield%5D">Forcefield</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifeforce%5D">Lifeforce</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerendib%5D+%5BEfreet%5D">Serendib Efreet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTsunami%5D">Tsunami</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

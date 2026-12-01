@@ -69,226 +69,141 @@ Froehlich got exactly the draw he wanted in game 3: turn 1 Elf, turn 2 [Fire](ht
 
 **Final Result:** Froehlich 2 - Harvey 1
 
-#### 2002 Worlds (Type 2): Red Zone 2K
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Anurid Brushhopper](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnurid%5D+%5BBrushhopper%5D) 4 [Birds of Paradise](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Flametongue Kavu](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D) 3 [Glory](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D) 3 [Llanowar Elves](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Phantom Centaur](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BCentaur%5D) 4 [Wild Mongrel](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 
-
-##### Sorcery (7)
-
-4 [Call of the Herd](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 3 [Living Wish](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BWish%5D) 
-
-##### Land (22)
-
-4 [Brushland](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 2 [City of Brass](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 7 [Forest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Karplusan Forest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Other (5)
-
-3 Fire/Ice 2 Wax/Wane 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [City of Brass](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 1 [Glory](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D) 1 [Genesis](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 2 [Global Ruin](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlobal%5D+%5BRuin%5D) 1 [Intrepid Hero](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntrepid%5D+%5BHero%5D) 1 [Phantom Nishoba](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BNishoba%5D) 3 [Reprisal](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReprisal%5D) 2 [Simoon](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimoon%5D) 1 [Sylvan Safekeeper](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BSafekeeper%5D) 1 [Thornscape Battlemage](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornscape%5D+%5BBattlemage%5D) 1 [Thunderscape Battlemage](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderscape%5D+%5BBattlemage%5D) 
-
-##### White (10)
-
-4 [Glory](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D) 2 [Global Ruin](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlobal%5D+%5BRuin%5D) 1 [Intrepid Hero](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntrepid%5D+%5BHero%5D) 3 [Reprisal](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReprisal%5D) 
-
-##### Red (5)
-
-4 [Flametongue Kavu](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D) 1 [Thunderscape Battlemage](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderscape%5D+%5BBattlemage%5D) 
-
-##### Green (25)
-
-4 [Birds of Paradise](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Llanowar Elves](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Phantom Centaur](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BCentaur%5D) 4 [Wild Mongrel](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 4 [Call of the Herd](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 3 [Living Wish](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BWish%5D) 1 [Genesis](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 1 [Sylvan Safekeeper](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BSafekeeper%5D) 1 [Thornscape Battlemage](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornscape%5D+%5BBattlemage%5D) 
-
-##### Multi colored (7)
-
-4 [Anurid Brushhopper](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnurid%5D+%5BBrushhopper%5D) 1 [Phantom Nishoba](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BNishoba%5D) 2 [Simoon](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimoon%5D) 
-
-##### Colorless (28)
-
-4 [Brushland](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 3 [City of Brass](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 7 [Forest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Karplusan Forest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 Fire/Ice 2 Wax/Wane 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Birds of Paradise](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Llanowar Elves](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Sylvan Safekeeper](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BSafekeeper%5D) 
-
-##### 2 (12)
-
-4 [Wild Mongrel](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 3 [Living Wish](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BWish%5D) 3 [Reprisal](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReprisal%5D) 2 [Simoon](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimoon%5D) 
-
-##### 3 (11)
-
-4 [Anurid Brushhopper](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnurid%5D+%5BBrushhopper%5D) 4 [Call of the Herd](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 1 [Intrepid Hero](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntrepid%5D+%5BHero%5D) 1 [Thornscape Battlemage](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornscape%5D+%5BBattlemage%5D) 1 [Thunderscape Battlemage](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderscape%5D+%5BBattlemage%5D) 
-
-##### 4 (8)
-
-4 [Flametongue Kavu](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D) 4 [Phantom Centaur](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BCentaur%5D) 
-
-##### 5 (7)
-
-4 [Glory](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D) 1 [Genesis](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 2 [Global Ruin](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlobal%5D+%5BRuin%5D) 
-
-##### 7 (1)
-
-1 [Phantom Nishoba](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BNishoba%5D) 
-
-47 Cards 
-
-##### Common (24)
-
-7 [Forest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Llanowar Elves](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Wild Mongrel](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 3 Fire/Ice 2 Wax/Wane 
-
-##### Uncommon (15)
-
-4 [Flametongue Kavu](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D) 4 [Phantom Centaur](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BCentaur%5D) 3 [Reprisal](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReprisal%5D) 2 [Simoon](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimoon%5D) 1 [Thornscape Battlemage](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornscape%5D+%5BBattlemage%5D) 1 [Thunderscape Battlemage](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderscape%5D+%5BBattlemage%5D) 
-
-##### Rare (36)
-
-4 [Brushland](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 3 [City of Brass](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Karplusan Forest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 4 [Anurid Brushhopper](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnurid%5D+%5BBrushhopper%5D) 4 [Birds of Paradise](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Glory](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D) 4 [Call of the Herd](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 3 [Living Wish](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BWish%5D) 1 [Genesis](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 2 [Global Ruin](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlobal%5D+%5BRuin%5D) 1 [Intrepid Hero](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntrepid%5D+%5BHero%5D) 1 [Phantom Nishoba](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BNishoba%5D) 1 [Sylvan Safekeeper](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BSafekeeper%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brushland)
-
-[Deal Another Hand](https://web.archive.org/web/20020813000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brushland)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glory)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karplusan+Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anurid+Brushhopper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:26:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Brushland";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Karplusan Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Anurid Brushhopper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Flametongue Kavu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Glory";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phantom Centaur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wild Mongrel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Call of the Herd";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Living Wish";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Genesis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Global Ruin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Intrepid Hero";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phantom Nishoba";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Reprisal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Simoon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sylvan Safekeeper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Thornscape Battlemage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Thunderscape Battlemage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
-
-#### 2002 Worlds (Type 2): Squirrel Opposition
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Birds of Paradise](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Flametongue Kavu](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D) 3 [Llanowar Elves](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Merfolk Looter](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 4 [Wild Mongrel](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 
-
-##### Sorcery (8)
-
-4 [Deep Analysis](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 2 [Quiet Speculation](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuiet%5D+%5BSpeculation%5D) 2 [Roar of the Wurm](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 
-
-##### Instant (4)
-
-4 [Circular Logic](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 
-
-##### Enchantment (6)
-
-4 [Opposition](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpposition%5D) 2 [Squirrel Nest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquirrel%5D+%5BNest%5D) 
-
-##### Land (21)
-
-7 [Forest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Karplusan Forest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 2 [Shivan Reef](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 
-
-##### Other (3)
-
-3 Fire/Ice 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Flametongue Kavu](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D) 1 [Roar of the Wurm](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 4 [Gainsay](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGainsay%5D) 2 [Krosan Reclamation](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BReclamation%5D) 2 [Phantom Centaur](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BCentaur%5D) 2 [Ray of Revelation](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BRevelation%5D) 1 [Simoon](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimoon%5D) 2 [Static Orb](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStatic%5D+%5BOrb%5D) 
-
-##### White (2)
-
-2 [Ray of Revelation](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BRevelation%5D) 
-
-##### Blue (22)
-
-4 [Merfolk Looter](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 4 [Circular Logic](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 4 [Deep Analysis](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 4 [Opposition](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpposition%5D) 2 [Quiet Speculation](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuiet%5D+%5BSpeculation%5D) 4 [Gainsay](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGainsay%5D) 
-
-##### Red (4)
-
-4 [Flametongue Kavu](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D) 
-
-##### Green (20)
-
-4 [Birds of Paradise](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Llanowar Elves](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Wild Mongrel](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 3 [Roar of the Wurm](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 2 [Squirrel Nest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquirrel%5D+%5BNest%5D) 2 [Krosan Reclamation](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BReclamation%5D) 2 [Phantom Centaur](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BCentaur%5D) 
-
-##### Multi colored (1)
-
-1 [Simoon](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimoon%5D) 
-
-##### Colorless (26)
-
-7 [Forest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Karplusan Forest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 2 [Shivan Reef](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 3 Fire/Ice 2 [Static Orb](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStatic%5D+%5BOrb%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-4 [Birds of Paradise](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Llanowar Elves](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 
-
-##### 2 (19)
-
-4 [Merfolk Looter](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 4 [Wild Mongrel](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 2 [Quiet Speculation](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuiet%5D+%5BSpeculation%5D) 4 [Gainsay](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGainsay%5D) 2 [Krosan Reclamation](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BReclamation%5D) 2 [Ray of Revelation](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BRevelation%5D) 1 [Simoon](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimoon%5D) 
-
-##### 3 (8)
-
-4 [Circular Logic](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 2 [Squirrel Nest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquirrel%5D+%5BNest%5D) 2 [Static Orb](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStatic%5D+%5BOrb%5D) 
-
-##### 4 (14)
-
-4 [Flametongue Kavu](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D) 4 [Deep Analysis](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 4 [Opposition](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpposition%5D) 2 [Phantom Centaur](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BCentaur%5D) 
-
-##### 7 (3)
-
-3 [Roar of the Wurm](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 
-
-51 Cards 
-
-##### Common (40)
-
-7 [Forest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Llanowar Elves](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Merfolk Looter](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 4 [Wild Mongrel](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 4 [Circular Logic](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 4 [Deep Analysis](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 3 Fire/Ice 4 [Opposition](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpposition%5D) 2 [Ray of Revelation](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BRevelation%5D) 
-
-##### Uncommon (20)
-
-4 [Flametongue Kavu](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D) 2 [Quiet Speculation](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuiet%5D+%5BSpeculation%5D) 3 [Roar of the Wurm](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 2 [Squirrel Nest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquirrel%5D+%5BNest%5D) 4 [Gainsay](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGainsay%5D) 2 [Krosan Reclamation](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BReclamation%5D) 2 [Phantom Centaur](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BCentaur%5D) 1 [Simoon](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimoon%5D) 
-
-##### Rare (15)
-
-3 [Karplusan Forest](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 2 [Shivan Reef](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Birds of Paradise](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 2 [Static Orb](https://web.archive.org/web/20020813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStatic%5D+%5BOrb%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20020813000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flametongue+Kavu)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Roar+of+the+Wurm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Circular+Logic)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Karplusan Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Reef";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Coast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Flametongue Kavu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Merfolk Looter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wild Mongrel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Circular Logic";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Deep Analysis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Opposition";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Quiet Speculation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Roar of the Wurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Squirrel Nest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Gainsay";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Krosan Reclamation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phantom Centaur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ray of Revelation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Simoon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Static Orb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}}
+<section class="archive-deck" data-deck id="_worlds_type__red_zone_k">
+<h2>2002 Worlds (Type 2): Red Zone 2K</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnurid%5D+%5BBrushhopper%5D">Anurid Brushhopper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D">Flametongue Kavu</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D">Glory</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BCentaur%5D">Phantom Centaur</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D">Wild Mongrel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D">Call of the Herd</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BWish%5D">Living Wish</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D">Brushland</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D">Karplusan Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire%2FIce">Fire/Ice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wax%2FWane">Wax/Wane</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D">Glory</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D">Genesis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlobal%5D+%5BRuin%5D">Global Ruin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntrepid%5D+%5BHero%5D">Intrepid Hero</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BNishoba%5D">Phantom Nishoba</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReprisal%5D">Reprisal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimoon%5D">Simoon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BSafekeeper%5D">Sylvan Safekeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornscape%5D+%5BBattlemage%5D">Thornscape Battlemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderscape%5D+%5BBattlemage%5D">Thunderscape Battlemage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="_worlds_type__squirrel_opposition">
+<h2>2002 Worlds (Type 2): Squirrel Opposition</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D">Flametongue Kavu</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D">Merfolk Looter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D">Wild Mongrel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D">Deep Analysis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuiet%5D+%5BSpeculation%5D">Quiet Speculation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D">Roar of the Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D">Circular Logic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpposition%5D">Opposition</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquirrel%5D+%5BNest%5D">Squirrel Nest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D">Karplusan Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire%2FIce">Fire/Ice</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D">Flametongue Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D">Roar of the Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGainsay%5D">Gainsay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BReclamation%5D">Krosan Reclamation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BCentaur%5D">Phantom Centaur</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BRevelation%5D">Ray of Revelation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimoon%5D">Simoon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStatic%5D+%5BOrb%5D">Static Orb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

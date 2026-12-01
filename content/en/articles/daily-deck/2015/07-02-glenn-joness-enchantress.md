@@ -89,88 +89,56 @@ Today's deck is from one of my favorite Constructed formats, from a time when th
 
 These days, Enchantress still exists in Legacy but it's a much different deck. In Legacy, creatures rule the format and removal is played in every deck. [Yavimaya Enchantress](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Enchantress) and [Ancestral Mask](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Mask) are just not viable options for winning, so Legacy Enchantress is more like a slower combo deck with win conditions like [Sigil of the Empty Throne](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+the+Empty+Throne) or [Words of Wind](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Words+of+Wind). Most Legacy decks have just enough disruption to stop Enchantress from getting off the ground, and [Argothian Enchantress](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Argothian+Enchantress) is much easier to deal with than it was fifteen years ago. The deck is still a blast to play, and I still get pretty excited whenever I see an Enchantress deck at the top of the standings.
 
-#### Glenn Jones’s Enchantress
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Birds of Paradise](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Argothian Enchantress](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BEnchantress%5D) 4 [Verduran Enchantress](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerduran%5D+%5BEnchantress%5D) 4 [Yavimaya Enchantress](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 1 [Endless Wurm](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWurm%5D) 
-
-##### Enchantment (23)
-
-4 [Wild Growth](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGrowth%5D) 4 [Fertile Ground](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 2 [Rancor](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 4 [Ancestral Mask](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BMask%5D) 4 [Seal of Removal](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BRemoval%5D) 3 [Back to Basics](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBack%5D+%5Bto%5D+%5BBasics%5D) 2 [Elephant Grass](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGrass%5D) 
-
-##### Land (20)
-
-4 [Tropical Island](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 2 [Yavimaya Coast](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 14 [Forest](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Back to Basics](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBack%5D+%5Bto%5D+%5BBasics%5D) 2 [Elephant Grass](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGrass%5D) 4 [Emerald Charm](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerald%5D+%5BCharm%5D) 4 [Chill](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D) 3 [Mana Leak](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 1 [Mana Short](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BShort%5D) 
-
-##### Blue (16)
-
-4 [Seal of Removal](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BRemoval%5D) 4 [Back to Basics](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBack%5D+%5Bto%5D+%5BBasics%5D) 4 [Chill](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D) 3 [Mana Leak](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 1 [Mana Short](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BShort%5D) 
-
-##### Green (39)
-
-4 [Birds of Paradise](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Argothian Enchantress](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BEnchantress%5D) 4 [Verduran Enchantress](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerduran%5D+%5BEnchantress%5D) 4 [Yavimaya Enchantress](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 1 [Endless Wurm](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWurm%5D) 4 [Wild Growth](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGrowth%5D) 4 [Fertile Ground](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 2 [Rancor](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 4 [Ancestral Mask](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BMask%5D) 4 [Elephant Grass](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGrass%5D) 4 [Emerald Charm](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerald%5D+%5BCharm%5D) 
-
-##### Colorless (20)
-
-4 [Tropical Island](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 2 [Yavimaya Coast](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 14 [Forest](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-75 Cards 
-
-##### 1 (22)
-
-4 [Birds of Paradise](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Wild Growth](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGrowth%5D) 2 [Rancor](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 4 [Seal of Removal](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BRemoval%5D) 4 [Elephant Grass](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGrass%5D) 4 [Emerald Charm](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerald%5D+%5BCharm%5D) 
-
-##### 2 (15)
-
-4 [Argothian Enchantress](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BEnchantress%5D) 4 [Fertile Ground](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 4 [Chill](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D) 3 [Mana Leak](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### 3 (17)
-
-4 [Verduran Enchantress](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerduran%5D+%5BEnchantress%5D) 4 [Yavimaya Enchantress](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 4 [Ancestral Mask](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BMask%5D) 4 [Back to Basics](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBack%5D+%5Bto%5D+%5BBasics%5D) 1 [Mana Short](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BShort%5D) 
-
-##### 5 (1)
-
-1 [Endless Wurm](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWurm%5D) 
-
-55 Cards 
-
-##### Common (39)
-
-4 [Wild Growth](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGrowth%5D) 4 [Fertile Ground](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 2 [Rancor](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 4 [Ancestral Mask](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BMask%5D) 4 [Seal of Removal](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BRemoval%5D) 14 [Forest](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Emerald Charm](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerald%5D+%5BCharm%5D) 3 [Mana Leak](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Uncommon (12)
-
-4 [Yavimaya Enchantress](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 4 [Elephant Grass](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGrass%5D) 4 [Chill](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D) 
-
-##### Rare (24)
-
-4 [Birds of Paradise](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Argothian Enchantress](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BEnchantress%5D) 4 [Verduran Enchantress](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerduran%5D+%5BEnchantress%5D) 1 [Endless Wurm](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWurm%5D) 4 [Back to Basics](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBack%5D+%5Bto%5D+%5BBasics%5D) 4 [Tropical Island](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 2 [Yavimaya Coast](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 1 [Mana Short](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BShort%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-
-[Deal Another Hand](https://web.archive.org/web/20150702000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verduran+Enchantress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Back+to+Basics)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verduran+Enchantress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verduran+Enchantress)
+<section class="archive-deck" data-deck id="glenn_joness_enchantress">
+<h2>Glenn Jones’s Enchantress</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BEnchantress%5D">Argothian Enchantress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerduran%5D+%5BEnchantress%5D">Verduran Enchantress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D">Yavimaya Enchantress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWurm%5D">Endless Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGrowth%5D">Wild Growth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D">Fertile Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D">Rancor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BMask%5D">Ancestral Mask</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BRemoval%5D">Seal of Removal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBack%5D+%5Bto%5D+%5BBasics%5D">Back to Basics</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGrass%5D">Elephant Grass</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D">Tropical Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBack%5D+%5Bto%5D+%5BBasics%5D">Back to Basics</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGrass%5D">Elephant Grass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerald%5D+%5BCharm%5D">Emerald Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D">Chill</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BShort%5D">Mana Short</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -102,226 +102,129 @@ You can view the *War of the Spark* cards in the [Card Image Gallery](https://we
 
 ![Gideon's Battle Cry](https://media.wizards.com/2019/war/en_A44v9u5LXx.png)![Gideon's Company](https://media.wizards.com/2019/war/en_iwRo8q6Z0M.png)
 
-#### Gideon, the Oathsworn
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-1 [Kaya, Bane of the Dead](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaya,%5D+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 1 [Gideon, the Oathsworn](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5Bthe%5D+%5BOathsworn%5D)
-
-##### Creature (22)
-
-3 [Ajani's Pridemate](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPridemate%5D) 4 [Charmed Stray](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmed%5D+%5BStray%5D) 2 [Enforcer Griffin](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnforcer%5D+%5BGriffin%5D) 3 [Makeshift Battalion](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakeshift%5D+%5BBattalion%5D) 2 [Trusted Pegasus](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrusted%5D+%5BPegasus%5D) 1 [War Screecher](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BScreecher%5D) 1 [Vampire Opportunist](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BOpportunist%5D) 3 [Cruel Celebrant](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BCelebrant%5D) 3 [Gideon's Company](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BCompany%5D)
-
-##### Sorcery (4)
-
-1 [Command the Dreadhorde](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommand%5D+%5Bthe%5D+%5BDreadhorde%5D) 2 [Gideon's Battle Cry](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BBattle%5D+%5BCry%5D) 1 [Bond of Discipline](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBond%5D+%5Bof%5D+%5BDiscipline%5D)
-
-##### Instant (7)
-
-3 [Ob Nixilis's Cruelty](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis%5D+%5BCruelty%5D) 4 [Desperate Lunge](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BLunge%5D)
-
-##### Enchantment (1)
-
-1 [Oath of Kaya](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BKaya%5D)
-
-##### Land (24)
-
-4 [Orzhov Guildgate](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BGuildgate%5D) 12 [Plains](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D)
-
-60 Cards
-
-##### White (26)
-
-3 [Ajani's Pridemate](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPridemate%5D) 2 [Gideon's Battle Cry](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BBattle%5D+%5BCry%5D) 4 [Charmed Stray](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmed%5D+%5BStray%5D) 2 [Enforcer Griffin](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnforcer%5D+%5BGriffin%5D) 3 [Makeshift Battalion](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakeshift%5D+%5BBattalion%5D) 2 [Trusted Pegasus](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrusted%5D+%5BPegasus%5D) 1 [War Screecher](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BScreecher%5D) 3 [Gideon's Company](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BCompany%5D) 1 [Bond of Discipline](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBond%5D+%5Bof%5D+%5BDiscipline%5D) 4 [Desperate Lunge](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BLunge%5D) 1 [Gideon, the Oathsworn](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5Bthe%5D+%5BOathsworn%5D)
-
-##### Black (5)
-
-1 [Command the Dreadhorde](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommand%5D+%5Bthe%5D+%5BDreadhorde%5D) 1 [Vampire Opportunist](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BOpportunist%5D) 3 [Ob Nixilis's Cruelty](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis%5D+%5BCruelty%5D)
-
-##### Multi colored (5)
-
-1 [Oath of Kaya](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BKaya%5D) 1 [Kaya, Bane of the Dead](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaya,%5D+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 3 [Cruel Celebrant](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BCelebrant%5D)
-
-##### Colorless (24)
-
-4 [Orzhov Guildgate](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BGuildgate%5D) 12 [Plains](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D)
-
-60 Cards
-
-##### 1 (4)
-
-4 [Charmed Stray](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmed%5D+%5BStray%5D)
-
-##### 2 (12)
-
-3 [Ajani's Pridemate](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPridemate%5D) 1 [War Screecher](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BScreecher%5D) 1 [Vampire Opportunist](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BOpportunist%5D) 3 [Cruel Celebrant](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BCelebrant%5D) 4 [Desperate Lunge](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BLunge%5D)
-
-##### 3 (9)
-
-1 [Oath of Kaya](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BKaya%5D) 3 [Makeshift Battalion](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakeshift%5D+%5BBattalion%5D) 2 [Trusted Pegasus](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrusted%5D+%5BPegasus%5D) 3 [Ob Nixilis's Cruelty](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis%5D+%5BCruelty%5D)
-
-##### 4 (5)
-
-2 [Gideon's Battle Cry](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BBattle%5D+%5BCry%5D) 3 [Gideon's Company](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BCompany%5D)
-
-##### 5 (3)
-
-2 [Enforcer Griffin](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnforcer%5D+%5BGriffin%5D) 1 [Bond of Discipline](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBond%5D+%5Bof%5D+%5BDiscipline%5D)
-
-##### 6 (3)
-
-1 [Command the Dreadhorde](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommand%5D+%5Bthe%5D+%5BDreadhorde%5D) 1 [Kaya, Bane of the Dead](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaya,%5D+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 1 [Gideon, the Oathsworn](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5Bthe%5D+%5BOathsworn%5D)
-
-36 Cards
-
-##### Common (47)
-
-3 [Ajani's Pridemate](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPridemate%5D) 4 [Charmed Stray](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmed%5D+%5BStray%5D) 2 [Enforcer Griffin](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnforcer%5D+%5BGriffin%5D) 3 [Makeshift Battalion](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakeshift%5D+%5BBattalion%5D) 2 [Trusted Pegasus](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrusted%5D+%5BPegasus%5D) 1 [War Screecher](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BScreecher%5D) 1 [Vampire Opportunist](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BOpportunist%5D) 4 [Orzhov Guildgate](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BGuildgate%5D) 12 [Plains](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Ob Nixilis's Cruelty](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis%5D+%5BCruelty%5D) 4 [Desperate Lunge](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BLunge%5D)
-
-##### Uncommon (8)
-
-1 [Kaya, Bane of the Dead](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaya,%5D+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 3 [Cruel Celebrant](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BCelebrant%5D) 3 [Gideon's Company](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BCompany%5D) 1 [Bond of Discipline](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBond%5D+%5Bof%5D+%5BDiscipline%5D)
-
-##### Rare (4)
-
-1 [Command the Dreadhorde](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommand%5D+%5Bthe%5D+%5BDreadhorde%5D) 1 [Oath of Kaya](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BKaya%5D) 2 [Gideon's Battle Cry](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BBattle%5D+%5BCry%5D)
-
-##### Mythic (1)
-
-1 [Gideon, the Oathsworn](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5Bthe%5D+%5BOathsworn%5D)
-
-60 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani%27s+Pridemate)
-
-[Deal Another Hand](https://web.archive.org/web/20190418000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enforcer+Griffin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ob+Nixilis%27s+Cruelty)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desperate+Lunge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhov+Guildgate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gideon%2C+the+Oathsworn)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ajani's Pridemate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Command the Dreadhorde";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Oath of Kaya";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Gideon's Battle Cry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Kaya, Bane of the Dead";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Charmed Stray";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Enforcer Griffin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Makeshift Battalion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Trusted Pegasus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"War Screecher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Vampire Opportunist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cruel Celebrant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gideon's Company";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Orzhov Guildgate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bond of Discipline";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Ob Nixilis's Cruelty";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Desperate Lunge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Gideon, the Oathsworn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";}}
+<section class="archive-deck" data-deck id="gideon_the_oathsworn">
+<h2>Gideon, the Oathsworn</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaya,%5D+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D">Kaya, Bane of the Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5Bthe%5D+%5BOathsworn%5D">Gideon, the Oathsworn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPridemate%5D">Ajani's Pridemate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmed%5D+%5BStray%5D">Charmed Stray</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnforcer%5D+%5BGriffin%5D">Enforcer Griffin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakeshift%5D+%5BBattalion%5D">Makeshift Battalion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrusted%5D+%5BPegasus%5D">Trusted Pegasus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BScreecher%5D">War Screecher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BOpportunist%5D">Vampire Opportunist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BCelebrant%5D">Cruel Celebrant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BCompany%5D">Gideon's Company</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommand%5D+%5Bthe%5D+%5BDreadhorde%5D">Command the Dreadhorde</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BBattle%5D+%5BCry%5D">Gideon's Battle Cry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBond%5D+%5Bof%5D+%5BDiscipline%5D">Bond of Discipline</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis%5D+%5BCruelty%5D">Ob Nixilis's Cruelty</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BLunge%5D">Desperate Lunge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BKaya%5D">Oath of Kaya</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BGuildgate%5D">Orzhov Guildgate</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Jace, Arcane Strategist](https://media.wizards.com/2019/war/en_6dycmEmbGn.png)![Guildpact Informant](https://media.wizards.com/2019/war/en_qEhyQqLWWr.png)
 
 ![Jace's Projection](https://media.wizards.com/2019/war/en_p70XkFMumq.png)![Jace's Ruse](https://media.wizards.com/2019/war/en_LzTdwQqyWt.png)
 
-#### Jace, Arcane Strategist
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-1 [Kiora, Behemoth Beckoner](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora,%5D+%5BBehemoth%5D+%5BBeckoner%5D) 1 [Jace, Arcane Strategist](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BArcane%5D+%5BStrategist%5D)
-
-##### Creature (22)
-
-1 [Primordial Wurm](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimordial%5D+%5BWurm%5D) 1 [Spark Double](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BDouble%5D) 1 [Bioessence Hydra](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBioessence%5D+%5BHydra%5D) 2 [Kiora's Dambreaker](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BDambreaker%5D) 3 [Bloom Hulk](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloom%5D+%5BHulk%5D) 3 [Pollenbright Druid](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPollenbright%5D+%5BDruid%5D) 2 [Wardscale Crocodile](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWardscale%5D+%5BCrocodile%5D) 2 [Merfolk Skydiver](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BSkydiver%5D) 4 [Guildpact Informant](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuildpact%5D+%5BInformant%5D) 3 [Jace's Projection](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BProjection%5D)
-
-##### Sorcery (7)
-
-2 [Jace's Ruse](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BRuse%5D) 1 [Jace's Triumph](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BTriumph%5D) 2 [Stealth Mission](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStealth%5D+%5BMission%5D) 2 [Courage in Crisis](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourage%5D+%5Bin%5D+%5BCrisis%5D)
-
-##### Instant (2)
-
-2 [Band Together](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBand%5D+%5BTogether%5D)
-
-##### Enchantment (2)
-
-2 [New Horizons](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BHorizons%5D)
-
-##### Land (25)
-
-4 [Simic Guildgate](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildgate%5D) 10 [Island](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Forest](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-60 Cards
-
-##### Blue (16)
-
-1 [Spark Double](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BDouble%5D) 2 [Jace's Ruse](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BRuse%5D) 2 [Kiora's Dambreaker](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BDambreaker%5D) 4 [Guildpact Informant](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuildpact%5D+%5BInformant%5D) 3 [Jace's Projection](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BProjection%5D) 1 [Jace's Triumph](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BTriumph%5D) 2 [Stealth Mission](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStealth%5D+%5BMission%5D) 1 [Jace, Arcane Strategist](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BArcane%5D+%5BStrategist%5D)
-
-##### Green (15)
-
-1 [Primordial Wurm](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimordial%5D+%5BWurm%5D) 3 [Bloom Hulk](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloom%5D+%5BHulk%5D) 3 [Pollenbright Druid](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPollenbright%5D+%5BDruid%5D) 2 [Wardscale Crocodile](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWardscale%5D+%5BCrocodile%5D) 2 [Band Together](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBand%5D+%5BTogether%5D) 2 [Courage in Crisis](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourage%5D+%5Bin%5D+%5BCrisis%5D) 2 [New Horizons](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BHorizons%5D)
-
-##### Multi colored (4)
-
-1 [Bioessence Hydra](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBioessence%5D+%5BHydra%5D) 1 [Kiora, Behemoth Beckoner](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora,%5D+%5BBehemoth%5D+%5BBeckoner%5D) 2 [Merfolk Skydiver](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BSkydiver%5D)
-
-##### Colorless (25)
-
-4 [Simic Guildgate](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildgate%5D) 10 [Island](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Forest](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-60 Cards
-
-##### 2 (5)
-
-3 [Pollenbright Druid](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPollenbright%5D+%5BDruid%5D) 2 [Merfolk Skydiver](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BSkydiver%5D)
-
-##### 3 (14)
-
-1 [Kiora, Behemoth Beckoner](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora,%5D+%5BBehemoth%5D+%5BBeckoner%5D) 4 [Guildpact Informant](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuildpact%5D+%5BInformant%5D) 1 [Jace's Triumph](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BTriumph%5D) 2 [Stealth Mission](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStealth%5D+%5BMission%5D) 2 [Band Together](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBand%5D+%5BTogether%5D) 2 [Courage in Crisis](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourage%5D+%5Bin%5D+%5BCrisis%5D) 2 [New Horizons](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BHorizons%5D)
-
-##### 4 (7)
-
-1 [Spark Double](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BDouble%5D) 3 [Bloom Hulk](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloom%5D+%5BHulk%5D) 3 [Jace's Projection](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BProjection%5D)
-
-##### 5 (5)
-
-1 [Bioessence Hydra](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBioessence%5D+%5BHydra%5D) 2 [Jace's Ruse](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BRuse%5D) 2 [Wardscale Crocodile](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWardscale%5D+%5BCrocodile%5D)
-
-##### 6 (4)
-
-1 [Primordial Wurm](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimordial%5D+%5BWurm%5D) 2 [Kiora's Dambreaker](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BDambreaker%5D) 1 [Jace, Arcane Strategist](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BArcane%5D+%5BStrategist%5D)
-
-35 Cards
-
-##### Common (48)
-
-1 [Primordial Wurm](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimordial%5D+%5BWurm%5D) 2 [Kiora's Dambreaker](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BDambreaker%5D) 3 [Bloom Hulk](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloom%5D+%5BHulk%5D) 3 [Pollenbright Druid](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPollenbright%5D+%5BDruid%5D) 2 [Wardscale Crocodile](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWardscale%5D+%5BCrocodile%5D) 4 [Guildpact Informant](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuildpact%5D+%5BInformant%5D) 4 [Simic Guildgate](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildgate%5D) 10 [Island](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Forest](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Stealth Mission](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStealth%5D+%5BMission%5D) 2 [Band Together](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBand%5D+%5BTogether%5D) 2 [Courage in Crisis](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourage%5D+%5Bin%5D+%5BCrisis%5D) 2 [New Horizons](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BHorizons%5D)
-
-##### Uncommon (7)
-
-1 [Kiora, Behemoth Beckoner](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora,%5D+%5BBehemoth%5D+%5BBeckoner%5D) 2 [Merfolk Skydiver](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BSkydiver%5D) 3 [Jace's Projection](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BProjection%5D) 1 [Jace's Triumph](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BTriumph%5D)
-
-##### Rare (4)
-
-1 [Spark Double](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BDouble%5D) 1 [Bioessence Hydra](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBioessence%5D+%5BHydra%5D) 2 [Jace's Ruse](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BRuse%5D)
-
-##### Mythic (1)
-
-1 [Jace, Arcane Strategist](https://web.archive.org/web/20190418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BArcane%5D+%5BStrategist%5D)
-
-60 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Primordial+Wurm)
-
-[Deal Another Hand](https://web.archive.org/web/20190418000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloom+Hulk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%27s+Ruse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=New+Horizons)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pollenbright+Druid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Skydiver)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Primordial Wurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spark Double";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bioessence Hydra";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Jace's Ruse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kiora, Behemoth Beckoner";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kiora's Dambreaker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Bloom Hulk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Pollenbright Druid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Wardscale Crocodile";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Merfolk Skydiver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Guildpact Informant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Jace's Projection";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Simic Guildgate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Jace's Triumph";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stealth Mission";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Band Together";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Courage in Crisis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"New Horizons";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Jace, Arcane Strategist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";}}
+<section class="archive-deck" data-deck id="jace_arcane_strategist">
+<h2>Jace, Arcane Strategist</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora,%5D+%5BBehemoth%5D+%5BBeckoner%5D">Kiora, Behemoth Beckoner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BArcane%5D+%5BStrategist%5D">Jace, Arcane Strategist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimordial%5D+%5BWurm%5D">Primordial Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BDouble%5D">Spark Double</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBioessence%5D+%5BHydra%5D">Bioessence Hydra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BDambreaker%5D">Kiora's Dambreaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloom%5D+%5BHulk%5D">Bloom Hulk</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPollenbright%5D+%5BDruid%5D">Pollenbright Druid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWardscale%5D+%5BCrocodile%5D">Wardscale Crocodile</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BSkydiver%5D">Merfolk Skydiver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuildpact%5D+%5BInformant%5D">Guildpact Informant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BProjection%5D">Jace's Projection</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BRuse%5D">Jace's Ruse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BTriumph%5D">Jace's Triumph</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStealth%5D+%5BMission%5D">Stealth Mission</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourage%5D+%5Bin%5D+%5BCrisis%5D">Courage in Crisis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBand%5D+%5BTogether%5D">Band Together</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BHorizons%5D">New Horizons</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildgate%5D">Simic Guildgate</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

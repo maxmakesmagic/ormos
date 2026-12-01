@@ -176,234 +176,152 @@ But, he said, the [Kessig Wolf Run](https://web.archive.org/web/20130214000000/h
 
 **Gleicher 1, Levy 2**
 
-#### Raphael Levy's Bant
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130214000000/http://magic.wizards.com/en/decklist/deck-list-6f4bf7687f2dd712a349f270cc2308b8?n=Raphael%20Levy%27s%20Bant)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Thragtusk](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thragtusk]) 4 [Restoration Angel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 3 [Centaur Healer](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Centaur]+[Healer]) 3 [Augur of Bolas](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Augur]+[of]+[Bolas]) 
-
-##### Sorcery (7)
-
-4 [Farseek](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 3 [Supreme Verdict](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 
-
-##### Instant (12)
-
-4 [Sphinx's Revelation](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 4 [Azorius Charm](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 2 [Think Twice](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 2 [Dissipate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 
-
-##### Enchantment (2)
-
-2 [Detention Sphere](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 
-
-##### Land (25)
-
-4 [Breeding Pool](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Temple Garden](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Hallowed Fountain](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 2 [Sunpetal Grove](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]) 1 [Sacred Foundry](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 1 [Steam Vents](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 4 [Hinterland Harbor](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 2 [Kessig Wolf Run](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Wolf]+[Run]) 3 [Glacial Fortress](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]) 
-
-60 Cards 
-
-##### Sideboard (16)
-
-1 [Supreme Verdict](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 4 [Rhox Faithmender](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rhox]+[Faithmender]) 3 [Rest in Peace](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 2 [Witchbane Orb](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witchbane]+[Orb]) 1 [Gisela, Blade of Goldnight](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gisela,]+[Blade]+[of]+[Goldnight]) 2 [Akroma's Memorial](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma]+[Memorial]) 1 [Garruk Relentless](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garruk]+[Relentless]) 2 [Negate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### White (11)
-
-4 [Restoration Angel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 4 [Rhox Faithmender](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rhox]+[Faithmender]) 3 [Rest in Peace](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 
-
-##### Blue (9)
-
-3 [Augur of Bolas](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Augur]+[of]+[Bolas]) 2 [Think Twice](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 2 [Dissipate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 2 [Negate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Green (9)
-
-4 [Thragtusk](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thragtusk]) 4 [Farseek](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 1 [Garruk Relentless](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garruk]+[Relentless]) 
-
-##### Multi colored (18)
-
-3 [Centaur Healer](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Centaur]+[Healer]) 4 [Sphinx's Revelation](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 4 [Azorius Charm](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 4 [Supreme Verdict](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 2 [Detention Sphere](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 1 [Gisela, Blade of Goldnight](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gisela,]+[Blade]+[of]+[Goldnight]) 
-
-##### Colorless (29)
-
-4 [Breeding Pool](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Temple Garden](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Hallowed Fountain](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 2 [Sunpetal Grove](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]) 1 [Sacred Foundry](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 1 [Steam Vents](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 4 [Hinterland Harbor](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 2 [Kessig Wolf Run](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Wolf]+[Run]) 3 [Glacial Fortress](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]) 2 [Witchbane Orb](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witchbane]+[Orb]) 2 [Akroma's Memorial](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma]+[Memorial]) 
-
-76 Cards 
-
-##### 2 (18)
-
-3 [Augur of Bolas](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Augur]+[of]+[Bolas]) 4 [Farseek](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 4 [Azorius Charm](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 2 [Think Twice](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 3 [Rest in Peace](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 2 [Negate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### 3 (11)
-
-3 [Centaur Healer](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Centaur]+[Healer]) 4 [Sphinx's Revelation](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 2 [Dissipate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 2 [Detention Sphere](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 
-
-##### 4 (15)
-
-4 [Restoration Angel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 4 [Supreme Verdict](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 4 [Rhox Faithmender](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rhox]+[Faithmender]) 2 [Witchbane Orb](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witchbane]+[Orb]) 1 [Garruk Relentless](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garruk]+[Relentless]) 
-
-##### 5 (4)
-
-4 [Thragtusk](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thragtusk]) 
-
-##### 7 (3)
-
-1 [Gisela, Blade of Goldnight](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gisela,]+[Blade]+[of]+[Goldnight]) 2 [Akroma's Memorial](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma]+[Memorial]) 
-
-51 Cards 
-
-##### Common (11)
-
-3 [Centaur Healer](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Centaur]+[Healer]) 4 [Farseek](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 2 [Think Twice](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 2 [Negate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Uncommon (9)
-
-3 [Augur of Bolas](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Augur]+[of]+[Bolas]) 4 [Azorius Charm](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 2 [Dissipate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 
-
-##### Rare (48)
-
-4 [Breeding Pool](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Temple Garden](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Hallowed Fountain](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 2 [Sunpetal Grove](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]) 1 [Sacred Foundry](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 1 [Steam Vents](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 4 [Hinterland Harbor](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 2 [Kessig Wolf Run](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Wolf]+[Run]) 3 [Glacial Fortress](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]) 4 [Thragtusk](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thragtusk]) 4 [Restoration Angel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 4 [Supreme Verdict](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 2 [Detention Sphere](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 4 [Rhox Faithmender](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rhox]+[Faithmender]) 3 [Rest in Peace](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 2 [Witchbane Orb](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witchbane]+[Orb]) 
-
-##### Mythic (8)
-
-4 [Sphinx's Revelation](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 1 [Gisela, Blade of Goldnight](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gisela,]+[Blade]+[of]+[Goldnight]) 2 [Akroma's Memorial](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma]+[Memorial]) 1 [Garruk Relentless](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garruk]+[Relentless]) 
-
-76 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool) 
-
-[Deal Another Hand](https://web.archive.org/web/20130214000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steam+Vents)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hinterland+Harbor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissipate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hinterland+Harbor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Restoration+Angel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azorius+Charm)
-
-#### David Gleicher's Bant Black
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130214000000/http://magic.wizards.com/en/decklist/deck-list-36b25939d2245a64cbfc3d5e424de3c1?n=David%20Gleicher%27s%20Bant%20Black)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Garruk, Primal Hunter](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garruk,]+[Primal]+[Hunter]) 
-
-##### Creature (12)
-
-2 [Snapcaster Mage](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Restoration Angel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 4 [Thragtusk](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thragtusk]) 2 [Prime Speaker Zegana](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prime]+[Speaker]+[Zegana]) 
-
-##### Sorcery (8)
-
-4 [Farseek](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 4 [Supreme Verdict](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 
-
-##### Instant (11)
-
-4 [Azorius Charm](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 4 [Abrupt Decay](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 1 [Devour Flesh](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Sphinx's Revelation](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 
-
-##### Enchantment (1)
-
-1 [Detention Sphere](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 
-
-##### Land (26)
-
-1 [Watery Grave](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Breeding Pool](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 3 [Temple Garden](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 2 [Godless Shrine](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 1 [Hallowed Fountain](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 1 [Overgrown Tomb](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 3 [Isolated Chapel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]) 4 [Sunpetal Grove](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]) 2 [Drowned Catacomb](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 3 [Hinterland Harbor](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 2 [Nephalia Drownyard](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Devour Flesh](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 1 [Detention Sphere](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 2 [Jace, Memory Adept](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 4 [Rest in Peace](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 2 [Centaur Healer](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Centaur]+[Healer]) 1 [Dissipate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 2 [Negate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Duress](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### White (8)
-
-4 [Restoration Angel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 4 [Rest in Peace](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 
-
-##### Blue (7)
-
-2 [Snapcaster Mage](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 2 [Jace, Memory Adept](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 1 [Dissipate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 2 [Negate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Black (4)
-
-2 [Devour Flesh](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Duress](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### Green (10)
-
-4 [Thragtusk](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thragtusk]) 4 [Farseek](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 2 [Garruk, Primal Hunter](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garruk,]+[Primal]+[Hunter]) 
-
-##### Multi colored (20)
-
-2 [Prime Speaker Zegana](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prime]+[Speaker]+[Zegana]) 4 [Azorius Charm](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 4 [Abrupt Decay](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 2 [Sphinx's Revelation](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 4 [Supreme Verdict](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 2 [Detention Sphere](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 2 [Centaur Healer](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Centaur]+[Healer]) 
-
-##### Colorless (26)
-
-1 [Watery Grave](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Breeding Pool](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 3 [Temple Garden](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 2 [Godless Shrine](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 1 [Hallowed Fountain](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 1 [Overgrown Tomb](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 3 [Isolated Chapel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]) 4 [Sunpetal Grove](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]) 2 [Drowned Catacomb](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 3 [Hinterland Harbor](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 2 [Nephalia Drownyard](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 
-
-75 Cards 
-
-##### 1 (2)
-
-2 [Duress](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### 2 (22)
-
-2 [Snapcaster Mage](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Azorius Charm](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 4 [Abrupt Decay](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 2 [Devour Flesh](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 4 [Farseek](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 4 [Rest in Peace](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 2 [Negate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### 3 (7)
-
-2 [Sphinx's Revelation](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 2 [Detention Sphere](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 2 [Centaur Healer](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Centaur]+[Healer]) 1 [Dissipate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 
-
-##### 4 (8)
-
-4 [Restoration Angel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 4 [Supreme Verdict](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 
-
-##### 5 (8)
-
-4 [Thragtusk](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thragtusk]) 2 [Garruk, Primal Hunter](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garruk,]+[Primal]+[Hunter]) 2 [Jace, Memory Adept](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-##### 6 (2)
-
-2 [Prime Speaker Zegana](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prime]+[Speaker]+[Zegana]) 
-
-49 Cards 
-
-##### Common (12)
-
-2 [Devour Flesh](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 4 [Farseek](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 2 [Centaur Healer](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Centaur]+[Healer]) 2 [Negate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Duress](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### Uncommon (5)
-
-4 [Azorius Charm](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 1 [Dissipate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 
-
-##### Rare (50)
-
-1 [Watery Grave](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Breeding Pool](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 3 [Temple Garden](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 2 [Godless Shrine](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 1 [Hallowed Fountain](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 1 [Overgrown Tomb](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 3 [Isolated Chapel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]) 4 [Sunpetal Grove](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]) 2 [Drowned Catacomb](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 3 [Hinterland Harbor](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 2 [Nephalia Drownyard](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 2 [Snapcaster Mage](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Restoration Angel](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 4 [Thragtusk](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thragtusk]) 4 [Abrupt Decay](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 4 [Supreme Verdict](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 2 [Detention Sphere](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 4 [Rest in Peace](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 
-
-##### Mythic (8)
-
-2 [Prime Speaker Zegana](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prime]+[Speaker]+[Zegana]) 2 [Sphinx's Revelation](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 2 [Garruk, Primal Hunter](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garruk,]+[Primal]+[Hunter]) 2 [Jace, Memory Adept](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave) 
-
-[Deal Another Hand](https://web.archive.org/web/20130214000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isolated+Chapel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk%2C+Primal+Hunter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunpetal+Grove)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abrupt+Decay)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thragtusk)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azorius+Charm)
+<section class="archive-deck" data-deck id="raphael_levys_bant">
+<h2>Raphael Levy's Bant</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thragtusk]">Thragtusk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]">Restoration Angel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Centaur]+[Healer]">Centaur Healer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Augur]+[of]+[Bolas]">Augur of Bolas</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]">Farseek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]">Supreme Verdict</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]">Sphinx's Revelation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]">Azorius Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]">Think Twice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]">Dissipate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]">Detention Sphere</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]">Hallowed Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]">Sunpetal Grove</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]">Hinterland Harbor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Wolf]+[Run]">Kessig Wolf Run</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]">Glacial Fortress</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (16)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]">Supreme Verdict</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rhox]+[Faithmender]">Rhox Faithmender</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]">Rest in Peace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witchbane]+[Orb]">Witchbane Orb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gisela,]+[Blade]+[of]+[Goldnight]">Gisela, Blade of Goldnight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma]+[Memorial]">Akroma's Memorial</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garruk]+[Relentless]">Garruk Relentless</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="david_gleichers_bant_black">
+<h2>David Gleicher's Bant Black</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garruk,]+[Primal]+[Hunter]">Garruk, Primal Hunter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]">Snapcaster Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]">Restoration Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thragtusk]">Thragtusk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prime]+[Speaker]+[Zegana]">Prime Speaker Zegana</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]">Farseek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]">Supreme Verdict</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]">Azorius Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]">Abrupt Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]">Devour Flesh</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]">Sphinx's Revelation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]">Detention Sphere</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]">Breeding Pool</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]">Temple Garden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]">Hallowed Fountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]">Isolated Chapel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]">Sunpetal Grove</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]">Hinterland Harbor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]">Nephalia Drownyard</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]">Devour Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]">Detention Sphere</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]">Jace, Memory Adept</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]">Rest in Peace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Centaur]+[Healer]">Centaur Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]">Dissipate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

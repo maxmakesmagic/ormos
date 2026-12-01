@@ -919,7 +919,49 @@ So if I build a deck with four Steam Vents, and you don't have any Steam Vents, 
 
 To illustrate what I'm talking about, I will take one of the decks I've built and show you how you can tweak it for various reasons, like your play-style or budget. I'll start with one I wrote about last week. The deck features two highly synergistic types of spell. One kind slows the opponent down by “taxing” your opponent's mana (specifically by making him pay more for his spells) or by tapping his permanents. Cards like Grand Arbiter Augustin IV, Spelltithe Enforcer, and Mana Leak fall into this category. The other kind of spell punishes your opponent for paying those taxes or for having tapped permanents. Exhaustion, Plumes of Peace, and Dream Leash are the relevant spells in this category. Here's the list:
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Loxdown – Standard Legal</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20060510000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm18&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Plains</a><br>4 &#10;                            <a>Island</a><br>4 &#10;                            <a>Adarkar Wastes</a><br>4 &#10;                            <a>Hallowed Fountain</a><br>4 &#10;                            <a>Azorius Chancery</a><br>1 &#10;                            <a>Minamo, School at Water's Edge</a><br>1 &#10;                            <a>Eiganjo Castle</a><br>1 &#10;                            <a>Prahv, Spires of Order</a><br><hr>23 lands</td>&#10;<td>4 &#10;                            <a>Azorius Guildmage</a><br>4 &#10;                            <a>Loxodon Gatekeeper</a><br>4 &#10;                            <a>Grand Arbiter Augustin IV</a><br>3 &#10;                            <a>Spelltithe Enforcer</a><br><hr>15 creatures</td>&#10;<td>4 &#10;                            <a>Mana Leak</a><br>4 &#10;                            <a>Exhaustion</a><br>3 &#10;                            <a>Plumes of Peace</a><br>4 &#10;                            <a>Icy Manipulator</a><br>3 &#10;                            <a>Dream Leash</a><br>4 &#10;                            <a>Azorius Signet</a><br><hr>22 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Loxdown – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adarkar+Wastes">Adarkar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Chancery">Azorius Chancery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Minamo%2C+School+at+Water%27s+Edge">Minamo, School at Water's Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eiganjo+Castle">Eiganjo Castle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prahv%2C+Spires+of+Order">Prahv, Spires of Order</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Guildmage">Azorius Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Gatekeeper">Loxodon Gatekeeper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grand+Arbiter+Augustin+IV">Grand Arbiter Augustin IV</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spelltithe+Enforcer">Spelltithe Enforcer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exhaustion">Exhaustion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plumes+of+Peace">Plumes of Peace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Icy+Manipulator">Icy Manipulator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dream+Leash">Dream Leash</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Signet">Azorius Signet</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 <figure class="card-frame"><a><img alt="Spelltithe Enforcer" src="http://www.wizards.com/global/images/magic/general/Spelltithe_Enforcer.jpg"></a></figure>
 
@@ -927,13 +969,90 @@ In response to last week's article, one reader, uh, “kindly” informed me tha
 
 The easiest thing to change is the mana-base. Adarkar Wastes and Hallowed Fountain can be replaced with Basic Plains and Basic Islands. Eiganjo Castle is a handy way to protect Grand Arbiter Augustin IV from most Red removal, but it's hardly essential. Minamo, School at Water's Edge is even less essential. Those two can also be replaced with Basics. That's ten of the Rares gone right there. After snipping several more, and compensating for their loss, I arrived at this:
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>“Budget” Loxdown - Standard Legal</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20070903005806/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm18&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>10 &#10;                            <a>Island</a><br>8 &#10;                            <a>Plains</a><br>4 &#10;                            <a>Azorius Chancery</a><br>1 &#10;                            <a>Prahv, Spires of Order</a><br><hr>23 lands</td>&#10;<td>4 &#10;                            <a>Azorius Guildmage</a><br>3 &#10;                            <a>Loxodon Gatekeeper</a><br>2 &#10;                            <a>Cerulean Sphinx</a><br><hr>9 creatures</td>&#10;<td>4 &#10;                            <a>Mana Leak</a><br>4 &#10;                            <a>Exhaustion</a><br>3 &#10;                            <a>Plumes of Peace</a><br>4 &#10;                            <a>Icy Manipulator</a><br>3 &#10;                            <a>Dream Leash</a><br>4 &#10;                            <a>Annex</a><br>4 &#10;                            <a>Azorius Signet</a><br>2 &#10;                            <a>Fellwar Stone</a><br><hr>28 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>“Budget” Loxdown - Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Chancery">Azorius Chancery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prahv%2C+Spires+of+Order">Prahv, Spires of Order</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Guildmage">Azorius Guildmage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Gatekeeper">Loxodon Gatekeeper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cerulean+Sphinx">Cerulean Sphinx</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exhaustion">Exhaustion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plumes+of+Peace">Plumes of Peace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Icy+Manipulator">Icy Manipulator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dream+Leash">Dream Leash</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Annex">Annex</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Signet">Azorius Signet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fellwar+Stone">Fellwar Stone</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 As you can see, I've cut down the number of Rares by two-thirds, from twenty-four to a measly eight. The precise focus of the deck has changed, but the end result is very similar. Instead of taxing their mana, you just take it (with Annex). If you expect to face a lot of aggressive decks, and decks which produce a lot of token creatures in particular, then Ghostly Prison is a fine substitute for the land-stealing Enchantment. Cerulean Sphinx is a nice, big creature that can win you the game quickly, so you will only need to lock your opponent down for a few turns.
 
 Now, maybe you don't like the mana-denial angle. Maybe you'd prefer a more creature-oriented approach. Maybe you're really strapped for cash. Maybe you just think Rares are evil, and a “measly eight” is eight too many. If that's the case, then how about this:
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>100% Pachyderm Free Loxdown – Standard Legal <img alt="This deck has no rare cards." src="http://www.wizards.com/images/symbols/lite.gif"></div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20060510000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm18&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>61 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>10 &#10;                            <a>Island</a><br>10 &#10;                            <a>Plains</a><br>2 &#10;                            <a>Azorius Chancery</a><br><hr>22 lands</td>&#10;<td>4 &#10;                            <a>Azorius Guildmage</a><br>4 &#10;                            <a>Vertigo Spawn</a><br>4 &#10;                            <a>Drift of Phantasms</a><br>4 &#10;                            <a>Azorius Herald</a><br>3 &#10;                            <a>Jetting Glasskite</a><br><hr>19 creatures</td>&#10;<td>4 &#10;                            <a>Mana Leak</a><br>4 &#10;                            <a>Remand</a><br>4 &#10;                            <a>Exhaustion</a><br>3 &#10;                            <a>Plumes of Peace</a><br>3 &#10;                            <a>Icy Manipulator</a><br>2 &#10;                            <a>Azorius Signet</a><br><hr>20 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>100% Pachyderm Free Loxdown – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Chancery">Azorius Chancery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>19 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Guildmage">Azorius Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vertigo+Spawn">Vertigo Spawn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drift+of+Phantasms">Drift of Phantasms</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Herald">Azorius Herald</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jetting+Glasskite">Jetting Glasskite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exhaustion">Exhaustion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plumes+of+Peace">Plumes of Peace</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Icy+Manipulator">Icy Manipulator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Signet">Azorius Signet</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This one is similar to the previous deck, but with Jetting Glasskite instead of Cerulean Sphinx and walls instead of land-stealing Enchantments. Jetting Glasskite is a large and tough-to-handle threat. Your opponent will generally have to expend two removal spells to kill it. If you don't have any of those, other uncommons that might fit include the creature-tapping Harrier Griffin, Stratozeppelid, or the long-time budget favourite, Air Elemental. The Glasskites and Azorius Heralds can sneak in for damage while Drift of Phantasms and Vertigo Spawn deter counter-attacks. The rest of the cards can hopefully buy you enough time to deal twenty.
 
@@ -949,7 +1068,45 @@ Like I said, I love hearing from readers who've been inspired to build their own
 
 I believe it. Kurt didn't provide me with decklists, but that's okay. I built some of my own. After playing with them, I have to wholeheartedly second the “awesome games” part. I started off with a U/W deck, hoping to Reweave Hatching Plans into Debtors' Knells. The problem with relying on this plan is that you could very well hit another Hatching Plans with Reweave. One way to improve the odds of hitting Debtors' Knell is to play the full four copies, but I can't imagine a deck wanting that many copies of a such a late-game card. I decided to go with two copies. Debtors' Knell won't do much if your opponent has an empty graveyard, so I included a pair of Dampen Thoughts as well. You can also use Reweave to put creatures into your opponent's graveyard. With Ethereal Haze, Candles' Glow, and a seemingly endless string of chump-blockers courtesy of Spiritual Visit, this deck stalls more than my '91 Ford Tempo. At the same time, Spiritual Visit's tokens are great Reweave targets. With no other creatures in the deck, you are guaranteed to turn that 1/1 speedbump into a 5/6 roadblock (Blazing Archon). Rounding out the deck is Terashi's Grasp, which is a fine utility card. In a pinch, or if there are no other targets, you can aim it at a Hatching Plans.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Splice onto Archon – Standard Legal</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20060510000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm18&amp;decknum=4"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060510000000/http://www.wizards.com/magic/decks/cm18_spliceontoarchon.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>12 &#10;                            <a>Island</a><br>11 &#10;                            <a>Plains</a><br>1 &#10;                            <a>Adarkar Wastes</a><br><hr>24 lands</td>&#10;<td>2 &#10;                            <a>Blazing Archon</a><br><hr>2 creatures</td>&#10;<td>4 &#10;                            <a>Reach Through Mists</a><br>4 &#10;                            <a>Peer Through Depths</a><br>2 &#10;                            <a>Dampen Thought</a><br>4 &#10;                            <a>Reweave</a><br>3 &#10;                            <a>Ethereal Haze</a><br>4 &#10;                            <a>Spiritual Visit</a><br>4 &#10;                            <a>Candles' Glow</a><br>3 &#10;                            <a>Terashi's Grasp</a><br>4 &#10;                            <a>Hatching Plans</a><br>2 &#10;                            <a>Debtors' Knell</a><br><hr>34 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Splice onto Archon – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adarkar+Wastes">Adarkar Wastes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>2 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blazing+Archon">Blazing Archon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>34 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reach+Through+Mists">Reach Through Mists</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Peer+Through+Depths">Peer Through Depths</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dampen+Thought">Dampen Thought</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reweave">Reweave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ethereal+Haze">Ethereal Haze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spiritual+Visit">Spiritual Visit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Candles%27+Glow">Candles' Glow</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terashi%27s+Grasp">Terashi's Grasp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hatching+Plans">Hatching Plans</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Debtors%27+Knell">Debtors' Knell</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Before I settled on the Blazing Archons, I tested a few other finishers. First I tried Hikari, Twilight Guardian, who is very tricky to kill with all the Arcane spells in the deck. Unfortunately, with only four power, he is stopped cold by Drift of Phantasms, Belltower Sphinx, the *Kamigawa* Dragons, and the card I replaced him with, Cerulean Sphinx. The bigger Blue Sphinx is also difficult to kill, since you can choose to shuffle him into your deck whenever you have a single Blue mana available. This is not a terrible place to be, since you can then Reweave him right back into play. I was still having problems with creature swarms, despite the incredible stalling power of the deck, so in the end Blazing Archon won out.
 
@@ -963,7 +1120,40 @@ What Blue or Red Enchantments could I 'weave Hatching Plans into? I quickly narr
 
 Muddle the Mixture is there for its versatility. It can Transmute for Hatching Plans, or an answer card like Consuming Vortex or Glacial Ray. Additionally, it will protect your Forms from most removal, and protect *you* from direct damage spells once the Form is on the board and working its Dragon magic. I was convinced of Muddle's usefulness after I lost a game to an unexpected Lava Axe. Ouch!
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Form of an Egg – Standard Legal</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20060510000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm18&amp;decknum=5"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060510000000/http://www.wizards.com/magic/decks/cm18_formofanegg.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>10 &#10;                            <a>Island</a><br>10 &#10;                            <a>Mountain</a><br>2 &#10;                            <a>Izzet Boilerworks</a><br><hr>22 lands</td>&#10;<td>&#10;<hr>0 creatures</td>&#10;<td>4 &#10;                            <a>Reach Through Mists</a><br>4 &#10;                            <a>Peer Through Depths</a><br>4 &#10;                            <a>Muddle the Mixture</a><br>3 &#10;                            <a>Consuming Vortex</a><br>4 &#10;                            <a>Glacial Ray</a><br>4 &#10;                            <a>Desperate Ritual</a><br>4 &#10;                            <a>Reweave</a><br>4 &#10;                            <a>Hatching Plans</a><br>4 &#10;                            <a>Form of the Dragon</a><br>2 &#10;                            <a>Crack the Earth</a><br>1 &#10;                            <a>Eerie Procession</a><br><hr>38 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Form of an Egg – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Boilerworks">Izzet Boilerworks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>38 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reach+Through+Mists">Reach Through Mists</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Peer+Through+Depths">Peer Through Depths</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Muddle+the+Mixture">Muddle the Mixture</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Consuming+Vortex">Consuming Vortex</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glacial+Ray">Glacial Ray</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Desperate+Ritual">Desperate Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reweave">Reweave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hatching+Plans">Hatching Plans</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Form+of+the+Dragon">Form of the Dragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crack+the+Earth">Crack the Earth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eerie+Procession">Eerie Procession</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 If you wanted to cut the Forms altogether, I wouldn't hold it against you. You could just Reweave one Hatching Plans into another. With all of those cards in hand, Spiraling Embers might be a fine kill card. Ire of Kaminari wouldn't be half bad, either.
 
@@ -981,7 +1171,44 @@ Why Djinn Illuminatus? As Saturday School columnist [John Carter explained](/en/
 
 Just switch Kodama's Reach with Lava Spike or Eye of Nowhere, and Horobi's Whisper with Reweave, and Reach-Ray-Whisper with Spike-Ray-Reweave. Most of the time you won't actually have to make spells that complicated. Lava Spike, Replicated a few times, will probably be enough seal the deal, kill the bad guys, and get the girl.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Unnatural Order – Standard Legal</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20060510000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm18&amp;decknum=6"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060510000000/http://www.wizards.com/magic/decks/cm18_unnaturalorder.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>11 &#10;                            <a>Island</a><br>10 &#10;                            <a>Mountain</a><br>2 &#10;                            <a>Izzet Boilerworks</a><br><hr>23 lands</td>&#10;<td>2 &#10;                            <a>Djinn Illuminatus</a><br><hr>2 creatures</td>&#10;<td>4 &#10;                            <a>Reach Through Mists</a><br>4 &#10;                            <a>Peer Through Depths</a><br>3 &#10;                            <a>Muddle the Mixture</a><br>4 &#10;                            <a>Eye of Nowhere</a><br>4 &#10;                            <a>Lava Spike</a><br>4 &#10;                            <a>Glacial Ray</a><br>4 &#10;                            <a>Desperate Ritual</a><br>4 &#10;                            <a>Reweave</a><br>4 &#10;                            <a>Baku Altar</a><br><hr>35 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Unnatural Order – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Boilerworks">Izzet Boilerworks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>2 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Djinn+Illuminatus">Djinn Illuminatus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>35 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reach+Through+Mists">Reach Through Mists</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Peer+Through+Depths">Peer Through Depths</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Muddle+the+Mixture">Muddle the Mixture</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eye+of+Nowhere">Eye of Nowhere</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lava+Spike">Lava Spike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glacial+Ray">Glacial Ray</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Desperate+Ritual">Desperate Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reweave">Reweave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Baku+Altar">Baku Altar</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There you go. Three different decks, each one leading into the next. I've got some ideas about what can be done with the basic structure of the last deck, but they will have to wait. 
 

@@ -225,217 +225,127 @@ A small handful of people tried to evade combat altogether, aiming for mill stra
 
 Might there be a great non-aggressive strategy in *M12* Limited? Andre Müller whose name literally translates to "Miller", naturally, likes milling. Very much so, in fact. Yesterday, he drafted this monster of a deck, which has all the best control cards blue/white has to offer, as well as two copies of [Mind Unbound](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Unbound) ...
 
-#### Andre Müller (Magic 2012 Draft #1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Alabaster Mage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BMage%5D) 1 [Arbalest Elite](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbalest%5D+%5BElite%5D) 1 [Griffin Sentinel](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BSentinel%5D) 1 [Roc Egg](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 2 [Pride Guardian](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPride%5D+%5BGuardian%5D) 2 [Stonehorn Dignitary](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BDignitary%5D) 1 [Azure Mage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzure%5D+%5BMage%5D) 2 [Merfolk Mesmerist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BMesmerist%5D) 2 [Merfolk Looter](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 
-
-##### Sorcery (2)
-
-2 [Ponder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### Instant (2)
-
-1 [Demystify](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemystify%5D) 1 [Unsummon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 
-
-##### Enchantment (6)
-
-2 [Ice Cage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 2 [Jace's Erasure](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BErasure%5D) 2 [Mind Unbound](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BUnbound%5D) 
-
-##### Land (16)
-
-6 [Plains](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Island](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Other (1)
-
-1 Aether Adept 
-
-40 Cards 
-
-##### White (9)
-
-1 [Alabaster Mage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BMage%5D) 1 [Arbalest Elite](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbalest%5D+%5BElite%5D) 1 [Griffin Sentinel](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BSentinel%5D) 1 [Roc Egg](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 2 [Pride Guardian](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPride%5D+%5BGuardian%5D) 2 [Stonehorn Dignitary](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BDignitary%5D) 1 [Demystify](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemystify%5D) 
-
-##### Blue (14)
-
-1 [Azure Mage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzure%5D+%5BMage%5D) 2 [Merfolk Mesmerist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BMesmerist%5D) 2 [Merfolk Looter](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 2 [Ice Cage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 2 [Ponder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Jace's Erasure](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BErasure%5D) 1 [Unsummon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 2 [Mind Unbound](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BUnbound%5D) 
-
-##### Colorless (17)
-
-6 [Plains](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Island](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 Aether Adept 
-
-40 Cards 
-
-##### 1 (6)
-
-2 [Pride Guardian](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPride%5D+%5BGuardian%5D) 1 [Demystify](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemystify%5D) 2 [Ponder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 1 [Unsummon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 
-
-##### 2 (10)
-
-1 [Alabaster Mage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BMage%5D) 1 [Azure Mage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzure%5D+%5BMage%5D) 2 [Merfolk Mesmerist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BMesmerist%5D) 2 [Merfolk Looter](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 2 [Ice Cage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 2 [Jace's Erasure](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BErasure%5D) 
-
-##### 3 (2)
-
-1 [Griffin Sentinel](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BSentinel%5D) 1 [Roc Egg](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 
-
-##### 4 (3)
-
-1 [Arbalest Elite](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbalest%5D+%5BElite%5D) 2 [Stonehorn Dignitary](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BDignitary%5D) 
-
-##### 6 (2)
-
-2 [Mind Unbound](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BUnbound%5D) 
-
-23 Cards 
-
-##### Common (34)
-
-6 [Plains](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Island](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Griffin Sentinel](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BSentinel%5D) 2 [Pride Guardian](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPride%5D+%5BGuardian%5D) 2 [Stonehorn Dignitary](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BDignitary%5D) 2 [Merfolk Mesmerist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BMesmerist%5D) 1 Aether Adept 2 [Merfolk Looter](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 1 [Demystify](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemystify%5D) 2 [Ice Cage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 2 [Ponder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Jace's Erasure](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BErasure%5D) 1 [Unsummon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 
-
-##### Uncommon (4)
-
-1 [Alabaster Mage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BMage%5D) 1 [Arbalest Elite](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbalest%5D+%5BElite%5D) 1 [Roc Egg](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Azure Mage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzure%5D+%5BMage%5D) 
-
-##### Rare (2)
-
-2 [Mind Unbound](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BUnbound%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20110813000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Unbound)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Looter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pride+Guardian)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Unbound)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stonehorn+Dignitary)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Alabaster Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Arbalest Elite";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Griffin Sentinel";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Roc Egg";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pride Guardian";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stonehorn Dignitary";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Azure Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Merfolk Mesmerist";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Merfolk Looter";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Demystify";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Ice Cage";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Jace's Erasure";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Unsummon";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mind Unbound";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="andre_mller_magic__draft_">
+<h2>Andre Müller (Magic 2012 Draft #1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BMage%5D">Alabaster Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbalest%5D+%5BElite%5D">Arbalest Elite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BSentinel%5D">Griffin Sentinel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D">Roc Egg</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPride%5D+%5BGuardian%5D">Pride Guardian</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BDignitary%5D">Stonehorn Dignitary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzure%5D+%5BMage%5D">Azure Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BMesmerist%5D">Merfolk Mesmerist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D">Merfolk Looter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemystify%5D">Demystify</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D">Unsummon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D">Ice Cage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BErasure%5D">Jace's Erasure</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BUnbound%5D">Mind Unbound</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Adept">Aether Adept</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Most players, when asked about [Mind Unbound](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Unbound), say it's rather weak or downright unplayable. After all, it certainly is slow and, at times, dangerous. But if you have means to ensure that your opponent's library depletes faster than your own, the card might be a veritable powerhouse. [Jace's Erasure](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Erasure) is one such means, [Merfolk Mesmerist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Mesmerist) another. Müller liked [Mind Unbound](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Unbound) so much, he picked up one copy of it as his first pick in the first pack.
 
 And to be sure, he got yet another one for his second draft deck today, again featuring the milling strategy. But this time, his deck has even more tricks up its sleeves. [Jace's Archivist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Archivist) and [Jace's Erasure](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Erasure) are clearly insane in combination, but so is [Mesa Enchantress](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesa+Enchantress) along with seven enchantments providing extra draws that again translate into milled cards per [Jace's Erasure](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Erasure).
 
-#### Andre Müller (Magic 2012 Draft #1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-1 [Auramancer](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuramancer%5D) 1 [Siege Mastodon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BMastodon%5D) 1 [Gideon's Lawkeeper](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BLawkeeper%5D) 2 [Stonehorn Dignitary](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BDignitary%5D) 1 [Mesa Enchantress](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesa%5D+%5BEnchantress%5D) 2 [Merfolk Mesmerist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BMesmerist%5D) 1 [Jace's Archivist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BArchivist%5D) 
-
-##### Sorcery (2)
-
-1 [Day of Judgment](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 1 [Ponder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### Artifact (2)
-
-1 [Elixir of Immortality](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElixir%5D+%5Bof%5D+%5BImmortality%5D) 1 [Crown of Empires](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BEmpires%5D) 
-
-##### Enchantment (7)
-
-1 [Pacifism](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 2 [Ice Cage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 3 [Jace's Erasure](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BErasure%5D) 1 [Mind Unbound](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BUnbound%5D) 
-
-##### Land (17)
-
-7 [Plains](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Island](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Other (3)
-
-3 Aether Adept 
-
-40 Cards 
-
-##### White (8)
-
-1 [Auramancer](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuramancer%5D) 1 [Siege Mastodon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BMastodon%5D) 1 [Gideon's Lawkeeper](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BLawkeeper%5D) 2 [Stonehorn Dignitary](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BDignitary%5D) 1 [Mesa Enchantress](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesa%5D+%5BEnchantress%5D) 1 [Pacifism](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Day of Judgment](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 
-
-##### Blue (10)
-
-2 [Merfolk Mesmerist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BMesmerist%5D) 1 [Jace's Archivist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BArchivist%5D) 2 [Ice Cage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 1 [Ponder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 3 [Jace's Erasure](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BErasure%5D) 1 [Mind Unbound](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BUnbound%5D) 
-
-##### Colorless (22)
-
-7 [Plains](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Island](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 Aether Adept 1 [Elixir of Immortality](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElixir%5D+%5Bof%5D+%5BImmortality%5D) 1 [Crown of Empires](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BEmpires%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Gideon's Lawkeeper](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BLawkeeper%5D) 1 [Elixir of Immortality](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElixir%5D+%5Bof%5D+%5BImmortality%5D) 1 [Ponder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### 2 (9)
-
-2 [Merfolk Mesmerist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BMesmerist%5D) 1 [Crown of Empires](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BEmpires%5D) 1 [Pacifism](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 2 [Ice Cage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 3 [Jace's Erasure](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BErasure%5D) 
-
-##### 3 (3)
-
-1 [Auramancer](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuramancer%5D) 1 [Mesa Enchantress](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesa%5D+%5BEnchantress%5D) 1 [Jace's Archivist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BArchivist%5D) 
-
-##### 4 (3)
-
-2 [Stonehorn Dignitary](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BDignitary%5D) 1 [Day of Judgment](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 
-
-##### 5 (1)
-
-1 [Siege Mastodon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BMastodon%5D) 
-
-##### 6 (1)
-
-1 [Mind Unbound](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BUnbound%5D) 
-
-20 Cards 
-
-##### Common (34)
-
-7 [Plains](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Island](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Auramancer](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuramancer%5D) 1 [Siege Mastodon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BMastodon%5D) 1 [Gideon's Lawkeeper](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BLawkeeper%5D) 2 [Stonehorn Dignitary](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BDignitary%5D) 2 [Merfolk Mesmerist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BMesmerist%5D) 3 Aether Adept 1 [Pacifism](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 2 [Ice Cage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 1 [Ponder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 3 [Jace's Erasure](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BErasure%5D) 
-
-##### Uncommon (2)
-
-1 [Elixir of Immortality](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElixir%5D+%5Bof%5D+%5BImmortality%5D) 1 [Crown of Empires](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BEmpires%5D) 
-
-##### Rare (3)
-
-1 [Mesa Enchantress](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesa%5D+%5BEnchantress%5D) 1 [Jace's Archivist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BArchivist%5D) 1 [Mind Unbound](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BUnbound%5D) 
-
-##### Mythic (1)
-
-1 [Day of Judgment](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20110813000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elixir+of+Immortality)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%27s+Erasure)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Mesmerist)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Auramancer";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Siege Mastodon";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gideon's Lawkeeper";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stonehorn Dignitary";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mesa Enchantress";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Merfolk Mesmerist";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Jace's Archivist";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Elixir of Immortality";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Crown of Empires";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pacifism";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Day of Judgment";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Ice Cage";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Jace's Erasure";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mind Unbound";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="andre_mller_magic__draft_">
+<h2>Andre Müller (Magic 2012 Draft #1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuramancer%5D">Auramancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BMastodon%5D">Siege Mastodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BLawkeeper%5D">Gideon's Lawkeeper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BDignitary%5D">Stonehorn Dignitary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesa%5D+%5BEnchantress%5D">Mesa Enchantress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BMesmerist%5D">Merfolk Mesmerist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BArchivist%5D">Jace's Archivist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D">Day of Judgment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElixir%5D+%5Bof%5D+%5BImmortality%5D">Elixir of Immortality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BEmpires%5D">Crown of Empires</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D">Pacifism</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D">Ice Cage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BErasure%5D">Jace's Erasure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BUnbound%5D">Mind Unbound</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Adept">Aether Adept</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ## Round 10: Feature Match - Andre Müller vs. Matthias Ludewig
 
@@ -653,109 +563,69 @@ His deck is a little different than most Goblin lists. "I don't have [Goblin Chi
 
 On the other hand, you do need Goblins to sacrifice to [Goblin Grenade](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Grenade). "I'm using all the Goblins which are good on their own, like [Spikeshot Elder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Elder), [Goblin Guide](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide), [Ember Hauler](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Hauler), and [Goblin Fireslinger](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Fireslinger)," Diezel said. "But sixteen are not quite enough to reliably cast the Grenade. That's the reason for the two [Goblin Bushwhacker](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bushwhacker)s."
 
-#### Michael Diezel
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Grim Lavamancer](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 4 [Goblin Fireslinger](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFireslinger%5D) 4 [Spikeshot Elder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BElder%5D) 4 [Goblin Guide](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 2 [Goblin Bushwhacker](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Ember Hauler](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BHauler%5D) 
-
-##### Sorcery (6)
-
-4 [Goblin Grenade](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrenade%5D) 2 [Forked Bolt](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked%5D+%5BBolt%5D) 
-
-##### Instant (8)
-
-4 [Lightning Bolt](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Searing Blaze](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 
-
-##### Artifact (3)
-
-3 [Shrine of Burning Rage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BBurning%5D+%5BRage%5D) 
-
-##### Land (21)
-
-10 [Mountain](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Scalding Tarn](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Arid Mesa](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 3 [Teetering Peaks](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Immolating Souleater](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmolating%5D+%5BSouleater%5D) 3 [Dismember](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 2 [Manic Vandal](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManic%5D+%5BVandal%5D) 2 [Arc Trail](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BTrail%5D) 2 [Koth of the Hammer](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoth%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 2 [Act of Aggression](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BAggression%5D) 
-
-##### Black (3)
-
-3 [Dismember](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-##### Red (44)
-
-4 [Grim Lavamancer](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 4 [Goblin Fireslinger](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFireslinger%5D) 4 [Spikeshot Elder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BElder%5D) 4 [Goblin Guide](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 2 [Goblin Bushwhacker](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Ember Hauler](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BHauler%5D) 4 [Lightning Bolt](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Goblin Grenade](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrenade%5D) 4 [Searing Blaze](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 2 [Forked Bolt](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked%5D+%5BBolt%5D) 2 [Manic Vandal](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManic%5D+%5BVandal%5D) 2 [Arc Trail](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BTrail%5D) 2 [Koth of the Hammer](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoth%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 2 [Act of Aggression](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BAggression%5D) 
-
-##### Colorless (28)
-
-10 [Mountain](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Scalding Tarn](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Arid Mesa](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 3 [Teetering Peaks](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 3 [Shrine of Burning Rage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BBurning%5D+%5BRage%5D) 4 [Immolating Souleater](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmolating%5D+%5BSouleater%5D) 
-
-75 Cards 
-
-##### 1 (28)
-
-4 [Grim Lavamancer](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 4 [Goblin Fireslinger](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFireslinger%5D) 4 [Spikeshot Elder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BElder%5D) 4 [Goblin Guide](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 2 [Goblin Bushwhacker](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Lightning Bolt](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Goblin Grenade](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrenade%5D) 2 [Forked Bolt](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked%5D+%5BBolt%5D) 
-
-##### 2 (17)
-
-4 [Ember Hauler](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BHauler%5D) 3 [Shrine of Burning Rage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BBurning%5D+%5BRage%5D) 4 [Searing Blaze](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 4 [Immolating Souleater](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmolating%5D+%5BSouleater%5D) 2 [Arc Trail](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BTrail%5D) 
-
-##### 3 (5)
-
-3 [Dismember](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 2 [Manic Vandal](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManic%5D+%5BVandal%5D) 
-
-##### 4 (2)
-
-2 [Koth of the Hammer](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoth%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 
-
-##### 5 (2)
-
-2 [Act of Aggression](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BAggression%5D) 
-
-54 Cards 
-
-##### Common (32)
-
-10 [Mountain](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Teetering Peaks](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Goblin Fireslinger](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFireslinger%5D) 4 [Searing Blaze](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 2 [Forked Bolt](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked%5D+%5BBolt%5D) 4 [Immolating Souleater](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmolating%5D+%5BSouleater%5D) 3 [Dismember](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 2 [Manic Vandal](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManic%5D+%5BVandal%5D) 
-
-##### Uncommon (15)
-
-4 [Ember Hauler](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BHauler%5D) 3 [Shrine of Burning Rage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BBurning%5D+%5BRage%5D) 4 [Goblin Grenade](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrenade%5D) 2 [Arc Trail](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BTrail%5D) 2 [Act of Aggression](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BAggression%5D) 
-
-##### Rare (26)
-
-4 [Scalding Tarn](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Arid Mesa](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 4 [Grim Lavamancer](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 4 [Spikeshot Elder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BElder%5D) 4 [Goblin Guide](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 2 [Goblin Bushwhacker](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Lightning Bolt](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Mythic (2)
-
-2 [Koth of the Hammer](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoth%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20110813000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ember+Hauler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arid+Mesa)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teetering+Peaks)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teetering+Peaks)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forked+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Grenade)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Fireslinger)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arid Mesa";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Teetering Peaks";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Grim Lavamancer";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Fireslinger";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Spikeshot Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Goblin Guide";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Bushwhacker";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ember Hauler";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Shrine of Burning Rage";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Grenade";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Searing Blaze";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Forked Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Immolating Souleater";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dismember";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Manic Vandal";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arc Trail";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Koth of the Hammer";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Act of Aggression";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="michael_diezel">
+<h2>Michael Diezel</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D">Grim Lavamancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFireslinger%5D">Goblin Fireslinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BElder%5D">Spikeshot Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D">Goblin Guide</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D">Goblin Bushwhacker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BHauler%5D">Ember Hauler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrenade%5D">Goblin Grenade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked%5D+%5BBolt%5D">Forked Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D">Searing Blaze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BBurning%5D+%5BRage%5D">Shrine of Burning Rage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D">Arid Mesa</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D">Teetering Peaks</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmolating%5D+%5BSouleater%5D">Immolating Souleater</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D">Dismember</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManic%5D+%5BVandal%5D">Manic Vandal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BTrail%5D">Arc Trail</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoth%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D">Koth of the Hammer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BAggression%5D">Act of Aggression</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 ## Round 14: Feature Match - Tobias Dreger vs. Christof Kovacs
 

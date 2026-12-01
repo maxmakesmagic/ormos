@@ -131,45 +131,36 @@ So what did he think about his deck?
 
 "It's very good! I think it should be an easy win!"
 
-#### Shota Yasooka's Sushi Draft – Grand Prix Sushi Time (Top 8)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (14)
-
-6 Mackerel 4  Smelt 2 Eggplant 1 Some Soy Sauce 1 Some Wasabi 
-
-14 Cards 
-
-##### Sideboard (3)
-
-1  Smelt 1 Vegetable 1 Pickle 
-
-##### Colorless (17)
-
-6 Mackerel 5  Smelt 2 Eggplant 1 Some Soy Sauce 1 Some Wasabi 1 Vegetable 1 Pickle 
-
-17 Cards 
-
-0 Cards 
-
-##### Common (17)
-
-6 Mackerel 5  Smelt 2 Eggplant 1 Some Soy Sauce 1 Some Wasabi 1 Vegetable 1 Pickle 
-
-17 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mackerel)
-
-[Deal Another Hand](https://web.archive.org/web/20150531000000/https://magic.wizards.com/en)
-
-a:7:{i:0;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:1;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:2;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:3;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:4;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:5;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:6;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}} 
+<section class="archive-deck" data-deck id="shota_yasookas_sushi_draft__grand_prix_sushi_time_top_">
+<h2>Shota Yasooka's Sushi Draft – Grand Prix Sushi Time (Top 8)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (14)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (14)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mackerel">Mackerel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smelt">Smelt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eggplant">Eggplant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Some+Soy+Sauce">Some Soy Sauce</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Some+Wasabi">Some Wasabi</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (3)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smelt">Smelt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vegetable">Vegetable</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pickle">Pickle</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 ![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_SushiDraftCollage2.png)  
 *Some of Yasooka's opponent's appetizing decklists.* 

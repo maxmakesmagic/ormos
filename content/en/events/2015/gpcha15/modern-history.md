@@ -82,96 +82,65 @@ Over the years I mostly have been playing the fair decks. At the Pro Tour I play
 
 "The biggest lesson I'd say is that sideboards are the most important thing. Specific cards have huge value in many matchups: [Shatterstorm](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatterstorm) against Affinity, [Blood Moon](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) against Amulet Bloom. Sideboards impact decisions so much more than Standard. Mulligans hurt less and matter more so you mulligan aggressively: Those specific cards matter so much."
 
-#### Naya Burn - Josh Utter-leyton
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150613000000/http://magic.wizards.com/en/decklist/deck-list-350f8686e35bc07804f9cff06079d642?n=Naya%20Burn%20-%20Josh%20Utter-leyton)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Goblin Guide](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Guide]) 4 [Monastery Swiftspear](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 4 [Wild Nacatl](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Nacatl]) 
-
-##### Sorcery (8)
-
-4 [Lava Spike](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lava]+[Spike]) 4 [Rift Bolt](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rift]+[Bolt]) 
-
-##### Instant (20)
-
-4 [Lightning Bolt](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 4 [Searing Blaze](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blaze]) 4 [Boros Charm](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 4 [Atarka's Command](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Atarka]+[Command]) 1 [Shard Volley](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shard]+[Volley]) 1 [Skullcrack](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 2 [Lightning Helix](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Helix]) 
-
-##### Land (20)
-
-2 [Copperline Gorge](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Copperline]+[Gorge]) 3 [Sacred Foundry](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 2 [Mountain](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Bloodstained Mire](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Arid Mesa](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 3 [Wooded Foothills](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 2 [Stomping Ground](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Skullcrack](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 3 [Destructive Revelry](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 3 [Kor Firewalker](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kor]+[Firewalker]) 2 [Blood Moon](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 3 [Grim Lavamancer](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Lavamancer]) 3 [Rending Volley](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rending]+[Volley]) 
-
-##### White (3)
-
-3 [Kor Firewalker](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kor]+[Firewalker]) 
-
-##### Red (35)
-
-4 [Goblin Guide](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Guide]) 4 [Monastery Swiftspear](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 4 [Lava Spike](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lava]+[Spike]) 4 [Lightning Bolt](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 4 [Rift Bolt](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rift]+[Bolt]) 4 [Searing Blaze](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blaze]) 1 [Shard Volley](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shard]+[Volley]) 2 [Skullcrack](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 2 [Blood Moon](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 3 [Grim Lavamancer](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Lavamancer]) 3 [Rending Volley](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rending]+[Volley]) 
-
-##### Green (4)
-
-4 [Wild Nacatl](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Nacatl]) 
-
-##### Multi colored (13)
-
-4 [Boros Charm](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 4 [Atarka's Command](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Atarka]+[Command]) 2 [Lightning Helix](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Helix]) 3 [Destructive Revelry](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 
-
-##### Colorless (20)
-
-2 [Copperline Gorge](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Copperline]+[Gorge]) 3 [Sacred Foundry](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 2 [Mountain](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Bloodstained Mire](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Arid Mesa](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 3 [Wooded Foothills](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 2 [Stomping Ground](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 
-
-75 Cards 
-
-##### 1 (27)
-
-4 [Goblin Guide](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Guide]) 4 [Monastery Swiftspear](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 4 [Wild Nacatl](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Nacatl]) 4 [Lava Spike](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lava]+[Spike]) 4 [Lightning Bolt](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 1 [Shard Volley](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shard]+[Volley]) 3 [Grim Lavamancer](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Lavamancer]) 3 [Rending Volley](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rending]+[Volley]) 
-
-##### 2 (22)
-
-4 [Searing Blaze](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blaze]) 4 [Boros Charm](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 4 [Atarka's Command](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Atarka]+[Command]) 2 [Skullcrack](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 2 [Lightning Helix](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Helix]) 3 [Destructive Revelry](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 3 [Kor Firewalker](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kor]+[Firewalker]) 
-
-##### 3 (6)
-
-4 [Rift Bolt](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rift]+[Bolt]) 2 [Blood Moon](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 
-
-55 Cards 
-
-##### Common (19)
-
-4 [Wild Nacatl](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Nacatl]) 4 [Lava Spike](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lava]+[Spike]) 4 [Rift Bolt](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rift]+[Bolt]) 4 [Searing Blaze](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blaze]) 1 [Shard Volley](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shard]+[Volley]) 2 [Mountain](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-##### Uncommon (25)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 4 [Lightning Bolt](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 4 [Boros Charm](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 2 [Skullcrack](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 2 [Lightning Helix](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Helix]) 3 [Destructive Revelry](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 3 [Kor Firewalker](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kor]+[Firewalker]) 3 [Rending Volley](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rending]+[Volley]) 
-
-##### Rare (31)
-
-4 [Goblin Guide](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Guide]) 4 [Atarka's Command](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Atarka]+[Command]) 2 [Copperline Gorge](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Copperline]+[Gorge]) 3 [Sacred Foundry](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Bloodstained Mire](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Arid Mesa](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 3 [Wooded Foothills](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 2 [Stomping Ground](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 2 [Blood Moon](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 3 [Grim Lavamancer](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Lavamancer]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Guide) 
-
-[Deal Another Hand](https://web.archive.org/web/20150613000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Monastery+Swiftspear)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lava+Spike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lava+Spike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arid+Mesa)
+<section class="archive-deck" data-deck id="naya_burn_-_josh_utter-leyton">
+<h2>Naya Burn - Josh Utter-leyton</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Guide]">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]">Monastery Swiftspear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Nacatl]">Wild Nacatl</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lava]+[Spike]">Lava Spike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rift]+[Bolt]">Rift Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blaze]">Searing Blaze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]">Boros Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Atarka]+[Command]">Atarka's Command</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shard]+[Volley]">Shard Volley</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]">Skullcrack</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Helix]">Lightning Helix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Copperline]+[Gorge]">Copperline Gorge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]">Bloodstained Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]">Arid Mesa</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]">Stomping Ground</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]">Skullcrack</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]">Destructive Revelry</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kor]+[Firewalker]">Kor Firewalker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]">Blood Moon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Lavamancer]">Grim Lavamancer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rending]+[Volley]">Rending Volley</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

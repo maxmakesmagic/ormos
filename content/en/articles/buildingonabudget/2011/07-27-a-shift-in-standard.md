@@ -133,101 +133,55 @@ I like playing singleton copies of [Into the Roil](https://web.archive.org/web/2
 
 Once I stitch all the pieces together it looks something like this.
 
-#### Blue-Black Gravitational Shift
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Liliana's Specter](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BSpecter%5D) 4 [Vampire Nighthawk](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 4 [Thrummingbird](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrummingbird%5D) 3 [Thopter Assembly](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BAssembly%5D) 
-
-##### Instant (10)
-
-1 [Into the Roil](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BRoil%5D) 4 [Doom Blade](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 4 [Mana Leak](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 1 [Blue Sun's Zenith](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BSun%5D+%5BZenith%5D) 
-
-##### Artifact (8)
-
-4 [Tumble Magnet](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTumble%5D+%5BMagnet%5D) 4 [Everflowing Chalice](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEverflowing%5D+%5BChalice%5D) 
-
-##### Enchantment (3)
-
-3 [Gravitational Shift](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravitational%5D+%5BShift%5D) 
-
-##### Land (24)
-
-4 [Jwar Isle Refuge](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJwar%5D+%5BIsle%5D+%5BRefuge%5D) 10 [Swamp](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Island](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (13)
-
-4 [Thrummingbird](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrummingbird%5D) 3 [Gravitational Shift](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravitational%5D+%5BShift%5D) 1 [Into the Roil](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BRoil%5D) 4 [Mana Leak](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 1 [Blue Sun's Zenith](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BSun%5D+%5BZenith%5D) 
-
-##### Black (12)
-
-4 [Liliana's Specter](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BSpecter%5D) 4 [Vampire Nighthawk](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 4 [Doom Blade](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Colorless (35)
-
-4 [Jwar Isle Refuge](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJwar%5D+%5BIsle%5D+%5BRefuge%5D) 10 [Swamp](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Island](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Thopter Assembly](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BAssembly%5D) 4 [Tumble Magnet](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTumble%5D+%5BMagnet%5D) 4 [Everflowing Chalice](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEverflowing%5D+%5BChalice%5D) 
-
-60 Cards 
-
-##### 2 (13)
-
-4 [Thrummingbird](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrummingbird%5D) 1 [Into the Roil](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BRoil%5D) 4 [Doom Blade](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 4 [Mana Leak](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### 3 (13)
-
-4 [Liliana's Specter](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BSpecter%5D) 4 [Vampire Nighthawk](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 4 [Tumble Magnet](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTumble%5D+%5BMagnet%5D) 1 [Blue Sun's Zenith](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BSun%5D+%5BZenith%5D) 
-
-##### 5 (3)
-
-3 [Gravitational Shift](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravitational%5D+%5BShift%5D) 
-
-##### 6 (3)
-
-3 [Thopter Assembly](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BAssembly%5D) 
-
-32 Cards 
-
-##### Common (29)
-
-10 [Swamp](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Island](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Liliana's Specter](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BSpecter%5D) 1 [Into the Roil](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BRoil%5D) 4 [Mana Leak](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Uncommon (20)
-
-4 [Jwar Isle Refuge](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJwar%5D+%5BIsle%5D+%5BRefuge%5D) 4 [Vampire Nighthawk](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 4 [Thrummingbird](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrummingbird%5D) 4 [Tumble Magnet](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTumble%5D+%5BMagnet%5D) 4 [Everflowing Chalice](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEverflowing%5D+%5BChalice%5D) 
-
-##### Rare (10)
-
-3 [Thopter Assembly](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BAssembly%5D) 3 [Gravitational Shift](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravitational%5D+%5BShift%5D) 4 [Doom Blade](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Mythic (1)
-
-1 [Blue Sun's Zenith](https://web.archive.org/web/20110727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BSun%5D+%5BZenith%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jwar+Isle+Refuge)
-
-[Deal Another Hand](https://web.archive.org/web/20110727000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thrummingbird)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thrummingbird)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravitational+Shift)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Jwar Isle Refuge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Liliana's Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vampire Nighthawk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thrummingbird";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thopter Assembly";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Gravitational Shift";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tumble Magnet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Everflowing Chalice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Into the Roil";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Blue Sun's Zenith";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="blue-black_gravitational_shift">
+<h2>Blue-Black Gravitational Shift</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BSpecter%5D">Liliana's Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D">Vampire Nighthawk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrummingbird%5D">Thrummingbird</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BAssembly%5D">Thopter Assembly</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BRoil%5D">Into the Roil</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BSun%5D+%5BZenith%5D">Blue Sun's Zenith</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTumble%5D+%5BMagnet%5D">Tumble Magnet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEverflowing%5D+%5BChalice%5D">Everflowing Chalice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravitational%5D+%5BShift%5D">Gravitational Shift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJwar%5D+%5BIsle%5D+%5BRefuge%5D">Jwar Isle Refuge</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

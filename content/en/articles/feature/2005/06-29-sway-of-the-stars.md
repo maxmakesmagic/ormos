@@ -96,101 +96,50 @@ Another way to get the mana is from Sachi and a slew of Shamans. If you haven’
 
 As I was testing for Pro-Tour Philadelphia, I ended up morphing one of our Snake decks into a Sway of the Stars deck. It didn’t end up being the one to make the cut, but still, it illustrates what can be done with the proper focus. Here is my e-mail to my little **Magic** think tank, Cabal Rogue:
 
-#### Snake-Sway – Adrian Sullivan with Ben Dempsey
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Orochi Sustainer](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 3 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 1 [Patron of the Orochi](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 4 [Sakura-Tribe Springcaller](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BSpringcaller%5D) 3 [Seshiro the Anointed](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 1 [Kira, Great Glass-Spinner](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKira,%5D+%5BGreat%5D+%5BGlass-Spinner%5D) 1 [Myojin of Seeing Winds](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 1 [Kodama of the North Tree](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 
-
-##### Sorcery (14)
-
-4 [Sosuke's Summons](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke%5D+%5BSummons%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Time of Need](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 2 [Sway of the Stars](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5Bthe%5D+%5BStars%5D) 
-
-##### Land (22)
-
-1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 14 [Forest](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (5)
-
-1 [Kira, Great Glass-Spinner](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKira,%5D+%5BGreat%5D+%5BGlass-Spinner%5D) 1 [Myojin of Seeing Winds](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 2 [Sway of the Stars](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5Bthe%5D+%5BStars%5D) 
-
-##### Green (33)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Orochi Sustainer](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 3 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 1 [Patron of the Orochi](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 4 [Sakura-Tribe Springcaller](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BSpringcaller%5D) 3 [Seshiro the Anointed](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 1 [Kodama of the North Tree](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 4 [Sosuke's Summons](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke%5D+%5BSummons%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Time of Need](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Colorless (22)
-
-1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 14 [Forest](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 2 (12)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Orochi Sustainer](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 4 [Time of Need](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### 3 (10)
-
-1 [Kira, Great Glass-Spinner](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKira,%5D+%5BGreat%5D+%5BGlass-Spinner%5D) 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 4 [Sosuke's Summons](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke%5D+%5BSummons%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### 4 (7)
-
-3 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 4 [Sakura-Tribe Springcaller](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BSpringcaller%5D) 
-
-##### 5 (2)
-
-1 [Kodama of the North Tree](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 
-
-##### 6 (3)
-
-3 [Seshiro the Anointed](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 
-
-##### 8 (1)
-
-1 [Patron of the Orochi](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 
-
-##### 10 (3)
-
-1 [Myojin of Seeing Winds](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 2 [Sway of the Stars](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5Bthe%5D+%5BStars%5D) 
-
-38 Cards 
-
-##### Common (36)
-
-14 [Forest](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Orochi Sustainer](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 4 [Sakura-Tribe Springcaller](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BSpringcaller%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Uncommon (11)
-
-3 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 4 [Sosuke's Summons](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke%5D+%5BSummons%5D) 4 [Time of Need](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Rare (13)
-
-1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Patron of the Orochi](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 3 [Seshiro the Anointed](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 1 [Kira, Great Glass-Spinner](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKira,%5D+%5BGreat%5D+%5BGlass-Spinner%5D) 1 [Myojin of Seeing Winds](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 1 [Kodama of the North Tree](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 2 [Sway of the Stars](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5Bthe%5D+%5BStars%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Okina%2C+Temple+to+the+Grandfathers)
-
-[Deal Another Hand](https://web.archive.org/web/20050629000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sosuke%27s+Summons)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kira%2C+Great+Glass-Spinner)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Springcaller)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Patron+of+the+Orochi)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:33:"Okina, Temple to the Grandfathers";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"Minamo, School at Water's Edge";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Orochi Sustainer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Sachi, Daughter of Seshiro";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Orochi";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Sakura-Tribe Springcaller";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Seshiro the Anointed";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kira, Great Glass-Spinner";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Myojin of Seeing Winds";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kodama of the North Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Meloku the Clouded Mirror";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Azusa, Lost but Seeking";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sosuke's Summons";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time of Need";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sway of the Stars";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="snake-sway__adrian_sullivan_with_ben_dempsey">
+<h2>Snake-Sway – Adrian Sullivan with Ben Dempsey</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D">Orochi Sustainer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D">Sachi, Daughter of Seshiro</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D">Patron of the Orochi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BSpringcaller%5D">Sakura-Tribe Springcaller</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D">Seshiro the Anointed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKira,%5D+%5BGreat%5D+%5BGlass-Spinner%5D">Kira, Great Glass-Spinner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D">Myojin of Seeing Winds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D">Kodama of the North Tree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D">Meloku the Clouded Mirror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D">Azusa, Lost but Seeking</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke%5D+%5BSummons%5D">Sosuke's Summons</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D">Time of Need</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5Bthe%5D+%5BStars%5D">Sway of the Stars</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D">Minamo, School at Water's Edge</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -244,109 +193,57 @@ Another fun trick is to use delays. Take a powerful spell, cast [Ertai’s Meddl
 
 The way to use the [Sway of the Stars](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sway+of+the+Stars) that I have the most experience is certainly with Snakes. That said, I want to take the deck out of being a Block deck and just make a fun Snake deck for Legacy. I make no claims that this deck would beat anything serious, but it does have a lot of fun stuff in it.
 
-#### Sway of the Stars
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Sakura-Tribe Scout](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BScout%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 4 [Eternal Witness](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Wormfang Crab](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BCrab%5D) 2 [Patron of the Orochi](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 4 [Troll Ascetic](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTroll%5D+%5BAscetic%5D) 1 [Taniwha](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaniwha%5D) 
-
-##### Sorcery (3)
-
-3 [Sway of the Stars](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5Bthe%5D+%5BStars%5D) 
-
-##### Instant (3)
-
-3 [Three Wishes](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThree%5D+%5BWishes%5D) 
-
-##### Enchantment (3)
-
-3 [Concordant Crossroads](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcordant%5D+%5BCrossroads%5D) 
-
-##### Land (24)
-
-4 [Tropical Island](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 8 [Forest](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 
-
-60 Cards 
-
-##### Blue (11)
-
-4 [Wormfang Crab](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BCrab%5D) 1 [Taniwha](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaniwha%5D) 3 [Three Wishes](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThree%5D+%5BWishes%5D) 3 [Sway of the Stars](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5Bthe%5D+%5BStars%5D) 
-
-##### Green (25)
-
-4 [Sakura-Tribe Scout](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BScout%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 4 [Eternal Witness](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 2 [Patron of the Orochi](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 4 [Troll Ascetic](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTroll%5D+%5BAscetic%5D) 3 [Concordant Crossroads](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcordant%5D+%5BCrossroads%5D) 
-
-##### Colorless (24)
-
-4 [Tropical Island](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 8 [Forest](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Sakura-Tribe Scout](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BScout%5D) 3 [Concordant Crossroads](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcordant%5D+%5BCrossroads%5D) 
-
-##### 2 (4)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### 3 (11)
-
-4 [Eternal Witness](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Troll Ascetic](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTroll%5D+%5BAscetic%5D) 3 [Three Wishes](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThree%5D+%5BWishes%5D) 
-
-##### 4 (8)
-
-4 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 4 [Wormfang Crab](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BCrab%5D) 
-
-##### 5 (1)
-
-1 [Taniwha](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaniwha%5D) 
-
-##### 8 (2)
-
-2 [Patron of the Orochi](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 
-
-##### 10 (3)
-
-3 [Sway of the Stars](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5Bthe%5D+%5BStars%5D) 
-
-36 Cards 
-
-##### Common (21)
-
-8 [Forest](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Sakura-Tribe Scout](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BScout%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### Uncommon (15)
-
-3 [Mirrodin's Core](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 4 [Eternal Witness](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Wormfang Crab](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BCrab%5D) 
-
-##### Rare (24)
-
-4 [Tropical Island](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 2 [Patron of the Orochi](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 4 [Troll Ascetic](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTroll%5D+%5BAscetic%5D) 1 [Taniwha](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaniwha%5D) 3 [Three Wishes](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThree%5D+%5BWishes%5D) 3 [Sway of the Stars](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5Bthe%5D+%5BStars%5D) 3 [Concordant Crossroads](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcordant%5D+%5BCrossroads%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tropical+Island)
-
-[Deal Another Hand](https://web.archive.org/web/20050629000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Scout)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sachi%2C+Daughter+of+Seshiro)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Scout)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tropical+Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Patron+of+the+Orochi)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tropical Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Coast";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Scout";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Sachi, Daughter of Seshiro";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eternal Witness";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wormfang Crab";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Orochi";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Troll Ascetic";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Taniwha";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Three Wishes";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sway of the Stars";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Concordant Crossroads";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sway_of_the_stars">
+<h2>Sway of the Stars</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BScout%5D">Sakura-Tribe Scout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D">Sachi, Daughter of Seshiro</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BCrab%5D">Wormfang Crab</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D">Patron of the Orochi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTroll%5D+%5BAscetic%5D">Troll Ascetic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaniwha%5D">Taniwha</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5Bthe%5D+%5BStars%5D">Sway of the Stars</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThree%5D+%5BWishes%5D">Three Wishes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcordant%5D+%5BCrossroads%5D">Concordant Crossroads</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D">Tropical Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -354,105 +251,55 @@ This deck is pretty simple. It includes the sneaky, sneaky [Three Wishes](https:
 
 Another build, this one with the “auto-Sway” kill in mind:
 
-#### Sway of the Stars
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Blistering Firecat](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 
-
-##### Sorcery (4)
-
-4 [Sway of the Stars](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5Bthe%5D+%5BStars%5D) 
-
-##### Instant (24)
-
-4 [Impulse](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 4 [Peer Through Depths](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 4 [Sudden Impact](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BImpact%5D) 4 [Ertai's Meddling](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErtai%5D+%5BMeddling%5D) 4 [Force of Will](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Gaze of Adamaro](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5BAdamaro%5D) 
-
-##### Enchantment (4)
-
-4 [Mana Flare](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BFlare%5D) 
-
-##### Land (24)
-
-4 [Volcanic Island](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 4 [Shivan Reef](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 7 [Island](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Blue (20)
-
-4 [Sway of the Stars](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5Bthe%5D+%5BStars%5D) 4 [Impulse](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 4 [Peer Through Depths](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 4 [Ertai's Meddling](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErtai%5D+%5BMeddling%5D) 4 [Force of Will](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 
-
-##### Red (16)
-
-4 [Blistering Firecat](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 4 [Mana Flare](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BFlare%5D) 4 [Sudden Impact](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BImpact%5D) 4 [Gaze of Adamaro](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5BAdamaro%5D) 
-
-##### Colorless (24)
-
-4 [Volcanic Island](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 4 [Shivan Reef](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 7 [Island](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Ertai's Meddling](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErtai%5D+%5BMeddling%5D) 
-
-##### 2 (8)
-
-4 [Impulse](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 4 [Peer Through Depths](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 
-
-##### 3 (4)
-
-4 [Mana Flare](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BFlare%5D) 
-
-##### 4 (12)
-
-4 [Blistering Firecat](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 4 [Sudden Impact](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BImpact%5D) 4 [Gaze of Adamaro](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5BAdamaro%5D) 
-
-##### 5 (4)
-
-4 [Force of Will](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 
-
-##### 10 (4)
-
-4 [Sway of the Stars](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5Bthe%5D+%5BStars%5D) 
-
-36 Cards 
-
-##### Common (21)
-
-7 [Island](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Impulse](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 4 [Peer Through Depths](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 
-
-##### Uncommon (11)
-
-3 [Mirrodin's Core](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Sudden Impact](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BImpact%5D) 4 [Gaze of Adamaro](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5BAdamaro%5D) 
-
-##### Rare (28)
-
-4 [Volcanic Island](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 4 [Shivan Reef](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Blistering Firecat](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 4 [Mana Flare](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BFlare%5D) 4 [Sway of the Stars](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5Bthe%5D+%5BStars%5D) 4 [Ertai's Meddling](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErtai%5D+%5BMeddling%5D) 4 [Force of Will](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Island)
-
-[Deal Another Hand](https://web.archive.org/web/20050629000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impulse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Flare)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaze+of+Adamaro)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sudden+Impact)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impulse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Island)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Reef";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blistering Firecat";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Flare";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sway of the Stars";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Impulse";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Peer Through Depths";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sudden Impact";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ertai's Meddling";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gaze of Adamaro";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sway_of_the_stars">
+<h2>Sway of the Stars</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D">Blistering Firecat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5Bthe%5D+%5BStars%5D">Sway of the Stars</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D">Impulse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D">Peer Through Depths</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BImpact%5D">Sudden Impact</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErtai%5D+%5BMeddling%5D">Ertai's Meddling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5BAdamaro%5D">Gaze of Adamaro</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BFlare%5D">Mana Flare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D">Volcanic Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 With a [Fireball](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) in there instead of one of those [Storm Seeker](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Seeker) reprints, you could always do something like [Fireball](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) for 8, [Ertai’s Meddling](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ertai%E2%80%99s+Meddling) it for 2 turns, and follow up the next turn with a [Sway of the Stars](https://web.archive.org/web/20050629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sway+of+the+Stars). This deck is pretty much a one trick pony, but it makes me laugh and can be a lot of fun to play.
 

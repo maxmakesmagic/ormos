@@ -104,93 +104,49 @@ Rapture
  Whenever you lose life, you gain twice that much life.  
  You lose the game if your life total is 20 or more.
 
-#### Rapture/Lich
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (16)
-
-4 [Duress](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Vindicate](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 4 [Addle](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAddle%5D) 4 [Gerrard's Verdict](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BVerdict%5D) 
-
-##### Enchantment (8)
-
-4 [Nefarious Lich](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNefarious%5D+%5BLich%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 
-
-##### Land (16)
-
-12 [Swamp](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Caves of Koilos](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 
-
-##### Other (20)
-
-4 Tainted Plains\* 4 City of Brass              4 Pestilence Rite\* 4 Rapture 4 Dark Tutor Blood\* 
-
-60 Cards 
-
-##### Black (16)
-
-4 [Duress](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Nefarious Lich](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNefarious%5D+%5BLich%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 4 [Addle](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAddle%5D) 
-
-##### Multi colored (8)
-
-4 [Vindicate](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 4 [Gerrard's Verdict](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BVerdict%5D) 
-
-##### Colorless (36)
-
-12 [Swamp](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 Tainted Plains\* 4 [Caves of Koilos](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 City of Brass              4 Pestilence Rite\* 4 Rapture 4 Dark Tutor Blood\* 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Duress](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### 2 (8)
-
-4 [Addle](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAddle%5D) 4 [Gerrard's Verdict](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BVerdict%5D) 
-
-##### 3 (8)
-
-4 [Vindicate](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 
-
-##### 4 (4)
-
-4 [Nefarious Lich](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNefarious%5D+%5BLich%5D) 
-
-24 Cards 
-
-##### Common (40)
-
-12 [Swamp](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 Tainted Plains\* 4 City of Brass              4 Pestilence Rite\* 4 [Duress](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 Rapture 4 Dark Tutor Blood\* 4 [Addle](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAddle%5D) 
-
-##### Uncommon (4)
-
-4 [Gerrard's Verdict](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BVerdict%5D) 
-
-##### Rare (16)
-
-4 [Caves of Koilos](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [Vindicate](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 4 [Nefarious Lich](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNefarious%5D+%5BLich%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20020104000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vindicate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vindicate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vindicate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Arena)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Caves of Koilos";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:4;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Vindicate";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nefarious Lich";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:9;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Arena";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Addle";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gerrard's Verdict";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="rapturelich">
+<h2>Rapture/Lich</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D">Vindicate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAddle%5D">Addle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BVerdict%5D">Gerrard's Verdict</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNefarious%5D+%5BLich%5D">Nefarious Lich</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D">Phyrexian Arena</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D">Caves of Koilos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tainted+Plains*">Tainted Plains*</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=City+of+Brass">City of Brass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pestilence+Rite*">Pestilence Rite*</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rapture">Rapture</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dark+Tutor+Blood*">Dark Tutor Blood*</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Not exactly elegant, but it did capture the intended functionality. Enter Mark Gottlieb and Bill “Quill” McQuillan. Quill’s the lead *Magic* editor, but he was moonlighting as a developer for *Torment* to get a look at what exactly R&D does with the card file before Editing gets their hands on it. Mark Gottlieb was the *Torment* set editor. He’s also a contributing editor for *Games* magazine and an aficionado of crazy combos. (I’ll be talking about another one of his creations next week.) Boy, did he have fun with Rapture. In a nutshell, crazy things happen when you put that version of the card and Nefarious Lich on the table.
 

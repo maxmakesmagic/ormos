@@ -104,93 +104,51 @@ The matrix tends to eat up tons of mana when you have nothing better to do. Othe
 
   
 
-#### Building on a Budget: Men of Mana
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Arcbound Crusher](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BCrusher%5D) 4 [Silver Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 4 [Lodestone Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BMyr%5D) 4 [Leaden Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 4 [Iron Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 4 [Gold Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 4 [Copper Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 
-
-##### Sorcery (4)
-
-4 [Fireball](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### Artifact (8)
-
-4 [Myr Matrix](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BMatrix%5D) 4 [Loxodon Warhammer](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### Land (20)
-
-4 [Great Furnace](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Cloudpost](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D) 4 [Urza's Tower](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 4 [Urza's Mine](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 
-
-60 Cards 
-
-##### Red (4)
-
-4 [Fireball](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### Colorless (56)
-
-4 [Great Furnace](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Cloudpost](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D) 4 [Urza's Tower](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 4 [Urza's Mine](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 4 [Arcbound Crusher](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BCrusher%5D) 4 [Silver Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 4 [Lodestone Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BMyr%5D) 4 [Leaden Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 4 [Iron Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 4 [Gold Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 4 [Copper Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 4 [Myr Matrix](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BMatrix%5D) 4 [Loxodon Warhammer](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Fireball](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### 2 (20)
-
-4 [Silver Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 4 [Leaden Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 4 [Iron Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 4 [Gold Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 4 [Copper Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 
-
-##### 3 (4)
-
-4 [Loxodon Warhammer](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### 4 (8)
-
-4 [Arcbound Crusher](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BCrusher%5D) 4 [Lodestone Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BMyr%5D) 
-
-##### 5 (4)
-
-4 [Myr Matrix](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BMatrix%5D) 
-
-40 Cards 
-
-##### Common (40)
-
-4 [Great Furnace](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Cloudpost](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D) 4 [Urza's Tower](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 4 [Urza's Mine](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 4 [Silver Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 4 [Leaden Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 4 [Iron Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 4 [Gold Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 4 [Copper Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 
-
-##### Uncommon (8)
-
-4 [Arcbound Crusher](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BCrusher%5D) 4 [Fireball](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### Rare (12)
-
-4 [Lodestone Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BMyr%5D) 4 [Myr Matrix](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BMatrix%5D) 4 [Loxodon Warhammer](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Great+Furnace)
-
-[Deal Another Hand](https://web.archive.org/web/20040611000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Power+Plant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leaden+Myr)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Warhammer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Great+Furnace)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Mine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Great Furnace";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cloudpost";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Urza's Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Urza's Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Urza's Power Plant";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Arcbound Crusher";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Silver Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lodestone Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Leaden Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Iron Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Gold Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Copper Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Myr Matrix";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Loxodon Warhammer";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fireball";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="building_on_a_budget_men_of_mana">
+<h2>Building on a Budget: Men of Mana</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BCrusher%5D">Arcbound Crusher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D">Silver Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BMyr%5D">Lodestone Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D">Leaden Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D">Iron Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D">Gold Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D">Copper Myr</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D">Fireball</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BMatrix%5D">Myr Matrix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D">Loxodon Warhammer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D">Great Furnace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D">Cloudpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D">Urza's Tower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D">Urza's Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D">Urza's Power Plant</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

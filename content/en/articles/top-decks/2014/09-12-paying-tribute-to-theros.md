@@ -102,95 +102,48 @@ Of all the Nykthos decks, Mono-Green Devotion looks like it's by far the most li
 
 As an example, look at the latest list Reid Duke posted (after a successful run at the [StarCityGames.com](http://www.starcitygames.com/) Invitational):
 
-#### Reid Duke's StarCityGames.com Invitational Deck
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140912000000/http://magic.wizards.com/en/decklist/deck-list-812df3c4633828493c74f46ef1d3d8c1.txt?n=Reid%20Duke%27s%20StarCityGames.com%20Invitational%20Deck)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (9)
-
-2 [Nissa, Worldwaker](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker) 3 [Domri Rade](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Domri%2BRade) 3 [Xenagos, the Reveler](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler) 1 [Garruk, Caller of Beasts](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%252C%2BCaller%2Bof%2BBeasts) 
-
-##### Creature (27)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic) 4 [Sylvan Caryatid](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid) 4 [Voyaging Satyr](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voyaging%2BSatyr) 3 [Courser of Kruphix](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix) 4 [Genesis Hydra](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Genesis%2BHydra) 4 [Polukranos, World Eater](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polukranos%252C%2BWorld%2BEater) 2 [Arbor Colossus](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arbor%2BColossus) 2 [Nylea, God of the Hunt](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nylea%252C%2BGod%2Bof%2Bthe%2BHunt) 
-
-##### Land (24)
-
-4 [Stomping Ground](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround) 4 [Temple of Abandon](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BAbandon) 1 [Temple of Malice](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMalice) 11 [Forest](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nykthos%252C%2BShrine%2Bto%2BNyx) 
-
-60 Cards 
-
-##### Green (30)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic) 4 [Sylvan Caryatid](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid) 4 [Voyaging Satyr](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voyaging%2BSatyr) 3 [Courser of Kruphix](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix) 4 [Genesis Hydra](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Genesis%2BHydra) 4 [Polukranos, World Eater](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polukranos%252C%2BWorld%2BEater) 2 [Arbor Colossus](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arbor%2BColossus) 2 [Nylea, God of the Hunt](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nylea%252C%2BGod%2Bof%2Bthe%2BHunt) 2 [Nissa, Worldwaker](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker) 1 [Garruk, Caller of Beasts](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%252C%2BCaller%2Bof%2BBeasts) 
-
-##### Multi colored (6)
-
-3 [Domri Rade](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Domri%2BRade) 3 [Xenagos, the Reveler](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler) 
-
-##### Colorless (24)
-
-4 [Stomping Ground](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround) 4 [Temple of Abandon](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BAbandon) 1 [Temple of Malice](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMalice) 11 [Forest](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nykthos%252C%2BShrine%2Bto%2BNyx) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic) 
-
-##### 2 (12)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid) 4 [Voyaging Satyr](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voyaging%2BSatyr) 4 [Genesis Hydra](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Genesis%2BHydra) 
-
-##### 3 (6)
-
-3 [Courser of Kruphix](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix) 3 [Domri Rade](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Domri%2BRade) 
-
-##### 4 (9)
-
-4 [Polukranos, World Eater](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polukranos%252C%2BWorld%2BEater) 2 [Nylea, God of the Hunt](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nylea%252C%2BGod%2Bof%2Bthe%2BHunt) 3 [Xenagos, the Reveler](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler) 
-
-##### 5 (4)
-
-2 [Arbor Colossus](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arbor%2BColossus) 2 [Nissa, Worldwaker](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker) 
-
-##### 6 (1)
-
-1 [Garruk, Caller of Beasts](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%252C%2BCaller%2Bof%2BBeasts) 
-
-36 Cards 
-
-##### Common (19)
-
-11 [Forest](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 4 [Elvish Mystic](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic) 4 [Voyaging Satyr](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voyaging%2BSatyr) 
-
-##### Rare (26)
-
-4 [Stomping Ground](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround) 4 [Temple of Abandon](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BAbandon) 1 [Temple of Malice](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMalice) 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nykthos%252C%2BShrine%2Bto%2BNyx) 4 [Sylvan Caryatid](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid) 3 [Courser of Kruphix](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix) 4 [Genesis Hydra](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Genesis%2BHydra) 2 [Arbor Colossus](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arbor%2BColossus) 
-
-##### Mythic (15)
-
-4 [Polukranos, World Eater](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polukranos%252C%2BWorld%2BEater) 2 [Nylea, God of the Hunt](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nylea%252C%2BGod%2Bof%2Bthe%2BHunt) 2 [Nissa, Worldwaker](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker) 3 [Domri Rade](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Domri%2BRade) 3 [Xenagos, the Reveler](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler) 1 [Garruk, Caller of Beasts](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%252C%2BCaller%2Bof%2BBeasts) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground) 
-
-[Deal Another Hand](https://web.archive.org/web/20140912000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polukranos%2C+World+Eater)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nykthos%2C+Shrine+to+Nyx)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polukranos%2C+World+Eater)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Domri+Rade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polukranos%2C+World+Eater)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis+Hydra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polukranos%2C+World+Eater)
+<section class="archive-deck" data-deck id="reid_dukes_starcitygamescom_invitational_deck">
+<h2>Reid Duke's StarCityGames.com Invitational Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nissa%252C%2BWorldwaker">Nissa, Worldwaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Domri%2BRade">Domri Rade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Xenagos%252C%2Bthe%2BReveler">Xenagos, the Reveler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Garruk%252C%2BCaller%2Bof%2BBeasts">Garruk, Caller of Beasts</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elvish%2BMystic">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sylvan%2BCaryatid">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Voyaging%2BSatyr">Voyaging Satyr</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Courser%2Bof%2BKruphix">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Genesis%2BHydra">Genesis Hydra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Polukranos%252C%2BWorld%2BEater">Polukranos, World Eater</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Arbor%2BColossus">Arbor Colossus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nylea%252C%2BGod%2Bof%2Bthe%2BHunt">Nylea, God of the Hunt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stomping%2BGround">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BAbandon">Temple of Abandon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BMalice">Temple of Malice</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nykthos%252C%2BShrine%2Bto%2BNyx">Nykthos, Shrine to Nyx</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 He already cut the [Burning-Tree Emissary](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissary)s, so look at how few cards this deck loses once Standard rotates:
 
@@ -254,83 +207,48 @@ Mono-Black Aggro was definitely a player in *Theros* Block, and the addition of 
 
 Here's a list that went 8–1–1 at [Pro Tour *Journey into Nyx*](https://web.archive.org/web/20140912000000/http://magic.wizards.com/node/164916), showing that a monocolor deck can thrive in a [Mutavault](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)-less world:
 
-#### Carlos Moral's Mono-Black Aggro
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140912000000/http://magic.wizards.com/en/decklist/deck-list-6cecd511d0ba2b2c049a9478201d0e4e.txt?n=Carlos%20Moral%27s%20Mono-Black%20Aggro)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-2 [Mogis's Marauder](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mogis%2527s%2BMarauder) 4 [Agent of the Fates](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Agent%2Bof%2Bthe%2BFates) 4 [Gnarled Scarhide](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gnarled%2BScarhide) 4 [Herald of Torment](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BTorment) 4 [Master of the Feast](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2Bthe%2BFeast) 4 [Pain Seer](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pain%2BSeer) 4 [Spiteful Returned](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spiteful%2BReturned) 4 [Tormented Hero](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BHero) 
-
-##### Sorcery (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 
-
-##### Instant (4)
-
-2 [Bile Blight](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 2 [Boon of Erebos](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boon%2Bof%2BErebos) 
-
-##### Land (22)
-
-22 [Swamp](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 
-
-60 Cards 
-
-##### Black (38)
-
-2 [Mogis's Marauder](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mogis%2527s%2BMarauder) 4 [Agent of the Fates](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Agent%2Bof%2Bthe%2BFates) 4 [Gnarled Scarhide](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gnarled%2BScarhide) 4 [Herald of Torment](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BTorment) 4 [Master of the Feast](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2Bthe%2BFeast) 4 [Pain Seer](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pain%2BSeer) 4 [Spiteful Returned](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spiteful%2BReturned) 4 [Tormented Hero](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BHero) 2 [Bile Blight](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 2 [Boon of Erebos](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boon%2Bof%2BErebos) 4 [Thoughtseize](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 
-
-##### Colorless (22)
-
-22 [Swamp](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 
-
-60 Cards 
-
-##### 1 (14)
-
-4 [Gnarled Scarhide](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gnarled%2BScarhide) 4 [Tormented Hero](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BHero) 2 [Boon of Erebos](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boon%2Bof%2BErebos) 4 [Thoughtseize](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 
-
-##### 2 (10)
-
-4 [Pain Seer](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pain%2BSeer) 4 [Spiteful Returned](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spiteful%2BReturned) 2 [Bile Blight](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 
-
-##### 3 (14)
-
-2 [Mogis's Marauder](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mogis%2527s%2BMarauder) 4 [Agent of the Fates](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Agent%2Bof%2Bthe%2BFates) 4 [Herald of Torment](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BTorment) 4 [Master of the Feast](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2Bthe%2BFeast) 
-
-38 Cards 
-
-##### Common (24)
-
-22 [Swamp](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 2 [Boon of Erebos](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boon%2Bof%2BErebos) 
-
-##### Uncommon (16)
-
-2 [Mogis's Marauder](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mogis%2527s%2BMarauder) 4 [Gnarled Scarhide](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gnarled%2BScarhide) 4 [Spiteful Returned](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spiteful%2BReturned) 4 [Tormented Hero](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BHero) 2 [Bile Blight](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 
-
-##### Rare (20)
-
-4 [Agent of the Fates](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Agent%2Bof%2Bthe%2BFates) 4 [Herald of Torment](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BTorment) 4 [Master of the Feast](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2Bthe%2BFeast) 4 [Pain Seer](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pain%2BSeer) 4 [Thoughtseize](https://web.archive.org/web/20140912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20140912000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Agent+of+the+Fates)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spiteful+Returned)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogis%27s+Marauder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pain+Seer)
+<section class="archive-deck" data-deck id="carlos_morals_mono-black_aggro">
+<h2>Carlos Moral's Mono-Black Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mogis%2527s%2BMarauder">Mogis's Marauder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Agent%2Bof%2Bthe%2BFates">Agent of the Fates</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gnarled%2BScarhide">Gnarled Scarhide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Herald%2Bof%2BTorment">Herald of Torment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Master%2Bof%2Bthe%2BFeast">Master of the Feast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pain%2BSeer">Pain Seer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spiteful%2BReturned">Spiteful Returned</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tormented%2BHero">Tormented Hero</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bile%2BBlight">Bile Blight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Boon%2Bof%2BErebos">Boon of Erebos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Adding four Bloodsoaked Champions seems like a good start, and as we see the rest of the cards today, I wouldn't be surprised if this picks up another good add or two.
 

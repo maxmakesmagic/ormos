@@ -85,113 +85,64 @@ He cut one Pilgrim and put back in [Oreskos Swiftclaw](https://web.archive.org/w
 
 After vacillating on the 23rd card ([Meteorite](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meteorite), maybe?), Calcano had his deck: 
 
-#### Sealed Pool #2, Christian Calcano Rough Build
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-2 [Shaman of Spring](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5BSpring%5D) 1 [Will-Forged Golem](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 1 [Charging Rhino](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BRhino%5D) 1 [Ancient Silverback](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BSilverback%5D) 1 [Runeclaw Bear](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuneclaw%5D+%5BBear%5D) 1 [Living Totem](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BTotem%5D) 1 [Paragon of Eternal Wilds](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParagon%5D+%5Bof%5D+%5BEternal%5D+%5BWilds%5D) 1 [Netcaster Spider](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetcaster%5D+%5BSpider%5D) 1 [Kalonian Twingrove](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalonian%5D+%5BTwingrove%5D) 1 [Sungrace Pegasus](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrace%5D+%5BPegasus%5D) 1 [Soul of Theros](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BTheros%5D) 1 [Seraph of the Masses](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeraph%5D+%5Bof%5D+%5Bthe%5D+%5BMasses%5D) 1 [Selfless Cathar](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 1 [Heliod's Pilgrim](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BPilgrim%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 
-
-##### Sorcery (3)
-
-2 [Hunt the Weak](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 1 [Triplicate Spirits](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriplicate%5D+%5BSpirits%5D) 
-
-##### Instant (3)
-
-1 [Titanic Growth](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitanic%5D+%5BGrowth%5D) 1 [Pillar of Light](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillar%5D+%5Bof%5D+%5BLight%5D) 1 [Raise the Alarm](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 
-
-##### Enchantment (1)
-
-1 [Marked by Honor](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarked%5D+%5Bby%5D+%5BHonor%5D) 
-
-##### Land (17)
-
-9 [Plains](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Forest](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-40 Cards 
-
-##### White (10)
-
-1 [Triplicate Spirits](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriplicate%5D+%5BSpirits%5D) 1 [Sungrace Pegasus](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrace%5D+%5BPegasus%5D) 1 [Soul of Theros](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BTheros%5D) 1 [Seraph of the Masses](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeraph%5D+%5Bof%5D+%5Bthe%5D+%5BMasses%5D) 1 [Marked by Honor](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarked%5D+%5Bby%5D+%5BHonor%5D) 1 [Selfless Cathar](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 1 [Pillar of Light](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillar%5D+%5Bof%5D+%5BLight%5D) 1 [Heliod's Pilgrim](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BPilgrim%5D) 1 [Raise the Alarm](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 
-
-##### Green (12)
-
-2 [Shaman of Spring](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5BSpring%5D) 2 [Hunt the Weak](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 1 [Charging Rhino](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BRhino%5D) 1 [Ancient Silverback](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BSilverback%5D) 1 [Runeclaw Bear](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuneclaw%5D+%5BBear%5D) 1 [Living Totem](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BTotem%5D) 1 [Paragon of Eternal Wilds](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParagon%5D+%5Bof%5D+%5BEternal%5D+%5BWilds%5D) 1 [Netcaster Spider](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetcaster%5D+%5BSpider%5D) 1 [Titanic Growth](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitanic%5D+%5BGrowth%5D) 1 [Kalonian Twingrove](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalonian%5D+%5BTwingrove%5D) 
-
-##### Colorless (18)
-
-9 [Plains](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Forest](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Will-Forged Golem](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Selfless Cathar](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 
-
-##### 2 (5)
-
-1 [Runeclaw Bear](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuneclaw%5D+%5BBear%5D) 1 [Titanic Growth](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitanic%5D+%5BGrowth%5D) 1 [Sungrace Pegasus](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrace%5D+%5BPegasus%5D) 1 [Raise the Alarm](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 
-
-##### 3 (3)
-
-1 [Netcaster Spider](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetcaster%5D+%5BSpider%5D) 1 [Pillar of Light](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillar%5D+%5Bof%5D+%5BLight%5D) 1 [Heliod's Pilgrim](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BPilgrim%5D) 
-
-##### 4 (7)
-
-2 [Shaman of Spring](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5BSpring%5D) 2 [Hunt the Weak](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 1 [Living Totem](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BTotem%5D) 1 [Paragon of Eternal Wilds](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParagon%5D+%5Bof%5D+%5BEternal%5D+%5BWilds%5D) 1 [Marked by Honor](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarked%5D+%5Bby%5D+%5BHonor%5D) 
-
-##### 5 (1)
-
-1 [Charging Rhino](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BRhino%5D) 
-
-##### 6 (5)
-
-1 [Will-Forged Golem](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 1 [Ancient Silverback](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BSilverback%5D) 1 [Kalonian Twingrove](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalonian%5D+%5BTwingrove%5D) 1 [Triplicate Spirits](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriplicate%5D+%5BSpirits%5D) 1 [Soul of Theros](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BTheros%5D) 
-
-##### 7 (1)
-
-1 [Seraph of the Masses](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeraph%5D+%5Bof%5D+%5Bthe%5D+%5BMasses%5D) 
-
-23 Cards 
-
-##### Common (35)
-
-9 [Plains](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Forest](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Shaman of Spring](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5BSpring%5D) 2 [Hunt the Weak](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 1 [Will-Forged Golem](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 1 [Charging Rhino](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BRhino%5D) 1 [Runeclaw Bear](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuneclaw%5D+%5BBear%5D) 1 [Living Totem](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BTotem%5D) 1 [Netcaster Spider](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetcaster%5D+%5BSpider%5D) 1 [Titanic Growth](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitanic%5D+%5BGrowth%5D) 1 [Triplicate Spirits](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriplicate%5D+%5BSpirits%5D) 1 [Sungrace Pegasus](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrace%5D+%5BPegasus%5D) 1 [Marked by Honor](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarked%5D+%5Bby%5D+%5BHonor%5D) 1 [Selfless Cathar](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 1 [Pillar of Light](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillar%5D+%5Bof%5D+%5BLight%5D) 1 [Heliod's Pilgrim](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BPilgrim%5D) 1 [Raise the Alarm](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 
-
-##### Uncommon (3)
-
-1 [Ancient Silverback](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BSilverback%5D) 1 [Paragon of Eternal Wilds](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParagon%5D+%5Bof%5D+%5BEternal%5D+%5BWilds%5D) 1 [Seraph of the Masses](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeraph%5D+%5Bof%5D+%5Bthe%5D+%5BMasses%5D) 
-
-##### Rare (1)
-
-1 [Kalonian Twingrove](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalonian%5D+%5BTwingrove%5D) 
-
-##### Mythic (1)
-
-1 [Soul of Theros](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BTheros%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20140907000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raise+the+Alarm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Silverback)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marked+by+Honor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Living+Totem)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Charging+Rhino)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shaman+of+Spring)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Shaman of Spring";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunt the Weak";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Will-Forged Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Charging Rhino";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ancient Silverback";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Runeclaw Bear";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Living Totem";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Paragon of Eternal Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Netcaster Spider";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Titanic Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kalonian Twingrove";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Triplicate Spirits";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sungrace Pegasus";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Soul of Theros";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Seraph of the Masses";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Marked by Honor";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Selfless Cathar";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pillar of Light";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Heliod's Pilgrim";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Raise the Alarm";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oreskos Swiftclaw";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sealed_pool__christian_calcano_rough_build">
+<h2>Sealed Pool #2, Christian Calcano Rough Build</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5BSpring%5D">Shaman of Spring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D">Will-Forged Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BRhino%5D">Charging Rhino</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BSilverback%5D">Ancient Silverback</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuneclaw%5D+%5BBear%5D">Runeclaw Bear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BTotem%5D">Living Totem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParagon%5D+%5Bof%5D+%5BEternal%5D+%5BWilds%5D">Paragon of Eternal Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetcaster%5D+%5BSpider%5D">Netcaster Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalonian%5D+%5BTwingrove%5D">Kalonian Twingrove</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrace%5D+%5BPegasus%5D">Sungrace Pegasus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BTheros%5D">Soul of Theros</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeraph%5D+%5Bof%5D+%5Bthe%5D+%5BMasses%5D">Seraph of the Masses</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D">Selfless Cathar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BPilgrim%5D">Heliod's Pilgrim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D">Oreskos Swiftclaw</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D">Hunt the Weak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriplicate%5D+%5BSpirits%5D">Triplicate Spirits</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitanic%5D+%5BGrowth%5D">Titanic Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillar%5D+%5Bof%5D+%5BLight%5D">Pillar of Light</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D">Raise the Alarm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarked%5D+%5Bby%5D+%5BHonor%5D">Marked by Honor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

@@ -151,128 +151,88 @@ From there, the rest of the deck is packed with removal and ways to protect its 
 
 Likely, because Birdsall used the deck to straight-out win the [StarCityGames Classic in Milwaukee](http://sales.starcitygames.com/deckdatabase/deckshow.php?&t%5BC1%5D=1&start_date=04/29/2016&end_date=05/01/2016&start=1&finish=16&event_ID=36&city=Milwaukee) last weekend. It might not have the prestige of an Open, but it's no mean feat, and it earned him today's Deck of the Day.
 
-#### Rob Birdsall's Naya Planeswalkers
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (10)
-
-2 [Nahiri, the Harbinger](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNahiri,%5D+%5Bthe%5D+%5BHarbinger%5D) 2 [Arlinn Kord](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArlinn%5D+%5BKord%5D) 2 [Chandra, Flamecaller](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 2 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 2 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### Creature (9)
-
-4 [Sylvan Advocate](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 1 [Linvala, the Preserver](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLinvala,%5D+%5Bthe%5D+%5BPreserver%5D) 2 [Nissa, Vastwood Seer](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 1 [Dragonlord Atarka](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D) 1 [Dragonlord Dromoka](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BDromoka%5D) 
-
-##### Sorcery (7)
-
-4 [Declaration in Stone](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 3 [Radiant Flames](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 
-
-##### Instant (2)
-
-2 [Secure the Wastes](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 
-
-##### Enchantment (6)
-
-4 [Oath of Nissa](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 2 [Oath of Chandra](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BChandra%5D) 
-
-##### Land (24)
-
-3 [Game Trail](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D) 3 [Fortified Village](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BVillage%5D) 2 [Needle Spires](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 3 [Cinder Glade](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 3 [Canopy Vista](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 3 [Evolving Wilds](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 4 [Forest](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Plains](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Mountain](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Other (2)
-
-2 Unknown Cards 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Sigarda, Heron's Grace](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigarda,%5D+%5BHeron%5D+%5BGrace%5D) 2 [Descend upon the Sinful](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescend%5D+%5Bupon%5D+%5Bthe%5D+%5BSinful%5D) 2 [Sin Prodder](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BProdder%5D) 2 [Angelic Purge](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPurge%5D) 2 [Archangel Avacyn](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 1 [Root Out](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot%5D+%5BOut%5D) 2 [Kozilek's Return](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 3 [Hallowed Moonlight](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 
-
-##### White (18)
-
-4 [Declaration in Stone](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 1 [Linvala, the Preserver](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLinvala,%5D+%5Bthe%5D+%5BPreserver%5D) 2 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 2 [Secure the Wastes](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 2 [Descend upon the Sinful](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescend%5D+%5Bupon%5D+%5Bthe%5D+%5BSinful%5D) 2 [Angelic Purge](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPurge%5D) 2 [Archangel Avacyn](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 3 [Hallowed Moonlight](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 
-
-##### Red (9)
-
-2 [Chandra, Flamecaller](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 2 [Oath of Chandra](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BChandra%5D) 3 [Radiant Flames](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 2 [Sin Prodder](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BProdder%5D) 
-
-##### Green (13)
-
-4 [Oath of Nissa](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 2 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 4 [Sylvan Advocate](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 2 [Nissa, Vastwood Seer](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 1 [Root Out](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot%5D+%5BOut%5D) 
-
-##### Multi colored (7)
-
-2 [Nahiri, the Harbinger](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNahiri,%5D+%5Bthe%5D+%5BHarbinger%5D) 2 [Arlinn Kord](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArlinn%5D+%5BKord%5D) 1 [Dragonlord Atarka](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D) 1 [Dragonlord Dromoka](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BDromoka%5D) 1 [Sigarda, Heron's Grace](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigarda,%5D+%5BHeron%5D+%5BGrace%5D) 
-
-##### Colorless (28)
-
-3 [Game Trail](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D) 3 [Fortified Village](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BVillage%5D) 2 [Needle Spires](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 3 [Cinder Glade](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 3 [Canopy Vista](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 3 [Evolving Wilds](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 4 [Forest](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Plains](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Mountain](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 Unknown Cards 2 [Kozilek's Return](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 
-
-75 Cards 
-
-##### (2)
-
-2 Unknown Cards 
-
-##### 1 (6)
-
-4 [Oath of Nissa](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 2 [Secure the Wastes](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 
-
-##### 2 (13)
-
-4 [Declaration in Stone](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 2 [Oath of Chandra](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BChandra%5D) 4 [Sylvan Advocate](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 3 [Hallowed Moonlight](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 
-
-##### 3 (14)
-
-2 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 3 [Radiant Flames](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 2 [Nissa, Vastwood Seer](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 2 [Sin Prodder](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BProdder%5D) 2 [Angelic Purge](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPurge%5D) 1 [Root Out](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot%5D+%5BOut%5D) 2 [Kozilek's Return](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 
-
-##### 4 (6)
-
-2 [Nahiri, the Harbinger](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNahiri,%5D+%5Bthe%5D+%5BHarbinger%5D) 2 [Arlinn Kord](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArlinn%5D+%5BKord%5D) 2 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### 5 (3)
-
-1 [Sigarda, Heron's Grace](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigarda,%5D+%5BHeron%5D+%5BGrace%5D) 2 [Archangel Avacyn](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 
-
-##### 6 (6)
-
-2 [Chandra, Flamecaller](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 1 [Linvala, the Preserver](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLinvala,%5D+%5Bthe%5D+%5BPreserver%5D) 1 [Dragonlord Dromoka](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BDromoka%5D) 2 [Descend upon the Sinful](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescend%5D+%5Bupon%5D+%5Bthe%5D+%5BSinful%5D) 
-
-##### 7 (1)
-
-1 [Dragonlord Atarka](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D) 
-
-51 Cards 
-
-##### Common (15)
-
-3 [Evolving Wilds](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 4 [Forest](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Plains](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Mountain](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 Unknown Cards 2 [Angelic Purge](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPurge%5D) 1 [Root Out](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot%5D+%5BOut%5D) 
-
-##### Rare (32)
-
-4 [Declaration in Stone](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 3 [Game Trail](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D) 3 [Fortified Village](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BVillage%5D) 4 [Oath of Nissa](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 2 [Oath of Chandra](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BChandra%5D) 4 [Sylvan Advocate](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 2 [Needle Spires](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 3 [Radiant Flames](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 2 [Secure the Wastes](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 2 [Sin Prodder](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BProdder%5D) 3 [Hallowed Moonlight](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 
-
-##### Mythic (28)
-
-2 [Nahiri, the Harbinger](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNahiri,%5D+%5Bthe%5D+%5BHarbinger%5D) 2 [Arlinn Kord](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArlinn%5D+%5BKord%5D) 2 [Chandra, Flamecaller](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 2 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 1 [Linvala, the Preserver](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLinvala,%5D+%5Bthe%5D+%5BPreserver%5D) 2 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 3 [Cinder Glade](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 3 [Canopy Vista](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 2 [Nissa, Vastwood Seer](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 1 [Dragonlord Atarka](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D) 1 [Dragonlord Dromoka](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BDromoka%5D) 1 [Sigarda, Heron's Grace](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigarda,%5D+%5BHeron%5D+%5BGrace%5D) 2 [Descend upon the Sinful](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescend%5D+%5Bupon%5D+%5Bthe%5D+%5BSinful%5D) 2 [Archangel Avacyn](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 2 [Kozilek's Return](https://web.archive.org/web/20160503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Declaration+in+Stone)
-
-[Deal Another Hand](https://web.archive.org/web/20160503000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Advocate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nahiri%2C+the+Harbinger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Needle+Spires)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Game+Trail)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragonlord+Atarka)
+<section class="archive-deck" data-deck id="rob_birdsalls_naya_planeswalkers">
+<h2>Rob Birdsall's Naya Planeswalkers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNahiri,%5D+%5Bthe%5D+%5BHarbinger%5D">Nahiri, the Harbinger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArlinn%5D+%5BKord%5D">Arlinn Kord</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D">Chandra, Flamecaller</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D">Nissa, Voice of Zendikar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D">Gideon, Ally of Zendikar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D">Sylvan Advocate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLinvala,%5D+%5Bthe%5D+%5BPreserver%5D">Linvala, the Preserver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D">Nissa, Vastwood Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D">Dragonlord Atarka</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BDromoka%5D">Dragonlord Dromoka</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D">Declaration in Stone</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D">Radiant Flames</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D">Secure the Wastes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D">Oath of Nissa</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BChandra%5D">Oath of Chandra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D">Game Trail</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BVillage%5D">Fortified Village</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D">Needle Spires</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D">Cinder Glade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D">Canopy Vista</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unknown+Cards">Unknown Cards</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigarda,%5D+%5BHeron%5D+%5BGrace%5D">Sigarda, Heron's Grace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescend%5D+%5Bupon%5D+%5Bthe%5D+%5BSinful%5D">Descend upon the Sinful</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BProdder%5D">Sin Prodder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPurge%5D">Angelic Purge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D">Archangel Avacyn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot%5D+%5BOut%5D">Root Out</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D">Kozilek's Return</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D">Hallowed Moonlight</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

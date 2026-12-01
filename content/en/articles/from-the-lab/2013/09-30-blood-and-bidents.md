@@ -131,113 +131,67 @@ So, now we have a plan. But what if your opponent doesn't play any creatures? Th
 
 Finally, I've included [Fact or Fiction](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) to help you dig for your combo pieces. It digs down five cards into your deck, and if there's a combo piece anywhere in those five cards, you'll get it, usually along with another card or two. Later in the game, it can help fuel Meishin, using the "pick the bigger pile" strategy. 
 
-#### Blood Cage
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-2 [Riddlekeeper](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddlekeeper%5D) 2 [Kazuul, Tyrant of the Cliffs](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul,%5D+%5BTyrant%5D+%5Bof%5D+%5Bthe%5D+%5BCliffs%5D) 4 [Varchild's War-Riders](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVarchild%5D+%5BWar-Riders%5D) 
-
-##### Sorcery (4)
-
-4 [Damnation](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-##### Instant (10)
-
-4 [Counterspell](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Dissipate](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Fact or Fiction](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 
-
-##### Artifact (2)
-
-2 [Bident of Thassa](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBident%5D+%5Bof%5D+%5BThassa%5D) 
-
-##### Enchantment (12)
-
-4 [Blood Reckoning](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BReckoning%5D) 4 [Meishin, the Mind Cage](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeishin,%5D+%5Bthe%5D+%5BMind%5D+%5BCage%5D) 4 [Curse of the Nightly Hunt](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BNightly%5D+%5BHunt%5D) 
-
-##### Land (24)
-
-4 [Forbidden Orchard](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BOrchard%5D) 4 [Watery Grave](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Steam Vents](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Scalding Tarn](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Blood Crypt](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 2 [Cascade Bluffs](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D) 1 [Island](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Swamp](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Sunken Ruins](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D) 
-
-60 Cards 
-
-##### Blue (18)
-
-2 [Riddlekeeper](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddlekeeper%5D) 4 [Meishin, the Mind Cage](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeishin,%5D+%5Bthe%5D+%5BMind%5D+%5BCage%5D) 4 [Counterspell](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Dissipate](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Fact or Fiction](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 2 [Bident of Thassa](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBident%5D+%5Bof%5D+%5BThassa%5D) 
-
-##### Black (8)
-
-4 [Blood Reckoning](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BReckoning%5D) 4 [Damnation](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-##### Red (10)
-
-2 [Kazuul, Tyrant of the Cliffs](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul,%5D+%5BTyrant%5D+%5Bof%5D+%5Bthe%5D+%5BCliffs%5D) 4 [Varchild's War-Riders](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVarchild%5D+%5BWar-Riders%5D) 4 [Curse of the Nightly Hunt](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BNightly%5D+%5BHunt%5D) 
-
-##### Colorless (24)
-
-4 [Forbidden Orchard](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BOrchard%5D) 4 [Watery Grave](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Steam Vents](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Scalding Tarn](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Blood Crypt](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 2 [Cascade Bluffs](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D) 1 [Island](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Swamp](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Sunken Ruins](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D) 
-
-60 Cards 
-
-##### 2 (8)
-
-4 [Varchild's War-Riders](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVarchild%5D+%5BWar-Riders%5D) 4 [Counterspell](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-##### 3 (8)
-
-2 [Riddlekeeper](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddlekeeper%5D) 4 [Curse of the Nightly Hunt](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BNightly%5D+%5BHunt%5D) 2 [Dissipate](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 
-
-##### 4 (14)
-
-4 [Blood Reckoning](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BReckoning%5D) 4 [Damnation](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 4 [Fact or Fiction](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 2 [Bident of Thassa](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBident%5D+%5Bof%5D+%5BThassa%5D) 
-
-##### 5 (2)
-
-2 [Kazuul, Tyrant of the Cliffs](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul,%5D+%5BTyrant%5D+%5Bof%5D+%5Bthe%5D+%5BCliffs%5D) 
-
-##### 7 (4)
-
-4 [Meishin, the Mind Cage](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeishin,%5D+%5Bthe%5D+%5BMind%5D+%5BCage%5D) 
-
-36 Cards 
-
-##### Common (3)
-
-1 [Island](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Swamp](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (18)
-
-4 [Blood Reckoning](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BReckoning%5D) 4 [Curse of the Nightly Hunt](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BNightly%5D+%5BHunt%5D) 4 [Counterspell](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Dissipate](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Fact or Fiction](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 
-
-##### Rare (33)
-
-4 [Forbidden Orchard](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BOrchard%5D) 4 [Watery Grave](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Steam Vents](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Scalding Tarn](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Blood Crypt](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 2 [Cascade Bluffs](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D) 2 [Riddlekeeper](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddlekeeper%5D) 2 [Kazuul, Tyrant of the Cliffs](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul,%5D+%5BTyrant%5D+%5Bof%5D+%5Bthe%5D+%5BCliffs%5D) 4 [Varchild's War-Riders](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVarchild%5D+%5BWar-Riders%5D) 4 [Meishin, the Mind Cage](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeishin,%5D+%5Bthe%5D+%5BMind%5D+%5BCage%5D) 2 [Bident of Thassa](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBident%5D+%5Bof%5D+%5BThassa%5D) 
-
-##### Mythic (6)
-
-2 [Sunken Ruins](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D) 4 [Damnation](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forbidden+Orchard)
-
-[Deal Another Hand](https://web.archive.org/web/20130930000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Curse+of+the+Nightly+Hunt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Varchild%27s+War-Riders)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meishin%2C+the+Mind+Cage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forbidden+Orchard)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Forbidden Orchard";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Watery Grave";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Steam Vents";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cascade Bluffs";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sunken Ruins";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Riddlekeeper";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Kazuul, Tyrant of the Cliffs";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Varchild's War-Riders";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blood Reckoning";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Meishin, the Mind Cage";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Curse of the Nightly Hunt";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Damnation";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dissipate";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Fact or Fiction";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bident of Thassa";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="blood_cage">
+<h2>Blood Cage</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddlekeeper%5D">Riddlekeeper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul,%5D+%5BTyrant%5D+%5Bof%5D+%5Bthe%5D+%5BCliffs%5D">Kazuul, Tyrant of the Cliffs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVarchild%5D+%5BWar-Riders%5D">Varchild's War-Riders</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D">Damnation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D">Dissipate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D">Fact or Fiction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBident%5D+%5Bof%5D+%5BThassa%5D">Bident of Thassa</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BReckoning%5D">Blood Reckoning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeishin,%5D+%5Bthe%5D+%5BMind%5D+%5BCage%5D">Meishin, the Mind Cage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BNightly%5D+%5BHunt%5D">Curse of the Nightly Hunt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BOrchard%5D">Forbidden Orchard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D">Cascade Bluffs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D">Sunken Ruins</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -263,113 +217,60 @@ Unfortunately, [Mask of the Mimic](https://web.archive.org/web/20130930000000/ht
 
 The last silver bullet I'll add is [Goblin Bombardment](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bombardment). In case you can't win by attacking for some reason, [Goblin Bombardment](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bombardment) can circumvent that. It can be found with [Idyllic Tutor](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Idyllic+Tutor), and you can cast it either with [Birds of Paradise](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) or by grabbing your single [Stomping Ground](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground) with [Farseek](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) or [Misty Rainforest](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest). 
 
-#### Grim Defense
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-4 [Grim Poppet](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 4 [Birds of Paradise](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Joraga Treespeaker](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BTreespeaker%5D) 1 [Banisher Priest](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 
-
-##### Sorcery (8)
-
-4 [Idyllic Tutor](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 4 [Farseek](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 
-
-##### Instant (8)
-
-4 [Eladamri's Call](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 4 [Mask of the Mimic](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMask%5D+%5Bof%5D+%5Bthe%5D+%5BMimic%5D) 
-
-##### Enchantment (7)
-
-4 [Flourishing Defenses](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 1 [Goblin Bombardment](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 2 [Oblivion Ring](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### Land (24)
-
-4 [Seaside Citadel](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 4 [Temple Garden](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Breeding Pool](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Misty Rainforest](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 5 [Forest](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Stomping Ground](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 
-
-60 Cards 
-
-##### White (7)
-
-1 [Banisher Priest](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 4 [Idyllic Tutor](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 2 [Oblivion Ring](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### Blue (4)
-
-4 [Mask of the Mimic](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMask%5D+%5Bof%5D+%5Bthe%5D+%5BMimic%5D) 
-
-##### Red (1)
-
-1 [Goblin Bombardment](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 
-
-##### Green (16)
-
-4 [Birds of Paradise](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Joraga Treespeaker](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BTreespeaker%5D) 4 [Flourishing Defenses](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 4 [Farseek](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 
-
-##### Multi colored (4)
-
-4 [Eladamri's Call](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 
-
-##### Colorless (28)
-
-4 [Seaside Citadel](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 4 [Temple Garden](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Breeding Pool](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Misty Rainforest](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 5 [Forest](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Stomping Ground](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Grim Poppet](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Birds of Paradise](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Joraga Treespeaker](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BTreespeaker%5D) 4 [Mask of the Mimic](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMask%5D+%5Bof%5D+%5Bthe%5D+%5BMimic%5D) 
-
-##### 2 (9)
-
-4 [Eladamri's Call](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 1 [Goblin Bombardment](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 4 [Farseek](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 
-
-##### 3 (7)
-
-1 [Banisher Priest](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 4 [Idyllic Tutor](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 2 [Oblivion Ring](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### 5 (4)
-
-4 [Flourishing Defenses](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 
-
-##### 7 (4)
-
-4 [Grim Poppet](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 
-
-36 Cards 
-
-##### Common (11)
-
-5 [Forest](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Farseek](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 
-
-##### Uncommon (19)
-
-4 [Seaside Citadel](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 4 [Joraga Treespeaker](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BTreespeaker%5D) 1 [Banisher Priest](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 4 [Flourishing Defenses](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 4 [Mask of the Mimic](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMask%5D+%5Bof%5D+%5Bthe%5D+%5BMimic%5D) 2 [Oblivion Ring](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### Rare (30)
-
-4 [Temple Garden](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Breeding Pool](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Misty Rainforest](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 1 [Stomping Ground](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Grim Poppet](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 4 [Birds of Paradise](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Eladamri's Call](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 4 [Idyllic Tutor](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 1 [Goblin Bombardment](https://web.archive.org/web/20130930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seaside+Citadel)
-
-[Deal Another Hand](https://web.archive.org/web/20130930000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misty+Rainforest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Poppet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eladamri%27s+Call)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seaside+Citadel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Joraga+Treespeaker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Bombardment)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Seaside Citadel";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Misty Rainforest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stomping Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Grim Poppet";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Joraga Treespeaker";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Banisher Priest";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Flourishing Defenses";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eladamri's Call";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Idyllic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mask of the Mimic";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Bombardment";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Farseek";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Oblivion Ring";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="grim_defense">
+<h2>Grim Defense</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D">Grim Poppet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BTreespeaker%5D">Joraga Treespeaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D">Banisher Priest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D">Idyllic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D">Farseek</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D">Eladamri's Call</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMask%5D+%5Bof%5D+%5Bthe%5D+%5BMimic%5D">Mask of the Mimic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D">Flourishing Defenses</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D">Goblin Bombardment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D">Oblivion Ring</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D">Seaside Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

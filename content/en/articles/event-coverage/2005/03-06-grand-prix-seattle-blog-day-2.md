@@ -239,133 +239,76 @@ While the deck has regularly gone off on turns three and four, Fujita has also "
 
  
 
-#### Sneaky Go / Tsuyoshi Fujita
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Dragon Tyrant](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BTyrant%5D) 3 [Symbiotic Wurm](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BWurm%5D) 1 [Serra Avatar](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvatar%5D) 4 [Rorix Bladewing](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 2 [Crater Hellion](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BHellion%5D) 
-
-##### Sorcery (4)
-
-4 [Gamble](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGamble%5D) 
-
-##### Instant (16)
-
-4 [Through the Breach](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrough%5D+%5Bthe%5D+%5BBreach%5D) 4 [Blazing Shoal](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 4 [Desperate Ritual](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 4 [Seething Song](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 
-
-##### Artifact (4)
-
-4 [Chrome Mox](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-##### Enchantment (4)
-
-4 [Sneak Attack](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSneak%5D+%5BAttack%5D) 
-
-##### Land (18)
-
-4 [Dwarven Ruins](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BRuins%5D) 4 [Sandstone Needle](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BNeedle%5D) 3 [Crystal Vein](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BVein%5D) 3 [City of Traitors](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BTraitors%5D) 4 [Mountain](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Serra Avatar](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvatar%5D) 4 [Pyrostatic Pillar](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrostatic%5D+%5BPillar%5D) 4 [Defense Grid](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5BGrid%5D) 2 [Final Fortune](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BFortune%5D) 1 [Cave-In](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCave-In%5D) 1 [Duplicant](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 
-
-##### White (4)
-
-4 [Serra Avatar](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvatar%5D) 
-
-##### Red (41)
-
-4 [Dragon Tyrant](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BTyrant%5D) 4 [Rorix Bladewing](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 2 [Crater Hellion](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BHellion%5D) 4 [Through the Breach](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrough%5D+%5Bthe%5D+%5BBreach%5D) 4 [Blazing Shoal](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 4 [Gamble](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGamble%5D) 4 [Desperate Ritual](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 4 [Seething Song](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 4 [Sneak Attack](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSneak%5D+%5BAttack%5D) 4 [Pyrostatic Pillar](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrostatic%5D+%5BPillar%5D) 2 [Final Fortune](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BFortune%5D) 1 [Cave-In](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCave-In%5D) 
-
-##### Green (3)
-
-3 [Symbiotic Wurm](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BWurm%5D) 
-
-##### Colorless (27)
-
-4 [Dwarven Ruins](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BRuins%5D) 4 [Sandstone Needle](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BNeedle%5D) 3 [Crystal Vein](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BVein%5D) 3 [City of Traitors](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BTraitors%5D) 4 [Mountain](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Chrome Mox](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 4 [Defense Grid](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5BGrid%5D) 1 [Duplicant](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Gamble](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGamble%5D) 
-
-##### 2 (18)
-
-4 [Blazing Shoal](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 4 [Desperate Ritual](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 4 [Pyrostatic Pillar](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrostatic%5D+%5BPillar%5D) 4 [Defense Grid](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5BGrid%5D) 2 [Final Fortune](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BFortune%5D) 
-
-##### 3 (4)
-
-4 [Seething Song](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 
-
-##### 4 (4)
-
-4 [Sneak Attack](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSneak%5D+%5BAttack%5D) 
-
-##### 5 (5)
-
-4 [Through the Breach](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrough%5D+%5Bthe%5D+%5BBreach%5D) 1 [Cave-In](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCave-In%5D) 
-
-##### 6 (7)
-
-4 [Rorix Bladewing](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 2 [Crater Hellion](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BHellion%5D) 1 [Duplicant](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 
-
-##### 7 (4)
-
-4 [Serra Avatar](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvatar%5D) 
-
-##### 8 (3)
-
-3 [Symbiotic Wurm](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BWurm%5D) 
-
-##### 10 (4)
-
-4 [Dragon Tyrant](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BTyrant%5D) 
-
-53 Cards 
-
-##### Common (16)
-
-4 [Sandstone Needle](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BNeedle%5D) 4 [Mountain](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Through the Breach](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrough%5D+%5Bthe%5D+%5BBreach%5D) 4 [Seething Song](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 
-
-##### Uncommon (18)
-
-4 [Dwarven Ruins](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BRuins%5D) 3 [Crystal Vein](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BVein%5D) 3 [Symbiotic Wurm](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BWurm%5D) 4 [Desperate Ritual](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 4 [Pyrostatic Pillar](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrostatic%5D+%5BPillar%5D) 
-
-##### Rare (37)
-
-3 [City of Traitors](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BTraitors%5D) 4 [Dragon Tyrant](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BTyrant%5D) 4 [Rorix Bladewing](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 2 [Crater Hellion](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BHellion%5D) 4 [Blazing Shoal](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 4 [Gamble](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGamble%5D) 4 [Sneak Attack](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSneak%5D+%5BAttack%5D) 4 [Chrome Mox](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 4 [Defense Grid](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5BGrid%5D) 2 [Final Fortune](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BFortune%5D) 1 [Cave-In](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCave-In%5D) 1 [Duplicant](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 
-
-##### Mythic (4)
-
-4 [Serra Avatar](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvatar%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dwarven+Ruins)
-
-[Deal Another Hand](https://web.archive.org/web/20050306000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Tyrant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dwarven+Ruins)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dwarven+Ruins)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serra+Avatar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rorix+Bladewing)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sneak+Attack)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dwarven Ruins";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sandstone Needle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Crystal Vein";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"City of Traitors";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dragon Tyrant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Symbiotic Wurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Serra Avatar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rorix Bladewing";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Crater Hellion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Through the Breach";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blazing Shoal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Gamble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Desperate Ritual";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Seething Song";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sneak Attack";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Chrome Mox";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Pyrostatic Pillar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Defense Grid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Final Fortune";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Cave-In";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Duplicant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="sneaky_go__tsuyoshi_fujita">
+<h2>Sneaky Go / Tsuyoshi Fujita</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BTyrant%5D">Dragon Tyrant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BWurm%5D">Symbiotic Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvatar%5D">Serra Avatar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D">Rorix Bladewing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BHellion%5D">Crater Hellion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGamble%5D">Gamble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrough%5D+%5Bthe%5D+%5BBreach%5D">Through the Breach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D">Blazing Shoal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D">Desperate Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D">Seething Song</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D">Chrome Mox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSneak%5D+%5BAttack%5D">Sneak Attack</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BRuins%5D">Dwarven Ruins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BNeedle%5D">Sandstone Needle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BVein%5D">Crystal Vein</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BTraitors%5D">City of Traitors</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvatar%5D">Serra Avatar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrostatic%5D+%5BPillar%5D">Pyrostatic Pillar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5BGrid%5D">Defense Grid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BFortune%5D">Final Fortune</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCave-In%5D">Cave-In</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D">Duplicant</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

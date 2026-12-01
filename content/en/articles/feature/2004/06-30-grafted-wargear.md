@@ -121,101 +121,54 @@ Other things simply don't care about dying. [Weatherseed Treefolk](https://web.a
 
 I applied some of the ideas from this article to a red deck I was working on for Standard. The deck packs aggressive creatures, and includes a fair smattering of Haste and Trample.
 
-#### Grafted Wargear
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Slith Firewalker](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlith%5D+%5BFirewalker%5D) 4 [Blistering Firecat](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 4 [Oxidda Golem](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BGolem%5D) 3 [Menacing Ogre](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMenacing%5D+%5BOgre%5D) 
-
-##### Sorcery (2)
-
-2 [Hammer of Bogardan](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 
-
-##### Instant (12)
-
-4 [Electrostatic Bolt](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 4 [Magma Jet](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Artifact (11)
-
-4 [Grafted Wargear](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafted%5D+%5BWargear%5D) 3 [Pyrite Spellbomb](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 4 [Chrome Mox](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-##### Land (20)
-
-4 [Great Furnace](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 16 [Mountain](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (25)
-
-4 [Slith Firewalker](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlith%5D+%5BFirewalker%5D) 4 [Blistering Firecat](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 3 [Menacing Ogre](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMenacing%5D+%5BOgre%5D) 4 [Electrostatic Bolt](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 4 [Magma Jet](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 2 [Hammer of Bogardan](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 
-
-##### Colorless (35)
-
-4 [Great Furnace](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 16 [Mountain](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Oxidda Golem](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BGolem%5D) 4 [Grafted Wargear](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafted%5D+%5BWargear%5D) 3 [Pyrite Spellbomb](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 4 [Chrome Mox](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Electrostatic Bolt](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 3 [Pyrite Spellbomb](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 
-
-##### 2 (12)
-
-4 [Slith Firewalker](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlith%5D+%5BFirewalker%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 4 [Magma Jet](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### 3 (6)
-
-4 [Grafted Wargear](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafted%5D+%5BWargear%5D) 2 [Hammer of Bogardan](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 
-
-##### 4 (4)
-
-4 [Blistering Firecat](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 
-
-##### 5 (3)
-
-3 [Menacing Ogre](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMenacing%5D+%5BOgre%5D) 
-
-##### 6 (4)
-
-4 [Oxidda Golem](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BGolem%5D) 
-
-36 Cards 
-
-##### Common (31)
-
-4 [Great Furnace](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 16 [Mountain](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Oxidda Golem](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BGolem%5D) 4 [Electrostatic Bolt](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 3 [Pyrite Spellbomb](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 
-
-##### Uncommon (16)
-
-4 [Slith Firewalker](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlith%5D+%5BFirewalker%5D) 4 [Grafted Wargear](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafted%5D+%5BWargear%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 4 [Magma Jet](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Rare (13)
-
-4 [Blistering Firecat](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 3 [Menacing Ogre](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMenacing%5D+%5BOgre%5D) 2 [Hammer of Bogardan](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 4 [Chrome Mox](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Great+Furnace)
-
-[Deal Another Hand](https://web.archive.org/web/20040630000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shrapnel+Blast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Electrostatic+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blistering+Firecat)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hammer+of+Bogardan)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Great+Furnace)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:13:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Great Furnace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Slith Firewalker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blistering Firecat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Oxidda Golem";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Menacing Ogre";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Grafted Wargear";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Electrostatic Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Shrapnel Blast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Magma Jet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Pyrite Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hammer of Bogardan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Chrome Mox";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="grafted_wargear">
+<h2>Grafted Wargear</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlith%5D+%5BFirewalker%5D">Slith Firewalker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D">Blistering Firecat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BGolem%5D">Oxidda Golem</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMenacing%5D+%5BOgre%5D">Menacing Ogre</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D">Hammer of Bogardan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D">Electrostatic Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D">Shrapnel Blast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D">Magma Jet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafted%5D+%5BWargear%5D">Grafted Wargear</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D">Pyrite Spellbomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D">Chrome Mox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D">Great Furnace</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The deck can put out a lot of punishment. With a Wargear out, 2 [Blistering Firecat](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blistering+Firecat)s can be game. [Menacing Ogre](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Menacing+Ogre) is a lot scarier when people are trying to decide how much life they need to bid between a 6/5 Trample, Haster or an 8/7. The burn is just enough to be able to both keep the board clear and go to the head. If you really like going for the head, drop the [Electrostatic Bolt](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt)s in favor of [Shock](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) or [Volcanic Hammer](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer).
 

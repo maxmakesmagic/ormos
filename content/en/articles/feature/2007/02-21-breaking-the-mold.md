@@ -112,97 +112,58 @@ As Brendan acknowledged, that's just the tip of the ol' iceberg. There are many,
 
 Using several of these ideas is a slightly tweaked version of the decklist Brendan sent me. Compared to the next two decks, this one's pretty straightforward, but still enormously fun. You just make zillions of tokens, pump them with some combination of [Thelonite Hermit](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelonite+Hermit), [Verdeloth the Ancient](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdeloth+the+Ancient), [Nemata, Grove Guardian](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nemata%2C+Grove+Guardian), and [Tolsimir Wolfblood](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolsimir+Wolfblood), and overload your opponent's defenses with your army of animated athlete's foot.
 
-#### Appreciation of my Token
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Eternal Witness](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Thelonite Hermit](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BHermit%5D) 1 [Verdeloth the Ancient](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdeloth%5D+%5Bthe%5D+%5BAncient%5D) 1 [Nemata, Grove Guardian](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemata,%5D+%5BGrove%5D+%5BGuardian%5D) 1 [Tolsimir Wolfblood](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolsimir%5D+%5BWolfblood%5D) 
-
-##### Sorcery (13)
-
-4 [Saproling Symbiosis](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaproling%5D+%5BSymbiosis%5D) 4 [Supply // Demand](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply%5D+%5B&%5D+%5BDemand%5D) 3 [Farseek](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 2 [Beacon of Creation](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 
-
-##### Instant (4)
-
-4 [Harrow](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### Enchantment (5)
-
-4 [Life and Limb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 1 [Epic Struggle](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BStruggle%5D) 
-
-##### Land (24)
-
-19 [Forest](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Temple Garden](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Breeding Pool](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Plains](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Green (31)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Eternal Witness](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Thelonite Hermit](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BHermit%5D) 1 [Verdeloth the Ancient](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdeloth%5D+%5Bthe%5D+%5BAncient%5D) 1 [Nemata, Grove Guardian](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemata,%5D+%5BGrove%5D+%5BGuardian%5D) 4 [Life and Limb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 4 [Saproling Symbiosis](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaproling%5D+%5BSymbiosis%5D) 4 [Harrow](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 3 [Farseek](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 2 [Beacon of Creation](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 1 [Epic Struggle](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BStruggle%5D) 
-
-##### Multi colored (5)
-
-1 [Tolsimir Wolfblood](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolsimir%5D+%5BWolfblood%5D) 4 [Supply // Demand](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply%5D+%5B&%5D+%5BDemand%5D) 
-
-##### Colorless (24)
-
-19 [Forest](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Temple Garden](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Breeding Pool](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Plains](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 2 (7)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Farseek](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 
-
-##### 3 (11)
-
-3 [Eternal Witness](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Supply // Demand](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply%5D+%5B&%5D+%5BDemand%5D) 4 [Harrow](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### 4 (15)
-
-4 [Thelonite Hermit](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BHermit%5D) 4 [Life and Limb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 4 [Saproling Symbiosis](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaproling%5D+%5BSymbiosis%5D) 2 [Beacon of Creation](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 1 [Epic Struggle](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BStruggle%5D) 
-
-##### 6 (3)
-
-1 [Verdeloth the Ancient](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdeloth%5D+%5Bthe%5D+%5BAncient%5D) 1 [Nemata, Grove Guardian](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemata,%5D+%5BGrove%5D+%5BGuardian%5D) 1 [Tolsimir Wolfblood](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolsimir%5D+%5BWolfblood%5D) 
-
-36 Cards 
-
-##### Common (31)
-
-19 [Forest](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Plains](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Harrow](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 3 [Farseek](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 
-
-##### Uncommon (7)
-
-3 [Eternal Witness](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Supply // Demand](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply%5D+%5B&%5D+%5BDemand%5D) 
-
-##### Rare (22)
-
-3 [Temple Garden](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Breeding Pool](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Thelonite Hermit](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BHermit%5D) 1 [Verdeloth the Ancient](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdeloth%5D+%5Bthe%5D+%5BAncient%5D) 1 [Nemata, Grove Guardian](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemata,%5D+%5BGrove%5D+%5BGuardian%5D) 1 [Tolsimir Wolfblood](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolsimir%5D+%5BWolfblood%5D) 4 [Life and Limb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 4 [Saproling Symbiosis](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaproling%5D+%5BSymbiosis%5D) 2 [Beacon of Creation](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 1 [Epic Struggle](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BStruggle%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070221000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saproling+Symbiosis)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Supply+%2F%2F+Demand)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eternal Witness";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thelonite Hermit";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Verdeloth the Ancient";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Nemata, Grove Guardian";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Tolsimir Wolfblood";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Life and Limb";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Saproling Symbiosis";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Supply // Demand";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Harrow";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Farseek";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Beacon of Creation";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Epic Struggle";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="appreciation_of_my_token">
+<h2>Appreciation of my Token</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BHermit%5D">Thelonite Hermit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdeloth%5D+%5Bthe%5D+%5BAncient%5D">Verdeloth the Ancient</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemata,%5D+%5BGrove%5D+%5BGuardian%5D">Nemata, Grove Guardian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolsimir%5D+%5BWolfblood%5D">Tolsimir Wolfblood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaproling%5D+%5BSymbiosis%5D">Saproling Symbiosis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply%5D+%5B&amp;%5D+%5BDemand%5D">Supply // Demand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D">Farseek</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D">Beacon of Creation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D">Harrow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D">Life and Limb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BStruggle%5D">Epic Struggle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Play that Fungi Music
 
@@ -222,117 +183,57 @@ With this idea as a starting point, AJ asked himself, "How can this be put to go
 
 Here's a variation on AJ's decklist. It's pretty rough, but it's chock full of neat ideas that you can massage into something more to your liking.
 
-#### Conspiracy of Leaves
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Magus of the Candelabra](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BCandelabra%5D) 4 [Aquastrand Spider](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquastrand%5D+%5BSpider%5D) 4 [Plaxcaster Frogling](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxcaster%5D+%5BFrogling%5D) 3 [Clockwork Hydra](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockwork%5D+%5BHydra%5D) 3 [Phantom Wurm](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWurm%5D) 
-
-##### Sorcery (4)
-
-4 [Farseek](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 
-
-##### Artifact (3)
-
-3 [Plague Boiler](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BBoiler%5D) 
-
-##### Enchantment (11)
-
-4 [Life and Limb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 3 [Conspiracy](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 4 [Leyline of Singularity](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 
-
-##### Land (24)
-
-6 [Forest](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Breeding Pool](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Overgrown Tomb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Watery Grave](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Vesuva](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuva%5D) 
-
-60 Cards 
-
-##### Blue (4)
-
-4 [Leyline of Singularity](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 
-
-##### Black (3)
-
-3 [Conspiracy](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 
-
-##### Green (19)
-
-4 [Magus of the Candelabra](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BCandelabra%5D) 4 [Aquastrand Spider](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquastrand%5D+%5BSpider%5D) 3 [Phantom Wurm](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWurm%5D) 4 [Life and Limb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 4 [Farseek](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 
-
-##### Multi colored (4)
-
-4 [Plaxcaster Frogling](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxcaster%5D+%5BFrogling%5D) 
-
-##### Colorless (30)
-
-6 [Forest](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Breeding Pool](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Overgrown Tomb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Watery Grave](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Vesuva](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuva%5D) 3 [Clockwork Hydra](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockwork%5D+%5BHydra%5D) 3 [Plague Boiler](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BBoiler%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Magus of the Candelabra](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BCandelabra%5D) 
-
-##### 2 (8)
-
-4 [Aquastrand Spider](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquastrand%5D+%5BSpider%5D) 4 [Farseek](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 
-
-##### 3 (7)
-
-4 [Plaxcaster Frogling](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxcaster%5D+%5BFrogling%5D) 3 [Plague Boiler](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BBoiler%5D) 
-
-##### 4 (8)
-
-4 [Life and Limb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 4 [Leyline of Singularity](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 
-
-##### 5 (6)
-
-3 [Clockwork Hydra](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockwork%5D+%5BHydra%5D) 3 [Conspiracy](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 
-
-##### 6 (3)
-
-3 [Phantom Wurm](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWurm%5D) 
-
-36 Cards 
-
-##### Common (19)
-
-6 [Forest](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Aquastrand Spider](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquastrand%5D+%5BSpider%5D) 4 [Farseek](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 3 [Conspiracy](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 
-
-##### Uncommon (10)
-
-4 [Plaxcaster Frogling](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxcaster%5D+%5BFrogling%5D) 3 [Clockwork Hydra](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockwork%5D+%5BHydra%5D) 3 [Phantom Wurm](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWurm%5D) 
-
-##### Rare (27)
-
-4 [Breeding Pool](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Overgrown Tomb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Watery Grave](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Magus of the Candelabra](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BCandelabra%5D) 4 [Life and Limb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 4 [Leyline of Singularity](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 3 [Plague Boiler](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BBoiler%5D) 
-
-##### Mythic (4)
-
-4 [Vesuva](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuva%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070221000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plaxcaster+Frogling)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conspiracy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magus+of+the+Candelabra)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+and+Limb)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magus+of+the+Candelabra)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leyline+of+Singularity)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Overgrown Tomb";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Watery Grave";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Vesuva";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Magus of the Candelabra";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Aquastrand Spider";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Plaxcaster Frogling";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Clockwork Hydra";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Phantom Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Life and Limb";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Farseek";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Conspiracy";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Leyline of Singularity";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Plague Boiler";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="conspiracy_of_leaves">
+<h2>Conspiracy of Leaves</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BCandelabra%5D">Magus of the Candelabra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquastrand%5D+%5BSpider%5D">Aquastrand Spider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxcaster%5D+%5BFrogling%5D">Plaxcaster Frogling</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockwork%5D+%5BHydra%5D">Clockwork Hydra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWurm%5D">Phantom Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D">Farseek</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BBoiler%5D">Plague Boiler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D">Life and Limb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D">Conspiracy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D">Leyline of Singularity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuva%5D">Vesuva</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Got Mold?
 
@@ -344,109 +245,61 @@ Admittedly, I had to look up [Kavu Recluse](https://web.archive.org/web/20070221
 
 Once you get [Life and Limb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+and+Limb), [Unnatural Selection](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unnatural+Selection), and [Engineered Plague](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Plague) (set to Saproling) on the board, you can start destroying creatures at will. Turn them into Saprolings, and they'll become 1/1s that get -1/-1. I'm no math major, but that makes them dead. This also completely wrecks people playing with lots of [Forest](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s, and as Dom says, if they aren't, you can bring your Recluse out of hiding and turn it into a land-destruction machine.
 
-#### Reclusive Control
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Kavu Recluse](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BRecluse%5D) 
-
-##### Sorcery (8)
-
-4 [Compulsive Research](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 4 [Kodama's Reach](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Enchantment (20)
-
-4 [Life and Limb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 3 [Unnatural Selection](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BSelection%5D) 2 [Engineered Plague](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 4 [Sterling Grove](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSterling%5D+%5BGrove%5D) 1 [Honden of Infinite Rage](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BInfinite%5D+%5BRage%5D) 1 [Privileged Position](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivileged%5D+%5BPosition%5D) 1 [Trade Routes](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrade%5D+%5BRoutes%5D) 1 [Endless Whispers](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 1 [Karmic Justice](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarmic%5D+%5BJustice%5D) 1 [Ghostly Prison](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BPrison%5D) 1 [Mindmoil](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindmoil%5D) 
-
-##### Land (28)
-
-4 [Mirrodin's Core](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Grand Coliseum](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 4 [Tranquil Thicket](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 3 [Simic Growth Chamber](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 2 [Selesnya Sanctuary](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 2 [Golgari Rot Farm](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 1 [Gruul Turf](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D) 3 [Island](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Swamp](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mountain](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### White (2)
-
-1 [Karmic Justice](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarmic%5D+%5BJustice%5D) 1 [Ghostly Prison](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BPrison%5D) 
-
-##### Blue (8)
-
-3 [Unnatural Selection](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BSelection%5D) 1 [Trade Routes](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrade%5D+%5BRoutes%5D) 4 [Compulsive Research](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### Black (3)
-
-2 [Engineered Plague](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 1 [Endless Whispers](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 
-
-##### Red (6)
-
-4 [Kavu Recluse](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BRecluse%5D) 1 [Honden of Infinite Rage](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BInfinite%5D+%5BRage%5D) 1 [Mindmoil](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindmoil%5D) 
-
-##### Green (8)
-
-4 [Life and Limb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 4 [Kodama's Reach](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Multi colored (5)
-
-4 [Sterling Grove](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSterling%5D+%5BGrove%5D) 1 [Privileged Position](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivileged%5D+%5BPosition%5D) 
-
-##### Colorless (28)
-
-4 [Mirrodin's Core](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Grand Coliseum](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 4 [Tranquil Thicket](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 3 [Simic Growth Chamber](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 2 [Selesnya Sanctuary](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 2 [Golgari Rot Farm](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 1 [Gruul Turf](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D) 3 [Island](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Swamp](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mountain](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 2 (8)
-
-3 [Unnatural Selection](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BSelection%5D) 4 [Sterling Grove](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSterling%5D+%5BGrove%5D) 1 [Trade Routes](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrade%5D+%5BRoutes%5D) 
-
-##### 3 (17)
-
-4 [Kavu Recluse](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BRecluse%5D) 2 [Engineered Plague](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 1 [Honden of Infinite Rage](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BInfinite%5D+%5BRage%5D) 1 [Karmic Justice](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarmic%5D+%5BJustice%5D) 1 [Ghostly Prison](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BPrison%5D) 4 [Compulsive Research](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 4 [Kodama's Reach](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### 4 (5)
-
-4 [Life and Limb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 1 [Endless Whispers](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 
-
-##### 5 (2)
-
-1 [Privileged Position](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivileged%5D+%5BPosition%5D) 1 [Mindmoil](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindmoil%5D) 
-
-32 Cards 
-
-##### Common (16)
-
-3 [Island](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Swamp](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mountain](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Kavu Recluse](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BRecluse%5D) 4 [Kodama's Reach](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Uncommon (20)
-
-4 [Mirrodin's Core](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Tranquil Thicket](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 3 [Simic Growth Chamber](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 2 [Selesnya Sanctuary](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 2 [Golgari Rot Farm](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 1 [Gruul Turf](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D) 2 [Engineered Plague](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 1 [Honden of Infinite Rage](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BInfinite%5D+%5BRage%5D) 1 [Ghostly Prison](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BPrison%5D) 
-
-##### Rare (24)
-
-4 [Grand Coliseum](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 4 [Life and Limb](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 3 [Unnatural Selection](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BSelection%5D) 4 [Sterling Grove](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSterling%5D+%5BGrove%5D) 1 [Privileged Position](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivileged%5D+%5BPosition%5D) 1 [Trade Routes](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrade%5D+%5BRoutes%5D) 1 [Endless Whispers](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 1 [Karmic Justice](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarmic%5D+%5BJustice%5D) 1 [Mindmoil](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindmoil%5D) 4 [Compulsive Research](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
-
-[Deal Another Hand](https://web.archive.org/web/20070221000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+and+Limb)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Engineered+Plague)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tranquil+Thicket)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghostly+Prison)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grand Coliseum";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tranquil Thicket";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Simic Growth Chamber";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Golgari Rot Farm";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Gruul Turf";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Kavu Recluse";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Life and Limb";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Unnatural Selection";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Engineered Plague";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sterling Grove";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Honden of Infinite Rage";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Privileged Position";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Trade Routes";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Endless Whispers";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Karmic Justice";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ghostly Prison";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mindmoil";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Compulsive Research";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="reclusive_control">
+<h2>Reclusive Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BRecluse%5D">Kavu Recluse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D">Compulsive Research</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D">Life and Limb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BSelection%5D">Unnatural Selection</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D">Engineered Plague</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSterling%5D+%5BGrove%5D">Sterling Grove</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BInfinite%5D+%5BRage%5D">Honden of Infinite Rage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivileged%5D+%5BPosition%5D">Privileged Position</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrade%5D+%5BRoutes%5D">Trade Routes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D">Endless Whispers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarmic%5D+%5BJustice%5D">Karmic Justice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BPrison%5D">Ghostly Prison</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindmoil%5D">Mindmoil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D">Grand Coliseum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D">Tranquil Thicket</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D">Simic Growth Chamber</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D">Golgari Rot Farm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D">Gruul Turf</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Dom continues, "Because the deck pretty much requires [Sterling Grove](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sterling+Grove) to function properly I've added a toolbox of entertaining Enchantments in some of the deck's spare slots. Obviously there are more sensible choices for these slots, but trying too hard to optimize this deck first turns it into a Honden deck. Then you end up adding a [Life from the Loam](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) plus cycling engine and before you know it, you're boring opponents to death."
 

@@ -81,103 +81,53 @@ Well, it's time to go back.
 
 Two weeks ago, one of the decks I featured was Itou Kazunari's Mono-Green Midrange deck:
 
-#### Itou Kazunari's Mysterious Manifest
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Nissa, Worldwaker](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 
-
-##### Creature (20)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Hornet Queen](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Reclamation Sage](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Whisperwood Elemental](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 
-
-##### Sorcery (4)
-
-4 [Shamanic Revelation](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShamanic%5D+%5BRevelation%5D) 
-
-##### Enchantment (8)
-
-4 [Trail of Mystery](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrail%5D+%5Bof%5D+%5BMystery%5D) 4 [Frontier Siege](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BSiege%5D) 
-
-##### Land (24)
-
-20 [Forest](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Tomb of the Spirit Dragon](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 2 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 
-
-60 Cards 
-
-##### Green (36)
-
-4 [Nissa, Worldwaker](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Hornet Queen](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Reclamation Sage](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Trail of Mystery](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrail%5D+%5Bof%5D+%5BMystery%5D) 4 [Whisperwood Elemental](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 4 [Frontier Siege](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BSiege%5D) 4 [Shamanic Revelation](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShamanic%5D+%5BRevelation%5D) 
-
-##### Colorless (24)
-
-20 [Forest](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Tomb of the Spirit Dragon](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 2 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 
-
-##### 2 (8)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Trail of Mystery](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrail%5D+%5Bof%5D+%5BMystery%5D) 
-
-##### 3 (4)
-
-4 [Reclamation Sage](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 
-
-##### 4 (4)
-
-4 [Frontier Siege](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BSiege%5D) 
-
-##### 5 (12)
-
-4 [Nissa, Worldwaker](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 4 [Whisperwood Elemental](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 4 [Shamanic Revelation](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShamanic%5D+%5BRevelation%5D) 
-
-##### 7 (4)
-
-4 [Hornet Queen](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 
-
-36 Cards 
-
-##### Common (24)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 20 [Forest](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Uncommon (6)
-
-4 [Reclamation Sage](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 2 [Tomb of the Spirit Dragon](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-##### Rare (22)
-
-4 [Hornet Queen](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Trail of Mystery](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrail%5D+%5Bof%5D+%5BMystery%5D) 2 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 4 [Frontier Siege](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BSiege%5D) 4 [Shamanic Revelation](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShamanic%5D+%5BRevelation%5D) 
-
-##### Mythic (8)
-
-4 [Nissa, Worldwaker](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 4 [Whisperwood Elemental](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Worldwaker)
-
-[Deal Another Hand](https://web.archive.org/web/20150127000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frontier+Siege)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frontier+Siege)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frontier+Siege)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Worldwaker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
+<section class="archive-deck" data-deck id="itou_kazunaris_mysterious_manifest">
+<h2>Itou Kazunari's Mysterious Manifest</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D">Nissa, Worldwaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D">Hornet Queen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D">Reclamation Sage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D">Whisperwood Elemental</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShamanic%5D+%5BRevelation%5D">Shamanic Revelation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrail%5D+%5Bof%5D+%5BMystery%5D">Trail of Mystery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BSiege%5D">Frontier Siege</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D">Tomb of the Spirit Dragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D">Nykthos, Shrine to Nyx</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 It was a good base to start with. The combination of mana Elves into big creatures puts our opponent in a tough spot. Leveraging some of the new cards like [Whisperwood Elemental](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) and [Shamanic Revelation](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shamanic+Revelation) to peak potential, this deck has a surprising amount of card advantage and resilience for a mono-green deck!
 
@@ -187,99 +137,50 @@ Enter: Jack Shapiro.
 
 In Jack's mission to tweak one of the decks in that article, he ended up latching onto Itou's take on mono-green. He ended up with this:
 
-#### Jack Shapiro's Mother Green and Her Killing Machine
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Nissa, Worldwaker](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 
-
-##### Creature (29)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Hornet Queen](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Whisperwood Elemental](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 2 [Whisperer of the Wilds](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 2 [Polukranos, World Eater](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 1 [Arbor Colossus](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 3 [Sylvan Caryatid](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Genesis Hydra](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 1 [Reclamation Sage](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 
-
-##### Sorcery (3)
-
-3 [Shamanic Revelation](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShamanic%5D+%5BRevelation%5D) 
-
-##### Land (24)
-
-3 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 21 [Forest](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (36)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Hornet Queen](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Whisperwood Elemental](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 2 [Whisperer of the Wilds](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 2 [Polukranos, World Eater](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 1 [Arbor Colossus](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 3 [Sylvan Caryatid](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Genesis Hydra](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 1 [Reclamation Sage](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 3 [Shamanic Revelation](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShamanic%5D+%5BRevelation%5D) 4 [Nissa, Worldwaker](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 
-
-##### Colorless (24)
-
-3 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 21 [Forest](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 
-
-##### 2 (9)
-
-2 [Whisperer of the Wilds](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 3 [Sylvan Caryatid](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Genesis Hydra](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 
-
-##### 3 (5)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 1 [Reclamation Sage](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 
-
-##### 4 (2)
-
-2 [Polukranos, World Eater](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 
-
-##### 5 (12)
-
-4 [Whisperwood Elemental](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 1 [Arbor Colossus](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 3 [Shamanic Revelation](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShamanic%5D+%5BRevelation%5D) 4 [Nissa, Worldwaker](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 
-
-##### 7 (4)
-
-4 [Hornet Queen](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 
-
-36 Cards 
-
-##### Common (27)
-
-21 [Forest](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 2 [Whisperer of the Wilds](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 
-
-##### Uncommon (1)
-
-1 [Reclamation Sage](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 
-
-##### Rare (22)
-
-3 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 4 [Hornet Queen](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 1 [Arbor Colossus](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 3 [Sylvan Caryatid](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Genesis Hydra](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 3 [Shamanic Revelation](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShamanic%5D+%5BRevelation%5D) 
-
-##### Mythic (10)
-
-4 [Whisperwood Elemental](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 2 [Polukranos, World Eater](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 4 [Nissa, Worldwaker](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nykthos%2C+Shrine+to+Nyx)
-
-[Deal Another Hand](https://web.archive.org/web/20150127000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis+Hydra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shamanic+Revelation)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
+<section class="archive-deck" data-deck id="jack_shapiros_mother_green_and_her_killing_machine">
+<h2>Jack Shapiro's Mother Green and Her Killing Machine</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D">Nissa, Worldwaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D">Hornet Queen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D">Whisperwood Elemental</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D">Whisperer of the Wilds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D">Polukranos, World Eater</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D">Arbor Colossus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D">Genesis Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D">Reclamation Sage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShamanic%5D+%5BRevelation%5D">Shamanic Revelation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="21"><span class="archive-deck-quantity">21</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Watching decks evolve is such an interesting process.
 
@@ -431,99 +332,49 @@ I like three copies because I don't want to have a grip full of them early on wh
 
 With all of those changes in mind, that brings this decklist to:
 
-#### Gavin Verhey's Green Hornets and Revelations
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (5)
-
-4 [Nissa, Worldwaker](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-##### Creature (28)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 3 [Hornet Queen](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Whisperwood Elemental](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 4 [Whisperer of the Wilds](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 4 [Polukranos, World Eater](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 3 [Voyaging Satyr](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 2 [Genesis Hydra](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 
-
-##### Sorcery (3)
-
-3 [Shamanic Revelation](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShamanic%5D+%5BRevelation%5D) 
-
-##### Land (24)
-
-4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 20 [Forest](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (35)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 3 [Hornet Queen](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Whisperwood Elemental](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 4 [Whisperer of the Wilds](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 4 [Polukranos, World Eater](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 3 [Voyaging Satyr](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 2 [Genesis Hydra](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 3 [Shamanic Revelation](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShamanic%5D+%5BRevelation%5D) 4 [Nissa, Worldwaker](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 
-
-##### Colorless (25)
-
-4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 20 [Forest](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 
-
-##### 2 (9)
-
-4 [Whisperer of the Wilds](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 3 [Voyaging Satyr](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 2 [Genesis Hydra](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 
-
-##### 3 (4)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 
-
-##### 4 (4)
-
-4 [Polukranos, World Eater](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 
-
-##### 5 (11)
-
-4 [Whisperwood Elemental](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 3 [Shamanic Revelation](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShamanic%5D+%5BRevelation%5D) 4 [Nissa, Worldwaker](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 
-
-##### 7 (3)
-
-3 [Hornet Queen](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 
-
-##### 8 (1)
-
-1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-36 Cards 
-
-##### Common (31)
-
-20 [Forest](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Whisperer of the Wilds](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 3 [Voyaging Satyr](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 
-
-##### Rare (16)
-
-4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 3 [Hornet Queen](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 2 [Genesis Hydra](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 3 [Shamanic Revelation](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShamanic%5D+%5BRevelation%5D) 
-
-##### Mythic (13)
-
-4 [Whisperwood Elemental](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 4 [Polukranos, World Eater](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 4 [Nissa, Worldwaker](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nykthos%2C+Shrine+to+Nyx)
-
-[Deal Another Hand](https://web.archive.org/web/20150127000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shamanic+Revelation)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Worldwaker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whisperer+of+the+Wilds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polukranos%2C+World+Eater)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Courser+of+Kruphix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
+<section class="archive-deck" data-deck id="gavin_verheys_green_hornets_and_revelations">
+<h2>Gavin Verhey's Green Hornets and Revelations</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D">Nissa, Worldwaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D">Ugin, the Spirit Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D">Hornet Queen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D">Whisperwood Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D">Whisperer of the Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D">Polukranos, World Eater</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D">Voyaging Satyr</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D">Genesis Hydra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShamanic%5D+%5BRevelation%5D">Shamanic Revelation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Great Scott! There you have it. An evolved Mono-Green Devotion deck for the new Standard.
 

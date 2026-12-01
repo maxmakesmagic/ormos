@@ -77,109 +77,66 @@ The Boros reign continued at Grand Prix Melbourne, where all three of the undefe
 
 Hammers were dropped in Warsaw as well, but among the undefeated sealed decks lists, it was only Taylor Dix who represented the Boros guild. He did so in style though, with a mandatory copy of [Aurelia, Exemplar of Justice](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aurelia%2C+Exemplar+of+Justice), that seems to be the key to an undefeated record on Day One.
 
-#### Taylor Dix, Boros Sealed Deck - 9-0 Grand Prix Warsaw 2018
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Blade Instructor](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BInstructor%5D) 1 [Haazda Marshal](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaazda%5D+%5BMarshal%5D) 1 [Healer's Hawk](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealer%5D+%5BHawk%5D) 1 [Parhelion Patrol](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParhelion%5D+%5BPatrol%5D) 1 [Roc Charger](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BCharger%5D) 1 [Sunhome Stalwart](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BStalwart%5D) 1 [Barging Sergeant](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarging%5D+%5BSergeant%5D) 2 [Goblin Banneret](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBanneret%5D) 1 [Rubblebelt Boar](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BBoar%5D) 1 [Wojek Bodyguard](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BBodyguard%5D) 1 [Aurelia, Exemplar of Justice](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia,%5D+%5BExemplar%5D+%5Bof%5D+%5BJustice%5D) 1 [Boros Challenger](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BChallenger%5D) 2 [Skyknight Legionnaire](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Tajic, Legion's Edge](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajic,%5D+%5BLegion%5D+%5BEdge%5D) 1 [Truefire Captain](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTruefire%5D+%5BCaptain%5D) 1 [Vernadi Shieldmate](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVernadi%5D+%5BShieldmate%5D) 
-
-##### Sorcery (3)
-
-1 [Sworn Companions](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSworn%5D+%5BCompanions%5D) 1 [Cosmotronic Wave](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCosmotronic%5D+%5BWave%5D) 1 [Direct Current](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirect%5D+%5BCurrent%5D) 
-
-##### Instant (1)
-
-1 [Take Heart](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BHeart%5D) 
-
-##### Enchantment (1)
-
-1 [Conclave Tribunal](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BTribunal%5D) 
-
-##### Land (17)
-
-1 [Boros Guildgate](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildgate%5D) 1 [Guildmages' Forum](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuildmages%27%5D+%5BForum%5D) 7 [Mountain](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (9)
-
-1 [Blade Instructor](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BInstructor%5D) 1 [Conclave Tribunal](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BTribunal%5D) 1 [Haazda Marshal](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaazda%5D+%5BMarshal%5D) 1 [Healer's Hawk](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealer%5D+%5BHawk%5D) 1 [Parhelion Patrol](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParhelion%5D+%5BPatrol%5D) 1 [Roc Charger](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BCharger%5D) 1 [Sunhome Stalwart](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BStalwart%5D) 1 [Sworn Companions](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSworn%5D+%5BCompanions%5D) 1 [Take Heart](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BHeart%5D) 
-
-##### Red (7)
-
-1 [Barging Sergeant](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarging%5D+%5BSergeant%5D) 1 [Cosmotronic Wave](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCosmotronic%5D+%5BWave%5D) 1 [Direct Current](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirect%5D+%5BCurrent%5D) 2 [Goblin Banneret](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBanneret%5D) 1 [Rubblebelt Boar](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BBoar%5D) 1 [Wojek Bodyguard](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BBodyguard%5D) 
-
-##### Multi colored (7)
-
-1 [Aurelia, Exemplar of Justice](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia,%5D+%5BExemplar%5D+%5Bof%5D+%5BJustice%5D) 1 [Boros Challenger](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BChallenger%5D) 2 [Skyknight Legionnaire](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Tajic, Legion's Edge](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajic,%5D+%5BLegion%5D+%5BEdge%5D) 1 [Truefire Captain](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTruefire%5D+%5BCaptain%5D) 1 [Vernadi Shieldmate](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVernadi%5D+%5BShieldmate%5D) 
-
-##### Colorless (17)
-
-1 [Boros Guildgate](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildgate%5D) 1 [Guildmages' Forum](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuildmages%27%5D+%5BForum%5D) 7 [Mountain](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 1 (5)
-
-1 [Haazda Marshal](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaazda%5D+%5BMarshal%5D) 1 [Healer's Hawk](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealer%5D+%5BHawk%5D) 1 [Take Heart](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BHeart%5D) 2 [Goblin Banneret](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBanneret%5D) 
-
-##### 2 (3)
-
-1 [Sunhome Stalwart](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BStalwart%5D) 1 [Boros Challenger](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BChallenger%5D) 1 [Vernadi Shieldmate](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVernadi%5D+%5BShieldmate%5D) 
-
-##### 3 (8)
-
-1 [Blade Instructor](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BInstructor%5D) 1 [Roc Charger](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BCharger%5D) 1 [Sworn Companions](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSworn%5D+%5BCompanions%5D) 1 [Direct Current](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirect%5D+%5BCurrent%5D) 1 [Wojek Bodyguard](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BBodyguard%5D) 2 [Skyknight Legionnaire](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Tajic, Legion's Edge](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajic,%5D+%5BLegion%5D+%5BEdge%5D) 
-
-##### 4 (6)
-
-1 [Conclave Tribunal](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BTribunal%5D) 1 [Parhelion Patrol](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParhelion%5D+%5BPatrol%5D) 1 [Cosmotronic Wave](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCosmotronic%5D+%5BWave%5D) 1 [Rubblebelt Boar](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BBoar%5D) 1 [Aurelia, Exemplar of Justice](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia,%5D+%5BExemplar%5D+%5Bof%5D+%5BJustice%5D) 1 [Truefire Captain](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTruefire%5D+%5BCaptain%5D) 
-
-##### 5 (1)
-
-1 [Barging Sergeant](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarging%5D+%5BSergeant%5D) 
-
-23 Cards 
-
-##### Common (29)
-
-1 [Blade Instructor](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BInstructor%5D) 1 [Healer's Hawk](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealer%5D+%5BHawk%5D) 1 [Parhelion Patrol](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParhelion%5D+%5BPatrol%5D) 1 [Sworn Companions](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSworn%5D+%5BCompanions%5D) 1 [Take Heart](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BHeart%5D) 1 [Barging Sergeant](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarging%5D+%5BSergeant%5D) 1 [Cosmotronic Wave](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCosmotronic%5D+%5BWave%5D) 1 [Direct Current](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirect%5D+%5BCurrent%5D) 1 [Rubblebelt Boar](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BBoar%5D) 1 [Wojek Bodyguard](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BBodyguard%5D) 2 [Skyknight Legionnaire](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Vernadi Shieldmate](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVernadi%5D+%5BShieldmate%5D) 1 [Boros Guildgate](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildgate%5D) 7 [Mountain](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (8)
-
-1 [Conclave Tribunal](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BTribunal%5D) 1 [Haazda Marshal](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaazda%5D+%5BMarshal%5D) 1 [Roc Charger](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BCharger%5D) 1 [Sunhome Stalwart](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BStalwart%5D) 2 [Goblin Banneret](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBanneret%5D) 1 [Boros Challenger](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BChallenger%5D) 1 [Truefire Captain](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTruefire%5D+%5BCaptain%5D) 
-
-##### Rare (2)
-
-1 [Tajic, Legion's Edge](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajic,%5D+%5BLegion%5D+%5BEdge%5D) 1 [Guildmages' Forum](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuildmages%27%5D+%5BForum%5D) 
-
-##### Mythic (1)
-
-1 [Aurelia, Exemplar of Justice](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia,%5D+%5BExemplar%5D+%5Bof%5D+%5BJustice%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blade+Instructor)
-
-[Deal Another Hand](https://web.archive.org/web/20181125000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Roc+Charger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barging+Sergeant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Healer%27s+Hawk)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Haazda+Marshal)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blade Instructor";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Conclave Tribunal";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Haazda Marshal";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Healer's Hawk";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Parhelion Patrol";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Roc Charger";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sunhome Stalwart";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sworn Companions";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Take Heart";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Barging Sergeant";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cosmotronic Wave";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Direct Current";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Goblin Banneret";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rubblebelt Boar";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Wojek Bodyguard";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Aurelia, Exemplar of Justice";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Boros Challenger";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Skyknight Legionnaire";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Tajic, Legion's Edge";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Truefire Captain";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vernadi Shieldmate";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Boros Guildgate";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Guildmages' Forum";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="taylor_dix_boros_sealed_deck_-_-_grand_prix_warsaw_">
+<h2>Taylor Dix, Boros Sealed Deck - 9-0 Grand Prix Warsaw 2018</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BInstructor%5D">Blade Instructor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaazda%5D+%5BMarshal%5D">Haazda Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealer%5D+%5BHawk%5D">Healer's Hawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParhelion%5D+%5BPatrol%5D">Parhelion Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BCharger%5D">Roc Charger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BStalwart%5D">Sunhome Stalwart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarging%5D+%5BSergeant%5D">Barging Sergeant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBanneret%5D">Goblin Banneret</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BBoar%5D">Rubblebelt Boar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BBodyguard%5D">Wojek Bodyguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia,%5D+%5BExemplar%5D+%5Bof%5D+%5BJustice%5D">Aurelia, Exemplar of Justice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BChallenger%5D">Boros Challenger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D">Skyknight Legionnaire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajic,%5D+%5BLegion%5D+%5BEdge%5D">Tajic, Legion's Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTruefire%5D+%5BCaptain%5D">Truefire Captain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVernadi%5D+%5BShieldmate%5D">Vernadi Shieldmate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSworn%5D+%5BCompanions%5D">Sworn Companions</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCosmotronic%5D+%5BWave%5D">Cosmotronic Wave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirect%5D+%5BCurrent%5D">Direct Current</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BHeart%5D">Take Heart</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BTribunal%5D">Conclave Tribunal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildgate%5D">Boros Guildgate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuildmages%27%5D+%5BForum%5D">Guildmages' Forum</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  When the numbers were in after the first draft I took a look at the 3-0 decklists from 29 of the pods. That is all players who started the day at 7-2 or better. Quite the chaotic pile to sort through.
@@ -194,109 +151,54 @@ As it turned out - quite the spread, and it seemed like Golgari did best. And am
 ![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_Eduardo.JPG)  
 *Eduardo Sajgalik couldn't believe his luck after the first draft*
 
-#### Eduardo Sajgalik - Golgari - Draft One at Grand Prix Warsaw 2018
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-2 [Bartizan Bats](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBartizan%5D+%5BBats%5D) 3 [Hired Poisoner](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BPoisoner%5D) 3 [Spinal Centipede](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpinal%5D+%5BCentipede%5D) 2 [Affectionate Indrik](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAffectionate%5D+%5BIndrik%5D) 1 [Devkarin Dissident](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevkarin%5D+%5BDissident%5D) 1 [District Guide](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistrict%5D+%5BGuide%5D) 1 [Hitchclaw Recluse](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHitchclaw%5D+%5BRecluse%5D) 1 [Kraul Foragers](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKraul%5D+%5BForagers%5D) 1 [Portcullis Vine](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortcullis%5D+%5BVine%5D) 2 [Izoni, Thousand-Eyed](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzoni,%5D+%5BThousand-Eyed%5D) 1 [Ochran Assassin](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOchran%5D+%5BAssassin%5D) 1 [Rhizome Lurcher](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhizome%5D+%5BLurcher%5D) 2 [Underrealm Lich](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderrealm%5D+%5BLich%5D) 
-
-##### Instant (1)
-
-1 [Necrotic Wound](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BWound%5D) 
-
-##### Artifact (1)
-
-1 [Golgari Locket](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BLocket%5D) 
-
-##### Land (17)
-
-7 [Forest](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Golgari Guildgate](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D) 
-
-40 Cards 
-
-##### Black (9)
-
-2 [Bartizan Bats](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBartizan%5D+%5BBats%5D) 3 [Hired Poisoner](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BPoisoner%5D) 1 [Necrotic Wound](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BWound%5D) 3 [Spinal Centipede](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpinal%5D+%5BCentipede%5D) 
-
-##### Green (7)
-
-2 [Affectionate Indrik](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAffectionate%5D+%5BIndrik%5D) 1 [Devkarin Dissident](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevkarin%5D+%5BDissident%5D) 1 [District Guide](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistrict%5D+%5BGuide%5D) 1 [Hitchclaw Recluse](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHitchclaw%5D+%5BRecluse%5D) 1 [Kraul Foragers](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKraul%5D+%5BForagers%5D) 1 [Portcullis Vine](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortcullis%5D+%5BVine%5D) 
-
-##### Multi colored (6)
-
-2 [Izoni, Thousand-Eyed](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzoni,%5D+%5BThousand-Eyed%5D) 1 [Ochran Assassin](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOchran%5D+%5BAssassin%5D) 1 [Rhizome Lurcher](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhizome%5D+%5BLurcher%5D) 2 [Underrealm Lich](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderrealm%5D+%5BLich%5D) 
-
-##### Colorless (18)
-
-7 [Forest](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Golgari Guildgate](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D) 1 [Golgari Locket](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BLocket%5D) 
-
-40 Cards 
-
-##### 1 (5)
-
-3 [Hired Poisoner](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BPoisoner%5D) 1 [Necrotic Wound](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BWound%5D) 1 [Portcullis Vine](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortcullis%5D+%5BVine%5D) 
-
-##### 2 (1)
-
-1 [Devkarin Dissident](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevkarin%5D+%5BDissident%5D) 
-
-##### 3 (7)
-
-3 [Spinal Centipede](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpinal%5D+%5BCentipede%5D) 1 [District Guide](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistrict%5D+%5BGuide%5D) 1 [Hitchclaw Recluse](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHitchclaw%5D+%5BRecluse%5D) 1 [Ochran Assassin](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOchran%5D+%5BAssassin%5D) 1 [Golgari Locket](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BLocket%5D) 
-
-##### 4 (3)
-
-2 [Bartizan Bats](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBartizan%5D+%5BBats%5D) 1 [Rhizome Lurcher](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhizome%5D+%5BLurcher%5D) 
-
-##### 5 (3)
-
-1 [Kraul Foragers](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKraul%5D+%5BForagers%5D) 2 [Underrealm Lich](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderrealm%5D+%5BLich%5D) 
-
-##### 6 (4)
-
-2 [Affectionate Indrik](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAffectionate%5D+%5BIndrik%5D) 2 [Izoni, Thousand-Eyed](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzoni,%5D+%5BThousand-Eyed%5D) 
-
-23 Cards 
-
-##### Common (31)
-
-7 [Forest](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Golgari Guildgate](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D) 2 [Bartizan Bats](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBartizan%5D+%5BBats%5D) 3 [Hired Poisoner](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BPoisoner%5D) 3 [Spinal Centipede](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpinal%5D+%5BCentipede%5D) 1 [Devkarin Dissident](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevkarin%5D+%5BDissident%5D) 1 [Hitchclaw Recluse](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHitchclaw%5D+%5BRecluse%5D) 1 [Kraul Foragers](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKraul%5D+%5BForagers%5D) 1 [Portcullis Vine](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortcullis%5D+%5BVine%5D) 1 [Rhizome Lurcher](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhizome%5D+%5BLurcher%5D) 1 [Golgari Locket](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BLocket%5D) 
-
-##### Uncommon (5)
-
-1 [Necrotic Wound](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BWound%5D) 2 [Affectionate Indrik](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAffectionate%5D+%5BIndrik%5D) 1 [District Guide](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistrict%5D+%5BGuide%5D) 1 [Ochran Assassin](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOchran%5D+%5BAssassin%5D) 
-
-##### Rare (2)
-
-2 [Izoni, Thousand-Eyed](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzoni,%5D+%5BThousand-Eyed%5D) 
-
-##### Mythic (2)
-
-2 [Underrealm Lich](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderrealm%5D+%5BLich%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20181125000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underrealm+Lich)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spinal+Centipede)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underrealm+Lich)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Izoni%2C+Thousand-Eyed)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Golgari Guildgate";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Bartizan Bats";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hired Poisoner";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Necrotic Wound";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spinal Centipede";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Affectionate Indrik";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Devkarin Dissident";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"District Guide";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hitchclaw Recluse";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kraul Foragers";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Portcullis Vine";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Izoni, Thousand-Eyed";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ochran Assassin";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rhizome Lurcher";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underrealm Lich";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Golgari Locket";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="eduardo_sajgalik_-_golgari_-_draft_one_at_grand_prix_warsaw_">
+<h2>Eduardo Sajgalik - Golgari - Draft One at Grand Prix Warsaw 2018</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBartizan%5D+%5BBats%5D">Bartizan Bats</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BPoisoner%5D">Hired Poisoner</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpinal%5D+%5BCentipede%5D">Spinal Centipede</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAffectionate%5D+%5BIndrik%5D">Affectionate Indrik</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevkarin%5D+%5BDissident%5D">Devkarin Dissident</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistrict%5D+%5BGuide%5D">District Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHitchclaw%5D+%5BRecluse%5D">Hitchclaw Recluse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKraul%5D+%5BForagers%5D">Kraul Foragers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortcullis%5D+%5BVine%5D">Portcullis Vine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzoni,%5D+%5BThousand-Eyed%5D">Izoni, Thousand-Eyed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOchran%5D+%5BAssassin%5D">Ochran Assassin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhizome%5D+%5BLurcher%5D">Rhizome Lurcher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderrealm%5D+%5BLich%5D">Underrealm Lich</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BWound%5D">Necrotic Wound</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BLocket%5D">Golgari Locket</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D">Golgari Guildgate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I guess the discussion about which guild stands the strongest continues...
 
@@ -311,101 +213,55 @@ Put yourself in the following scenario: You have managed to go undefeated on Day
 ![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_Vieren%20vs%20Berteaux.JPG)  
 *Only two undefeated remained after round 11 as they played out the final of their pod.*
 
-#### Julien Berteaux Boros Draft deck - 3-0 at Grand Prix Warsaw 2018
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-1 [Goblin Banneret](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBanneret%5D) 2 [Healer's Hawk](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealer%5D+%5BHawk%5D) 2 [Tenth District Guard](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTenth%5D+%5BDistrict%5D+%5BGuard%5D) 1 [Boros Challenger](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BChallenger%5D) 1 [Goblin Locksmith](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BLocksmith%5D) 1 [Legion Guildmage](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BGuildmage%5D) 2 [Skyline Scout](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyline%5D+%5BScout%5D) 1 [Tajic, Legion's Edge](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajic,%5D+%5BLegion%5D+%5BEdge%5D) 3 [Skyknight Legionnaire](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Wojek Bodyguard](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BBodyguard%5D) 1 [Truefire Captain](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTruefire%5D+%5BCaptain%5D) 1 [Hammer Dropper](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5BDropper%5D) 1 [Hellkite Whelp](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BWhelp%5D) 1 [Intrusive Packbeast](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntrusive%5D+%5BPackbeast%5D) 
-
-##### Sorcery (4)
-
-1 [Cosmotronic Wave](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCosmotronic%5D+%5BWave%5D) 3 [Direct Current](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirect%5D+%5BCurrent%5D) 
-
-##### Instant (1)
-
-1 [Take Heart](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BHeart%5D) 
-
-##### Land (16)
-
-8 [Plains](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### White (8)
-
-2 [Healer's Hawk](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealer%5D+%5BHawk%5D) 2 [Tenth District Guard](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTenth%5D+%5BDistrict%5D+%5BGuard%5D) 2 [Skyline Scout](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyline%5D+%5BScout%5D) 1 [Intrusive Packbeast](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntrusive%5D+%5BPackbeast%5D) 1 [Take Heart](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BHeart%5D) 
-
-##### Red (8)
-
-1 [Goblin Banneret](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBanneret%5D) 1 [Goblin Locksmith](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BLocksmith%5D) 1 [Wojek Bodyguard](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BBodyguard%5D) 1 [Hellkite Whelp](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BWhelp%5D) 1 [Cosmotronic Wave](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCosmotronic%5D+%5BWave%5D) 3 [Direct Current](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirect%5D+%5BCurrent%5D) 
-
-##### Multi colored (8)
-
-1 [Boros Challenger](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BChallenger%5D) 1 [Legion Guildmage](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BGuildmage%5D) 1 [Tajic, Legion's Edge](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajic,%5D+%5BLegion%5D+%5BEdge%5D) 3 [Skyknight Legionnaire](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Truefire Captain](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTruefire%5D+%5BCaptain%5D) 1 [Hammer Dropper](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5BDropper%5D) 
-
-##### Colorless (16)
-
-8 [Plains](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### 1 (4)
-
-1 [Goblin Banneret](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBanneret%5D) 2 [Healer's Hawk](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealer%5D+%5BHawk%5D) 1 [Take Heart](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BHeart%5D) 
-
-##### 2 (7)
-
-2 [Tenth District Guard](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTenth%5D+%5BDistrict%5D+%5BGuard%5D) 1 [Boros Challenger](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BChallenger%5D) 1 [Goblin Locksmith](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BLocksmith%5D) 1 [Legion Guildmage](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BGuildmage%5D) 2 [Skyline Scout](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyline%5D+%5BScout%5D) 
-
-##### 3 (8)
-
-1 [Tajic, Legion's Edge](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajic,%5D+%5BLegion%5D+%5BEdge%5D) 3 [Skyknight Legionnaire](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Wojek Bodyguard](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BBodyguard%5D) 3 [Direct Current](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirect%5D+%5BCurrent%5D) 
-
-##### 4 (3)
-
-1 [Truefire Captain](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTruefire%5D+%5BCaptain%5D) 1 [Hammer Dropper](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5BDropper%5D) 1 [Cosmotronic Wave](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCosmotronic%5D+%5BWave%5D) 
-
-##### 5 (2)
-
-1 [Hellkite Whelp](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BWhelp%5D) 1 [Intrusive Packbeast](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntrusive%5D+%5BPackbeast%5D) 
-
-24 Cards 
-
-##### Common (34)
-
-2 [Healer's Hawk](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealer%5D+%5BHawk%5D) 2 [Tenth District Guard](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTenth%5D+%5BDistrict%5D+%5BGuard%5D) 1 [Goblin Locksmith](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BLocksmith%5D) 2 [Skyline Scout](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyline%5D+%5BScout%5D) 3 [Skyknight Legionnaire](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Wojek Bodyguard](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BBodyguard%5D) 1 [Hammer Dropper](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5BDropper%5D) 1 [Intrusive Packbeast](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntrusive%5D+%5BPackbeast%5D) 1 [Cosmotronic Wave](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCosmotronic%5D+%5BWave%5D) 3 [Direct Current](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirect%5D+%5BCurrent%5D) 1 [Take Heart](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BHeart%5D) 8 [Plains](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (5)
-
-1 [Goblin Banneret](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBanneret%5D) 1 [Boros Challenger](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BChallenger%5D) 1 [Legion Guildmage](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BGuildmage%5D) 1 [Truefire Captain](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTruefire%5D+%5BCaptain%5D) 1 [Hellkite Whelp](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BWhelp%5D) 
-
-##### Rare (1)
-
-1 [Tajic, Legion's Edge](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajic,%5D+%5BLegion%5D+%5BEdge%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Banneret)
-
-[Deal Another Hand](https://web.archive.org/web/20181125000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyline+Scout)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Truefire+Captain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyknight+Legionnaire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Healer%27s+Hawk)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Goblin Banneret";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Healer's Hawk";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Tenth District Guard";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Boros Challenger";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Goblin Locksmith";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Legion Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Skyline Scout";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Tajic, Legion's Edge";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Skyknight Legionnaire";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Wojek Bodyguard";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Truefire Captain";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hammer Dropper";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hellkite Whelp";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Intrusive Packbeast";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cosmotronic Wave";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Direct Current";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Take Heart";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="julien_berteaux_boros_draft_deck_-_-_at_grand_prix_warsaw_">
+<h2>Julien Berteaux Boros Draft deck - 3-0 at Grand Prix Warsaw 2018</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBanneret%5D">Goblin Banneret</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealer%5D+%5BHawk%5D">Healer's Hawk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTenth%5D+%5BDistrict%5D+%5BGuard%5D">Tenth District Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BChallenger%5D">Boros Challenger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BLocksmith%5D">Goblin Locksmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BGuildmage%5D">Legion Guildmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyline%5D+%5BScout%5D">Skyline Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajic,%5D+%5BLegion%5D+%5BEdge%5D">Tajic, Legion's Edge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D">Skyknight Legionnaire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BBodyguard%5D">Wojek Bodyguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTruefire%5D+%5BCaptain%5D">Truefire Captain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5BDropper%5D">Hammer Dropper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BWhelp%5D">Hellkite Whelp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntrusive%5D+%5BPackbeast%5D">Intrusive Packbeast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCosmotronic%5D+%5BWave%5D">Cosmotronic Wave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirect%5D+%5BCurrent%5D">Direct Current</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BHeart%5D">Take Heart</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  Sadly the match didn't offer as much excitement as the hype building up to it. As Berteaux swept Vieren 2-0 with strong starts like [Goblin Banneret](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Banneret) into [Boros Challenger](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Challenger) and [Skyknight Legionnaire](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire) in Game One and [Tenth District Guard](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tenth+District+Guard) into [Tajic, Legion's Edge](https://web.archive.org/web/20181125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajic%2C+Legion%27s+Edge) in Game Two. Vieren fell behind fast in both games and his deck only seemed to deliver five mana removal spells against Berteaux's lightning fast hands. Boros once again proving how to get the job done. At least when you're the only one at the table drafting it.  

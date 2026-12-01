@@ -66,124 +66,83 @@ When I mentioned to Yūta Takahashi that I was looking for good Legacy decks for
 
 "This goes in the slot that [Snapcaster Mage](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) used to hold. It's the same in that it's a little heavy but gives a lot of advantage, and just like [Brainstorm](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) it lets you fire off [Terminus](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) or [Entreat the Angels](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels) immediately, and it helps you put together your Top/[Counterbalance](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) combo that much faster as well."
 
-#### Yūta Takahashi's Miracles
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141016000000/http://magic.wizards.com/en/decklist/deck-list-e8ee2cf2fca404c77ea6cacacde60a92.txt?n=Y%C5%ABta%20Takahashi%27s%20Miracles)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Jace, the Mind Sculptor](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2Bthe%2BMind%2BSculptor) 
-
-##### Creature (1)
-
-1 [Vendilion Clique](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vendilion%2BClique) 
-
-##### Sorcery (5)
-
-3 [Terminus](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Terminus) 2 [Entreat the Angels](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Entreat%2Bthe%2BAngels) 
-
-##### Instant (19)
-
-4 [Brainstorm](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 2 [Counterspell](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Counterspell) 4 [Force of Will](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill) 2 [Pyroblast](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroblast) 4 [Swords to Plowshares](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swords%2Bto%2BPlowshares) 3 [Dig Through Time](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dig%2BThrough%2BTime) 
-
-##### Artifact (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sensei%2527s%2BDivining%2BTop) 
-
-##### Enchantment (4)
-
-4 [Counterbalance](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Counterbalance) 
-
-##### Land (23)
-
-4 [Flooded Strand](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flooded%2BStrand) 3 [Scalding Tarn](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scalding%2BTarn) 2 [Polluted Delta](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 3 [Tundra](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tundra) 2 [Volcanic Island](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Volcanic%2BIsland) 5 [Island](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 2 [Plains](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 2 [Karakas](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karakas) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Vendilion Clique](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vendilion%2BClique) 2 [Pyroblast](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroblast) 2 [Red Elemental Blast](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Red%2BElemental%2BBlast) 2 [Spell Pierce](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce) 2 [Rest in Peace](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rest%2Bin%2BPeace) 1 [Relic of Progenitus](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Relic%2Bof%2BProgenitus) 3 [Stoneforge Mystic](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stoneforge%2BMystic) 1 [Batterskull](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Batterskull) 
-
-##### White (14)
-
-4 [Swords to Plowshares](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swords%2Bto%2BPlowshares) 3 [Terminus](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Terminus) 2 [Entreat the Angels](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Entreat%2Bthe%2BAngels) 2 [Rest in Peace](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rest%2Bin%2BPeace) 3 [Stoneforge Mystic](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stoneforge%2BMystic) 
-
-##### Blue (26)
-
-3 [Vendilion Clique](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vendilion%2BClique) 4 [Counterbalance](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Counterbalance) 4 [Brainstorm](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 2 [Counterspell](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Counterspell) 4 [Force of Will](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill) 4 [Jace, the Mind Sculptor](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2Bthe%2BMind%2BSculptor) 3 [Dig Through Time](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dig%2BThrough%2BTime) 2 [Spell Pierce](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce) 
-
-##### Red (6)
-
-4 [Pyroblast](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroblast) 2 [Red Elemental Blast](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Red%2BElemental%2BBlast) 
-
-##### Colorless (29)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sensei%2527s%2BDivining%2BTop) 4 [Flooded Strand](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flooded%2BStrand) 3 [Scalding Tarn](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scalding%2BTarn) 2 [Polluted Delta](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 3 [Tundra](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tundra) 2 [Volcanic Island](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Volcanic%2BIsland) 5 [Island](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 2 [Plains](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 2 [Karakas](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karakas) 1 [Relic of Progenitus](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Relic%2Bof%2BProgenitus) 1 [Batterskull](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Batterskull) 
-
-75 Cards 
-
-##### 1 (21)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sensei%2527s%2BDivining%2BTop) 4 [Brainstorm](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 4 [Pyroblast](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroblast) 4 [Swords to Plowshares](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swords%2Bto%2BPlowshares) 2 [Red Elemental Blast](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Red%2BElemental%2BBlast) 2 [Spell Pierce](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce) 1 [Relic of Progenitus](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Relic%2Bof%2BProgenitus) 
-
-##### 2 (11)
-
-4 [Counterbalance](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Counterbalance) 2 [Counterspell](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Counterspell) 2 [Rest in Peace](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rest%2Bin%2BPeace) 3 [Stoneforge Mystic](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stoneforge%2BMystic) 
-
-##### 3 (5)
-
-3 [Vendilion Clique](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vendilion%2BClique) 2 [Entreat the Angels](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Entreat%2Bthe%2BAngels) 
-
-##### 4 (4)
-
-4 [Jace, the Mind Sculptor](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2Bthe%2BMind%2BSculptor) 
-
-##### 5 (5)
-
-4 [Force of Will](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill) 1 [Batterskull](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Batterskull) 
-
-##### 6 (3)
-
-3 [Terminus](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Terminus) 
-
-##### 8 (3)
-
-3 [Dig Through Time](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dig%2BThrough%2BTime) 
-
-52 Cards 
-
-##### Common (19)
-
-4 [Brainstorm](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 2 [Counterspell](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Counterspell) 4 [Pyroblast](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroblast) 5 [Island](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 2 [Plains](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 2 [Spell Pierce](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce) 
-
-##### Uncommon (11)
-
-4 [Counterbalance](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Counterbalance) 4 [Swords to Plowshares](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swords%2Bto%2BPlowshares) 2 [Red Elemental Blast](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Red%2BElemental%2BBlast) 1 [Relic of Progenitus](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Relic%2Bof%2BProgenitus) 
-
-##### Rare (28)
-
-4 [Force of Will](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill) 3 [Dig Through Time](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dig%2BThrough%2BTime) 4 [Flooded Strand](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flooded%2BStrand) 3 [Scalding Tarn](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scalding%2BTarn) 2 [Polluted Delta](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 3 [Tundra](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tundra) 2 [Volcanic Island](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Volcanic%2BIsland) 2 [Karakas](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karakas) 2 [Rest in Peace](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rest%2Bin%2BPeace) 3 [Stoneforge Mystic](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stoneforge%2BMystic) 
-
-##### Mythic (17)
-
-3 [Vendilion Clique](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vendilion%2BClique) 4 [Sensei's Divining Top](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sensei%2527s%2BDivining%2BTop) 3 [Terminus](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Terminus) 4 [Jace, the Mind Sculptor](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2Bthe%2BMind%2BSculptor) 2 [Entreat the Angels](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Entreat%2Bthe%2BAngels) 1 [Batterskull](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Batterskull) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vendilion+Clique) 
-
-[Deal Another Hand](https://web.archive.org/web/20141016000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterbalance)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swords+to+Plowshares)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Entreat+the+Angels)
+<section class="archive-deck" data-deck id="yta_takahashis_miracles">
+<h2>Yūta Takahashi's Miracles</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Jace%252C%2Bthe%2BMind%2BSculptor">Jace, the Mind Sculptor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Vendilion%2BClique">Vendilion Clique</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Terminus">Terminus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Entreat%2Bthe%2BAngels">Entreat the Angels</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brainstorm">Brainstorm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Counterspell">Counterspell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Force%2Bof%2BWill">Force of Will</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pyroblast">Pyroblast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swords%2Bto%2BPlowshares">Swords to Plowshares</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dig%2BThrough%2BTime">Dig Through Time</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sensei%2527s%2BDivining%2BTop">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Counterbalance">Counterbalance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Flooded%2BStrand">Flooded Strand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Scalding%2BTarn">Scalding Tarn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Polluted%2BDelta">Polluted Delta</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tundra">Tundra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Volcanic%2BIsland">Volcanic Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Karakas">Karakas</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Vendilion%2BClique">Vendilion Clique</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pyroblast">Pyroblast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Red%2BElemental%2BBlast">Red Elemental Blast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spell%2BPierce">Spell Pierce</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rest%2Bin%2BPeace">Rest in Peace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Relic%2Bof%2BProgenitus">Relic of Progenitus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stoneforge%2BMystic">Stoneforge Mystic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Batterskull">Batterskull</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

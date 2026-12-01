@@ -163,102 +163,56 @@ The deck itself is pretty straight forward—play efficient creatures, play [Alw
 
 But if all else fails, just remember ABE: Always. Be. Exerting.
 
-#### Red-White Exert Aggro
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Gideon of the Trials](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5Bof%5D+%5Bthe%5D+%5BTrials%5D) 
-
-##### Creature (22)
-
-4 [Glorybringer](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 4 [Glory-Bound Initiate](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 4 [Battlefield Scavenger](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BScavenger%5D) 2 [Thalia, Heretic Cathar](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BHeretic%5D+%5BCathar%5D) 4 [Selfless Spirit](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BSpirit%5D) 4 [Thraben Inspector](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 
-
-##### Instant (4)
-
-4 [Harnessed Lightning](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 
-
-##### Enchantment (6)
-
-1 [Cast Out](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 3 [Always Watching](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 2 [Stasis Snare](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### Land (24)
-
-4 [Aether Hub](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Inspiring Vantage](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D) 1 [Hanweir Battlements](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BBattlements%5D) 1 [Stone Quarry](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BQuarry%5D) 4 [Needle Spires](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 5 [Plains](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Mountain](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### White (24)
-
-1 [Cast Out](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 4 [Gideon of the Trials](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5Bof%5D+%5Bthe%5D+%5BTrials%5D) 4 [Glory-Bound Initiate](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 2 [Thalia, Heretic Cathar](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BHeretic%5D+%5BCathar%5D) 4 [Selfless Spirit](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BSpirit%5D) 4 [Thraben Inspector](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 3 [Always Watching](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 2 [Stasis Snare](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### Red (12)
-
-4 [Glorybringer](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 4 [Battlefield Scavenger](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BScavenger%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 
-
-##### Colorless (24)
-
-4 [Aether Hub](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Inspiring Vantage](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D) 1 [Hanweir Battlements](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BBattlements%5D) 1 [Stone Quarry](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BQuarry%5D) 4 [Needle Spires](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 5 [Plains](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Mountain](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Thraben Inspector](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 
-
-##### 2 (16)
-
-4 [Glory-Bound Initiate](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 4 [Battlefield Scavenger](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BScavenger%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 4 [Selfless Spirit](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BSpirit%5D) 
-
-##### 3 (11)
-
-4 [Gideon of the Trials](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5Bof%5D+%5Bthe%5D+%5BTrials%5D) 2 [Thalia, Heretic Cathar](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BHeretic%5D+%5BCathar%5D) 3 [Always Watching](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 2 [Stasis Snare](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### 4 (1)
-
-1 [Cast Out](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 
-
-##### 5 (4)
-
-4 [Glorybringer](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 
-
-36 Cards 
-
-##### Common (15)
-
-4 [Thraben Inspector](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 1 [Stone Quarry](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BQuarry%5D) 5 [Plains](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Mountain](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (15)
-
-1 [Cast Out](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 4 [Battlefield Scavenger](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BScavenger%5D) 4 [Aether Hub](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 2 [Stasis Snare](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### Rare (26)
-
-4 [Glorybringer](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 4 [Glory-Bound Initiate](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 4 [Inspiring Vantage](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D) 2 [Thalia, Heretic Cathar](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BHeretic%5D+%5BCathar%5D) 4 [Selfless Spirit](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BSpirit%5D) 1 [Hanweir Battlements](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BBattlements%5D) 3 [Always Watching](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 4 [Needle Spires](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 
-
-##### Mythic (4)
-
-4 [Gideon of the Trials](https://web.archive.org/web/20170425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5Bof%5D+%5Bthe%5D+%5BTrials%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glorybringer)
-
-[Deal Another Hand](https://web.archive.org/web/20170425000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inspiring+Vantage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aether+Hub)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selfless+Spirit)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selfless+Spirit)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gideon+of+the+Trials)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glorybringer)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Glorybringer";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Cast Out";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Gideon of the Trials";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Glory-Bound Initiate";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Battlefield Scavenger";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Aether Hub";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Inspiring Vantage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Harnessed Lightning";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Thalia, Heretic Cathar";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Selfless Spirit";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Hanweir Battlements";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thraben Inspector";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Stone Quarry";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Always Watching";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Needle Spires";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Stasis Snare";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="red-white_exert_aggro">
+<h2>Red-White Exert Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5Bof%5D+%5Bthe%5D+%5BTrials%5D">Gideon of the Trials</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D">Glorybringer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D">Glory-Bound Initiate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BScavenger%5D">Battlefield Scavenger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BHeretic%5D+%5BCathar%5D">Thalia, Heretic Cathar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BSpirit%5D">Selfless Spirit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D">Thraben Inspector</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D">Harnessed Lightning</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D">Cast Out</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D">Always Watching</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D">Stasis Snare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D">Aether Hub</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D">Inspiring Vantage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BBattlements%5D">Hanweir Battlements</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BQuarry%5D">Stone Quarry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D">Needle Spires</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

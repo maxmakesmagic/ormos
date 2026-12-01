@@ -61,125 +61,72 @@ render_recovery:
 
 浅原は初日スタンダードを《不朽の理想/[Enduring Ideal](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal)》デッキで５勝１敗、ファーストドラフトを３勝０敗し、９ラウンド終了時点で４位という好成績を記録し、セカンドドラフトに参加した。
 
-#### G. o. d. -the epic
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (13)
-
-4 [Enduring Ideal](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnduring%5D+%5BIdeal%5D) 4 [Sleight of Hand](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BHand%5D) 4 [Wrath of God](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 1 [Compulsive Research](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### Instant (4)
-
-4 [Telling Time](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 
-
-##### Artifact (8)
-
-4 [Boros Signet](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 4 [Fellwar Stone](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D) 
-
-##### Enchantment (12)
-
-4 [Faith's Fetters](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Ivory Mask](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D) 1 [Zur's Weirding](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 3 [Form of the Dragon](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForm%5D+%5Bof%5D+%5Bthe%5D+%5BDragon%5D) 3 [Confiscate](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 
-
-##### Land (23)
-
-4 [Sacred Foundry](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Adarkar Wastes](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 7 [Island](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Plains](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Boseiju, Who Shelters All](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoseiju,%5D+%5BWho%5D+%5BShelters%5D+%5BAll%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Ivory Mask](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D) 4 [Pyroclasm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 1 [Privileged Position](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivileged%5D+%5BPosition%5D) 1 [Genju of the Realm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenju%5D+%5Bof%5D+%5Bthe%5D+%5BRealm%5D) 4 [Mana Leak](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Defense Grid](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5BGrid%5D) 
-
-##### White (14)
-
-4 [Enduring Ideal](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnduring%5D+%5BIdeal%5D) 4 [Wrath of God](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 4 [Faith's Fetters](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 2 [Ivory Mask](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D) 
-
-##### Blue (17)
-
-4 [Sleight of Hand](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BHand%5D) 4 [Telling Time](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 1 [Zur's Weirding](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 3 [Confiscate](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 1 [Compulsive Research](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 4 [Mana Leak](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Red (7)
-
-3 [Form of the Dragon](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForm%5D+%5Bof%5D+%5Bthe%5D+%5BDragon%5D) 4 [Pyroclasm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### Multi colored (2)
-
-1 [Privileged Position](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivileged%5D+%5BPosition%5D) 1 [Genju of the Realm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenju%5D+%5Bof%5D+%5Bthe%5D+%5BRealm%5D) 
-
-##### Colorless (35)
-
-4 [Sacred Foundry](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Adarkar Wastes](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 7 [Island](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Plains](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Boseiju, Who Shelters All](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoseiju,%5D+%5BWho%5D+%5BShelters%5D+%5BAll%5D) 4 [Boros Signet](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 4 [Fellwar Stone](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D) 4 [Defense Grid](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5BGrid%5D) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Sleight of Hand](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BHand%5D) 
-
-##### 2 (24)
-
-4 [Boros Signet](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 4 [Fellwar Stone](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D) 4 [Telling Time](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 4 [Pyroclasm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 4 [Mana Leak](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Defense Grid](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5BGrid%5D) 
-
-##### 3 (1)
-
-1 [Compulsive Research](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### 4 (11)
-
-4 [Wrath of God](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 4 [Faith's Fetters](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 2 [Ivory Mask](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D) 1 [Zur's Weirding](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 
-
-##### 5 (2)
-
-1 [Privileged Position](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivileged%5D+%5BPosition%5D) 1 [Genju of the Realm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenju%5D+%5Bof%5D+%5Bthe%5D+%5BRealm%5D) 
-
-##### 6 (3)
-
-3 [Confiscate](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 
-
-##### 7 (7)
-
-4 [Enduring Ideal](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnduring%5D+%5BIdeal%5D) 3 [Form of the Dragon](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForm%5D+%5Bof%5D+%5Bthe%5D+%5BDragon%5D) 
-
-52 Cards 
-
-##### Common (22)
-
-7 [Island](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Plains](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Sleight of Hand](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BHand%5D) 4 [Telling Time](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 4 [Mana Leak](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Uncommon (19)
-
-4 [Boros Signet](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 4 [Fellwar Stone](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D) 4 [Faith's Fetters](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 3 [Confiscate](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D) 4 [Pyroclasm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### Rare (33)
-
-4 [Sacred Foundry](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Adarkar Wastes](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 4 [Enduring Ideal](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnduring%5D+%5BIdeal%5D) 4 [Wrath of God](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Ivory Mask](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D) 1 [Zur's Weirding](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 3 [Form of the Dragon](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForm%5D+%5Bof%5D+%5Bthe%5D+%5BDragon%5D) 1 [Compulsive Research](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 1 [Privileged Position](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivileged%5D+%5BPosition%5D) 1 [Genju of the Realm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenju%5D+%5Bof%5D+%5Bthe%5D+%5BRealm%5D) 4 [Defense Grid](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5BGrid%5D) 
-
-##### Mythic (1)
-
-1 [Boseiju, Who Shelters All](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoseiju,%5D+%5BWho%5D+%5BShelters%5D+%5BAll%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
-
-[Deal Another Hand](https://web.archive.org/web/20051201000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tendo+Ice+Bridge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Confiscate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Signet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wrath+of+God)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sacred Foundry";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Adarkar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Boseiju, Who Shelters All";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Enduring Ideal";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boros Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Fellwar Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sleight of Hand";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Telling Time";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ivory Mask";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Zur's Weirding";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Form of the Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Confiscate";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Compulsive Research";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroclasm";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Privileged Position";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Genju of the Realm";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Defense Grid";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="g_o_d_-the_epic">
+<h2>G. o. d. -the epic</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnduring%5D+%5BIdeal%5D">Enduring Ideal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BHand%5D">Sleight of Hand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D">Compulsive Research</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D">Telling Time</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D">Boros Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D">Fellwar Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D">Ivory Mask</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D">Zur's Weirding</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForm%5D+%5Bof%5D+%5Bthe%5D+%5BDragon%5D">Form of the Dragon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfiscate%5D">Confiscate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D">Adarkar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoseiju,%5D+%5BWho%5D+%5BShelters%5D+%5BAll%5D">Boseiju, Who Shelters All</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D">Ivory Mask</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivileged%5D+%5BPosition%5D">Privileged Position</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenju%5D+%5Bof%5D+%5Bthe%5D+%5BRealm%5D">Genju of the Realm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5BGrid%5D">Defense Grid</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 卓のメンバーは**浅原 晃**、**森 勝洋**、**鍛冶 友浩**という日本勢３人に、**Frank Karsten**、**Carlos Romao**、という濃さ。
 
@@ -206,112 +153,67 @@ a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9
 
 未完成に終わった浅原のデッキだが、爆弾カードが数枚入っているので、噛みあえば３勝も狙えない事はない。
 
-#### Akira Asahara
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-2 [Benevolent Ancestor](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BAncestor%5D) 2 [Courier Hawk](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1 [Sandsower](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsower%5D) 1 [Veteran Armorer](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 1 [Barbarian Riftcutter](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRiftcutter%5D) 2 [Goblin Spelunkers](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 1 [Greater Forgeling](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BForgeling%5D) 2 [Sparkmage Apprentice](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Torpid Moloch](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 1 [Viashino Fangtail](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D) 1 [Razia, Boros Archangel](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazia,%5D+%5BBoros%5D+%5BArchangel%5D) 1 [Skyknight Legionnaire](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 
-
-##### Sorcery (2)
-
-2 [Brightflame](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightflame%5D) 
-
-##### Instant (1)
-
-1 [Chant of Vitu-Ghazi](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChant%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 
-
-##### Artifact (2)
-
-1 [Boros Signet](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 1 [Sunforger](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunforger%5D) 
-
-##### Enchantment (1)
-
-1 [Faith's Fetters](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Land (17)
-
-7 [Mountain](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Boros Garrison](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 1 [Selesnya Sanctuary](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 
-
-40 Cards 
-
-##### White (8)
-
-2 [Benevolent Ancestor](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BAncestor%5D) 2 [Courier Hawk](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1 [Sandsower](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsower%5D) 1 [Veteran Armorer](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 1 [Chant of Vitu-Ghazi](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChant%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 1 [Faith's Fetters](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Red (8)
-
-1 [Barbarian Riftcutter](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRiftcutter%5D) 2 [Goblin Spelunkers](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 1 [Greater Forgeling](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BForgeling%5D) 2 [Sparkmage Apprentice](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Torpid Moloch](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 1 [Viashino Fangtail](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D) 
-
-##### Multi colored (5)
-
-1 [Razia, Boros Archangel](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazia,%5D+%5BBoros%5D+%5BArchangel%5D) 1 [Skyknight Legionnaire](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 2 [Brightflame](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightflame%5D) 
-
-##### Colorless (19)
-
-7 [Mountain](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Boros Garrison](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 1 [Selesnya Sanctuary](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 1 [Boros Signet](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 1 [Sunforger](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunforger%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Torpid Moloch](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 
-
-##### 2 (6)
-
-2 [Courier Hawk](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1 [Veteran Armorer](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 2 [Sparkmage Apprentice](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Boros Signet](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 
-
-##### 3 (7)
-
-2 [Benevolent Ancestor](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BAncestor%5D) 2 [Goblin Spelunkers](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 1 [Skyknight Legionnaire](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 1 [Sunforger](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunforger%5D) 
-
-##### 4 (5)
-
-1 [Sandsower](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsower%5D) 1 [Viashino Fangtail](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D) 1 [Faith's Fetters](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 2 [Brightflame](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightflame%5D) 
-
-##### 5 (2)
-
-1 [Barbarian Riftcutter](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRiftcutter%5D) 1 [Greater Forgeling](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BForgeling%5D) 
-
-##### 8 (2)
-
-1 [Razia, Boros Archangel](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazia,%5D+%5BBoros%5D+%5BArchangel%5D) 1 [Chant of Vitu-Ghazi](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChant%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 
-
-23 Cards 
-
-##### Common (28)
-
-7 [Mountain](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Benevolent Ancestor](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BAncestor%5D) 2 [Courier Hawk](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1 [Veteran Armorer](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 1 [Barbarian Riftcutter](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRiftcutter%5D) 2 [Goblin Spelunkers](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 2 [Sparkmage Apprentice](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Torpid Moloch](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 1 [Viashino Fangtail](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D) 1 [Skyknight Legionnaire](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 
-
-##### Uncommon (8)
-
-2 [Boros Garrison](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 1 [Selesnya Sanctuary](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 1 [Sandsower](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsower%5D) 1 [Greater Forgeling](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BForgeling%5D) 1 [Boros Signet](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 1 [Chant of Vitu-Ghazi](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChant%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 1 [Faith's Fetters](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Rare (4)
-
-1 [Razia, Boros Archangel](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazia,%5D+%5BBoros%5D+%5BArchangel%5D) 1 [Sunforger](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunforger%5D) 2 [Brightflame](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightflame%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20051201000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparkmage+Apprentice)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Courier+Hawk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Benevolent+Ancestor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Spelunkers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Torpid+Moloch)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Boros Garrison";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Benevolent Ancestor";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Courier Hawk";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Sandsower";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Veteran Armorer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Barbarian Riftcutter";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Spelunkers";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Greater Forgeling";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Sparkmage Apprentice";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Torpid Moloch";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Viashino Fangtail";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Razia, Boros Archangel";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Skyknight Legionnaire";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Centaur Safeguard";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boros Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Sunforger";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Chant of Vitu-Ghazi";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Brightflame";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="akira_asahara">
+<h2>Akira Asahara</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BAncestor%5D">Benevolent Ancestor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D">Courier Hawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsower%5D">Sandsower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D">Veteran Armorer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRiftcutter%5D">Barbarian Riftcutter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D">Goblin Spelunkers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BForgeling%5D">Greater Forgeling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D">Sparkmage Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D">Torpid Moloch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D">Viashino Fangtail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazia,%5D+%5BBoros%5D+%5BArchangel%5D">Razia, Boros Archangel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D">Skyknight Legionnaire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D">Centaur Safeguard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightflame%5D">Brightflame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChant%5D+%5Bof%5D+%5BVitu-Ghazi%5D">Chant of Vitu-Ghazi</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D">Boros Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunforger%5D">Sunforger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D">Boros Garrison</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 浅原は「ワンチャンス３－０します」と言い残して対戦へと向かって言ったが、枚数の足りないコンボデッキはやはり勝てないようで…１勝２敗という成績で終わってしまった。

@@ -65,102 +65,67 @@ But taking a closer look at the deck he is possibly selling himself short – ad
 
 Well.... Good luck Sam!
 
-#### Sam Lau
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Haunted Cadaver](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BCadaver%5D) 1 [Prowling Pangolin](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BPangolin%5D) 1 [Wretched Anurid](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BAnurid%5D) 1 [Battering Craghorn](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattering%5D+%5BCraghorn%5D) 1 [Flamestick Courier](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamestick%5D+%5BCourier%5D) 1 [Goblin Sledder](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 1 [Embalmed Brawler](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbalmed%5D+%5BBrawler%5D) 1 [Hollow Specter](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Noxious Ghoul](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 1 [Vile Deacon](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVile%5D+%5BDeacon%5D) 2 [Flamewave Invoker](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewave%5D+%5BInvoker%5D) 1 [Gempalm Incinerator](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 1 [Goblin Grappler](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrappler%5D) 1 [Magma Sliver](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSliver%5D) 
-
-##### Sorcery (1)
-
-1 [Threaten](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThreaten%5D) 
-
-##### Instant (2)
-
-1 [Cruel Revival](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BRevival%5D) 1 [Pinpoint Avalanche](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPinpoint%5D+%5BAvalanche%5D) 
-
-##### Artifact (1)
-
-1 [Slate of Ancestry](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlate%5D+%5Bof%5D+%5BAncestry%5D) 
-
-##### Land (18)
-
-8 [Mountain](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Forgotten Cave](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 
-
-##### Other (3)
-
-1 Gobkin Turncoat 1 Dirge of the Dead 1 Shoch 
-
-40 Cards 
-
-##### Black (8)
-
-1 [Haunted Cadaver](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BCadaver%5D) 1 [Prowling Pangolin](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BPangolin%5D) 1 [Wretched Anurid](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BAnurid%5D) 1 [Embalmed Brawler](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbalmed%5D+%5BBrawler%5D) 1 [Hollow Specter](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Noxious Ghoul](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 1 [Vile Deacon](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVile%5D+%5BDeacon%5D) 1 [Cruel Revival](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BRevival%5D) 
-
-##### Red (10)
-
-1 [Battering Craghorn](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattering%5D+%5BCraghorn%5D) 1 [Flamestick Courier](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamestick%5D+%5BCourier%5D) 1 [Goblin Sledder](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 2 [Flamewave Invoker](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewave%5D+%5BInvoker%5D) 1 [Gempalm Incinerator](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 1 [Goblin Grappler](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrappler%5D) 1 [Magma Sliver](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSliver%5D) 1 [Pinpoint Avalanche](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPinpoint%5D+%5BAvalanche%5D) 1 [Threaten](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThreaten%5D) 
-
-##### Colorless (22)
-
-8 [Mountain](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Forgotten Cave](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 1 Gobkin Turncoat 1 Dirge of the Dead 1 Shoch 1 [Slate of Ancestry](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlate%5D+%5Bof%5D+%5BAncestry%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Goblin Sledder](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 1 [Goblin Grappler](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrappler%5D) 
-
-##### 2 (1)
-
-1 [Wretched Anurid](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BAnurid%5D) 
-
-##### 3 (7)
-
-1 [Flamestick Courier](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamestick%5D+%5BCourier%5D) 1 [Embalmed Brawler](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbalmed%5D+%5BBrawler%5D) 1 [Hollow Specter](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 2 [Flamewave Invoker](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewave%5D+%5BInvoker%5D) 1 [Gempalm Incinerator](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 1 [Threaten](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThreaten%5D) 
-
-##### 4 (5)
-
-1 [Haunted Cadaver](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BCadaver%5D) 1 [Battering Craghorn](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattering%5D+%5BCraghorn%5D) 1 [Vile Deacon](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVile%5D+%5BDeacon%5D) 1 [Magma Sliver](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSliver%5D) 1 [Slate of Ancestry](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlate%5D+%5Bof%5D+%5BAncestry%5D) 
-
-##### 5 (4)
-
-1 [Prowling Pangolin](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BPangolin%5D) 1 [Noxious Ghoul](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 1 [Cruel Revival](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BRevival%5D) 1 [Pinpoint Avalanche](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPinpoint%5D+%5BAvalanche%5D) 
-
-19 Cards 
-
-##### Common (29)
-
-8 [Mountain](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Forgotten Cave](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 1 [Haunted Cadaver](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BCadaver%5D) 1 [Wretched Anurid](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BAnurid%5D) 1 [Battering Craghorn](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattering%5D+%5BCraghorn%5D) 1 [Goblin Sledder](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 1 [Embalmed Brawler](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbalmed%5D+%5BBrawler%5D) 1 Gobkin Turncoat 1 [Vile Deacon](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVile%5D+%5BDeacon%5D) 1 [Goblin Grappler](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrappler%5D) 1 Dirge of the Dead 1 [Pinpoint Avalanche](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPinpoint%5D+%5BAvalanche%5D) 1 Shoch 
-
-##### Uncommon (8)
-
-1 [Prowling Pangolin](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BPangolin%5D) 1 [Flamestick Courier](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamestick%5D+%5BCourier%5D) 1 [Noxious Ghoul](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 2 [Flamewave Invoker](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewave%5D+%5BInvoker%5D) 1 [Gempalm Incinerator](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 1 [Cruel Revival](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BRevival%5D) 1 [Threaten](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThreaten%5D) 
-
-##### Rare (3)
-
-1 [Hollow Specter](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Magma Sliver](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSliver%5D) 1 [Slate of Ancestry](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlate%5D+%5Bof%5D+%5BAncestry%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20030329000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamewave+Invoker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forgotten+Cave)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Slate+of+Ancestry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prowling+Pangolin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vile+Deacon)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Forgotten Cave";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Haunted Cadaver";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Prowling Pangolin";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Wretched Anurid";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Battering Craghorn";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Flamestick Courier";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Sledder";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Embalmed Brawler";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hollow Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Noxious Ghoul";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vile Deacon";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Flamewave Invoker";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Gempalm Incinerator";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Goblin Grappler";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Magma Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cruel Revival";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Pinpoint Avalanche";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Threaten";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Slate of Ancestry";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="sam_lau">
+<h2>Sam Lau</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BCadaver%5D">Haunted Cadaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BPangolin%5D">Prowling Pangolin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BAnurid%5D">Wretched Anurid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattering%5D+%5BCraghorn%5D">Battering Craghorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamestick%5D+%5BCourier%5D">Flamestick Courier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D">Goblin Sledder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbalmed%5D+%5BBrawler%5D">Embalmed Brawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D">Hollow Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D">Noxious Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVile%5D+%5BDeacon%5D">Vile Deacon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewave%5D+%5BInvoker%5D">Flamewave Invoker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D">Gempalm Incinerator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrappler%5D">Goblin Grappler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSliver%5D">Magma Sliver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThreaten%5D">Threaten</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BRevival%5D">Cruel Revival</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPinpoint%5D+%5BAvalanche%5D">Pinpoint Avalanche</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlate%5D+%5Bof%5D+%5BAncestry%5D">Slate of Ancestry</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D">Forgotten Cave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gobkin+Turncoat">Gobkin Turncoat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dirge+of+the+Dead">Dirge of the Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shoch">Shoch</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -135,121 +135,65 @@ As for predictions about the deck:
 
 “I hope to make 3-0, of course,” he said. “My biggest nemesis will be the fatty-fatty Naya deck because I only have one [Bone Splinters](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Splinters) to deal with them. I will have to use my [Jund Charm](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jund+Charm)s as Giant Growths against them. If I can handle Naya then I can 3-0.”
 
-#### Masahiko Morita
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Shore Snapper](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShore%5D+%5BSnapper%5D) 1 [Jungle Weaver](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 1 [Dragon's Herald](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHerald%5D) 1 [Hellkite Overlord](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BOverlord%5D) 1 [Skeletal Kathari](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BKathari%5D) 1 [Cylian Elf](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BElf%5D) 1 [Carrion Thrash](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BThrash%5D) 1 [Bloodpyre Elemental](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodpyre%5D+%5BElemental%5D) 1 [Puppet Conjurer](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 1 [Algae Gharial](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlgae%5D+%5BGharial%5D) 2 [Viscera Dragger](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 1 [Undead Leotau](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BLeotau%5D) 1 [Druid of the Anima](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 
-
-##### Sorcery (3)
-
-1 [Bone Splinters](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 1 [Dragon Fodder](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 1 [Blightning](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightning%5D) 
-
-##### Instant (4)
-
-3 [Jund Charm](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BCharm%5D) 1 [Resounding Roar](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BRoar%5D) 
-
-##### Artifact (2)
-
-2 [Obelisk of Grixis](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BGrixis%5D) 
-
-##### Land (17)
-
-1 [Grixis Panorama](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BPanorama%5D) 1 [Jungle Shrine](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D) 6 [Swamp](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Mountain](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Forest](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-40 Cards 
-
-##### Black (7)
-
-1 [Shore Snapper](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShore%5D+%5BSnapper%5D) 1 [Skeletal Kathari](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BKathari%5D) 1 [Puppet Conjurer](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 2 [Viscera Dragger](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 1 [Undead Leotau](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BLeotau%5D) 1 [Bone Splinters](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 
-
-##### Red (3)
-
-1 [Dragon's Herald](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHerald%5D) 1 [Bloodpyre Elemental](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodpyre%5D+%5BElemental%5D) 1 [Dragon Fodder](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 
-
-##### Green (5)
-
-1 [Jungle Weaver](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 1 [Cylian Elf](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BElf%5D) 1 [Algae Gharial](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlgae%5D+%5BGharial%5D) 1 [Druid of the Anima](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 1 [Resounding Roar](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BRoar%5D) 
-
-##### Multi colored (6)
-
-1 [Hellkite Overlord](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BOverlord%5D) 1 [Carrion Thrash](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BThrash%5D) 3 [Jund Charm](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BCharm%5D) 1 [Blightning](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightning%5D) 
-
-##### Colorless (19)
-
-1 [Grixis Panorama](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BPanorama%5D) 1 [Jungle Shrine](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D) 6 [Swamp](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Mountain](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Forest](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Obelisk of Grixis](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BGrixis%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Dragon's Herald](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHerald%5D) 1 [Bone Splinters](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 
-
-##### 2 (5)
-
-1 [Cylian Elf](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BElf%5D) 1 [Puppet Conjurer](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 1 [Druid of the Anima](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 1 [Dragon Fodder](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 1 [Resounding Roar](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BRoar%5D) 
-
-##### 3 (7)
-
-1 [Shore Snapper](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShore%5D+%5BSnapper%5D) 3 [Jund Charm](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BCharm%5D) 2 [Obelisk of Grixis](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BGrixis%5D) 1 [Blightning](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightning%5D) 
-
-##### 4 (3)
-
-1 [Algae Gharial](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlgae%5D+%5BGharial%5D) 2 [Viscera Dragger](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 
-
-##### 5 (3)
-
-1 [Skeletal Kathari](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BKathari%5D) 1 [Carrion Thrash](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BThrash%5D) 1 [Bloodpyre Elemental](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodpyre%5D+%5BElemental%5D) 
-
-##### 6 (1)
-
-1 [Undead Leotau](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BLeotau%5D) 
-
-##### 7 (1)
-
-1 [Jungle Weaver](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 
-
-##### 8 (1)
-
-1 [Hellkite Overlord](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BOverlord%5D) 
-
-23 Cards 
-
-##### Common (31)
-
-1 [Grixis Panorama](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BPanorama%5D) 6 [Swamp](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Mountain](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Forest](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Shore Snapper](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShore%5D+%5BSnapper%5D) 1 [Jungle Weaver](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 1 [Skeletal Kathari](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BKathari%5D) 1 [Cylian Elf](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BElf%5D) 1 [Carrion Thrash](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BThrash%5D) 1 [Bloodpyre Elemental](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodpyre%5D+%5BElemental%5D) 2 [Viscera Dragger](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 1 [Undead Leotau](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BLeotau%5D) 1 [Druid of the Anima](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 1 [Bone Splinters](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 2 [Obelisk of Grixis](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BGrixis%5D) 1 [Dragon Fodder](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 1 [Resounding Roar](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BRoar%5D) 
-
-##### Uncommon (8)
-
-1 [Jungle Shrine](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D) 1 [Dragon's Herald](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHerald%5D) 1 [Puppet Conjurer](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 1 [Algae Gharial](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlgae%5D+%5BGharial%5D) 3 [Jund Charm](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BCharm%5D) 1 [Blightning](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightning%5D) 
-
-##### Rare (1)
-
-1 [Hellkite Overlord](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BOverlord%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grixis+Panorama)
-
-[Deal Another Hand](https://web.archive.org/web/20081121000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skeletal+Kathari)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Fodder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Puppet+Conjurer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon%27s+Herald)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obelisk+of+Grixis)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:24:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Grixis Panorama";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jungle Shrine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shore Snapper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jungle Weaver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dragon's Herald";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hellkite Overlord";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skeletal Kathari";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Cylian Elf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Carrion Thrash";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Bloodpyre Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Puppet Conjurer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Algae Gharial";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viscera Dragger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Undead Leotau";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Druid of the Anima";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Jund Charm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bone Splinters";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Obelisk of Grixis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dragon Fodder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Blightning";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Resounding Roar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="masahiko_morita">
+<h2>Masahiko Morita</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShore%5D+%5BSnapper%5D">Shore Snapper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D">Jungle Weaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHerald%5D">Dragon's Herald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BOverlord%5D">Hellkite Overlord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BKathari%5D">Skeletal Kathari</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BElf%5D">Cylian Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BThrash%5D">Carrion Thrash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodpyre%5D+%5BElemental%5D">Bloodpyre Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D">Puppet Conjurer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlgae%5D+%5BGharial%5D">Algae Gharial</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D">Viscera Dragger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BLeotau%5D">Undead Leotau</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D">Druid of the Anima</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D">Bone Splinters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D">Dragon Fodder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightning%5D">Blightning</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BCharm%5D">Jund Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BRoar%5D">Resounding Roar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BGrixis%5D">Obelisk of Grixis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BPanorama%5D">Grixis Panorama</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D">Jungle Shrine</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ## Sunday, 10:24 a.m.: Round Nine Feature Match: Yuuta Takahashi vs. Masahiko Morita
 

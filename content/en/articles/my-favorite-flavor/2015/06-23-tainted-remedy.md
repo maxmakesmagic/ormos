@@ -85,107 +85,54 @@ If your playgroup doesn't feature a lot of life gain, you might not need to buil
 
 If, like me, you're a more proactive player, you might want to consider building a deck around Tainted Remedy anyway. Here's my attempt:
 
-####   Tainted Remedy
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-1 [Luminate Primordial](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuminate%5D+%5BPrimordial%5D) 1 [Liliana, Heretical Healer](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BHeretical%5D+%5BHealer%5D) 4 [Wall of Shards](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShards%5D) 3 [Vizkopa Guildmage](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizkopa%5D+%5BGuildmage%5D) 1 [Divinity of Pride](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivinity%5D+%5Bof%5D+%5BPride%5D) 
-
-##### Instant (15)
-
-3 [False Cure](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 4 [Benevolent Offering](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BOffering%5D) 4 [Life Burst](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BBurst%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### Enchantment (11)
-
-4 [Tainted Remedy](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BRemedy%5D) 2 [Armistice](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmistice%5D) 1 [Aven Shrine](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BShrine%5D) 3 [Lifelink](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifelink%5D) 1 [Exquisite Blood](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExquisite%5D+%5BBlood%5D) 
-
-##### Land (24)
-
-2 [Isolated Chapel](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D) 2 [Scoured Barrens](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D) 10 [Plains](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Swamp](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (23)
-
-2 [Armistice](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmistice%5D) 1 [Aven Shrine](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BShrine%5D) 4 [Benevolent Offering](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BOffering%5D) 4 [Life Burst](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BBurst%5D) 3 [Lifelink](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifelink%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 1 [Luminate Primordial](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuminate%5D+%5BPrimordial%5D) 4 [Wall of Shards](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShards%5D) 
-
-##### Black (9)
-
-3 [False Cure](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 4 [Tainted Remedy](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BRemedy%5D) 1 [Liliana, Heretical Healer](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BHeretical%5D+%5BHealer%5D) 1 [Exquisite Blood](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExquisite%5D+%5BBlood%5D) 
-
-##### Multi colored (4)
-
-3 [Vizkopa Guildmage](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizkopa%5D+%5BGuildmage%5D) 1 [Divinity of Pride](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivinity%5D+%5Bof%5D+%5BPride%5D) 
-
-##### Colorless (24)
-
-2 [Isolated Chapel](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D) 2 [Scoured Barrens](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D) 10 [Plains](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Swamp](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-3 [Lifelink](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifelink%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### 2 (14)
-
-3 [False Cure](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 4 [Life Burst](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BBurst%5D) 4 [Wall of Shards](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShards%5D) 3 [Vizkopa Guildmage](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizkopa%5D+%5BGuildmage%5D) 
-
-##### 3 (8)
-
-4 [Tainted Remedy](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BRemedy%5D) 2 [Armistice](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmistice%5D) 1 [Aven Shrine](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BShrine%5D) 1 [Liliana, Heretical Healer](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BHeretical%5D+%5BHealer%5D) 
-
-##### 4 (4)
-
-4 [Benevolent Offering](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BOffering%5D) 
-
-##### 5 (2)
-
-1 [Exquisite Blood](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExquisite%5D+%5BBlood%5D) 1 [Divinity of Pride](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivinity%5D+%5Bof%5D+%5BPride%5D) 
-
-##### 7 (1)
-
-1 [Luminate Primordial](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuminate%5D+%5BPrimordial%5D) 
-
-36 Cards 
-
-##### Common (29)
-
-4 [Life Burst](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BBurst%5D) 3 [Lifelink](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifelink%5D) 2 [Scoured Barrens](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D) 10 [Plains](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Swamp](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (11)
-
-4 [Swords to Plowshares](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 4 [Wall of Shards](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShards%5D) 3 [Vizkopa Guildmage](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizkopa%5D+%5BGuildmage%5D) 
-
-##### Rare (19)
-
-3 [False Cure](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 4 [Tainted Remedy](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BRemedy%5D) 2 [Armistice](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmistice%5D) 1 [Aven Shrine](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BShrine%5D) 4 [Benevolent Offering](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BOffering%5D) 1 [Luminate Primordial](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuminate%5D+%5BPrimordial%5D) 1 [Exquisite Blood](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExquisite%5D+%5BBlood%5D) 1 [Divinity of Pride](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivinity%5D+%5Bof%5D+%5BPride%5D) 2 [Isolated Chapel](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D) 
-
-##### Mythic (1)
-
-1 [Liliana, Heretical Healer](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BHeretical%5D+%5BHealer%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=False+Cure)
-
-[Deal Another Hand](https://web.archive.org/web/20150623000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=False+Cure)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isolated+Chapel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Shards)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=False+Cure)
+<section class="archive-deck" data-deck id="_tainted_remedy">
+<h2>Tainted Remedy</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuminate%5D+%5BPrimordial%5D">Luminate Primordial</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BHeretical%5D+%5BHealer%5D">Liliana, Heretical Healer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShards%5D">Wall of Shards</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizkopa%5D+%5BGuildmage%5D">Vizkopa Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivinity%5D+%5Bof%5D+%5BPride%5D">Divinity of Pride</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D">False Cure</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BOffering%5D">Benevolent Offering</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BBurst%5D">Life Burst</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D">Swords to Plowshares</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BRemedy%5D">Tainted Remedy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmistice%5D">Armistice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BShrine%5D">Aven Shrine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifelink%5D">Lifelink</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExquisite%5D+%5BBlood%5D">Exquisite Blood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D">Isolated Chapel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D">Scoured Barrens</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 It's worth noting that [False Cure](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=False+Cure) doesn't do anything if you have Tainted Remedy in play. It's still worth running, though. If you play a couple of games with this deck, you'll inevitably run into a situation where one of your opponents will destroy your Tainted Remedy and decide that it's finally safe to gain some life. That's when your [False Cure](https://web.archive.org/web/20150623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=False+Cure) will prove them horribly wrong. If you're trying to recreate Liliana's big moment, this might be my favorite way to do it.
 

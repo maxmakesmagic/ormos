@@ -68,105 +68,70 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### alucard\_999's Reaper King
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (33)
-
-2 [Bant Sureblade](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BSureblade%5D) 3 [Duergar Assailant](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuergar%5D+%5BAssailant%5D) 4 [Jund Hackblade](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BHackblade%5D) 2 [Kitchen Finks](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Murderous Redcap](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 4 [Nip Gwyllion](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNip%5D+%5BGwyllion%5D) 2 [Odious Trow](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOdious%5D+%5BTrow%5D) 4 [Sygg, River Cutthroat](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSygg,%5D+%5BRiver%5D+%5BCutthroat%5D) 4 [Tattermunge Maniac](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattermunge%5D+%5BManiac%5D) 4 [Tidehollow Sculler](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BSculler%5D) 
-
-##### Sorcery (1)
-
-1 [Pyroclasm](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### Instant (4)
-
-4 [Zealous Persecution](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BPersecution%5D) 
-
-##### Land (23)
-
-4 [Ancient Ziggurat](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BZiggurat%5D) 3 [Auntie's Hovel](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D) 2 [Caves of Koilos](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 1 [Graven Cairns](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D) 2 [Karplusan Forest](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 2 [Llanowar Wastes](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 2 [Mountain](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Reflecting Pool](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 3 [Swamp](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-61 Cards 
-
-##### Sideboard (15)
-
-1 [Kitchen Finks](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 2 [Pyroclasm](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 2 [Naturalize](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 2 [Rendclaw Trow](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRendclaw%5D+%5BTrow%5D) 4 [Terminate](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 4 [Thoughtseize](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Black (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Red (3)
-
-3 [Pyroclasm](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### Green (2)
-
-2 [Naturalize](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Multi colored (44)
-
-2 [Bant Sureblade](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BSureblade%5D) 3 [Duergar Assailant](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuergar%5D+%5BAssailant%5D) 4 [Jund Hackblade](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BHackblade%5D) 3 [Kitchen Finks](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Murderous Redcap](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 4 [Nip Gwyllion](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNip%5D+%5BGwyllion%5D) 2 [Odious Trow](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOdious%5D+%5BTrow%5D) 4 [Sygg, River Cutthroat](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSygg,%5D+%5BRiver%5D+%5BCutthroat%5D) 4 [Tattermunge Maniac](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattermunge%5D+%5BManiac%5D) 4 [Tidehollow Sculler](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BSculler%5D) 4 [Zealous Persecution](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BPersecution%5D) 2 [Rendclaw Trow](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRendclaw%5D+%5BTrow%5D) 4 [Terminate](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### Colorless (23)
-
-4 [Ancient Ziggurat](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BZiggurat%5D) 3 [Auntie's Hovel](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D) 2 [Caves of Koilos](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 1 [Graven Cairns](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D) 2 [Karplusan Forest](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 2 [Llanowar Wastes](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 2 [Mountain](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Reflecting Pool](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 3 [Swamp](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-76 Cards 
-
-##### 1 (17)
-
-3 [Duergar Assailant](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuergar%5D+%5BAssailant%5D) 4 [Nip Gwyllion](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNip%5D+%5BGwyllion%5D) 2 [Odious Trow](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOdious%5D+%5BTrow%5D) 4 [Tattermunge Maniac](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattermunge%5D+%5BManiac%5D) 4 [Thoughtseize](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### 2 (27)
-
-2 [Bant Sureblade](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BSureblade%5D) 4 [Jund Hackblade](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BHackblade%5D) 4 [Sygg, River Cutthroat](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSygg,%5D+%5BRiver%5D+%5BCutthroat%5D) 4 [Tidehollow Sculler](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BSculler%5D) 3 [Pyroclasm](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 4 [Zealous Persecution](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BPersecution%5D) 2 [Naturalize](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 4 [Terminate](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### 3 (5)
-
-3 [Kitchen Finks](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 2 [Rendclaw Trow](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRendclaw%5D+%5BTrow%5D) 
-
-##### 4 (4)
-
-4 [Murderous Redcap](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 
-
-53 Cards 
-
-##### Common (28)
-
-2 [Mountain](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Bant Sureblade](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BSureblade%5D) 3 [Duergar Assailant](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuergar%5D+%5BAssailant%5D) 4 [Jund Hackblade](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BHackblade%5D) 4 [Nip Gwyllion](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNip%5D+%5BGwyllion%5D) 2 [Odious Trow](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOdious%5D+%5BTrow%5D) 4 [Tidehollow Sculler](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BSculler%5D) 2 [Naturalize](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 2 [Rendclaw Trow](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRendclaw%5D+%5BTrow%5D) 
-
-##### Uncommon (26)
-
-4 [Ancient Ziggurat](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BZiggurat%5D) 3 [Kitchen Finks](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Murderous Redcap](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 4 [Tattermunge Maniac](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattermunge%5D+%5BManiac%5D) 3 [Pyroclasm](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 4 [Zealous Persecution](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BPersecution%5D) 4 [Terminate](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### Rare (22)
-
-3 [Auntie's Hovel](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D) 2 [Caves of Koilos](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 1 [Graven Cairns](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D) 2 [Karplusan Forest](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 2 [Llanowar Wastes](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Reflecting Pool](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 4 [Sygg, River Cutthroat](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSygg,%5D+%5BRiver%5D+%5BCutthroat%5D) 4 [Thoughtseize](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-76 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Ziggurat)
-
-[Deal Another Hand](https://web.archive.org/web/20090629000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tidehollow+Sculler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sygg%2C+River+Cutthroat)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karplusan+Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tidehollow+Sculler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tattermunge+Maniac)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nip+Gwyllion)
-
-a:25:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ancient Ziggurat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Auntie's Hovel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Caves of Koilos";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Graven Cairns";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Karplusan Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reflecting Pool";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bant Sureblade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Duergar Assailant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Jund Hackblade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kitchen Finks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Murderous Redcap";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nip Gwyllion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Odious Trow";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sygg, River Cutthroat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Tattermunge Maniac";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Tidehollow Sculler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroclasm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Zealous Persecution";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rendclaw Trow";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Terminate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Thoughtseize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="alucard_s_reaper_king">
+<h2>alucard_999's Reaper King</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (33)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BSureblade%5D">Bant Sureblade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuergar%5D+%5BAssailant%5D">Duergar Assailant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BHackblade%5D">Jund Hackblade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D">Kitchen Finks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D">Murderous Redcap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNip%5D+%5BGwyllion%5D">Nip Gwyllion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOdious%5D+%5BTrow%5D">Odious Trow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSygg,%5D+%5BRiver%5D+%5BCutthroat%5D">Sygg, River Cutthroat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattermunge%5D+%5BManiac%5D">Tattermunge Maniac</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BSculler%5D">Tidehollow Sculler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BPersecution%5D">Zealous Persecution</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BZiggurat%5D">Ancient Ziggurat</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D">Auntie's Hovel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D">Caves of Koilos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D">Graven Cairns</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D">Karplusan Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D">Reflecting Pool</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D">Kitchen Finks</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRendclaw%5D+%5BTrow%5D">Rendclaw Trow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D">Terminate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

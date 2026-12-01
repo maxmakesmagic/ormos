@@ -101,113 +101,65 @@ Double-faced action for the third time! Anteri opened Gatstaf Arsonists, Vila re
 
 "Overall, my deck is consistent, and I'm not playing any cards I'm unhappy with, but the power level is low," Anteri told me after the draft. "There are not many synergies. One pick that I really regret is that I didn't take the second Sanitarium Skeleton because there were a second and third Call of the Bloodline in the draft. All in all, it's closer to 1-2 than a 2-1 deck."
 
-#### Fabrizio Anteri's Black-Green Delirium – Grand Prix Barcelona 2016 Draft #2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Wild-Field Scarecrow](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild-Field%5D+%5BScarecrow%5D) 1 [Kindly Stranger](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKindly%5D+%5BStranger%5D) 1 [Sanitarium Skeleton](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanitarium%5D+%5BSkeleton%5D) 1 [Cult of the Waxing Moon](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCult%5D+%5Bof%5D+%5Bthe%5D+%5BWaxing%5D+%5BMoon%5D) 1 [Graf Mole](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraf%5D+%5BMole%5D) 1 [Hermit of the Natterknolls](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermit%5D+%5Bof%5D+%5Bthe%5D+%5BNatterknolls%5D) 1 [Obsessive Skinner](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSkinner%5D) 1 [Quilled Wolf](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuilled%5D+%5BWolf%5D) 1 [Soul Swallower](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSwallower%5D) 1 [Stoic Builder](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BBuilder%5D) 1 [Thornhide Wolves](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornhide%5D+%5BWolves%5D) 1 [Watcher in the Web](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5Bin%5D+%5Bthe%5D+%5BWeb%5D) 2 [Ghoulcaller's Accomplice](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoulcaller%5D+%5BAccomplice%5D) 
-
-##### Sorcery (2)
-
-1 [Ever After](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEver%5D+%5BAfter%5D) 1 [Fork in the Road](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFork%5D+%5Bin%5D+%5Bthe%5D+%5BRoad%5D) 
-
-##### Instant (3)
-
-1 [Anguished Unmaking](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnguished%5D+%5BUnmaking%5D) 1 [Grotesque Mutation](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrotesque%5D+%5BMutation%5D) 1 [Confront the Unknown](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfront%5D+%5Bthe%5D+%5BUnknown%5D) 
-
-##### Enchantment (4)
-
-1 [Bound by Moonsilver](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBound%5D+%5Bby%5D+%5BMoonsilver%5D) 1 [Ulvenwald Mysteries](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BMysteries%5D) 2 [Call the Bloodline](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BBloodline%5D) 
-
-##### Land (17)
-
-1 [Plains](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Forest](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### White (1)
-
-1 [Bound by Moonsilver](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBound%5D+%5Bby%5D+%5BMoonsilver%5D) 
-
-##### Black (8)
-
-1 [Ever After](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEver%5D+%5BAfter%5D) 1 [Grotesque Mutation](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrotesque%5D+%5BMutation%5D) 1 [Kindly Stranger](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKindly%5D+%5BStranger%5D) 1 [Sanitarium Skeleton](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanitarium%5D+%5BSkeleton%5D) 2 [Call the Bloodline](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BBloodline%5D) 2 [Ghoulcaller's Accomplice](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoulcaller%5D+%5BAccomplice%5D) 
-
-##### Green (12)
-
-1 [Confront the Unknown](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfront%5D+%5Bthe%5D+%5BUnknown%5D) 1 [Cult of the Waxing Moon](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCult%5D+%5Bof%5D+%5Bthe%5D+%5BWaxing%5D+%5BMoon%5D) 1 [Fork in the Road](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFork%5D+%5Bin%5D+%5Bthe%5D+%5BRoad%5D) 1 [Graf Mole](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraf%5D+%5BMole%5D) 1 [Hermit of the Natterknolls](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermit%5D+%5Bof%5D+%5Bthe%5D+%5BNatterknolls%5D) 1 [Obsessive Skinner](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSkinner%5D) 1 [Quilled Wolf](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuilled%5D+%5BWolf%5D) 1 [Soul Swallower](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSwallower%5D) 1 [Stoic Builder](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BBuilder%5D) 1 [Thornhide Wolves](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornhide%5D+%5BWolves%5D) 1 [Ulvenwald Mysteries](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BMysteries%5D) 1 [Watcher in the Web](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5Bin%5D+%5Bthe%5D+%5BWeb%5D) 
-
-##### Multi colored (1)
-
-1 [Anguished Unmaking](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnguished%5D+%5BUnmaking%5D) 
-
-##### Colorless (18)
-
-1 [Plains](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Wild-Field Scarecrow](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild-Field%5D+%5BScarecrow%5D) 8 [Forest](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Sanitarium Skeleton](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanitarium%5D+%5BSkeleton%5D) 1 [Confront the Unknown](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfront%5D+%5Bthe%5D+%5BUnknown%5D) 
-
-##### 2 (8)
-
-1 [Grotesque Mutation](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrotesque%5D+%5BMutation%5D) 1 [Fork in the Road](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFork%5D+%5Bin%5D+%5Bthe%5D+%5BRoad%5D) 1 [Obsessive Skinner](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSkinner%5D) 1 [Quilled Wolf](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuilled%5D+%5BWolf%5D) 2 [Call the Bloodline](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BBloodline%5D) 2 [Ghoulcaller's Accomplice](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoulcaller%5D+%5BAccomplice%5D) 
-
-##### 3 (8)
-
-1 [Anguished Unmaking](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnguished%5D+%5BUnmaking%5D) 1 [Wild-Field Scarecrow](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild-Field%5D+%5BScarecrow%5D) 1 [Bound by Moonsilver](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBound%5D+%5Bby%5D+%5BMoonsilver%5D) 1 [Kindly Stranger](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKindly%5D+%5BStranger%5D) 1 [Graf Mole](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraf%5D+%5BMole%5D) 1 [Hermit of the Natterknolls](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermit%5D+%5Bof%5D+%5Bthe%5D+%5BNatterknolls%5D) 1 [Stoic Builder](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BBuilder%5D) 1 [Ulvenwald Mysteries](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BMysteries%5D) 
-
-##### 4 (1)
-
-1 [Soul Swallower](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSwallower%5D) 
-
-##### 5 (3)
-
-1 [Cult of the Waxing Moon](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCult%5D+%5Bof%5D+%5Bthe%5D+%5BWaxing%5D+%5BMoon%5D) 1 [Thornhide Wolves](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornhide%5D+%5BWolves%5D) 1 [Watcher in the Web](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5Bin%5D+%5Bthe%5D+%5BWeb%5D) 
-
-##### 6 (1)
-
-1 [Ever After](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEver%5D+%5BAfter%5D) 
-
-23 Cards 
-
-##### Common (27)
-
-1 [Plains](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Grotesque Mutation](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrotesque%5D+%5BMutation%5D) 1 [Sanitarium Skeleton](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanitarium%5D+%5BSkeleton%5D) 1 [Confront the Unknown](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfront%5D+%5Bthe%5D+%5BUnknown%5D) 1 [Fork in the Road](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFork%5D+%5Bin%5D+%5Bthe%5D+%5BRoad%5D) 1 [Quilled Wolf](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuilled%5D+%5BWolf%5D) 1 [Stoic Builder](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BBuilder%5D) 1 [Thornhide Wolves](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornhide%5D+%5BWolves%5D) 1 [Watcher in the Web](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5Bin%5D+%5Bthe%5D+%5BWeb%5D) 2 [Ghoulcaller's Accomplice](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoulcaller%5D+%5BAccomplice%5D) 8 [Forest](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (10)
-
-1 [Wild-Field Scarecrow](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild-Field%5D+%5BScarecrow%5D) 1 [Bound by Moonsilver](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBound%5D+%5Bby%5D+%5BMoonsilver%5D) 1 [Kindly Stranger](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKindly%5D+%5BStranger%5D) 1 [Cult of the Waxing Moon](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCult%5D+%5Bof%5D+%5Bthe%5D+%5BWaxing%5D+%5BMoon%5D) 1 [Graf Mole](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraf%5D+%5BMole%5D) 1 [Hermit of the Natterknolls](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermit%5D+%5Bof%5D+%5Bthe%5D+%5BNatterknolls%5D) 1 [Obsessive Skinner](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSkinner%5D) 1 [Ulvenwald Mysteries](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BMysteries%5D) 2 [Call the Bloodline](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BBloodline%5D) 
-
-##### Rare (3)
-
-1 [Anguished Unmaking](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnguished%5D+%5BUnmaking%5D) 1 [Ever After](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEver%5D+%5BAfter%5D) 1 [Soul Swallower](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSwallower%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20160417000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Graf+Mole)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anguished+Unmaking)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Anguished Unmaking";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Wild-Field Scarecrow";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Bound by Moonsilver";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ever After";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Grotesque Mutation";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kindly Stranger";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Sanitarium Skeleton";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Confront the Unknown";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Cult of the Waxing Moon";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Fork in the Road";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Graf Mole";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Hermit of the Natterknolls";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Obsessive Skinner";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Quilled Wolf";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Soul Swallower";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stoic Builder";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thornhide Wolves";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ulvenwald Mysteries";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Watcher in the Web";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Call the Bloodline";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ghoulcaller's Accomplice";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="fabrizio_anteris_black-green_delirium__grand_prix_barcelona__draft_">
+<h2>Fabrizio Anteri's Black-Green Delirium – Grand Prix Barcelona 2016 Draft #2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild-Field%5D+%5BScarecrow%5D">Wild-Field Scarecrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKindly%5D+%5BStranger%5D">Kindly Stranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanitarium%5D+%5BSkeleton%5D">Sanitarium Skeleton</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCult%5D+%5Bof%5D+%5Bthe%5D+%5BWaxing%5D+%5BMoon%5D">Cult of the Waxing Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraf%5D+%5BMole%5D">Graf Mole</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermit%5D+%5Bof%5D+%5Bthe%5D+%5BNatterknolls%5D">Hermit of the Natterknolls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSkinner%5D">Obsessive Skinner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuilled%5D+%5BWolf%5D">Quilled Wolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSwallower%5D">Soul Swallower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BBuilder%5D">Stoic Builder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornhide%5D+%5BWolves%5D">Thornhide Wolves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5Bin%5D+%5Bthe%5D+%5BWeb%5D">Watcher in the Web</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoulcaller%5D+%5BAccomplice%5D">Ghoulcaller's Accomplice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEver%5D+%5BAfter%5D">Ever After</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFork%5D+%5Bin%5D+%5Bthe%5D+%5BRoad%5D">Fork in the Road</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnguished%5D+%5BUnmaking%5D">Anguished Unmaking</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrotesque%5D+%5BMutation%5D">Grotesque Mutation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfront%5D+%5Bthe%5D+%5BUnknown%5D">Confront the Unknown</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBound%5D+%5Bby%5D+%5BMoonsilver%5D">Bound by Moonsilver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BMysteries%5D">Ulvenwald Mysteries</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BBloodline%5D">Call the Bloodline</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

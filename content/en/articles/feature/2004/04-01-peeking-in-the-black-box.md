@@ -87,113 +87,68 @@ We've seen the idea behind [Mind Theft](https://web.archive.org/web/200404010000
 
 Yes, [Mind Theft](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Theft) is the key to a ridiculously elaborate plan that lets you win the game by forcing your opponent to [Reanimate](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate) your [Phage the Untouchable](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable). Your opponent probably won't have a [Reanimate](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate), so Mind Theft will give him one. He probably won't want to play it, so [Word of Command](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Word+of+Command) or [Mindslaver](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) will force him to. He might not have the right mana to play it, so we'll need to slap [Tainted Well](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Well) on one of his lands. He might want to [Reanimate](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate) something—anything!—other than Phage, so we have to keep the graveyards clear. All in all, it seems pretty simple:
 
-#### Fate of Phage
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Phage the Untouchable](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 
-
-##### Sorcery (9)
-
-1 [Buried Alive](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 1 [Demonic Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 3 [Mutilate](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 4 [Reanimate](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReanimate%5D) 
-
-##### Instant (8)
-
-1 [Entomb](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntomb%5D) 2 [Insidious Dreams](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 1 [Kaervek's Spite](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaervek%5D+%5BSpite%5D) 1 [Vampiric Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 3 [Word of Command](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWord%5D+%5Bof%5D+%5BCommand%5D) 
-
-##### Artifact (1)
-
-1 [Mindslaver](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 
-
-##### Enchantment (10)
-
-2 [Mortiphobia](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortiphobia%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 4 [Tainted Well](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWell%5D) 
-
-##### Land (24)
-
-21 [Swamp](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Cabal Coffers](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 
-
-##### Other (4)
-
-4 Mind Theft 
-
-60 Cards 
-
-##### Black (31)
-
-4 [Phage the Untouchable](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 1 [Buried Alive](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 1 [Demonic Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 1 [Entomb](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntomb%5D) 2 [Insidious Dreams](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 1 [Kaervek's Spite](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaervek%5D+%5BSpite%5D) 2 [Mortiphobia](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortiphobia%5D) 3 [Mutilate](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 4 [Reanimate](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReanimate%5D) 4 [Tainted Well](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWell%5D) 1 [Vampiric Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 3 [Word of Command](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWord%5D+%5Bof%5D+%5BCommand%5D) 
-
-##### Colorless (29)
-
-21 [Swamp](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Cabal Coffers](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 1 [Mindslaver](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 4 Mind Theft 
-
-60 Cards 
-
-##### 1 (6)
-
-1 [Entomb](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntomb%5D) 4 [Reanimate](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReanimate%5D) 1 [Vampiric Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### 2 (4)
-
-1 [Demonic Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 3 [Word of Command](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWord%5D+%5Bof%5D+%5BCommand%5D) 
-
-##### 3 (12)
-
-1 [Buried Alive](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 1 [Kaervek's Spite](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaervek%5D+%5BSpite%5D) 2 [Mortiphobia](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortiphobia%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 4 [Tainted Well](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWell%5D) 
-
-##### 4 (5)
-
-2 [Insidious Dreams](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 3 [Mutilate](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 
-
-##### 6 (1)
-
-1 [Mindslaver](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 
-
-##### 7 (4)
-
-4 [Phage the Untouchable](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 
-
-32 Cards 
-
-##### Common (30)
-
-21 [Swamp](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Entomb](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntomb%5D) 4 Mind Theft 4 [Tainted Well](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWell%5D) 
-
-##### Uncommon (6)
-
-3 [Cabal Coffers](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 1 [Buried Alive](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 2 [Mortiphobia](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortiphobia%5D) 
-
-##### Rare (17)
-
-2 [Insidious Dreams](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 1 [Kaervek's Spite](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaervek%5D+%5BSpite%5D) 3 [Mutilate](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 4 [Reanimate](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReanimate%5D) 3 [Word of Command](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWord%5D+%5Bof%5D+%5BCommand%5D) 
-
-##### Mythic (7)
-
-4 [Phage the Untouchable](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 1 [Demonic Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 1 [Mindslaver](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 1 [Vampiric Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040401000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Arena)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reanimate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Arena)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phage+the+Untouchable)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tainted+Well)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"21";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Coffers";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Phage the Untouchable";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Buried Alive";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Entomb";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Insidious Dreams";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kaervek's Spite";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mindslaver";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mortiphobia";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mutilate";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Arena";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Reanimate";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tainted Well";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vampiric Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Word of Command";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="fate_of_phage">
+<h2>Fate of Phage</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D">Phage the Untouchable</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D">Buried Alive</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D">Demonic Tutor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D">Mutilate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReanimate%5D">Reanimate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntomb%5D">Entomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D">Insidious Dreams</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaervek%5D+%5BSpite%5D">Kaervek's Spite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D">Vampiric Tutor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWord%5D+%5Bof%5D+%5BCommand%5D">Word of Command</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D">Mindslaver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortiphobia%5D">Mortiphobia</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D">Phyrexian Arena</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWell%5D">Tainted Well</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="21"><span class="archive-deck-quantity">21</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Theft">Mind Theft</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -212,109 +167,62 @@ While I had the Black Box open, I figured it was my duty as a good employee to r
 
 The Curse doesn't seem like anything special at first. It's a cross between a [Mana Flare](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Flare)y [Wild Growth](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Growth) and a [Kudzu](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kudzu). And no one ever had anything particularly nice to say about [Kudzu](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kudzu). But there is a huge difference: When a [Kudzu](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kudzu)fied (or, later, [Steam Vines](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vines)ified) land was tapped and destroyed, the controller of the land (probably your opponent) slapped the enchantment on a new land (probably yours). However, when a [Curse of Nazir](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Nazir)ed land was tapped and destroyed, *you* slapped it on a new land. Keep putting it on your own land, and you have a proto-[Squandered Resources](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squandered+Resources). Keep putting it on your opponent's land, and you have reusable land destruction with the help of an [Icy Manipulator](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator). (That's right: The enchanted land only makes more mana when it's tapped for mana. But it's destroyed when it's tapped *for any reason*.)
 
-#### The Cursed, Cursed, Cursed Land
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (3)
-
-3 [Fireball](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### Instant (2)
-
-2 [Starstorm](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 
-
-##### Artifact (13)
-
-4 [Howling Mine](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Icy Manipulator](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 3 [Mishra's Helix](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 2 [Ring of Gix](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRing%5D+%5Bof%5D+%5BGix%5D) 
-
-##### Enchantment (15)
-
-3 [Compulsion](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 4 [Mana Flare](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BFlare%5D) 1 [Mind Over Matter](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 4 [Psychic Venom](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BVenom%5D) 3 [Tectonic Instability](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTectonic%5D+%5BInstability%5D) 
-
-##### Land (23)
-
-6 [Island](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Rishadan Port](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D) 4 [Shivan Reef](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 
-
-##### Other (4)
-
-4 Curse of Nazir 
-
-60 Cards 
-
-##### Blue (8)
-
-3 [Compulsion](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 1 [Mind Over Matter](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 4 [Psychic Venom](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BVenom%5D) 
-
-##### Red (12)
-
-3 [Fireball](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 4 [Mana Flare](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BFlare%5D) 2 [Starstorm](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 3 [Tectonic Instability](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTectonic%5D+%5BInstability%5D) 
-
-##### Colorless (40)
-
-6 [Island](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Rishadan Port](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D) 4 [Shivan Reef](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 Curse of Nazir 4 [Howling Mine](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Icy Manipulator](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 3 [Mishra's Helix](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 2 [Ring of Gix](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRing%5D+%5Bof%5D+%5BGix%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Fireball](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### 2 (13)
-
-3 [Compulsion](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 4 [Howling Mine](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Psychic Venom](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BVenom%5D) 2 [Starstorm](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 
-
-##### 3 (9)
-
-4 [Mana Flare](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BFlare%5D) 2 [Ring of Gix](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRing%5D+%5Bof%5D+%5BGix%5D) 3 [Tectonic Instability](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTectonic%5D+%5BInstability%5D) 
-
-##### 4 (4)
-
-4 [Icy Manipulator](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 
-
-##### 5 (3)
-
-3 [Mishra's Helix](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 
-
-##### 6 (1)
-
-1 [Mind Over Matter](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 
-
-33 Cards 
-
-##### Common (23)
-
-6 [Island](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 Curse of Nazir 4 [Psychic Venom](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BVenom%5D) 
-
-##### Uncommon (10)
-
-3 [Compulsion](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 3 [Fireball](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 4 [Icy Manipulator](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 
-
-##### Rare (27)
-
-4 [Rishadan Port](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D) 4 [Shivan Reef](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Howling Mine](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Mana Flare](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BFlare%5D) 1 [Mind Over Matter](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 3 [Mishra's Helix](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 2 [Ring of Gix](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRing%5D+%5Bof%5D+%5BGix%5D) 2 [Starstorm](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 3 [Tectonic Instability](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTectonic%5D+%5BInstability%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040401000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Reef)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Howling+Mine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Howling+Mine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rishadan+Port)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%27s+Helix)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rishadan Port";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Reef";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Compulsion";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fireball";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Howling Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Icy Manipulator";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Flare";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mind Over Matter";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mishra's Helix";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Psychic Venom";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ring of Gix";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Starstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Tectonic Instability";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_cursed_cursed_cursed_land">
+<h2>The Cursed, Cursed, Cursed Land</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D">Fireball</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D">Starstorm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D">Howling Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D">Icy Manipulator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D">Mishra's Helix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRing%5D+%5Bof%5D+%5BGix%5D">Ring of Gix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (15)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D">Compulsion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BFlare%5D">Mana Flare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D">Mind Over Matter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BVenom%5D">Psychic Venom</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTectonic%5D+%5BInstability%5D">Tectonic Instability</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D">Rishadan Port</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Curse+of+Nazir">Curse of Nazir</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The deck is pretty simple: Find a [Curse of Nazi](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Nazi)r, play it, then start tapping away. One Curse plus one Icy/Ring/Port/Helix equals a destroyed land a turn; add another Icy/Ring/Port/Helix and you'll blow up lands at a faster rate than they can be produced. With Curse in place, [Tectonic Instability](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Instability) locks your opponent's land count. Of course, instead of tapping a Cursed land to blow it up, you can tap a [Psychic Venom](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Venom)ed land to deal damage. The only other victory condition (besides your opponent quitting in frustration) involves using the Curse on your own land. After your opponent's been immobilized for a while, tap your Cursed land for double mana (or triple, with [Mana Flare](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Flare) out), move the Curse to your next land, tap it, and so on to cascade your way to a giant [Fireball](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball). Landslide!
 
@@ -340,125 +248,74 @@ What can we do with [Teferi's Domain](https://web.archive.org/web/20040401000000
 
 2) Play with permanents with leaves-play effects. They'll all gain phasing, which means you'll repeatedly get whatever leaves-play benefit they have in store. (Remember that phasing out triggers leaves-play effects, but phasing in doesn't trigger comes-into-play effects.) This interaction has already been exploited in [Wormfang Manta](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wormfang+Manta)-[Teferi's Curse](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Curse) decks, but it can certainly be used here too. I also chose to use [Laquatus's Champion](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Laquatus%27s+Champion) and [Soul Scourge](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Scourge) to gain life, [Thalakos Seer](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalakos+Seer) to draw cards, [Phyrexian Bloodstock](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Bloodstock) to take care of any white creatures lurking about, [Funeral March](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Funeral+March) to repeatedly Edict my opponent, and [Sundering Titan](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan) to blow up basic lands. In fact, I didn't include any basic lands in my deck so I'd be immune to the Titan's Sundering.
 
-#### Domain of the Game
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-3 [Breezekeeper](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreezekeeper%5D) 1 [Laquatus's Champion](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BChampion%5D) 3 [Merfolk Raiders](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BRaiders%5D) 1 [Phyrexian Bloodstock](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BBloodstock%5D) 3 [Shimmering Efreet](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BEfreet%5D) 3 [Soul Scourge](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BScourge%5D) 1 [Sundering Titan](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundering%5D+%5BTitan%5D) 3 [Teferi's Drake](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BDrake%5D) 4 [Thalakos Seer](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BSeer%5D) 1 [Wormfang Manta](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BManta%5D) 
-
-##### Sorcery (1)
-
-1 [Demonic Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-##### Instant (1)
-
-1 [Vampiric Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### Artifact (4)
-
-4 [Sapphire Medallion](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSapphire%5D+%5BMedallion%5D) 
-
-##### Enchantment (3)
-
-3 [Funeral March](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuneral%5D+%5BMarch%5D) 
-
-##### Land (24)
-
-1 [Crosis's Catacombs](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCatacombs%5D) 4 [Darkwater Catacombs](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D) 1 [Dromar's Cavern](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 4 [Salt Marsh](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 2 [Teferi's Isle](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BIsle%5D) 4 [Underground River](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 
-
-##### Other (4)
-
-4 Teferi's Domain 
-
-60 Cards 
-
-##### Blue (17)
-
-3 [Breezekeeper](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreezekeeper%5D) 3 [Merfolk Raiders](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BRaiders%5D) 3 [Shimmering Efreet](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BEfreet%5D) 3 [Teferi's Drake](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BDrake%5D) 4 [Thalakos Seer](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BSeer%5D) 1 [Wormfang Manta](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BManta%5D) 
-
-##### Black (10)
-
-1 [Laquatus's Champion](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BChampion%5D) 1 [Phyrexian Bloodstock](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BBloodstock%5D) 3 [Soul Scourge](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BScourge%5D) 1 [Demonic Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 3 [Funeral March](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuneral%5D+%5BMarch%5D) 1 [Vampiric Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### Colorless (33)
-
-1 [Crosis's Catacombs](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCatacombs%5D) 4 [Darkwater Catacombs](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D) 1 [Dromar's Cavern](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 4 [Salt Marsh](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 2 [Teferi's Isle](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BIsle%5D) 4 [Underground River](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 1 [Sundering Titan](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundering%5D+%5BTitan%5D) 4 [Sapphire Medallion](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSapphire%5D+%5BMedallion%5D) 4 Teferi's Domain 
-
-60 Cards 
-
-##### 1 (1)
-
-1 [Vampiric Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### 2 (12)
-
-3 [Merfolk Raiders](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BRaiders%5D) 4 [Thalakos Seer](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BSeer%5D) 1 [Demonic Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 4 [Sapphire Medallion](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSapphire%5D+%5BMedallion%5D) 
-
-##### 3 (9)
-
-3 [Shimmering Efreet](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BEfreet%5D) 3 [Teferi's Drake](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BDrake%5D) 3 [Funeral March](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuneral%5D+%5BMarch%5D) 
-
-##### 4 (3)
-
-3 [Breezekeeper](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreezekeeper%5D) 
-
-##### 5 (4)
-
-1 [Phyrexian Bloodstock](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BBloodstock%5D) 3 [Soul Scourge](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BScourge%5D) 
-
-##### 6 (1)
-
-1 [Laquatus's Champion](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BChampion%5D) 
-
-##### 7 (1)
-
-1 [Wormfang Manta](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BManta%5D) 
-
-##### 8 (1)
-
-1 [Sundering Titan](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundering%5D+%5BTitan%5D) 
-
-32 Cards 
-
-##### Common (28)
-
-4 [Seat of the Synod](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 3 [Breezekeeper](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreezekeeper%5D) 3 [Merfolk Raiders](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BRaiders%5D) 1 [Phyrexian Bloodstock](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BBloodstock%5D) 3 [Soul Scourge](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BScourge%5D) 3 [Teferi's Drake](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BDrake%5D) 4 [Thalakos Seer](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BSeer%5D) 3 [Funeral March](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuneral%5D+%5BMarch%5D) 4 Teferi's Domain 
-
-##### Uncommon (13)
-
-1 [Crosis's Catacombs](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCatacombs%5D) 1 [Dromar's Cavern](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 4 [Salt Marsh](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 3 [Shimmering Efreet](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BEfreet%5D) 
-
-##### Rare (17)
-
-4 [Darkwater Catacombs](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D) 2 [Teferi's Isle](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BIsle%5D) 4 [Underground River](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 1 [Laquatus's Champion](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BChampion%5D) 1 [Sundering Titan](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundering%5D+%5BTitan%5D) 1 [Wormfang Manta](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BManta%5D) 4 [Sapphire Medallion](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSapphire%5D+%5BMedallion%5D) 
-
-##### Mythic (2)
-
-1 [Demonic Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 1 [Vampiric Tutor](https://web.archive.org/web/20040401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crosis%27s+Catacombs)
-
-[Deal Another Hand](https://web.archive.org/web/20040401000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Bloodstock)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Salt+Marsh)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lonely+Sandbar)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Salt+Marsh)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thalakos+Seer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+River)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+River)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crosis's Catacombs";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Darkwater Catacombs";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dromar's Cavern";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Salt Marsh";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seat of the Synod";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Teferi's Isle";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underground River";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Breezekeeper";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Laquatus's Champion";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Merfolk Raiders";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Phyrexian Bloodstock";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shimmering Efreet";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Soul Scourge";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sundering Titan";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Teferi's Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thalakos Seer";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wormfang Manta";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Funeral March";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sapphire Medallion";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vampiric Tutor";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="domain_of_the_game">
+<h2>Domain of the Game</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreezekeeper%5D">Breezekeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BChampion%5D">Laquatus's Champion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BRaiders%5D">Merfolk Raiders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BBloodstock%5D">Phyrexian Bloodstock</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BEfreet%5D">Shimmering Efreet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BScourge%5D">Soul Scourge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundering%5D+%5BTitan%5D">Sundering Titan</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BDrake%5D">Teferi's Drake</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BSeer%5D">Thalakos Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BManta%5D">Wormfang Manta</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D">Demonic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D">Vampiric Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSapphire%5D+%5BMedallion%5D">Sapphire Medallion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuneral%5D+%5BMarch%5D">Funeral March</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCatacombs%5D">Crosis's Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D">Darkwater Catacombs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D">Dromar's Cavern</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D">Salt Marsh</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D">Seat of the Synod</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BIsle%5D">Teferi's Isle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teferi%27s+Domain">Teferi's Domain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The Black Box is closed, the tumblers have been spun, and my fingerprints have been wiped off. As long as there's no written record anywhere of my scandalous actions (and what are the odds I'd publicly confess?), I don't think I'll be on the hook for umpteen thousands of dollars. Whew!
 

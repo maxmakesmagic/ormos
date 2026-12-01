@@ -68,119 +68,90 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### Jan Schmidt's Blue-White Aggro
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Blinding Mage](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 2 [Griffin Sentinel](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BSentinel%5D) 1 [Guardian Seraph](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5BSeraph%5D) 1 [Illusionary Servant](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionary%5D+%5BServant%5D) 2 [Merfolk Looter](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 2 [Siege Mastodon](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BMastodon%5D) 1 [Silvercoat Lion](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvercoat%5D+%5BLion%5D) 1 [Stormfront Pegasus](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 1 [Wall of Frost](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 1 [Wind Drake](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind%5D+%5BDrake%5D) 
-
-##### Sorcery (3)
-
-3 [Divination](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 
-
-##### Instant (3)
-
-1 [Divine Verdict](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BVerdict%5D) 1 [Essence Scatter](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 1 [Safe Passage](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 
-
-##### Artifact (1)
-
-1 [Magebane Armor](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagebane%5D+%5BArmor%5D) 
-
-##### Enchantment (2)
-
-1 [Ice Cage](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 1 [Pacifism](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 
-
-##### Land (18)
-
-1 [Gargoyle Castle](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BCastle%5D) 1 [Glacial Fortress](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 8 [Island](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Plains](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### Sideboard (18)
-
-2 [Bountiful Harvest](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBountiful%5D+%5BHarvest%5D) 1 [Bramble Creeper](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BCreeper%5D) 1 [Burst of Speed](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5Bof%5D+%5BSpeed%5D) 2 [Disorient](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisorient%5D) 1 [Elite Vanguard](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BVanguard%5D) 1 [Goblin Piker](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPiker%5D) 1 [Lava Axe](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 1 [Lifelink](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifelink%5D) 1 [Rampant Growth](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 1 [Serpent of the Endless Sea](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5Bof%5D+%5Bthe%5D+%5BEndless%5D+%5BSea%5D) 1 [Solemn Offering](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BOffering%5D) 1 [Soul Bleed](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BBleed%5D) 1 [Spellbook](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D) 1 [Unsummon](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Wall of Faith](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFaith%5D) 1 [Yawning Fissure](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawning%5D+%5BFissure%5D) 
-
-##### White (15)
-
-1 [Blinding Mage](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 2 [Griffin Sentinel](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BSentinel%5D) 1 [Guardian Seraph](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5BSeraph%5D) 2 [Siege Mastodon](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BMastodon%5D) 1 [Silvercoat Lion](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvercoat%5D+%5BLion%5D) 1 [Stormfront Pegasus](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 1 [Divine Verdict](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BVerdict%5D) 1 [Pacifism](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Safe Passage](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 1 [Elite Vanguard](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BVanguard%5D) 1 [Lifelink](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifelink%5D) 1 [Solemn Offering](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BOffering%5D) 1 [Wall of Faith](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFaith%5D) 
-
-##### Blue (14)
-
-1 [Illusionary Servant](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionary%5D+%5BServant%5D) 2 [Merfolk Looter](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 1 [Wall of Frost](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 1 [Wind Drake](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind%5D+%5BDrake%5D) 3 [Divination](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Essence Scatter](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 1 [Ice Cage](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 2 [Disorient](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisorient%5D) 1 [Serpent of the Endless Sea](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5Bof%5D+%5Bthe%5D+%5BEndless%5D+%5BSea%5D) 1 [Unsummon](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 
-
-##### Black (1)
-
-1 [Soul Bleed](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BBleed%5D) 
-
-##### Red (4)
-
-1 [Burst of Speed](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5Bof%5D+%5BSpeed%5D) 1 [Goblin Piker](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPiker%5D) 1 [Lava Axe](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 1 [Yawning Fissure](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawning%5D+%5BFissure%5D) 
-
-##### Green (4)
-
-2 [Bountiful Harvest](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBountiful%5D+%5BHarvest%5D) 1 [Bramble Creeper](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BCreeper%5D) 1 [Rampant Growth](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### Colorless (20)
-
-1 [Gargoyle Castle](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BCastle%5D) 1 [Glacial Fortress](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 8 [Island](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Plains](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Magebane Armor](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagebane%5D+%5BArmor%5D) 1 [Spellbook](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D) 
-
-58 Cards 
-
-##### 1 (4)
-
-1 [Burst of Speed](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5Bof%5D+%5BSpeed%5D) 1 [Elite Vanguard](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BVanguard%5D) 1 [Lifelink](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifelink%5D) 1 [Unsummon](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 
-
-##### 2 (10)
-
-1 [Blinding Mage](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 2 [Merfolk Looter](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 1 [Silvercoat Lion](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvercoat%5D+%5BLion%5D) 1 [Stormfront Pegasus](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 1 [Essence Scatter](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 1 [Ice Cage](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 1 [Pacifism](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Goblin Piker](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPiker%5D) 1 [Rampant Growth](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### 3 (12)
-
-2 [Griffin Sentinel](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BSentinel%5D) 1 [Illusionary Servant](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionary%5D+%5BServant%5D) 1 [Wall of Frost](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 1 [Wind Drake](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind%5D+%5BDrake%5D) 3 [Divination](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Magebane Armor](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagebane%5D+%5BArmor%5D) 1 [Safe Passage](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 1 [Solemn Offering](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BOffering%5D) 1 [Soul Bleed](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BBleed%5D) 
-
-##### 4 (5)
-
-1 [Guardian Seraph](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5BSeraph%5D) 1 [Divine Verdict](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BVerdict%5D) 2 [Disorient](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisorient%5D) 1 [Wall of Faith](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFaith%5D) 
-
-##### 5 (8)
-
-2 [Siege Mastodon](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BMastodon%5D) 2 [Bountiful Harvest](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBountiful%5D+%5BHarvest%5D) 1 [Bramble Creeper](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BCreeper%5D) 1 [Lava Axe](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 1 [Serpent of the Endless Sea](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5Bof%5D+%5Bthe%5D+%5BEndless%5D+%5BSea%5D) 1 [Yawning Fissure](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawning%5D+%5BFissure%5D) 
-
-39 Cards 
-
-##### Common (50)
-
-8 [Island](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Plains](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Blinding Mage](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 2 [Griffin Sentinel](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BSentinel%5D) 1 [Illusionary Servant](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionary%5D+%5BServant%5D) 2 [Merfolk Looter](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D) 2 [Siege Mastodon](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BMastodon%5D) 1 [Silvercoat Lion](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvercoat%5D+%5BLion%5D) 1 [Stormfront Pegasus](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 1 [Wind Drake](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind%5D+%5BDrake%5D) 3 [Divination](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Divine Verdict](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BVerdict%5D) 1 [Essence Scatter](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 1 [Ice Cage](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 1 [Safe Passage](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 2 [Bountiful Harvest](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBountiful%5D+%5BHarvest%5D) 1 [Bramble Creeper](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BCreeper%5D) 1 [Burst of Speed](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5Bof%5D+%5BSpeed%5D) 2 [Disorient](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisorient%5D) 1 [Goblin Piker](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPiker%5D) 1 [Lava Axe](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 1 [Lifelink](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifelink%5D) 1 [Rampant Growth](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 1 [Serpent of the Endless Sea](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5Bof%5D+%5Bthe%5D+%5BEndless%5D+%5BSea%5D) 1 [Solemn Offering](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BOffering%5D) 1 [Soul Bleed](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BBleed%5D) 1 [Unsummon](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Wall of Faith](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFaith%5D) 1 [Yawning Fissure](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawning%5D+%5BFissure%5D) 
-
-##### Uncommon (4)
-
-1 [Wall of Frost](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 1 [Pacifism](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Elite Vanguard](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BVanguard%5D) 1 [Spellbook](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D) 
-
-##### Rare (4)
-
-1 [Gargoyle Castle](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BCastle%5D) 1 [Glacial Fortress](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 1 [Guardian Seraph](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5BSeraph%5D) 1 [Magebane Armor](https://web.archive.org/web/20090915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagebane%5D+%5BArmor%5D) 
-
-58 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gargoyle+Castle)
-
-[Deal Another Hand](https://web.archive.org/web/20090915000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Essence+Scatter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ice+Cage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Griffin+Sentinel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silvercoat+Lion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Frost)
+<section class="archive-deck" data-deck id="jan_schmidts_blue-white_aggro">
+<h2>Jan Schmidt's Blue-White Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D">Blinding Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BSentinel%5D">Griffin Sentinel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5BSeraph%5D">Guardian Seraph</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionary%5D+%5BServant%5D">Illusionary Servant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BLooter%5D">Merfolk Looter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BMastodon%5D">Siege Mastodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvercoat%5D+%5BLion%5D">Silvercoat Lion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D">Stormfront Pegasus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D">Wall of Frost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind%5D+%5BDrake%5D">Wind Drake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D">Divination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BVerdict%5D">Divine Verdict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D">Essence Scatter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D">Safe Passage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagebane%5D+%5BArmor%5D">Magebane Armor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D">Ice Cage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D">Pacifism</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BCastle%5D">Gargoyle Castle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D">Glacial Fortress</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (18)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBountiful%5D+%5BHarvest%5D">Bountiful Harvest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BCreeper%5D">Bramble Creeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5Bof%5D+%5BSpeed%5D">Burst of Speed</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisorient%5D">Disorient</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BVanguard%5D">Elite Vanguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPiker%5D">Goblin Piker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D">Lava Axe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifelink%5D">Lifelink</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5Bof%5D+%5Bthe%5D+%5BEndless%5D+%5BSea%5D">Serpent of the Endless Sea</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BOffering%5D">Solemn Offering</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BBleed%5D">Soul Bleed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D">Spellbook</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D">Unsummon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFaith%5D">Wall of Faith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawning%5D+%5BFissure%5D">Yawning Fissure</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

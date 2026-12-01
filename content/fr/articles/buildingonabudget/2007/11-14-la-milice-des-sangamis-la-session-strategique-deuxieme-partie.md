@@ -825,7 +825,44 @@ Et ma réponse ? La sélection des bonnes soixante cartes de tout deck **Magic**
 
 Ces quatre pierres angulaires d’une stratégie agressive sont toutes interdépendantes — vous ne pouvez pas en prendre une en compte sans les autres. La *Courbe* fait référence au coût en mana de vos cartes, et rend certaine votre capacité à maximiser l’utilisation de votre mana à tous les tours. La *Synergie* est le fait d’avoir vos cartes fonctionnant bien ensemble. La *Densité des menaces* signifie avoir assez de menaces pour tuer votre adversaire, et la *Sélection des menaces* d’être sûr que vous avez les *bonnes* menaces. Jetons un œil à chacune d’entre elles une à une en utilisant le deck final de la semaine dernière, et voyons ensuite pourquoi il est important pour un deck agressif victorieux d’avoir ces quatre concepts fonctionnant en harmonie. 
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Milice des sangamis 4</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20071114000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb138,0&amp;decknum=5"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20071114000000/http://www.wizards.com/magic/decks/buildingonabudget/bb137_KithkinMilitia4.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>24 &#10;                            <a>Plains</a><br><hr>24 lands</td>&#10;<td>1 &#10;                            <a>Cenn's Heir</a><br>4 &#10;                            <a>Cloudgoat Ranger</a><br>4 &#10;                            <a>Goldmeadow Harrier</a><br>4 &#10;                            <a>Goldmeadow Stalwart</a><br>2 &#10;                            <a>Kithkin Greatheart</a><br>4 &#10;                            <a>Knight of Meadowgrain</a><br>1 &#10;                            <a>Thoughtweft Trio</a><br>4 &#10;                            <a>Wizened Cenn</a><br><hr>24 creatures</td>&#10;<td>2 &#10;                            <a>Crib Swap</a><br>3 &#10;                            <a>Glorious Anthem</a><br>4 &#10;                            <a>Oblivion Ring</a><br>3 &#10;                            <a>Surge of Thoughtweft</a><br><hr>12 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Milice des sangamis 4</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cenn%27s+Heir">Cenn's Heir</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudgoat+Ranger">Cloudgoat Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goldmeadow+Harrier">Goldmeadow Harrier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goldmeadow+Stalwart">Goldmeadow Stalwart</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kithkin+Greatheart">Kithkin Greatheart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Knight+of+Meadowgrain">Knight of Meadowgrain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtweft+Trio">Thoughtweft Trio</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wizened+Cenn">Wizened Cenn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crib+Swap">Crib Swap</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glorious+Anthem">Glorious Anthem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oblivion+Ring">Oblivion Ring</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surge+of+Thoughtweft">Surge of Thoughtweft</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### La courbe
 
@@ -854,7 +891,42 @@ Ce qui m’amène droit à la densité et à la sélection des menaces.
 
 La densité des menaces vous permet d’être certains d’avoir assez de menaces dans votre deck pour maintenir la pression sur votre adversaire. Dans mon deck sangami, j’avais vingt-quatre cartes qui pouvaient infliger des blessures à mon adversaire (qui toutes, dans ce cas, s’avérèrent être des créatures). Les menaces peuvent être tout ce qui tue votre adversaire. Les blessures directes (Disintegrate (Désintégration), Incinerate (Incinération)), la meule (Millstone (Meule), Ambassador Laquatus (Ambassadeur Laquatus)), les créatures (Goldmeadow Stalwart (Orprairien vigoureux), Cloudgoat Ranger (Ranger à la chèvre des nues)) — aussi longtemps que cela vous permet activement de gagner la partie, c’est une menace. Imaginez le deck sangami suivant : 
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Densité des menaces</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20071114000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb138,0&amp;decknum=6"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20071114000000/http://www.wizards.com/magic/decks/buildingonabudget/bb138_threatdense.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>20 &#10;                            <a>Plains</a><br>4 &#10;                            <a>Windbrisk Heights</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Celestial Crusader</a><br>4 &#10;                            <a>Wizened Cenn</a><br><hr>8 creatures</td>&#10;<td>4 &#10;                            <a>Crib Swap</a><br>4 &#10;                            <a>Dolmen Gate</a><br>4 &#10;                            <a>Glorious Anthem</a><br>4 &#10;                            <a>Loxodon Warhammer</a><br>4 &#10;                            <a>Militia's Pride</a><br>4 &#10;                            <a>Oblivion Ring</a><br>4 &#10;                            <a>Surge of Thoughtweft</a><br><hr>28 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Densité des menaces</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windbrisk+Heights">Windbrisk Heights</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Celestial+Crusader">Celestial Crusader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wizened+Cenn">Wizened Cenn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crib+Swap">Crib Swap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dolmen+Gate">Dolmen Gate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glorious+Anthem">Glorious Anthem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Warhammer">Loxodon Warhammer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Militia%27s+Pride">Militia's Pride</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oblivion+Ring">Oblivion Ring</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surge+of+Thoughtweft">Surge of Thoughtweft</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Le deck ci-dessus a une tonne de moyens d’empêcher les créatures de mourir, d’améliorer les créatures, de rendre les créatures plus grosses, de retirer des menaces, et de créer des créatures additionnelles... Aussi longtemps qu’il pioche l’une de ses huit menaces ! Oui, une Wizened Cenn (Cenn ratatinée) peut être une créature 6/4 piétinante avec le lien de vie qui ne peut pas être blessée en attaque et crée des sangamis 3/3 lorsqu’elle attaque grâce à une double Glorious Anthem (Antienne glorieuse) et une Militia’s Pride (Fierté de la milice). Il est aussi possible que votre adversaire pioche deux Terrors (Terreur), tue les deux seules menaces que vous piochez en une partie donnée (avec seulement huit menaces en soixante cartes, ce n’est pas pousser — en piocher deux en une partie), et vous faire perdre. 
 
@@ -866,9 +938,51 @@ La sélection des menaces est exactement ce qu’elle a l’air d’être — le
 
 Imaginez les deux decks suivants, à titre d’exemple :
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Le deck Écuyer</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20071114000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb138,0&amp;decknum=7"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>20 &#10;                            <a>Plains</a><br><hr>20 lands</td>&#10;<td>40 &#10;                            <a>Squire</a><br><hr>40 creatures</td>&#10;<td>&#10;<hr>0 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Le deck Écuyer</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>20 lands</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>40 creatures</h4>
+<ul>
+<li data-quantity="40"><span class="archive-deck-quantity">40</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squire">Squire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Le deck Terreur</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20071114000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb138,0&amp;decknum=8"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>20 &#10;                            <a>Swamp</a><br><hr>20 lands</td>&#10;<td>40 &#10;                            <a>Terror</a><br><hr>40 creatures</td>&#10;<td>&#10;<hr>0 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Le deck Terreur</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>20 lands</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>40 creatures</h4>
+<ul>
+<li data-quantity="40"><span class="archive-deck-quantity">40</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terror">Terror</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Un deck a quarante Squires (Écuyer), et l’autre deck quarante Terrors (Terreur). Mis à part être des decks ayant l’air terriblement ennuyeux, ils sont presque parfaitement équilibrés. Dans certaines parties, le joueur de Squire (Écuyer) piochera plus de Squires (Écuyer) que le joueur de Terror (Terreur) ne piochera de Terrors (Terreur), et sera capable d’avoir une nuée victorieuse. Dans d’autres parties, le joueur de Terror (Terreur) piochera moins de terrains que le joueur de Squire (Écuyer) et aura plus de Terrors (Terreur) tôt, et la partie s’abaissera à arriver au bout des decks. Dans les deux cas, les deux decks sont aussi génériques que possible, et aucun joueur n’a un avantage clair sur l’autre.
 

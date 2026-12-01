@@ -98,130 +98,89 @@ It was a decision that came with some consequences. Lax was forced to cut the [A
 
 "I'd give it a 7 or an 8," he said. "I passed too many Shipwreck Siren to be sure, but I'm pretty happy with this and I think it's good enough."
 
-#### Ari Lax, White-Black Scholar
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Cavalry Pegasus](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavalry%5D+%5BPegasus%5D) 4 [Scholar of Athreos](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScholar%5D+%5Bof%5D+%5BAthreos%5D) 1 [Soldier of the Pantheon](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 1 [Baleful Eidolon](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BEidolon%5D) 1 [God-Favored General](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Favored%5D+%5BGeneral%5D) 1 [Nyxborn Shieldmate](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 2 [Akroan Mastiff](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BMastiff%5D) 1 [Harvestguard Alseids](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvestguard%5D+%5BAlseids%5D) 1 [Nyx-Fleece Ram](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx-Fleece%5D+%5BRam%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 1 [Sightless Brawler](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSightless%5D+%5BBrawler%5D) 1 [Skyspear Cavalry](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyspear%5D+%5BCavalry%5D) 
-
-##### Sorcery (1)
-
-1 [Asphyxiate](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsphyxiate%5D) 
-
-##### Instant (2)
-
-1 [Dauntless Onslaught](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BOnslaught%5D) 1 [Gods Willing](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 
-
-##### Artifact (1)
-
-1 [Spear of Heliod](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpear%5D+%5Bof%5D+%5BHeliod%5D) 
-
-##### Enchantment (3)
-
-1 [Scourgemark](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourgemark%5D) 1 [Armament of Nyx](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5Bof%5D+%5BNyx%5D) 1 [Aspect of Gorgon](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BGorgon%5D) 
-
-##### Land (17)
-
-9 [Plains](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Sideboard (19)
-
-1 [Decorated Griffin](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecorated%5D+%5BGriffin%5D) 1 [Ray of Dissolution](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D) 1 [Lost in a Labyrinth](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5Bin%5D+%5Ba%5D+%5BLabyrinth%5D) 1 [Ephara's Enlightenment](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara%5D+%5BEnlightenment%5D) 1 [Siren of the Silent Song](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5Bof%5D+%5Bthe%5D+%5BSilent%5D+%5BSong%5D) 1 [Akroan Skyguard](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 1 [Plea for Guidance](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlea%5D+%5Bfor%5D+%5BGuidance%5D) 2 [Divination](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Evanescent Intellect](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvanescent%5D+%5BIntellect%5D) 1 [Fated Infatuation](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BInfatuation%5D) 1 [Sphinx's Disciple](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BDisciple%5D) 1 [Sudden Storm](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 1 [Aspect of Hydra](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 1 [Lagonna-Band Trailblazer](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLagonna-Band%5D+%5BTrailblazer%5D) 1 [Mortal Obstinacy](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BObstinacy%5D) 1 [Scourge of Fleets](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BFleets%5D) 1 [Lightning Diadem](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BDiadem%5D) 1 [Spite of Mogis](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpite%5D+%5Bof%5D+%5BMogis%5D) 
-
-##### White (25)
-
-1 [Cavalry Pegasus](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavalry%5D+%5BPegasus%5D) 1 [Dauntless Onslaught](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BOnslaught%5D) 1 [Gods Willing](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 4 [Scholar of Athreos](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScholar%5D+%5Bof%5D+%5BAthreos%5D) 1 [Soldier of the Pantheon](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 1 [Spear of Heliod](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpear%5D+%5Bof%5D+%5BHeliod%5D) 1 [God-Favored General](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Favored%5D+%5BGeneral%5D) 1 [Nyxborn Shieldmate](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 2 [Akroan Mastiff](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BMastiff%5D) 1 [Armament of Nyx](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5Bof%5D+%5BNyx%5D) 1 [Harvestguard Alseids](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvestguard%5D+%5BAlseids%5D) 1 [Nyx-Fleece Ram](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx-Fleece%5D+%5BRam%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 1 [Sightless Brawler](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSightless%5D+%5BBrawler%5D) 1 [Skyspear Cavalry](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyspear%5D+%5BCavalry%5D) 1 [Decorated Griffin](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecorated%5D+%5BGriffin%5D) 1 [Ray of Dissolution](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D) 1 [Akroan Skyguard](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 1 [Plea for Guidance](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlea%5D+%5Bfor%5D+%5BGuidance%5D) 1 [Lagonna-Band Trailblazer](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLagonna-Band%5D+%5BTrailblazer%5D) 1 [Mortal Obstinacy](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BObstinacy%5D) 
-
-##### Blue (8)
-
-1 [Lost in a Labyrinth](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5Bin%5D+%5Ba%5D+%5BLabyrinth%5D) 2 [Divination](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Evanescent Intellect](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvanescent%5D+%5BIntellect%5D) 1 [Fated Infatuation](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BInfatuation%5D) 1 [Sphinx's Disciple](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BDisciple%5D) 1 [Sudden Storm](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 1 [Scourge of Fleets](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BFleets%5D) 
-
-##### Black (4)
-
-1 [Baleful Eidolon](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BEidolon%5D) 1 [Scourgemark](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourgemark%5D) 1 [Asphyxiate](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsphyxiate%5D) 1 [Aspect of Gorgon](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BGorgon%5D) 
-
-##### Red (2)
-
-1 [Lightning Diadem](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BDiadem%5D) 1 [Spite of Mogis](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpite%5D+%5Bof%5D+%5BMogis%5D) 
-
-##### Green (1)
-
-1 [Aspect of Hydra](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 
-
-##### Multi colored (2)
-
-1 [Ephara's Enlightenment](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara%5D+%5BEnlightenment%5D) 1 [Siren of the Silent Song](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5Bof%5D+%5Bthe%5D+%5BSilent%5D+%5BSong%5D) 
-
-##### Colorless (17)
-
-9 [Plains](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-59 Cards 
-
-##### 1 (9)
-
-1 [Gods Willing](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 1 [Soldier of the Pantheon](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 1 [Nyxborn Shieldmate](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 1 [Lost in a Labyrinth](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5Bin%5D+%5Ba%5D+%5BLabyrinth%5D) 1 [Evanescent Intellect](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvanescent%5D+%5BIntellect%5D) 1 [Aspect of Hydra](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 1 [Lagonna-Band Trailblazer](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLagonna-Band%5D+%5BTrailblazer%5D) 1 [Mortal Obstinacy](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BObstinacy%5D) 1 [Spite of Mogis](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpite%5D+%5Bof%5D+%5BMogis%5D) 
-
-##### 2 (8)
-
-1 [Cavalry Pegasus](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavalry%5D+%5BPegasus%5D) 1 [Baleful Eidolon](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BEidolon%5D) 1 [Scourgemark](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourgemark%5D) 1 [God-Favored General](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Favored%5D+%5BGeneral%5D) 1 [Nyx-Fleece Ram](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx-Fleece%5D+%5BRam%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 1 [Sightless Brawler](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSightless%5D+%5BBrawler%5D) 1 [Akroan Skyguard](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 
-
-##### 3 (16)
-
-1 [Dauntless Onslaught](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BOnslaught%5D) 4 [Scholar of Athreos](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScholar%5D+%5Bof%5D+%5BAthreos%5D) 1 [Spear of Heliod](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpear%5D+%5Bof%5D+%5BHeliod%5D) 1 [Asphyxiate](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsphyxiate%5D) 1 [Armament of Nyx](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5Bof%5D+%5BNyx%5D) 1 [Harvestguard Alseids](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvestguard%5D+%5BAlseids%5D) 1 [Aspect of Gorgon](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BGorgon%5D) 1 [Ray of Dissolution](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D) 1 [Ephara's Enlightenment](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara%5D+%5BEnlightenment%5D) 1 [Siren of the Silent Song](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5Bof%5D+%5Bthe%5D+%5BSilent%5D+%5BSong%5D) 2 [Divination](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Fated Infatuation](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BInfatuation%5D) 
-
-##### 4 (3)
-
-2 [Akroan Mastiff](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BMastiff%5D) 1 [Sudden Storm](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 
-
-##### 5 (3)
-
-1 [Skyspear Cavalry](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyspear%5D+%5BCavalry%5D) 1 [Decorated Griffin](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecorated%5D+%5BGriffin%5D) 1 [Sphinx's Disciple](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BDisciple%5D) 
-
-##### 6 (2)
-
-1 [Plea for Guidance](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlea%5D+%5Bfor%5D+%5BGuidance%5D) 1 [Lightning Diadem](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BDiadem%5D) 
-
-##### 7 (1)
-
-1 [Scourge of Fleets](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BFleets%5D) 
-
-42 Cards 
-
-##### Common (44)
-
-9 [Plains](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Cavalry Pegasus](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavalry%5D+%5BPegasus%5D) 4 [Scholar of Athreos](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScholar%5D+%5Bof%5D+%5BAthreos%5D) 1 [Baleful Eidolon](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BEidolon%5D) 1 [Scourgemark](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourgemark%5D) 1 [Nyxborn Shieldmate](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 1 [Asphyxiate](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsphyxiate%5D) 2 [Akroan Mastiff](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BMastiff%5D) 1 [Armament of Nyx](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5Bof%5D+%5BNyx%5D) 1 [Harvestguard Alseids](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvestguard%5D+%5BAlseids%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 1 [Aspect of Gorgon](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BGorgon%5D) 1 [Ray of Dissolution](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D) 1 [Lost in a Labyrinth](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5Bin%5D+%5Ba%5D+%5BLabyrinth%5D) 1 [Akroan Skyguard](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 2 [Divination](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Evanescent Intellect](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvanescent%5D+%5BIntellect%5D) 1 [Sphinx's Disciple](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BDisciple%5D) 1 [Sudden Storm](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 1 [Aspect of Hydra](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 1 [Lagonna-Band Trailblazer](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLagonna-Band%5D+%5BTrailblazer%5D) 1 [Mortal Obstinacy](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BObstinacy%5D) 1 [Lightning Diadem](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BDiadem%5D) 
-
-##### Uncommon (9)
-
-1 [Dauntless Onslaught](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BOnslaught%5D) 1 [God-Favored General](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Favored%5D+%5BGeneral%5D) 1 [Nyx-Fleece Ram](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx-Fleece%5D+%5BRam%5D) 1 [Sightless Brawler](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSightless%5D+%5BBrawler%5D) 1 [Skyspear Cavalry](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyspear%5D+%5BCavalry%5D) 1 [Decorated Griffin](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecorated%5D+%5BGriffin%5D) 1 [Ephara's Enlightenment](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara%5D+%5BEnlightenment%5D) 1 [Siren of the Silent Song](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5Bof%5D+%5Bthe%5D+%5BSilent%5D+%5BSong%5D) 1 [Spite of Mogis](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpite%5D+%5Bof%5D+%5BMogis%5D) 
-
-##### Rare (6)
-
-1 [Gods Willing](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 1 [Soldier of the Pantheon](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 1 [Spear of Heliod](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpear%5D+%5Bof%5D+%5BHeliod%5D) 1 [Plea for Guidance](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlea%5D+%5Bfor%5D+%5BGuidance%5D) 1 [Fated Infatuation](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BInfatuation%5D) 1 [Scourge of Fleets](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BFleets%5D) 
-
-59 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20140629000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armament+of+Nyx)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Baleful+Eidolon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aspect+of+Gorgon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nyx-Fleece+Ram)
-
-a:39:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cavalry Pegasus";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Dauntless Onslaught";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gods Willing";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Scholar of Athreos";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Soldier of the Pantheon";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Spear of Heliod";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Baleful Eidolon";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Scourgemark";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"God-Favored General";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nyxborn Shieldmate";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Asphyxiate";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Akroan Mastiff";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Armament of Nyx";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Harvestguard Alseids";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nyx-Fleece Ram";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oreskos Swiftclaw";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sightless Brawler";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skyspear Cavalry";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aspect of Gorgon";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Decorated Griffin";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ray of Dissolution";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Lost in a Labyrinth";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Ephara's Enlightenment";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Siren of the Silent Song";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Akroan Skyguard";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Plea for Guidance";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Divination";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Evanescent Intellect";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fated Infatuation";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sphinx's Disciple";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sudden Storm";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aspect of Hydra";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Lagonna-Band Trailblazer";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mortal Obstinacy";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scourge of Fleets";s:22:"field\_card\_image\_front";a:0:{}}}i:37;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lightning Diadem";s:22:"field\_card\_image\_front";a:0:{}}}i:38;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spite of Mogis";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="ari_lax_white-black_scholar">
+<h2>Ari Lax, White-Black Scholar</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavalry%5D+%5BPegasus%5D">Cavalry Pegasus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScholar%5D+%5Bof%5D+%5BAthreos%5D">Scholar of Athreos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D">Soldier of the Pantheon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BEidolon%5D">Baleful Eidolon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Favored%5D+%5BGeneral%5D">God-Favored General</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D">Nyxborn Shieldmate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BMastiff%5D">Akroan Mastiff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvestguard%5D+%5BAlseids%5D">Harvestguard Alseids</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx-Fleece%5D+%5BRam%5D">Nyx-Fleece Ram</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D">Oreskos Swiftclaw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSightless%5D+%5BBrawler%5D">Sightless Brawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyspear%5D+%5BCavalry%5D">Skyspear Cavalry</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsphyxiate%5D">Asphyxiate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BOnslaught%5D">Dauntless Onslaught</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D">Gods Willing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpear%5D+%5Bof%5D+%5BHeliod%5D">Spear of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourgemark%5D">Scourgemark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5Bof%5D+%5BNyx%5D">Armament of Nyx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BGorgon%5D">Aspect of Gorgon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (19)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecorated%5D+%5BGriffin%5D">Decorated Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D">Ray of Dissolution</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5Bin%5D+%5Ba%5D+%5BLabyrinth%5D">Lost in a Labyrinth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara%5D+%5BEnlightenment%5D">Ephara's Enlightenment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5Bof%5D+%5Bthe%5D+%5BSilent%5D+%5BSong%5D">Siren of the Silent Song</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D">Akroan Skyguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlea%5D+%5Bfor%5D+%5BGuidance%5D">Plea for Guidance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D">Divination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvanescent%5D+%5BIntellect%5D">Evanescent Intellect</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BInfatuation%5D">Fated Infatuation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BDisciple%5D">Sphinx's Disciple</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D">Sudden Storm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D">Aspect of Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLagonna-Band%5D+%5BTrailblazer%5D">Lagonna-Band Trailblazer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BObstinacy%5D">Mortal Obstinacy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BFleets%5D">Scourge of Fleets</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BDiadem%5D">Lightning Diadem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpite%5D+%5Bof%5D+%5BMogis%5D">Spite of Mogis</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

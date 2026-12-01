@@ -85,105 +85,58 @@ But neither of those is the real broken Kiki-Jiki combo. I've been missing [Intr
 
 Infinite hasty creatures coming right up. Each time Kiki-Jiki makes a token creature, [Intruder Alarm](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm) untaps Kiki-Jiki so you can make another token creature. Isn't that clever? Isn't that innovative? No? Maybe it's because my new archenemy Mike Flores [broke that combo yesterday](https://web.archive.org/web/20040930000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf9). (Who decided my Combo Week column would be on Thursday, after everyone else already had their turn?!) Mike didn't build an entire deck using the combo, though, so I will. While my deck ideally wants to get the Alarm out to go with the Mirror Breaker, it focuses more on which creatures you can copy for fun and profit. Creatures with comes-into-play abilities are good. (Copy a [Merchant of Secrets](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merchant+of+Secrets) to draw a card.) Creatures with leaves-play abilities are good. (Copy a [Rukh Egg](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rukh+Egg) and you'll get a temporary 0/3 Egg token… and a permanent 4/4 Rukh token.) Creatures with both are very good. (Scott was partial to [Solemn Simulacrum](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum).) Since Kiki-Jiki grants its token creatures haste, even creatures with tap abilities are fine. If you have the legendary Goblin and [Daring Apprentice](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Apprentice) on the table, you can tap Kiki-Jiki to counter a spell. 
 
-#### Kiki-Jiki/Intruder Alarm
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-1 [Daring Apprentice](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BApprentice%5D) 2 [Gemini Engine](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemini%5D+%5BEngine%5D) 4 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 4 [Merchant of Secrets](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5Bof%5D+%5BSecrets%5D) 3 [Vulshok Sorcerer](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D) 1 [Rukh Egg](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRukh%5D+%5BEgg%5D) 4 [Solemn Simulacrum](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 1 [Triskelion](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 
-
-##### Instant (8)
-
-4 [Boomerang](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Artifact (4)
-
-4 [Wayfarer's Bauble](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Enchantment (4)
-
-4 [Intruder Alarm](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 
-
-##### Land (24)
-
-7 [Island](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [City of Brass](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 2 [Minamo, School at Water's Edge](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 4 [Mirrodin's Core](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 
-
-60 Cards 
-
-##### Blue (17)
-
-1 [Daring Apprentice](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BApprentice%5D) 4 [Merchant of Secrets](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5Bof%5D+%5BSecrets%5D) 4 [Boomerang](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Intruder Alarm](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Red (8)
-
-4 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 3 [Vulshok Sorcerer](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D) 1 [Rukh Egg](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRukh%5D+%5BEgg%5D) 
-
-##### Colorless (35)
-
-7 [Island](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [City of Brass](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 2 [Minamo, School at Water's Edge](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 4 [Mirrodin's Core](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 2 [Gemini Engine](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemini%5D+%5BEngine%5D) 4 [Solemn Simulacrum](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 1 [Triskelion](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Wayfarer's Bauble](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### 2 (4)
-
-4 [Boomerang](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 
-
-##### 3 (16)
-
-1 [Daring Apprentice](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BApprentice%5D) 4 [Merchant of Secrets](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5Bof%5D+%5BSecrets%5D) 3 [Vulshok Sorcerer](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D) 4 [Intruder Alarm](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### 4 (5)
-
-1 [Rukh Egg](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRukh%5D+%5BEgg%5D) 4 [Solemn Simulacrum](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 
-
-##### 5 (4)
-
-4 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 
-
-##### 6 (3)
-
-2 [Gemini Engine](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemini%5D+%5BEngine%5D) 1 [Triskelion](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 
-
-36 Cards 
-
-##### Common (35)
-
-7 [Island](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 4 [Merchant of Secrets](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5Bof%5D+%5BSecrets%5D) 3 [Vulshok Sorcerer](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D) 4 [Boomerang](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Uncommon (8)
-
-4 [Mirrodin's Core](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Rare (17)
-
-2 [City of Brass](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 2 [Minamo, School at Water's Edge](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Daring Apprentice](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BApprentice%5D) 2 [Gemini Engine](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemini%5D+%5BEngine%5D) 1 [Rukh Egg](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRukh%5D+%5BEgg%5D) 4 [Solemn Simulacrum](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 1 [Triskelion](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 4 [Intruder Alarm](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040930000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Intruder+Alarm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merchant+of+Secrets)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rukh+Egg)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Intruder+Alarm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merchant+of+Secrets)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"Minamo, School at Water's Edge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Daring Apprentice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gemini Engine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kiki-Jiki, Mirror Breaker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Merchant of Secrets";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Vulshok Sorcerer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Rukh Egg";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Solemn Simulacrum";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Triskelion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Boomerang";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Intruder Alarm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="kiki-jikiintruder_alarm">
+<h2>Kiki-Jiki/Intruder Alarm</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BApprentice%5D">Daring Apprentice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemini%5D+%5BEngine%5D">Gemini Engine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D">Kiki-Jiki, Mirror Breaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5Bof%5D+%5BSecrets%5D">Merchant of Secrets</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D">Vulshok Sorcerer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRukh%5D+%5BEgg%5D">Rukh Egg</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D">Solemn Simulacrum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D">Triskelion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D">Boomerang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D">Thirst for Knowledge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D">Intruder Alarm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D">Minamo, School at Water's Edge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Anything I Can Do, I Can Do Better
 
@@ -201,109 +154,62 @@ So back to our friend Seizan. He's good for you (hey, an extra 2 cards a turn!) 
 
 But I remain undaunted. There are no daunts in my chassis. I'll just have to elevate my game. I will not be out-comboed with my own card. Seizan-[Underworld Dreams](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Dreams) is good, no question. But how about… Seizan-[Plagiarize](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagiarize)! [Plagiarize](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagiarize) becomes an instant [Concentrate](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concentrate) as you steal all three of your opponent's draws for the turn while Seizan still extracts 2 life out of your opponent's hide. From the time your last upkeep started to the time your next one will, you'll have outdrawn your opponent 6 cards to 0, and there's a pretty good chance you'll find another [Plagiarize](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagiarize). Touchdown, Mr. Smith. The baseball's in your court now.
 
-#### Seizan/Plagiarize
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Seizan, Perverter of Truth](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 
-
-##### Sorcery (12)
-
-4 [Chainer's Edict](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Cranial Extraction](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 4 [Turbulent Dreams](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurbulent%5D+%5BDreams%5D) 
-
-##### Instant (8)
-
-4 [Peek](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 4 [Plagiarize](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagiarize%5D) 
-
-##### Artifact (6)
-
-4 [Howling Mine](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 2 [Talisman of Dominance](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-##### Enchantment (6)
-
-4 [Underworld Dreams](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D) 2 [Zombie Infestation](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### Land (24)
-
-4 [Island](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Polluted Delta](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Salt Marsh](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 4 [Underground River](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 
-
-60 Cards 
-
-##### Blue (12)
-
-4 [Peek](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 4 [Plagiarize](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagiarize%5D) 4 [Turbulent Dreams](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurbulent%5D+%5BDreams%5D) 
-
-##### Black (18)
-
-4 [Seizan, Perverter of Truth](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 4 [Chainer's Edict](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Cranial Extraction](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 4 [Underworld Dreams](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D) 2 [Zombie Infestation](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### Colorless (30)
-
-4 [Island](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Polluted Delta](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Salt Marsh](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 4 [Underground River](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 4 [Howling Mine](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 2 [Talisman of Dominance](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Peek](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 
-
-##### 2 (16)
-
-4 [Chainer's Edict](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Howling Mine](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 2 [Talisman of Dominance](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 4 [Turbulent Dreams](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurbulent%5D+%5BDreams%5D) 2 [Zombie Infestation](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### 3 (4)
-
-4 [Underworld Dreams](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D) 
-
-##### 4 (8)
-
-4 [Cranial Extraction](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 4 [Plagiarize](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagiarize%5D) 
-
-##### 5 (4)
-
-4 [Seizan, Perverter of Truth](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 
-
-36 Cards 
-
-##### Common (17)
-
-4 [Island](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Peek](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 
-
-##### Uncommon (16)
-
-4 [Salt Marsh](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 4 [Chainer's Edict](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 2 [Talisman of Dominance](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 4 [Underworld Dreams](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D) 2 [Zombie Infestation](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### Rare (25)
-
-1 [Shizo, Death's Storehouse](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 4 [Underground River](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 4 [Seizan, Perverter of Truth](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 4 [Cranial Extraction](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 4 [Howling Mine](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Plagiarize](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagiarize%5D) 4 [Turbulent Dreams](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurbulent%5D+%5BDreams%5D) 
-
-##### Mythic (2)
-
-2 [Polluted Delta](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040930000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Howling+Mine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underworld+Dreams)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seizan%2C+Perverter+of+Truth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plagiarize)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Salt+Marsh)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Howling+Mine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Salt+Marsh)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Salt Marsh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underground River";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Seizan, Perverter of Truth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chainer's Edict";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Howling Mine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Peek";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Plagiarize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talisman of Dominance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Turbulent Dreams";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underworld Dreams";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Zombie Infestation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="seizanplagiarize">
+<h2>Seizan/Plagiarize</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D">Seizan, Perverter of Truth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D">Chainer's Edict</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D">Cranial Extraction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurbulent%5D+%5BDreams%5D">Turbulent Dreams</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D">Peek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagiarize%5D">Plagiarize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D">Howling Mine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D">Talisman of Dominance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D">Underworld Dreams</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D">Zombie Infestation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D">Salt Marsh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Dr. Wombat's Book Club
 
@@ -321,97 +227,52 @@ Matthew Smith (the same one from last week) emailed me an Iname, Death Aspect-Pa
 
 Well, that just seems too perfect, doesn't it? He was postulating this for a Prismatic deck, but we can squeeze it into a 60-card concoction. Popping both combos into the same deck means that Iname & [Patriarch's Bidding](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Bidding) puts you in good shape, Iname & [Mortal Combat](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortal+Combat) puts you in good shape, and [Patriarch's Bidding](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Bidding) & [Mortal Combat](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortal+Combat)… umm… two out of three ain't bad.
 
-#### Death from Death
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Ashen-Skin Zubera](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 1 [He Who Hungers](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 1 [Horobi, Death's Wail](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 4 [Iname, Death Aspect](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIname,%5D+%5BDeath%5D+%5BAspect%5D) 4 [Kokusho, the Evening Star](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 1 [Revenant](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D) 1 [Seizan, Perverter of Truth](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 3 [Thief of Hope](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 4 [Wicked Akuba](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 
-
-##### Sorcery (10)
-
-2 [Sickening Dreams](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BDreams%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Patriarch's Bidding](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BBidding%5D) 
-
-##### Enchantment (3)
-
-3 [Mortal Combat](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BCombat%5D) 
-
-##### Land (24)
-
-20 [Swamp](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Cabal Coffers](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 
-
-60 Cards 
-
-##### Black (36)
-
-4 [Ashen-Skin Zubera](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 1 [He Who Hungers](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 1 [Horobi, Death's Wail](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 4 [Iname, Death Aspect](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIname,%5D+%5BDeath%5D+%5BAspect%5D) 4 [Kokusho, the Evening Star](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 1 [Revenant](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D) 1 [Seizan, Perverter of Truth](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 3 [Thief of Hope](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 4 [Wicked Akuba](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 2 [Sickening Dreams](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BDreams%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Mortal Combat](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BCombat%5D) 4 [Patriarch's Bidding](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BBidding%5D) 
-
-##### Colorless (24)
-
-20 [Swamp](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Cabal Coffers](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 
-
-60 Cards 
-
-##### 2 (10)
-
-4 [Ashen-Skin Zubera](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 4 [Wicked Akuba](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 2 [Sickening Dreams](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BDreams%5D) 
-
-##### 3 (3)
-
-3 [Thief of Hope](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 
-
-##### 4 (8)
-
-1 [Horobi, Death's Wail](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Mortal Combat](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BCombat%5D) 
-
-##### 5 (7)
-
-1 [He Who Hungers](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 1 [Revenant](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D) 1 [Seizan, Perverter of Truth](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 4 [Patriarch's Bidding](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BBidding%5D) 
-
-##### 6 (8)
-
-4 [Iname, Death Aspect](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIname,%5D+%5BDeath%5D+%5BAspect%5D) 4 [Kokusho, the Evening Star](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 
-
-36 Cards 
-
-##### Common (31)
-
-20 [Swamp](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Ashen-Skin Zubera](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 3 [Thief of Hope](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 4 [Wicked Akuba](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 
-
-##### Uncommon (7)
-
-1 [Revenant](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D) 2 [Sickening Dreams](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BDreams%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Rare (19)
-
-1 [Shizo, Death's Storehouse](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 1 [He Who Hungers](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 1 [Horobi, Death's Wail](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 4 [Iname, Death Aspect](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIname,%5D+%5BDeath%5D+%5BAspect%5D) 4 [Kokusho, the Evening Star](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 1 [Seizan, Perverter of Truth](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 3 [Mortal Combat](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BCombat%5D) 4 [Patriarch's Bidding](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BBidding%5D) 
-
-##### Mythic (3)
-
-3 [Cabal Coffers](https://web.archive.org/web/20040930000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040930000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seizan%2C+Perverter+of+Truth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashen-Skin+Zubera)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashen-Skin+Zubera)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Revenant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Coffers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wicked+Akuba)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Coffers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ashen-Skin Zubera";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"He Who Hungers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Horobi, Death's Wail";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Iname, Death Aspect";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kokusho, the Evening Star";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Revenant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Seizan, Perverter of Truth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thief of Hope";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wicked Akuba";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sickening Dreams";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mortal Combat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Patriarch's Bidding";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="death_from_death">
+<h2>Death from Death</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D">Ashen-Skin Zubera</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D">He Who Hungers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D">Horobi, Death's Wail</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIname,%5D+%5BDeath%5D+%5BAspect%5D">Iname, Death Aspect</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D">Kokusho, the Evening Star</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D">Revenant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D">Seizan, Perverter of Truth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D">Thief of Hope</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D">Wicked Akuba</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BDreams%5D">Sickening Dreams</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BBidding%5D">Patriarch's Bidding</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BCombat%5D">Mortal Combat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I guess I'll end my boycott now. If you're interested in reading about some more combo decks, I just might have one or two or a hundred stored up over [here](https://web.archive.org/web/20040930000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=HouseOfCards). 
 

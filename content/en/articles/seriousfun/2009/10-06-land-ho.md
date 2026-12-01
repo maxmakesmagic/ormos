@@ -156,121 +156,71 @@ Prophet Motive
 
 Back then, I explored the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) angle, including other cards like [Giltspire Avenger](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giltspire+Avenger) and [Knight of the Reliquary](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) and the ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/tap.gif) ability helper [Thousand-Year Elixir](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir). Now, I took the deck back out and revamped it, abandoning that angle (for now) and instead trying to take advantage of some *Zendikar* hotness, specifically landfall.
 
-#### Phase 3: Prophet
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Garruk Wildspeaker](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-##### Creature (24)
-
-2 [Rampaging Baloths](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BBaloths%5D) 4 [Skyward Eye Prophets](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyward%5D+%5BEye%5D+%5BProphets%5D) 4 [Grazing Gladehart](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrazing%5D+%5BGladehart%5D) 4 [Coiling Oracle](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 3 [Magus of the Future](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 2 [Sovereigns of Lost Alara](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSovereigns%5D+%5Bof%5D+%5BLost%5D+%5BAlara%5D) 1 [Empyrial Archangel](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpyrial%5D+%5BArchangel%5D) 1 [Protean Hydra](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProtean%5D+%5BHydra%5D) 1 [Seedcradle Witch](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedcradle%5D+%5BWitch%5D) 1 [Ant Queen](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnt%5D+%5BQueen%5D) 1 [Jenara, Asura of War](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJenara,%5D+%5BAsura%5D+%5Bof%5D+%5BWar%5D) 
-
-##### Sorcery (2)
-
-2 [Wargate](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWargate%5D) 
-
-##### Artifact (4)
-
-1 [Eternity Vessel](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternity%5D+%5BVessel%5D) 3 [Explorer's Scope](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplorer%5D+%5BScope%5D) 
-
-##### Enchantment (4)
-
-2 [Shield of the Oversoul](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 2 [Steel of the Godhead](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5Bof%5D+%5Bthe%5D+%5BGodhead%5D) 
-
-##### Land (24)
-
-5 [Forest](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Island](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Seaside Citadel](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 3 [Azorius Chancery](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D) 1 [Mosswort Bridge](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosswort%5D+%5BBridge%5D) 3 [Simic Growth Chamber](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 2 [Selesnya Sanctuary](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 
-
-60 Cards 
-
-##### Blue (3)
-
-3 [Magus of the Future](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 
-
-##### Green (10)
-
-2 [Rampaging Baloths](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BBaloths%5D) 4 [Grazing Gladehart](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrazing%5D+%5BGladehart%5D) 1 [Protean Hydra](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProtean%5D+%5BHydra%5D) 1 [Ant Queen](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnt%5D+%5BQueen%5D) 2 [Garruk Wildspeaker](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-##### Multi colored (19)
-
-4 [Skyward Eye Prophets](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyward%5D+%5BEye%5D+%5BProphets%5D) 4 [Coiling Oracle](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 2 [Sovereigns of Lost Alara](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSovereigns%5D+%5Bof%5D+%5BLost%5D+%5BAlara%5D) 1 [Empyrial Archangel](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpyrial%5D+%5BArchangel%5D) 1 [Seedcradle Witch](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedcradle%5D+%5BWitch%5D) 1 [Jenara, Asura of War](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJenara,%5D+%5BAsura%5D+%5Bof%5D+%5BWar%5D) 2 [Shield of the Oversoul](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 2 [Steel of the Godhead](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5Bof%5D+%5Bthe%5D+%5BGodhead%5D) 2 [Wargate](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWargate%5D) 
-
-##### Colorless (28)
-
-5 [Forest](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Island](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Seaside Citadel](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 3 [Azorius Chancery](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D) 1 [Mosswort Bridge](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosswort%5D+%5BBridge%5D) 3 [Simic Growth Chamber](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 2 [Selesnya Sanctuary](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 1 [Eternity Vessel](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternity%5D+%5BVessel%5D) 3 [Explorer's Scope](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplorer%5D+%5BScope%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-1 [Protean Hydra](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProtean%5D+%5BHydra%5D) 1 [Seedcradle Witch](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedcradle%5D+%5BWitch%5D) 3 [Explorer's Scope](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplorer%5D+%5BScope%5D) 
-
-##### 2 (4)
-
-4 [Coiling Oracle](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 
-
-##### 3 (11)
-
-4 [Grazing Gladehart](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrazing%5D+%5BGladehart%5D) 1 [Jenara, Asura of War](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJenara,%5D+%5BAsura%5D+%5Bof%5D+%5BWar%5D) 2 [Shield of the Oversoul](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 2 [Steel of the Godhead](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5Bof%5D+%5Bthe%5D+%5BGodhead%5D) 2 [Wargate](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWargate%5D) 
-
-##### 4 (2)
-
-2 [Garruk Wildspeaker](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-##### 5 (4)
-
-3 [Magus of the Future](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 1 [Ant Queen](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnt%5D+%5BQueen%5D) 
-
-##### 6 (9)
-
-2 [Rampaging Baloths](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BBaloths%5D) 4 [Skyward Eye Prophets](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyward%5D+%5BEye%5D+%5BProphets%5D) 2 [Sovereigns of Lost Alara](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSovereigns%5D+%5Bof%5D+%5BLost%5D+%5BAlara%5D) 1 [Eternity Vessel](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternity%5D+%5BVessel%5D) 
-
-##### 8 (1)
-
-1 [Empyrial Archangel](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpyrial%5D+%5BArchangel%5D) 
-
-36 Cards 
-
-##### Common (26)
-
-5 [Forest](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Island](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Grazing Gladehart](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrazing%5D+%5BGladehart%5D) 4 [Coiling Oracle](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 3 [Explorer's Scope](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplorer%5D+%5BScope%5D) 2 [Shield of the Oversoul](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 2 [Steel of the Godhead](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5Bof%5D+%5Bthe%5D+%5BGodhead%5D) 
-
-##### Uncommon (17)
-
-4 [Seaside Citadel](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 3 [Azorius Chancery](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D) 3 [Simic Growth Chamber](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 2 [Selesnya Sanctuary](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Skyward Eye Prophets](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyward%5D+%5BEye%5D+%5BProphets%5D) 1 [Seedcradle Witch](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedcradle%5D+%5BWitch%5D) 
-
-##### Rare (12)
-
-1 [Mosswort Bridge](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosswort%5D+%5BBridge%5D) 2 [Rampaging Baloths](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BBaloths%5D) 3 [Magus of the Future](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 2 [Sovereigns of Lost Alara](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSovereigns%5D+%5Bof%5D+%5BLost%5D+%5BAlara%5D) 1 [Protean Hydra](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProtean%5D+%5BHydra%5D) 1 [Ant Queen](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnt%5D+%5BQueen%5D) 2 [Wargate](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWargate%5D) 
-
-##### Mythic (5)
-
-1 [Empyrial Archangel](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpyrial%5D+%5BArchangel%5D) 1 [Jenara, Asura of War](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJenara,%5D+%5BAsura%5D+%5Bof%5D+%5BWar%5D) 1 [Eternity Vessel](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternity%5D+%5BVessel%5D) 2 [Garruk Wildspeaker](https://web.archive.org/web/20091006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20091006000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyward+Eye+Prophets)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seaside+Citadel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wargate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grazing+Gladehart)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seaside+Citadel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield+of+the+Oversoul)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magus+of+the+Future)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Seaside Citadel";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Azorius Chancery";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mosswort Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Simic Growth Chamber";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rampaging Baloths";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Skyward Eye Prophets";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Grazing Gladehart";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Coiling Oracle";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Magus of the Future";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Sovereigns of Lost Alara";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Empyrial Archangel";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Protean Hydra";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Seedcradle Witch";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Ant Queen";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Jenara, Asura of War";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eternity Vessel";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Explorer's Scope";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Garruk Wildspeaker";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Shield of the Oversoul";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Steel of the Godhead";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Wargate";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="phase__prophet">
+<h2>Phase 3: Prophet</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D">Garruk Wildspeaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BBaloths%5D">Rampaging Baloths</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyward%5D+%5BEye%5D+%5BProphets%5D">Skyward Eye Prophets</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrazing%5D+%5BGladehart%5D">Grazing Gladehart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D">Coiling Oracle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D">Magus of the Future</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSovereigns%5D+%5Bof%5D+%5BLost%5D+%5BAlara%5D">Sovereigns of Lost Alara</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpyrial%5D+%5BArchangel%5D">Empyrial Archangel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProtean%5D+%5BHydra%5D">Protean Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedcradle%5D+%5BWitch%5D">Seedcradle Witch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnt%5D+%5BQueen%5D">Ant Queen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJenara,%5D+%5BAsura%5D+%5Bof%5D+%5BWar%5D">Jenara, Asura of War</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWargate%5D">Wargate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternity%5D+%5BVessel%5D">Eternity Vessel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplorer%5D+%5BScope%5D">Explorer's Scope</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D">Shield of the Oversoul</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5Bof%5D+%5Bthe%5D+%5BGodhead%5D">Steel of the Godhead</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D">Seaside Citadel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D">Azorius Chancery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosswort%5D+%5BBridge%5D">Mosswort Bridge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D">Simic Growth Chamber</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

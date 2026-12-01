@@ -79,97 +79,56 @@ I decided it was high time someone broke [Uba Mask](https://web.archive.org/web/
 
 My second take on the card was to bring that combo into Standard. The same effect can be achieved with [Uba Mask](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uba+Mask) and [Vedalken Mastermind](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Mastermind). Instead of phasing out the Mask, I bounce it to my hand during my opponent's draw step and replay it during my main phase—after I've drawn my card for the turn. It's more expensive on a per-turn basis, more fragile, and there are fewer redundant combo pieces—but on the plus side, now it's just a 2-card combo and there's no phasing involved. The tricky part is gaining board control. So much of this deck is dedicated to the combo that it's possible your opponent can beat you with just his first ten cards. There's also not much room for a victory condition. I strongly considered [Blind Creeper](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Creeper) since its drawback seems pretty safe once you lock your opponent out of drawing any new cards, but I went with [Nezumi Shortfang](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Shortfang) instead since it can win you the game without ever needing to attack.
 
-#### Sit, Uba, Sit
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Nezumi Shortfang](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 4 [Vedalken Mastermind](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BMastermind%5D) 
-
-##### Sorcery (13)
-
-2 [Diabolic Tutor](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Fabricate](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Mind Rot](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 4 [Serum Visions](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 
-
-##### Instant (7)
-
-3 [Echoing Decay](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 4 [Echoing Truth](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 
-
-##### Artifact (8)
-
-4 [Talisman of Dominance](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 4 [Uba Mask](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUba%5D+%5BMask%5D) 
-
-##### Land (24)
-
-9 [Island](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Blinkmoth Nexus](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 7 [Swamp](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Salt Marsh](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 2 [Stalking Stones](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D) 
-
-60 Cards 
-
-##### Blue (15)
-
-4 [Vedalken Mastermind](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BMastermind%5D) 4 [Echoing Truth](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 3 [Fabricate](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Serum Visions](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 
-
-##### Black (13)
-
-4 [Nezumi Shortfang](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 2 [Diabolic Tutor](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Echoing Decay](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 4 [Mind Rot](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 
-
-##### Colorless (32)
-
-9 [Island](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Blinkmoth Nexus](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 7 [Swamp](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Salt Marsh](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 2 [Stalking Stones](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D) 4 [Talisman of Dominance](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 4 [Uba Mask](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUba%5D+%5BMask%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Serum Visions](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 
-
-##### 2 (19)
-
-4 [Nezumi Shortfang](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 4 [Vedalken Mastermind](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BMastermind%5D) 3 [Echoing Decay](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 4 [Echoing Truth](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 4 [Talisman of Dominance](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-##### 3 (7)
-
-3 [Fabricate](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Mind Rot](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 
-
-##### 4 (6)
-
-2 [Diabolic Tutor](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Uba Mask](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUba%5D+%5BMask%5D) 
-
-36 Cards 
-
-##### Common (27)
-
-9 [Island](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Echoing Decay](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 4 [Echoing Truth](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 4 [Mind Rot](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 
-
-##### Uncommon (23)
-
-4 [Salt Marsh](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 2 [Stalking Stones](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D) 4 [Vedalken Mastermind](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BMastermind%5D) 2 [Diabolic Tutor](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Fabricate](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Serum Visions](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 4 [Talisman of Dominance](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-##### Rare (10)
-
-2 [Blinkmoth Nexus](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 4 [Uba Mask](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUba%5D+%5BMask%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20041118000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Mastermind)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Rot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Salt+Marsh)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uba+Mask)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talisman+of+Dominance)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Salt+Marsh)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Salt Marsh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stalking Stones";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Vedalken Mastermind";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Decay";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Truth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Fabricate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mind Rot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Serum Visions";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talisman of Dominance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Uba Mask";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="sit_uba_sit">
+<h2>Sit, Uba, Sit</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D">Nezumi Shortfang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BMastermind%5D">Vedalken Mastermind</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D">Fabricate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D">Mind Rot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D">Serum Visions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D">Echoing Decay</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D">Echoing Truth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D">Talisman of Dominance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUba%5D+%5BMask%5D">Uba Mask</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D">Blinkmoth Nexus</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D">Salt Marsh</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D">Stalking Stones</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Hinged
 
@@ -187,105 +146,55 @@ Travis Martin decided it was high time someone broke [Cantivore](https://web.arc
 
 I took that idea and bent it around to the side, because the first thing I did was add [Auratog](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auratog) to the deck. Auratog is clearly on good terms with both [Cantivore](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cantivore) and [Femeref Enchantress](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Femeref+Enchantress). Next, I added [Rancor](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) and [Cessation](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cessation) to serve as [Auratog](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auratog) food. Those two enchantments are greatly beloved by the Enchantress—but [Cantivore](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cantivore) doesn't like them much at all. So that's a bit of dissynergy… um, asynergy? unsynergy? antisynergy?… but I can live with it as long as I'm drawing tons of cards off the Enchantress by repeatedly sacrificing and replaying [Rancor](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) with the [Auratog](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auratog). I also replaced the [Phantom Nishoba](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Nishoba) that Travis hoped to fetch with his [Defense of the Heart](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defense+of+the+Heart) with [Endless Wurm](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Wurm)s. Something kooky that I kept in was [Cleansing Meditation](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleansing+Meditation). At threshold, and with an Enchantress in play, the card says “Destroy all enchantments your opponent controls and draw a card for each enchantment you control. Oh, and move your local enchantments around if you want.” Can't argue with that.
 
-#### Cantiref Enchantroyf
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Auratog](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratog%5D) 4 [Cantivore](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCantivore%5D) 2 [Endless Wurm](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWurm%5D) 4 [Femeref Enchantress](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BEnchantress%5D) 
-
-##### Sorcery (1)
-
-1 [Cleansing Meditation](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleansing%5D+%5BMeditation%5D) 
-
-##### Enchantment (21)
-
-3 [Cessation](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCessation%5D) 1 [Defense of the Heart](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5Bof%5D+%5Bthe%5D+%5BHeart%5D) 2 [Enchantress's Presence](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnchantress%5D+%5BPresence%5D) 4 [Rancor](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 2 [Rune of Protection: Black](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BBlack%5D) 1 [Rune of Protection: Green](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BGreen%5D) 2 [Rune of Protection: Red](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BRed%5D) 2 [Seal of Cleansing](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 4 [Seal of Strength](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BStrength%5D) 
-
-##### Land (24)
-
-5 [Plains](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Forest](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Brushland](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Elfhame Palace](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BPalace%5D) 4 [Windswept Heath](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 
-
-60 Cards 
-
-##### White (19)
-
-4 [Auratog](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratog%5D) 4 [Cantivore](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCantivore%5D) 3 [Cessation](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCessation%5D) 1 [Cleansing Meditation](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleansing%5D+%5BMeditation%5D) 2 [Rune of Protection: Black](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BBlack%5D) 1 [Rune of Protection: Green](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BGreen%5D) 2 [Rune of Protection: Red](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BRed%5D) 2 [Seal of Cleansing](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 
-
-##### Green (13)
-
-2 [Endless Wurm](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWurm%5D) 1 [Defense of the Heart](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5Bof%5D+%5Bthe%5D+%5BHeart%5D) 2 [Enchantress's Presence](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnchantress%5D+%5BPresence%5D) 4 [Rancor](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 4 [Seal of Strength](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BStrength%5D) 
-
-##### Multi colored (4)
-
-4 [Femeref Enchantress](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BEnchantress%5D) 
-
-##### Colorless (24)
-
-5 [Plains](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Forest](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Brushland](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Elfhame Palace](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BPalace%5D) 4 [Windswept Heath](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Rancor](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 4 [Seal of Strength](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BStrength%5D) 
-
-##### 2 (15)
-
-4 [Auratog](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratog%5D) 4 [Femeref Enchantress](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BEnchantress%5D) 2 [Rune of Protection: Black](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BBlack%5D) 1 [Rune of Protection: Green](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BGreen%5D) 2 [Rune of Protection: Red](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BRed%5D) 2 [Seal of Cleansing](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 
-
-##### 3 (10)
-
-4 [Cantivore](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCantivore%5D) 3 [Cessation](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCessation%5D) 1 [Cleansing Meditation](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleansing%5D+%5BMeditation%5D) 2 [Enchantress's Presence](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnchantress%5D+%5BPresence%5D) 
-
-##### 4 (1)
-
-1 [Defense of the Heart](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5Bof%5D+%5Bthe%5D+%5BHeart%5D) 
-
-##### 5 (2)
-
-2 [Endless Wurm](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWurm%5D) 
-
-36 Cards 
-
-##### Common (28)
-
-5 [Plains](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Forest](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Auratog](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratog%5D) 3 [Cessation](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCessation%5D) 2 [Rune of Protection: Black](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BBlack%5D) 1 [Rune of Protection: Green](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BGreen%5D) 2 [Rune of Protection: Red](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BRed%5D) 4 [Seal of Strength](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BStrength%5D) 
-
-##### Uncommon (11)
-
-4 [Elfhame Palace](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BPalace%5D) 1 [Cleansing Meditation](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleansing%5D+%5BMeditation%5D) 4 [Rancor](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 2 [Seal of Cleansing](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 
-
-##### Rare (17)
-
-4 [Brushland](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Cantivore](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCantivore%5D) 2 [Endless Wurm](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWurm%5D) 4 [Femeref Enchantress](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BEnchantress%5D) 1 [Defense of the Heart](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5Bof%5D+%5Bthe%5D+%5BHeart%5D) 2 [Enchantress's Presence](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnchantress%5D+%5BPresence%5D) 
-
-##### Mythic (4)
-
-4 [Windswept Heath](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20041118000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elfhame+Palace)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brushland)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Brushland";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elfhame Palace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Windswept Heath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Auratog";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cantivore";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Endless Wurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Femeref Enchantress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cessation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Cleansing Meditation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Defense of the Heart";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Enchantress's Presence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Rancor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Rune of Protection: Black";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Rune of Protection: Green";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Rune of Protection: Red";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seal of Cleansing";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Seal of Strength";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="cantiref_enchantroyf">
+<h2>Cantiref Enchantroyf</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratog%5D">Auratog</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCantivore%5D">Cantivore</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWurm%5D">Endless Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BEnchantress%5D">Femeref Enchantress</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleansing%5D+%5BMeditation%5D">Cleansing Meditation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCessation%5D">Cessation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5Bof%5D+%5Bthe%5D+%5BHeart%5D">Defense of the Heart</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnchantress%5D+%5BPresence%5D">Enchantress's Presence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D">Rancor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BBlack%5D">Rune of Protection: Black</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BGreen%5D">Rune of Protection: Green</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BRed%5D">Rune of Protection: Red</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D">Seal of Cleansing</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BStrength%5D">Seal of Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D">Brushland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BPalace%5D">Elfhame Palace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 You'll note that this deck has no *Champions of Kamigawa* cards and no *Unhinged* cards. This is unfortunate, because the neural implant starts sending shocks rippling down my spinal cord until I mention a card from a recent set. Have you ever smelled burning ganglia? It's not pleasant. That's why I strongly recommend, uh, [Vassal's Duty](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vassal%27s+Duty). Look, I'm never going to find a better use for that thing than shutting off this chip. Aw, man, it also has a setting for when I make fun of a card. Ow. Ow. Ow. Ow. Ow. How about this, chip: In a more creature enchantment-heavy build, [Kitsune Mystic](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Mystic) might have a place here. Or [Ghostly Prison](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison) can slow down beatdown decks while you set up [Endless Wurm](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Wurm)s or giant [Cantivore](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cantivore)s. OK, it stopped. Aaaaaaahhhhhhhhhhhhhhhhhh.
 
@@ -293,97 +202,51 @@ You'll note that this deck has no *Champions of Kamigawa* cards and no *Unhinged
 
 Robby Bullis decided it was high time someone broke [Strange Inversion](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strange+Inversion) (or at least put it to good use), and that someone would have to be him. With [Slagwurm Armor](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slagwurm+Armor) and [Ensouled Scimitar](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensouled+Scimitar) running around, a creature could get to 11/1 or bigger without too much trouble. Defensive creatures like [Kami of Old Stone](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Old+Stone) or [Silent Arbiter](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Arbiter) could bog down the game to a point where you could accumulate enough equipment, [Strange Inversion](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strange+Inversion)s (or just one and a spell to splice it onto), and fling effects to win the game from out of nowhere. Robby's original deck was Online Extended and featured [Tireless Tribe](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tribe) and [Order/Chaos](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order%2FChaos). My riff on it is Standard, though it does miss the Falter effect that the Chaos half of the split card provided.
 
-#### Strangely Powerful
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Bloodshot Cyclops](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodshot%5D+%5BCyclops%5D) 4 [Kami of Old Stone](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BOld%5D+%5BStone%5D) 4 [Leonin Den-Guard](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BDen-Guard%5D) 2 [Myr Quadropod](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BQuadropod%5D) 4 [Silent Arbiter](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BArbiter%5D) 
-
-##### Instant (12)
-
-3 [Blessed Breath](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 3 [Glacial Ray](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 2 [Grab the Reins](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrab%5D+%5Bthe%5D+%5BReins%5D) 4 [Strange Inversion](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrange%5D+%5BInversion%5D) 
-
-##### Artifact (6)
-
-3 [Ensouled Scimitar](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsouled%5D+%5BScimitar%5D) 3 [Slagwurm Armor](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlagwurm%5D+%5BArmor%5D) 
-
-##### Land (24)
-
-10 [Plains](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Mountain](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Blinkmoth Nexus](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 
-
-60 Cards 
-
-##### White (11)
-
-4 [Kami of Old Stone](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BOld%5D+%5BStone%5D) 4 [Leonin Den-Guard](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BDen-Guard%5D) 3 [Blessed Breath](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 
-
-##### Red (13)
-
-4 [Bloodshot Cyclops](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodshot%5D+%5BCyclops%5D) 3 [Glacial Ray](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 2 [Grab the Reins](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrab%5D+%5Bthe%5D+%5BReins%5D) 4 [Strange Inversion](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrange%5D+%5BInversion%5D) 
-
-##### Colorless (36)
-
-10 [Plains](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Mountain](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Blinkmoth Nexus](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 2 [Myr Quadropod](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BQuadropod%5D) 4 [Silent Arbiter](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BArbiter%5D) 3 [Ensouled Scimitar](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsouled%5D+%5BScimitar%5D) 3 [Slagwurm Armor](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlagwurm%5D+%5BArmor%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-3 [Blessed Breath](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 3 [Slagwurm Armor](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlagwurm%5D+%5BArmor%5D) 
-
-##### 2 (7)
-
-4 [Leonin Den-Guard](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BDen-Guard%5D) 3 [Glacial Ray](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 
-
-##### 3 (7)
-
-3 [Ensouled Scimitar](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsouled%5D+%5BScimitar%5D) 4 [Strange Inversion](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrange%5D+%5BInversion%5D) 
-
-##### 4 (12)
-
-4 [Kami of Old Stone](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BOld%5D+%5BStone%5D) 2 [Myr Quadropod](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BQuadropod%5D) 4 [Silent Arbiter](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BArbiter%5D) 2 [Grab the Reins](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrab%5D+%5Bthe%5D+%5BReins%5D) 
-
-##### 6 (4)
-
-4 [Bloodshot Cyclops](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodshot%5D+%5BCyclops%5D) 
-
-36 Cards 
-
-##### Common (35)
-
-10 [Plains](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Mountain](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Leonin Den-Guard](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BDen-Guard%5D) 2 [Myr Quadropod](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BQuadropod%5D) 3 [Blessed Breath](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 3 [Glacial Ray](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 3 [Slagwurm Armor](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlagwurm%5D+%5BArmor%5D) 
-
-##### Uncommon (15)
-
-2 [Mirrodin's Core](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Kami of Old Stone](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BOld%5D+%5BStone%5D) 3 [Ensouled Scimitar](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsouled%5D+%5BScimitar%5D) 2 [Grab the Reins](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrab%5D+%5Bthe%5D+%5BReins%5D) 4 [Strange Inversion](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrange%5D+%5BInversion%5D) 
-
-##### Rare (10)
-
-2 [Blinkmoth Nexus](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 4 [Bloodshot Cyclops](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodshot%5D+%5BCyclops%5D) 4 [Silent Arbiter](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BArbiter%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20041118000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Strange+Inversion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodshot+Cyclops)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Ray)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kami+of+Old+Stone)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodshot Cyclops";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Kami of Old Stone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Leonin Den-Guard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Myr Quadropod";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Silent Arbiter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blessed Breath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ensouled Scimitar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grab the Reins";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Slagwurm Armor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Strange Inversion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="strangely_powerful">
+<h2>Strangely Powerful</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodshot%5D+%5BCyclops%5D">Bloodshot Cyclops</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BOld%5D+%5BStone%5D">Kami of Old Stone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BDen-Guard%5D">Leonin Den-Guard</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BQuadropod%5D">Myr Quadropod</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BArbiter%5D">Silent Arbiter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D">Blessed Breath</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D">Glacial Ray</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrab%5D+%5Bthe%5D+%5BReins%5D">Grab the Reins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrange%5D+%5BInversion%5D">Strange Inversion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsouled%5D+%5BScimitar%5D">Ensouled Scimitar</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlagwurm%5D+%5BArmor%5D">Slagwurm Armor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D">Blinkmoth Nexus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 If you choose to play this deck, I highly recommend drawing at least one [Strange Inversion](https://web.archive.org/web/20041118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strange+Inversion) at some point during the game. I tried it the other way—just to check, y'know—and can't recommend the results.
 

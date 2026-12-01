@@ -88,99 +88,58 @@ As the first draft of Day 2 was concluding, I asked Takahashi how he'd gone toda
 
 If that's not an endorsement, I don't know what is.
 
-#### Zen Takahashi – 3-0 Draft 1 Grand Prix Sydney 2015
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-2 [Kozilek's Channeler](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BChanneler%5D) 1 [Ulamog's Despoiler](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BDespoiler%5D) 2 [Herald of Kozilek](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BKozilek%5D) 1 [Coralhelm Guide](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoralhelm%5D+%5BGuide%5D) 1 [Drowner of Hope](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowner%5D+%5Bof%5D+%5BHope%5D) 1 [Incubator Drone](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncubator%5D+%5BDrone%5D) 2 [Murk Strider](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurk%5D+%5BStrider%5D) 1 [Kozilek's Sentinel](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BSentinel%5D) 1 [Makindi Sliderunner](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BSliderunner%5D) 2 [Nettle Drone](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettle%5D+%5BDrone%5D) 2 [Vile Aggregate](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVile%5D+%5BAggregate%5D) 
-
-##### Sorcery (3)
-
-1 [Clutch of Currents](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D) 1 [Rush of Ice](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BIce%5D) 1 [Touch of the Void](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 
-
-##### Instant (4)
-
-1 [Titan's Presence](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BPresence%5D) 1 [Brutal Expulsion](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BExpulsion%5D) 1 [Spell Shrivel](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BShrivel%5D) 1 [Outnumber](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutnumber%5D) 
-
-##### Land (17)
-
-8 [Island](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Blighted Gorge](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BGorge%5D) 1 [Looming Spires](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooming%5D+%5BSpires%5D) 
-
-40 Cards 
-
-##### Blue (3)
-
-1 [Clutch of Currents](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D) 1 [Coralhelm Guide](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoralhelm%5D+%5BGuide%5D) 1 [Rush of Ice](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BIce%5D) 
-
-##### Red (2)
-
-1 [Makindi Sliderunner](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BSliderunner%5D) 1 [Outnumber](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutnumber%5D) 
-
-##### Colorless (35)
-
-2 [Kozilek's Channeler](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BChanneler%5D) 1 [Titan's Presence](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BPresence%5D) 1 [Ulamog's Despoiler](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BDespoiler%5D) 1 [Brutal Expulsion](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BExpulsion%5D) 2 [Herald of Kozilek](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BKozilek%5D) 1 [Drowner of Hope](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowner%5D+%5Bof%5D+%5BHope%5D) 1 [Incubator Drone](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncubator%5D+%5BDrone%5D) 2 [Murk Strider](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurk%5D+%5BStrider%5D) 1 [Spell Shrivel](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BShrivel%5D) 1 [Kozilek's Sentinel](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BSentinel%5D) 2 [Nettle Drone](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettle%5D+%5BDrone%5D) 1 [Touch of the Void](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 2 [Vile Aggregate](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVile%5D+%5BAggregate%5D) 8 [Island](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Blighted Gorge](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BGorge%5D) 1 [Looming Spires](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooming%5D+%5BSpires%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Clutch of Currents](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D) 1 [Rush of Ice](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BIce%5D) 1 [Outnumber](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutnumber%5D) 
-
-##### 2 (3)
-
-1 [Coralhelm Guide](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoralhelm%5D+%5BGuide%5D) 1 [Kozilek's Sentinel](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BSentinel%5D) 1 [Makindi Sliderunner](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BSliderunner%5D) 
-
-##### 3 (9)
-
-1 [Titan's Presence](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BPresence%5D) 2 [Herald of Kozilek](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BKozilek%5D) 1 [Spell Shrivel](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BShrivel%5D) 2 [Nettle Drone](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettle%5D+%5BDrone%5D) 1 [Touch of the Void](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 2 [Vile Aggregate](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVile%5D+%5BAggregate%5D) 
-
-##### 4 (4)
-
-1 [Brutal Expulsion](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BExpulsion%5D) 1 [Incubator Drone](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncubator%5D+%5BDrone%5D) 2 [Murk Strider](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurk%5D+%5BStrider%5D) 
-
-##### 5 (2)
-
-2 [Kozilek's Channeler](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BChanneler%5D) 
-
-##### 6 (2)
-
-1 [Ulamog's Despoiler](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BDespoiler%5D) 1 [Drowner of Hope](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowner%5D+%5Bof%5D+%5BHope%5D) 
-
-23 Cards 
-
-##### Common (31)
-
-2 [Kozilek's Channeler](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BChanneler%5D) 1 [Clutch of Currents](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D) 1 [Coralhelm Guide](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoralhelm%5D+%5BGuide%5D) 1 [Incubator Drone](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncubator%5D+%5BDrone%5D) 2 [Murk Strider](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurk%5D+%5BStrider%5D) 1 [Rush of Ice](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BIce%5D) 1 [Spell Shrivel](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BShrivel%5D) 1 [Kozilek's Sentinel](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BSentinel%5D) 1 [Makindi Sliderunner](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BSliderunner%5D) 2 [Nettle Drone](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettle%5D+%5BDrone%5D) 1 [Outnumber](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutnumber%5D) 1 [Touch of the Void](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 8 [Island](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Looming Spires](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooming%5D+%5BSpires%5D) 
-
-##### Uncommon (7)
-
-1 [Titan's Presence](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BPresence%5D) 1 [Ulamog's Despoiler](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BDespoiler%5D) 2 [Herald of Kozilek](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BKozilek%5D) 2 [Vile Aggregate](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVile%5D+%5BAggregate%5D) 1 [Blighted Gorge](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BGorge%5D) 
-
-##### Rare (2)
-
-1 [Brutal Expulsion](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BExpulsion%5D) 1 [Drowner of Hope](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowner%5D+%5Bof%5D+%5BHope%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kozilek%27s+Channeler)
-
-[Deal Another Hand](https://web.archive.org/web/20151011000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blighted+Gorge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clutch+of+Currents)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spell+Shrivel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Touch+of+the+Void)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowner+of+Hope)
+<section class="archive-deck" data-deck id="zen_takahashi__-_draft__grand_prix_sydney_">
+<h2>Zen Takahashi – 3-0 Draft 1 Grand Prix Sydney 2015</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BChanneler%5D">Kozilek's Channeler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BDespoiler%5D">Ulamog's Despoiler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BKozilek%5D">Herald of Kozilek</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoralhelm%5D+%5BGuide%5D">Coralhelm Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowner%5D+%5Bof%5D+%5BHope%5D">Drowner of Hope</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncubator%5D+%5BDrone%5D">Incubator Drone</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurk%5D+%5BStrider%5D">Murk Strider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BSentinel%5D">Kozilek's Sentinel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BSliderunner%5D">Makindi Sliderunner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettle%5D+%5BDrone%5D">Nettle Drone</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVile%5D+%5BAggregate%5D">Vile Aggregate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D">Clutch of Currents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BIce%5D">Rush of Ice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D">Touch of the Void</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BPresence%5D">Titan's Presence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BExpulsion%5D">Brutal Expulsion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BShrivel%5D">Spell Shrivel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutnumber%5D">Outnumber</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BGorge%5D">Blighted Gorge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooming%5D+%5BSpires%5D">Looming Spires</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I also checked in on Jason Chung, who had gone 2-1 with a Red-Green landfall deck:
 

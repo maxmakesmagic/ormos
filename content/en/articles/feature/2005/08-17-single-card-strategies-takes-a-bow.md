@@ -78,97 +78,45 @@ With all of that in mind, I'm using this last column to explore a bit of how one
 
 Zvi has always talked about how he prefers to not fight fair. If you're going to play a deck in a game that is all about breaking the rules of the game, you want to break them as much as possible if you plan on winning. Now, I'm not talking about underhanded shadiness, I'm talking about doing things that are simply unfair in terms of power level. Take this deck, a classic, from Jamie Wakefield:
 
-#### Jamie Wakefield
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Llanowar Elves](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Fyndhorn Elves](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D) 3 [Elvish Lyrist](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BLyrist%5D) 4 [Wall of Roots](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 3 [Uktabi Orangutan](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BOrangutan%5D) 4 [Spike Feeder](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D) 2 [Spike Weaver](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BWeaver%5D) 3 [Verdant Force](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BForce%5D) 
-
-##### Sorcery (11)
-
-4 [Creeping Mold](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 4 [Natural Order](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BOrder%5D) 3 [Overrun](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Land (22)
-
-3 [Wasteland](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 3 [Gaea's Cradle](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 16 [Forest](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (38)
-
-4 [Llanowar Elves](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Fyndhorn Elves](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D) 3 [Elvish Lyrist](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BLyrist%5D) 4 [Wall of Roots](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 3 [Uktabi Orangutan](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BOrangutan%5D) 4 [Spike Feeder](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D) 2 [Spike Weaver](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BWeaver%5D) 3 [Verdant Force](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BForce%5D) 4 [Creeping Mold](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 4 [Natural Order](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BOrder%5D) 3 [Overrun](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Colorless (22)
-
-3 [Wasteland](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 3 [Gaea's Cradle](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 16 [Forest](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-4 [Llanowar Elves](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Fyndhorn Elves](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D) 3 [Elvish Lyrist](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BLyrist%5D) 
-
-##### 2 (4)
-
-4 [Wall of Roots](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 
-
-##### 3 (7)
-
-3 [Uktabi Orangutan](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BOrangutan%5D) 4 [Spike Feeder](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D) 
-
-##### 4 (10)
-
-2 [Spike Weaver](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BWeaver%5D) 4 [Creeping Mold](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 4 [Natural Order](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BOrder%5D) 
-
-##### 5 (3)
-
-3 [Overrun](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### 8 (3)
-
-3 [Verdant Force](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BForce%5D) 
-
-38 Cards 
-
-##### Common (28)
-
-16 [Forest](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Fyndhorn Elves](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D) 4 [Wall of Roots](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 
-
-##### Uncommon (17)
-
-3 [Elvish Lyrist](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BLyrist%5D) 3 [Uktabi Orangutan](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BOrangutan%5D) 4 [Spike Feeder](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D) 4 [Creeping Mold](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 3 [Overrun](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Rare (8)
-
-3 [Gaea's Cradle](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 2 [Spike Weaver](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BWeaver%5D) 3 [Verdant Force](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BForce%5D) 
-
-##### Mythic (7)
-
-3 [Wasteland](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 4 [Natural Order](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BOrder%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
-
-[Deal Another Hand](https://web.archive.org/web/20050817000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Roots)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Cradle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Roots)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Cradle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wasteland";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gaea's Cradle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fyndhorn Elves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Elvish Lyrist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Roots";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Uktabi Orangutan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spike Feeder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spike Weaver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Verdant Force";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Creeping Mold";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Natural Order";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Overrun";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="jamie_wakefield">
+<h2>Jamie Wakefield</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D">Fyndhorn Elves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BLyrist%5D">Elvish Lyrist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D">Wall of Roots</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BOrangutan%5D">Uktabi Orangutan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D">Spike Feeder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BWeaver%5D">Spike Weaver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BForce%5D">Verdant Force</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D">Creeping Mold</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BOrder%5D">Natural Order</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D">Overrun</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D">Wasteland</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D">Gaea's Cradle</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 He wrote [one of the best tournament reports](http://web.archive.org/web/20001206125000/www.thedojo.com/column/col.990401jwa.shtml) of all time about it. What does it do to not fight fairly? It spends ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) and changes a random little green creature into a [Verdant Force](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force). [Tooth and Nail](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) does something very similar, exchanging a lot of mana for a pair of creatures being put directly into play. [Umezawa's Jitte](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) can change the entire dynamic of attacking and blocking. [Sensei's Divining Top](https://web.archive.org/web/20050817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) changes the quality of the cards that you draw.
 

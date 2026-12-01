@@ -87,105 +87,65 @@ Aggro, as the most strategically primitive of the decktypes, is often underestim
 
 For reference, Billy Moreno provided this aggro listing:
 
-#### Paulo Vitor Damo da Rosa's Boros Deck Wins
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Giant Solifuge](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSolifuge%5D) 4 [Knight of the Holy Nimbus](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BHoly%5D+%5BNimbus%5D) 4 [Savannah Lions](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 4 [Icatian Javelineers](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BJavelineers%5D) 4 [Soltari Priest](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 3 [Scorched Rusalka](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRusalka%5D)
-
-##### Sorcery (8)
-
-4 [Rift Bolt](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D)
-
-##### Instant (8)
-
-4 [Char](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D) 4 [Lightning Helix](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D)
-
-##### Land (21)
-
-3 [Plains](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Mountain](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sacred Foundry](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Battlefield Forge](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 2 [Gemstone Mine](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 3 [Boros Garrison](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 3 [Flagstones of Trokair](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D)
-
-60 Cards
-
-##### Sideboard (15)
-
-2 [Paladin en-Vec](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaladin%5D+%5Ben-Vec%5D) 2 [Worship](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 3 [Honorable Passage](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonorable%5D+%5BPassage%5D) 4 [Ronom Unicorn](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonom%5D+%5BUnicorn%5D) 4 [Cryoclasm](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryoclasm%5D)
-
-##### White (27)
-
-4 [Knight of the Holy Nimbus](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BHoly%5D+%5BNimbus%5D) 4 [Savannah Lions](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 4 [Icatian Javelineers](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BJavelineers%5D) 4 [Soltari Priest](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 2 [Paladin en-Vec](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaladin%5D+%5Ben-Vec%5D) 2 [Worship](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 3 [Honorable Passage](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonorable%5D+%5BPassage%5D) 4 [Ronom Unicorn](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonom%5D+%5BUnicorn%5D)
-
-##### Red (19)
-
-3 [Scorched Rusalka](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRusalka%5D) 4 [Rift Bolt](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Char](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 4 [Cryoclasm](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryoclasm%5D)
-
-##### Multi colored (8)
-
-4 [Giant Solifuge](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSolifuge%5D) 4 [Lightning Helix](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D)
-
-##### Colorless (21)
-
-3 [Plains](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Mountain](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sacred Foundry](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Battlefield Forge](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 2 [Gemstone Mine](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 3 [Boros Garrison](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 3 [Flagstones of Trokair](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D)
-
-75 Cards
-
-##### 1 (11)
-
-4 [Savannah Lions](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 4 [Icatian Javelineers](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BJavelineers%5D) 3 [Scorched Rusalka](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRusalka%5D)
-
-##### 2 (23)
-
-4 [Knight of the Holy Nimbus](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BHoly%5D+%5BNimbus%5D) 4 [Soltari Priest](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Lightning Helix](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 3 [Honorable Passage](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonorable%5D+%5BPassage%5D) 4 [Ronom Unicorn](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonom%5D+%5BUnicorn%5D)
-
-##### 3 (14)
-
-4 [Rift Bolt](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Char](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D) 2 [Paladin en-Vec](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaladin%5D+%5Ben-Vec%5D) 4 [Cryoclasm](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryoclasm%5D)
-
-##### 4 (6)
-
-4 [Giant Solifuge](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSolifuge%5D) 2 [Worship](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D)
-
-54 Cards
-
-##### Common (32)
-
-3 [Plains](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Mountain](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Gemstone Mine](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 4 [Savannah Lions](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 4 [Icatian Javelineers](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BJavelineers%5D) 4 [Rift Bolt](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 2 [Worship](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 3 [Honorable Passage](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonorable%5D+%5BPassage%5D) 4 [Ronom Unicorn](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonom%5D+%5BUnicorn%5D)
-
-##### Uncommon (22)
-
-3 [Boros Garrison](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 4 [Knight of the Holy Nimbus](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BHoly%5D+%5BNimbus%5D) 4 [Soltari Priest](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 3 [Scorched Rusalka](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRusalka%5D) 4 [Lightning Helix](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 4 [Cryoclasm](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryoclasm%5D)
-
-##### Rare (17)
-
-4 [Sacred Foundry](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Battlefield Forge](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 3 [Flagstones of Trokair](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D) 4 [Giant Solifuge](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSolifuge%5D) 2 [Paladin en-Vec](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaladin%5D+%5Ben-Vec%5D)
-
-##### Mythic (4)
-
-4 [Char](https://web.archive.org/web/20070609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D)
-
-75 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20070609000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rift+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savannah+Lions)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Solifuge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Helix)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flagstones+of+Trokair)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Icatian+Javelineers)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sacred Foundry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Battlefield Forge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gemstone Mine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Boros Garrison";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Flagstones of Trokair";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Giant Solifuge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Knight of the Holy Nimbus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Savannah Lions";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Icatian Javelineers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Soltari Priest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Scorched Rusalka";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rift Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Char";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lightning Helix";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Hammer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Paladin en-Vec";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Worship";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Honorable Passage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ronom Unicorn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cryoclasm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}}
+<section class="archive-deck" data-deck id="paulo_vitor_damo_da_rosas_boros_deck_wins">
+<h2>Paulo Vitor Damo da Rosa's Boros Deck Wins</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSolifuge%5D">Giant Solifuge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BHoly%5D+%5BNimbus%5D">Knight of the Holy Nimbus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D">Savannah Lions</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BJavelineers%5D">Icatian Javelineers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D">Soltari Priest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRusalka%5D">Scorched Rusalka</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D">Rift Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D">Volcanic Hammer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D">Char</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D">Lightning Helix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D">Gemstone Mine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D">Boros Garrison</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D">Flagstones of Trokair</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaladin%5D+%5Ben-Vec%5D">Paladin en-Vec</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D">Worship</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonorable%5D+%5BPassage%5D">Honorable Passage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonom%5D+%5BUnicorn%5D">Ronom Unicorn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryoclasm%5D">Cryoclasm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 There are good strategies for playing against aggro, and good strategies for building against aggro.
 

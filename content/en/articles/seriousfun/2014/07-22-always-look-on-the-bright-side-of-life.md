@@ -152,99 +152,48 @@ My friend Brandon responded to my email looking for ideas for a deck with [Darin
 
 At this point, I had a solid base and needed one last artifact I thought would be fun. [Esperzoa](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esperzoa) is a cheap flying creature that demands you bounce an artifact to your hand. This can be done relatively easily in this deck, but if you trade it to an opponent who doesn't have another artifact, your opponent will be bouncing the [Esperzoa](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esperzoa) back to you.
 
-#### Engineering a Convocation, aka Totes ma Goats convoke!
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140722000000/http://magic.wizards.com/en/decklist/deck-list-dd52c5b858841a35e564a434180e4c30?n=Engineering%20a%20Convocation%2C%20aka%20Totes%20ma%20Goats%20convoke%21)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Chief Engineer](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chief]+[Engineer]) 4 [Daring Thief](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daring]+[Thief]) 4 [Norin the Wary](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Norin]+[the]+[Wary]) 4 [Myr Battlesphere](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Myr]+[Battlesphere]) 4 [Esperzoa](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Esperzoa]) 4 [Etherium Sculptor](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Etherium]+[Sculptor]) 
-
-##### Instant (4)
-
-4 [Æthertow](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86thertow]) 
-
-##### Artifact (8)
-
-4 [Liquimetal Coating](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liquimetal]+[Coating]) 4 [Trading Post](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trading]+[Post]) 
-
-##### Land (24)
-
-4 [Steam Vents](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 4 [Temple of Epiphany](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 16 [Island](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### Blue (16)
-
-4 [Chief Engineer](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chief]+[Engineer]) 4 [Daring Thief](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daring]+[Thief]) 4 [Esperzoa](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Esperzoa]) 4 [Etherium Sculptor](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Etherium]+[Sculptor]) 
-
-##### Red (4)
-
-4 [Norin the Wary](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Norin]+[the]+[Wary]) 
-
-##### Multi colored (4)
-
-4 [Æthertow](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86thertow]) 
-
-##### Colorless (36)
-
-4 [Liquimetal Coating](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liquimetal]+[Coating]) 4 [Myr Battlesphere](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Myr]+[Battlesphere]) 4 [Trading Post](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trading]+[Post]) 4 [Steam Vents](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 4 [Temple of Epiphany](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 16 [Island](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Norin the Wary](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Norin]+[the]+[Wary]) 
-
-##### 2 (12)
-
-4 [Chief Engineer](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chief]+[Engineer]) 4 [Liquimetal Coating](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liquimetal]+[Coating]) 4 [Etherium Sculptor](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Etherium]+[Sculptor]) 
-
-##### 3 (8)
-
-4 [Daring Thief](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daring]+[Thief]) 4 [Esperzoa](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Esperzoa]) 
-
-##### 4 (8)
-
-4 [Æthertow](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86thertow]) 4 [Trading Post](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trading]+[Post]) 
-
-##### 7 (4)
-
-4 [Myr Battlesphere](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Myr]+[Battlesphere]) 
-
-36 Cards 
-
-##### Common (24)
-
-4 [Æthertow](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86thertow]) 4 [Etherium Sculptor](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Etherium]+[Sculptor]) 16 [Island](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-##### Uncommon (8)
-
-4 [Liquimetal Coating](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liquimetal]+[Coating]) 4 [Esperzoa](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Esperzoa]) 
-
-##### Rare (28)
-
-4 [Chief Engineer](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chief]+[Engineer]) 4 [Daring Thief](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daring]+[Thief]) 4 [Norin the Wary](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Norin]+[the]+[Wary]) 4 [Myr Battlesphere](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Myr]+[Battlesphere]) 4 [Trading Post](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trading]+[Post]) 4 [Steam Vents](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 4 [Temple of Epiphany](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chief+Engineer) 
-
-[Deal Another Hand](https://web.archive.org/web/20140722000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Etherium+Sculptor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liquimetal+Coating)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chief+Engineer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Norin+the+Wary)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steam+Vents)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Epiphany)
+<section class="archive-deck" data-deck id="engineering_a_convocation_aka_totes_ma_goats_convoke">
+<h2>Engineering a Convocation, aka Totes ma Goats convoke!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chief]+[Engineer]">Chief Engineer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daring]+[Thief]">Daring Thief</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Norin]+[the]+[Wary]">Norin the Wary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Myr]+[Battlesphere]">Myr Battlesphere</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Esperzoa]">Esperzoa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Etherium]+[Sculptor]">Etherium Sculptor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86thertow]">Æthertow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liquimetal]+[Coating]">Liquimetal Coating</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trading]+[Post]">Trading Post</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]">Temple of Epiphany</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 My thanks to Brandon and Bennie for helping me out. Getting ideas from others makes the decks in Serious Fun more varied and far more interesting!
 

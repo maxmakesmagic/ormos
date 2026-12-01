@@ -85,103 +85,72 @@ We see this around the kitchen table as well. The better player, with a better d
 
 Groups with widely diverse levels of talent and experience tend to have a tough time of it. We all understand you can't win every time, but everyone wants to win some time. Even the most casual player wants to win every once in a while. Most of my friends who find themselves on a longer losing streak have "that deck." It tends to be a deck that is a little overpowered, but improves their chances of winning the game. I tend to choose a deck at random from the decks I have available for each game. When I find myself on an extended losing streak, I tend to stop and look for my decks that have given me the most success, or at least will be plenty of fun to play and keep me in the game.
 
-#### Wort
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20151013000000/http://magic.wizards.com/zh-hans/decklist/deck-list-582224ca9a08f96bc315a35f0983a05b?n=Wort)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-1 [Goblin Balloon Brigade](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBalloon%5D+%5BBrigade%5D) 1 [Goblin Taskmaster](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 1 [Goblin Tinkerer](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTinkerer%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 1 [Goblin King](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKing%5D) 4 [Goblin Matron](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 2 [Mad Auntie](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BAuntie%5D) 1 [Spikeshot Goblin](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 1 [Goblin Ringleader](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRingleader%5D) 3 [Wort, Boggart Auntie](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5BBoggart%5D+%5BAuntie%5D) 
-
-##### Sorcery (10)
-
-4 [Boggart Birth Rite](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BBirth%5D+%5BRite%5D) 3 [Goblin Grenade](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrenade%5D) 3 [Fodder Launch](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFodder%5D+%5BLaunch%5D) 
-
-##### Instant (5)
-
-1 [Brute Force](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrute%5D+%5BForce%5D) 1 [Dead // Gone](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 1 [Blood Frenzy](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BFrenzy%5D) 1 [Blood Lust](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BLust%5D) 1 [Trumpet Blast](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrumpet%5D+%5BBlast%5D) 
-
-##### Enchantment (1)
-
-1 [Goblin Warrens](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWarrens%5D) 
-
-##### Land (22)
-
-4 [Akoum Refuge](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BRefuge%5D) 4 [Blood Crypt](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Forgotten Cave](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 9 [Mountain](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Rakdos Carnarium](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 2 [Sulfurous Springs](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 
-
-##### Tribal instant (3)
-
-3 [Tarfire](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-60 Cards 
-
-##### Black (9)
-
-2 [Mad Auntie](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BAuntie%5D) 4 [Boggart Birth Rite](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BBirth%5D+%5BRite%5D) 3 [Fodder Launch](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFodder%5D+%5BLaunch%5D) 
-
-##### Red (26)
-
-1 [Goblin Balloon Brigade](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBalloon%5D+%5BBrigade%5D) 1 [Goblin Taskmaster](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 1 [Goblin Tinkerer](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTinkerer%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 1 [Goblin King](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKing%5D) 4 [Goblin Matron](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 1 [Spikeshot Goblin](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 1 [Goblin Ringleader](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRingleader%5D) 1 [Brute Force](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrute%5D+%5BForce%5D) 1 [Dead // Gone](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 3 [Goblin Grenade](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrenade%5D) 3 [Tarfire](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 1 [Blood Frenzy](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BFrenzy%5D) 1 [Blood Lust](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BLust%5D) 1 [Goblin Warrens](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWarrens%5D) 1 [Trumpet Blast](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrumpet%5D+%5BBlast%5D) 
-
-##### Multi colored (3)
-
-3 [Wort, Boggart Auntie](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5BBoggart%5D+%5BAuntie%5D) 
-
-##### Colorless (22)
-
-4 [Akoum Refuge](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BRefuge%5D) 4 [Blood Crypt](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Forgotten Cave](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 9 [Mountain](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Rakdos Carnarium](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 2 [Sulfurous Springs](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 
-
-60 Cards 
-
-##### 1 (14)
-
-1 [Goblin Balloon Brigade](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBalloon%5D+%5BBrigade%5D) 1 [Goblin Taskmaster](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 4 [Boggart Birth Rite](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BBirth%5D+%5BRite%5D) 1 [Brute Force](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrute%5D+%5BForce%5D) 1 [Dead // Gone](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 3 [Goblin Grenade](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrenade%5D) 3 [Tarfire](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-##### 2 (7)
-
-1 [Goblin Tinkerer](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTinkerer%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 1 [Blood Frenzy](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BFrenzy%5D) 1 [Blood Lust](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BLust%5D) 
-
-##### 3 (10)
-
-1 [Goblin King](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKing%5D) 4 [Goblin Matron](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 2 [Mad Auntie](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BAuntie%5D) 1 [Spikeshot Goblin](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 1 [Goblin Warrens](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWarrens%5D) 1 [Trumpet Blast](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrumpet%5D+%5BBlast%5D) 
-
-##### 4 (7)
-
-1 [Goblin Ringleader](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRingleader%5D) 3 [Wort, Boggart Auntie](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5BBoggart%5D+%5BAuntie%5D) 3 [Fodder Launch](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFodder%5D+%5BLaunch%5D) 
-
-38 Cards 
-
-##### Common (30)
-
-1 [Goblin Balloon Brigade](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBalloon%5D+%5BBrigade%5D) 1 [Goblin Taskmaster](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 1 [Goblin Tinkerer](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTinkerer%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 1 [Spikeshot Goblin](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 4 [Boggart Birth Rite](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BBirth%5D+%5BRite%5D) 1 [Brute Force](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrute%5D+%5BForce%5D) 1 [Dead // Gone](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 3 [Tarfire](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 1 [Blood Frenzy](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BFrenzy%5D) 1 [Blood Lust](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BLust%5D) 1 [Trumpet Blast](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrumpet%5D+%5BBlast%5D) 1 [Forgotten Cave](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 9 [Mountain](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (19)
-
-4 [Goblin Matron](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 2 [Mad Auntie](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BAuntie%5D) 1 [Goblin Ringleader](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRingleader%5D) 3 [Goblin Grenade](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrenade%5D) 3 [Fodder Launch](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFodder%5D+%5BLaunch%5D) 4 [Akoum Refuge](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BRefuge%5D) 2 [Rakdos Carnarium](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 
-
-##### Rare (11)
-
-1 [Goblin King](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKing%5D) 3 [Wort, Boggart Auntie](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5BBoggart%5D+%5BAuntie%5D) 1 [Goblin Warrens](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWarrens%5D) 4 [Blood Crypt](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 2 [Sulfurous Springs](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Balloon+Brigade)
-
-[Deal Another Hand](https://web.archive.org/web/20151013000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Balloon+Brigade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Taskmaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akoum+Refuge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfurous+Springs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brute+Force)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dead+%2F%2F+Gone)
+<section class="archive-deck" data-deck id="wort">
+<h2>Wort</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBalloon%5D+%5BBrigade%5D">Goblin Balloon Brigade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D">Goblin Taskmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTinkerer%5D">Goblin Tinkerer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D">Mogg War Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKing%5D">Goblin King</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D">Goblin Matron</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BAuntie%5D">Mad Auntie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D">Spikeshot Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRingleader%5D">Goblin Ringleader</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5BBoggart%5D+%5BAuntie%5D">Wort, Boggart Auntie</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BBirth%5D+%5BRite%5D">Boggart Birth Rite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrenade%5D">Goblin Grenade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFodder%5D+%5BLaunch%5D">Fodder Launch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrute%5D+%5BForce%5D">Brute Force</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&amp;%5D+%5BGone%5D">Dead // Gone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BFrenzy%5D">Blood Frenzy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BLust%5D">Blood Lust</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrumpet%5D+%5BBlast%5D">Trumpet Blast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWarrens%5D">Goblin Warrens</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BRefuge%5D">Akoum Refuge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D">Forgotten Cave</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D">Tarfire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Suffice it to say that everybody wants to win at least some of the time.
 

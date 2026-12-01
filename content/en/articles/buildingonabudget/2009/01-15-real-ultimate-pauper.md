@@ -129,97 +129,54 @@ Now all our deck needs is a healthy removal suite. [Echoing Decay](https://web.a
 
 Once all of that is sorted we have what looks like a pretty awesome Pauper list:
 
-#### "187" Ninjas
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Okiba-Gang Shinobi](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 4 [Nightshade Stinger](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BStinger%5D) 4 [Cloud Sprite](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BSprite%5D) 2 [Mothdust Changeling](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothdust%5D+%5BChangeling%5D) 4 [Spellstutter Sprite](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellstutter%5D+%5BSprite%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Ravenous Rats](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 
-
-##### Instant (10)
-
-2 [Horobi's Whisper](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 4 [Echoing Decay](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 4 [Rend Flesh](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 
-
-##### Land (24)
-
-12 [Swamp](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 12 [Island](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Echoing Truth](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 4 [Peppersmoke](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 3 [Annul](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnul%5D) 4 [Remand](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### Blue (25)
-
-4 [Cloud Sprite](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BSprite%5D) 2 [Mothdust Changeling](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothdust%5D+%5BChangeling%5D) 4 [Spellstutter Sprite](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellstutter%5D+%5BSprite%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Echoing Truth](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 3 [Annul](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnul%5D) 4 [Remand](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### Black (26)
-
-4 [Okiba-Gang Shinobi](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 4 [Nightshade Stinger](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BStinger%5D) 4 [Ravenous Rats](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 2 [Horobi's Whisper](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 4 [Echoing Decay](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 4 [Rend Flesh](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 4 [Peppersmoke](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 
-
-##### Colorless (24)
-
-12 [Swamp](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 12 [Island](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-75 Cards 
-
-##### 1 (17)
-
-4 [Nightshade Stinger](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BStinger%5D) 4 [Cloud Sprite](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BSprite%5D) 2 [Mothdust Changeling](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothdust%5D+%5BChangeling%5D) 4 [Peppersmoke](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 3 [Annul](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnul%5D) 
-
-##### 2 (20)
-
-4 [Spellstutter Sprite](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellstutter%5D+%5BSprite%5D) 4 [Ravenous Rats](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Echoing Decay](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 4 [Echoing Truth](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 4 [Remand](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### 3 (6)
-
-2 [Horobi's Whisper](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 4 [Rend Flesh](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 
-
-##### 4 (4)
-
-4 [Ninja of the Deep Hours](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 
-
-##### 5 (4)
-
-4 [Okiba-Gang Shinobi](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 
-
-51 Cards 
-
-##### Common (69)
-
-12 [Swamp](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 12 [Island](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Okiba-Gang Shinobi](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 4 [Nightshade Stinger](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BStinger%5D) 4 [Cloud Sprite](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BSprite%5D) 2 [Mothdust Changeling](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothdust%5D+%5BChangeling%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Ravenous Rats](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Echoing Decay](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 4 [Rend Flesh](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 4 [Echoing Truth](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 4 [Peppersmoke](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 3 [Annul](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnul%5D) 4 [Remand](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### Uncommon (2)
-
-2 [Horobi's Whisper](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 
-
-##### Rare (4)
-
-4 [Spellstutter Sprite](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellstutter%5D+%5BSprite%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20090115000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nightshade+Stinger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Okiba-Gang+Shinobi)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Rats)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Okiba-Gang Shinobi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nightshade Stinger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cloud Sprite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Mothdust Changeling";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Spellstutter Sprite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Ninja of the Deep Hours";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Horobi's Whisper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Decay";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rend Flesh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Truth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Peppersmoke";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:14:"tribal instant";s:10:"deck\_count";i:0;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Annul";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Remand";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="_ninjas">
+<h2>&quot;187&quot; Ninjas</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D">Okiba-Gang Shinobi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BStinger%5D">Nightshade Stinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BSprite%5D">Cloud Sprite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothdust%5D+%5BChangeling%5D">Mothdust Changeling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellstutter%5D+%5BSprite%5D">Spellstutter Sprite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D">Ninja of the Deep Hours</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D">Horobi's Whisper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D">Echoing Decay</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D">Rend Flesh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D">Echoing Truth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D">Peppersmoke</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnul%5D">Annul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D">Remand</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -245,97 +202,59 @@ The [Vital Surge](https://web.archive.org/web/20090115000000/https://gatherer.wi
 
 After playing with the numbers for a bit I made this deck list:
 
-#### Arcane Teachings
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (3)
-
-3 [Deep Analysis](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 
-
-##### Instant (33)
-
-4 [Psychic Puppetry](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 4 [Glacial Ray](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 4 [Lightning Bolt](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Peer Through Depths](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 4 [Reach Through Mists](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 4 [Sift Through Sands](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 4 [Consuming Vortex](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 2 [Vital Surge](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVital%5D+%5BSurge%5D) 2 [Ire of Kaminari](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIre%5D+%5Bof%5D+%5BKaminari%5D) 
-
-##### Land (24)
-
-4 [Terramorphic Expanse](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Forest](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Island](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Simic Growth Chamber](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Vital Surge](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVital%5D+%5BSurge%5D) 2 [Hurly-Burly](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurly-Burly%5D) 4 [Echoing Truth](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 3 [Ancient Grudge](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 4 [Mana Leak](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Blue (31)
-
-4 [Psychic Puppetry](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 4 [Peer Through Depths](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 4 [Reach Through Mists](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 4 [Sift Through Sands](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 4 [Consuming Vortex](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 3 [Deep Analysis](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 4 [Echoing Truth](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 4 [Mana Leak](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Black (1)
-
-1 [Horobi's Whisper](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 
-
-##### Red (15)
-
-4 [Glacial Ray](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 4 [Lightning Bolt](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Ire of Kaminari](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIre%5D+%5Bof%5D+%5BKaminari%5D) 2 [Hurly-Burly](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurly-Burly%5D) 3 [Ancient Grudge](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 
-
-##### Green (4)
-
-4 [Vital Surge](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVital%5D+%5BSurge%5D) 
-
-##### Colorless (24)
-
-4 [Terramorphic Expanse](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Forest](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Island](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Simic Growth Chamber](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Lightning Bolt](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Reach Through Mists](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 
-
-##### 2 (33)
-
-4 [Psychic Puppetry](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 4 [Glacial Ray](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 4 [Peer Through Depths](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 4 [Consuming Vortex](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 4 [Vital Surge](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVital%5D+%5BSurge%5D) 2 [Hurly-Burly](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurly-Burly%5D) 4 [Echoing Truth](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 3 [Ancient Grudge](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 4 [Mana Leak](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### 3 (5)
-
-1 [Horobi's Whisper](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 4 [Sift Through Sands](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 
-
-##### 4 (5)
-
-2 [Ire of Kaminari](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIre%5D+%5Bof%5D+%5BKaminari%5D) 3 [Deep Analysis](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 
-
-51 Cards 
-
-##### Common (72)
-
-4 [Terramorphic Expanse](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Forest](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Island](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Psychic Puppetry](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 4 [Glacial Ray](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 4 [Lightning Bolt](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Peer Through Depths](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 4 [Reach Through Mists](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 4 [Sift Through Sands](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 4 [Consuming Vortex](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 4 [Vital Surge](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVital%5D+%5BSurge%5D) 2 [Ire of Kaminari](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIre%5D+%5Bof%5D+%5BKaminari%5D) 3 [Deep Analysis](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 2 [Hurly-Burly](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurly-Burly%5D) 4 [Echoing Truth](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 3 [Ancient Grudge](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 4 [Mana Leak](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Uncommon (3)
-
-2 [Simic Growth Chamber](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20090115000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-
-[Deal Another Hand](https://web.archive.org/web/20090115000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Ray)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horobi%27s+Whisper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Simic Growth Chamber";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Psychic Puppetry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Peer Through Depths";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Reach Through Mists";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Horobi's Whisper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sift Through Sands";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Consuming Vortex";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vital Surge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ire of Kaminari";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Deep Analysis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hurly-Burly";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Truth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ancient Grudge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="arcane_teachings">
+<h2>Arcane Teachings</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D">Deep Analysis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (33)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D">Psychic Puppetry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D">Glacial Ray</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D">Peer Through Depths</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D">Reach Through Mists</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D">Horobi's Whisper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D">Sift Through Sands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D">Consuming Vortex</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVital%5D+%5BSurge%5D">Vital Surge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIre%5D+%5Bof%5D+%5BKaminari%5D">Ire of Kaminari</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D">Simic Growth Chamber</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVital%5D+%5BSurge%5D">Vital Surge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurly-Burly%5D">Hurly-Burly</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D">Echoing Truth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D">Ancient Grudge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

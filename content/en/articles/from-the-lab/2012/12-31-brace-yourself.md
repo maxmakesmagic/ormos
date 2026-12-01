@@ -109,97 +109,55 @@ Since we have three different cards we're looking for, I decided to add in even 
 
 The final piece I wanted to include was a bit of removal in [Doom Blade](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade). Since it will often take a few turns to set up your win condition, the ability to kill a creature can buy you the time you need to go in for the kill. 
 
-#### Alchemist's Bracers
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Aphetto Alchemist](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 4 [Blightspeaker](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightspeaker%5D) 4 [Dimir Infiltrator](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 
-
-##### Sorcery (8)
-
-4 [Ponder](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 
-
-##### Instant (13)
-
-4 [Muddle the Mixture](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 4 [Shred Memory](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShred%5D+%5BMemory%5D) 2 [Dispel](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 3 [Doom Blade](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Artifact (4)
-
-4 [Illusionist's Bracers](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BBracers%5D) 
-
-##### Land (23)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D) 4 [Watery Grave](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 8 [Island](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Blue (18)
-
-4 [Aphetto Alchemist](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 4 [Muddle the Mixture](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 2 [Dispel](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 4 [Ponder](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 
-
-##### Black (11)
-
-4 [Blightspeaker](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightspeaker%5D) 4 [Shred Memory](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShred%5D+%5BMemory%5D) 3 [Doom Blade](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Multi colored (4)
-
-4 [Dimir Infiltrator](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 
-
-##### Colorless (27)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D) 4 [Watery Grave](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 8 [Island](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Illusionist's Bracers](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BBracers%5D) 
-
-60 Cards 
-
-##### 1 (10)
-
-2 [Dispel](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 4 [Ponder](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 
-
-##### 2 (27)
-
-4 [Aphetto Alchemist](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 4 [Blightspeaker](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightspeaker%5D) 4 [Dimir Infiltrator](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 4 [Illusionist's Bracers](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BBracers%5D) 4 [Muddle the Mixture](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 4 [Shred Memory](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShred%5D+%5BMemory%5D) 3 [Doom Blade](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-37 Cards 
-
-##### Common (44)
-
-8 [Island](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Blightspeaker](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightspeaker%5D) 4 [Dimir Infiltrator](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 4 [Muddle the Mixture](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 4 [Shred Memory](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShred%5D+%5BMemory%5D) 2 [Dispel](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 3 [Doom Blade](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 4 [Ponder](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 
-
-##### Uncommon (4)
-
-4 [Aphetto Alchemist](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 
-
-##### Rare (8)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D) 4 [Illusionist's Bracers](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BBracers%5D) 
-
-##### Mythic (4)
-
-4 [Watery Grave](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-
-[Deal Another Hand](https://web.archive.org/web/20121231000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dispel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aphetto+Alchemist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aphetto+Alchemist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Infiltrator)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Drowned Catacomb";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Watery Grave";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Aphetto Alchemist";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blightspeaker";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dimir Infiltrator";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Illusionist's Bracers";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Muddle the Mixture";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Shred Memory";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Dispel";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Preordain";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="alchemists_bracers">
+<h2>Alchemist's Bracers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D">Aphetto Alchemist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightspeaker%5D">Blightspeaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D">Dimir Infiltrator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D">Preordain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D">Muddle the Mixture</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShred%5D+%5BMemory%5D">Shred Memory</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BBracers%5D">Illusionist's Bracers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D">Watery Grave</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Doubling Up
 
@@ -223,97 +181,52 @@ So, now that we've created a ridiculously large creature, we're done, right? Wel
 
 Finally, green deck staples [Llanowar Elves](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) and [Arbor Elf](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf) round out the deck, giving you not only the ability to throw down a [Nantuko Mentor](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Mentor) on turn two, but a creature to pump up with it as well. They also make it easier to do multiple things in one turn, which is essential for this deck to get off the ground quickly. 
 
-#### Double Double Trouble
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Chameleon Colossus](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 2 [Yew Spirit](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYew%5D+%5BSpirit%5D) 4 [Nantuko Mentor](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BMentor%5D) 4 [Llanowar Elves](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Arbor Elf](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 
-
-##### Instant (8)
-
-4 [Groundswell](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Might of Old Krosa](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOld%5D+%5BKrosa%5D) 
-
-##### Artifact (4)
-
-4 [Illusionist's Bracers](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BBracers%5D) 
-
-##### Enchantment (7)
-
-4 [Rancor](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 3 [Primal Rage](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BRage%5D) 
-
-##### Land (23)
-
-23 [Forest](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (33)
-
-4 [Chameleon Colossus](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 2 [Yew Spirit](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYew%5D+%5BSpirit%5D) 4 [Nantuko Mentor](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BMentor%5D) 4 [Llanowar Elves](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Arbor Elf](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 4 [Groundswell](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Might of Old Krosa](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOld%5D+%5BKrosa%5D) 4 [Rancor](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 3 [Primal Rage](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BRage%5D) 
-
-##### Colorless (27)
-
-23 [Forest](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Illusionist's Bracers](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BBracers%5D) 
-
-60 Cards 
-
-##### 1 (20)
-
-4 [Llanowar Elves](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Arbor Elf](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 4 [Groundswell](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Might of Old Krosa](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOld%5D+%5BKrosa%5D) 4 [Rancor](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 
-
-##### 2 (7)
-
-4 [Illusionist's Bracers](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BBracers%5D) 3 [Primal Rage](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BRage%5D) 
-
-##### 3 (4)
-
-4 [Nantuko Mentor](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BMentor%5D) 
-
-##### 4 (4)
-
-4 [Chameleon Colossus](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 
-
-##### 5 (2)
-
-2 [Yew Spirit](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYew%5D+%5BSpirit%5D) 
-
-37 Cards 
-
-##### Common (39)
-
-23 [Forest](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Arbor Elf](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 4 [Groundswell](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D) 4 [Rancor](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 
-
-##### Uncommon (9)
-
-2 [Yew Spirit](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYew%5D+%5BSpirit%5D) 4 [Might of Old Krosa](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOld%5D+%5BKrosa%5D) 3 [Primal Rage](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BRage%5D) 
-
-##### Rare (12)
-
-4 [Chameleon Colossus](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 4 [Nantuko Mentor](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BMentor%5D) 4 [Illusionist's Bracers](https://web.archive.org/web/20121231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BBracers%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20121231000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Illusionist%27s+Bracers)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Mentor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)
-
-a:11:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"23";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Chameleon Colossus";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Yew Spirit";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nantuko Mentor";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arbor Elf";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Illusionist's Bracers";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Groundswell";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Might of Old Krosa";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Rancor";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Primal Rage";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="double_double_trouble">
+<h2>Double Double Trouble</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D">Chameleon Colossus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYew%5D+%5BSpirit%5D">Yew Spirit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BMentor%5D">Nantuko Mentor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D">Arbor Elf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundswell%5D">Groundswell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOld%5D+%5BKrosa%5D">Might of Old Krosa</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BBracers%5D">Illusionist's Bracers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D">Rancor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BRage%5D">Primal Rage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

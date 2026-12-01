@@ -64,123 +64,75 @@ render_recovery:
 
 ## Decklists
 
-#### kingneckbeard (3-0)
-
-##### Vintage Premier #8790233 on 09/18/2015
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Chancellor of the Annex](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChancellor%5D+%5Bof%5D+%5Bthe%5D+%5BAnnex%5D) 4 [Golgari Grave-Troll](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGrave-Troll%5D) 4 [Golgari Thug](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BThug%5D) 4 [Ichorid](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorid%5D) 4 [Narcomoeba](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcomoeba%5D) 4 [Stinkweed Imp](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 
-
-##### Sorcery (7)
-
-4 [Cabal Therapy](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 3 [Dread Return](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BReturn%5D) 
-
-##### Instant (12)
-
-4 [Force of Will](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Mental Misstep](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BMisstep%5D) 4 [Mindbreak Trap](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindbreak%5D+%5BTrap%5D) 
-
-##### Artifact (4)
-
-4 [Serum Powder](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BPowder%5D) 
-
-##### Enchantment (4)
-
-4 [Bridge from Below](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBridge%5D+%5Bfrom%5D+%5BBelow%5D) 
-
-##### Land (9)
-
-4 [Bazaar of Baghdad](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBazaar%5D+%5Bof%5D+%5BBaghdad%5D) 1 [Library of Alexandria](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLibrary%5D+%5Bof%5D+%5BAlexandria%5D) 4 [Petrified Field](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetrified%5D+%5BField%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Dark Depths](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 1 [Riftstone Portal](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftstone%5D+%5BPortal%5D) 4 [Thespian's Stage](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThespian%5D+%5BStage%5D) 4 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 2 [Vampire Hexmage](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BHexmage%5D) 
-
-##### White (4)
-
-4 [Chancellor of the Annex](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChancellor%5D+%5Bof%5D+%5Bthe%5D+%5BAnnex%5D) 
-
-##### Blue (16)
-
-4 [Narcomoeba](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcomoeba%5D) 4 [Force of Will](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Mental Misstep](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BMisstep%5D) 4 [Mindbreak Trap](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindbreak%5D+%5BTrap%5D) 
-
-##### Black (25)
-
-4 [Golgari Thug](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BThug%5D) 4 [Ichorid](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorid%5D) 4 [Stinkweed Imp](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 4 [Bridge from Below](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBridge%5D+%5Bfrom%5D+%5BBelow%5D) 4 [Cabal Therapy](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 3 [Dread Return](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BReturn%5D) 2 [Vampire Hexmage](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BHexmage%5D) 
-
-##### Green (4)
-
-4 [Golgari Grave-Troll](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGrave-Troll%5D) 
-
-##### Colorless (26)
-
-4 [Bazaar of Baghdad](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBazaar%5D+%5Bof%5D+%5BBaghdad%5D) 1 [Library of Alexandria](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLibrary%5D+%5Bof%5D+%5BAlexandria%5D) 4 [Petrified Field](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetrified%5D+%5BField%5D) 4 [Serum Powder](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BPowder%5D) 4 [Dark Depths](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 1 [Riftstone Portal](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftstone%5D+%5BPortal%5D) 4 [Thespian's Stage](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThespian%5D+%5BStage%5D) 4 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Cabal Therapy](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Mental Misstep](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BMisstep%5D) 
-
-##### 2 (10)
-
-4 [Golgari Thug](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BThug%5D) 4 [Narcomoeba](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcomoeba%5D) 2 [Vampire Hexmage](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BHexmage%5D) 
-
-##### 3 (12)
-
-4 [Stinkweed Imp](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 4 [Bridge from Below](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBridge%5D+%5Bfrom%5D+%5BBelow%5D) 4 [Serum Powder](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BPowder%5D) 
-
-##### 4 (11)
-
-4 [Ichorid](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorid%5D) 3 [Dread Return](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BReturn%5D) 4 [Mindbreak Trap](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindbreak%5D+%5BTrap%5D) 
-
-##### 5 (8)
-
-4 [Golgari Grave-Troll](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGrave-Troll%5D) 4 [Force of Will](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 
-
-##### 7 (4)
-
-4 [Chancellor of the Annex](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChancellor%5D+%5Bof%5D+%5Bthe%5D+%5BAnnex%5D) 
-
-53 Cards 
-
-##### Common (4)
-
-4 [Stinkweed Imp](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 
-
-##### Uncommon (22)
-
-4 [Golgari Thug](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BThug%5D) 4 [Narcomoeba](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcomoeba%5D) 4 [Cabal Therapy](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 3 [Dread Return](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BReturn%5D) 4 [Mental Misstep](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BMisstep%5D) 1 [Riftstone Portal](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftstone%5D+%5BPortal%5D) 2 [Vampire Hexmage](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BHexmage%5D) 
-
-##### Rare (40)
-
-4 [Petrified Field](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetrified%5D+%5BField%5D) 4 [Chancellor of the Annex](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChancellor%5D+%5Bof%5D+%5Bthe%5D+%5BAnnex%5D) 4 [Golgari Grave-Troll](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGrave-Troll%5D) 4 [Ichorid](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorid%5D) 4 [Bridge from Below](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBridge%5D+%5Bfrom%5D+%5BBelow%5D) 4 [Force of Will](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Serum Powder](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BPowder%5D) 4 [Dark Depths](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 4 [Thespian's Stage](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThespian%5D+%5BStage%5D) 4 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 
-
-##### Mythic (9)
-
-4 [Bazaar of Baghdad](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBazaar%5D+%5Bof%5D+%5BBaghdad%5D) 1 [Library of Alexandria](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLibrary%5D+%5Bof%5D+%5BAlexandria%5D) 4 [Mindbreak Trap](https://web.archive.org/web/20150919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindbreak%5D+%5BTrap%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bazaar+of+Baghdad)
-
-[Deal Another Hand](https://web.archive.org/web/20150919000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golgari+Grave-Troll)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Petrified+Field)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dread+Return)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bridge+from+Below)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bazaar+of+Baghdad)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Library+of+Alexandria)
+<section class="archive-deck" data-deck id="kingneckbeard_-">
+<h2>kingneckbeard (3-0)</h2>
+<p class="archive-deck-subtitle">Vintage Premier #8790233 on 09/18/2015</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChancellor%5D+%5Bof%5D+%5Bthe%5D+%5BAnnex%5D">Chancellor of the Annex</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGrave-Troll%5D">Golgari Grave-Troll</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BThug%5D">Golgari Thug</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorid%5D">Ichorid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcomoeba%5D">Narcomoeba</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D">Cabal Therapy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BReturn%5D">Dread Return</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BMisstep%5D">Mental Misstep</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindbreak%5D+%5BTrap%5D">Mindbreak Trap</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BPowder%5D">Serum Powder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBridge%5D+%5Bfrom%5D+%5BBelow%5D">Bridge from Below</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBazaar%5D+%5Bof%5D+%5BBaghdad%5D">Bazaar of Baghdad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLibrary%5D+%5Bof%5D+%5BAlexandria%5D">Library of Alexandria</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetrified%5D+%5BField%5D">Petrified Field</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D">Dark Depths</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftstone%5D+%5BPortal%5D">Riftstone Portal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThespian%5D+%5BStage%5D">Thespian's Stage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BHexmage%5D">Vampire Hexmage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 ## Standings
 

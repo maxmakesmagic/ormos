@@ -76,110 +76,66 @@ I don't know about you, but big spells excite me. Sure, they might not always be
 
 The list plays similar to the previous Elfball strategy that looked to fuel out a big [Tooth and Nail](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) as quickly as possible. This one needs to get an additional mana, though, and the restrictions on your deck certainly hurt, but this is definitely the most viable home for [Primal Surge](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Surge) I have seen yet. [Gilded Lotus](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus) and [Thragtusk](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) pitch in from ***Magic** 2013*, but appearances by [Shrine of Boundless Growth](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Boundless+Growth) and [Palladium Myr](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palladium+Myr) might be the most startling, as we haven't seen those guys since *Scars of Mirrodin* Limited! This deck looks like a ton of fun, though, for both the FNM crowd as well as the tournament hopeful!
 
-#### Josh Blackborow's Primal Surge
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Garruk, Primal Hunter](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk,%5D+%5BPrimal%5D+%5BHunter%5D) 
-
-##### Creature (26)
-
-4 [Arbor Elf](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 3 [Craterhoof Behemoth](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCraterhoof%5D+%5BBehemoth%5D) 3 [Elvish Archdruid](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 3 [Elvish Visionary](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 4 [Llanowar Elves](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Palladium Myr](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalladium%5D+%5BMyr%5D) 3 [Soul of the Harvest](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5Bthe%5D+%5BHarvest%5D) 
-
-##### Sorcery (3)
-
-3 [Primal Surge](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BSurge%5D) 
-
-##### Artifact (7)
-
-4 [Gilded Lotus](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilded%5D+%5BLotus%5D) 3 [Shrine of Boundless Growth](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BBoundless%5D+%5BGrowth%5D) 
-
-##### Land (21)
-
-15 [Forest](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Gavony Township](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 4 [Razorverge Thicket](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorverge%5D+%5BThicket%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Acidic Slime](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 3 [Gutter Grime](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutter%5D+%5BGrime%5D) 1 [Melira, Sylvok Outcast](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMelira,%5D+%5BSylvok%5D+%5BOutcast%5D) 3 [Stingerfling Spider](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingerfling%5D+%5BSpider%5D) 4 [Thragtusk](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThragtusk%5D) 3 [Viridian Corrupter](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BCorrupter%5D) 
-
-##### Green (45)
-
-4 [Arbor Elf](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 3 [Craterhoof Behemoth](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCraterhoof%5D+%5BBehemoth%5D) 3 [Elvish Archdruid](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 3 [Elvish Visionary](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 4 [Llanowar Elves](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Soul of the Harvest](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5Bthe%5D+%5BHarvest%5D) 3 [Primal Surge](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BSurge%5D) 3 [Garruk, Primal Hunter](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk,%5D+%5BPrimal%5D+%5BHunter%5D) 1 [Acidic Slime](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 3 [Gutter Grime](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutter%5D+%5BGrime%5D) 1 [Melira, Sylvok Outcast](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMelira,%5D+%5BSylvok%5D+%5BOutcast%5D) 3 [Stingerfling Spider](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingerfling%5D+%5BSpider%5D) 4 [Thragtusk](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThragtusk%5D) 3 [Viridian Corrupter](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BCorrupter%5D) 
-
-##### Colorless (30)
-
-15 [Forest](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Gavony Township](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 4 [Razorverge Thicket](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorverge%5D+%5BThicket%5D) 2 [Palladium Myr](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalladium%5D+%5BMyr%5D) 4 [Gilded Lotus](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilded%5D+%5BLotus%5D) 3 [Shrine of Boundless Growth](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BBoundless%5D+%5BGrowth%5D) 
-
-75 Cards 
-
-##### 1 (12)
-
-4 [Arbor Elf](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 4 [Llanowar Elves](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 
-
-##### 2 (4)
-
-3 [Elvish Visionary](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 1 [Melira, Sylvok Outcast](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMelira,%5D+%5BSylvok%5D+%5BOutcast%5D) 
-
-##### 3 (11)
-
-3 [Elvish Archdruid](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 2 [Palladium Myr](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalladium%5D+%5BMyr%5D) 3 [Shrine of Boundless Growth](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BBoundless%5D+%5BGrowth%5D) 3 [Viridian Corrupter](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BCorrupter%5D) 
-
-##### 5 (18)
-
-4 [Gilded Lotus](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilded%5D+%5BLotus%5D) 3 [Garruk, Primal Hunter](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk,%5D+%5BPrimal%5D+%5BHunter%5D) 1 [Acidic Slime](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 3 [Gutter Grime](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutter%5D+%5BGrime%5D) 3 [Stingerfling Spider](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingerfling%5D+%5BSpider%5D) 4 [Thragtusk](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThragtusk%5D) 
-
-##### 6 (3)
-
-3 [Soul of the Harvest](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5Bthe%5D+%5BHarvest%5D) 
-
-##### 8 (3)
-
-3 [Craterhoof Behemoth](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCraterhoof%5D+%5BBehemoth%5D) 
-
-##### 10 (3)
-
-3 [Primal Surge](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BSurge%5D) 
-
-54 Cards 
-
-##### Common (30)
-
-15 [Forest](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Arbor Elf](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 3 [Elvish Visionary](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 4 [Llanowar Elves](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 
-
-##### Uncommon (12)
-
-2 [Palladium Myr](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalladium%5D+%5BMyr%5D) 3 [Shrine of Boundless Growth](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BBoundless%5D+%5BGrowth%5D) 1 [Acidic Slime](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 3 [Stingerfling Spider](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingerfling%5D+%5BSpider%5D) 3 [Viridian Corrupter](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BCorrupter%5D) 
-
-##### Rare (20)
-
-2 [Gavony Township](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 3 [Elvish Archdruid](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 3 [Soul of the Harvest](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5Bthe%5D+%5BHarvest%5D) 4 [Gilded Lotus](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilded%5D+%5BLotus%5D) 3 [Gutter Grime](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutter%5D+%5BGrime%5D) 1 [Melira, Sylvok Outcast](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMelira,%5D+%5BSylvok%5D+%5BOutcast%5D) 4 [Thragtusk](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThragtusk%5D) 
-
-##### Mythic (13)
-
-4 [Razorverge Thicket](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorverge%5D+%5BThicket%5D) 3 [Craterhoof Behemoth](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCraterhoof%5D+%5BBehemoth%5D) 3 [Primal Surge](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BSurge%5D) 3 [Garruk, Primal Hunter](https://web.archive.org/web/20120719000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk,%5D+%5BPrimal%5D+%5BHunter%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20120719000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Craterhoof+Behemoth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arbor+Elf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Visionary)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Palladium+Myr)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Palladium+Myr)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gavony Township";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Razorverge Thicket";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arbor Elf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Avacyn's Pilgrim";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Craterhoof Behemoth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Archdruid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Visionary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Palladium Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Soul of the Harvest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gilded Lotus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Primal Surge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Shrine of Boundless Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Garruk, Primal Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Acidic Slime";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gutter Grime";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Melira, Sylvok Outcast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stingerfling Spider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Thragtusk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Viridian Corrupter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}}
+<section class="archive-deck" data-deck id="josh_blackborows_primal_surge">
+<h2>Josh Blackborow's Primal Surge</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk,%5D+%5BPrimal%5D+%5BHunter%5D">Garruk, Primal Hunter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D">Arbor Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D">Avacyn's Pilgrim</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCraterhoof%5D+%5BBehemoth%5D">Craterhoof Behemoth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D">Elvish Archdruid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D">Elvish Visionary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalladium%5D+%5BMyr%5D">Palladium Myr</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5Bthe%5D+%5BHarvest%5D">Soul of the Harvest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BSurge%5D">Primal Surge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilded%5D+%5BLotus%5D">Gilded Lotus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BBoundless%5D+%5BGrowth%5D">Shrine of Boundless Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D">Gavony Township</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorverge%5D+%5BThicket%5D">Razorverge Thicket</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D">Acidic Slime</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutter%5D+%5BGrime%5D">Gutter Grime</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMelira,%5D+%5BSylvok%5D+%5BOutcast%5D">Melira, Sylvok Outcast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingerfling%5D+%5BSpider%5D">Stingerfling Spider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThragtusk%5D">Thragtusk</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BCorrupter%5D">Viridian Corrupter</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -146,396 +146,215 @@ Until then, enjoy the Twister decks below that I, um, whipped up. They contain a
 
 -- j
 
-#### Green Smoke
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Deranged Hermit](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BHermit%5D) 4 [Llanowar Elves](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Werebear](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 
-
-##### Sorcery (12)
-
-4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 4 [Fallow Earth](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallow%5D+%5BEarth%5D) 4 [Plow Under](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlow%5D+%5BUnder%5D) 
-
-##### Instant (2)
-
-2 [Crop Rotation](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 
-
-##### Artifact (4)
-
-4 [Smokestack](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokestack%5D) 
-
-##### Enchantment (4)
-
-4 [Greener Pastures](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreener%5D+%5BPastures%5D) 
-
-##### Land (23)
-
-1 [Dust Bowl](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D) 18 [Forest](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Gaea's Cradle](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 2 [Wasteland](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 
-
-60 Cards 
-
-##### Green (33)
-
-4 [Deranged Hermit](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BHermit%5D) 4 [Llanowar Elves](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Werebear](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 2 [Crop Rotation](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 4 [Fallow Earth](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallow%5D+%5BEarth%5D) 4 [Greener Pastures](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreener%5D+%5BPastures%5D) 4 [Plow Under](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlow%5D+%5BUnder%5D) 
-
-##### Colorless (27)
-
-1 [Dust Bowl](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D) 18 [Forest](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Gaea's Cradle](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 2 [Wasteland](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 4 [Smokestack](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokestack%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Llanowar Elves](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Crop Rotation](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 
-
-##### 2 (7)
-
-3 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Werebear](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 
-
-##### 3 (8)
-
-4 [Fallow Earth](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallow%5D+%5BEarth%5D) 4 [Greener Pastures](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreener%5D+%5BPastures%5D) 
-
-##### 4 (4)
-
-4 [Smokestack](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokestack%5D) 
-
-##### 5 (8)
-
-4 [Deranged Hermit](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BHermit%5D) 4 [Plow Under](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlow%5D+%5BUnder%5D) 
-
-##### 6 (4)
-
-4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 
-
-37 Cards 
-
-##### Common (28)
-
-18 [Forest](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Werebear](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 2 [Crop Rotation](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 
-
-##### Uncommon (8)
-
-4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 4 [Fallow Earth](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallow%5D+%5BEarth%5D) 
-
-##### Rare (17)
-
-2 [Gaea's Cradle](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 4 [Deranged Hermit](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BHermit%5D) 3 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Greener Pastures](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreener%5D+%5BPastures%5D) 4 [Plow Under](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlow%5D+%5BUnder%5D) 
-
-##### Mythic (7)
-
-1 [Dust Bowl](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D) 2 [Wasteland](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 4 [Smokestack](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokestack%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dust+Bowl)
-
-[Deal Another Hand](https://web.archive.org/web/20021205000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deranged+Hermit)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crop+Rotation)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smokestack)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greener+Pastures)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fallow+Earth)
-
-#### Tribal Twister
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (31)
-
-1 [Eladamri, Lord of Leaves](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri,%5D+%5BLord%5D+%5Bof%5D+%5BLeaves%5D) 1 [Elvish Lyrist](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BLyrist%5D) 1 [Elvish Scrapper](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BScrapper%5D) 4 [Elvish Vanguard](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVanguard%5D) 4 [Elvish Warrior](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 2 [Heedless One](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 4 [Llanowar Elves](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Multani's Acolyte](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani%5D+%5BAcolyte%5D) 4 [Priest of Titania](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 3 [Voice of the Woods](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5Bthe%5D+%5BWoods%5D) 2 [Wirewood Herald](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 
-
-##### Sorcery (4)
-
-4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 
-
-##### Instant (2)
-
-2 [Repopulate](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepopulate%5D) 
-
-##### Artifact (2)
-
-2 [Riptide Replicator](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-##### Land (21)
-
-16 [Forest](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Gaea's Cradle](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 3 [Wirewood Lodge](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BLodge%5D) 
-
-60 Cards 
-
-##### Green (37)
-
-1 [Eladamri, Lord of Leaves](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri,%5D+%5BLord%5D+%5Bof%5D+%5BLeaves%5D) 1 [Elvish Lyrist](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BLyrist%5D) 1 [Elvish Scrapper](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BScrapper%5D) 4 [Elvish Vanguard](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVanguard%5D) 4 [Elvish Warrior](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 2 [Heedless One](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 4 [Llanowar Elves](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Multani's Acolyte](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani%5D+%5BAcolyte%5D) 4 [Priest of Titania](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 3 [Voice of the Woods](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5Bthe%5D+%5BWoods%5D) 2 [Wirewood Herald](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 2 [Repopulate](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepopulate%5D) 
-
-##### Colorless (23)
-
-16 [Forest](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Gaea's Cradle](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 3 [Wirewood Lodge](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BLodge%5D) 2 [Riptide Replicator](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-1 [Elvish Lyrist](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BLyrist%5D) 1 [Elvish Scrapper](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BScrapper%5D) 4 [Llanowar Elves](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 
-
-##### 2 (22)
-
-1 [Eladamri, Lord of Leaves](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri,%5D+%5BLord%5D+%5Bof%5D+%5BLeaves%5D) 4 [Elvish Vanguard](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVanguard%5D) 4 [Elvish Warrior](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 4 [Multani's Acolyte](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani%5D+%5BAcolyte%5D) 4 [Priest of Titania](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 2 [Wirewood Herald](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 2 [Repopulate](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepopulate%5D) 
-
-##### 4 (4)
-
-2 [Heedless One](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 2 [Riptide Replicator](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-##### 5 (3)
-
-3 [Voice of the Woods](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5Bthe%5D+%5BWoods%5D) 
-
-##### 6 (4)
-
-4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 
-
-39 Cards 
-
-##### Common (36)
-
-16 [Forest](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Elvish Warrior](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 4 [Llanowar Elves](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Multani's Acolyte](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani%5D+%5BAcolyte%5D) 4 [Priest of Titania](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 2 [Wirewood Herald](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 2 [Repopulate](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepopulate%5D) 
-
-##### Uncommon (11)
-
-3 [Wirewood Lodge](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BLodge%5D) 1 [Elvish Lyrist](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BLyrist%5D) 1 [Elvish Scrapper](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BScrapper%5D) 2 [Heedless One](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 
-
-##### Rare (13)
-
-2 [Gaea's Cradle](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 1 [Eladamri, Lord of Leaves](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri,%5D+%5BLord%5D+%5Bof%5D+%5BLeaves%5D) 4 [Elvish Vanguard](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVanguard%5D) 1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 3 [Voice of the Woods](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5Bthe%5D+%5BWoods%5D) 2 [Riptide Replicator](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20021205000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desert+Twister)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heedless+One)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Repopulate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Priest+of+Titania)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-#### Robo-Glade
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (10)
-
-4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 2 [Hurricane](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 
-
-##### Instant (7)
-
-4 [Bind](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBind%5D) 3 [Moment's Peace](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 
-
-##### Artifact (14)
-
-3 [Aladdin's Ring](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAladdin%5D+%5BRing%5D) 4 [Grim Monolith](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BMonolith%5D) 3 [Jalum Tome](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJalum%5D+%5BTome%5D) 1 [Mirari](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 2 [Planar Portal](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BPortal%5D) 1 [Predator, Flagship](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator,%5D+%5BFlagship%5D) 
-
-##### Enchantment (7)
-
-3 [Centaur Glade](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BGlade%5D) 4 [Eladamri's Vineyard](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BVineyard%5D) 
-
-##### Land (22)
-
-18 [Forest](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Treetop Village](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 
-
-60 Cards 
-
-##### Green (24)
-
-4 [Bind](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBind%5D) 3 [Centaur Glade](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BGlade%5D) 4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 4 [Eladamri's Vineyard](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BVineyard%5D) 2 [Hurricane](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 3 [Moment's Peace](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 
-
-##### Colorless (36)
-
-18 [Forest](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Treetop Village](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 3 [Aladdin's Ring](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAladdin%5D+%5BRing%5D) 4 [Grim Monolith](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BMonolith%5D) 3 [Jalum Tome](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJalum%5D+%5BTome%5D) 1 [Mirari](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 2 [Planar Portal](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BPortal%5D) 1 [Predator, Flagship](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator,%5D+%5BFlagship%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Eladamri's Vineyard](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BVineyard%5D) 2 [Hurricane](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 
-
-##### 2 (11)
-
-4 [Bind](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBind%5D) 4 [Grim Monolith](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BMonolith%5D) 3 [Moment's Peace](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 
-
-##### 3 (3)
-
-3 [Jalum Tome](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJalum%5D+%5BTome%5D) 
-
-##### 4 (4)
-
-4 [Skyshroud Claim](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 
-
-##### 5 (5)
-
-3 [Centaur Glade](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BGlade%5D) 1 [Mirari](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 1 [Predator, Flagship](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator,%5D+%5BFlagship%5D) 
-
-##### 6 (6)
-
-4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 2 [Planar Portal](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BPortal%5D) 
-
-##### 8 (3)
-
-3 [Aladdin's Ring](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAladdin%5D+%5BRing%5D) 
-
-38 Cards 
-
-##### Common (25)
-
-18 [Forest](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Moment's Peace](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 
-
-##### Uncommon (11)
-
-4 [Treetop Village](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 3 [Centaur Glade](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BGlade%5D) 4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 
-
-##### Rare (24)
-
-3 [Aladdin's Ring](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAladdin%5D+%5BRing%5D) 4 [Bind](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBind%5D) 4 [Eladamri's Vineyard](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BVineyard%5D) 4 [Grim Monolith](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BMonolith%5D) 2 [Hurricane](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 3 [Jalum Tome](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJalum%5D+%5BTome%5D) 1 [Mirari](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 2 [Planar Portal](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BPortal%5D) 1 [Predator, Flagship](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator,%5D+%5BFlagship%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20021205000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aladdin%27s+Ring)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jalum+Tome)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aladdin%27s+Ring)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Monolith)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desert+Twister)
-
-#### A Bad Twist
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (3)
-
-3 [Crater Hellion](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BHellion%5D) 
-
-##### Sorcery (19)
-
-3 [Burning Wish](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BWish%5D) 4 [Clear the Land](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClear%5D+%5Bthe%5D+%5BLand%5D) 2 [Crush of Wurms](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 1 [New Frontiers](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BFrontiers%5D) 1 [Restock](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 4 [Wake of Destruction](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWake%5D+%5Bof%5D+%5BDestruction%5D) 
-
-##### Artifact (4)
-
-4 [Horn of Greed](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BGreed%5D) 
-
-##### Enchantment (4)
-
-4 [Exploration](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 
-
-##### Land (30)
-
-11 [Forest](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Ghitu Encampment](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D) 7 [Mountain](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Treetop Village](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 4 [Wasteland](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 
-
-60 Cards 
-
-##### Red (10)
-
-3 [Crater Hellion](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BHellion%5D) 3 [Burning Wish](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BWish%5D) 4 [Wake of Destruction](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWake%5D+%5Bof%5D+%5BDestruction%5D) 
-
-##### Green (16)
-
-4 [Clear the Land](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClear%5D+%5Bthe%5D+%5BLand%5D) 2 [Crush of Wurms](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 4 [Exploration](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 1 [New Frontiers](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BFrontiers%5D) 1 [Restock](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 
-
-##### Colorless (34)
-
-11 [Forest](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Ghitu Encampment](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D) 7 [Mountain](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Treetop Village](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 4 [Wasteland](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 4 [Horn of Greed](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BGreed%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-4 [Exploration](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 1 [New Frontiers](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BFrontiers%5D) 
-
-##### 2 (3)
-
-3 [Burning Wish](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BWish%5D) 
-
-##### 3 (8)
-
-4 [Clear the Land](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClear%5D+%5Bthe%5D+%5BLand%5D) 4 [Horn of Greed](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BGreed%5D) 
-
-##### 5 (1)
-
-1 [Restock](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 
-
-##### 6 (11)
-
-3 [Crater Hellion](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BHellion%5D) 4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 4 [Wake of Destruction](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWake%5D+%5Bof%5D+%5BDestruction%5D) 
-
-##### 9 (2)
-
-2 [Crush of Wurms](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 
-
-30 Cards 
-
-##### Common (18)
-
-11 [Forest](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (12)
-
-4 [Ghitu Encampment](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D) 4 [Treetop Village](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 4 [Desert Twister](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 
-
-##### Rare (26)
-
-3 [Crater Hellion](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BHellion%5D) 3 [Burning Wish](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BWish%5D) 4 [Clear the Land](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClear%5D+%5Bthe%5D+%5BLand%5D) 2 [Crush of Wurms](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 4 [Exploration](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 4 [Horn of Greed](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BGreed%5D) 1 [New Frontiers](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BFrontiers%5D) 1 [Restock](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 4 [Wake of Destruction](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWake%5D+%5Bof%5D+%5BDestruction%5D) 
-
-##### Mythic (4)
-
-4 [Wasteland](https://web.archive.org/web/20021205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20021205000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghitu+Encampment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghitu+Encampment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desert+Twister)
+<section class="archive-deck" data-deck id="green_smoke">
+<h2>Green Smoke</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BHermit%5D">Deranged Hermit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D">Rofellos, Llanowar Emissary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D">Werebear</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D">Desert Twister</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallow%5D+%5BEarth%5D">Fallow Earth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlow%5D+%5BUnder%5D">Plow Under</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D">Crop Rotation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokestack%5D">Smokestack</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreener%5D+%5BPastures%5D">Greener Pastures</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D">Dust Bowl</a></li>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D">Gaea's Cradle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D">Wasteland</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="tribal_twister">
+<h2>Tribal Twister</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri,%5D+%5BLord%5D+%5Bof%5D+%5BLeaves%5D">Eladamri, Lord of Leaves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BLyrist%5D">Elvish Lyrist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BScrapper%5D">Elvish Scrapper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVanguard%5D">Elvish Vanguard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D">Elvish Warrior</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D">Heedless One</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani%5D+%5BAcolyte%5D">Multani's Acolyte</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D">Priest of Titania</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D">Rofellos, Llanowar Emissary</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5Bthe%5D+%5BWoods%5D">Voice of the Woods</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D">Wirewood Herald</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D">Desert Twister</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepopulate%5D">Repopulate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D">Riptide Replicator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D">Gaea's Cradle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BLodge%5D">Wirewood Lodge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="robo-glade">
+<h2>Robo-Glade</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D">Desert Twister</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D">Hurricane</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D">Skyshroud Claim</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBind%5D">Bind</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D">Moment's Peace</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (14)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAladdin%5D+%5BRing%5D">Aladdin's Ring</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BMonolith%5D">Grim Monolith</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJalum%5D+%5BTome%5D">Jalum Tome</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D">Mirari</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BPortal%5D">Planar Portal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator,%5D+%5BFlagship%5D">Predator, Flagship</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BGlade%5D">Centaur Glade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BVineyard%5D">Eladamri's Vineyard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D">Treetop Village</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="a_bad_twist">
+<h2>A Bad Twist</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BHellion%5D">Crater Hellion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BWish%5D">Burning Wish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClear%5D+%5Bthe%5D+%5BLand%5D">Clear the Land</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D">Crush of Wurms</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D">Desert Twister</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BFrontiers%5D">New Frontiers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D">Restock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWake%5D+%5Bof%5D+%5BDestruction%5D">Wake of Destruction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BGreed%5D">Horn of Greed</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D">Exploration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (30)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D">Ghitu Encampment</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D">Treetop Village</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D">Wasteland</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 *Jay may be reached at houseofcards@wizards.com.*

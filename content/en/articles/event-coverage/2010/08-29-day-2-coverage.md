@@ -241,97 +241,57 @@ Well. If black is what you want then black is what you get! If there was a conce
 
 His finished deck:
 
-#### Raphael Levy
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Barony Vampire](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarony%5D+%5BVampire%5D) 1 [Black Knight](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 1 [Bloodthrone Vampire](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthrone%5D+%5BVampire%5D) 1 [Child of Night](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 1 [Gravedigger](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 2 [Nightwing Shade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightwing%5D+%5BShade%5D) 3 [Reassembling Skeleton](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReassembling%5D+%5BSkeleton%5D) 1 [Rotting Legion](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BLegion%5D) 2 [Viscera Seer](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 
-
-##### Sorcery (7)
-
-2 [Assassinate](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassinate%5D) 2 [Corrupt](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Mind Rot](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 
-
-##### Instant (2)
-
-2 [Doom Blade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Enchantment (1)
-
-1 [Quag Sickness](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BSickness%5D) 
-
-##### Land (17)
-
-17 [Swamp](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Black (23)
-
-1 [Barony Vampire](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarony%5D+%5BVampire%5D) 1 [Black Knight](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 1 [Bloodthrone Vampire](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthrone%5D+%5BVampire%5D) 1 [Child of Night](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 1 [Gravedigger](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 2 [Nightwing Shade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightwing%5D+%5BShade%5D) 3 [Reassembling Skeleton](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReassembling%5D+%5BSkeleton%5D) 1 [Rotting Legion](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BLegion%5D) 2 [Viscera Seer](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 2 [Assassinate](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassinate%5D) 2 [Corrupt](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Doom Blade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 2 [Mind Rot](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 1 [Quag Sickness](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BSickness%5D) 
-
-##### Colorless (17)
-
-17 [Swamp](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-2 [Viscera Seer](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 
-
-##### 2 (8)
-
-1 [Black Knight](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 1 [Bloodthrone Vampire](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthrone%5D+%5BVampire%5D) 1 [Child of Night](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 3 [Reassembling Skeleton](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReassembling%5D+%5BSkeleton%5D) 2 [Doom Blade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### 3 (6)
-
-1 [Barony Vampire](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarony%5D+%5BVampire%5D) 2 [Assassinate](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassinate%5D) 2 [Mind Rot](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 1 [Quag Sickness](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BSickness%5D) 
-
-##### 4 (2)
-
-1 [Gravedigger](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### 5 (3)
-
-2 [Nightwing Shade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightwing%5D+%5BShade%5D) 1 [Rotting Legion](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BLegion%5D) 
-
-##### 6 (2)
-
-2 [Corrupt](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-17 [Swamp](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Barony Vampire](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarony%5D+%5BVampire%5D) 1 [Bloodthrone Vampire](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthrone%5D+%5BVampire%5D) 1 [Child of Night](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 1 [Gravedigger](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 2 [Nightwing Shade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightwing%5D+%5BShade%5D) 1 [Rotting Legion](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BLegion%5D) 2 [Viscera Seer](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 2 [Assassinate](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassinate%5D) 2 [Doom Blade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 2 [Mind Rot](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 1 [Quag Sickness](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BSickness%5D) 
-
-##### Uncommon (7)
-
-1 [Black Knight](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 3 [Reassembling Skeleton](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReassembling%5D+%5BSkeleton%5D) 2 [Corrupt](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20100829000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Corrupt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodthrone+Vampire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doom+Blade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Barony Vampire";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Black Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Bloodthrone Vampire";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Child of Night";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gravedigger";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nightwing Shade";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Reassembling Skeleton";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rotting Legion";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Viscera Seer";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Assassinate";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Corrupt";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mind Rot";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Quag Sickness";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="raphael_levy">
+<h2>Raphael Levy</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarony%5D+%5BVampire%5D">Barony Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D">Black Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthrone%5D+%5BVampire%5D">Bloodthrone Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D">Child of Night</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D">Gravedigger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightwing%5D+%5BShade%5D">Nightwing Shade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReassembling%5D+%5BSkeleton%5D">Reassembling Skeleton</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BLegion%5D">Rotting Legion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D">Viscera Seer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassinate%5D">Assassinate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D">Mind Rot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BSickness%5D">Quag Sickness</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I caught up with Raph after he finished his build to see what he thought...
 
@@ -527,105 +487,70 @@ Pack Three
 
 ![](https://i.ormos.uk/8a/da/8ada5c37ea937186f94b04e620deecf7a43b3c489d7bedc88da10c7f30e5a26b.jpg)*The final product*
 
-#### Draft Two Decklist
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-2 [Augury Owl](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 2 [Azure Drake](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzure%5D+%5BDrake%5D) 1 [Barony Vampire](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarony%5D+%5BVampire%5D) 1 [Gravedigger](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Howling Banshee](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BBanshee%5D) 1 [Nightwing Shade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightwing%5D+%5BShade%5D) 1 [Scroll Thief](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 1 [Stone Golem](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BGolem%5D) 2 [Water Servant](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWater%5D+%5BServant%5D) 
-
-##### Sorcery (1)
-
-1 [Mind Rot](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 
-
-##### Instant (2)
-
-1 [Cancel](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Doom Blade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Artifact (1)
-
-1 [Sword of Vengeance](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BVengeance%5D) 
-
-##### Enchantment (5)
-
-2 [Ice Cage](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 2 [Mind Control](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BControl%5D) 1 [Quag Sickness](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BSickness%5D) 
-
-##### Land (18)
-
-10 [Island](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Other (1)
-
-1 Aether Adept 
-
-40 Cards 
-
-##### Blue (12)
-
-2 [Augury Owl](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 2 [Azure Drake](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzure%5D+%5BDrake%5D) 1 [Scroll Thief](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 2 [Water Servant](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWater%5D+%5BServant%5D) 1 [Cancel](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 2 [Ice Cage](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 2 [Mind Control](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BControl%5D) 
-
-##### Black (7)
-
-1 [Barony Vampire](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarony%5D+%5BVampire%5D) 1 [Gravedigger](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Howling Banshee](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BBanshee%5D) 1 [Nightwing Shade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightwing%5D+%5BShade%5D) 1 [Doom Blade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 1 [Mind Rot](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 1 [Quag Sickness](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BSickness%5D) 
-
-##### Colorless (21)
-
-10 [Island](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Aether Adept 1 [Stone Golem](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BGolem%5D) 1 [Sword of Vengeance](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BVengeance%5D) 
-
-40 Cards 
-
-##### 2 (5)
-
-2 [Augury Owl](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 1 [Doom Blade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 2 [Ice Cage](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 
-
-##### 3 (6)
-
-1 [Barony Vampire](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarony%5D+%5BVampire%5D) 1 [Scroll Thief](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 1 [Cancel](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Mind Rot](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 1 [Quag Sickness](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BSickness%5D) 1 [Sword of Vengeance](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BVengeance%5D) 
-
-##### 4 (6)
-
-2 [Azure Drake](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzure%5D+%5BDrake%5D) 1 [Gravedigger](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Howling Banshee](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BBanshee%5D) 2 [Water Servant](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWater%5D+%5BServant%5D) 
-
-##### 5 (4)
-
-1 [Nightwing Shade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightwing%5D+%5BShade%5D) 1 [Stone Golem](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BGolem%5D) 2 [Mind Control](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BControl%5D) 
-
-21 Cards 
-
-##### Common (33)
-
-10 [Island](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Aether Adept 2 [Augury Owl](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 2 [Azure Drake](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzure%5D+%5BDrake%5D) 1 [Barony Vampire](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarony%5D+%5BVampire%5D) 1 [Gravedigger](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Nightwing Shade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightwing%5D+%5BShade%5D) 1 [Scroll Thief](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 1 [Cancel](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Doom Blade](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 2 [Ice Cage](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 1 [Mind Rot](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 1 [Quag Sickness](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BSickness%5D) 
-
-##### Uncommon (6)
-
-1 [Howling Banshee](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BBanshee%5D) 1 [Stone Golem](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BGolem%5D) 2 [Water Servant](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWater%5D+%5BServant%5D) 2 [Mind Control](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BControl%5D) 
-
-##### Rare (1)
-
-1 [Sword of Vengeance](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BVengeance%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20100829000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Augury+Owl)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sword+of+Vengeance)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ice+Cage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doom+Blade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Rot)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Augury Owl";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Azure Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Barony Vampire";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gravedigger";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Howling Banshee";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nightwing Shade";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Scroll Thief";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Stone Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Water Servant";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Cancel";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Ice Cage";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mind Control";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mind Rot";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Quag Sickness";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sword of Vengeance";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="draft_two_decklist">
+<h2>Draft Two Decklist</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D">Augury Owl</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzure%5D+%5BDrake%5D">Azure Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarony%5D+%5BVampire%5D">Barony Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D">Gravedigger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BBanshee%5D">Howling Banshee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightwing%5D+%5BShade%5D">Nightwing Shade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D">Scroll Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BGolem%5D">Stone Golem</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWater%5D+%5BServant%5D">Water Servant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D">Mind Rot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D">Cancel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BVengeance%5D">Sword of Vengeance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D">Ice Cage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BControl%5D">Mind Control</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BSickness%5D">Quag Sickness</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Adept">Aether Adept</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 After the draft, Woods commented that he would have been happy to be in green, seeing how late the [Spined Wurm](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spined+Wurm)s and [Yavimaya Wurm](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Wurm)s had been going. He had also been looking out for [Foresee](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foresee) and [Jace's Ingenuity](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Ingenuity) but saw none of those card drawing spells. Ironically, he had shipped Sam Black his second [Garruk Wildspeaker](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker) while Sam had taken a [Foresee](https://web.archive.org/web/20100829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foresee) to splash in his nearly mono-green deck.
 

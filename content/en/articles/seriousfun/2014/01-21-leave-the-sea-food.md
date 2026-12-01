@@ -104,117 +104,59 @@ With Jesse, you are never sure what you're going to get. In one game he'll play 
 
 The deck I wanted to look at today really shows off Jesse's style. The deck embraces our slower-paced games, offering big in-game swings, and is exactly the crazy fun that casual **Magic** can be. The list below isn't his exact list. He changes it from time to time, but the core of the deck, [Quest for Ula's Temple](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+Ula%27s+Temple), doesn't change. 
 
-#### Give Me That Fish!
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Augury Owl](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 4 [Stormtide Leviathan](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D) 2 [Inkwell Leviathan](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkwell%5D+%5BLeviathan%5D) 2 [Kederekt Leviathan](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BLeviathan%5D) 2 [Wrexial, the Risen Deep](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrexial,%5D+%5Bthe%5D+%5BRisen%5D+%5BDeep%5D) 
-
-##### Sorcery (7)
-
-4 [Mystic Speculation](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSpeculation%5D) 3 [Whelming Wave](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhelming%5D+%5BWave%5D) 
-
-##### Instant (8)
-
-4 [Clockspinning](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockspinning%5D) 4 [Brainstorm](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 
-
-##### Artifact (4)
-
-4 [Crystal Ball](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D) 
-
-##### Enchantment (4)
-
-4 [Quest for Ula's Temple](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuest%5D+%5Bfor%5D+%5BUla%5D+%5BTemple%5D) 
-
-##### Land (23)
-
-4 [Halimar Depths](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 19 [Island](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (31)
-
-4 [Augury Owl](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 4 [Stormtide Leviathan](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D) 2 [Inkwell Leviathan](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkwell%5D+%5BLeviathan%5D) 2 [Kederekt Leviathan](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BLeviathan%5D) 4 [Quest for Ula's Temple](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuest%5D+%5Bfor%5D+%5BUla%5D+%5BTemple%5D) 4 [Clockspinning](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockspinning%5D) 4 [Mystic Speculation](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSpeculation%5D) 4 [Brainstorm](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 3 [Whelming Wave](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhelming%5D+%5BWave%5D) 
-
-##### Multi colored (2)
-
-2 [Wrexial, the Risen Deep](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrexial,%5D+%5Bthe%5D+%5BRisen%5D+%5BDeep%5D) 
-
-##### Colorless (27)
-
-4 [Halimar Depths](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 19 [Island](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Crystal Ball](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D) 
-
-60 Cards 
-
-##### 1 (16)
-
-4 [Quest for Ula's Temple](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuest%5D+%5Bfor%5D+%5BUla%5D+%5BTemple%5D) 4 [Clockspinning](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockspinning%5D) 4 [Mystic Speculation](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSpeculation%5D) 4 [Brainstorm](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 
-
-##### 2 (4)
-
-4 [Augury Owl](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 
-
-##### 3 (4)
-
-4 [Crystal Ball](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D) 
-
-##### 4 (3)
-
-3 [Whelming Wave](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhelming%5D+%5BWave%5D) 
-
-##### 6 (2)
-
-2 [Wrexial, the Risen Deep](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrexial,%5D+%5Bthe%5D+%5BRisen%5D+%5BDeep%5D) 
-
-##### 8 (6)
-
-4 [Stormtide Leviathan](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D) 2 [Kederekt Leviathan](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BLeviathan%5D) 
-
-##### 9 (2)
-
-2 [Inkwell Leviathan](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkwell%5D+%5BLeviathan%5D) 
-
-37 Cards 
-
-##### Common (35)
-
-4 [Halimar Depths](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 19 [Island](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Augury Owl](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 4 [Clockspinning](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockspinning%5D) 4 [Brainstorm](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 
-
-##### Uncommon (8)
-
-4 [Mystic Speculation](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSpeculation%5D) 4 [Crystal Ball](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D) 
-
-##### Rare (15)
-
-4 [Stormtide Leviathan](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D) 2 [Inkwell Leviathan](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkwell%5D+%5BLeviathan%5D) 2 [Kederekt Leviathan](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BLeviathan%5D) 4 [Quest for Ula's Temple](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuest%5D+%5Bfor%5D+%5BUla%5D+%5BTemple%5D) 3 [Whelming Wave](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhelming%5D+%5BWave%5D) 
-
-##### Mythic (2)
-
-2 [Wrexial, the Risen Deep](https://web.archive.org/web/20140121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrexial,%5D+%5Bthe%5D+%5BRisen%5D+%5BDeep%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Halimar+Depths)
-
-[Deal Another Hand](https://web.archive.org/web/20140121000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stormtide+Leviathan)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wrexial%2C+the+Risen+Deep)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quest+for+Ula%27s+Temple)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Halimar+Depths)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clockspinning)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Halimar Depths";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Augury Owl";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stormtide Leviathan";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Inkwell Leviathan";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kederekt Leviathan";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Wrexial, the Risen Deep";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Quest for Ula's Temple";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Clockspinning";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mystic Speculation";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Crystal Ball";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Whelming Wave";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="give_me_that_fish">
+<h2>Give Me That Fish!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D">Augury Owl</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D">Stormtide Leviathan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkwell%5D+%5BLeviathan%5D">Inkwell Leviathan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BLeviathan%5D">Kederekt Leviathan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrexial,%5D+%5Bthe%5D+%5BRisen%5D+%5BDeep%5D">Wrexial, the Risen Deep</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSpeculation%5D">Mystic Speculation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhelming%5D+%5BWave%5D">Whelming Wave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockspinning%5D">Clockspinning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D">Crystal Ball</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuest%5D+%5Bfor%5D+%5BUla%5D+%5BTemple%5D">Quest for Ula's Temple</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D">Halimar Depths</a></li>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

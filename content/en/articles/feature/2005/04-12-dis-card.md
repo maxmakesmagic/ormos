@@ -147,97 +147,56 @@ An especially potent combo, as I'm sure everyone knows by now, is to pair [Nezum
 
 If you're building a deck like this, there are tons of discard spells to choose from. [Distress](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress) is quite good. [Cabal Therapy](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) is a tournament staple. [Ostracize](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ostracize), [Blackmail](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blackmail), [Addle](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Addle), [Cabal Interrogator](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Interrogator), [Bog Down](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bog+Down), [Waking Nightmare](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waking+Nightmare)... to say nothing of the Specters running around. How do you choose? Step 1: Close eyes. Step 2: Spin around. Step 3: Toss dart. I went with [Necrogen Spellbomb](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogen+Spellbomb) because it has two advantages if your deck is stacked with other discard effects. One benefit is that you can essentially cycle it away for another card if you don't need it; the other benefit is that unlike most such effects, you can use it on your opponent's draw step to make him discard a freshly-drawn card. [Nezumi Shortfang](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Shortfang) can do that trick as well. I put the rarely-seen [Chain of Smog](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+of+Smog) in here because it's unusual, it's the most efficient 2-cards-for-2-mana discard spell, and you'll be thrilled if your opponent bounces it back to you! You get to pitch two discard spells you won't need later because you're emptying your opponent's hand right now, and chain the spell right back to your opponent. You've just played your next two discard spells for free.
 
-#### Empty Handed
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-4 [Lavaborn Muse](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 2 [Ravenous Rats](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 
-
-##### Sorcery (12)
-
-4 [Chain of Smog](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BSmog%5D) 4 [Duress](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Wrench Mind](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrench%5D+%5BMind%5D) 
-
-##### Artifact (10)
-
-2 [Geth's Grimoire](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BGrimoire%5D) 4 [Necrogen Spellbomb](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 4 [Skullcage](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcage%5D) 
-
-##### Enchantment (4)
-
-4 [Honden of Night's Reach](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 
-
-##### Land (24)
-
-12 [Swamp](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Mountain](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Sulfurous Springs](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Tainted Peak](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 
-
-60 Cards 
-
-##### Black (22)
-
-4 [Nezumi Shortfang](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 2 [Ravenous Rats](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Chain of Smog](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BSmog%5D) 4 [Duress](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Honden of Night's Reach](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 4 [Wrench Mind](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrench%5D+%5BMind%5D) 
-
-##### Red (4)
-
-4 [Lavaborn Muse](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 
-
-##### Colorless (34)
-
-12 [Swamp](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Mountain](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Sulfurous Springs](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Tainted Peak](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 2 [Geth's Grimoire](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BGrimoire%5D) 4 [Necrogen Spellbomb](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 4 [Skullcage](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcage%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Duress](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Necrogen Spellbomb](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 
-
-##### 2 (14)
-
-4 [Nezumi Shortfang](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 2 [Ravenous Rats](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Chain of Smog](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BSmog%5D) 4 [Wrench Mind](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrench%5D+%5BMind%5D) 
-
-##### 4 (14)
-
-4 [Lavaborn Muse](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 2 [Geth's Grimoire](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BGrimoire%5D) 4 [Honden of Night's Reach](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 4 [Skullcage](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcage%5D) 
-
-36 Cards 
-
-##### Common (28)
-
-12 [Swamp](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Mountain](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Ravenous Rats](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Duress](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Necrogen Spellbomb](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 4 [Wrench Mind](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrench%5D+%5BMind%5D) 
-
-##### Uncommon (18)
-
-4 [Tainted Peak](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 4 [Chain of Smog](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BSmog%5D) 2 [Geth's Grimoire](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BGrimoire%5D) 4 [Honden of Night's Reach](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 4 [Skullcage](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcage%5D) 
-
-##### Rare (10)
-
-2 [Sulfurous Springs](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Lavaborn Muse](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 
-
-##### Mythic (4)
-
-4 [Bloodstained Mire](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20050412000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Shortfang)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Shortfang)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Shortfang)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tainted+Peak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chain+of+Smog)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodstained Mire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tainted Peak";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lavaborn Muse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Chain of Smog";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Geth's Grimoire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Honden of Night's Reach";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Necrogen Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Skullcage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Wrench Mind";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="empty_handed">
+<h2>Empty Handed</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D">Lavaborn Muse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D">Nezumi Shortfang</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BSmog%5D">Chain of Smog</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrench%5D+%5BMind%5D">Wrench Mind</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeth%5D+%5BGrimoire%5D">Geth's Grimoire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D">Necrogen Spellbomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcage%5D">Skullcage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D">Honden of Night's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D">Tainted Peak</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Very basic and very annoying. I like it because it contains some cards you don't get to see too often. The [Geth's Grimoire](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geth%27s+Grimoire)s might not be optimal in here for the same reason the [Megrim](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim)s wouldn't be; you might want to swap them out for more [Ravenous Rats](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats). Or for [Megrim](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim)s.
 
@@ -253,105 +212,52 @@ Right?
 
 Yes, but only if my victory condition is already out. It can't be a creature, obviously. It can be [Skullcage](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullcage) again—that plus [Honden of Night's Reach](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Night%27s+Reach) puts pressure on my opponent to do something with her spells, which would then push the “on” button of [Storm Cauldron](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Cauldron), [Mana Breach](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Breach), etc. But the best permanent to add to the mix of crazy zone-changing shenanigans is, of course, Megrim.
 
-#### Warped Breach
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Instant (4)
-
-4 [Recoil](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 
-
-##### Artifact (10)
-
-2 [Aether Spellbomb](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 2 [Skullcage](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcage%5D) 2 [Storm Cauldron](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BCauldron%5D) 4 [Talisman of Dominance](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-##### Enchantment (22)
-
-4 [Honden of Night's Reach](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 3 [Honden of Seeing Winds](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 4 [Mana Breach](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BBreach%5D) 4 [Megrim](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 3 [Sunken Hope](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHope%5D) 4 [Warped Devotion](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarped%5D+%5BDevotion%5D) 
-
-##### Land (24)
-
-9 [Island](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Swamp](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Polluted Delta](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Salt Marsh](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 4 [Underground River](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 
-
-60 Cards 
-
-##### Blue (10)
-
-3 [Honden of Seeing Winds](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 4 [Mana Breach](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BBreach%5D) 3 [Sunken Hope](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHope%5D) 
-
-##### Black (12)
-
-4 [Honden of Night's Reach](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 4 [Megrim](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 4 [Warped Devotion](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarped%5D+%5BDevotion%5D) 
-
-##### Multi colored (4)
-
-4 [Recoil](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 
-
-##### Colorless (34)
-
-9 [Island](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Swamp](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Polluted Delta](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Salt Marsh](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 4 [Underground River](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Aether Spellbomb](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 2 [Skullcage](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcage%5D) 2 [Storm Cauldron](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BCauldron%5D) 4 [Talisman of Dominance](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Aether Spellbomb](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 
-
-##### 2 (4)
-
-4 [Talisman of Dominance](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-##### 3 (16)
-
-4 [Mana Breach](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BBreach%5D) 4 [Megrim](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 4 [Recoil](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 4 [Warped Devotion](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarped%5D+%5BDevotion%5D) 
-
-##### 4 (6)
-
-4 [Honden of Night's Reach](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 2 [Skullcage](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcage%5D) 
-
-##### 5 (8)
-
-3 [Honden of Seeing Winds](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 2 [Storm Cauldron](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BCauldron%5D) 3 [Sunken Hope](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHope%5D) 
-
-36 Cards 
-
-##### Common (20)
-
-9 [Island](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Swamp](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Aether Spellbomb](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 4 [Recoil](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 
-
-##### Uncommon (25)
-
-4 [Salt Marsh](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 4 [Honden of Night's Reach](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 3 [Honden of Seeing Winds](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 4 [Mana Breach](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BBreach%5D) 4 [Megrim](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 2 [Skullcage](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcage%5D) 4 [Talisman of Dominance](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-##### Rare (13)
-
-4 [Underground River](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Storm Cauldron](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BCauldron%5D) 3 [Sunken Hope](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHope%5D) 4 [Warped Devotion](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarped%5D+%5BDevotion%5D) 
-
-##### Mythic (2)
-
-2 [Polluted Delta](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20050412000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honden+of+Night%27s+Reach)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warped+Devotion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recoil)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Salt+Marsh)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Salt Marsh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underground River";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aether Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Honden of Night's Reach";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Honden of Seeing Winds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mana Breach";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Megrim";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Recoil";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Skullcage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Storm Cauldron";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sunken Hope";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talisman of Dominance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Warped Devotion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="warped_breach">
+<h2>Warped Breach</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D">Recoil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D">Aether Spellbomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcage%5D">Skullcage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BCauldron%5D">Storm Cauldron</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D">Talisman of Dominance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D">Honden of Night's Reach</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D">Honden of Seeing Winds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BBreach%5D">Mana Breach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D">Megrim</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHope%5D">Sunken Hope</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarped%5D+%5BDevotion%5D">Warped Devotion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D">Salt Marsh</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This web is so tangled that sometimes you'll catch yourself in it too. If you can't laugh at the insanity as you're hoisted on your own petard, this isn't the deck for you.
 
@@ -377,113 +283,61 @@ Once you finally play Roar, how do you decide whether to copy Lantern or Probe w
 
 This deck is my version of Phobeus's deck, but the combo and the means to pull it off are his. I just changed some numbers and some support cards. Phobeus noted that [Boseiju, Who Shelters All](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boseiju%2C+Who+Shelters+All) can be a good addition to make sure your key spells (Wrath, Read, Roar) don't get countered. And make no mistake—if you try this deck out, expect to be discarding a lot of cards.
 
-#### The Probulator
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Solemn Simulacrum](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 
-
-##### Sorcery (10)
-
-2 [Akroma's Vengeance](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BVengeance%5D) 2 [Final Judgment](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BJudgment%5D) 2 [Roar of Reclamation](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5BReclamation%5D) 4 [Wrath of God](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Instant (8)
-
-4 [Read the Runes](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BRunes%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Artifact (13)
-
-4 [Lantern of Insight](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5Bof%5D+%5BInsight%5D) 4 [Psychogenic Probe](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychogenic%5D+%5BProbe%5D) 3 [Sculpting Steel](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 2 [Wayfarer's Bauble](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Enchantment (1)
-
-1 [Compulsion](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 
-
-##### Land (24)
-
-10 [Plains](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Island](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Flooded Strand](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 
-
-60 Cards 
-
-##### White (10)
-
-2 [Akroma's Vengeance](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BVengeance%5D) 2 [Final Judgment](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BJudgment%5D) 2 [Roar of Reclamation](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5BReclamation%5D) 4 [Wrath of God](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Blue (9)
-
-1 [Compulsion](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 4 [Read the Runes](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BRunes%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Colorless (41)
-
-10 [Plains](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Island](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Flooded Strand](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Solemn Simulacrum](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 4 [Lantern of Insight](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5Bof%5D+%5BInsight%5D) 4 [Psychogenic Probe](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychogenic%5D+%5BProbe%5D) 3 [Sculpting Steel](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 2 [Wayfarer's Bauble](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-60 Cards 
-
-##### 1 (10)
-
-4 [Lantern of Insight](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5Bof%5D+%5BInsight%5D) 4 [Read the Runes](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BRunes%5D) 2 [Wayfarer's Bauble](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### 2 (5)
-
-1 [Compulsion](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 4 [Psychogenic Probe](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychogenic%5D+%5BProbe%5D) 
-
-##### 3 (7)
-
-3 [Sculpting Steel](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### 4 (8)
-
-4 [Solemn Simulacrum](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 4 [Wrath of God](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### 6 (4)
-
-2 [Akroma's Vengeance](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BVengeance%5D) 2 [Final Judgment](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BJudgment%5D) 
-
-##### 7 (2)
-
-2 [Roar of Reclamation](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5BReclamation%5D) 
-
-36 Cards 
-
-##### Common (22)
-
-10 [Plains](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Island](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Wayfarer's Bauble](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Uncommon (9)
-
-1 [Compulsion](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 4 [Lantern of Insight](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5Bof%5D+%5BInsight%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Rare (22)
-
-4 [Solemn Simulacrum](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 2 [Akroma's Vengeance](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BVengeance%5D) 2 [Final Judgment](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BJudgment%5D) 4 [Psychogenic Probe](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychogenic%5D+%5BProbe%5D) 4 [Read the Runes](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BRunes%5D) 2 [Roar of Reclamation](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5BReclamation%5D) 4 [Wrath of God](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Mythic (7)
-
-4 [Flooded Strand](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 3 [Sculpting Steel](https://web.archive.org/web/20050412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20050412000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solemn+Simulacrum)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sculpting+Steel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Psychogenic+Probe)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Solemn Simulacrum";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Akroma's Vengeance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Compulsion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Final Judgment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Lantern of Insight";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Psychogenic Probe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Read the Runes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Roar of Reclamation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sculpting Steel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="the_probulator">
+<h2>The Probulator</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D">Solemn Simulacrum</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BVengeance%5D">Akroma's Vengeance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BJudgment%5D">Final Judgment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5BReclamation%5D">Roar of Reclamation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BRunes%5D">Read the Runes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D">Thirst for Knowledge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5Bof%5D+%5BInsight%5D">Lantern of Insight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychogenic%5D+%5BProbe%5D">Psychogenic Probe</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D">Sculpting Steel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D">Compulsion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until next week, have fun with discard.  
  Mark

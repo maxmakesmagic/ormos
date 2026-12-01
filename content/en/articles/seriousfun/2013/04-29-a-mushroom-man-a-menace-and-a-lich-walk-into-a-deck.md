@@ -80,111 +80,63 @@ These are the times I hate the most in the **Magic** calendar. You know, the wee
 
 In an effort to reduce the anxiety involved in waiting for the actual cards, I've taken a few of the new *Dragon's Maze* cards and added them to some older cards to get the creative juices flowing. 
 
-#### The Scavenger Hunt
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Реестр колоды](#none) [Статистика](#none) [Пример руки](#none) 
-
-Сортировка по 
-
-##### Существо (23)
-
-3 [Varolz, the Scar-Striped](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVarolz,%5D+%5Bthe%5D+%5BScar-Striped%5D) 4 [Corpsejack Menace](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpsejack%5D+%5BMenace%5D) 2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJarad,%5D+%5BGolgari%5D+%5BLich%5D+%5BLord%5D) 4 [Deathrite Shaman](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D) 4 [Acidic Slime](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 2 [Circling Vultures](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircling%5D+%5BVultures%5D) 2 [Uktabi Drake](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BDrake%5D) 2 [Twisted Abomination](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-##### Волшебство (4)
-
-1 [Maelstrom Pulse](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BPulse%5D) 2 [Beacon of Unrest](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BUnrest%5D) 1 [Black Sun's Zenith](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BSun%5D+%5BZenith%5D) 
-
-##### Мгновенное заклинание (6)
-
-2 [Putrefy](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 2 [Golgari Charm](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BCharm%5D) 2 [Harrow](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### Чары (3)
-
-3 [Deadbridge Chant](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BChant%5D) 
-
-##### Земля (24)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Golgari Guildgate](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D) 4 [Golgari Rot Farm](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 4 [Woodland Cemetery](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BCemetery%5D) 4 [Bayou](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 2 [Forest](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Swamp](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Карт(а) 
-
-##### Черный (7)
-
-2 [Circling Vultures](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircling%5D+%5BVultures%5D) 2 [Twisted Abomination](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 2 [Beacon of Unrest](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BUnrest%5D) 1 [Black Sun's Zenith](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BSun%5D+%5BZenith%5D) 
-
-##### Зеленый (8)
-
-4 [Acidic Slime](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 2 [Uktabi Drake](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BDrake%5D) 2 [Harrow](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### Многоцветные (21)
-
-3 [Varolz, the Scar-Striped](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVarolz,%5D+%5Bthe%5D+%5BScar-Striped%5D) 4 [Corpsejack Menace](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpsejack%5D+%5BMenace%5D) 2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJarad,%5D+%5BGolgari%5D+%5BLich%5D+%5BLord%5D) 4 [Deathrite Shaman](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D) 2 [Putrefy](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 1 [Maelstrom Pulse](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BPulse%5D) 3 [Deadbridge Chant](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BChant%5D) 2 [Golgari Charm](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BCharm%5D) 
-
-##### Бесцветная (24)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Golgari Guildgate](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D) 4 [Golgari Rot Farm](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 4 [Woodland Cemetery](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BCemetery%5D) 4 [Bayou](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 2 [Forest](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Swamp](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Карт(а) 
-
-##### 1 (8)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D) 2 [Circling Vultures](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircling%5D+%5BVultures%5D) 2 [Uktabi Drake](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BDrake%5D) 
-
-##### 2 (3)
-
-2 [Golgari Charm](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BCharm%5D) 1 [Black Sun's Zenith](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BSun%5D+%5BZenith%5D) 
-
-##### 3 (8)
-
-3 [Varolz, the Scar-Striped](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVarolz,%5D+%5Bthe%5D+%5BScar-Striped%5D) 2 [Putrefy](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 1 [Maelstrom Pulse](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BPulse%5D) 2 [Harrow](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### 4 (6)
-
-4 [Corpsejack Menace](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpsejack%5D+%5BMenace%5D) 2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJarad,%5D+%5BGolgari%5D+%5BLich%5D+%5BLord%5D) 
-
-##### 5 (6)
-
-4 [Acidic Slime](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 2 [Beacon of Unrest](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BUnrest%5D) 
-
-##### 6 (5)
-
-2 [Twisted Abomination](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 3 [Deadbridge Chant](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BChant%5D) 
-
-36 Карт(а) 
-
-##### Обычная (18)
-
-4 [Golgari Guildgate](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D) 4 [Golgari Rot Farm](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 2 [Forest](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Swamp](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Uktabi Drake](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BDrake%5D) 2 [Twisted Abomination](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 2 [Harrow](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### Необычная (10)
-
-4 [Acidic Slime](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 2 [Circling Vultures](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircling%5D+%5BVultures%5D) 2 [Putrefy](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 2 [Golgari Charm](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BCharm%5D) 
-
-##### Редкая (27)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Woodland Cemetery](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BCemetery%5D) 4 [Bayou](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 3 [Varolz, the Scar-Striped](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVarolz,%5D+%5Bthe%5D+%5BScar-Striped%5D) 4 [Corpsejack Menace](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpsejack%5D+%5BMenace%5D) 4 [Deathrite Shaman](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D) 1 [Maelstrom Pulse](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BPulse%5D) 2 [Beacon of Unrest](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BUnrest%5D) 1 [Black Sun's Zenith](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BSun%5D+%5BZenith%5D) 
-
-##### Раритетная (5)
-
-2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJarad,%5D+%5BGolgari%5D+%5BLich%5D+%5BLord%5D) 3 [Deadbridge Chant](https://web.archive.org/web/20130429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BChant%5D) 
-
-60 Карт(а) 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-
-[Пересдать руку](https://web.archive.org/web/20130429000000/http://magic.wizards.com/ru)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Acidic+Slime)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golgari+Guildgate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodland+Cemetery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Corpsejack+Menace)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Circling+Vultures)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bayou)
+<section class="archive-deck" data-deck id="the_scavenger_hunt">
+<h2>The Scavenger Hunt</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Существо (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVarolz,%5D+%5Bthe%5D+%5BScar-Striped%5D">Varolz, the Scar-Striped</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpsejack%5D+%5BMenace%5D">Corpsejack Menace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJarad,%5D+%5BGolgari%5D+%5BLich%5D+%5BLord%5D">Jarad, Golgari Lich Lord</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D">Deathrite Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D">Acidic Slime</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircling%5D+%5BVultures%5D">Circling Vultures</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BDrake%5D">Uktabi Drake</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D">Twisted Abomination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Волшебство (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BPulse%5D">Maelstrom Pulse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BUnrest%5D">Beacon of Unrest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BSun%5D+%5BZenith%5D">Black Sun's Zenith</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Мгновенное заклинание (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D">Putrefy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BCharm%5D">Golgari Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D">Harrow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Чары (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BChant%5D">Deadbridge Chant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Земля (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D">Golgari Guildgate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D">Golgari Rot Farm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BCemetery%5D">Woodland Cemetery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D">Bayou</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

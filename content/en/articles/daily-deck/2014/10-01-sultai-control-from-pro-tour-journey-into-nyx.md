@@ -72,112 +72,73 @@ Another thing to be afraid of: the timing of playing Ashiok's abilities is entir
 
 With creature-light pure control decks likely to disappear along with [Sphinx's Revelation](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), this mysterious Planeswalker may be weaving lots of nightmares soon.
 
-#### Josh Utter-Leyton's Sultai Control
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141001000000/http://magic.wizards.com/en/decklist/deck-list-8d940fe8bd99e0bb44bfb91aff771742.txt?n=Josh%20Utter-Leyton%27s%20Sultai%20Control)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (8)
-
-4 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ashiok%252C%2BNightmare%2BWeaver) 4 [Kiora, the Crashing Wave](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%252C%2Bthe%2BCrashing%2BWave) 
-
-##### Creature (12)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix) 4 [Prognostic Sphinx](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prognostic%2BSphinx) 4 [Sylvan Caryatid](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid) 
-
-##### Sorcery (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 
-
-##### Instant (12)
-
-2 [Bile Blight](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 1 [Dissolve](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 4 [Hero's Downfall](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2527s%2BDownfall) 3 [Silence the Believers](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silence%2Bthe%2BBelievers) 2 [Unravel the Æther](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Unravel%2Bthe%2B%25C3%2586ther) 
-
-##### Land (24)
-
-5 [Forest](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 1 [Island](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 1 [Mana Confluence](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence) 5 [Swamp](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 4 [Temple of Deceit](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BDeceit) 4 [Temple of Malady](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMalady) 4 [Temple of Mystery](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMystery) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Bile Blight](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 1 [Dissolve](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 1 [Silence the Believers](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silence%2Bthe%2BBelievers) 1 [Dark Betrayal](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BBetrayal) 3 [Drown in Sorrow](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 1 [Erebos, God of the Dead](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Erebos%252C%2BGod%2Bof%2Bthe%2BDead) 2 [Feast of Dreams](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Feast%2Bof%2BDreams) 3 [Gainsay](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gainsay) 1 [Psychic Intrusion](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Psychic%2BIntrusion) 1 [Read the Bones](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Read%2Bthe%2BBones) 
-
-##### Blue (9)
-
-4 [Prognostic Sphinx](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prognostic%2BSphinx) 2 [Dissolve](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 3 [Gainsay](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gainsay) 
-
-##### Black (23)
-
-3 [Bile Blight](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 4 [Hero's Downfall](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2527s%2BDownfall) 4 [Silence the Believers](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silence%2Bthe%2BBelievers) 4 [Thoughtseize](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 1 [Dark Betrayal](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BBetrayal) 3 [Drown in Sorrow](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 1 [Erebos, God of the Dead](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Erebos%252C%2BGod%2Bof%2Bthe%2BDead) 2 [Feast of Dreams](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Feast%2Bof%2BDreams) 1 [Read the Bones](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Read%2Bthe%2BBones) 
-
-##### Green (10)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix) 4 [Sylvan Caryatid](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid) 2 [Unravel the Æther](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Unravel%2Bthe%2B%25C3%2586ther) 
-
-##### Multi colored (9)
-
-4 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ashiok%252C%2BNightmare%2BWeaver) 4 [Kiora, the Crashing Wave](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%252C%2Bthe%2BCrashing%2BWave) 1 [Psychic Intrusion](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Psychic%2BIntrusion) 
-
-##### Colorless (24)
-
-5 [Forest](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 1 [Island](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 1 [Mana Confluence](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence) 5 [Swamp](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 4 [Temple of Deceit](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BDeceit) 4 [Temple of Malady](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMalady) 4 [Temple of Mystery](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMystery) 
-
-75 Cards 
-
-##### 1 (5)
-
-4 [Thoughtseize](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 1 [Dark Betrayal](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BBetrayal) 
-
-##### 2 (14)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid) 3 [Bile Blight](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 2 [Unravel the Æther](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Unravel%2Bthe%2B%25C3%2586ther) 2 [Feast of Dreams](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Feast%2Bof%2BDreams) 3 [Gainsay](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gainsay) 
-
-##### 3 (18)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix) 2 [Dissolve](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 4 [Hero's Downfall](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2527s%2BDownfall) 4 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ashiok%252C%2BNightmare%2BWeaver) 3 [Drown in Sorrow](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 1 [Read the Bones](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Read%2Bthe%2BBones) 
-
-##### 4 (9)
-
-4 [Silence the Believers](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silence%2Bthe%2BBelievers) 4 [Kiora, the Crashing Wave](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%252C%2Bthe%2BCrashing%2BWave) 1 [Erebos, God of the Dead](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Erebos%252C%2BGod%2Bof%2Bthe%2BDead) 
-
-##### 5 (5)
-
-4 [Prognostic Sphinx](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prognostic%2BSphinx) 1 [Psychic Intrusion](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Psychic%2BIntrusion) 
-
-51 Cards 
-
-##### Common (14)
-
-5 [Forest](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 1 [Island](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 5 [Swamp](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 2 [Feast of Dreams](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Feast%2Bof%2BDreams) 1 [Read the Bones](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Read%2Bthe%2BBones) 
-
-##### Uncommon (14)
-
-3 [Bile Blight](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 2 [Dissolve](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 2 [Unravel the Æther](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Unravel%2Bthe%2B%25C3%2586ther) 1 [Dark Betrayal](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BBetrayal) 3 [Drown in Sorrow](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 3 [Gainsay](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gainsay) 
-
-##### Rare (38)
-
-1 [Mana Confluence](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence) 4 [Temple of Deceit](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BDeceit) 4 [Temple of Malady](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMalady) 4 [Temple of Mystery](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMystery) 4 [Courser of Kruphix](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix) 4 [Prognostic Sphinx](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prognostic%2BSphinx) 4 [Sylvan Caryatid](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid) 4 [Hero's Downfall](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2527s%2BDownfall) 4 [Silence the Believers](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silence%2Bthe%2BBelievers) 4 [Thoughtseize](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 1 [Psychic Intrusion](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Psychic%2BIntrusion) 
-
-##### Mythic (9)
-
-4 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ashiok%252C%2BNightmare%2BWeaver) 4 [Kiora, the Crashing Wave](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%252C%2Bthe%2BCrashing%2BWave) 1 [Erebos, God of the Dead](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Erebos%252C%2BGod%2Bof%2Bthe%2BDead) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest) 
-
-[Deal Another Hand](https://web.archive.org/web/20141001000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero%27s+Downfall)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silence+the+Believers)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissolve)
+<section class="archive-deck" data-deck id="josh_utter-leytons_sultai_control">
+<h2>Josh Utter-Leyton's Sultai Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ashiok%252C%2BNightmare%2BWeaver">Ashiok, Nightmare Weaver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kiora%252C%2Bthe%2BCrashing%2BWave">Kiora, the Crashing Wave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Courser%2Bof%2BKruphix">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Prognostic%2BSphinx">Prognostic Sphinx</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sylvan%2BCaryatid">Sylvan Caryatid</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bile%2BBlight">Bile Blight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dissolve">Dissolve</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hero%2527s%2BDownfall">Hero's Downfall</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Silence%2Bthe%2BBelievers">Silence the Believers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Unravel%2Bthe%2B%25C3%2586ther">Unravel the Æther</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BConfluence">Mana Confluence</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BDeceit">Temple of Deceit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BMalady">Temple of Malady</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BMystery">Temple of Mystery</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bile%2BBlight">Bile Blight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dissolve">Dissolve</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Silence%2Bthe%2BBelievers">Silence the Believers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dark%2BBetrayal">Dark Betrayal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Drown%2Bin%2BSorrow">Drown in Sorrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Erebos%252C%2BGod%2Bof%2Bthe%2BDead">Erebos, God of the Dead</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Feast%2Bof%2BDreams">Feast of Dreams</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gainsay">Gainsay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Psychic%2BIntrusion">Psychic Intrusion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Read%2Bthe%2BBones">Read the Bones</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

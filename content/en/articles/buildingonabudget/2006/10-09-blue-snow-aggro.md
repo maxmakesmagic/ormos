@@ -113,93 +113,47 @@ I don’t get the chance to preview cards from the new set on **magicthegatherin
 
  
 
-#### Blue Snow Aggro 1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Dimir Guildmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 4 [Mistblade Shinobi](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Martyr of Frost](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BFrost%5D) 4 [Rimewind Taskmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 4 [Vexing Sphinx](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BSphinx%5D) 
-
-##### Instant (12)
-
-4 [Mana Leak](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Remand](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 4 [Rune Snag](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 
-
-##### Enchantment (4)
-
-4 [Halcyon Glaze](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalcyon%5D+%5BGlaze%5D) 
-
-##### Land (20)
-
-20 [Snow-Covered Island](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (36)
-
-4 [Mistblade Shinobi](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Martyr of Frost](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BFrost%5D) 4 [Rimewind Taskmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 4 [Vexing Sphinx](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BSphinx%5D) 4 [Halcyon Glaze](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalcyon%5D+%5BGlaze%5D) 4 [Mana Leak](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Remand](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 4 [Rune Snag](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 
-
-##### Multi colored (4)
-
-4 [Dimir Guildmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 
-
-##### Colorless (20)
-
-20 [Snow-Covered Island](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Martyr of Frost](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BFrost%5D) 
-
-##### 2 (20)
-
-4 [Dimir Guildmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 4 [Rimewind Taskmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 4 [Mana Leak](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Remand](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 4 [Rune Snag](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 
-
-##### 3 (12)
-
-4 [Mistblade Shinobi](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 4 [Vexing Sphinx](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BSphinx%5D) 4 [Halcyon Glaze](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalcyon%5D+%5BGlaze%5D) 
-
-##### 4 (4)
-
-4 [Ninja of the Deep Hours](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 
-
-40 Cards 
-
-##### Common (44)
-
-20 [Snow-Covered Island](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 4 [Mistblade Shinobi](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Martyr of Frost](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BFrost%5D) 4 [Rimewind Taskmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 4 [Mana Leak](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Rune Snag](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 
-
-##### Uncommon (12)
-
-4 [Dimir Guildmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 4 [Halcyon Glaze](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalcyon%5D+%5BGlaze%5D) 4 [Remand](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### Rare (4)
-
-4 [Vexing Sphinx](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BSphinx%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-
-[Deal Another Hand](https://web.archive.org/web/20061009000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rimewind+Taskmage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistblade+Shinobi)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vexing+Sphinx)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vexing+Sphinx)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-
-a:11:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dimir Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mistblade Shinobi";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Ninja of the Deep Hours";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Martyr of Frost";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rimewind Taskmage";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Vexing Sphinx";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Halcyon Glaze";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Remand";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rune Snag";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="blue_snow_aggro_">
+<h2>Blue Snow Aggro 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D">Dimir Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D">Mistblade Shinobi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D">Ninja of the Deep Hours</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BFrost%5D">Martyr of Frost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D">Rimewind Taskmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BSphinx%5D">Vexing Sphinx</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D">Rune Snag</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalcyon%5D+%5BGlaze%5D">Halcyon Glaze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D">Snow-Covered Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The concept of this deck is simple – drop a couple of guys, protect the board with cheap Counterspells, and smack your opponent about the head until they’re dead. Let’s examine the creature curve:
 
@@ -274,89 +228,42 @@ After getting my head beat in the past three weeks, it’s nice to pick up a dec
 
 Phyrexian Ironfoot enters the building. Why should red/green get all the [Burning-Tree Shaman](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Burning-Tree%2BShaman) of the world? I believe in a world where blue can have a 3/4 thug for only three mana, and this world is reality. I can untap the Ironfoot whenever I feel like it, and for half-cost with [Rimewind Taskmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rimewind+Taskmage).
 
-#### Blue Snow Aggro 2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Dimir Guildmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 4 [Mistblade Shinobi](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Martyr of Frost](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BFrost%5D) 4 [Phyrexian Ironfoot](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BIronfoot%5D) 4 [Rimewind Taskmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 4 [Vexing Sphinx](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BSphinx%5D) 
-
-##### Instant (12)
-
-4 [Mana Leak](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Remand](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 4 [Rune Snag](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 
-
-##### Land (20)
-
-20 [Snow-Covered Island](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (32)
-
-4 [Mistblade Shinobi](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Martyr of Frost](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BFrost%5D) 4 [Rimewind Taskmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 4 [Vexing Sphinx](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BSphinx%5D) 4 [Mana Leak](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Remand](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 4 [Rune Snag](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 
-
-##### Multi colored (4)
-
-4 [Dimir Guildmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 
-
-##### Colorless (24)
-
-20 [Snow-Covered Island](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 4 [Phyrexian Ironfoot](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BIronfoot%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Martyr of Frost](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BFrost%5D) 
-
-##### 2 (20)
-
-4 [Dimir Guildmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 4 [Rimewind Taskmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 4 [Mana Leak](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Remand](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 4 [Rune Snag](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 
-
-##### 3 (12)
-
-4 [Mistblade Shinobi](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 4 [Phyrexian Ironfoot](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BIronfoot%5D) 4 [Vexing Sphinx](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BSphinx%5D) 
-
-##### 4 (4)
-
-4 [Ninja of the Deep Hours](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 
-
-40 Cards 
-
-##### Common (44)
-
-20 [Snow-Covered Island](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 4 [Mistblade Shinobi](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Martyr of Frost](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BFrost%5D) 4 [Rimewind Taskmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 4 [Mana Leak](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Rune Snag](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 
-
-##### Uncommon (12)
-
-4 [Dimir Guildmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 4 [Phyrexian Ironfoot](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BIronfoot%5D) 4 [Remand](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### Rare (4)
-
-4 [Vexing Sphinx](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BSphinx%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-
-[Deal Another Hand](https://web.archive.org/web/20061009000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistblade+Shinobi)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rimewind+Taskmage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Ironfoot)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistblade+Shinobi)
-
-a:11:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dimir Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mistblade Shinobi";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Ninja of the Deep Hours";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Martyr of Frost";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Phyrexian Ironfoot";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rimewind Taskmage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Vexing Sphinx";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Remand";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rune Snag";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="blue_snow_aggro_">
+<h2>Blue Snow Aggro 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D">Dimir Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D">Mistblade Shinobi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D">Ninja of the Deep Hours</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BFrost%5D">Martyr of Frost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BIronfoot%5D">Phyrexian Ironfoot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D">Rimewind Taskmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BSphinx%5D">Vexing Sphinx</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D">Rune Snag</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D">Snow-Covered Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Out**: 4 [Halcyon Glaze](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halcyon+Glaze)  
 **In**: 4 [Phyrexian Ironfoot](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Ironfoot)

@@ -77,100 +77,54 @@ I never thought I'd sleeve up my Thassas or [Master of Waves](https://web.archiv
 
 Blue-Green Devotion is different from any deck in Standard right now, and it was really fun watching Nick attack with a horde of Elemental tokens on stream. I'm really looking forward to giving this deck a try.
 
-#### Nick Peternell’s Blue-Green Devotion
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-4 [Shorecrasher Elemental](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShorecrasher%5D+%5BElemental%5D) 4 [Silumgar Sorcerer](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilumgar%5D+%5BSorcerer%5D) 4 [Stratus Dancer](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BDancer%5D) 4 [Frost Walker](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BWalker%5D) 4 [Hypnotic Siren](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D) 4 [Kiora's Follower](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 4 [Thassa, God of the Sea](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 4 [Master of Waves](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 
-
-##### Instant (4)
-
-4 [Collected Company](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollected%5D+%5BCompany%5D) 
-
-##### Land (24)
-
-4 [Thornwood Falls](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwood%5D+%5BFalls%5D) 4 [Temple of Mystery](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 12 [Island](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Encase in Ice](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncase%5D+%5Bin%5D+%5BIce%5D) 3 [Sidisi's Faithful](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BFaithful%5D) 2 [Disdainful Stroke](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Ætherspouts](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86therspouts%5D) 2 [Wall of Frost](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 2 [Negate](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Blue (43)
-
-4 [Shorecrasher Elemental](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShorecrasher%5D+%5BElemental%5D) 4 [Silumgar Sorcerer](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilumgar%5D+%5BSorcerer%5D) 4 [Stratus Dancer](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BDancer%5D) 4 [Frost Walker](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BWalker%5D) 4 [Hypnotic Siren](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D) 4 [Thassa, God of the Sea](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 4 [Master of Waves](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 4 [Encase in Ice](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncase%5D+%5Bin%5D+%5BIce%5D) 3 [Sidisi's Faithful](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BFaithful%5D) 2 [Disdainful Stroke](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Ætherspouts](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86therspouts%5D) 2 [Wall of Frost](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 2 [Negate](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Green (4)
-
-4 [Collected Company](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollected%5D+%5BCompany%5D) 
-
-##### Multi colored (4)
-
-4 [Kiora's Follower](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 
-
-##### Colorless (24)
-
-4 [Thornwood Falls](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwood%5D+%5BFalls%5D) 4 [Temple of Mystery](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 12 [Island](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-4 [Hypnotic Siren](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D) 3 [Sidisi's Faithful](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BFaithful%5D) 
-
-##### 2 (20)
-
-4 [Stratus Dancer](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BDancer%5D) 4 [Frost Walker](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BWalker%5D) 4 [Kiora's Follower](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 4 [Encase in Ice](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncase%5D+%5Bin%5D+%5BIce%5D) 2 [Disdainful Stroke](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Negate](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### 3 (14)
-
-4 [Shorecrasher Elemental](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShorecrasher%5D+%5BElemental%5D) 4 [Silumgar Sorcerer](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilumgar%5D+%5BSorcerer%5D) 4 [Thassa, God of the Sea](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 2 [Wall of Frost](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 
-
-##### 4 (8)
-
-4 [Collected Company](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollected%5D+%5BCompany%5D) 4 [Master of Waves](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 
-
-##### 5 (2)
-
-2 [Ætherspouts](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86therspouts%5D) 
-
-51 Cards 
-
-##### Common (23)
-
-4 [Thornwood Falls](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwood%5D+%5BFalls%5D) 12 [Island](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Sidisi's Faithful](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BFaithful%5D) 2 [Disdainful Stroke](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Negate](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Uncommon (18)
-
-4 [Silumgar Sorcerer](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilumgar%5D+%5BSorcerer%5D) 4 [Frost Walker](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BWalker%5D) 4 [Kiora's Follower](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 4 [Encase in Ice](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncase%5D+%5Bin%5D+%5BIce%5D) 2 [Wall of Frost](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 
-
-##### Rare (22)
-
-4 [Stratus Dancer](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BDancer%5D) 4 [Collected Company](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollected%5D+%5BCompany%5D) 4 [Hypnotic Siren](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D) 4 [Temple of Mystery](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 2 [Ætherspouts](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86therspouts%5D) 
-
-##### Mythic (12)
-
-4 [Shorecrasher Elemental](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShorecrasher%5D+%5BElemental%5D) 4 [Thassa, God of the Sea](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 4 [Master of Waves](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shorecrasher+Elemental)
-
-[Deal Another Hand](https://web.archive.org/web/20150508000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shorecrasher+Elemental)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hypnotic+Siren)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thornwood+Falls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shorecrasher+Elemental)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shorecrasher+Elemental)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="nick_peternells_blue-green_devotion">
+<h2>Nick Peternell’s Blue-Green Devotion</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShorecrasher%5D+%5BElemental%5D">Shorecrasher Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilumgar%5D+%5BSorcerer%5D">Silumgar Sorcerer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BDancer%5D">Stratus Dancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BWalker%5D">Frost Walker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D">Hypnotic Siren</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D">Kiora's Follower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D">Thassa, God of the Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D">Master of Waves</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollected%5D+%5BCompany%5D">Collected Company</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwood%5D+%5BFalls%5D">Thornwood Falls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D">Temple of Mystery</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncase%5D+%5Bin%5D+%5BIce%5D">Encase in Ice</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BFaithful%5D">Sidisi's Faithful</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D">Disdainful Stroke</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86therspouts%5D">Ætherspouts</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D">Wall of Frost</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

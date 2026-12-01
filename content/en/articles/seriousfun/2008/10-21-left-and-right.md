@@ -171,117 +171,66 @@ Matt said he'd go with a less aggressive deck this time. I still didn't have any
 
 Laura brought the 60-card version of her "Changeling Lord" deck that I've mentioned a few times. It's an unlikely five-color monstrosity that relies almost entirely on the *Lorwyn* duals for mana. And somehow, the mana *always works*. It's freaky.
 
-#### Changeling Lord
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-3 [Amoeboid Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmoeboid%5D+%5BChangeling%5D) 2 [Avian Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvian%5D+%5BChangeling%5D) 1 [Mirror Entity](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 1 [Shapesharer](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 2 [Ghostly Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BChangeling%5D) 1 [Cairn Wanderer](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 1 [War-Spike Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Spike%5D+%5BChangeling%5D) 2 [Taurean Mauler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 2 [Woodland Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 1 [Chameleon Colossus](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 1 [Goatnapper](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoatnapper%5D) 1 [Sage of Fables](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 1 [Oona's Blackguard](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BBlackguard%5D) 1 [Bramblewood Paragon](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 1 [Merrow Reejerey](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D) 1 [Imperious Perfect](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 1 [Greatbow Doyen](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreatbow%5D+%5BDoyen%5D) 1 [Incandescent Soulstoke](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 1 [Mad Auntie](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BAuntie%5D) 1 [Scion of Oona](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BOona%5D) 1 [Timber Protector](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BProtector%5D) 1 [Sunrise Sovereign](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunrise%5D+%5BSovereign%5D) 1 [Reaper King](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5BKing%5D) 
-
-##### Land (25)
-
-3 [Wanderwine Hub](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWanderwine%5D+%5BHub%5D) 3 [Ancient Amphitheater](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BAmphitheater%5D) 3 [Auntie's Hovel](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D) 3 [Secluded Glen](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D) 3 [Gilt-Leaf Palace](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BPalace%5D) 3 [Primal Beyond](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBeyond%5D) 3 [Murmuring Bosk](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BBosk%5D) 2 [Mutavault](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 1 [Reflecting Pool](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 1 [Forest](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Tribal instant (6)
-
-3 [Shields of Velis Vel](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShields%5D+%5Bof%5D+%5BVelis%5D+%5BVel%5D) 3 [Nameless Inversion](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 
-
-60 Cards 
-
-##### White (6)
-
-2 [Avian Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvian%5D+%5BChangeling%5D) 1 [Mirror Entity](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 3 [Shields of Velis Vel](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShields%5D+%5Bof%5D+%5BVelis%5D+%5BVel%5D) 
-
-##### Blue (7)
-
-3 [Amoeboid Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmoeboid%5D+%5BChangeling%5D) 1 [Shapesharer](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 1 [Sage of Fables](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 1 [Merrow Reejerey](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D) 1 [Scion of Oona](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BOona%5D) 
-
-##### Black (8)
-
-2 [Ghostly Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BChangeling%5D) 1 [Cairn Wanderer](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 1 [Oona's Blackguard](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BBlackguard%5D) 1 [Mad Auntie](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BAuntie%5D) 3 [Nameless Inversion](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 
-
-##### Red (6)
-
-1 [War-Spike Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Spike%5D+%5BChangeling%5D) 2 [Taurean Mauler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 1 [Goatnapper](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoatnapper%5D) 1 [Incandescent Soulstoke](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 1 [Sunrise Sovereign](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunrise%5D+%5BSovereign%5D) 
-
-##### Green (7)
-
-2 [Woodland Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 1 [Chameleon Colossus](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 1 [Bramblewood Paragon](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 1 [Imperious Perfect](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 1 [Greatbow Doyen](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreatbow%5D+%5BDoyen%5D) 1 [Timber Protector](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BProtector%5D) 
-
-##### Multi colored (1)
-
-1 [Reaper King](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5BKing%5D) 
-
-##### Colorless (25)
-
-3 [Wanderwine Hub](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWanderwine%5D+%5BHub%5D) 3 [Ancient Amphitheater](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BAmphitheater%5D) 3 [Auntie's Hovel](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D) 3 [Secluded Glen](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D) 3 [Gilt-Leaf Palace](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BPalace%5D) 3 [Primal Beyond](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBeyond%5D) 3 [Murmuring Bosk](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BBosk%5D) 2 [Mutavault](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 1 [Reflecting Pool](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 1 [Forest](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Shields of Velis Vel](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShields%5D+%5Bof%5D+%5BVelis%5D+%5BVel%5D) 
-
-##### 2 (11)
-
-3 [Amoeboid Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmoeboid%5D+%5BChangeling%5D) 1 [Shapesharer](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 2 [Woodland Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 1 [Oona's Blackguard](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BBlackguard%5D) 1 [Bramblewood Paragon](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 3 [Nameless Inversion](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 
-
-##### 3 (14)
-
-2 [Avian Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvian%5D+%5BChangeling%5D) 1 [Mirror Entity](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 2 [Ghostly Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BChangeling%5D) 2 [Taurean Mauler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 1 [Goatnapper](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoatnapper%5D) 1 [Sage of Fables](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 1 [Merrow Reejerey](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D) 1 [Imperious Perfect](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 1 [Incandescent Soulstoke](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 1 [Mad Auntie](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BAuntie%5D) 1 [Scion of Oona](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BOona%5D) 
-
-##### 4 (2)
-
-1 [War-Spike Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Spike%5D+%5BChangeling%5D) 1 [Chameleon Colossus](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 
-
-##### 5 (3)
-
-1 [Cairn Wanderer](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 1 [Greatbow Doyen](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreatbow%5D+%5BDoyen%5D) 1 [Timber Protector](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BProtector%5D) 
-
-##### 6 (1)
-
-1 [Sunrise Sovereign](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunrise%5D+%5BSovereign%5D) 
-
-##### 10 (1)
-
-1 [Reaper King](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5BKing%5D) 
-
-35 Cards 
-
-##### Common (18)
-
-1 [Forest](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Amoeboid Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmoeboid%5D+%5BChangeling%5D) 2 [Avian Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvian%5D+%5BChangeling%5D) 1 [Mirror Entity](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 2 [Ghostly Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BChangeling%5D) 1 [War-Spike Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Spike%5D+%5BChangeling%5D) 2 [Woodland Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 3 [Shields of Velis Vel](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShields%5D+%5Bof%5D+%5BVelis%5D+%5BVel%5D) 3 [Nameless Inversion](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 
-
-##### Uncommon (7)
-
-1 [Goatnapper](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoatnapper%5D) 1 [Sage of Fables](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 1 [Oona's Blackguard](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BBlackguard%5D) 1 [Bramblewood Paragon](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 1 [Merrow Reejerey](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D) 1 [Incandescent Soulstoke](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 1 [Mad Auntie](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BAuntie%5D) 
-
-##### Rare (35)
-
-3 [Wanderwine Hub](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWanderwine%5D+%5BHub%5D) 3 [Ancient Amphitheater](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BAmphitheater%5D) 3 [Auntie's Hovel](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D) 3 [Secluded Glen](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D) 3 [Gilt-Leaf Palace](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BPalace%5D) 3 [Primal Beyond](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBeyond%5D) 3 [Murmuring Bosk](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BBosk%5D) 2 [Mutavault](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 1 [Reflecting Pool](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 1 [Shapesharer](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 1 [Cairn Wanderer](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 2 [Taurean Mauler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 1 [Chameleon Colossus](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 1 [Imperious Perfect](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 1 [Greatbow Doyen](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreatbow%5D+%5BDoyen%5D) 1 [Scion of Oona](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BOona%5D) 1 [Timber Protector](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BProtector%5D) 1 [Sunrise Sovereign](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunrise%5D+%5BSovereign%5D) 1 [Reaper King](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5BKing%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wanderwine+Hub)
-
-[Deal Another Hand](https://web.archive.org/web/20081021000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shields+of+Velis+Vel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oona%27s+Blackguard)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mad+Auntie)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wanderwine+Hub)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Amphitheater)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Primal+Beyond)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:35:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wanderwine Hub";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Ancient Amphitheater";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Auntie's Hovel";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Secluded Glen";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gilt-Leaf Palace";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Primal Beyond";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Murmuring Bosk";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mutavault";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reflecting Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Amoeboid Changeling";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Avian Changeling";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mirror Entity";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shapesharer";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ghostly Changeling";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cairn Wanderer";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"War-Spike Changeling";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Taurean Mauler";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Woodland Changeling";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Chameleon Colossus";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Goatnapper";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sage of Fables";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oona's Blackguard";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Bramblewood Paragon";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Merrow Reejerey";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Imperious Perfect";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Greatbow Doyen";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Incandescent Soulstoke";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mad Auntie";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scion of Oona";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Timber Protector";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sunrise Sovereign";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Reaper King";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Shields of Velis Vel";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nameless Inversion";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="changeling_lord">
+<h2>Changeling Lord</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmoeboid%5D+%5BChangeling%5D">Amoeboid Changeling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvian%5D+%5BChangeling%5D">Avian Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D">Mirror Entity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D">Shapesharer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BChangeling%5D">Ghostly Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D">Cairn Wanderer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Spike%5D+%5BChangeling%5D">War-Spike Changeling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D">Taurean Mauler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D">Woodland Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D">Chameleon Colossus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoatnapper%5D">Goatnapper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D">Sage of Fables</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BBlackguard%5D">Oona's Blackguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D">Bramblewood Paragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D">Merrow Reejerey</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D">Imperious Perfect</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreatbow%5D+%5BDoyen%5D">Greatbow Doyen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D">Incandescent Soulstoke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BAuntie%5D">Mad Auntie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BOona%5D">Scion of Oona</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BProtector%5D">Timber Protector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunrise%5D+%5BSovereign%5D">Sunrise Sovereign</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5BKing%5D">Reaper King</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWanderwine%5D+%5BHub%5D">Wanderwine Hub</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BAmphitheater%5D">Ancient Amphitheater</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D">Auntie's Hovel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D">Secluded Glen</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BPalace%5D">Gilt-Leaf Palace</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBeyond%5D">Primal Beyond</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BBosk%5D">Murmuring Bosk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D">Mutavault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D">Reflecting Pool</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShields%5D+%5Bof%5D+%5BVelis%5D+%5BVel%5D">Shields of Velis Vel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D">Nameless Inversion</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -295,113 +244,72 @@ What's that? You want to know what the deck was called? Oh, very well. Dave went
 
 ...Ogredrive. Yes, really. "Ogredrive." Roll that around your tongue a bit. Say it out loud. *Ogredrive*. Can the deck possibly be bad enough to match that pun? I'll let you judge for yourself:
 
-#### Ogredrive
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-1 [Oni of Wild Places](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5Bof%5D+%5BWild%5D+%5BPlaces%5D) 1 [Scourge of Numai](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 3 [Sootstoke Kindler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSootstoke%5D+%5BKindler%5D) 3 [Skeletal Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BChangeling%5D) 3 [Gutwrencher Oni](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutwrencher%5D+%5BOni%5D) 2 [Ogre Gatecrasher](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BGatecrasher%5D) 1 [Villainous Ogre](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillainous%5D+%5BOgre%5D) 1 [Tombstalker](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstalker%5D) 1 [Blood Speaker](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 1 [Ogre Marauder](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BMarauder%5D) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 1 [Taurean Mauler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 1 [Cairn Wanderer](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 1 [Seizan, Perverter of Truth](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 1 [Rakdos the Defiler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5Bthe%5D+%5BDefiler%5D) 
-
-##### Sorcery (4)
-
-2 [Roar of the Crowd](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BCrowd%5D) 2 [Torrent of Souls](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BSouls%5D) 
-
-##### Instant (4)
-
-2 [Wrecking Ball](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 1 [Sudden Spoiling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BSpoiling%5D) 1 [Word of Seizing](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWord%5D+%5Bof%5D+%5BSeizing%5D) 
-
-##### Artifact (3)
-
-3 [Rakdos Signet](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### Enchantment (1)
-
-1 [Mark of the Oni](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 
-
-##### Land (24)
-
-1 [Shizo, Death's Storehouse](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 2 [Rakdos Carnarium](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 10 [Mountain](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 11 [Swamp](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-58 Cards 
-
-##### Black (16)
-
-1 [Scourge of Numai](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 3 [Skeletal Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BChangeling%5D) 3 [Gutwrencher Oni](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutwrencher%5D+%5BOni%5D) 1 [Villainous Ogre](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillainous%5D+%5BOgre%5D) 1 [Tombstalker](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstalker%5D) 1 [Blood Speaker](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 1 [Ogre Marauder](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BMarauder%5D) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 1 [Cairn Wanderer](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 1 [Seizan, Perverter of Truth](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 1 [Mark of the Oni](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 1 [Sudden Spoiling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BSpoiling%5D) 
-
-##### Red (7)
-
-1 [Oni of Wild Places](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5Bof%5D+%5BWild%5D+%5BPlaces%5D) 2 [Ogre Gatecrasher](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BGatecrasher%5D) 1 [Taurean Mauler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 2 [Roar of the Crowd](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BCrowd%5D) 1 [Word of Seizing](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWord%5D+%5Bof%5D+%5BSeizing%5D) 
-
-##### Multi colored (8)
-
-3 [Sootstoke Kindler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSootstoke%5D+%5BKindler%5D) 1 [Rakdos the Defiler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5Bthe%5D+%5BDefiler%5D) 2 [Wrecking Ball](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 2 [Torrent of Souls](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BSouls%5D) 
-
-##### Colorless (27)
-
-1 [Shizo, Death's Storehouse](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 2 [Rakdos Carnarium](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 10 [Mountain](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 11 [Swamp](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Rakdos Signet](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-58 Cards 
-
-##### 2 (9)
-
-3 [Sootstoke Kindler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSootstoke%5D+%5BKindler%5D) 3 [Skeletal Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BChangeling%5D) 3 [Rakdos Signet](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### 3 (6)
-
-1 [Villainous Ogre](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillainous%5D+%5BOgre%5D) 1 [Ogre Marauder](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BMarauder%5D) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 1 [Taurean Mauler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 1 [Mark of the Oni](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 1 [Sudden Spoiling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BSpoiling%5D) 
-
-##### 4 (8)
-
-1 [Scourge of Numai](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 2 [Ogre Gatecrasher](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BGatecrasher%5D) 1 [Blood Speaker](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 2 [Roar of the Crowd](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BCrowd%5D) 2 [Wrecking Ball](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 
-
-##### 5 (8)
-
-3 [Gutwrencher Oni](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutwrencher%5D+%5BOni%5D) 1 [Cairn Wanderer](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 1 [Seizan, Perverter of Truth](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 2 [Torrent of Souls](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BSouls%5D) 1 [Word of Seizing](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWord%5D+%5Bof%5D+%5BSeizing%5D) 
-
-##### 6 (2)
-
-1 [Oni of Wild Places](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5Bof%5D+%5BWild%5D+%5BPlaces%5D) 1 [Rakdos the Defiler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5Bthe%5D+%5BDefiler%5D) 
-
-##### 8 (1)
-
-1 [Tombstalker](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstalker%5D) 
-
-34 Cards 
-
-##### Common (34)
-
-2 [Rakdos Carnarium](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 10 [Mountain](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 11 [Swamp](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Sootstoke Kindler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSootstoke%5D+%5BKindler%5D) 3 [Skeletal Changeling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BChangeling%5D) 2 [Ogre Gatecrasher](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BGatecrasher%5D) 1 [Villainous Ogre](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillainous%5D+%5BOgre%5D) 2 [Roar of the Crowd](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BCrowd%5D) 
-
-##### Uncommon (16)
-
-1 [Oni of Wild Places](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5Bof%5D+%5BWild%5D+%5BPlaces%5D) 1 [Scourge of Numai](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 3 [Gutwrencher Oni](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutwrencher%5D+%5BOni%5D) 1 [Blood Speaker](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 1 [Ogre Marauder](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BMarauder%5D) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 3 [Rakdos Signet](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 2 [Wrecking Ball](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 2 [Torrent of Souls](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BSouls%5D) 1 [Mark of the Oni](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 
-
-##### Rare (8)
-
-1 [Shizo, Death's Storehouse](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 1 [Tombstalker](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstalker%5D) 1 [Taurean Mauler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 1 [Cairn Wanderer](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 1 [Seizan, Perverter of Truth](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 1 [Rakdos the Defiler](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5Bthe%5D+%5BDefiler%5D) 1 [Sudden Spoiling](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BSpoiling%5D) 1 [Word of Seizing](https://web.archive.org/web/20081021000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWord%5D+%5Bof%5D+%5BSeizing%5D) 
-
-58 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shizo%2C+Death%27s+Storehouse)
-
-[Deal Another Hand](https://web.archive.org/web/20081021000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Torrent+of+Souls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gutwrencher+Oni)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tombstalker)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Carnarium";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Oni of Wild Places";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Scourge of Numai";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sootstoke Kindler";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Skeletal Changeling";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gutwrencher Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ogre Gatecrasher";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Villainous Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tombstalker";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blood Speaker";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ogre Marauder";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodthirsty Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Taurean Mauler";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cairn Wanderer";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Seizan, Perverter of Truth";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rakdos the Defiler";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rakdos Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Roar of the Crowd";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wrecking Ball";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Torrent of Souls";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mark of the Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sudden Spoiling";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Word of Seizing";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="ogredrive">
+<h2>Ogredrive</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (58)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5Bof%5D+%5BWild%5D+%5BPlaces%5D">Oni of Wild Places</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D">Scourge of Numai</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSootstoke%5D+%5BKindler%5D">Sootstoke Kindler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BChangeling%5D">Skeletal Changeling</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutwrencher%5D+%5BOni%5D">Gutwrencher Oni</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BGatecrasher%5D">Ogre Gatecrasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillainous%5D+%5BOgre%5D">Villainous Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstalker%5D">Tombstalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D">Blood Speaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BMarauder%5D">Ogre Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D">Bloodthirsty Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D">Taurean Mauler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D">Cairn Wanderer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D">Seizan, Perverter of Truth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5Bthe%5D+%5BDefiler%5D">Rakdos the Defiler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BCrowd%5D">Roar of the Crowd</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BSouls%5D">Torrent of Souls</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D">Wrecking Ball</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BSpoiling%5D">Sudden Spoiling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWord%5D+%5Bof%5D+%5BSeizing%5D">Word of Seizing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D">Rakdos Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D">Mark of the Oni</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

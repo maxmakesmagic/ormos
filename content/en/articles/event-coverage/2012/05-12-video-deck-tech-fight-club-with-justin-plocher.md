@@ -57,102 +57,61 @@ Brian David-Marshall reviews the Mono-green Aggro deck played by Justin Plocher 
 
 [](#)
 
-#### Justin Plocher
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Garruk Relentless](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 
-
-##### Creature (25)
-
-4 [Ulvenwald Tracker](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BTracker%5D) 4 [Young Wolf](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BWolf%5D) 4 [Mayor of Avabruck](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 4 [Wolfir Avenger](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfir%5D+%5BAvenger%5D) 4 [Predator Ooze](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 1 [Wolfir Silverheart](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfir%5D+%5BSilverheart%5D) 
-
-##### Sorcery (4)
-
-4 [Prey Upon](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BUpon%5D) 
-
-##### Artifact (2)
-
-2 [Blazing Torch](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 
-
-##### Land (25)
-
-25 [Forest](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Blazing Torch](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 3 [Gloomwidow](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloomwidow%5D) 4 [Bramblecrush](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblecrush%5D) 2 [Nightshade Peddler](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BPeddler%5D) 4 [Grafdigger's Cage](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 
-
-##### Green (42)
-
-4 [Ulvenwald Tracker](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BTracker%5D) 4 [Young Wolf](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BWolf%5D) 4 [Mayor of Avabruck](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 4 [Wolfir Avenger](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfir%5D+%5BAvenger%5D) 4 [Predator Ooze](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 1 [Wolfir Silverheart](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfir%5D+%5BSilverheart%5D) 4 [Prey Upon](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BUpon%5D) 4 [Garruk Relentless](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 3 [Gloomwidow](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloomwidow%5D) 4 [Bramblecrush](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblecrush%5D) 2 [Nightshade Peddler](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BPeddler%5D) 
-
-##### Colorless (33)
-
-25 [Forest](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Blazing Torch](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 4 [Grafdigger's Cage](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 
-
-75 Cards 
-
-##### 1 (20)
-
-4 [Ulvenwald Tracker](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BTracker%5D) 4 [Young Wolf](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BWolf%5D) 4 [Prey Upon](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BUpon%5D) 4 [Blazing Torch](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 4 [Grafdigger's Cage](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 
-
-##### 2 (10)
-
-4 [Mayor of Avabruck](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 2 [Nightshade Peddler](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BPeddler%5D) 
-
-##### 3 (11)
-
-4 [Wolfir Avenger](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfir%5D+%5BAvenger%5D) 4 [Predator Ooze](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 3 [Gloomwidow](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloomwidow%5D) 
-
-##### 4 (8)
-
-4 [Garruk Relentless](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 4 [Bramblecrush](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblecrush%5D) 
-
-##### 5 (1)
-
-1 [Wolfir Silverheart](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfir%5D+%5BSilverheart%5D) 
-
-50 Cards 
-
-##### Common (39)
-
-25 [Forest](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Young Wolf](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BWolf%5D) 4 [Prey Upon](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BUpon%5D) 4 [Blazing Torch](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 2 [Nightshade Peddler](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BPeddler%5D) 
-
-##### Uncommon (15)
-
-4 [Strangleroot Geist](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 4 [Wolfir Avenger](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfir%5D+%5BAvenger%5D) 3 [Gloomwidow](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloomwidow%5D) 4 [Bramblecrush](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblecrush%5D) 
-
-##### Rare (17)
-
-4 [Ulvenwald Tracker](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BTracker%5D) 4 [Mayor of Avabruck](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 4 [Predator Ooze](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 1 [Wolfir Silverheart](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfir%5D+%5BSilverheart%5D) 4 [Grafdigger's Cage](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 
-
-##### Mythic (4)
-
-4 [Garruk Relentless](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20120512000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Strangleroot+Geist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ulvenwald+Tracker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk+Relentless)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Young+Wolf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Strangleroot+Geist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Predator+Ooze)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prey+Upon)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"25";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ulvenwald Tracker";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Young Wolf";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mayor of Avabruck";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Strangleroot Geist";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wolfir Avenger";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Predator Ooze";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Wolfir Silverheart";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Prey Upon";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blazing Torch";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Garruk Relentless";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Gloomwidow";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Bramblecrush";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nightshade Peddler";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Grafdigger's Cage";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="justin_plocher">
+<h2>Justin Plocher</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D">Garruk Relentless</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BTracker%5D">Ulvenwald Tracker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BWolf%5D">Young Wolf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D">Mayor of Avabruck</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D">Strangleroot Geist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfir%5D+%5BAvenger%5D">Wolfir Avenger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D">Predator Ooze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfir%5D+%5BSilverheart%5D">Wolfir Silverheart</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BUpon%5D">Prey Upon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D">Blazing Torch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="25"><span class="archive-deck-quantity">25</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D">Blazing Torch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloomwidow%5D">Gloomwidow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblecrush%5D">Bramblecrush</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BPeddler%5D">Nightshade Peddler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D">Grafdigger's Cage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

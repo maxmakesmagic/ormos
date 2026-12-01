@@ -108,109 +108,58 @@ Oh yeah! We can make that happen. [Xenograft](https://web.archive.org/web/201306
 
 [Chromatic Lantern](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Lantern) will make getting the four colors of mana required for this deck much less difficult, and will help you cast the more costly cards like [Xenograft](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenograft) and [Realm Razer](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Realm+Razer) a turn sooner. [Mana Leak](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) can help you survive in the meantime, disrupting whatever plan your opponent has going on. AEtherize is also a great way to not die, especially against decks that rely on flooding the board with creatures. Your opponent will usually have to spend several turns putting all of his or her threats back out.
 
-#### Razin'
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Tunnel Ignus](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTunnel%5D+%5BIgnus%5D) 4 [Realm Razer](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRealm%5D+%5BRazer%5D) 4 [Cosi's Ravager](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCosi%5D+%5BRavager%5D) 
-
-##### Instant (8)
-
-4 [Mana Leak](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Aetherize](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherize%5D) 
-
-##### Artifact (4)
-
-4 [Chromatic Lantern](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 
-
-##### Enchantment (12)
-
-4 [Life and Limb](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 4 [Xenograft](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BXenograft%5D) 4 [Parallel Thoughts](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BThoughts%5D) 
-
-##### Land (24)
-
-4 [City of Brass](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Jungle Shrine](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D) 4 [Seaside Citadel](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 4 [Vivid Creek](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 2 [Forest](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Island](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (16)
-
-4 [Xenograft](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BXenograft%5D) 4 [Parallel Thoughts](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BThoughts%5D) 4 [Mana Leak](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Aetherize](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherize%5D) 
-
-##### Red (8)
-
-4 [Tunnel Ignus](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTunnel%5D+%5BIgnus%5D) 4 [Cosi's Ravager](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCosi%5D+%5BRavager%5D) 
-
-##### Green (4)
-
-4 [Life and Limb](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 
-
-##### Multi colored (4)
-
-4 [Realm Razer](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRealm%5D+%5BRazer%5D) 
-
-##### Colorless (28)
-
-4 [City of Brass](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Jungle Shrine](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D) 4 [Seaside Citadel](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 4 [Vivid Creek](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 2 [Forest](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Island](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Chromatic Lantern](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 
-
-60 Cards 
-
-##### 2 (8)
-
-4 [Tunnel Ignus](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTunnel%5D+%5BIgnus%5D) 4 [Mana Leak](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### 3 (4)
-
-4 [Chromatic Lantern](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 
-
-##### 4 (12)
-
-4 [Cosi's Ravager](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCosi%5D+%5BRavager%5D) 4 [Life and Limb](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 4 [Aetherize](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherize%5D) 
-
-##### 5 (8)
-
-4 [Xenograft](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BXenograft%5D) 4 [Parallel Thoughts](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BThoughts%5D) 
-
-##### 6 (4)
-
-4 [Realm Razer](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRealm%5D+%5BRazer%5D) 
-
-36 Cards 
-
-##### Common (16)
-
-2 [Forest](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Island](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Cosi's Ravager](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCosi%5D+%5BRavager%5D) 4 [Mana Leak](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Uncommon (16)
-
-4 [Jungle Shrine](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D) 4 [Seaside Citadel](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 4 [Vivid Creek](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 4 [Aetherize](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherize%5D) 
-
-##### Rare (28)
-
-4 [City of Brass](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Tunnel Ignus](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTunnel%5D+%5BIgnus%5D) 4 [Realm Razer](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRealm%5D+%5BRazer%5D) 4 [Life and Limb](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D) 4 [Xenograft](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BXenograft%5D) 4 [Parallel Thoughts](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BThoughts%5D) 4 [Chromatic Lantern](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)
-
-[Deal Another Hand](https://web.archive.org/web/20130624000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Xenograft)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cosi%27s+Ravager)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromatic+Lantern)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Parallel+Thoughts)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Parallel+Thoughts)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tunnel+Ignus)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jungle Shrine";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Seaside Citadel";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Creek";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tunnel Ignus";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Realm Razer";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cosi's Ravager";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Life and Limb";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Xenograft";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Parallel Thoughts";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Chromatic Lantern";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Aetherize";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="razin">
+<h2>Razin'</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTunnel%5D+%5BIgnus%5D">Tunnel Ignus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRealm%5D+%5BRazer%5D">Realm Razer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCosi%5D+%5BRavager%5D">Cosi's Ravager</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherize%5D">Aetherize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D">Chromatic Lantern</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Band%5D+%5BLimb%5D">Life and Limb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BXenograft%5D">Xenograft</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BThoughts%5D">Parallel Thoughts</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D">Jungle Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D">Seaside Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D">Vivid Creek</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
   
@@ -259,121 +208,66 @@ So, now that all the pieces are in place, let's go over it one more time.
 
 First, cast all the stuff, turning [Ley Druid](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ley+Druid) blue with [Thoughtlace](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtlace). Then tap the Swamp enchanted with [Dawn's Reflection](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn%27s+Reflection) for four red or blue mana. Untap it with [Ley Druid](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ley+Druid), and untap the [Deep-Slumber Titan](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep-Slumber+Titan)s with [Izzet Staticaster](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Staticaster). Tap the Titans to activate [Crackleburr](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackleburr)'s first ability and deal 3 damage to your opponent. Then use the remaining 2 mana to activate [Crackleburr](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackleburr)'s second ability, untapping [Izzet Staticaster](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Staticaster) and [Ley Druid](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ley+Druid) and returning [Memnite](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite) to your hand. Cast the [Memnite](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite) again, and now you're back where you started. Repeat as necessary until your opponent dies a crackly death.
 
-#### Cracklin'
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-2 [Deep-Slumber Titan](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Slumber%5D+%5BTitan%5D) 1 [Izzet Staticaster](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BStaticaster%5D) 1 [Crackleburr](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackleburr%5D) 1 [Ley Druid](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLey%5D+%5BDruid%5D) 1 [Memnite](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D) 
-
-##### Sorcery (16)
-
-4 [Diabolic Revelation](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BRevelation%5D) 4 [Mutilate](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 4 [Damnation](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Instant (2)
-
-1 [Boros Charm](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BCharm%5D) 1 [Thoughtlace](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtlace%5D) 
-
-##### Artifact (10)
-
-1 [Chromatic Lantern](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 4 [Extraplanar Lens](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 2 [Gauntlet of Power](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 2 [Wayfarer's Bauble](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 1 [Spellbook](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D) 
-
-##### Enchantment (2)
-
-1 [Dawn's Reflection](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5BReflection%5D) 1 [Mass Hysteria](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMass%5D+%5BHysteria%5D) 
-
-##### Land (24)
-
-4 [Cabal Coffers](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 20 [Swamp](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Blue (1)
-
-1 [Thoughtlace](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtlace%5D) 
-
-##### Black (16)
-
-4 [Diabolic Revelation](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BRevelation%5D) 4 [Mutilate](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 4 [Damnation](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Red (3)
-
-2 [Deep-Slumber Titan](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Slumber%5D+%5BTitan%5D) 1 [Mass Hysteria](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMass%5D+%5BHysteria%5D) 
-
-##### Green (2)
-
-1 [Ley Druid](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLey%5D+%5BDruid%5D) 1 [Dawn's Reflection](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5BReflection%5D) 
-
-##### Multi colored (3)
-
-1 [Izzet Staticaster](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BStaticaster%5D) 1 [Crackleburr](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackleburr%5D) 1 [Boros Charm](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BCharm%5D) 
-
-##### Colorless (35)
-
-4 [Cabal Coffers](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 20 [Swamp](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Memnite](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D) 1 [Chromatic Lantern](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 4 [Extraplanar Lens](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 2 [Gauntlet of Power](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 2 [Wayfarer's Bauble](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 1 [Spellbook](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-2 [Wayfarer's Bauble](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 1 [Thoughtlace](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtlace%5D) 1 [Mass Hysteria](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMass%5D+%5BHysteria%5D) 
-
-##### 2 (1)
-
-1 [Boros Charm](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BCharm%5D) 
-
-##### 3 (8)
-
-1 [Izzet Staticaster](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BStaticaster%5D) 1 [Crackleburr](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackleburr%5D) 1 [Ley Druid](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLey%5D+%5BDruid%5D) 1 [Chromatic Lantern](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 4 [Extraplanar Lens](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 
-
-##### 4 (15)
-
-2 [Deep-Slumber Titan](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Slumber%5D+%5BTitan%5D) 1 [Dawn's Reflection](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5BReflection%5D) 4 [Mutilate](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 4 [Damnation](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### 5 (6)
-
-4 [Diabolic Revelation](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BRevelation%5D) 2 [Gauntlet of Power](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 
-
-34 Cards 
-
-##### Common (23)
-
-20 [Swamp](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Dawn's Reflection](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5BReflection%5D) 2 [Wayfarer's Bauble](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Uncommon (13)
-
-4 [Cabal Coffers](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 1 [Izzet Staticaster](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BStaticaster%5D) 1 [Ley Druid](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLey%5D+%5BDruid%5D) 1 [Memnite](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D) 1 [Boros Charm](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BCharm%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 1 [Spellbook](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D) 
-
-##### Rare (18)
-
-2 [Deep-Slumber Titan](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Slumber%5D+%5BTitan%5D) 1 [Crackleburr](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackleburr%5D) 4 [Diabolic Revelation](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BRevelation%5D) 1 [Chromatic Lantern](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 4 [Extraplanar Lens](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 4 [Mutilate](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 1 [Thoughtlace](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtlace%5D) 1 [Mass Hysteria](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMass%5D+%5BHysteria%5D) 
-
-##### Mythic (6)
-
-2 [Gauntlet of Power](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 4 [Damnation](https://web.archive.org/web/20130624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Coffers)
-
-[Deal Another Hand](https://web.archive.org/web/20130624000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deep-Slumber+Titan)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Charm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mass+Hysteria)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Coffers)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wayfarer%27s+Bauble)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutilate)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Coffers";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Deep-Slumber Titan";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Izzet Staticaster";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Crackleburr";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Ley Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Memnite";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Boros Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dawn's Reflection";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Diabolic Revelation";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Chromatic Lantern";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Extraplanar Lens";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gauntlet of Power";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mutilate";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Damnation";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Thoughtlace";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Spellbook";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mass Hysteria";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="cracklin">
+<h2>Cracklin'</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Slumber%5D+%5BTitan%5D">Deep-Slumber Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BStaticaster%5D">Izzet Staticaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackleburr%5D">Crackleburr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLey%5D+%5BDruid%5D">Ley Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D">Memnite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BRevelation%5D">Diabolic Revelation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D">Mutilate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D">Damnation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BCharm%5D">Boros Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtlace%5D">Thoughtlace</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D">Chromatic Lantern</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D">Extraplanar Lens</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D">Gauntlet of Power</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D">Spellbook</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5BReflection%5D">Dawn's Reflection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMass%5D+%5BHysteria%5D">Mass Hysteria</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
   

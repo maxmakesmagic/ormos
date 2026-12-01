@@ -73,117 +73,76 @@ Follow all the action live from Bilbao, Spain, on [twitch.tv/magic](https://www.
 
 The *Rivals of Ixalan* gold flip cards have very strong effects if you manage to flip them. So far, we've already seen [Path of Mettle](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+of+Mettle) being played in aggressive red-white decks, and now we have this [Journey to Eternity](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journey+to+Eternity) deck that was played by DR\_OOM to a 5-0 finish on *Magic Online*:
 
-#### DR\_OOM's Journey to Eternity
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Liliana, Death's Majesty](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BDeath%5D+%5BMajesty%5D) 
-
-##### Creature (24)
-
-4 [Dusk Legion Zealot](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 2 [Gonti, Lord of Luxury](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGonti,%5D+%5BLord%5D+%5Bof%5D+%5BLuxury%5D) 4 [Jadelight Ranger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 3 [Kitesail Freebooter](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D) 2 [Noxious Gearhulk](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGearhulk%5D) 3 [Ravenous Chupacabra](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BChupacabra%5D) 1 [Rhonas the Indomitable](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhonas%5D+%5Bthe%5D+%5BIndomitable%5D) 2 [Scrapheap Scrounger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 2 [Thrashing Brontodon](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D) 1 [Yahenni, Undying Partisan](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYahenni,%5D+%5BUndying%5D+%5BPartisan%5D) 
-
-##### Instant (4)
-
-4 [Fatal Push](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 
-
-##### Enchantment (3)
-
-3 [Journey to Eternity](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bto%5D+%5BEternity%5D) 
-
-##### Land (25)
-
-1 [Arch of Orazca](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArch%5D+%5Bof%5D+%5BOrazca%5D) 4 [Blooming Marsh](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 6 [Forest](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Hashep Oasis](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHashep%5D+%5BOasis%5D) 2 [Ifnir Deadlands](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIfnir%5D+%5BDeadlands%5D) 2 [Scavenger Grounds](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenger%5D+%5BGrounds%5D) 8 [Swamp](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Kitesail Freebooter](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D) 2 [Thrashing Brontodon](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D) 3 [Prowling Serpopard](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BSerpopard%5D) 2 [Moment of Craving](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BCraving%5D) 1 [Heroic Intervention](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroic%5D+%5BIntervention%5D) 2 [Bontu's Last Reckoning](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBontu%5D+%5BLast%5D+%5BReckoning%5D) 2 [Carnage Tyrant](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BTyrant%5D) 2 [Duress](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Black (30)
-
-4 [Dusk Legion Zealot](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 4 [Fatal Push](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 2 [Gonti, Lord of Luxury](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGonti,%5D+%5BLord%5D+%5Bof%5D+%5BLuxury%5D) 4 [Kitesail Freebooter](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D) 4 [Liliana, Death's Majesty](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BDeath%5D+%5BMajesty%5D) 2 [Noxious Gearhulk](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGearhulk%5D) 3 [Ravenous Chupacabra](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BChupacabra%5D) 1 [Yahenni, Undying Partisan](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYahenni,%5D+%5BUndying%5D+%5BPartisan%5D) 2 [Moment of Craving](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BCraving%5D) 2 [Bontu's Last Reckoning](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBontu%5D+%5BLast%5D+%5BReckoning%5D) 2 [Duress](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Green (15)
-
-4 [Jadelight Ranger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 1 [Rhonas the Indomitable](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhonas%5D+%5Bthe%5D+%5BIndomitable%5D) 4 [Thrashing Brontodon](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D) 3 [Prowling Serpopard](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BSerpopard%5D) 1 [Heroic Intervention](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroic%5D+%5BIntervention%5D) 2 [Carnage Tyrant](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BTyrant%5D) 
-
-##### Multi colored (3)
-
-3 [Journey to Eternity](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bto%5D+%5BEternity%5D) 
-
-##### Colorless (27)
-
-1 [Arch of Orazca](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArch%5D+%5Bof%5D+%5BOrazca%5D) 4 [Blooming Marsh](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 6 [Forest](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Hashep Oasis](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHashep%5D+%5BOasis%5D) 2 [Ifnir Deadlands](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIfnir%5D+%5BDeadlands%5D) 2 [Scavenger Grounds](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenger%5D+%5BGrounds%5D) 2 [Scrapheap Scrounger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 8 [Swamp](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-75 Cards 
-
-##### 1 (6)
-
-4 [Fatal Push](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 2 [Duress](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### 2 (13)
-
-4 [Dusk Legion Zealot](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 4 [Kitesail Freebooter](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D) 2 [Scrapheap Scrounger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 2 [Moment of Craving](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BCraving%5D) 1 [Heroic Intervention](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroic%5D+%5BIntervention%5D) 
-
-##### 3 (18)
-
-3 [Journey to Eternity](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bto%5D+%5BEternity%5D) 4 [Jadelight Ranger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 1 [Rhonas the Indomitable](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhonas%5D+%5Bthe%5D+%5BIndomitable%5D) 4 [Thrashing Brontodon](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D) 1 [Yahenni, Undying Partisan](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYahenni,%5D+%5BUndying%5D+%5BPartisan%5D) 3 [Prowling Serpopard](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BSerpopard%5D) 2 [Bontu's Last Reckoning](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBontu%5D+%5BLast%5D+%5BReckoning%5D) 
-
-##### 4 (5)
-
-2 [Gonti, Lord of Luxury](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGonti,%5D+%5BLord%5D+%5Bof%5D+%5BLuxury%5D) 3 [Ravenous Chupacabra](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BChupacabra%5D) 
-
-##### 5 (4)
-
-4 [Liliana, Death's Majesty](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BDeath%5D+%5BMajesty%5D) 
-
-##### 6 (4)
-
-2 [Noxious Gearhulk](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGearhulk%5D) 2 [Carnage Tyrant](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BTyrant%5D) 
-
-50 Cards 
-
-##### Common (23)
-
-1 [Arch of Orazca](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArch%5D+%5Bof%5D+%5BOrazca%5D) 4 [Dusk Legion Zealot](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 6 [Forest](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Moment of Craving](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BCraving%5D) 2 [Duress](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Uncommon (19)
-
-4 [Fatal Push](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 2 [Hashep Oasis](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHashep%5D+%5BOasis%5D) 2 [Ifnir Deadlands](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIfnir%5D+%5BDeadlands%5D) 4 [Kitesail Freebooter](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D) 3 [Ravenous Chupacabra](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BChupacabra%5D) 4 [Thrashing Brontodon](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D) 
-
-##### Rare (24)
-
-3 [Journey to Eternity](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bto%5D+%5BEternity%5D) 4 [Blooming Marsh](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 2 [Gonti, Lord of Luxury](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGonti,%5D+%5BLord%5D+%5Bof%5D+%5BLuxury%5D) 4 [Jadelight Ranger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 2 [Scavenger Grounds](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenger%5D+%5BGrounds%5D) 2 [Scrapheap Scrounger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 1 [Yahenni, Undying Partisan](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYahenni,%5D+%5BUndying%5D+%5BPartisan%5D) 3 [Prowling Serpopard](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BSerpopard%5D) 1 [Heroic Intervention](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroic%5D+%5BIntervention%5D) 2 [Bontu's Last Reckoning](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBontu%5D+%5BLast%5D+%5BReckoning%5D) 
-
-##### Mythic (9)
-
-4 [Liliana, Death's Majesty](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BDeath%5D+%5BMajesty%5D) 2 [Noxious Gearhulk](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGearhulk%5D) 1 [Rhonas the Indomitable](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhonas%5D+%5Bthe%5D+%5BIndomitable%5D) 2 [Carnage Tyrant](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BTyrant%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Journey+to+Eternity)
-
-[Deal Another Hand](https://web.archive.org/web/20180202000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Journey+to+Eternity)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitesail+Freebooter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fatal+Push)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liliana%2C+Death%27s+Majesty)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rhonas+the+Indomitable)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fatal+Push)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dusk+Legion+Zealot)
-
-a:26:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Journey to Eternity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Arch of Orazca";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blooming Marsh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dusk Legion Zealot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Fatal Push";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Gonti, Lord of Luxury";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Hashep Oasis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ifnir Deadlands";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Jadelight Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kitesail Freebooter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Liliana, Death's Majesty";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Noxious Gearhulk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ravenous Chupacabra";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Rhonas the Indomitable";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scavenger Grounds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Scrapheap Scrounger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thrashing Brontodon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Yahenni, Undying Partisan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Prowling Serpopard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Moment of Craving";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Heroic Intervention";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Bontu's Last Reckoning";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Carnage Tyrant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="dr_ooms_journey_to_eternity">
+<h2>DR_OOM's Journey to Eternity</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BDeath%5D+%5BMajesty%5D">Liliana, Death's Majesty</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D">Dusk Legion Zealot</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGonti,%5D+%5BLord%5D+%5Bof%5D+%5BLuxury%5D">Gonti, Lord of Luxury</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D">Jadelight Ranger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D">Kitesail Freebooter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGearhulk%5D">Noxious Gearhulk</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BChupacabra%5D">Ravenous Chupacabra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhonas%5D+%5Bthe%5D+%5BIndomitable%5D">Rhonas the Indomitable</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D">Scrapheap Scrounger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D">Thrashing Brontodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYahenni,%5D+%5BUndying%5D+%5BPartisan%5D">Yahenni, Undying Partisan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D">Fatal Push</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bto%5D+%5BEternity%5D">Journey to Eternity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArch%5D+%5Bof%5D+%5BOrazca%5D">Arch of Orazca</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D">Blooming Marsh</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHashep%5D+%5BOasis%5D">Hashep Oasis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIfnir%5D+%5BDeadlands%5D">Ifnir Deadlands</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenger%5D+%5BGrounds%5D">Scavenger Grounds</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D">Kitesail Freebooter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D">Thrashing Brontodon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BSerpopard%5D">Prowling Serpopard</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BCraving%5D">Moment of Craving</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroic%5D+%5BIntervention%5D">Heroic Intervention</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBontu%5D+%5BLast%5D+%5BReckoning%5D">Bontu's Last Reckoning</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BTyrant%5D">Carnage Tyrant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 This deck is very interesting, but seems to be a little too all-over-the-place for me. It's hard to imagine that [Scrapheap Scrounger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger), [Rhonas the Indomitable](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhonas+the+Indomitable), and [Journey to Eternity](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journey+to+Eternity) belong in the same deck. What I would do is streamline it a bit more, and turn it into more of a value deck with fewer aggressive components.
 
@@ -201,212 +160,101 @@ Once Journey flips, it becomes very hard to lose a long game. Your creatures bec
 
 Past that, I think we should probably just streamline the deck and play four of most cards that are good, including Journey itself. This is how I'd build it:
 
-#### PVDDR's Journey to Eternity
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Liliana, Death's Majesty](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BDeath%5D+%5BMajesty%5D) 
-
-##### Creature (25)
-
-4 [Dusk Legion Zealot](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 4 [Kitesail Freebooter](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D) 4 [Thrashing Brontodon](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D) 4 [Jadelight Ranger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 4 [Ravenous Chupacabra](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BChupacabra%5D) 3 [Gonti, Lord of Luxury](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGonti,%5D+%5BLord%5D+%5Bof%5D+%5BLuxury%5D) 2 [Noxious Gearhulk](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGearhulk%5D) 
-
-##### Instant (4)
-
-4 [Fatal Push](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 
-
-##### Enchantment (4)
-
-4 [Journey to Eternity](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bto%5D+%5BEternity%5D) 
-
-##### Land (24)
-
-2 [Ifnir Deadlands](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIfnir%5D+%5BDeadlands%5D) 4 [Blooming Marsh](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 3 [Foul Orchard](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoul%5D+%5BOrchard%5D) 10 [Forest](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Swamp](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (24)
-
-4 [Dusk Legion Zealot](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 4 [Kitesail Freebooter](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D) 4 [Ravenous Chupacabra](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BChupacabra%5D) 3 [Gonti, Lord of Luxury](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGonti,%5D+%5BLord%5D+%5Bof%5D+%5BLuxury%5D) 2 [Noxious Gearhulk](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGearhulk%5D) 3 [Liliana, Death's Majesty](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BDeath%5D+%5BMajesty%5D) 4 [Fatal Push](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 
-
-##### Green (8)
-
-4 [Thrashing Brontodon](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D) 4 [Jadelight Ranger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 
-
-##### Multi colored (4)
-
-4 [Journey to Eternity](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bto%5D+%5BEternity%5D) 
-
-##### Colorless (24)
-
-2 [Ifnir Deadlands](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIfnir%5D+%5BDeadlands%5D) 4 [Blooming Marsh](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 3 [Foul Orchard](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoul%5D+%5BOrchard%5D) 10 [Forest](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Swamp](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Fatal Push](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 
-
-##### 2 (8)
-
-4 [Dusk Legion Zealot](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 4 [Kitesail Freebooter](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D) 
-
-##### 3 (12)
-
-4 [Journey to Eternity](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bto%5D+%5BEternity%5D) 4 [Thrashing Brontodon](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D) 4 [Jadelight Ranger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 
-
-##### 4 (7)
-
-4 [Ravenous Chupacabra](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BChupacabra%5D) 3 [Gonti, Lord of Luxury](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGonti,%5D+%5BLord%5D+%5Bof%5D+%5BLuxury%5D) 
-
-##### 5 (3)
-
-3 [Liliana, Death's Majesty](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BDeath%5D+%5BMajesty%5D) 
-
-##### 6 (2)
-
-2 [Noxious Gearhulk](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGearhulk%5D) 
-
-36 Cards 
-
-##### Common (19)
-
-4 [Dusk Legion Zealot](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 10 [Forest](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Swamp](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (21)
-
-4 [Kitesail Freebooter](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D) 4 [Thrashing Brontodon](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D) 4 [Ravenous Chupacabra](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BChupacabra%5D) 4 [Fatal Push](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 2 [Ifnir Deadlands](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIfnir%5D+%5BDeadlands%5D) 3 [Foul Orchard](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoul%5D+%5BOrchard%5D) 
-
-##### Rare (15)
-
-4 [Journey to Eternity](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bto%5D+%5BEternity%5D) 4 [Jadelight Ranger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 3 [Gonti, Lord of Luxury](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGonti,%5D+%5BLord%5D+%5Bof%5D+%5BLuxury%5D) 4 [Blooming Marsh](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 
-
-##### Mythic (5)
-
-2 [Noxious Gearhulk](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGearhulk%5D) 3 [Liliana, Death's Majesty](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BDeath%5D+%5BMajesty%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Journey+to+Eternity)
-
-[Deal Another Hand](https://web.archive.org/web/20180202000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gonti%2C+Lord+of+Luxury)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Foul+Orchard)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Journey+to+Eternity)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitesail+Freebooter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ifnir+Deadlands)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dusk+Legion+Zealot)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Journey to Eternity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dusk Legion Zealot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kitesail Freebooter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thrashing Brontodon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Jadelight Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ravenous Chupacabra";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Gonti, Lord of Luxury";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Noxious Gearhulk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Liliana, Death's Majesty";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Fatal Push";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ifnir Deadlands";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blooming Marsh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Foul Orchard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}} 
+<section class="archive-deck" data-deck id="pvddrs_journey_to_eternity">
+<h2>PVDDR's Journey to Eternity</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BDeath%5D+%5BMajesty%5D">Liliana, Death's Majesty</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D">Dusk Legion Zealot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D">Kitesail Freebooter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D">Thrashing Brontodon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D">Jadelight Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BChupacabra%5D">Ravenous Chupacabra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGonti,%5D+%5BLord%5D+%5Bof%5D+%5BLuxury%5D">Gonti, Lord of Luxury</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGearhulk%5D">Noxious Gearhulk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D">Fatal Push</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bto%5D+%5BEternity%5D">Journey to Eternity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIfnir%5D+%5BDeadlands%5D">Ifnir Deadlands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D">Blooming Marsh</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoul%5D+%5BOrchard%5D">Foul Orchard</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Another possibility is [Walking Ballista](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista). It doesn't work very well with Liliana or Atzal, since it dies if you try to bring it back, but it also makes it really easy to flip Journey, since it can sacrifice itself at will. Once we have Ballistas, you might move to a small +1/+1 counters subtheme with [Winding Constrictor](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor). [Jadelight Ranger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jadelight+Ranger) is particularly good with it, and can become a 6/5 on turn three if you hit a nonland. I would try something like this:
 
-#### PVDDR's Journey Ballista
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-4 [Walking Ballista](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D) 4 [Dusk Legion Zealot](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 3 [Kitesail Freebooter](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D) 4 [Thrashing Brontodon](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D) 4 [Jadelight Ranger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 4 [Ravenous Chupacabra](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BChupacabra%5D) 3 [Winding Constrictor](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinding%5D+%5BConstrictor%5D) 3 [Verdurous Gearhulk](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdurous%5D+%5BGearhulk%5D) 
-
-##### Instant (4)
-
-4 [Fatal Push](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 
-
-##### Enchantment (4)
-
-4 [Journey to Eternity](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bto%5D+%5BEternity%5D) 
-
-##### Land (24)
-
-2 [Ifnir Deadlands](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIfnir%5D+%5BDeadlands%5D) 4 [Blooming Marsh](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 3 [Foul Orchard](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoul%5D+%5BOrchard%5D) 10 [Forest](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Swamp](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-61 Cards 
-
-##### Black (15)
-
-4 [Dusk Legion Zealot](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 3 [Kitesail Freebooter](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D) 4 [Ravenous Chupacabra](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BChupacabra%5D) 4 [Fatal Push](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 
-
-##### Green (11)
-
-4 [Thrashing Brontodon](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D) 4 [Jadelight Ranger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 3 [Verdurous Gearhulk](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdurous%5D+%5BGearhulk%5D) 
-
-##### Multi colored (7)
-
-3 [Winding Constrictor](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinding%5D+%5BConstrictor%5D) 4 [Journey to Eternity](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bto%5D+%5BEternity%5D) 
-
-##### Colorless (28)
-
-4 [Walking Ballista](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D) 2 [Ifnir Deadlands](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIfnir%5D+%5BDeadlands%5D) 4 [Blooming Marsh](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 3 [Foul Orchard](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoul%5D+%5BOrchard%5D) 10 [Forest](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Swamp](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-61 Cards 
-
-##### 1 (4)
-
-4 [Fatal Push](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 
-
-##### 2 (10)
-
-4 [Dusk Legion Zealot](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 3 [Kitesail Freebooter](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D) 3 [Winding Constrictor](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinding%5D+%5BConstrictor%5D) 
-
-##### 3 (12)
-
-4 [Thrashing Brontodon](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D) 4 [Jadelight Ranger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 4 [Journey to Eternity](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bto%5D+%5BEternity%5D) 
-
-##### 4 (4)
-
-4 [Ravenous Chupacabra](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BChupacabra%5D) 
-
-##### 5 (3)
-
-3 [Verdurous Gearhulk](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdurous%5D+%5BGearhulk%5D) 
-
-33 Cards 
-
-##### Common (19)
-
-4 [Dusk Legion Zealot](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 10 [Forest](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Swamp](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (23)
-
-3 [Kitesail Freebooter](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D) 4 [Thrashing Brontodon](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D) 4 [Ravenous Chupacabra](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BChupacabra%5D) 3 [Winding Constrictor](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinding%5D+%5BConstrictor%5D) 4 [Fatal Push](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 2 [Ifnir Deadlands](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIfnir%5D+%5BDeadlands%5D) 3 [Foul Orchard](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoul%5D+%5BOrchard%5D) 
-
-##### Rare (16)
-
-4 [Walking Ballista](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D) 4 [Jadelight Ranger](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 4 [Journey to Eternity](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bto%5D+%5BEternity%5D) 4 [Blooming Marsh](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 
-
-##### Mythic (3)
-
-3 [Verdurous Gearhulk](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdurous%5D+%5BGearhulk%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Walking+Ballista)
-
-[Deal Another Hand](https://web.archive.org/web/20180202000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdurous+Gearhulk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdurous+Gearhulk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Chupacabra)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Walking+Ballista)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Walking Ballista";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dusk Legion Zealot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kitesail Freebooter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thrashing Brontodon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Jadelight Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ravenous Chupacabra";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Winding Constrictor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Verdurous Gearhulk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Journey to Eternity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Fatal Push";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ifnir Deadlands";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blooming Marsh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Foul Orchard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}}
+<section class="archive-deck" data-deck id="pvddrs_journey_ballista">
+<h2>PVDDR's Journey Ballista</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D">Walking Ballista</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D">Dusk Legion Zealot</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitesail%5D+%5BFreebooter%5D">Kitesail Freebooter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BBrontodon%5D">Thrashing Brontodon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D">Jadelight Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BChupacabra%5D">Ravenous Chupacabra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinding%5D+%5BConstrictor%5D">Winding Constrictor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdurous%5D+%5BGearhulk%5D">Verdurous Gearhulk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D">Fatal Push</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bto%5D+%5BEternity%5D">Journey to Eternity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIfnir%5D+%5BDeadlands%5D">Ifnir Deadlands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D">Blooming Marsh</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoul%5D+%5BOrchard%5D">Foul Orchard</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

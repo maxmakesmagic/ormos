@@ -86,111 +86,65 @@ Why stop at doubling up your Planeswalkers when you can infinitize your Planeswa
 
 Let's have a look:
 
-#### Raymond Veenis's RUG Veil
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140819000000/http://magic.wizards.com/en/decklist/deck-list-166a4345f1b7024a67d18c41b2bdc2c5.txt?n=Raymond%20Veenis%27s%20RUG%20Veil)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Planeswalker (14)
-
-3 [Jace, Architect of Thought](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2BArchitect%2Bof%2BThought)4 [Ral Zarek](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ral%2BZarek)4 [Nissa, Worldwaker](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker)3 [Xenagos, the Reveler](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)
-
-##### Creature (11)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)3 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)
-
-##### Sorcery (6)
-
-4 [Mizzium Mortars](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)2 [Divination](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divination)
-
-##### Instant (2)
-
-2 [Lightning Strike](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike)
-
-##### Artifact (3)
-
-3 [The Chain Veil](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=The%2BChain%2BVeil)
-
-##### Land (24)
-
-4 [Breeding Pool](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Breeding%2BPool)4 [Stomping Ground](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)4 [Temple of Abandon](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BAbandon)4 [Forest](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)4 [Temple of Mystery](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMystery)2 [Yavimaya Coast](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Yavimaya%2BCoast)1 [Temple of Epiphany](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BEpiphany)1 [Shivan Reef](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shivan%2BReef)
-
-60 Cards
-
-##### Blue (5)
-
-3 [Jace, Architect of Thought](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2BArchitect%2Bof%2BThought)2 [Divination](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divination)
-
-##### Red (6)
-
-4 [Mizzium Mortars](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)2 [Lightning Strike](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike)
-
-##### Green (15)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)3 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)4 [Nissa, Worldwaker](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker)
-
-##### Multi colored (7)
-
-4 [Ral Zarek](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ral%2BZarek)3 [Xenagos, the Reveler](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)
-
-##### Colorless (27)
-
-3 [The Chain Veil](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=The%2BChain%2BVeil)4 [Breeding Pool](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Breeding%2BPool)4 [Stomping Ground](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)4 [Temple of Abandon](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BAbandon)4 [Forest](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)4 [Temple of Mystery](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMystery)2 [Yavimaya Coast](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Yavimaya%2BCoast)1 [Temple of Epiphany](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BEpiphany)1 [Shivan Reef](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shivan%2BReef)
-
-60 Cards
-
-##### 1 (3)
-
-3 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)
-
-##### 2 (10)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Mizzium Mortars](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)2 [Lightning Strike](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike)
-
-##### 3 (6)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)2 [Divination](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divination)
-
-##### 4 (13)
-
-3 [Jace, Architect of Thought](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2BArchitect%2Bof%2BThought)4 [Ral Zarek](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ral%2BZarek)3 [The Chain Veil](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=The%2BChain%2BVeil)3 [Xenagos, the Reveler](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)
-
-##### 5 (4)
-
-4 [Nissa, Worldwaker](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker)
-
-36 Cards
-
-##### Common (11)
-
-3 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)2 [Lightning Strike](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike)2 [Divination](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divination)4 [Forest](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)
-
-##### Rare (32)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)4 [Mizzium Mortars](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)4 [Breeding Pool](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Breeding%2BPool)4 [Stomping Ground](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)4 [Temple of Abandon](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BAbandon)4 [Temple of Mystery](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMystery)2 [Yavimaya Coast](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Yavimaya%2BCoast)1 [Temple of Epiphany](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BEpiphany)1 [Shivan Reef](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shivan%2BReef)
-
-##### Mythic (17)
-
-3 [Jace, Architect of Thought](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2BArchitect%2Bof%2BThought)4 [Ral Zarek](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ral%2BZarek)3 [The Chain Veil](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=The%2BChain%2BVeil)4 [Nissa, Worldwaker](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker)3 [Xenagos, the Reveler](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)
-
-[Deal Another Hand](https://web.archive.org/web/20140819000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Chain+Veil)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Courser+of+Kruphix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Xenagos%2C+the+Reveler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ral+Zarek)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Abandon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ral+Zarek)
+<section class="archive-deck" data-deck id="raymond_veeniss_rug_veil">
+<h2>Raymond Veenis's RUG Veil</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (14)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Jace%252C%2BArchitect%2Bof%2BThought">Jace, Architect of Thought</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ral%2BZarek">Ral Zarek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nissa%252C%2BWorldwaker">Nissa, Worldwaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Xenagos%252C%2Bthe%2BReveler">Xenagos, the Reveler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sylvan%2BCaryatid">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Courser%2Bof%2BKruphix">Courser of Kruphix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elvish%2BMystic">Elvish Mystic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mizzium%2BMortars">Mizzium Mortars</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Divination">Divination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lightning%2BStrike">Lightning Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=The%2BChain%2BVeil">The Chain Veil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Breeding%2BPool">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stomping%2BGround">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BAbandon">Temple of Abandon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BMystery">Temple of Mystery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Yavimaya%2BCoast">Yavimaya Coast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BEpiphany">Temple of Epiphany</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Shivan%2BReef">Shivan Reef</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Some games, you'll just smoosh them under the heel of your Planeswalker army. But others, there's a bit of a combo you can pull off.
 
@@ -222,111 +176,58 @@ I'll note that I think it's tempting to fit [Ajani Steadfast](https://web.archiv
 
 Go ahead and give it a try!
 
-#### Gavin Verhey's Temur (GUR) Planeswalkers
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140819000000/http://magic.wizards.com/en/decklist/deck-list-46ec8057b8d7afa1a2b79b2ffc9ff9ad.txt?n=Gavin%20Verhey%27s%20Temur%20%28GUR%29%20Planeswalkers)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Planeswalker (14)
-
-2 [Jace, Architect of Thought](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2BArchitect%2Bof%2BThought)1 [Kiora, the Crashing Wave](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%252C%2Bthe%2BCrashing%2BWave)4 [Ral Zarek](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ral%2BZarek)4 [Nissa, Worldwaker](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker)3 [Xenagos, the Reveler](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)
-
-##### Creature (15)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)3 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)4 [Kiora's Follower](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%2527s%2BFollower)
-
-##### Sorcery (4)
-
-4 [Mizzium Mortars](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)
-
-##### Artifact (3)
-
-3 [The Chain Veil](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=The%2BChain%2BVeil)
-
-##### Land (24)
-
-4 [Breeding Pool](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Breeding%2BPool)4 [Stomping Ground](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)4 [Temple of Abandon](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BAbandon)5 [Forest](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)4 [Temple of Mystery](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMystery)3 [Shivan Reef](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shivan%2BReef)
-
-60 Cards
-
-##### Blue (2)
-
-2 [Jace, Architect of Thought](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2BArchitect%2Bof%2BThought)
-
-##### Red (4)
-
-4 [Mizzium Mortars](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)
-
-##### Green (15)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)3 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)4 [Nissa, Worldwaker](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker)
-
-##### Multi colored (12)
-
-4 [Kiora's Follower](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%2527s%2BFollower)1 [Kiora, the Crashing Wave](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%252C%2Bthe%2BCrashing%2BWave)4 [Ral Zarek](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ral%2BZarek)3 [Xenagos, the Reveler](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)
-
-##### Colorless (27)
-
-3 [The Chain Veil](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=The%2BChain%2BVeil)4 [Breeding Pool](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Breeding%2BPool)4 [Stomping Ground](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)4 [Temple of Abandon](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BAbandon)5 [Forest](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)4 [Temple of Mystery](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMystery)3 [Shivan Reef](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shivan%2BReef)
-
-60 Cards
-
-##### 1 (3)
-
-3 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)
-
-##### 2 (12)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Kiora's Follower](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%2527s%2BFollower)4 [Mizzium Mortars](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)
-
-##### 3 (4)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)
-
-##### 4 (13)
-
-2 [Jace, Architect of Thought](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2BArchitect%2Bof%2BThought)1 [Kiora, the Crashing Wave](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%252C%2Bthe%2BCrashing%2BWave)4 [Ral Zarek](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ral%2BZarek)3 [The Chain Veil](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=The%2BChain%2BVeil)3 [Xenagos, the Reveler](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)
-
-##### 5 (4)
-
-4 [Nissa, Worldwaker](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker)
-
-36 Cards
-
-##### Common (8)
-
-3 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)5 [Forest](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)
-
-##### Uncommon (4)
-
-4 [Kiora's Follower](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%2527s%2BFollower)
-
-##### Rare (31)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)4 [Mizzium Mortars](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)4 [Breeding Pool](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Breeding%2BPool)4 [Stomping Ground](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)4 [Temple of Abandon](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BAbandon)4 [Temple of Mystery](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMystery)3 [Shivan Reef](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shivan%2BReef)
-
-##### Mythic (17)
-
-2 [Jace, Architect of Thought](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2BArchitect%2Bof%2BThought)1 [Kiora, the Crashing Wave](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%252C%2Bthe%2BCrashing%2BWave)4 [Ral Zarek](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ral%2BZarek)3 [The Chain Veil](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=The%2BChain%2BVeil)4 [Nissa, Worldwaker](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker)3 [Xenagos, the Reveler](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)
-
-[Deal Another Hand](https://web.archive.org/web/20140819000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Xenagos%2C+the+Reveler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Chain+Veil)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ral+Zarek)
+<section class="archive-deck" data-deck id="gavin_verheys_temur_gur_planeswalkers">
+<h2>Gavin Verhey's Temur (GUR) Planeswalkers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (14)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Jace%252C%2BArchitect%2Bof%2BThought">Jace, Architect of Thought</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kiora%252C%2Bthe%2BCrashing%2BWave">Kiora, the Crashing Wave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ral%2BZarek">Ral Zarek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nissa%252C%2BWorldwaker">Nissa, Worldwaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Xenagos%252C%2Bthe%2BReveler">Xenagos, the Reveler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sylvan%2BCaryatid">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Courser%2Bof%2BKruphix">Courser of Kruphix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elvish%2BMystic">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kiora%2527s%2BFollower">Kiora's Follower</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mizzium%2BMortars">Mizzium Mortars</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=The%2BChain%2BVeil">The Chain Veil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Breeding%2BPool">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stomping%2BGround">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BAbandon">Temple of Abandon</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BMystery">Temple of Mystery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Shivan%2BReef">Shivan Reef</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Grave Enchantments
 
@@ -338,99 +239,53 @@ The trick to making this card work, of course, is including enough enchantments 
 
 Let's take a look:
 
-#### Jonathan Berg's Strength From the Fallen
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140819000000/http://magic.wizards.com/en/decklist/deck-list-bfc3f22827f8ee5df7a42e58cd23818c.txt?n=Jonathan%20Berg%27s%20Strength%20From%20the%20Fallen)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)4 [Voyaging Satyr](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voyaging%2BSatyr)4 [Satyr Wayfinder](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BWayfinder)2 [Brain Maggot](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot)2 [Nyx Weaver](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nyx%2BWeaver)4 [Nighthowler](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nighthowler)1 [Pharika, God of Affliction](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pharika%252C%2BGod%2Bof%2BAffliction)4 [Eidolon of Blossoms](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BBlossoms)2 [Nylea, God of the Hunt](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nylea%252C%2BGod%2Bof%2Bthe%2BHunt)
-
-##### Sorcery (8)
-
-4 [Commune with the Gods](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Commune%2Bwith%2Bthe%2BGods)4 [Kruphix's Insight](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kruphix%2527s%2BInsight)
-
-##### Enchantment (4)
-
-4 [Strength from the Fallen](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Strength%2Bfrom%2Bthe%2BFallen)
-
-##### Land (21)
-
-4 [Llanowar Wastes](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BWastes)4 [Temple of Malady](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMalady)6 [Forest](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)4 [Swamp](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)3 [Mutavault](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)
-
-60 Cards
-
-##### Black (6)
-
-2 [Brain Maggot](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot)4 [Nighthowler](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nighthowler)
-
-##### Green (30)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)4 [Voyaging Satyr](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voyaging%2BSatyr)4 [Satyr Wayfinder](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BWayfinder)4 [Eidolon of Blossoms](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BBlossoms)2 [Nylea, God of the Hunt](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nylea%252C%2BGod%2Bof%2Bthe%2BHunt)4 [Commune with the Gods](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Commune%2Bwith%2Bthe%2BGods)4 [Kruphix's Insight](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kruphix%2527s%2BInsight)4 [Strength from the Fallen](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Strength%2Bfrom%2Bthe%2BFallen)
-
-##### Multi colored (3)
-
-2 [Nyx Weaver](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nyx%2BWeaver)1 [Pharika, God of Affliction](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pharika%252C%2BGod%2Bof%2BAffliction)
-
-##### Colorless (21)
-
-4 [Llanowar Wastes](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BWastes)4 [Temple of Malady](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMalady)6 [Forest](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)4 [Swamp](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)3 [Mutavault](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)
-
-60 Cards
-
-##### 1 (4)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)
-
-##### 2 (18)
-
-4 [Voyaging Satyr](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voyaging%2BSatyr)4 [Satyr Wayfinder](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BWayfinder)2 [Brain Maggot](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot)4 [Commune with the Gods](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Commune%2Bwith%2Bthe%2BGods)4 [Strength from the Fallen](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Strength%2Bfrom%2Bthe%2BFallen)
-
-##### 3 (11)
-
-2 [Nyx Weaver](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nyx%2BWeaver)4 [Nighthowler](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nighthowler)1 [Pharika, God of Affliction](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pharika%252C%2BGod%2Bof%2BAffliction)4 [Kruphix's Insight](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kruphix%2527s%2BInsight)
-
-##### 4 (6)
-
-4 [Eidolon of Blossoms](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BBlossoms)2 [Nylea, God of the Hunt](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nylea%252C%2BGod%2Bof%2Bthe%2BHunt)
-
-39 Cards
-
-##### Common (30)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)4 [Voyaging Satyr](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voyaging%2BSatyr)4 [Satyr Wayfinder](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BWayfinder)4 [Commune with the Gods](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Commune%2Bwith%2Bthe%2BGods)4 [Kruphix's Insight](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kruphix%2527s%2BInsight)6 [Forest](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)4 [Swamp](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)
-
-##### Uncommon (8)
-
-2 [Brain Maggot](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot)2 [Nyx Weaver](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nyx%2BWeaver)4 [Strength from the Fallen](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Strength%2Bfrom%2Bthe%2BFallen)
-
-##### Rare (19)
-
-4 [Nighthowler](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nighthowler)4 [Eidolon of Blossoms](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BBlossoms)4 [Llanowar Wastes](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BWastes)4 [Temple of Malady](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMalady)3 [Mutavault](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)
-
-##### Mythic (3)
-
-1 [Pharika, God of Affliction](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pharika%252C%2BGod%2Bof%2BAffliction)2 [Nylea, God of the Hunt](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nylea%252C%2BGod%2Bof%2Bthe%2BHunt)
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-
-[Deal Another Hand](https://web.archive.org/web/20140819000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nighthowler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Satyr+Wayfinder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voyaging+Satyr)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kruphix%27s+Insight)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brain+Maggot)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nighthowler)
+<section class="archive-deck" data-deck id="jonathan_bergs_strength_from_the_fallen">
+<h2>Jonathan Berg's Strength From the Fallen</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elvish%2BMystic">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Voyaging%2BSatyr">Voyaging Satyr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Satyr%2BWayfinder">Satyr Wayfinder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brain%2BMaggot">Brain Maggot</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nyx%2BWeaver">Nyx Weaver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nighthowler">Nighthowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pharika%252C%2BGod%2Bof%2BAffliction">Pharika, God of Affliction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Eidolon%2Bof%2BBlossoms">Eidolon of Blossoms</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nylea%252C%2BGod%2Bof%2Bthe%2BHunt">Nylea, God of the Hunt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Commune%2Bwith%2Bthe%2BGods">Commune with the Gods</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kruphix%2527s%2BInsight">Kruphix's Insight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Strength%2Bfrom%2Bthe%2BFallen">Strength from the Fallen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Llanowar%2BWastes">Llanowar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BMalady">Temple of Malady</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mutavault">Mutavault</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Sure, you can do the more typical Standard graveyard thing of casting [Commune with the Gods](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+the+Gods) and Nighthowlering your opponents…but you can *also* just give your [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) +10/+10 with the Strength and kill an unsuspecting opponent!
 
@@ -484,107 +339,55 @@ Five colors can be tricky—but [Chromanticore](https://web.archive.org/web/2014
 
 Let's comb through a pretty interesting, enchantment-centric version sent in by Philippe Boulanger.
 
-#### Philippe Boulanger's Chromenchantress
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140819000000/http://magic.wizards.com/en/decklist/deck-list-b84d039186af59e8a8244b9380cf4ce5.txt?n=Philippe%20Boulanger%27s%20Chromenchantress)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)3 [Brain Maggot](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot)4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)4 [Eidolon of Blossoms](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BBlossoms)4 [Chromanticore](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chromanticore)2 [Doomwake Giant](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doomwake%2BGiant)
-
-##### Sorcery (3)
-
-3 [Kruphix's Insight](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kruphix%2527s%2BInsight)
-
-##### Enchantment (8)
-
-2 [Mana Bloom](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BBloom)3 [Banishing Light](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)3 [Detention Sphere](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Detention%2BSphere)
-
-##### Land (24)
-
-4 [Mana Confluence](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Temple Garden](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)4 [Overgrown Tomb](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb)2 [Godless Shrine](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine)2 [Temple of Silence](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)2 [Temple of Plenty](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BPlenty)4 [Forest](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)2 [Plains](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)
-
-60 Cards
-
-##### White (3)
-
-3 [Banishing Light](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)
-
-##### Black (5)
-
-3 [Brain Maggot](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot)2 [Doomwake Giant](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doomwake%2BGiant)
-
-##### Green (21)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)4 [Eidolon of Blossoms](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BBlossoms)2 [Mana Bloom](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BBloom)3 [Kruphix's Insight](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kruphix%2527s%2BInsight)
-
-##### Multi colored (7)
-
-4 [Chromanticore](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chromanticore)3 [Detention Sphere](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Detention%2BSphere)
-
-##### Colorless (24)
-
-4 [Mana Confluence](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Temple Garden](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)4 [Overgrown Tomb](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb)2 [Godless Shrine](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine)2 [Temple of Silence](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)2 [Temple of Plenty](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BPlenty)4 [Forest](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)2 [Plains](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)
-
-60 Cards
-
-##### 1 (6)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)2 [Mana Bloom](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BBloom)
-
-##### 2 (7)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)3 [Brain Maggot](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot)
-
-##### 3 (13)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)3 [Banishing Light](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)3 [Detention Sphere](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Detention%2BSphere)3 [Kruphix's Insight](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kruphix%2527s%2BInsight)
-
-##### 4 (4)
-
-4 [Eidolon of Blossoms](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BBlossoms)
-
-##### 5 (6)
-
-4 [Chromanticore](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chromanticore)2 [Doomwake Giant](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doomwake%2BGiant)
-
-36 Cards
-
-##### Common (13)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)3 [Kruphix's Insight](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kruphix%2527s%2BInsight)4 [Forest](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)2 [Plains](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)
-
-##### Uncommon (6)
-
-3 [Brain Maggot](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot)3 [Banishing Light](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)
-
-##### Rare (37)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)4 [Eidolon of Blossoms](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BBlossoms)2 [Doomwake Giant](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doomwake%2BGiant)2 [Mana Bloom](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BBloom)3 [Detention Sphere](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Detention%2BSphere)4 [Mana Confluence](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Temple Garden](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)4 [Overgrown Tomb](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb)2 [Godless Shrine](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine)2 [Temple of Silence](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)2 [Temple of Plenty](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BPlenty)
-
-##### Mythic (4)
-
-4 [Chromanticore](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chromanticore)
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-
-[Deal Another Hand](https://web.archive.org/web/20140819000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Plenty)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eidolon+of+Blossoms)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doomwake+Giant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Detention+Sphere)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Detention+Sphere)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Confluence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
+<section class="archive-deck" data-deck id="philippe_boulangers_chromenchantress">
+<h2>Philippe Boulanger's Chromenchantress</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elvish%2BMystic">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sylvan%2BCaryatid">Sylvan Caryatid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brain%2BMaggot">Brain Maggot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Courser%2Bof%2BKruphix">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Eidolon%2Bof%2BBlossoms">Eidolon of Blossoms</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Chromanticore">Chromanticore</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Doomwake%2BGiant">Doomwake Giant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kruphix%2527s%2BInsight">Kruphix's Insight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BBloom">Mana Bloom</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Banishing%2BLight">Banishing Light</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Detention%2BSphere">Detention Sphere</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BConfluence">Mana Confluence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2BGarden">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Overgrown%2BTomb">Overgrown Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Godless%2BShrine">Godless Shrine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BSilence">Temple of Silence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BPlenty">Temple of Plenty</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck uses some of the enchantment synergies featured in the last deck…but in an entirely different way! This deck goes big, using enchantments to pave the path there. And hey, if you happen to draw a card off your [Chromanticore](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromanticore), that's some value right there!
 
@@ -600,107 +403,55 @@ I always like having plenty of lands in these kinds of decks. You want to hit al
 
 With all of those tweaks made, that brings us to:
 
-#### Gavin Verhey's Five-Color Enchantments
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140819000000/http://magic.wizards.com/en/decklist/deck-list-9380a87a94a977e2c4e7217d02b00210.txt?n=Gavin%20Verhey%27s%20Five-Color%20Enchantments)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Brain Maggot](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot)4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)4 [Eidolon of Blossoms](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BBlossoms)4 [Chromanticore](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chromanticore)2 [Doomwake Giant](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doomwake%2BGiant)
-
-##### Sorcery (3)
-
-3 [Kruphix's Insight](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kruphix%2527s%2BInsight)
-
-##### Enchantment (10)
-
-4 [Mana Bloom](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BBloom)3 [Banishing Light](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)3 [Detention Sphere](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Detention%2BSphere)
-
-##### Land (25)
-
-4 [Mana Confluence](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Temple Garden](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)3 [Overgrown Tomb](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb)4 [Godless Shrine](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine)2 [Temple of Silence](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)1 [Temple of Enlightenment](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BEnlightenment)1 [Temple of Mystery](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMystery)3 [Temple of Plenty](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BPlenty)3 [Forest](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)
-
-60 Cards
-
-##### White (3)
-
-3 [Banishing Light](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)
-
-##### Black (6)
-
-4 [Brain Maggot](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot)2 [Doomwake Giant](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doomwake%2BGiant)
-
-##### Green (19)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)4 [Eidolon of Blossoms](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BBlossoms)4 [Mana Bloom](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BBloom)3 [Kruphix's Insight](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kruphix%2527s%2BInsight)
-
-##### Multi colored (7)
-
-4 [Chromanticore](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chromanticore)3 [Detention Sphere](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Detention%2BSphere)
-
-##### Colorless (25)
-
-4 [Mana Confluence](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Temple Garden](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)3 [Overgrown Tomb](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb)4 [Godless Shrine](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine)2 [Temple of Silence](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)1 [Temple of Enlightenment](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BEnlightenment)1 [Temple of Mystery](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMystery)3 [Temple of Plenty](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BPlenty)3 [Forest](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)
-
-60 Cards
-
-##### 1 (4)
-
-4 [Mana Bloom](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BBloom)
-
-##### 2 (8)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Brain Maggot](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot)
-
-##### 3 (13)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)3 [Banishing Light](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)3 [Detention Sphere](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Detention%2BSphere)3 [Kruphix's Insight](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kruphix%2527s%2BInsight)
-
-##### 4 (4)
-
-4 [Eidolon of Blossoms](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BBlossoms)
-
-##### 5 (6)
-
-4 [Chromanticore](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chromanticore)2 [Doomwake Giant](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doomwake%2BGiant)
-
-35 Cards
-
-##### Common (6)
-
-3 [Kruphix's Insight](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kruphix%2527s%2BInsight)3 [Forest](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)
-
-##### Uncommon (7)
-
-4 [Brain Maggot](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot)3 [Banishing Light](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)
-
-##### Rare (43)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Courser of Kruphix](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)4 [Eidolon of Blossoms](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BBlossoms)2 [Doomwake Giant](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doomwake%2BGiant)4 [Mana Bloom](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BBloom)3 [Detention Sphere](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Detention%2BSphere)4 [Mana Confluence](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Temple Garden](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)3 [Overgrown Tomb](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb)4 [Godless Shrine](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine)2 [Temple of Silence](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)1 [Temple of Enlightenment](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BEnlightenment)1 [Temple of Mystery](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMystery)3 [Temple of Plenty](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BPlenty)
-
-##### Mythic (4)
-
-4 [Chromanticore](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chromanticore)
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)
-
-[Deal Another Hand](https://web.archive.org/web/20140819000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Banishing+Light)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Courser+of+Kruphix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromanticore)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brain+Maggot)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kruphix%27s+Insight)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Confluence)
+<section class="archive-deck" data-deck id="gavin_verheys_five-color_enchantments">
+<h2>Gavin Verhey's Five-Color Enchantments</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sylvan%2BCaryatid">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brain%2BMaggot">Brain Maggot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Courser%2Bof%2BKruphix">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Eidolon%2Bof%2BBlossoms">Eidolon of Blossoms</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Chromanticore">Chromanticore</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Doomwake%2BGiant">Doomwake Giant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kruphix%2527s%2BInsight">Kruphix's Insight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BBloom">Mana Bloom</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Banishing%2BLight">Banishing Light</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Detention%2BSphere">Detention Sphere</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BConfluence">Mana Confluence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2BGarden">Temple Garden</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Overgrown%2BTomb">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Godless%2BShrine">Godless Shrine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BSilence">Temple of Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BEnlightenment">Temple of Enlightenment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BMystery">Temple of Mystery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BPlenty">Temple of Plenty</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 One Last Ravni-Hurrah!
 

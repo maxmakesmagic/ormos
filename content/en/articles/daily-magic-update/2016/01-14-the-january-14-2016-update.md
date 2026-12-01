@@ -162,108 +162,87 @@ People will tell you that our kind—the lovers of slow control—hate fun. But 
 
 Also, our fun may not extend to your fun.
 
-#### Duindael's 5-0 Pauper Teachings Control
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (1)
-
-1 [Twisted Abomination](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-##### Sorcery (5)
-
-3 [Chainer's Edict](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 2 [Evincar's Justice](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvincar%5D+%5BJustice%5D) 
-
-##### Instant (28)
-
-1 [Agony Warp](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 1 [Arcane Denial](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BDenial%5D) 1 [Capsize](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 1 [Condescend](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 4 [Counterspell](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 1 [Crypt Incursion](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D) 2 [Diabolic Edict](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 2 [Disfigure](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisfigure%5D) 1 [Doom Blade](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 1 [Echoing Decay](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 1 [Essence Scatter](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 1 [Exclude](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 4 [Mystical Teachings](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 1 [Prohibit](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProhibit%5D) 1 [Recoil](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 1 [Remove Soul](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemove%5D+%5BSoul%5D) 4 [Think Twice](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 
-
-##### Artifact (2)
-
-2 [Pristine Talisman](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPristine%5D+%5BTalisman%5D) 
-
-##### Enchantment (1)
-
-1 [Curse of the Bloody Tome](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BBloody%5D+%5BTome%5D) 
-
-##### Land (23)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 2 [Dimir Guildgate](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildgate%5D) 4 [Dismal Backwater](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismal%5D+%5BBackwater%5D) 7 [Island](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Radiant Fountain](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFountain%5D) 3 [Swamp](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Exclude](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 1 [Recoil](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 1 [Curse of the Bloody Tome](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BBloody%5D+%5BTome%5D) 1 [Dispel](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 1 [Duress](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Hydroblast](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 4 [Mulldrifter](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 4 [Sea Gate Oracle](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BOracle%5D) 1 [Waterfront Bouncer](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaterfront%5D+%5BBouncer%5D) 
-
-##### Blue (33)
-
-1 [Arcane Denial](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BDenial%5D) 1 [Capsize](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 1 [Condescend](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 4 [Counterspell](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 1 [Essence Scatter](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 2 [Exclude](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 4 [Mystical Teachings](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 1 [Prohibit](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProhibit%5D) 1 [Remove Soul](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemove%5D+%5BSoul%5D) 4 [Think Twice](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 2 [Curse of the Bloody Tome](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BBloody%5D+%5BTome%5D) 1 [Dispel](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 1 [Hydroblast](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 4 [Mulldrifter](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 4 [Sea Gate Oracle](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BOracle%5D) 1 [Waterfront Bouncer](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaterfront%5D+%5BBouncer%5D) 
-
-##### Black (14)
-
-1 [Twisted Abomination](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 3 [Chainer's Edict](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 2 [Evincar's Justice](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvincar%5D+%5BJustice%5D) 1 [Crypt Incursion](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D) 2 [Diabolic Edict](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 2 [Disfigure](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisfigure%5D) 1 [Doom Blade](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 1 [Echoing Decay](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 1 [Duress](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Multi colored (3)
-
-1 [Agony Warp](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 2 [Recoil](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 
-
-##### Colorless (25)
-
-2 [Pristine Talisman](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPristine%5D+%5BTalisman%5D) 4 [Dimir Aqueduct](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 2 [Dimir Guildgate](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildgate%5D) 4 [Dismal Backwater](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismal%5D+%5BBackwater%5D) 7 [Island](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Radiant Fountain](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFountain%5D) 3 [Swamp](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-75 Cards 
-
-##### 1 (6)
-
-1 [Condescend](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 2 [Disfigure](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisfigure%5D) 1 [Dispel](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 1 [Duress](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Hydroblast](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 
-
-##### 2 (21)
-
-3 [Chainer's Edict](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 1 [Agony Warp](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 1 [Arcane Denial](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BDenial%5D) 4 [Counterspell](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Diabolic Edict](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 1 [Doom Blade](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 1 [Echoing Decay](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 1 [Essence Scatter](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 1 [Prohibit](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProhibit%5D) 1 [Remove Soul](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemove%5D+%5BSoul%5D) 4 [Think Twice](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 1 [Waterfront Bouncer](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaterfront%5D+%5BBouncer%5D) 
-
-##### 3 (14)
-
-1 [Capsize](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 1 [Crypt Incursion](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D) 2 [Exclude](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 2 [Recoil](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 2 [Pristine Talisman](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPristine%5D+%5BTalisman%5D) 2 [Curse of the Bloody Tome](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BBloody%5D+%5BTome%5D) 4 [Sea Gate Oracle](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BOracle%5D) 
-
-##### 4 (6)
-
-2 [Evincar's Justice](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvincar%5D+%5BJustice%5D) 4 [Mystical Teachings](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 
-
-##### 5 (4)
-
-4 [Mulldrifter](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 
-
-##### 6 (1)
-
-1 [Twisted Abomination](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-52 Cards 
-
-##### Common (58)
-
-1 [Twisted Abomination](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 3 [Chainer's Edict](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 1 [Arcane Denial](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BDenial%5D) 1 [Condescend](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 1 [Crypt Incursion](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D) 2 [Diabolic Edict](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 2 [Disfigure](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisfigure%5D) 1 [Doom Blade](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 1 [Echoing Decay](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D) 1 [Essence Scatter](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 2 [Exclude](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 4 [Mystical Teachings](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 1 [Prohibit](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProhibit%5D) 2 [Recoil](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 1 [Remove Soul](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemove%5D+%5BSoul%5D) 4 [Think Twice](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 2 [Pristine Talisman](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPristine%5D+%5BTalisman%5D) 2 [Curse of the Bloody Tome](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BBloody%5D+%5BTome%5D) 2 [Dimir Guildgate](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildgate%5D) 4 [Dismal Backwater](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismal%5D+%5BBackwater%5D) 7 [Island](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Radiant Fountain](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFountain%5D) 3 [Swamp](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Dispel](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 1 [Duress](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Hydroblast](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 4 [Sea Gate Oracle](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BOracle%5D) 
-
-##### Uncommon (17)
-
-2 [Evincar's Justice](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvincar%5D+%5BJustice%5D) 1 [Agony Warp](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 1 [Capsize](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 4 [Counterspell](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Dimir Aqueduct](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 4 [Mulldrifter](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 1 [Waterfront Bouncer](https://web.archive.org/web/20160114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaterfront%5D+%5BBouncer%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twisted+Abomination)
-
-[Deal Another Hand](https://web.archive.org/web/20160114000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dismal+Backwater)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disfigure)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Radiant+Fountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Aqueduct)
+<section class="archive-deck" data-deck id="duindaels_-_pauper_teachings_control">
+<h2>Duindael's 5-0 Pauper Teachings Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D">Twisted Abomination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D">Chainer's Edict</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvincar%5D+%5BJustice%5D">Evincar's Justice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (28)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D">Agony Warp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BDenial%5D">Arcane Denial</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D">Capsize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D">Condescend</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D">Crypt Incursion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D">Diabolic Edict</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisfigure%5D">Disfigure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BDecay%5D">Echoing Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D">Essence Scatter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D">Exclude</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D">Mystical Teachings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProhibit%5D">Prohibit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D">Recoil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemove%5D+%5BSoul%5D">Remove Soul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D">Think Twice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPristine%5D+%5BTalisman%5D">Pristine Talisman</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BBloody%5D+%5BTome%5D">Curse of the Bloody Tome</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildgate%5D">Dimir Guildgate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismal%5D+%5BBackwater%5D">Dismal Backwater</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFountain%5D">Radiant Fountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D">Exclude</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D">Recoil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BBloody%5D+%5BTome%5D">Curse of the Bloody Tome</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D">Hydroblast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D">Mulldrifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BOracle%5D">Sea Gate Oracle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaterfront%5D+%5BBouncer%5D">Waterfront Bouncer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

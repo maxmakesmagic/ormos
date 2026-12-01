@@ -108,60 +108,320 @@ Below, you'll find the latest packets and cards that have been added. Each packe
 
 *Note: Card images displayed in the packet lists below may be of versions not present in this product. These packet lists are not card-for-card product displays but rather are representive of the cards you can find in each packet.*
 
-1 Sunder the Gateway 1 Norn's Inquisitor 1 Sun-Blessed Guardian 1 Attentive Skywarden 1 Progenitor Exarch 1 Tiller of Flesh 1 Infected Defector 1 Alabaster Host Intercessor 1 Aerial Boost 1 Scrollshift 1 Cut Short 1 Seal from Existence
+<section class="archive-deck" data-deck>
+<h2>Invaders</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunder+the+Gateway">Sunder the Gateway</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Norn%27s+Inquisitor">Norn's Inquisitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sun-Blessed+Guardian">Sun-Blessed Guardian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Attentive+Skywarden">Attentive Skywarden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Progenitor+Exarch">Progenitor Exarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tiller+of+Flesh">Tiller of Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Infected+Defector">Infected Defector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Alabaster+Host+Intercessor">Alabaster Host Intercessor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aerial+Boost">Aerial Boost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scrollshift">Scrollshift</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cut+Short">Cut Short</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seal+from+Existence">Seal from Existence</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 <table>&#10;	<thead>&#10;		<tr>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;		</tr>&#10;	</thead>&#10;	<tbody>&#10;		<tr>&#10;			<td><a>Sun-Blessed Guardian</a></td>&#10;			<td>50%</td>&#10;			<td><a>Phyrexian Awakening</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Progenitor Exarch</a></td>&#10;			<td>80%</td>&#10;			<td><a>Elesh Norn</a></td>&#10;			<td>20%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Aerial Boost</a></td>&#10;			<td>50%</td>&#10;			<td><a>Angelic Intervention</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Scrollshift</a></td>&#10;			<td>50%</td>&#10;			<td>Inspired Charge</td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 * * *
 
-1 Captive Weird 1 Skyclave Aerialist 1 Order of the Mirror 1 Eyes of Gitaxias 1 Chrome Host Seedshark 1 Oculus Whelp 1 Corruption of Towashi 1 Tidal Terror 1 Stasis Field 1 Assimilate Essence 1 Meeting of Minds 1 Invasion of Kamigawa
+<section class="archive-deck" data-deck>
+<h2>Convertible</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Captive+Weird">Captive Weird</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyclave+Aerialist">Skyclave Aerialist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Order+of+the+Mirror">Order of the Mirror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eyes+of+Gitaxias">Eyes of Gitaxias</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chrome+Host+Seedshark">Chrome Host Seedshark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oculus+Whelp">Oculus Whelp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Corruption+of+Towashi">Corruption of Towashi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tidal+Terror">Tidal Terror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stasis+Field">Stasis Field</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Assimilate+Essence">Assimilate Essence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Meeting+of+Minds">Meeting of Minds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Invasion+of+Kamigawa">Invasion of Kamigawa</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 <table>&#10;	<thead>&#10;		<tr>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;		</tr>&#10;	</thead>&#10;	<tbody>&#10;		<tr>&#10;			<td><a>Order of the Mirror</a></td>&#10;			<td>50%</td>&#10;			<td><a>Furtive Analyst</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Chrome Host Seedshark</a></td>&#10;			<td>80%</td>&#10;			<td><a>Jin-Gitaxias</a></td>&#10;			<td>20%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Meeting of Minds</a></td>&#10;			<td>50%</td>&#10;			<td><a>Temporal Cleansing</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Invasion of Kamigawa</a></td>&#10;			<td>50%</td>&#10;			<td><a>Invasion of Vryn</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 * * *
 
-1 Ichor Drinker 1 Grafted Butcher 1 Blightreaper Thallid 1 Gift of Compleation 1 Compleated Huntmaster 1 Etched Familiar 1 Tenured Oilcaster 1 Gloomfang Mauler 1 Bladed Battle-Fan 1 Unseal the Necropolis 1 Deadly Derision 1 Invasion of Eldraine
+<section class="archive-deck" data-deck>
+<h2>Phyrexian</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ichor+Drinker">Ichor Drinker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grafted+Butcher">Grafted Butcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blightreaper+Thallid">Blightreaper Thallid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gift+of+Compleation">Gift of Compleation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compleated+Huntmaster">Compleated Huntmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Etched+Familiar">Etched Familiar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tenured+Oilcaster">Tenured Oilcaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gloomfang+Mauler">Gloomfang Mauler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bladed+Battle-Fan">Bladed Battle-Fan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unseal+the+Necropolis">Unseal the Necropolis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deadly+Derision">Deadly Derision</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Invasion+of+Eldraine">Invasion of Eldraine</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 <table>&#10;	<thead>&#10;		<tr>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;		</tr>&#10;	</thead>&#10;	<tbody>&#10;		<tr>&#10;			<td><a>Grafted Butcher</a></td>&#10;			<td>80%</td>&#10;			<td><a>Sheoldred</a></td>&#10;			<td>20%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Blightreaper Thallid</a></td>&#10;			<td>50%</td>&#10;			<td>Phyrexian Gargantua</td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Tenured Oilcaster</a></td>&#10;			<td>50%</td>&#10;			<td><a>Etched Host Doombringer</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Invasion of Eldraine</a></td>&#10;			<td>50%</td>&#10;			<td><a>Invasion of Ulgrotha</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 * * *
 
-1 Trailblazing Historian 1 Ral's Reinforcements 1 Hangar Scrounger 1 Voldaren Thrillseeker 1 Redcap Heelslasher 1 Scrappy Bruiser 1 Fearless Skald 1 Cragsmasher Yeti 1 Mirran Banesplitter 1 Invasion of Mercadia 1 Stoke the Flames 1 Shatter the Source
+<section class="archive-deck" data-deck>
+<h2>Resistance</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trailblazing+Historian">Trailblazing Historian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ral%27s+Reinforcements">Ral's Reinforcements</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hangar+Scrounger">Hangar Scrounger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voldaren+Thrillseeker">Voldaren Thrillseeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Redcap+Heelslasher">Redcap Heelslasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scrappy+Bruiser">Scrappy Bruiser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fearless+Skald">Fearless Skald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cragsmasher+Yeti">Cragsmasher Yeti</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mirran+Banesplitter">Mirran Banesplitter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Invasion+of+Mercadia">Invasion of Mercadia</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stoke+the+Flames">Stoke the Flames</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shatter+the+Source">Shatter the Source</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 <table>&#10;	<thead>&#10;		<tr>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;		</tr>&#10;	</thead>&#10;	<tbody>&#10;		<tr>&#10;			<td><a>Voldaren Thrillseeker</a></td>&#10;			<td>80%</td>&#10;			<td><a>Chandra, Hope's Beacon</a></td>&#10;			<td>20%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Redcap Heelslasher</a></td>&#10;			<td>50%</td>&#10;			<td><a>War-Trained Slasher</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Mirran Banesplitter</a></td>&#10;			<td>50%</td>&#10;			<td><a>Burning Sun's Fury</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Invasion of Mercadia</a></td>&#10;			<td>50%</td>&#10;			<td><a>Ramosian Greatsword</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 * * *
 
-1 Deeproot Wayfinder 1 Herbology Instructor 1 Overgrown Pest 1 Serpent-Blade Assailant 1 Gnottvold Hermit 1 Bonded Herdbeast 1 Timberland Ancient 1 Copper Host Crusher 1 Arachnoid Adaptation 1 Tandem Takedown 1 Fertilid's Favor 1 Invasion of Zendikar
+<section class="archive-deck" data-deck>
+<h2>Rooted</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deeproot+Wayfinder">Deeproot Wayfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Herbology+Instructor">Herbology Instructor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Pest">Overgrown Pest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serpent-Blade+Assailant">Serpent-Blade Assailant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gnottvold+Hermit">Gnottvold Hermit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bonded+Herdbeast">Bonded Herdbeast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Timberland+Ancient">Timberland Ancient</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Copper+Host+Crusher">Copper Host Crusher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arachnoid+Adaptation">Arachnoid Adaptation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tandem+Takedown">Tandem Takedown</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fertilid%27s+Favor">Fertilid's Favor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Invasion+of+Zendikar">Invasion of Zendikar</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 <table>&#10;	<thead>&#10;		<tr>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;		</tr>&#10;	</thead>&#10;	<tbody>&#10;		<tr>&#10;			<td><a>Deeproot Wayfinder</a></td>&#10;			<td>80%</td>&#10;			<td><a>Vorinclex</a></td>&#10;			<td>20%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Serpent-Blade Assailant</a></td>&#10;			<td>50%</td>&#10;			<td><a>War Historian</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Bonded Herdbeast</a></td>&#10;			<td>50%</td>&#10;			<td><a>Wildwood Escort</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Invasion of Zendikar</a></td>&#10;			<td>50%</td>&#10;			<td><a>Invasion of Muraganda</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 * * *
 
-1 Swordsworn Cavalier 1 Marshal of Zhalfir 1 Zhalfirin Lancer 1 Preening Champion 1 Invasion of Belenon 1 Knight of the New Coalition 1 Knight-Errant of Eos 1 Thunderhead Squadron 1 Stasis Field 1 Zhalfirin Shapecraft 1 Invasion of Xerex 1 Gate to the Citadel
+<section class="archive-deck" data-deck>
+<h2>Knights</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swordsworn+Cavalier">Swordsworn Cavalier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marshal+of+Zhalfir">Marshal of Zhalfir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zhalfirin+Lancer">Zhalfirin Lancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Preening+Champion">Preening Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Invasion+of+Belenon">Invasion of Belenon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Knight+of+the+New+Coalition">Knight of the New Coalition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Knight-Errant+of+Eos">Knight-Errant of Eos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thunderhead+Squadron">Thunderhead Squadron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stasis+Field">Stasis Field</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zhalfirin+Shapecraft">Zhalfirin Shapecraft</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Invasion+of+Xerex">Invasion of Xerex</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+to+the+Citadel">Gate to the Citadel</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 <table>&#10;	<thead>&#10;		<tr>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;		</tr>&#10;	</thead>&#10;	<tbody>&#10;		<tr>&#10;			<td><a>Preening Champion</a></td>&#10;			<td>50%</td>&#10;			<td><a>Sigiled Sentinel</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Knight of the New Coalition</a></td>&#10;			<td>50%</td>&#10;			<td><a>Protocol Knight</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Knight-Errant of Eos</a></td>&#10;			<td>80%</td>&#10;			<td><a>Invasion of New Phyrexia</a></td>&#10;			<td>20%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Stasis Field</a></td>&#10;			<td>50%</td>&#10;			<td><a>Realmbreaker's Grasp</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Gate to the Citadel</a></td>&#10;			<td>50%</td>&#10;			<td><a>Gate to Seatower</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 * * *
 
-1 Saiba Cryptomancer 1 Ral's Reinforcements 1 Khenra Spellspear 1 Preening Champion 1 Invasion of Segovia 1 Joyful Stormsculptor 1 Shivan Branch-Burner 1 Volcanic Spite 1 Meeting of Minds 1 Wicked Slumber 1 Shatter the Source 1 Gate to Tumbledown
+<section class="archive-deck" data-deck>
+<h2>Convoke</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Saiba+Cryptomancer">Saiba Cryptomancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ral%27s+Reinforcements">Ral's Reinforcements</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khenra+Spellspear">Khenra Spellspear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Preening+Champion">Preening Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Invasion+of+Segovia">Invasion of Segovia</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Joyful+Stormsculptor">Joyful Stormsculptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Branch-Burner">Shivan Branch-Burner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Spite">Volcanic Spite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Meeting+of+Minds">Meeting of Minds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wicked+Slumber">Wicked Slumber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shatter+the+Source">Shatter the Source</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+to+Tumbledown">Gate to Tumbledown</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 <table>&#10;	<thead>&#10;		<tr>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;		</tr>&#10;	</thead>&#10;	<tbody>&#10;		<tr>&#10;			<td><a>Saiba Cryptomancer</a></td>&#10;			<td>50%</td>&#10;			<td><a>Expedition Lookout</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Preening Champion</a></td>&#10;			<td>50%</td>&#10;			<td><a>Hangar Scrounger</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Invasion of Segovia</a></td>&#10;			<td>60%</td>&#10;			<td><a>Baral and Kari Zev</a></td>&#10;			<td>40%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Wicked Slumber</a></td>&#10;			<td>50%</td>&#10;			<td><a>Astral Wingspan</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Gate to Tumbledown</a></td>&#10;			<td>50%</td>&#10;			<td><a>Gate to Seatower</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 * * *
 
-1 Scorn-Blade Berserker 1 Pyretic Prankster 1 Dreg Recycler 1 Furnace Gremlin 1 Ichor Shade 1 Stormclaw Rager 1 Ayara, Widow of the Realm 1 Corrupted Conviction 1 Final Flourish 1 Invasion of Azgol 1 Furnace Reins 1 Gate of the Black Dragon
+<section class="archive-deck" data-deck>
+<h2>Expendable</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scorn-Blade+Berserker">Scorn-Blade Berserker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyretic+Prankster">Pyretic Prankster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dreg+Recycler">Dreg Recycler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Furnace+Gremlin">Furnace Gremlin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ichor+Shade">Ichor Shade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stormclaw+Rager">Stormclaw Rager</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ayara%2C+Widow+of+the+Realm">Ayara, Widow of the Realm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Corrupted+Conviction">Corrupted Conviction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Final+Flourish">Final Flourish</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Invasion+of+Azgol">Invasion of Azgol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Furnace+Reins">Furnace Reins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+of+the+Black+Dragon">Gate of the Black Dragon</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 <table>&#10;	<thead>&#10;		<tr>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;		</tr>&#10;	</thead>&#10;	<tbody>&#10;		<tr>&#10;			<td><a>Pyretic Prankster</a></td>&#10;			<td>50%</td>&#10;			<td><a>Nezumi Informant</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Ichor Shade</a></td>&#10;			<td>50%</td>&#10;			<td><a>Hangar Scrounger</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Ayara, Widow of the Realm</a></td>&#10;			<td>60%</td>&#10;			<td><a>Rankle and Torbran</a></td>&#10;			<td>40%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Final Flourish</a></td>&#10;			<td>50%</td>&#10;			<td><a>Volcanic Spite</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Gate of the Black Dragon</a></td>&#10;			<td>50%</td>&#10;			<td><a>Gate to Tumbledown</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 * * *
 
-1 Ichor Drinker 1 Traumatic Revelation 1 Portent Tracker 1 Elvish Vatkeeper 1 Bloated Processor 1 Converter Beast 1 Tangled Skyline 1 Arachnoid Adaptation 1 Collective Nightmare 1 Blighted Burgeoning 1 Invasion of Lorwyn 1 Gate of the Black Dragon
+<section class="archive-deck" data-deck>
+<h2>Incubation</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ichor+Drinker">Ichor Drinker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Traumatic+Revelation">Traumatic Revelation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Portent+Tracker">Portent Tracker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Vatkeeper">Elvish Vatkeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloated+Processor">Bloated Processor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Converter+Beast">Converter Beast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tangled+Skyline">Tangled Skyline</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arachnoid+Adaptation">Arachnoid Adaptation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Collective+Nightmare">Collective Nightmare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blighted+Burgeoning">Blighted Burgeoning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Invasion+of+Lorwyn">Invasion of Lorwyn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+of+the+Black+Dragon">Gate of the Black Dragon</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 <table>&#10;	<thead>&#10;		<tr>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;		</tr>&#10;	</thead>&#10;	<tbody>&#10;		<tr>&#10;			<td><a>Traumatic Revelation</a></td>&#10;			<td>50%</td>&#10;			<td><a>Nezumi Informant</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Bloated Processor</a></td>&#10;			<td>60%</td>&#10;			<td><a>Glissa, Herald of Predation</a></td>&#10;			<td>40%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Arachnoid Adaptation</a></td>&#10;			<td>50%</td>&#10;			<td><a>Mirrodin Avenged</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Collective Nightmare</a></td>&#10;			<td>50%</td>&#10;			<td><a>Glistening Deluge</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Gate of the Black Dragon</a></td>&#10;			<td>50%</td>&#10;			<td><a>Gate to Manorborn</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 * * *
 
-1 Placid Rottentail 1 Botanical Brawler 1 Dusk Legion Duelist 1 Streetwise Negotiator 1 Kami of Whispered Hopes 1 Sigiled Sentinel 1 Chomping Kavu 1 Golden-Scale Aeronaut 1 Cosmic Hunger 1 Angelic Intervention 1 Invasion of Moag 1 Gate to Manorborn
+<section class="archive-deck" data-deck>
+<h2>Boosted</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Placid+Rottentail">Placid Rottentail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Botanical+Brawler">Botanical Brawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dusk+Legion+Duelist">Dusk Legion Duelist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Streetwise+Negotiator">Streetwise Negotiator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+of+Whispered+Hopes">Kami of Whispered Hopes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sigiled+Sentinel">Sigiled Sentinel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chomping+Kavu">Chomping Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golden-Scale+Aeronaut">Golden-Scale Aeronaut</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cosmic+Hunger">Cosmic Hunger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Angelic+Intervention">Angelic Intervention</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Invasion+of+Moag">Invasion of Moag</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+to+Manorborn">Gate to Manorborn</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 <table>&#10;	<thead>&#10;		<tr>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;		</tr>&#10;	</thead>&#10;	<tbody>&#10;		<tr>&#10;			<td><a>Placid Rottentail</a></td>&#10;			<td>50%</td>&#10;			<td><a>Enduring Bondwarden</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Dusk Legion Duelist</a></td>&#10;			<td>50%</td>&#10;			<td><a>Ozolith, the Shattered Spire</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Chomping Kavu</a></td>&#10;			<td>50%</td>&#10;			<td><a>Bola Slinger</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Cosmic Hunger</a></td>&#10;			<td>50%</td>&#10;			<td><a>Realmbreaker's Grasp</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;		<tr>&#10;			<td><a>Gate to Manorborn</a></td>&#10;			<td>50%</td>&#10;			<td><a>Gate to the Citadel</a></td>&#10;			<td>50%</td>&#10;&#10;		</tr>&#10;	</tbody>&#10;</table>

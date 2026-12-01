@@ -106,193 +106,106 @@ Decking has always been far more feasible and far more likely to occur in Limite
 
 The first format where it was truly possible to win through milling alone was *Champions of Kamigawa*. By drafting enough arcane spells, combined with [Dampen Thought](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought), it was possible to build a creatureless Draft deck. Many people were involved in the archetype's discovery, and I was lucky enough to draft a good version in the last draft of GP–Paris. Unfortunately, I fell afoul of the deck's nemesis—[Humble Budoka](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humble+Budoka) coupled with a [Kodama of the North Tree](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree)—and finished a regrettable eleventh. Here's the deck in all of its glory:
 
-#### Dampen Thought
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (3)
-
-3 [Counsel of the Soratami](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounsel%5D+%5Bof%5D+%5Bthe%5D+%5BSoratami%5D) 
-
-##### Instant (18)
-
-1 [Candles' Glow](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 2 [Ethereal Haze](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BHaze%5D) 2 [Consuming Vortex](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 3 [Dampen Thought](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDampen%5D+%5BThought%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 2 [Peer Through Depths](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 2 [Psychic Puppetry](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 4 [Reach Through Mists](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 1 [Sift Through Sands](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 
-
-##### Artifact (1)
-
-1 [Long-Forgotten Gohei](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 
-
-##### Land (18)
-
-13 [Island](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (3)
-
-1 [Candles' Glow](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 2 [Ethereal Haze](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BHaze%5D) 
-
-##### Blue (18)
-
-2 [Consuming Vortex](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 3 [Counsel of the Soratami](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounsel%5D+%5Bof%5D+%5Bthe%5D+%5BSoratami%5D) 3 [Dampen Thought](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDampen%5D+%5BThought%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 2 [Peer Through Depths](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 2 [Psychic Puppetry](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 4 [Reach Through Mists](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 1 [Sift Through Sands](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 
-
-##### Colorless (19)
-
-13 [Island](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Long-Forgotten Gohei](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 
-
-40 Cards 
-
-##### 1 (6)
-
-2 [Ethereal Haze](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BHaze%5D) 4 [Reach Through Mists](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 
-
-##### 2 (11)
-
-1 [Candles' Glow](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 2 [Consuming Vortex](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 3 [Dampen Thought](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDampen%5D+%5BThought%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 2 [Peer Through Depths](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 2 [Psychic Puppetry](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 
-
-##### 3 (5)
-
-1 [Long-Forgotten Gohei](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 3 [Counsel of the Soratami](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounsel%5D+%5Bof%5D+%5Bthe%5D+%5BSoratami%5D) 1 [Sift Through Sands](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 
-
-22 Cards 
-
-##### Common (38)
-
-13 [Island](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Ethereal Haze](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BHaze%5D) 2 [Consuming Vortex](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 3 [Counsel of the Soratami](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounsel%5D+%5Bof%5D+%5Bthe%5D+%5BSoratami%5D) 3 [Dampen Thought](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDampen%5D+%5BThought%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 2 [Peer Through Depths](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 2 [Psychic Puppetry](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 4 [Reach Through Mists](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 1 [Sift Through Sands](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 
-
-##### Uncommon (1)
-
-1 [Candles' Glow](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 
-
-##### Rare (1)
-
-1 [Long-Forgotten Gohei](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20070529000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sift+Through+Sands)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reach+Through+Mists)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reach+Through+Mists)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dampen+Thought)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Long-Forgotten Gohei";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Candles' Glow";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ethereal Haze";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Consuming Vortex";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Counsel of the Soratami";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dampen Thought";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hisoka's Defiance";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Peer Through Depths";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Psychic Puppetry";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Reach Through Mists";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sift Through Sands";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dampen_thought">
+<h2>Dampen Thought</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounsel%5D+%5Bof%5D+%5Bthe%5D+%5BSoratami%5D">Counsel of the Soratami</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D">Candles' Glow</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BHaze%5D">Ethereal Haze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D">Consuming Vortex</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDampen%5D+%5BThought%5D">Dampen Thought</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D">Hisoka's Defiance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D">Peer Through Depths</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D">Psychic Puppetry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D">Reach Through Mists</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D">Sift Through Sands</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D">Long-Forgotten Gohei</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The deck worked beautifully as every component did exactly what the deck needed. [Reach Through Mists](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+Through+Mists) and the rest of the Unspeakable cycle dug through the deck towards the [Dampen Thought](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought)s, whilst also providing a back upon which to splice. [Ethereal Haze](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Haze), [Candles' Glow](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Candles%27+Glow), [Psychic Puppetry](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Puppetry), and the two bounce arcane spells kept the player alive whilst the milling continued. There was always a turning point in the game where you realised that you were no longer milling as a side effect of staying alive but, rather, your [Dampen Thought](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) was winning faster than your opponent's creatures had any hope to.
 
 This deck was the first of its kind and may well be the last. This is one of many examples of an archetype that can be forced during the draft. There have been very few occasions where it has ever been possible to force solely a decking strategy, but a block later Wizards brought us the Dimir Guild in *Ravnica* block. This was the first time, to my knowledge, that R&D actively strove to give us the option to deck our opponents as a strategy that could be found amongst the commons. Here is Julien Goron's deck from GP–Hasselt, a great example of the Dimir Archetype:
 
-#### Dimir Mill
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-3 [Drift of Phantasms](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 1 [Snapping Drake](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BDrake%5D) 1 [Tattered Drake](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattered%5D+%5BDrake%5D) 2 [Tidewater Minion](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewater%5D+%5BMinion%5D) 2 [Vedalken Dismisser](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 3 [Vedalken Entrancer](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 1 [Stinkweed Imp](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 
-
-##### Sorcery (1)
-
-1 [Psychic Drain](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-##### Instant (6)
-
-3 [Induce Paranoia](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 1 [Peel from Reality](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 1 [Darkblast](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 1 [Disembowel](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### Enchantment (3)
-
-1 [Flight of Fancy](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlight%5D+%5Bof%5D+%5BFancy%5D) 1 [Stasis Cell](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BCell%5D) 1 [Clinging Darkness](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 
-
-##### Land (17)
-
-10 [Island](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Blue (18)
-
-3 [Drift of Phantasms](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 1 [Snapping Drake](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BDrake%5D) 1 [Tattered Drake](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattered%5D+%5BDrake%5D) 2 [Tidewater Minion](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewater%5D+%5BMinion%5D) 2 [Vedalken Dismisser](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 3 [Vedalken Entrancer](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 1 [Flight of Fancy](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlight%5D+%5Bof%5D+%5BFancy%5D) 3 [Induce Paranoia](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 1 [Peel from Reality](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 1 [Stasis Cell](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BCell%5D) 
-
-##### Black (4)
-
-1 [Stinkweed Imp](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Clinging Darkness](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 1 [Darkblast](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 1 [Disembowel](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### Multi colored (1)
-
-1 [Psychic Drain](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-##### Colorless (17)
-
-10 [Island](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Darkblast](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 1 [Disembowel](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### 2 (3)
-
-1 [Peel from Reality](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 1 [Clinging Darkness](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 1 [Psychic Drain](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-##### 3 (4)
-
-3 [Drift of Phantasms](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 1 [Stinkweed Imp](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 
-
-##### 4 (8)
-
-1 [Snapping Drake](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BDrake%5D) 3 [Vedalken Entrancer](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 1 [Flight of Fancy](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlight%5D+%5Bof%5D+%5BFancy%5D) 3 [Induce Paranoia](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 
-
-##### 5 (4)
-
-1 [Tattered Drake](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattered%5D+%5BDrake%5D) 2 [Tidewater Minion](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewater%5D+%5BMinion%5D) 1 [Stasis Cell](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BCell%5D) 
-
-##### 6 (2)
-
-2 [Vedalken Dismisser](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 
-
-23 Cards 
-
-##### Common (38)
-
-10 [Island](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Drift of Phantasms](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 1 [Snapping Drake](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BDrake%5D) 1 [Tattered Drake](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattered%5D+%5BDrake%5D) 2 [Tidewater Minion](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewater%5D+%5BMinion%5D) 2 [Vedalken Dismisser](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 3 [Vedalken Entrancer](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 1 [Stinkweed Imp](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Flight of Fancy](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlight%5D+%5Bof%5D+%5BFancy%5D) 3 [Induce Paranoia](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 1 [Peel from Reality](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 1 [Stasis Cell](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BCell%5D) 1 [Clinging Darkness](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 1 [Disembowel](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### Uncommon (2)
-
-1 [Darkblast](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 1 [Psychic Drain](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20070529000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Entrancer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Entrancer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Drift of Phantasms";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Snapping Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tattered Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tidewater Minion";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vedalken Dismisser";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vedalken Entrancer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stinkweed Imp";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Flight of Fancy";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Induce Paranoia";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Peel from Reality";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Stasis Cell";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Clinging Darkness";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Darkblast";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disembowel";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Psychic Drain";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dimir_mill">
+<h2>Dimir Mill</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D">Drift of Phantasms</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BDrake%5D">Snapping Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTattered%5D+%5BDrake%5D">Tattered Drake</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewater%5D+%5BMinion%5D">Tidewater Minion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D">Vedalken Dismisser</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D">Vedalken Entrancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D">Psychic Drain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D">Induce Paranoia</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D">Peel from Reality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D">Darkblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D">Disembowel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlight%5D+%5Bof%5D+%5BFancy%5D">Flight of Fancy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BCell%5D">Stasis Cell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D">Clinging Darkness</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 *Ravnica* provided several milling cards. As well as the uncommon [Psychic Drain](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Drain), this deck featured two key commons—[Induce Paranoia](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Induce+Paranoia) and the chart-topping [Vedalken Entrancer](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Entrancer). Once more, this deck features the key aspects of a successful mill deck. It has plenty of early defence, in fact almost the entire deck is defensive in nature, from the [Drift of Phantasms](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drift+of+Phantasms) and [Stinkweed Imp](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp)s to the [Tidewater Minion](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidewater+Minion)s and [Vedalken Dismisser](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Dismisser)s. Whereas the [Dampen Thought](https://web.archive.org/web/20070529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) deck needed all the card draw to dig for its key spell, this deck has a more solid defence that, once reached, can be defended my counterspells until a mill element is drawn. 
 

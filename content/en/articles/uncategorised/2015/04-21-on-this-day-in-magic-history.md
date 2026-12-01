@@ -73,119 +73,80 @@ Though I have a habit of overstating how awesome something is, I assure you that
 
 You see, April 21, 2007, was the day Guillaume Wafo-Tapa made the Top 8 of [Pro Tour Yokohama](https://web.archive.org/web/20150421000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/welcome) with the Wafo-Tapaiest of Wafo-Tapa decks—Mystical Teachings Control.
 
-#### Guillaume Wafo-Tapa's Mystical Teachings Control
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-2 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 2 [Aeon Chronicler](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 2 [Draining Whelk](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 1 [Triskelavus](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelavus%5D) 
-
-##### Sorcery (4)
-
-4 [Damnation](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-##### Instant (19)
-
-3 [Mystical Teachings](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 1 [Haunting Hymn](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BHymn%5D) 2 [Think Twice](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Careful Consideration](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 4 [Cancel](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Snapback](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 2 [Sudden Death](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BDeath%5D) 2 [Tendrils of Corruption](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 
-
-##### Artifact (4)
-
-4 [Prismatic Lens](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### Land (26)
-
-4 [Terramorphic Expanse](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 4 [Dreadship Reef](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 10 [Island](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Swamp](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Molten Slagheap](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BSlagheap%5D) 1 [Academy Ruins](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 1 [Urza's Factory](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Sudden Death](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BDeath%5D) 1 [Mountain](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Fortune Thief](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortune%5D+%5BThief%5D) 1 [Plains](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Disenchant](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Temporal Isolation](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BIsolation%5D) 2 [Pull from Eternity](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 1 [Extirpate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 3 [Premature Burial](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPremature%5D+%5BBurial%5D) 3 [Détritivore](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%C3%A9tritivore%5D) 
-
-##### White (4)
-
-1 [Disenchant](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Temporal Isolation](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BIsolation%5D) 2 [Pull from Eternity](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 
-
-##### Blue (20)
-
-3 [Mystical Teachings](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 2 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 2 [Aeon Chronicler](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 2 [Draining Whelk](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 2 [Think Twice](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Careful Consideration](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 4 [Cancel](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Snapback](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 
-
-##### Black (14)
-
-4 [Damnation](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 1 [Haunting Hymn](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BHymn%5D) 3 [Sudden Death](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BDeath%5D) 2 [Tendrils of Corruption](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 1 [Extirpate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 3 [Premature Burial](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPremature%5D+%5BBurial%5D) 
-
-##### Red (4)
-
-1 [Fortune Thief](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortune%5D+%5BThief%5D) 3 [Détritivore](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%C3%A9tritivore%5D) 
-
-##### Colorless (33)
-
-4 [Terramorphic Expanse](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 4 [Dreadship Reef](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 10 [Island](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Swamp](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Molten Slagheap](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BSlagheap%5D) 1 [Academy Ruins](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 1 [Urza's Factory](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 1 [Triskelavus](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelavus%5D) 4 [Prismatic Lens](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 1 [Mountain](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-75 Cards 
-
-##### 1 (3)
-
-2 [Pull from Eternity](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 1 [Extirpate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 
-
-##### 2 (12)
-
-4 [Prismatic Lens](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 2 [Think Twice](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 1 [Snapback](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 1 [Disenchant](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Temporal Isolation](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BIsolation%5D) 3 [Premature Burial](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPremature%5D+%5BBurial%5D) 
-
-##### 3 (7)
-
-4 [Cancel](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 3 [Sudden Death](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BDeath%5D) 
-
-##### 4 (16)
-
-3 [Mystical Teachings](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 4 [Damnation](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 4 [Careful Consideration](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 2 [Tendrils of Corruption](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 3 [Détritivore](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%C3%A9tritivore%5D) 
-
-##### 5 (5)
-
-2 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 2 [Aeon Chronicler](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 1 [Fortune Thief](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortune%5D+%5BThief%5D) 
-
-##### 6 (3)
-
-2 [Draining Whelk](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 1 [Haunting Hymn](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BHymn%5D) 
-
-##### 7 (1)
-
-1 [Triskelavus](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelavus%5D) 
-
-47 Cards 
-
-##### Common (35)
-
-3 [Mystical Teachings](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 10 [Island](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Swamp](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Prismatic Lens](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 2 [Think Twice](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Cancel](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Snapback](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 2 [Tendrils of Corruption](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 1 [Mountain](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Disenchant](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Temporal Isolation](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BIsolation%5D) 
-
-##### Uncommon (19)
-
-4 [Dreadship Reef](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 1 [Molten Slagheap](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BSlagheap%5D) 1 [Urza's Factory](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 1 [Haunting Hymn](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BHymn%5D) 4 [Careful Consideration](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 3 [Sudden Death](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BDeath%5D) 2 [Pull from Eternity](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 3 [Premature Burial](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPremature%5D+%5BBurial%5D) 
-
-##### Rare (21)
-
-4 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 1 [Academy Ruins](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 2 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 2 [Aeon Chronicler](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 2 [Draining Whelk](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 1 [Triskelavus](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelavus%5D) 4 [Damnation](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 1 [Fortune Thief](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortune%5D+%5BThief%5D) 1 [Extirpate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 3 [Détritivore](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%C3%A9tritivore%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystical+Teachings)
-
-[Deal Another Hand](https://web.archive.org/web/20150421000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cancel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draining+Whelk)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sudden+Death)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draining+Whelk)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Careful+Consideration)
+<section class="archive-deck" data-deck id="guillaume_wafo-tapas_mystical_teachings_control">
+<h2>Guillaume Wafo-Tapa's Mystical Teachings Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D">Teferi, Mage of Zhalfir</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D">Aeon Chronicler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D">Draining Whelk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelavus%5D">Triskelavus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D">Damnation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D">Mystical Teachings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BHymn%5D">Haunting Hymn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D">Think Twice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D">Careful Consideration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D">Cancel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D">Snapback</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BDeath%5D">Sudden Death</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D">Tendrils of Corruption</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D">Prismatic Lens</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D">Dreadship Reef</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BSlagheap%5D">Molten Slagheap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D">Academy Ruins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D">Urza's Factory</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BDeath%5D">Sudden Death</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortune%5D+%5BThief%5D">Fortune Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BIsolation%5D">Temporal Isolation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D">Pull from Eternity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D">Extirpate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPremature%5D+%5BBurial%5D">Premature Burial</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%C3%A9tritivore%5D">Détritivore</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Wafo-Tapa would go on to win the entire tournament the very next day (April 22 for those of you playing along at home), putting the first notch in his Pro Tour Top 8 belt that would eventually carry him all the way to the [Hall of Fame](https://web.archive.org/web/20150421000000/http://magic.wizards.com/en/top-players/hall-of-fame/guillaume-wafo-tapa).
 

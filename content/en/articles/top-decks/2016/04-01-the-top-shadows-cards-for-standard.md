@@ -81,95 +81,52 @@ The shadows have lifted, and we can finally shine a light on the full set list f
 
 The first group of suspects I interviewed were all Humans, and they seemed to gather based on some kind of tribal alliance.
 
-#### White-Blue Humans
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Expedition Envoy](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 4 [Dragon Hunter](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHunter%5D) 2 [Kytheon, Hero of Akros](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D) 1 [Hidden Dragonslayer](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BDragonslayer%5D) 4 [Knight of the White Orchid](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BOrchid%5D) 4 [Thalia's Lieutenant](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia%5D+%5BLieutenant%5D) 2 [Hanweir Militia Captain](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BMilitia%5D+%5BCaptain%5D) 4 [Reflector Mage](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflector%5D+%5BMage%5D) 3 [Archangel Avacyn](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 
-
-##### Sorcery (4)
-
-4 [Declaration in Stone](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 
-
-##### Enchantment (4)
-
-4 [Always Watching](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 
-
-##### Land (24)
-
-4 [Prairie Stream](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 4 [Port Town](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D) 1 [Westvale Abbey](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 2 [Island](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 13 [Plains](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (32)
-
-4 [Expedition Envoy](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 4 [Dragon Hunter](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHunter%5D) 2 [Kytheon, Hero of Akros](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D) 1 [Hidden Dragonslayer](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BDragonslayer%5D) 4 [Knight of the White Orchid](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BOrchid%5D) 4 [Thalia's Lieutenant](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia%5D+%5BLieutenant%5D) 2 [Hanweir Militia Captain](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BMilitia%5D+%5BCaptain%5D) 3 [Archangel Avacyn](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 4 [Always Watching](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 4 [Declaration in Stone](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 
-
-##### Multi colored (4)
-
-4 [Reflector Mage](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflector%5D+%5BMage%5D) 
-
-##### Colorless (24)
-
-4 [Prairie Stream](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 4 [Port Town](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D) 1 [Westvale Abbey](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 2 [Island](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 13 [Plains](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (10)
-
-4 [Expedition Envoy](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 4 [Dragon Hunter](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHunter%5D) 2 [Kytheon, Hero of Akros](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D) 
-
-##### 2 (15)
-
-1 [Hidden Dragonslayer](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BDragonslayer%5D) 4 [Knight of the White Orchid](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BOrchid%5D) 4 [Thalia's Lieutenant](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia%5D+%5BLieutenant%5D) 2 [Hanweir Militia Captain](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BMilitia%5D+%5BCaptain%5D) 4 [Declaration in Stone](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 
-
-##### 3 (8)
-
-4 [Reflector Mage](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflector%5D+%5BMage%5D) 4 [Always Watching](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 
-
-##### 5 (3)
-
-3 [Archangel Avacyn](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 
-
-36 Cards 
-
-##### Common (15)
-
-2 [Island](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 13 [Plains](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (12)
-
-4 [Expedition Envoy](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 4 [Dragon Hunter](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHunter%5D) 4 [Reflector Mage](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflector%5D+%5BMage%5D) 
-
-##### Rare (24)
-
-1 [Hidden Dragonslayer](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BDragonslayer%5D) 4 [Knight of the White Orchid](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BOrchid%5D) 4 [Thalia's Lieutenant](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia%5D+%5BLieutenant%5D) 2 [Hanweir Militia Captain](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BMilitia%5D+%5BCaptain%5D) 4 [Always Watching](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 4 [Declaration in Stone](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 4 [Port Town](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D) 1 [Westvale Abbey](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 
-
-##### Mythic (9)
-
-2 [Kytheon, Hero of Akros](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D) 3 [Archangel Avacyn](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 4 [Prairie Stream](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Expedition+Envoy)
-
-[Deal Another Hand](https://web.archive.org/web/20160401000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hanweir+Militia+Captain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Expedition+Envoy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Always+Watching)
+<section class="archive-deck" data-deck id="white-blue_humans">
+<h2>White-Blue Humans</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D">Expedition Envoy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHunter%5D">Dragon Hunter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D">Kytheon, Hero of Akros</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BDragonslayer%5D">Hidden Dragonslayer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BOrchid%5D">Knight of the White Orchid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia%5D+%5BLieutenant%5D">Thalia's Lieutenant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BMilitia%5D+%5BCaptain%5D">Hanweir Militia Captain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflector%5D+%5BMage%5D">Reflector Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D">Archangel Avacyn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D">Declaration in Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D">Always Watching</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D">Prairie Stream</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D">Port Town</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D">Westvale Abbey</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thalia%27s+Lieutenant)](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant)
 
@@ -205,111 +162,60 @@ The Humans were of no help (they just kept yelling about defending Thraben and t
 
 What [Rattlechains](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattlechains) wants is to be paired with Spirits and instants, which is something that can be arranged.
 
-#### White-Blue Spirits
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-3 [Topplegeist](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTopplegeist%5D) 2 [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnafenza,%5D+%5BKin-Tree%5D+%5BSpirit%5D) 3 [Bygone Bishop](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBygone%5D+%5BBishop%5D) 4 [Rattlechains](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattlechains%5D) 4 [Reflector Mage](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflector%5D+%5BMage%5D) 4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 2 [Archangel Avacyn](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 
-
-##### Sorcery (5)
-
-3 [Declaration in Stone](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 1 [Nagging Thoughts](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagging%5D+%5BThoughts%5D) 1 [Descend upon the Sinful](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescend%5D+%5Bupon%5D+%5Bthe%5D+%5BSinful%5D) 
-
-##### Instant (6)
-
-3 [Clash of Wills](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClash%5D+%5Bof%5D+%5BWills%5D) 3 [Ojutai's Command](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOjutai%5D+%5BCommand%5D) 
-
-##### Enchantment (2)
-
-2 [Stasis Snare](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### Land (25)
-
-4 [Evolving Wilds](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 4 [Prairie Stream](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 4 [Port Town](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D) 3 [Westvale Abbey](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 5 [Island](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (16)
-
-3 [Topplegeist](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTopplegeist%5D) 2 [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnafenza,%5D+%5BKin-Tree%5D+%5BSpirit%5D) 3 [Bygone Bishop](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBygone%5D+%5BBishop%5D) 2 [Archangel Avacyn](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 3 [Declaration in Stone](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 2 [Stasis Snare](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 1 [Descend upon the Sinful](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescend%5D+%5Bupon%5D+%5Bthe%5D+%5BSinful%5D) 
-
-##### Blue (12)
-
-4 [Rattlechains](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattlechains%5D) 4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 3 [Clash of Wills](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClash%5D+%5Bof%5D+%5BWills%5D) 1 [Nagging Thoughts](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagging%5D+%5BThoughts%5D) 
-
-##### Multi colored (7)
-
-4 [Reflector Mage](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflector%5D+%5BMage%5D) 3 [Ojutai's Command](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOjutai%5D+%5BCommand%5D) 
-
-##### Colorless (25)
-
-4 [Evolving Wilds](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 4 [Prairie Stream](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 4 [Port Town](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D) 3 [Westvale Abbey](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 5 [Island](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-3 [Topplegeist](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTopplegeist%5D) 3 [Clash of Wills](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClash%5D+%5Bof%5D+%5BWills%5D) 
-
-##### 2 (14)
-
-2 [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnafenza,%5D+%5BKin-Tree%5D+%5BSpirit%5D) 4 [Rattlechains](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattlechains%5D) 4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 3 [Declaration in Stone](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 1 [Nagging Thoughts](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagging%5D+%5BThoughts%5D) 
-
-##### 3 (9)
-
-3 [Bygone Bishop](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBygone%5D+%5BBishop%5D) 4 [Reflector Mage](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflector%5D+%5BMage%5D) 2 [Stasis Snare](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### 4 (3)
-
-3 [Ojutai's Command](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOjutai%5D+%5BCommand%5D) 
-
-##### 5 (2)
-
-2 [Archangel Avacyn](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 
-
-##### 6 (1)
-
-1 [Descend upon the Sinful](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescend%5D+%5Bupon%5D+%5Bthe%5D+%5BSinful%5D) 
-
-35 Cards 
-
-##### Common (15)
-
-1 [Nagging Thoughts](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagging%5D+%5BThoughts%5D) 4 [Evolving Wilds](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 5 [Island](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (12)
-
-3 [Topplegeist](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTopplegeist%5D) 4 [Reflector Mage](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflector%5D+%5BMage%5D) 3 [Clash of Wills](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClash%5D+%5Bof%5D+%5BWills%5D) 2 [Stasis Snare](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### Rare (22)
-
-2 [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnafenza,%5D+%5BKin-Tree%5D+%5BSpirit%5D) 3 [Bygone Bishop](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBygone%5D+%5BBishop%5D) 4 [Rattlechains](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattlechains%5D) 3 [Declaration in Stone](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 3 [Ojutai's Command](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOjutai%5D+%5BCommand%5D) 4 [Port Town](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D) 3 [Westvale Abbey](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 
-
-##### Mythic (11)
-
-4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 2 [Archangel Avacyn](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 1 [Descend upon the Sinful](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescend%5D+%5Bupon%5D+%5Bthe%5D+%5BSinful%5D) 4 [Prairie Stream](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Topplegeist)
-
-[Deal Another Hand](https://web.archive.org/web/20160401000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reflector+Mage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nagging+Thoughts)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Archangel+Avacyn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reflector+Mage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Vryn%27s+Prodigy)
+<section class="archive-deck" data-deck id="white-blue_spirits">
+<h2>White-Blue Spirits</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTopplegeist%5D">Topplegeist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnafenza,%5D+%5BKin-Tree%5D+%5BSpirit%5D">Anafenza, Kin-Tree Spirit</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBygone%5D+%5BBishop%5D">Bygone Bishop</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattlechains%5D">Rattlechains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflector%5D+%5BMage%5D">Reflector Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D">Jace, Vryn's Prodigy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D">Archangel Avacyn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D">Declaration in Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagging%5D+%5BThoughts%5D">Nagging Thoughts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescend%5D+%5Bupon%5D+%5Bthe%5D+%5BSinful%5D">Descend upon the Sinful</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClash%5D+%5Bof%5D+%5BWills%5D">Clash of Wills</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOjutai%5D+%5BCommand%5D">Ojutai's Command</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D">Stasis Snare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D">Prairie Stream</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D">Port Town</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D">Westvale Abbey</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There aren't a ton of Spirits around (yet), but there are enough to rattle some chains. The combination of flash creatures and counterspells is an age-old strategy, and *Shadows* brings plenty of new additions.
 
@@ -341,107 +247,57 @@ Still, upon further reflection (perhaps too much reflection), I decided to move 
 
 Vampires seem to know everything, or at least claim they do. The ones on Innistrad did seem to be a little mad, but it was worth a shot...
 
-#### Black-Red Vampires
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-3 [Falkenrath Gorger](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 4 [Asylum Visitor](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsylum%5D+%5BVisitor%5D) 4 [Heir of Falkenrath](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5BFalkenrath%5D) 2 [Ravenous Bloodseeker](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BBloodseeker%5D) 4 [Olivia, Mobilized for War](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia,%5D+%5BMobilized%5D+%5Bfor%5D+%5BWar%5D) 2 [Incorrigible Youths](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncorrigible%5D+%5BYouths%5D) 2 [Drana, Liberator of Malakir](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D) 2 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 
-
-##### Sorcery (4)
-
-4 [Avacyn's Judgment](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BJudgment%5D) 
-
-##### Instant (8)
-
-4 [Fiery Temper](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Lightning Axe](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Enchantment (1)
-
-1 [Call the Bloodline](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BBloodline%5D) 
-
-##### Land (24)
-
-4 [Smoldering Marsh](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BMarsh%5D) 4 [Foreboding Ruins](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForeboding%5D+%5BRuins%5D) 8 [Swamp](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Mountain](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Black (13)
-
-4 [Asylum Visitor](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsylum%5D+%5BVisitor%5D) 4 [Heir of Falkenrath](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5BFalkenrath%5D) 2 [Drana, Liberator of Malakir](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D) 2 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 1 [Call the Bloodline](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BBloodline%5D) 
-
-##### Red (19)
-
-3 [Falkenrath Gorger](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 2 [Ravenous Bloodseeker](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BBloodseeker%5D) 2 [Incorrigible Youths](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncorrigible%5D+%5BYouths%5D) 4 [Avacyn's Judgment](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BJudgment%5D) 4 [Fiery Temper](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Lightning Axe](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Multi colored (4)
-
-4 [Olivia, Mobilized for War](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia,%5D+%5BMobilized%5D+%5Bfor%5D+%5BWar%5D) 
-
-##### Colorless (24)
-
-4 [Smoldering Marsh](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BMarsh%5D) 4 [Foreboding Ruins](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForeboding%5D+%5BRuins%5D) 8 [Swamp](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Mountain](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-3 [Falkenrath Gorger](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 4 [Lightning Axe](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### 2 (15)
-
-4 [Asylum Visitor](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsylum%5D+%5BVisitor%5D) 4 [Heir of Falkenrath](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5BFalkenrath%5D) 2 [Ravenous Bloodseeker](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BBloodseeker%5D) 1 [Call the Bloodline](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BBloodline%5D) 4 [Avacyn's Judgment](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BJudgment%5D) 
-
-##### 3 (10)
-
-4 [Olivia, Mobilized for War](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia,%5D+%5BMobilized%5D+%5Bfor%5D+%5BWar%5D) 2 [Drana, Liberator of Malakir](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D) 4 [Fiery Temper](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### 4 (2)
-
-2 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 
-
-##### 5 (2)
-
-2 [Incorrigible Youths](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncorrigible%5D+%5BYouths%5D) 
-
-36 Cards 
-
-##### Common (20)
-
-4 [Fiery Temper](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 8 [Swamp](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Mountain](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (13)
-
-4 [Heir of Falkenrath](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5BFalkenrath%5D) 2 [Ravenous Bloodseeker](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BBloodseeker%5D) 2 [Incorrigible Youths](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncorrigible%5D+%5BYouths%5D) 1 [Call the Bloodline](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BBloodline%5D) 4 [Lightning Axe](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Rare (15)
-
-3 [Falkenrath Gorger](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 4 [Asylum Visitor](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsylum%5D+%5BVisitor%5D) 4 [Avacyn's Judgment](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BJudgment%5D) 4 [Foreboding Ruins](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForeboding%5D+%5BRuins%5D) 
-
-##### Mythic (12)
-
-4 [Olivia, Mobilized for War](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia,%5D+%5BMobilized%5D+%5Bfor%5D+%5BWar%5D) 2 [Drana, Liberator of Malakir](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D) 2 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 4 [Smoldering Marsh](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BMarsh%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Falkenrath+Gorger)
-
-[Deal Another Hand](https://web.archive.org/web/20160401000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Olivia%2C+Mobilized+for+War)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smoldering+Marsh)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Bloodseeker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kalitas%2C+Traitor+of+Ghet)
+<section class="archive-deck" data-deck id="black-red_vampires">
+<h2>Black-Red Vampires</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D">Falkenrath Gorger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsylum%5D+%5BVisitor%5D">Asylum Visitor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5BFalkenrath%5D">Heir of Falkenrath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BBloodseeker%5D">Ravenous Bloodseeker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia,%5D+%5BMobilized%5D+%5Bfor%5D+%5BWar%5D">Olivia, Mobilized for War</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncorrigible%5D+%5BYouths%5D">Incorrigible Youths</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D">Drana, Liberator of Malakir</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D">Kalitas, Traitor of Ghet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BJudgment%5D">Avacyn's Judgment</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D">Lightning Axe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BBloodline%5D">Call the Bloodline</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BMarsh%5D">Smoldering Marsh</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForeboding%5D+%5BRuins%5D">Foreboding Ruins</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 All the pieces of the puzzle are here: powerful creatures, tons of ways to discard, and insanely good madness cards. Olivia is ready for war, and she's bringing her whole coven with her.
 

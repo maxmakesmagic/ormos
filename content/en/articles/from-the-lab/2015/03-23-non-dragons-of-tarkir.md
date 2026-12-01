@@ -103,107 +103,55 @@ Since the deck may need up to six mana to cast [Enter the Infinite](https://web.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Go+for+the+Throat)](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Go+for+the+Throat)
 
-#### Infinite Lore
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150323000000/http://magic.wizards.com/en/decklist/deck-list-71ce7ba4f11095fe09938c76e78ba55d?n=Infinite%20Lore)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (5)
-
-4 [Living Lore](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[Lore]) 1 [Simian Spirit Guide](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Spirit]+[Guide]) 
-
-##### Sorcery (11)
-
-4 [Sins of the Past](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sins]+[of]+[the]+[Past]) 4 [Enter the Infinite](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enter]+[the]+[Infinite]) 2 [Rite of Flame](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rite]+[of]+[Flame]) 1 [Spiraling Embers](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spiraling]+[Embers]) 
-
-##### Instant (19)
-
-4 [Entomb](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 4 [Thirst for Knowledge](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 2 [Counterspell](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counterspell]) 4 [Mana Leak](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 2 [Fact or Fiction](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 3 [Go for the Throat](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 
-
-##### Land (25)
-
-4 [Watery Grave](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 1 [Mountain](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Sunken Ruins](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunken]+[Ruins]) 4 [Drowned Catacomb](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Polluted Delta](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 2 [Swamp](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 7 [Island](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### Blue (20)
-
-4 [Living Lore](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[Lore]) 4 [Enter the Infinite](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enter]+[the]+[Infinite]) 4 [Thirst for Knowledge](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 2 [Counterspell](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counterspell]) 4 [Mana Leak](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 2 [Fact or Fiction](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 
-
-##### Black (11)
-
-4 [Sins of the Past](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sins]+[of]+[the]+[Past]) 4 [Entomb](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 3 [Go for the Throat](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 
-
-##### Red (4)
-
-1 [Simian Spirit Guide](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Spirit]+[Guide]) 2 [Rite of Flame](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rite]+[of]+[Flame]) 1 [Spiraling Embers](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spiraling]+[Embers]) 
-
-##### Colorless (25)
-
-4 [Watery Grave](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 1 [Mountain](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Sunken Ruins](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunken]+[Ruins]) 4 [Drowned Catacomb](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Polluted Delta](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 2 [Swamp](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 7 [Island](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Entomb](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 2 [Rite of Flame](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rite]+[of]+[Flame]) 
-
-##### 2 (9)
-
-2 [Counterspell](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counterspell]) 4 [Mana Leak](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 3 [Go for the Throat](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 
-
-##### 3 (5)
-
-1 [Simian Spirit Guide](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Spirit]+[Guide]) 4 [Thirst for Knowledge](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 
-
-##### 4 (7)
-
-4 [Living Lore](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[Lore]) 1 [Spiraling Embers](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spiraling]+[Embers]) 2 [Fact or Fiction](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 
-
-##### 6 (4)
-
-4 [Sins of the Past](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sins]+[of]+[the]+[Past]) 
-
-##### 12 (4)
-
-4 [Enter the Infinite](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enter]+[the]+[Infinite]) 
-
-35 Cards 
-
-##### Common (18)
-
-1 [Simian Spirit Guide](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Spirit]+[Guide]) 2 [Rite of Flame](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rite]+[of]+[Flame]) 1 [Spiraling Embers](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spiraling]+[Embers]) 4 [Mana Leak](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 1 [Mountain](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Swamp](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 7 [Island](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-##### Uncommon (11)
-
-4 [Thirst for Knowledge](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 2 [Counterspell](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counterspell]) 2 [Fact or Fiction](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 3 [Go for the Throat](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 
-
-##### Rare (27)
-
-4 [Living Lore](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[Lore]) 4 [Sins of the Past](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sins]+[of]+[the]+[Past]) 4 [Entomb](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 4 [Watery Grave](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 3 [Sunken Ruins](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunken]+[Ruins]) 4 [Drowned Catacomb](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Polluted Delta](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 
-
-##### Mythic (4)
-
-4 [Enter the Infinite](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enter]+[the]+[Infinite]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Living+Lore) 
-
-[Deal Another Hand](https://web.archive.org/web/20150323000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enter+the+Infinite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunken+Ruins)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spiraling+Embers)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Living+Lore)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thirst+for+Knowledge)
+<section class="archive-deck" data-deck id="infinite_lore">
+<h2>Infinite Lore</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[Lore]">Living Lore</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Spirit]+[Guide]">Simian Spirit Guide</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sins]+[of]+[the]+[Past]">Sins of the Past</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enter]+[the]+[Infinite]">Enter the Infinite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rite]+[of]+[Flame]">Rite of Flame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spiraling]+[Embers]">Spiraling Embers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]">Entomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]">Thirst for Knowledge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counterspell]">Counterspell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]">Mana Leak</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]">Fact or Fiction</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]">Go for the Throat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunken]+[Ruins]">Sunken Ruins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 
@@ -247,103 +195,57 @@ Finally, [Maw of the Obzedat](https://web.archive.org/web/20150323000000/http://
 
 [Abrupt Decay](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) deals with most early threats as well as many artifacts and enchantments that would stop the combo from functioning. Meanwhile, [Path to Exile](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) can be used to deal with larger creatures that [Abrupt Decay](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) can't hit. Finally, [Gavony Township](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Township) can be used to get rid of any initial -1/-1 counters on your persist creatures. If one of them dies before you get Melira or Anafenza on the battlefield, you'll need to remove that counter before you can start the combo. The Township can also turn your normal creatures into huge threats over time, giving you a way to win if your combo is shut down.
 
-#### Kin & Out
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150323000000/http://magic.wizards.com/en/decklist/deck-list-a45e496b9dc3c16bba50d03e443def47?n=Kin%20%26amp%3B%20Out)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[Kin-Tree]+[Spirit]) 4 [Melira, Sylvok Outcast](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Melira,]+[Sylvok]+[Outcast]) 4 [Kitchen Finks](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitchen]+[Finks]) 1 [Viscera Seer](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viscera]+[Seer]) 4 [Safehold Elite](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Safehold]+[Elite]) 1 [Maw of the Obzedat](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maw]+[of]+[the]+[Obzedat]) 1 [Murderous Redcap](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Redcap]) 4 [Birds of Paradise](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 
-
-##### Instant (10)
-
-3 [Chord of Calling](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chord]+[of]+[Calling]) 3 [Abrupt Decay](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 4 [Path to Exile](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### Artifact (4)
-
-4 [Blasting Station](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasting]+[Station]) 
-
-##### Land (23)
-
-4 [Windswept Heath](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Verdant Catacombs](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 3 [Forest](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Swamp](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Plains](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Temple Garden](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 2 [Overgrown Tomb](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 1 [Godless Shrine](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 2 [Gavony Township](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[Kin-Tree]+[Spirit]) 4 [Path to Exile](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### Black (1)
-
-1 [Viscera Seer](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viscera]+[Seer]) 
-
-##### Green (11)
-
-4 [Melira, Sylvok Outcast](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Melira,]+[Sylvok]+[Outcast]) 3 [Chord of Calling](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chord]+[of]+[Calling]) 4 [Birds of Paradise](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 
-
-##### Multi colored (13)
-
-4 [Kitchen Finks](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitchen]+[Finks]) 4 [Safehold Elite](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Safehold]+[Elite]) 1 [Maw of the Obzedat](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maw]+[of]+[the]+[Obzedat]) 1 [Murderous Redcap](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Redcap]) 3 [Abrupt Decay](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 
-
-##### Colorless (27)
-
-4 [Blasting Station](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasting]+[Station]) 4 [Windswept Heath](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Verdant Catacombs](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 3 [Forest](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Swamp](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Plains](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Temple Garden](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 2 [Overgrown Tomb](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 1 [Godless Shrine](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 2 [Gavony Township](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]) 
-
-60 Cards 
-
-##### 1 (9)
-
-1 [Viscera Seer](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viscera]+[Seer]) 4 [Birds of Paradise](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Path to Exile](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### 2 (15)
-
-4 [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[Kin-Tree]+[Spirit]) 4 [Melira, Sylvok Outcast](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Melira,]+[Sylvok]+[Outcast]) 4 [Safehold Elite](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Safehold]+[Elite]) 3 [Abrupt Decay](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 
-
-##### 3 (11)
-
-4 [Kitchen Finks](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitchen]+[Finks]) 4 [Blasting Station](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasting]+[Station]) 3 [Chord of Calling](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chord]+[of]+[Calling]) 
-
-##### 4 (1)
-
-1 [Murderous Redcap](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Redcap]) 
-
-##### 5 (1)
-
-1 [Maw of the Obzedat](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maw]+[of]+[the]+[Obzedat]) 
-
-37 Cards 
-
-##### Common (11)
-
-1 [Viscera Seer](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viscera]+[Seer]) 4 [Safehold Elite](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Safehold]+[Elite]) 3 [Forest](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Swamp](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Plains](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-##### Uncommon (14)
-
-4 [Kitchen Finks](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitchen]+[Finks]) 4 [Blasting Station](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasting]+[Station]) 1 [Maw of the Obzedat](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maw]+[of]+[the]+[Obzedat]) 1 [Murderous Redcap](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Redcap]) 4 [Path to Exile](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### Rare (35)
-
-4 [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[Kin-Tree]+[Spirit]) 4 [Melira, Sylvok Outcast](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Melira,]+[Sylvok]+[Outcast]) 3 [Chord of Calling](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chord]+[of]+[Calling]) 3 [Abrupt Decay](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 4 [Birds of Paradise](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Windswept Heath](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Verdant Catacombs](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Temple Garden](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 2 [Overgrown Tomb](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 1 [Godless Shrine](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 2 [Gavony Township](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anafenza%2C+Kin-Tree+Spirit) 
-
-[Deal Another Hand](https://web.archive.org/web/20150323000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abrupt+Decay)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gavony+Township)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blasting+Station)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
+<section class="archive-deck" data-deck id="kin_amp_out">
+<h2>Kin &amp; Out</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[Kin-Tree]+[Spirit]">Anafenza, Kin-Tree Spirit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Melira,]+[Sylvok]+[Outcast]">Melira, Sylvok Outcast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitchen]+[Finks]">Kitchen Finks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viscera]+[Seer]">Viscera Seer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Safehold]+[Elite]">Safehold Elite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maw]+[of]+[the]+[Obzedat]">Maw of the Obzedat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Redcap]">Murderous Redcap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]">Birds of Paradise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chord]+[of]+[Calling]">Chord of Calling</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]">Abrupt Decay</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]">Path to Exile</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasting]+[Station]">Blasting Station</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]">Temple Garden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]">Gavony Township</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 

@@ -123,97 +123,49 @@ I've fiddled around with heavy-discard strategies before, and so going in to thi
 
 Here's what I came up with. 
 
-#### Discard Mark 1
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Abyssal Nocturnus](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BNocturnus%5D) 4 [Dimir Guildmage](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 4 [Lore Broker](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLore%5D+%5BBroker%5D) 3 [Okiba-Gang Shinobi](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 4 [Ravenous Rats](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 
-
-##### Sorcery (11)
-
-4 [Compulsive Research](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 4 [Distress](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 3 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Enchantment (7)
-
-3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 4 [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 
-
-##### Land (23)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 7 [Island](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Swamp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Blue (8)
-
-4 [Lore Broker](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLore%5D+%5BBroker%5D) 4 [Compulsive Research](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### Black (25)
-
-4 [Abyssal Nocturnus](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BNocturnus%5D) 3 [Okiba-Gang Shinobi](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 4 [Ravenous Rats](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Distress](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 4 [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 3 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Multi colored (4)
-
-4 [Dimir Guildmage](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 
-
-##### Colorless (23)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 7 [Island](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Swamp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 2 (16)
-
-4 [Dimir Guildmage](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 4 [Lore Broker](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLore%5D+%5BBroker%5D) 4 [Ravenous Rats](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Distress](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 
-
-##### 3 (12)
-
-4 [Abyssal Nocturnus](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BNocturnus%5D) 4 [Compulsive Research](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 4 [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 
-
-##### 4 (6)
-
-3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 3 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### 5 (3)
-
-3 [Okiba-Gang Shinobi](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 
-
-37 Cards 
-
-##### Common (34)
-
-7 [Island](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Swamp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Okiba-Gang Shinobi](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 4 [Ravenous Rats](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Compulsive Research](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 4 [Distress](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 
-
-##### Uncommon (22)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 4 [Dimir Guildmage](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 4 [Lore Broker](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLore%5D+%5BBroker%5D) 3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 4 [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 3 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Rare (4)
-
-4 [Abyssal Nocturnus](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BNocturnus%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Aqueduct)
-
-[Deal Another Hand](https://web.archive.org/web/20060403000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Distress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Guildmage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Rats)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Distress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abyssal+Nocturnus)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dimir Aqueduct";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Abyssal Nocturnus";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dimir Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lore Broker";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Okiba-Gang Shinobi";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Compulsive Research";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Distress";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Honden of Night's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Megrim";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nightmare Void";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="discard_mark_">
+<h2>Discard Mark 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BNocturnus%5D">Abyssal Nocturnus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D">Dimir Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLore%5D+%5BBroker%5D">Lore Broker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D">Okiba-Gang Shinobi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D">Compulsive Research</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D">Distress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D">Nightmare Void</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D">Honden of Night's Reach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D">Megrim</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Abyssal Nocturnus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abyssal+Nocturnus)
 
@@ -248,93 +200,52 @@ Unfortunately, I still wasn't feeling this deck. I felt like I could easily lose
 
 Deckbuilding is all about finding out what works and what doesn't, through tinkering and practice. In the words of someone much more famous and wise than I, it's 1% inspiration and 99% perspiration. I removed the Blue from the deck entirely and soldiered on.
 
-#### Discard Mark 3
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Abyssal Nocturnus](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BNocturnus%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 3 [Okiba-Gang Shinobi](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 4 [Ravenous Rats](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 
-
-##### Sorcery (7)
-
-4 [Distress](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 3 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Instant (4)
-
-4 [Last Gasp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 
-
-##### Enchantment (7)
-
-3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 4 [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 
-
-##### Land (23)
-
-23 [Swamp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (37)
-
-4 [Abyssal Nocturnus](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BNocturnus%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 3 [Okiba-Gang Shinobi](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 4 [Ravenous Rats](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Distress](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 4 [Last Gasp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 4 [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 3 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Colorless (23)
-
-23 [Swamp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 2 (20)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 4 [Ravenous Rats](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Distress](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 4 [Last Gasp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 
-
-##### 3 (8)
-
-4 [Abyssal Nocturnus](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BNocturnus%5D) 4 [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 
-
-##### 4 (6)
-
-3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 3 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### 5 (3)
-
-3 [Okiba-Gang Shinobi](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 
-
-37 Cards 
-
-##### Common (38)
-
-23 [Swamp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Okiba-Gang Shinobi](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 4 [Ravenous Rats](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Distress](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 4 [Last Gasp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 
-
-##### Uncommon (14)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 4 [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 3 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Rare (8)
-
-4 [Abyssal Nocturnus](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BNocturnus%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20060403000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Last+Gasp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abyssal+Nocturnus)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Megrim)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honden+of+Night%27s+Reach)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:11:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"23";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Abyssal Nocturnus";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Okiba-Gang Shinobi";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Distress";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Honden of Night's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Megrim";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nightmare Void";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="discard_mark_">
+<h2>Discard Mark 3</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BNocturnus%5D">Abyssal Nocturnus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D">Nezumi Shortfang</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D">Okiba-Gang Shinobi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D">Distress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D">Nightmare Void</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D">Honden of Night's Reach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D">Megrim</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I thought that the Graverobbers would give me an alternate win condition through better discarding – but over the course of sixteen more games, he was never online long enough to grab a single creature! My opponents either burned, bounced, or blocked Nighteyes the Desecrator, though he had his uses in removing dredge cards from my opponent's graveyard. 
 
@@ -356,101 +267,60 @@ Games #13-17: The less I say about the [Cowardice](https://web.archive.org/web/2
 
 Tired of losing to weenie hordes, I decide to go for the sweet twelve – [Last Gasp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp), [Remand](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) and [Mana Leak](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). These are the backbones of many Black/Blue decks, and with good cause – they are cheap (both in cost and casting cost), they buy you a lot of early-game time, and they are extremely effective for their mana cost. I also dump the Nocturnus entirely – since I'm already having [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim)-doing-nothing problems, I don't need to exacerbate that situation with an extra set of [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim)s. 
 
-#### Discard Mark 5
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-3 [Dimir Guildmage](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 
-
-##### Sorcery (3)
-
-3 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Instant (12)
-
-4 [Last Gasp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 4 [Mana Leak](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Remand](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### Artifact (6)
-
-3 [Dimir Signet](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 3 [Icy Manipulator](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 
-
-##### Enchantment (9)
-
-3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 3 [Honden of Seeing Winds](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 3 [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 
-
-##### Land (23)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 10 [Island](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Blue (11)
-
-3 [Honden of Seeing Winds](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 4 [Mana Leak](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Remand](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### Black (17)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 4 [Last Gasp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 3 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Multi colored (3)
-
-3 [Dimir Guildmage](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 
-
-##### Colorless (29)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 10 [Island](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Dimir Signet](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 3 [Icy Manipulator](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 
-
-60 Cards 
-
-##### 2 (22)
-
-3 [Dimir Guildmage](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 3 [Dimir Signet](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 4 [Last Gasp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 4 [Mana Leak](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Remand](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### 3 (3)
-
-3 [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 
-
-##### 4 (9)
-
-3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 3 [Icy Manipulator](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 3 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### 5 (3)
-
-3 [Honden of Seeing Winds](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 
-
-37 Cards 
-
-##### Common (30)
-
-10 [Island](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Dimir Signet](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 4 [Last Gasp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 4 [Mana Leak](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Uncommon (30)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 3 [Dimir Guildmage](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 3 [Honden of Seeing Winds](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 3 [Icy Manipulator](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 3 [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 3 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 4 [Remand](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Aqueduct)
-
-[Deal Another Hand](https://web.archive.org/web/20060403000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Icy+Manipulator)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honden+of+Night%27s+Reach)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honden+of+Seeing+Winds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Last+Gasp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Signet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dimir Aqueduct";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dimir Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dimir Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Honden of Night's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Honden of Seeing Winds";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Icy Manipulator";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Megrim";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nightmare Void";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Remand";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="discard_mark_">
+<h2>Discard Mark 5</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D">Dimir Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D">Nightmare Void</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D">Remand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D">Dimir Signet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D">Icy Manipulator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D">Honden of Night's Reach</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D">Honden of Seeing Winds</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D">Megrim</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Games #18-20: A dozen and a half games of gnashing and gnawing and fiddling and faddling, and I can see the light! The dual Honden action goes a long way towards giving me options each game. In fact, the five-card swing each turn with two Hondens in play is advantage enough to win me games without much other help. I beat TheRealKnapster (Black/Blue Leyline of Singularity/Hunted Creatures) and Superman316 (Black/Green) behind the power of my Hondens, but then lose to Soulcollecta (Black/White weenie) as he drops a handful of one and two-drop creatures by the third turn, and runs me over.
 
@@ -464,105 +334,62 @@ In theory, I loved the idea of using the Graverobbers to grab an opponent's crea
 
 [Debtors' Knell](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debtors%27+Knell). Why make my opponent simply discard [Serra Angel](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) when Serra could come play for me? The last sacrifice to the deck was the hardest – getting rid of [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim) entirely.
 
-#### Debting Megrim
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (3)
-
-3 [Nezumi Graverobber](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 
-
-##### Sorcery (7)
-
-3 [Diabolic Tutor](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Distress](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 1 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Instant (12)
-
-3 [Last Gasp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Mana Leak](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 3 [Remand](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 3 [Telling Time](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 
-
-##### Artifact (6)
-
-3 [Dimir Signet](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 3 [Icy Manipulator](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 
-
-##### Enchantment (9)
-
-3 [Debtors' Knell](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebtors%27%5D+%5BKnell%5D) 3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 3 [Honden of Seeing Winds](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 
-
-##### Land (23)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 8 [Island](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Swamp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Blue (12)
-
-3 [Honden of Seeing Winds](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 3 [Mana Leak](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 3 [Remand](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 3 [Telling Time](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 
-
-##### Black (16)
-
-3 [Nezumi Graverobber](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 3 [Diabolic Tutor](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Distress](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 3 [Last Gasp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Multi colored (3)
-
-3 [Debtors' Knell](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebtors%27%5D+%5BKnell%5D) 
-
-##### Colorless (29)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 8 [Island](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Swamp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Dimir Signet](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 3 [Icy Manipulator](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 
-
-60 Cards 
-
-##### 2 (21)
-
-3 [Nezumi Graverobber](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 3 [Dimir Signet](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 3 [Distress](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 3 [Last Gasp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Mana Leak](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 3 [Remand](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 3 [Telling Time](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 
-
-##### 4 (10)
-
-3 [Diabolic Tutor](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 3 [Icy Manipulator](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### 5 (3)
-
-3 [Honden of Seeing Winds](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 
-
-##### 7 (3)
-
-3 [Debtors' Knell](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebtors%27%5D+%5BKnell%5D) 
-
-37 Cards 
-
-##### Common (34)
-
-8 [Island](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Swamp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Dimir Signet](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 3 [Distress](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 3 [Last Gasp](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Mana Leak](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 3 [Telling Time](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 
-
-##### Uncommon (23)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 3 [Nezumi Graverobber](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 3 [Diabolic Tutor](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Honden of Night's Reach](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 3 [Honden of Seeing Winds](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 3 [Icy Manipulator](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Nightmare Void](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 3 [Remand](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### Rare (3)
-
-3 [Debtors' Knell](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebtors%27%5D+%5BKnell%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Aqueduct)
-
-[Deal Another Hand](https://web.archive.org/web/20060403000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Signet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Aqueduct)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Signet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Telling+Time)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dimir Aqueduct";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Debtors' Knell";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dimir Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Distress";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Honden of Night's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Honden of Seeing Winds";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Icy Manipulator";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nightmare Void";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Remand";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Telling Time";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="debting_megrim">
+<h2>Debting Megrim</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D">Distress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D">Nightmare Void</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D">Remand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D">Telling Time</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D">Dimir Signet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D">Icy Manipulator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebtors%27%5D+%5BKnell%5D">Debtors' Knell</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D">Honden of Night's Reach</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D">Honden of Seeing Winds</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Debtors' Knell](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Debtors%27+Knell)
 

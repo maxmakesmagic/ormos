@@ -60,110 +60,82 @@ render_recovery:
 ---
 Congratulations to Robin Dolar, Champion of Grand Prix Boston-Worcester 2014!
 
-#### Robin Dolar
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140728000000/http://magic.wizards.com/en/decklist/deck-list-ce869f07ad0b27def840cccfe8ab8ce8.txt?n=Robin%20Dolar)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (5)
-
-4 [Liliana of the Veil](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil) 1 [Garruk Wildspeaker](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2BWildspeaker) 
-
-##### Creature (11)
-
-4 [Dark Confidant](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BConfidant) 4 [Tarmogoyf](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf) 3 [Scavenging Ooze](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze) 
-
-##### Sorcery (11)
-
-3 [Lingering Souls](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lingering%2BSouls) 4 [Thoughtseize](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 3 [Inquisition of Kozilek](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek) 1 [Maelstrom Pulse](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Maelstrom%2BPulse) 
-
-##### Instant (8)
-
-2 [Dismember](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember) 1 [Slaughter Pact](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BPact) 4 [Abrupt Decay](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay) 1 [Putrefy](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Putrefy) 
-
-##### Land (25)
-
-4 [Marsh Flats](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats) 4 [Verdant Catacombs](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs) 2 [Overgrown Tomb](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 1 [Temple Garden](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden) 1 [Godless Shrine](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine) 2 [Swamp](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 1 [Forest](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 3 [Treetop Village](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treetop%2BVillage) 3 [Tectonic Edge](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tectonic%2BEdge) 2 [Twilight Mire](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Twilight%2BMire) 1 [Stirring Wildwood](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stirring%2BWildwood) 1 [Isolated Chapel](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Isolated%2BChapel) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Grafdigger's Cage](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage) 2 [Aven Mindcensor](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aven%2BMindcensor) 1 [Thrun, the Last Troll](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thrun%252C%2Bthe%2BLast%2BTroll) 1 [Timely Reinforcements](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Timely%2BReinforcements) 1 [Obstinate Baloth](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Obstinate%2BBaloth) 2 [Stony Silence](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stony%2BSilence) 1 [Creeping Corrosion](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Creeping%2BCorrosion) 3 [Fulminator Mage](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fulminator%2BMage) 1 [Engineered Explosives](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Engineered%2BExplosives) 1 [Golgari Charm](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm) 
-
-##### White (8)
-
-3 [Lingering Souls](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lingering%2BSouls) 2 [Aven Mindcensor](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aven%2BMindcensor) 1 [Timely Reinforcements](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Timely%2BReinforcements) 2 [Stony Silence](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stony%2BSilence) 
-
-##### Black (17)
-
-4 [Dark Confidant](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BConfidant) 4 [Liliana of the Veil](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil) 4 [Thoughtseize](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 3 [Inquisition of Kozilek](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek) 2 [Dismember](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember) 
-
-##### Green (11)
-
-4 [Tarmogoyf](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf) 3 [Scavenging Ooze](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze) 1 [Garruk Wildspeaker](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2BWildspeaker) 1 [Thrun, the Last Troll](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thrun%252C%2Bthe%2BLast%2BTroll) 1 [Obstinate Baloth](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Obstinate%2BBaloth) 1 [Creeping Corrosion](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Creeping%2BCorrosion) 
-
-##### Multi colored (10)
-
-4 [Abrupt Decay](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay) 1 [Maelstrom Pulse](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Maelstrom%2BPulse) 1 [Putrefy](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Putrefy) 3 [Fulminator Mage](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fulminator%2BMage) 1 [Golgari Charm](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm) 
-
-##### Colorless (29)
-
-1 [Slaughter Pact](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BPact) 4 [Marsh Flats](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats) 4 [Verdant Catacombs](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs) 2 [Overgrown Tomb](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 1 [Temple Garden](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden) 1 [Godless Shrine](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine) 2 [Swamp](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 1 [Forest](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 3 [Treetop Village](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treetop%2BVillage) 3 [Tectonic Edge](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tectonic%2BEdge) 2 [Twilight Mire](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Twilight%2BMire) 1 [Stirring Wildwood](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stirring%2BWildwood) 1 [Isolated Chapel](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Isolated%2BChapel) 2 [Grafdigger's Cage](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage) 1 [Engineered Explosives](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Engineered%2BExplosives) 
-
-75 Cards 
-
-##### 1 (9)
-
-4 [Thoughtseize](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 3 [Inquisition of Kozilek](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek) 2 [Grafdigger's Cage](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage) 
-
-##### 2 (18)
-
-4 [Dark Confidant](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BConfidant) 4 [Tarmogoyf](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf) 3 [Scavenging Ooze](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze) 4 [Abrupt Decay](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay) 2 [Stony Silence](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stony%2BSilence) 1 [Golgari Charm](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm) 
-
-##### 3 (17)
-
-3 [Lingering Souls](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lingering%2BSouls) 4 [Liliana of the Veil](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil) 2 [Dismember](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember) 1 [Maelstrom Pulse](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Maelstrom%2BPulse) 1 [Putrefy](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Putrefy) 2 [Aven Mindcensor](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aven%2BMindcensor) 1 [Timely Reinforcements](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Timely%2BReinforcements) 3 [Fulminator Mage](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fulminator%2BMage) 
-
-##### 4 (4)
-
-1 [Garruk Wildspeaker](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2BWildspeaker) 1 [Thrun, the Last Troll](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thrun%252C%2Bthe%2BLast%2BTroll) 1 [Obstinate Baloth](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Obstinate%2BBaloth) 1 [Creeping Corrosion](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Creeping%2BCorrosion) 
-
-48 Cards 
-
-##### Common (3)
-
-2 [Swamp](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 1 [Forest](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 
-
-##### Uncommon (19)
-
-3 [Lingering Souls](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lingering%2BSouls) 3 [Inquisition of Kozilek](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek) 2 [Dismember](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember) 1 [Putrefy](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Putrefy) 3 [Treetop Village](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treetop%2BVillage) 3 [Tectonic Edge](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tectonic%2BEdge) 2 [Aven Mindcensor](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aven%2BMindcensor) 1 [Timely Reinforcements](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Timely%2BReinforcements) 1 [Golgari Charm](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm) 
-
-##### Rare (39)
-
-3 [Scavenging Ooze](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze) 4 [Thoughtseize](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 1 [Slaughter Pact](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BPact) 4 [Abrupt Decay](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay) 1 [Maelstrom Pulse](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Maelstrom%2BPulse) 4 [Marsh Flats](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats) 4 [Verdant Catacombs](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs) 2 [Overgrown Tomb](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 1 [Temple Garden](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden) 1 [Godless Shrine](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine) 2 [Twilight Mire](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Twilight%2BMire) 1 [Stirring Wildwood](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stirring%2BWildwood) 1 [Isolated Chapel](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Isolated%2BChapel) 2 [Grafdigger's Cage](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage) 1 [Obstinate Baloth](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Obstinate%2BBaloth) 2 [Stony Silence](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stony%2BSilence) 1 [Creeping Corrosion](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Creeping%2BCorrosion) 3 [Fulminator Mage](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fulminator%2BMage) 1 [Engineered Explosives](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Engineered%2BExplosives) 
-
-##### Mythic (14)
-
-4 [Dark Confidant](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BConfidant) 4 [Tarmogoyf](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf) 4 [Liliana of the Veil](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil) 1 [Garruk Wildspeaker](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2BWildspeaker) 1 [Thrun, the Last Troll](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thrun%252C%2Bthe%2BLast%2BTroll) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant) 
-
-[Deal Another Hand](https://web.archive.org/web/20140728000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Catacombs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abrupt+Decay)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk+Wildspeaker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twilight+Mire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Slaughter+Pact)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abrupt+Decay)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dismember)
+<section class="archive-deck" data-deck id="robin_dolar">
+<h2>Robin Dolar</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Liliana%2Bof%2Bthe%2BVeil">Liliana of the Veil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Garruk%2BWildspeaker">Garruk Wildspeaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dark%2BConfidant">Dark Confidant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tarmogoyf">Tarmogoyf</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Scavenging%2BOoze">Scavenging Ooze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lingering%2BSouls">Lingering Souls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Inquisition%2Bof%2BKozilek">Inquisition of Kozilek</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Maelstrom%2BPulse">Maelstrom Pulse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dismember">Dismember</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Slaughter%2BPact">Slaughter Pact</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Abrupt%2BDecay">Abrupt Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Putrefy">Putrefy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Marsh%2BFlats">Marsh Flats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Verdant%2BCatacombs">Verdant Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Overgrown%2BTomb">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2BGarden">Temple Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Godless%2BShrine">Godless Shrine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Treetop%2BVillage">Treetop Village</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tectonic%2BEdge">Tectonic Edge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Twilight%2BMire">Twilight Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stirring%2BWildwood">Stirring Wildwood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Isolated%2BChapel">Isolated Chapel</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Grafdigger%2527s%2BCage">Grafdigger's Cage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Aven%2BMindcensor">Aven Mindcensor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thrun%252C%2Bthe%2BLast%2BTroll">Thrun, the Last Troll</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Timely%2BReinforcements">Timely Reinforcements</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Obstinate%2BBaloth">Obstinate Baloth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stony%2BSilence">Stony Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Creeping%2BCorrosion">Creeping Corrosion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Fulminator%2BMage">Fulminator Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Engineered%2BExplosives">Engineered Explosives</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Golgari%2BCharm">Golgari Charm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 *   [Complete coverage of Grand Prix Boston-Worcester 2014](https://web.archive.org/web/20140728000000/http://magic.wizards.com/node/253951)

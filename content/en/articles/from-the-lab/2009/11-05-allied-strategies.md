@@ -101,97 +101,53 @@ Teamwork was eventually snuffed out as a keyword, but the Ally tribe remains, to
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d4/83/d483f7d2a7065ba090c402d1f39d7c0323c6360a3c46708be0f4b427ed0e56cf.jpg"></td></tr><tr><td>&#10;						<p>Like last week, though, I need to think of a way to get to nine mana to kick the Rite. Last time I used Goats from a regular old <a href="https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springjack+Shepherd">Springjack Shepherd</a> to fuel a <a href="https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springjack+Pasture">Springjack Pasture</a>. This time, I think I'll just play the blue and black control deck and keep the game under wraps until I hit nine mana. My plan is to load the board with Allies of all kinds and to stock counters on <a href="https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadship+Reef">Dreadship Reef</a>. Eventually a kicked Rite will land on one Ally or another. <a href="https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umara+Raptor">Umara Raptor</a> has evasion and can become huge. <a href="https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainspoil">Brainspoil</a> can find <a href="https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hagra+Diabolist">Hagra Diabolist</a>, <a href="https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seascape+Aerialist">Seascape Aerialist</a>, <a href="https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw">Shriekmaw</a>, or <a href="https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Loremaster">Sea Gate Loremaster</a>.</p>&#10;					</td></tr></tbody></table>
 
-#### Ally Replication
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Amoeboid Changeling](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmoeboid%5D+%5BChangeling%5D) 3 [Shapesharer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 4 [Umara Raptor](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 3 [Stonework Puma](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 3 [Bala Ged Thief](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBala%5D+%5BGed%5D+%5BThief%5D) 3 [Shriekmaw](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 3 [Hagra Diabolist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHagra%5D+%5BDiabolist%5D) 2 [Seascape Aerialist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 1 [Sea Gate Loremaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 
-
-##### Sorcery (7)
-
-3 [Brainspoil](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 4 [Rite of Replication](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BReplication%5D) 
-
-##### Instant (3)
-
-3 [Soul Manipulation](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BManipulation%5D) 
-
-##### Land (24)
-
-9 [Island](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Swamp](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Dreadship Reef](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 4 [Watery Grave](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 1 [Tolaria West](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D) 
-
-60 Cards 
-
-##### Blue (18)
-
-4 [Amoeboid Changeling](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmoeboid%5D+%5BChangeling%5D) 3 [Shapesharer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 4 [Umara Raptor](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 2 [Seascape Aerialist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 1 [Sea Gate Loremaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 4 [Rite of Replication](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BReplication%5D) 
-
-##### Black (12)
-
-3 [Bala Ged Thief](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBala%5D+%5BGed%5D+%5BThief%5D) 3 [Shriekmaw](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 3 [Hagra Diabolist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHagra%5D+%5BDiabolist%5D) 3 [Brainspoil](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Multi colored (3)
-
-3 [Soul Manipulation](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BManipulation%5D) 
-
-##### Colorless (27)
-
-9 [Island](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Swamp](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Dreadship Reef](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 4 [Watery Grave](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 1 [Tolaria West](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D) 3 [Stonework Puma](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 
-
-60 Cards 
-
-##### 2 (7)
-
-4 [Amoeboid Changeling](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmoeboid%5D+%5BChangeling%5D) 3 [Shapesharer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 
-
-##### 3 (10)
-
-4 [Umara Raptor](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 3 [Stonework Puma](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 3 [Soul Manipulation](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BManipulation%5D) 
-
-##### 4 (7)
-
-3 [Bala Ged Thief](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBala%5D+%5BGed%5D+%5BThief%5D) 4 [Rite of Replication](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BReplication%5D) 
-
-##### 5 (12)
-
-3 [Shriekmaw](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 3 [Hagra Diabolist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHagra%5D+%5BDiabolist%5D) 2 [Seascape Aerialist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 1 [Sea Gate Loremaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 3 [Brainspoil](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-36 Cards 
-
-##### Common (29)
-
-9 [Island](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Swamp](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Amoeboid Changeling](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmoeboid%5D+%5BChangeling%5D) 4 [Umara Raptor](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 3 [Stonework Puma](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 3 [Brainspoil](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Uncommon (15)
-
-4 [Dreadship Reef](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 3 [Shriekmaw](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 3 [Hagra Diabolist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHagra%5D+%5BDiabolist%5D) 2 [Seascape Aerialist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 3 [Soul Manipulation](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BManipulation%5D) 
-
-##### Rare (16)
-
-4 [Watery Grave](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 1 [Tolaria West](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D) 3 [Shapesharer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 3 [Bala Ged Thief](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBala%5D+%5BGed%5D+%5BThief%5D) 1 [Sea Gate Loremaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 4 [Rite of Replication](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BReplication%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20091105000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainspoil)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bala+Ged+Thief)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rite+of+Replication)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hagra+Diabolist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dreadship Reef";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Watery Grave";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tolaria West";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Amoeboid Changeling";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shapesharer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Umara Raptor";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Stonework Puma";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bala Ged Thief";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Shriekmaw";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hagra Diabolist";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Seascape Aerialist";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Sea Gate Loremaster";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainspoil";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rite of Replication";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Soul Manipulation";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="ally_replication">
+<h2>Ally Replication</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmoeboid%5D+%5BChangeling%5D">Amoeboid Changeling</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D">Shapesharer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D">Umara Raptor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D">Stonework Puma</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBala%5D+%5BGed%5D+%5BThief%5D">Bala Ged Thief</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D">Shriekmaw</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHagra%5D+%5BDiabolist%5D">Hagra Diabolist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D">Seascape Aerialist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D">Sea Gate Loremaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D">Brainspoil</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BReplication%5D">Rite of Replication</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BManipulation%5D">Soul Manipulation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D">Dreadship Reef</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D">Watery Grave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D">Tolaria West</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -245,101 +201,52 @@ This leads us very neatly into a subsection about [Turntimber Ranger](https://we
 
 There are so many variations on decklists that could be made to sum up this section. You could slant it heavily towards Allies, or turn it into a 100 card [Nissa Revane](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa+Revane)-themed deck (which sounds fun as hell.) I'll do my best to incorporate a bit of everything, but it'll be tough.
 
-#### Nissasty
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Nissa Revane](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BRevane%5D) 
-
-##### Creature (30)
-
-4 [Llanowar Elves](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Elvish Vanguard](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVanguard%5D) 1 [Heritage Druid](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeritage%5D+%5BDruid%5D) 1 [Essence Warden](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BWarden%5D) 1 [Woodland Changeling](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 2 [Elvish Visionary](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 4 [Nissa's Chosen](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BChosen%5D) 4 [Tajuru Archer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BArcher%5D) 4 [Joraga Bard](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BBard%5D) 4 [Wren's Run Packmaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 4 [Turntimber Ranger](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurntimber%5D+%5BRanger%5D) 
-
-##### Instant (2)
-
-2 [Artificial Evolution](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificial%5D+%5BEvolution%5D) 
-
-##### Land (24)
-
-18 [Forest](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Misty Rainforest](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 2 [Island](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (2)
-
-2 [Artificial Evolution](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificial%5D+%5BEvolution%5D) 
-
-##### Green (34)
-
-4 [Llanowar Elves](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Elvish Vanguard](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVanguard%5D) 1 [Heritage Druid](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeritage%5D+%5BDruid%5D) 1 [Essence Warden](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BWarden%5D) 1 [Woodland Changeling](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 2 [Elvish Visionary](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 4 [Nissa's Chosen](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BChosen%5D) 4 [Tajuru Archer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BArcher%5D) 4 [Joraga Bard](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BBard%5D) 4 [Wren's Run Packmaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 4 [Turntimber Ranger](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurntimber%5D+%5BRanger%5D) 4 [Nissa Revane](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BRevane%5D) 
-
-##### Colorless (24)
-
-18 [Forest](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Misty Rainforest](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 2 [Island](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Llanowar Elves](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Heritage Druid](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeritage%5D+%5BDruid%5D) 1 [Essence Warden](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BWarden%5D) 2 [Artificial Evolution](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificial%5D+%5BEvolution%5D) 
-
-##### 2 (8)
-
-1 [Elvish Vanguard](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVanguard%5D) 1 [Woodland Changeling](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 2 [Elvish Visionary](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 4 [Nissa's Chosen](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BChosen%5D) 
-
-##### 3 (4)
-
-4 [Tajuru Archer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BArcher%5D) 
-
-##### 4 (12)
-
-4 [Joraga Bard](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BBard%5D) 4 [Wren's Run Packmaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 4 [Nissa Revane](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BRevane%5D) 
-
-##### 5 (4)
-
-4 [Turntimber Ranger](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurntimber%5D+%5BRanger%5D) 
-
-36 Cards 
-
-##### Common (36)
-
-18 [Forest](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Llanowar Elves](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Essence Warden](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BWarden%5D) 1 [Woodland Changeling](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 2 [Elvish Visionary](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 4 [Nissa's Chosen](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BChosen%5D) 4 [Joraga Bard](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BBard%5D) 
-
-##### Uncommon (5)
-
-1 [Heritage Druid](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeritage%5D+%5BDruid%5D) 4 [Tajuru Archer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BArcher%5D) 
-
-##### Rare (15)
-
-4 [Misty Rainforest](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 1 [Elvish Vanguard](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVanguard%5D) 4 [Wren's Run Packmaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 4 [Turntimber Ranger](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurntimber%5D+%5BRanger%5D) 2 [Artificial Evolution](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificial%5D+%5BEvolution%5D) 
-
-##### Mythic (4)
-
-4 [Nissa Revane](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BRevane%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20091105000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Turntimber+Ranger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Turntimber+Ranger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misty+Rainforest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tajuru+Archer)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Misty Rainforest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Elvish Vanguard";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Heritage Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Essence Warden";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Woodland Changeling";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Visionary";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nissa's Chosen";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tajuru Archer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Joraga Bard";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Wren's Run Packmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Turntimber Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nissa Revane";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Artificial Evolution";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="nissasty">
+<h2>Nissasty</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BRevane%5D">Nissa Revane</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVanguard%5D">Elvish Vanguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeritage%5D+%5BDruid%5D">Heritage Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BWarden%5D">Essence Warden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D">Woodland Changeling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D">Elvish Visionary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BChosen%5D">Nissa's Chosen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BArcher%5D">Tajuru Archer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BBard%5D">Joraga Bard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D">Wren's Run Packmaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurntimber%5D+%5BRanger%5D">Turntimber Ranger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificial%5D+%5BEvolution%5D">Artificial Evolution</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -357,117 +264,64 @@ Also, I can't help but think [Elvish Soultiller](https://web.archive.org/web/200
 
 I knew when Ally Week came I would have to build 'the Ally deck'. This is just like 'the Sliver deck', you know, the one that used one of every Sliver ever in a giant deck? Since there aren't nearly as many Allies in existence, I think we can squeeze this into a 60 card deck. This follows the principle of the 'Insert-Tribe-Here decks': Just play Allies and have fun with them! Enjoy watching a [Kazuul Warlord](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kazuul+Warlord) load your team with +1/+1 counters, or [Kabira Evangel](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabira+Evangel) making your team unblockable or untargetable, or [Sea Gate Loremaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Loremaster) tapping to draw four or five cards at once. Overall, just enjoy the mechanic!
 
-#### 'The Ally Deck'
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-2 [Bala Ged Thief](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBala%5D+%5BGed%5D+%5BThief%5D) 2 [Highland Berserker](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BBerserker%5D) 1 [Kazandu Blademaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 2 [Ondu Cleric](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D) 2 [Oran-Rief Survivalist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief%5D+%5BSurvivalist%5D) 2 [Kabira Evangel](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 2 [Makindi Shieldmate](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BShieldmate%5D) 4 [Stonework Puma](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 2 [Tajuru Archer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BArcher%5D) 2 [Umara Raptor](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 1 [Joraga Bard](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BBard%5D) 1 [Nimana Sell-Sword](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimana%5D+%5BSell-Sword%5D) 1 [Hagra Diabolist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHagra%5D+%5BDiabolist%5D) 1 [Kazuul Warlord](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BWarlord%5D) 1 [Sea Gate Loremaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 1 [Seascape Aerialist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 1 [Tuktuk Grunts](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTuktuk%5D+%5BGrunts%5D) 1 [Turntimber Ranger](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurntimber%5D+%5BRanger%5D) 1 [Murasa Pyromancer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurasa%5D+%5BPyromancer%5D) 
-
-##### Sorcery (2)
-
-1 [Hypergenesis](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypergenesis%5D) 1 [Allied Strategies](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllied%5D+%5BStrategies%5D) 
-
-##### Artifact (4)
-
-4 [Wayfarer's Bauble](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Land (24)
-
-4 [Terramorphic Expanse](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 5 [Plains](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Forest](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mountain](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Island](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### White (7)
-
-1 [Kazandu Blademaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 2 [Ondu Cleric](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D) 2 [Kabira Evangel](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 2 [Makindi Shieldmate](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BShieldmate%5D) 
-
-##### Blue (5)
-
-2 [Umara Raptor](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 1 [Sea Gate Loremaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 1 [Seascape Aerialist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 1 [Allied Strategies](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllied%5D+%5BStrategies%5D) 
-
-##### Black (4)
-
-2 [Bala Ged Thief](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBala%5D+%5BGed%5D+%5BThief%5D) 1 [Nimana Sell-Sword](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimana%5D+%5BSell-Sword%5D) 1 [Hagra Diabolist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHagra%5D+%5BDiabolist%5D) 
-
-##### Red (5)
-
-2 [Highland Berserker](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BBerserker%5D) 1 [Kazuul Warlord](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BWarlord%5D) 1 [Tuktuk Grunts](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTuktuk%5D+%5BGrunts%5D) 1 [Murasa Pyromancer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurasa%5D+%5BPyromancer%5D) 
-
-##### Green (7)
-
-2 [Oran-Rief Survivalist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief%5D+%5BSurvivalist%5D) 2 [Tajuru Archer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BArcher%5D) 1 [Joraga Bard](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BBard%5D) 1 [Turntimber Ranger](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurntimber%5D+%5BRanger%5D) 1 [Hypergenesis](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypergenesis%5D) 
-
-##### Colorless (32)
-
-4 [Terramorphic Expanse](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 5 [Plains](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Forest](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mountain](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Island](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Stonework Puma](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Wayfarer's Bauble](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### 2 (7)
-
-2 [Highland Berserker](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BBerserker%5D) 1 [Kazandu Blademaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 2 [Ondu Cleric](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D) 2 [Oran-Rief Survivalist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief%5D+%5BSurvivalist%5D) 
-
-##### 3 (12)
-
-2 [Kabira Evangel](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 2 [Makindi Shieldmate](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BShieldmate%5D) 4 [Stonework Puma](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 2 [Tajuru Archer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BArcher%5D) 2 [Umara Raptor](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 
-
-##### 4 (4)
-
-2 [Bala Ged Thief](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBala%5D+%5BGed%5D+%5BThief%5D) 1 [Joraga Bard](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BBard%5D) 1 [Nimana Sell-Sword](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimana%5D+%5BSell-Sword%5D) 
-
-##### 5 (7)
-
-1 [Hagra Diabolist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHagra%5D+%5BDiabolist%5D) 1 [Kazuul Warlord](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BWarlord%5D) 1 [Sea Gate Loremaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 1 [Seascape Aerialist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 1 [Tuktuk Grunts](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTuktuk%5D+%5BGrunts%5D) 1 [Turntimber Ranger](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurntimber%5D+%5BRanger%5D) 1 [Allied Strategies](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllied%5D+%5BStrategies%5D) 
-
-##### 6 (1)
-
-1 [Murasa Pyromancer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurasa%5D+%5BPyromancer%5D) 
-
-35 Cards 
-
-##### Common (45)
-
-4 [Terramorphic Expanse](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 5 [Plains](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Forest](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mountain](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Island](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Highland Berserker](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BBerserker%5D) 2 [Ondu Cleric](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D) 2 [Oran-Rief Survivalist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief%5D+%5BSurvivalist%5D) 2 [Makindi Shieldmate](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BShieldmate%5D) 4 [Stonework Puma](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 2 [Umara Raptor](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 1 [Joraga Bard](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BBard%5D) 1 [Nimana Sell-Sword](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimana%5D+%5BSell-Sword%5D) 1 [Tuktuk Grunts](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTuktuk%5D+%5BGrunts%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Uncommon (7)
-
-1 [Kazandu Blademaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 2 [Tajuru Archer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BArcher%5D) 1 [Hagra Diabolist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHagra%5D+%5BDiabolist%5D) 1 [Seascape Aerialist](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 1 [Murasa Pyromancer](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurasa%5D+%5BPyromancer%5D) 1 [Allied Strategies](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllied%5D+%5BStrategies%5D) 
-
-##### Rare (7)
-
-2 [Bala Ged Thief](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBala%5D+%5BGed%5D+%5BThief%5D) 2 [Kabira Evangel](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 1 [Kazuul Warlord](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BWarlord%5D) 1 [Sea Gate Loremaster](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 1 [Turntimber Ranger](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurntimber%5D+%5BRanger%5D) 
-
-##### Mythic (1)
-
-1 [Hypergenesis](https://web.archive.org/web/20091105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypergenesis%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-
-[Deal Another Hand](https://web.archive.org/web/20091105000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nimana+Sell-Sword)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Joraga+Bard)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ondu+Cleric)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:28:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bala Ged Thief";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Highland Berserker";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kazandu Blademaster";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ondu Cleric";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Oran-Rief Survivalist";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kabira Evangel";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Makindi Shieldmate";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Stonework Puma";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tajuru Archer";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Umara Raptor";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Joraga Bard";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Nimana Sell-Sword";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hagra Diabolist";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kazuul Warlord";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Sea Gate Loremaster";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Seascape Aerialist";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tuktuk Grunts";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Turntimber Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Murasa Pyromancer";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Hypergenesis";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Allied Strategies";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_ally_deck">
+<h2>'The Ally Deck'</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBala%5D+%5BGed%5D+%5BThief%5D">Bala Ged Thief</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BBerserker%5D">Highland Berserker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D">Kazandu Blademaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D">Ondu Cleric</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief%5D+%5BSurvivalist%5D">Oran-Rief Survivalist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D">Kabira Evangel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BShieldmate%5D">Makindi Shieldmate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D">Stonework Puma</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BArcher%5D">Tajuru Archer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D">Umara Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BBard%5D">Joraga Bard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimana%5D+%5BSell-Sword%5D">Nimana Sell-Sword</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHagra%5D+%5BDiabolist%5D">Hagra Diabolist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BWarlord%5D">Kazuul Warlord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D">Sea Gate Loremaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D">Seascape Aerialist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTuktuk%5D+%5BGrunts%5D">Tuktuk Grunts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurntimber%5D+%5BRanger%5D">Turntimber Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurasa%5D+%5BPyromancer%5D">Murasa Pyromancer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypergenesis%5D">Hypergenesis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllied%5D+%5BStrategies%5D">Allied Strategies</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

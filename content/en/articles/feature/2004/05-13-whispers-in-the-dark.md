@@ -100,101 +100,58 @@ Some of you figured this out the second you saw the card. That's because some of
 
 You still have to hardcast Phage, and do it while Endless Whispers is in play. After that, you can pretty much do anything you want. The quick win is to sacrifice Phage immediately to [Spawning Pit](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawning+Pit) or [Cabal Therapy](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) or anything else. [High Market](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Market)! [Marjhan](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marjhan)! [Thelonite Druid](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelonite+Druid)! [Viscerid Drone](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viscerid+Drone)! But more likely [Spawning Pit](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawning+Pit) or [Cabal Therapy](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy). The best part is that you don't necessarily need that third piece of the puzzle. Just attack with Phage. Your opponent can't leave it unblocked or he'll lose. He can't block and kill it or he'll lose. So he's got to chump-block Phage forever, and at the end of every turn, you get to bring the speed bump back into play on your side. How long can anyone keep that up? This tactic will be used by people who think making your opponent squirm is even better than making your opponent lose.
 
-#### Self-Phagellation
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Phage the Untouchable](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 
-
-##### Sorcery (20)
-
-4 [Cabal Therapy](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Chainer's Edict](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Innocent Blood](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 4 [Mutilate](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 
-
-##### Instant (2)
-
-2 [Insidious Dreams](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 
-
-##### Artifact (4)
-
-2 [Talisman of Dominance](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 2 [Talisman of Indulgence](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### Enchantment (4)
-
-4 [Endless Whispers](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 
-
-##### Land (26)
-
-22 [Swamp](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Cabal Coffers](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 
-
-60 Cards 
-
-##### Black (30)
-
-4 [Phage the Untouchable](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 4 [Cabal Therapy](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Chainer's Edict](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Endless Whispers](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 4 [Innocent Blood](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 2 [Insidious Dreams](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 4 [Mutilate](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 
-
-##### Colorless (30)
-
-22 [Swamp](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Cabal Coffers](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 2 [Talisman of Dominance](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 2 [Talisman of Indulgence](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Cabal Therapy](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Innocent Blood](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 
-
-##### 2 (8)
-
-4 [Chainer's Edict](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 2 [Talisman of Dominance](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 2 [Talisman of Indulgence](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### 4 (14)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Endless Whispers](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 2 [Insidious Dreams](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 4 [Mutilate](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 
-
-##### 7 (4)
-
-4 [Phage the Untouchable](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 
-
-34 Cards 
-
-##### Common (26)
-
-22 [Swamp](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Innocent Blood](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 
-
-##### Uncommon (16)
-
-4 [Cabal Therapy](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Chainer's Edict](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Talisman of Dominance](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 2 [Talisman of Indulgence](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### Rare (10)
-
-4 [Endless Whispers](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 2 [Insidious Dreams](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 4 [Mutilate](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 
-
-##### Mythic (8)
-
-4 [Cabal Coffers](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 4 [Phage the Untouchable](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040513000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Coffers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Therapy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Therapy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Coffers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Endless+Whispers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Insidious+Dreams)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Coffers";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Phage the Untouchable";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Therapy";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chainer's Edict";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Endless Whispers";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Innocent Blood";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Insidious Dreams";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mutilate";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talisman of Dominance";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Talisman of Indulgence";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="self-phagellation">
+<h2>Self-Phagellation</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D">Phage the Untouchable</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D">Cabal Therapy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D">Chainer's Edict</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D">Innocent Blood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D">Mutilate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D">Insidious Dreams</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D">Talisman of Dominance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D">Talisman of Indulgence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D">Endless Whispers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Use #3: Play with creatures your opponent doesn't want.
 
@@ -212,109 +169,59 @@ You want to take all your opponent's creatures after they die. Unfortunately, yo
 
 The core of this deck comes from Ian Hitchcock, who wrote in suggesting [Genesis Chamber](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber)-[Cavern Harpy](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Harpy)-[Death Match](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Match) wackiness. With the artifact and the enchantment in play and the creature in hand, you have an engine that says “![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif): Put a 1/1 Myr artifact creature token into play and give two target creatures -3/-3 until end of turn.” That's not exactly true. You can give one creature -6/-6 if you want. Use the Harpy's gating ability to bounce itself back to your hand so you can immediately replay it, and away we go! This seems like a fine place to stick Endless Whispers. Add in a couple of ways to sacrifice creatures and a few creatures your opponent doesn't want (good news: [Accursed Centaur](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accursed+Centaur)—the worst card in *Onslaught*?—fits both bills!) I never thought I'd have the opportunity to make [Skulltap](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skulltap) decks in two consecutive weeks.
 
-#### Whispers of the Harpy
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-3 [Accursed Centaur](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccursed%5D+%5BCentaur%5D) 4 [Cavern Harpy](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BHarpy%5D) 1 [Eater of Days](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEater%5D+%5Bof%5D+%5BDays%5D) 4 [Hapless Researcher](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 1 [Leveler](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeveler%5D) 1 [Nantuko Shade](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 2 [Skywing Aven](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywing%5D+%5BAven%5D) 2 [Wretched Anurid](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BAnurid%5D) 
-
-##### Sorcery (4)
-
-1 [Diabolic Tutor](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Skulltap](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulltap%5D) 
-
-##### Artifact (6)
-
-4 [Genesis Chamber](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 2 [Spawning Pit](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-##### Enchantment (8)
-
-4 [Death Match](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BMatch%5D) 4 [Endless Whispers](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 
-
-##### Land (24)
-
-7 [Island](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Polluted Delta](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 3 [Tainted Isle](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D) 
-
-60 Cards 
-
-##### Blue (6)
-
-4 [Hapless Researcher](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 2 [Skywing Aven](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywing%5D+%5BAven%5D) 
-
-##### Black (18)
-
-3 [Accursed Centaur](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccursed%5D+%5BCentaur%5D) 1 [Nantuko Shade](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 2 [Wretched Anurid](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BAnurid%5D) 4 [Death Match](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BMatch%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Endless Whispers](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 3 [Skulltap](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulltap%5D) 
-
-##### Multi colored (4)
-
-4 [Cavern Harpy](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BHarpy%5D) 
-
-##### Colorless (32)
-
-7 [Island](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Polluted Delta](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 3 [Tainted Isle](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D) 1 [Eater of Days](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEater%5D+%5Bof%5D+%5BDays%5D) 1 [Leveler](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeveler%5D) 4 [Genesis Chamber](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 2 [Spawning Pit](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-3 [Accursed Centaur](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccursed%5D+%5BCentaur%5D) 4 [Hapless Researcher](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 
-
-##### 2 (16)
-
-4 [Cavern Harpy](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BHarpy%5D) 1 [Nantuko Shade](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 2 [Wretched Anurid](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BAnurid%5D) 4 [Genesis Chamber](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 3 [Skulltap](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulltap%5D) 2 [Spawning Pit](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-##### 3 (2)
-
-2 [Skywing Aven](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywing%5D+%5BAven%5D) 
-
-##### 4 (10)
-
-1 [Eater of Days](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEater%5D+%5Bof%5D+%5BDays%5D) 4 [Death Match](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BMatch%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Endless Whispers](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 
-
-##### 5 (1)
-
-1 [Leveler](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeveler%5D) 
-
-36 Cards 
-
-##### Common (36)
-
-7 [Island](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Accursed Centaur](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccursed%5D+%5BCentaur%5D) 4 [Cavern Harpy](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BHarpy%5D) 4 [Hapless Researcher](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 1 [Leveler](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeveler%5D) 2 [Skywing Aven](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywing%5D+%5BAven%5D) 2 [Wretched Anurid](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BAnurid%5D) 3 [Skulltap](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulltap%5D) 
-
-##### Uncommon (10)
-
-3 [Tainted Isle](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Genesis Chamber](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 2 [Spawning Pit](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-##### Rare (10)
-
-1 [Eater of Days](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEater%5D+%5Bof%5D+%5BDays%5D) 1 [Nantuko Shade](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 4 [Death Match](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BMatch%5D) 4 [Endless Whispers](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 
-
-##### Mythic (4)
-
-4 [Polluted Delta](https://web.archive.org/web/20040513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040513000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skulltap)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eater+of+Days)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Shade)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis+Chamber)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hapless+Researcher)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tainted Isle";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Accursed Centaur";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cavern Harpy";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Eater of Days";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hapless Researcher";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Leveler";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Nantuko Shade";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Skywing Aven";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Wretched Anurid";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Death Match";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Endless Whispers";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Genesis Chamber";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Skulltap";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spawning Pit";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="whispers_of_the_harpy">
+<h2>Whispers of the Harpy</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccursed%5D+%5BCentaur%5D">Accursed Centaur</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BHarpy%5D">Cavern Harpy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEater%5D+%5Bof%5D+%5BDays%5D">Eater of Days</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D">Hapless Researcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeveler%5D">Leveler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D">Nantuko Shade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywing%5D+%5BAven%5D">Skywing Aven</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BAnurid%5D">Wretched Anurid</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulltap%5D">Skulltap</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D">Genesis Chamber</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D">Spawning Pit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BMatch%5D">Death Match</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D">Endless Whispers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D">Tainted Isle</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Use #6: Play with 0/0 creatures.
 

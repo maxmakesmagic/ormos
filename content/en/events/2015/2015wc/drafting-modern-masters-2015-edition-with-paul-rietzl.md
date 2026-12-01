@@ -90,136 +90,92 @@ Paul looked over his deck as he sleeved it up…after tossing the first and last
 
 Though it sounds like Paul Rietzl's settling, it's just the opposite. This is how the man made it to the Pro Tour Hall of Fame; this is how the man remains competitive despite all the other life events and changes being hurled at him. Rietzl understands well how to make a deck work, even if it's not a 10.
 
-#### Paul Rietzl's Black-Red – 2015 World Championship
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-2 [Duskhunter Bat](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskhunter%5D+%5BBat%5D) 1 [Plagued Rusalka](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 1 [Sickle Ripper](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickle%5D+%5BRipper%5D) 1 [Vampire Lacerator](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D) 1 [Vampire Outcasts](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BOutcasts%5D) 1 [Blood Ogre](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BOgre%5D) 1 [Goblin Fireslinger](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFireslinger%5D) 1 [Hellkite Charger](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BCharger%5D) 1 [Inner-Flame Igniter](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner-Flame%5D+%5BIgniter%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 1 [Soulbright Flamekin](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 1 [Spitebellows](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitebellows%5D) 1 [Runed Servitor](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BServitor%5D) 
-
-##### Sorcery (2)
-
-1 [Sign in Blood](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 1 [Spread the Sickness](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpread%5D+%5Bthe%5D+%5BSickness%5D) 
-
-##### Instant (4)
-
-1 [Wrecking Ball](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 2 [Burst Lightning](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 1 [Comet Storm](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComet%5D+%5BStorm%5D) 
-
-##### Artifact (2)
-
-1 [Flayer Husk](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5BHusk%5D) 1 [Copper Carapace](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BCarapace%5D) 
-
-##### Land (17)
-
-9 [Mountain](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Other (1)
-
-1 Gorehorn Minotaur 
-
-40 Cards 
-
-##### Sideboard (22)
-
-1 [Ulamog's Crusher](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BCrusher%5D) 1 [Mighty Leap](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 1 [Sunlance](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunlance%5D) 1 [Vengeful Rebirth](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BRebirth%5D) 1 [Helium Squirter](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelium%5D+%5BSquirter%5D) 1 [Repeal](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 2 [Hearthfire Hobgoblin](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearthfire%5D+%5BHobgoblin%5D) 1 [Deathmark](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmark%5D) 1 [Scuttling Death](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttling%5D+%5BDeath%5D) 1 [Waking Nightmare](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 1 [Etched Oracle](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 1 [Dragonsoul Knight](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonsoul%5D+%5BKnight%5D) 2 [Goblin War Paint](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWar%5D+%5BPaint%5D) 1 [Incandescent Soulstoke](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 2 [Smash to Smithereens](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D+%5Bto%5D+%5BSmithereens%5D) 1 [Worldheart Phoenix](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldheart%5D+%5BPhoenix%5D) 1 [Commune with Nature](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5BNature%5D) 1 [Gnarlid Pack](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarlid%5D+%5BPack%5D) 1 [Thrive](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrive%5D) 
-
-##### White (2)
-
-1 [Mighty Leap](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 1 [Sunlance](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunlance%5D) 
-
-##### Blue (2)
-
-1 [Helium Squirter](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelium%5D+%5BSquirter%5D) 1 [Repeal](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 
-
-##### Black (11)
-
-2 [Duskhunter Bat](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskhunter%5D+%5BBat%5D) 1 [Plagued Rusalka](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 1 [Sickle Ripper](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickle%5D+%5BRipper%5D) 1 [Sign in Blood](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 1 [Spread the Sickness](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpread%5D+%5Bthe%5D+%5BSickness%5D) 1 [Vampire Lacerator](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D) 1 [Vampire Outcasts](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BOutcasts%5D) 1 [Deathmark](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmark%5D) 1 [Scuttling Death](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttling%5D+%5BDeath%5D) 1 [Waking Nightmare](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 
-
-##### Red (17)
-
-1 [Blood Ogre](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BOgre%5D) 2 [Burst Lightning](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 1 [Comet Storm](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComet%5D+%5BStorm%5D) 1 [Goblin Fireslinger](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFireslinger%5D) 1 [Hellkite Charger](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BCharger%5D) 1 [Inner-Flame Igniter](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner-Flame%5D+%5BIgniter%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 1 [Soulbright Flamekin](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 1 [Spitebellows](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitebellows%5D) 1 [Dragonsoul Knight](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonsoul%5D+%5BKnight%5D) 2 [Goblin War Paint](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWar%5D+%5BPaint%5D) 1 [Incandescent Soulstoke](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 2 [Smash to Smithereens](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D+%5Bto%5D+%5BSmithereens%5D) 1 [Worldheart Phoenix](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldheart%5D+%5BPhoenix%5D) 
-
-##### Green (3)
-
-1 [Commune with Nature](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5BNature%5D) 1 [Gnarlid Pack](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarlid%5D+%5BPack%5D) 1 [Thrive](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrive%5D) 
-
-##### Multi colored (4)
-
-1 [Wrecking Ball](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 1 [Vengeful Rebirth](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BRebirth%5D) 2 [Hearthfire Hobgoblin](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearthfire%5D+%5BHobgoblin%5D) 
-
-##### Colorless (23)
-
-9 [Mountain](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Gorehorn Minotaur 1 [Flayer Husk](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5BHusk%5D) 1 [Runed Servitor](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BServitor%5D) 1 [Copper Carapace](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BCarapace%5D) 1 [Ulamog's Crusher](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BCrusher%5D) 1 [Etched Oracle](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 
-
-62 Cards 
-
-##### (1)
-
-1 Gorehorn Minotaur 
-
-##### 1 (12)
-
-1 [Plagued Rusalka](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 1 [Vampire Lacerator](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D) 2 [Burst Lightning](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 1 [Goblin Fireslinger](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFireslinger%5D) 1 [Flayer Husk](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5BHusk%5D) 1 [Copper Carapace](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BCarapace%5D) 1 [Sunlance](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunlance%5D) 1 [Repeal](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 1 [Deathmark](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmark%5D) 1 [Commune with Nature](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5BNature%5D) 1 [Thrive](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrive%5D) 
-
-##### 2 (13)
-
-2 [Duskhunter Bat](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskhunter%5D+%5BBat%5D) 1 [Sickle Ripper](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickle%5D+%5BRipper%5D) 1 [Sign in Blood](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 1 [Comet Storm](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComet%5D+%5BStorm%5D) 1 [Soulbright Flamekin](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 1 [Runed Servitor](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BServitor%5D) 1 [Mighty Leap](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 2 [Goblin War Paint](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWar%5D+%5BPaint%5D) 2 [Smash to Smithereens](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D+%5Bto%5D+%5BSmithereens%5D) 1 [Gnarlid Pack](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarlid%5D+%5BPack%5D) 
-
-##### 3 (7)
-
-1 [Blood Ogre](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BOgre%5D) 1 [Inner-Flame Igniter](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner-Flame%5D+%5BIgniter%5D) 2 [Hearthfire Hobgoblin](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearthfire%5D+%5BHobgoblin%5D) 1 [Waking Nightmare](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 1 [Dragonsoul Knight](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonsoul%5D+%5BKnight%5D) 1 [Incandescent Soulstoke](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 
-
-##### 4 (4)
-
-1 [Wrecking Ball](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 1 [Vampire Outcasts](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BOutcasts%5D) 1 [Etched Oracle](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 1 [Worldheart Phoenix](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldheart%5D+%5BPhoenix%5D) 
-
-##### 5 (3)
-
-1 [Spread the Sickness](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpread%5D+%5Bthe%5D+%5BSickness%5D) 1 [Helium Squirter](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelium%5D+%5BSquirter%5D) 1 [Scuttling Death](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttling%5D+%5BDeath%5D) 
-
-##### 6 (4)
-
-1 [Hellkite Charger](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BCharger%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 1 [Spitebellows](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitebellows%5D) 1 [Vengeful Rebirth](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BRebirth%5D) 
-
-##### 8 (1)
-
-1 [Ulamog's Crusher](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BCrusher%5D) 
-
-45 Cards 
-
-##### Common (47)
-
-9 [Mountain](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Duskhunter Bat](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskhunter%5D+%5BBat%5D) 1 [Plagued Rusalka](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 1 [Sickle Ripper](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickle%5D+%5BRipper%5D) 1 [Sign in Blood](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 1 [Vampire Lacerator](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D) 1 [Blood Ogre](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BOgre%5D) 2 [Burst Lightning](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 1 [Goblin Fireslinger](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFireslinger%5D) 1 Gorehorn Minotaur 1 [Inner-Flame Igniter](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner-Flame%5D+%5BIgniter%5D) 1 [Soulbright Flamekin](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 1 [Flayer Husk](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5BHusk%5D) 1 [Copper Carapace](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BCarapace%5D) 1 [Ulamog's Crusher](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BCrusher%5D) 1 [Mighty Leap](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 1 [Sunlance](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunlance%5D) 1 [Helium Squirter](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelium%5D+%5BSquirter%5D) 1 [Repeal](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 1 [Scuttling Death](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttling%5D+%5BDeath%5D) 1 [Waking Nightmare](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 1 [Dragonsoul Knight](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonsoul%5D+%5BKnight%5D) 2 [Goblin War Paint](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWar%5D+%5BPaint%5D) 2 [Smash to Smithereens](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D+%5Bto%5D+%5BSmithereens%5D) 1 [Commune with Nature](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5BNature%5D) 1 [Gnarlid Pack](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarlid%5D+%5BPack%5D) 1 [Thrive](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrive%5D) 
-
-##### Uncommon (13)
-
-1 [Wrecking Ball](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 1 [Spread the Sickness](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpread%5D+%5Bthe%5D+%5BSickness%5D) 1 [Vampire Outcasts](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BOutcasts%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 1 [Spitebellows](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitebellows%5D) 1 [Runed Servitor](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BServitor%5D) 1 [Vengeful Rebirth](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BRebirth%5D) 2 [Hearthfire Hobgoblin](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearthfire%5D+%5BHobgoblin%5D) 1 [Deathmark](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmark%5D) 1 [Etched Oracle](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 1 [Incandescent Soulstoke](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D) 1 [Worldheart Phoenix](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldheart%5D+%5BPhoenix%5D) 
-
-##### Rare (1)
-
-1 [Hellkite Charger](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BCharger%5D) 
-
-##### Mythic (1)
-
-1 [Comet Storm](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComet%5D+%5BStorm%5D) 
-
-62 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20150827000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Runed+Servitor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulbright+Flamekin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burst+Lightning)
+<section class="archive-deck" data-deck id="paul_rietzls_black-red___world_championship">
+<h2>Paul Rietzl's Black-Red – 2015 World Championship</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskhunter%5D+%5BBat%5D">Duskhunter Bat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D">Plagued Rusalka</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickle%5D+%5BRipper%5D">Sickle Ripper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D">Vampire Lacerator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BOutcasts%5D">Vampire Outcasts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BOgre%5D">Blood Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFireslinger%5D">Goblin Fireslinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BCharger%5D">Hellkite Charger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner-Flame%5D+%5BIgniter%5D">Inner-Flame Igniter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D">Skarrgan Firebird</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D">Soulbright Flamekin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitebellows%5D">Spitebellows</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BServitor%5D">Runed Servitor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D">Sign in Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpread%5D+%5Bthe%5D+%5BSickness%5D">Spread the Sickness</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D">Wrecking Ball</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D">Burst Lightning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComet%5D+%5BStorm%5D">Comet Storm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5BHusk%5D">Flayer Husk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BCarapace%5D">Copper Carapace</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gorehorn+Minotaur">Gorehorn Minotaur</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (22)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BCrusher%5D">Ulamog's Crusher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D">Mighty Leap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunlance%5D">Sunlance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BRebirth%5D">Vengeful Rebirth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelium%5D+%5BSquirter%5D">Helium Squirter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D">Repeal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearthfire%5D+%5BHobgoblin%5D">Hearthfire Hobgoblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmark%5D">Deathmark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttling%5D+%5BDeath%5D">Scuttling Death</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D">Waking Nightmare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D">Etched Oracle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonsoul%5D+%5BKnight%5D">Dragonsoul Knight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWar%5D+%5BPaint%5D">Goblin War Paint</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncandescent%5D+%5BSoulstoke%5D">Incandescent Soulstoke</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D+%5Bto%5D+%5BSmithereens%5D">Smash to Smithereens</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldheart%5D+%5BPhoenix%5D">Worldheart Phoenix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5BNature%5D">Commune with Nature</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarlid%5D+%5BPack%5D">Gnarlid Pack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrive%5D">Thrive</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

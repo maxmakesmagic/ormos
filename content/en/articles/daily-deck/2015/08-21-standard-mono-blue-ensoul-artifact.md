@@ -81,92 +81,60 @@ Unlike Blue-Red [Ensoul Artifact](https://web.archive.org/web/20150821000000/htt
 
 Mono-Blue [Ensoul Artifact](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) has slightly less explosiveness and reach than its blue-red counterpart. Losing red means you don't have access to [Shrapnel Blast](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) and can only win the game through attacking. [Thassa, God of the Sea](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea) helps greatly, as it can give your creatures evasion. [Master of Waves](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) also has its advantages, allowing you to flood the board with tokens. Another positive this deck has going for it is that [Master of Waves](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) is very hard for Mono-Red Aggro to beat, and Mono-Red is one of the most popular decks on *Magic Online* right now.
 
-#### Drollaria's Mono-Blue Ensoul Artifact
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Faerie Miscreant](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMiscreant%5D) 3 [Gudul Lurker](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGudul%5D+%5BLurker%5D) 4 [Harbinger of the Tides](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarbinger%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 3 [Hypnotic Siren](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D) 4 [Master of Waves](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 4 [Ornithopter](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 3 [Shorecrasher Elemental](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShorecrasher%5D+%5BElemental%5D) 3 [Thassa, God of the Sea](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 
-
-##### Artifact (9)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 1 [Bident of Thassa](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBident%5D+%5Bof%5D+%5BThassa%5D) 4 [Springleaf Drum](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 
-
-##### Enchantment (7)
-
-4 [Ensoul Artifact](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsoul%5D+%5BArtifact%5D) 3 [Military Intelligence](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMilitary%5D+%5BIntelligence%5D) 
-
-##### Land (16)
-
-16 [Island](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Displacement Wave](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisplacement%5D+%5BWave%5D) 3 [Encase in Ice](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncase%5D+%5Bin%5D+%5BIce%5D) 2 [Silumgar Sorcerer](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilumgar%5D+%5BSorcerer%5D) 3 [Stratus Dancer](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BDancer%5D) 4 [Stubborn Denial](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 1 [Thopter Spy Network](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BSpy%5D+%5BNetwork%5D) 
-
-##### Blue (47)
-
-4 [Ensoul Artifact](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsoul%5D+%5BArtifact%5D) 4 [Faerie Miscreant](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMiscreant%5D) 3 [Gudul Lurker](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGudul%5D+%5BLurker%5D) 4 [Harbinger of the Tides](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarbinger%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 3 [Hypnotic Siren](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D) 4 [Master of Waves](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 3 [Shorecrasher Elemental](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShorecrasher%5D+%5BElemental%5D) 3 [Thassa, God of the Sea](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 1 [Bident of Thassa](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBident%5D+%5Bof%5D+%5BThassa%5D) 3 [Military Intelligence](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMilitary%5D+%5BIntelligence%5D) 2 [Displacement Wave](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisplacement%5D+%5BWave%5D) 3 [Encase in Ice](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncase%5D+%5Bin%5D+%5BIce%5D) 2 [Silumgar Sorcerer](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilumgar%5D+%5BSorcerer%5D) 3 [Stratus Dancer](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BDancer%5D) 4 [Stubborn Denial](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 1 [Thopter Spy Network](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BSpy%5D+%5BNetwork%5D) 
-
-##### Colorless (28)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 16 [Island](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Ornithopter](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 4 [Springleaf Drum](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 
-
-75 Cards 
-
-##### 1 (18)
-
-4 [Faerie Miscreant](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMiscreant%5D) 3 [Gudul Lurker](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGudul%5D+%5BLurker%5D) 3 [Hypnotic Siren](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D) 4 [Springleaf Drum](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 4 [Stubborn Denial](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 
-
-##### 2 (19)
-
-4 [Ensoul Artifact](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsoul%5D+%5BArtifact%5D) 4 [Harbinger of the Tides](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarbinger%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 3 [Military Intelligence](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMilitary%5D+%5BIntelligence%5D) 2 [Displacement Wave](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisplacement%5D+%5BWave%5D) 3 [Encase in Ice](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncase%5D+%5Bin%5D+%5BIce%5D) 3 [Stratus Dancer](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BDancer%5D) 
-
-##### 3 (8)
-
-3 [Shorecrasher Elemental](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShorecrasher%5D+%5BElemental%5D) 3 [Thassa, God of the Sea](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 2 [Silumgar Sorcerer](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilumgar%5D+%5BSorcerer%5D) 
-
-##### 4 (6)
-
-4 [Master of Waves](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 1 [Bident of Thassa](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBident%5D+%5Bof%5D+%5BThassa%5D) 1 [Thopter Spy Network](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BSpy%5D+%5BNetwork%5D) 
-
-51 Cards 
-
-##### Common (32)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 16 [Island](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Faerie Miscreant](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMiscreant%5D) 4 [Ornithopter](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 4 [Springleaf Drum](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 
-
-##### Uncommon (19)
-
-4 [Ensoul Artifact](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsoul%5D+%5BArtifact%5D) 3 [Gudul Lurker](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGudul%5D+%5BLurker%5D) 3 [Military Intelligence](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMilitary%5D+%5BIntelligence%5D) 3 [Encase in Ice](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncase%5D+%5Bin%5D+%5BIce%5D) 2 [Silumgar Sorcerer](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilumgar%5D+%5BSorcerer%5D) 4 [Stubborn Denial](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 
-
-##### Rare (14)
-
-4 [Harbinger of the Tides](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarbinger%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 3 [Hypnotic Siren](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D) 1 [Bident of Thassa](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBident%5D+%5Bof%5D+%5BThassa%5D) 2 [Displacement Wave](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisplacement%5D+%5BWave%5D) 3 [Stratus Dancer](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BDancer%5D) 1 [Thopter Spy Network](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BSpy%5D+%5BNetwork%5D) 
-
-##### Mythic (10)
-
-4 [Master of Waves](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 3 [Shorecrasher Elemental](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShorecrasher%5D+%5BElemental%5D) 3 [Thassa, God of the Sea](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ensoul+Artifact)
-
-[Deal Another Hand](https://web.archive.org/web/20150821000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harbinger+of+the+Tides)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Citadel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Springleaf+Drum)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faerie+Miscreant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faerie+Miscreant)
+<section class="archive-deck" data-deck id="drollarias_mono-blue_ensoul_artifact">
+<h2>Drollaria's Mono-Blue Ensoul Artifact</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMiscreant%5D">Faerie Miscreant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGudul%5D+%5BLurker%5D">Gudul Lurker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarbinger%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D">Harbinger of the Tides</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D">Hypnotic Siren</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D">Master of Waves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D">Ornithopter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShorecrasher%5D+%5BElemental%5D">Shorecrasher Elemental</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D">Thassa, God of the Sea</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D">Darksteel Citadel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBident%5D+%5Bof%5D+%5BThassa%5D">Bident of Thassa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D">Springleaf Drum</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsoul%5D+%5BArtifact%5D">Ensoul Artifact</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMilitary%5D+%5BIntelligence%5D">Military Intelligence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisplacement%5D+%5BWave%5D">Displacement Wave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncase%5D+%5Bin%5D+%5BIce%5D">Encase in Ice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilumgar%5D+%5BSorcerer%5D">Silumgar Sorcerer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BDancer%5D">Stratus Dancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D">Stubborn Denial</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BSpy%5D+%5BNetwork%5D">Thopter Spy Network</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

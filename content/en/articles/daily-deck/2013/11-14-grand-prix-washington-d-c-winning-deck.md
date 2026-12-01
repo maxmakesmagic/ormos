@@ -76,112 +76,72 @@ Congratulations to (22) Owen Turtenwald on winning [Grand Prix Washington D.C.](
   
   
 
-#### Owen Turtenwald - UWR Delver
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20131114000000/http://magic.wizards.com/en/decklist/deck-list-22fc78ae127fbb71a1c2d8cd8bc1d977?n=Owen%20Turtenwald%20-%20UWR%20Delver)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-2 [True-Name Nemesis](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[True-Name]+[Nemesis]) 4 [Delver of Secrets](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Delver]+[of]+[Secrets]) 4 [Stoneforge Mystic](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 
-
-##### Sorcery (4)
-
-4 [Ponder](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 
-
-##### Instant (24)
-
-4 [Lightning Bolt](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 4 [Swords to Plowshares](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 4 [Force of Will](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 4 [Daze](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daze]) 4 [Spell Pierce](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spell]+[Pierce]) 4 [Brainstorm](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 
-
-##### Artifact (2)
-
-1 [Batterskull](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Batterskull]) 1 [Umezawa's Jitte](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 
-
-##### Land (20)
-
-4 [Wasteland](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 4 [Tundra](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]) 3 [Volcanic Island](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]) 4 [Polluted Delta](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Arid Mesa](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 1 [Flooded Strand](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [True-Name Nemesis](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[True-Name]+[Nemesis]) 4 [Meddling Mage](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meddling]+[Mage]) 2 [Pyroblast](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 1 [Red Elemental Blast](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 2 [Rest in Peace](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 2 [Grim Lavamancer](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Lavamancer]) 1 [Sword of Feast and Famine](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Feast]+[and]+[Famine]) 1 Wear amp; Tear 1 [Grafdigger's Cage](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 
-
-##### White (10)
-
-4 [Stoneforge Mystic](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 4 [Swords to Plowshares](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 2 [Rest in Peace](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 
-
-##### Blue (27)
-
-3 [True-Name Nemesis](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[True-Name]+[Nemesis]) 4 [Delver of Secrets](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Delver]+[of]+[Secrets]) 4 [Force of Will](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 4 [Daze](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daze]) 4 [Spell Pierce](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spell]+[Pierce]) 4 [Ponder](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 4 [Brainstorm](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 
-
-##### Red (9)
-
-4 [Lightning Bolt](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 2 [Pyroblast](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 1 [Red Elemental Blast](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 2 [Grim Lavamancer](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Lavamancer]) 
-
-##### Multi colored (4)
-
-4 [Meddling Mage](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meddling]+[Mage]) 
-
-##### Colorless (25)
-
-4 [Wasteland](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 4 [Tundra](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]) 3 [Volcanic Island](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]) 4 [Polluted Delta](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Arid Mesa](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 1 [Flooded Strand](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Batterskull](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Batterskull]) 1 [Umezawa's Jitte](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 1 [Sword of Feast and Famine](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Feast]+[and]+[Famine]) 1 Wear amp; Tear 1 [Grafdigger's Cage](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 
-
-75 Cards 
-
-##### (1)
-
-1 Wear amp; Tear 
-
-##### 1 (30)
-
-4 [Delver of Secrets](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Delver]+[of]+[Secrets]) 4 [Lightning Bolt](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 4 [Swords to Plowshares](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 4 [Spell Pierce](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spell]+[Pierce]) 4 [Ponder](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 4 [Brainstorm](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 2 [Pyroblast](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 1 [Red Elemental Blast](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 2 [Grim Lavamancer](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Lavamancer]) 1 [Grafdigger's Cage](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 
-
-##### 2 (15)
-
-4 [Stoneforge Mystic](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 1 [Umezawa's Jitte](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 4 [Daze](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daze]) 4 [Meddling Mage](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meddling]+[Mage]) 2 [Rest in Peace](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 
-
-##### 3 (4)
-
-3 [True-Name Nemesis](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[True-Name]+[Nemesis]) 1 [Sword of Feast and Famine](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Feast]+[and]+[Famine]) 
-
-##### 5 (5)
-
-1 [Batterskull](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Batterskull]) 4 [Force of Will](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 
-
-55 Cards 
-
-##### Common (23)
-
-4 [Delver of Secrets](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Delver]+[of]+[Secrets]) 4 [Daze](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daze]) 4 [Spell Pierce](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spell]+[Pierce]) 4 [Ponder](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 4 [Brainstorm](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 2 [Pyroblast](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 1 Wear amp; Tear 
-
-##### Uncommon (9)
-
-4 [Lightning Bolt](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 4 [Swords to Plowshares](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 1 [Red Elemental Blast](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 
-
-##### Rare (41)
-
-4 [Wasteland](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 4 [Tundra](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]) 3 [Volcanic Island](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]) 4 [Polluted Delta](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Arid Mesa](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 1 [Flooded Strand](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 3 [True-Name Nemesis](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[True-Name]+[Nemesis]) 4 [Stoneforge Mystic](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 1 [Umezawa's Jitte](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 4 [Force of Will](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 4 [Meddling Mage](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meddling]+[Mage]) 2 [Rest in Peace](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 2 [Grim Lavamancer](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Lavamancer]) 1 [Grafdigger's Cage](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 
-
-##### Mythic (2)
-
-1 [Batterskull](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Batterskull]) 1 [Sword of Feast and Famine](https://web.archive.org/web/20131114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Feast]+[and]+[Famine]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland) 
-
-[Deal Another Hand](https://web.archive.org/web/20131114000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delver+of+Secrets)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daze)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stoneforge+Mystic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delver+of+Secrets)
+<section class="archive-deck" data-deck id="owen_turtenwald_-_uwr_delver">
+<h2>Owen Turtenwald - UWR Delver</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[True-Name]+[Nemesis]">True-Name Nemesis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Delver]+[of]+[Secrets]">Delver of Secrets</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]">Stoneforge Mystic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]">Ponder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]">Swords to Plowshares</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daze]">Daze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spell]+[Pierce]">Spell Pierce</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]">Brainstorm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Batterskull]">Batterskull</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]">Umezawa's Jitte</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]">Wasteland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]">Tundra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]">Volcanic Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]">Arid Mesa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[True-Name]+[Nemesis]">True-Name Nemesis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meddling]+[Mage]">Meddling Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]">Pyroblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]">Red Elemental Blast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]">Rest in Peace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Lavamancer]">Grim Lavamancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Feast]+[and]+[Famine]">Sword of Feast and Famine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wear+amp%3B+Tear">Wear amp; Tear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]">Grafdigger's Cage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

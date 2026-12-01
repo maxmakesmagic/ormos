@@ -118,89 +118,39 @@ The twelve lords are insane. [Lord of Atlantis](https://web.archive.org/web/2010
 
 If you're lucky enough to still own some [Mutavault](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s then I strongly suggest adding them to this list. Here's the final budget version of the deck.
 
-#### Larkfolk
-
-##### 
-
- ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (36)
-
-4 [Merrow Reejerey](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D) 4 [Stonybrook Banneret](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonybrook%5D+%5BBanneret%5D) 4 [Silvergill Adept](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D) 4 [Coralhelm Commander](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoralhelm%5D+%5BCommander%5D) 4 [Lord of Atlantis](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BAtlantis%5D) 4 [Reveillark](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReveillark%5D) 2 [Cursecatcher](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursecatcher%5D) 2 [Glen Elendra Archmage](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlen%5D+%5BElendra%5D+%5BArchmage%5D) 4 [Wake Thrasher](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWake%5D+%5BThrasher%5D) 4 [Mulldrifter](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 
-
-##### Land (24)
-
-4 [Ancient Ziggurat](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BZiggurat%5D) 4 [Wanderwine Hub](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWanderwine%5D+%5BHub%5D) 16 [Island](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### White (4)
-
-4 [Reveillark](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReveillark%5D) 
-
-##### Blue (32)
-
-4 [Merrow Reejerey](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D) 4 [Stonybrook Banneret](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonybrook%5D+%5BBanneret%5D) 4 [Silvergill Adept](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D) 4 [Coralhelm Commander](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoralhelm%5D+%5BCommander%5D) 4 [Lord of Atlantis](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BAtlantis%5D) 2 [Cursecatcher](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursecatcher%5D) 2 [Glen Elendra Archmage](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlen%5D+%5BElendra%5D+%5BArchmage%5D) 4 [Wake Thrasher](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWake%5D+%5BThrasher%5D) 4 [Mulldrifter](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 
-
-##### Colorless (24)
-
-4 [Ancient Ziggurat](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BZiggurat%5D) 4 [Wanderwine Hub](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWanderwine%5D+%5BHub%5D) 16 [Island](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Cursecatcher](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursecatcher%5D) 
-
-##### 2 (16)
-
-4 [Stonybrook Banneret](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonybrook%5D+%5BBanneret%5D) 4 [Silvergill Adept](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D) 4 [Coralhelm Commander](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoralhelm%5D+%5BCommander%5D) 4 [Lord of Atlantis](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BAtlantis%5D) 
-
-##### 3 (8)
-
-4 [Merrow Reejerey](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D) 4 [Wake Thrasher](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWake%5D+%5BThrasher%5D) 
-
-##### 4 (2)
-
-2 [Glen Elendra Archmage](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlen%5D+%5BElendra%5D+%5BArchmage%5D) 
-
-##### 5 (8)
-
-4 [Reveillark](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReveillark%5D) 4 [Mulldrifter](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 
-
-36 Cards 
-
-##### Common (24)
-
-16 [Island](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Stonybrook Banneret](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonybrook%5D+%5BBanneret%5D) 4 [Lord of Atlantis](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BAtlantis%5D) 
-
-##### Uncommon (18)
-
-4 [Ancient Ziggurat](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BZiggurat%5D) 4 [Merrow Reejerey](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D) 4 [Silvergill Adept](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D) 2 [Cursecatcher](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursecatcher%5D) 4 [Mulldrifter](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 
-
-##### Rare (18)
-
-4 [Wanderwine Hub](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWanderwine%5D+%5BHub%5D) 4 [Coralhelm Commander](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoralhelm%5D+%5BCommander%5D) 4 [Reveillark](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReveillark%5D) 2 [Glen Elendra Archmage](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlen%5D+%5BElendra%5D+%5BArchmage%5D) 4 [Wake Thrasher](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWake%5D+%5BThrasher%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Ziggurat)
-
-[Deal Another Hand](https://web.archive.org/web/20100825000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stonybrook+Banneret)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cursecatcher)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silvergill+Adept)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+Atlantis)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ancient Ziggurat";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wanderwine Hub";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Merrow Reejerey";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stonybrook Banneret";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Silvergill Adept";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Coralhelm Commander";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lord of Atlantis";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Reveillark";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cursecatcher";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Glen Elendra Archmage";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wake Thrasher";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mulldrifter";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="larkfolk">
+<h2>Larkfolk</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (36)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D">Merrow Reejerey</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonybrook%5D+%5BBanneret%5D">Stonybrook Banneret</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D">Silvergill Adept</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoralhelm%5D+%5BCommander%5D">Coralhelm Commander</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BAtlantis%5D">Lord of Atlantis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReveillark%5D">Reveillark</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursecatcher%5D">Cursecatcher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlen%5D+%5BElendra%5D+%5BArchmage%5D">Glen Elendra Archmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWake%5D+%5BThrasher%5D">Wake Thrasher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D">Mulldrifter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BZiggurat%5D">Ancient Ziggurat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWanderwine%5D+%5BHub%5D">Wanderwine Hub</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

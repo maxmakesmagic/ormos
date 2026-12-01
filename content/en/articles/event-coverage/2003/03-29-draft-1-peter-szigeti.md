@@ -69,98 +69,53 @@ He scooped up a second swat over a [Glory Seeker](https://web.archive.org/web/20
 
 Szigeti had one final comment on his draft, "I really have no idea what my deck is going to go I mean it could be 0-3 or it could be 3-0 but I really doubt that, I just need to draw [Jareth](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jareth) or I have no real way to finish em off. I'll be happy with 2-1. I guess I can do that."
 
-#### Peter Szigeti
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Daru Healer](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BHealer%5D) 1 [Daru Lancer](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BLancer%5D) 1 [Disciple of Grace](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BGrace%5D) 2 [Glory Seeker](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 1 [Jareth, Leonine Titan](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJareth,%5D+%5BLeonine%5D+%5BTitan%5D) 4 [Gempalm Avenger](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 2 [Stoic Champion](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BChampion%5D) 1 [White Knight](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 1 [Headhunter](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 1 [Severed Legion](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevered%5D+%5BLegion%5D) 1 [Scion of Darkness](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BDarkness%5D) 1 [Skinthinner](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 1 [Sootfeather Flock](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSootfeather%5D+%5BFlock%5D) 
-
-##### Instant (3)
-
-1 [Piety Charm](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiety%5D+%5BCharm%5D) 2 [Swat](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwat%5D) 
-
-##### Enchantment (2)
-
-1 [Pacifism](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Crown of Suspicion](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 
-
-##### Land (17)
-
-1 [Secluded Steppe](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 9 [Plains](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### White (15)
-
-1 [Pacifism](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Piety Charm](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiety%5D+%5BCharm%5D) 1 [Daru Healer](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BHealer%5D) 1 [Daru Lancer](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BLancer%5D) 1 [Disciple of Grace](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BGrace%5D) 2 [Glory Seeker](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 1 [Jareth, Leonine Titan](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJareth,%5D+%5BLeonine%5D+%5BTitan%5D) 4 [Gempalm Avenger](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 2 [Stoic Champion](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BChampion%5D) 1 [White Knight](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 
-
-##### Black (8)
-
-1 [Crown of Suspicion](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 2 [Swat](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwat%5D) 1 [Headhunter](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 1 [Severed Legion](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevered%5D+%5BLegion%5D) 1 [Scion of Darkness](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BDarkness%5D) 1 [Skinthinner](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 1 [Sootfeather Flock](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSootfeather%5D+%5BFlock%5D) 
-
-##### Colorless (17)
-
-1 [Secluded Steppe](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 9 [Plains](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Piety Charm](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiety%5D+%5BCharm%5D) 
-
-##### 2 (10)
-
-1 [Pacifism](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Crown of Suspicion](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 1 [Disciple of Grace](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BGrace%5D) 2 [Glory Seeker](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 2 [Stoic Champion](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BChampion%5D) 1 [White Knight](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 1 [Headhunter](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 1 [Skinthinner](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 
-
-##### 3 (4)
-
-2 [Swat](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwat%5D) 1 [Daru Healer](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BHealer%5D) 1 [Severed Legion](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevered%5D+%5BLegion%5D) 
-
-##### 5 (1)
-
-1 [Sootfeather Flock](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSootfeather%5D+%5BFlock%5D) 
-
-##### 6 (6)
-
-1 [Daru Lancer](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BLancer%5D) 1 [Jareth, Leonine Titan](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJareth,%5D+%5BLeonine%5D+%5BTitan%5D) 4 [Gempalm Avenger](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 
-
-##### 8 (1)
-
-1 [Scion of Darkness](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BDarkness%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-9 [Plains](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Pacifism](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Piety Charm](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiety%5D+%5BCharm%5D) 1 [Crown of Suspicion](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 2 [Swat](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwat%5D) 1 [Daru Healer](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BHealer%5D) 1 [Daru Lancer](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BLancer%5D) 1 [Disciple of Grace](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BGrace%5D) 2 [Glory Seeker](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 4 [Gempalm Avenger](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 1 [Severed Legion](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevered%5D+%5BLegion%5D) 1 [Skinthinner](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 1 [Sootfeather Flock](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSootfeather%5D+%5BFlock%5D) 
-
-##### Uncommon (5)
-
-1 [Secluded Steppe](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 2 [Stoic Champion](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BChampion%5D) 1 [White Knight](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 1 [Headhunter](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 
-
-##### Rare (2)
-
-1 [Jareth, Leonine Titan](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJareth,%5D+%5BLeonine%5D+%5BTitan%5D) 1 [Scion of Darkness](https://web.archive.org/web/20030329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BDarkness%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secluded+Steppe)
-
-[Deal Another Hand](https://web.archive.org/web/20030329000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Headhunter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Severed+Legion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gempalm+Avenger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secluded+Steppe)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Secluded Steppe";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pacifism";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Piety Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crown of Suspicion";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Swat";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Daru Healer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Daru Lancer";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Disciple of Grace";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Glory Seeker";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Jareth, Leonine Titan";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gempalm Avenger";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Stoic Champion";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"White Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Headhunter";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Severed Legion";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scion of Darkness";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Skinthinner";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sootfeather Flock";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="peter_szigeti">
+<h2>Peter Szigeti</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BHealer%5D">Daru Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BLancer%5D">Daru Lancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BGrace%5D">Disciple of Grace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D">Glory Seeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJareth,%5D+%5BLeonine%5D+%5BTitan%5D">Jareth, Leonine Titan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D">Gempalm Avenger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BChampion%5D">Stoic Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D">White Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D">Headhunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevered%5D+%5BLegion%5D">Severed Legion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BDarkness%5D">Scion of Darkness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D">Skinthinner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSootfeather%5D+%5BFlock%5D">Sootfeather Flock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiety%5D+%5BCharm%5D">Piety Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwat%5D">Swat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D">Pacifism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D">Crown of Suspicion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D">Secluded Steppe</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

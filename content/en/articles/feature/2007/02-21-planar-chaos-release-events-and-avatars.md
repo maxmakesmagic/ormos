@@ -116,101 +116,49 @@ The third ability is mostly symmetrical (almost every deck plays creatures), but
 
 I tried to make a deck that could use all three abilities well, and ended up with this: 
 
-#### Standard with Vanguard Braids, Conjurer Adept avatar
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Ethereal Usher](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BUsher%5D) 1 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 4 [Grozoth](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrozoth%5D) 4 [Blazing Archon](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BArchon%5D) 1 [Nullstone Gargoyle](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullstone%5D+%5BGargoyle%5D) 
-
-##### Sorcery (2)
-
-1 [Tunnel Vision](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTunnel%5D+%5BVision%5D) 1 [Dichotomancy](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDichotomancy%5D) 
-
-##### Artifact (16)
-
-4 [Gauntlet of Power](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 4 [Booby Trap](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBooby%5D+%5BTrap%5D) 4 [Mishra's Bauble](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BBauble%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 
-
-##### Land (28)
-
-24 [Snow-Covered Island](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 4 [Scrying Sheets](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D) 
-
-60 Cards 
-
-##### White (4)
-
-4 [Blazing Archon](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BArchon%5D) 
-
-##### Blue (10)
-
-4 [Ethereal Usher](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BUsher%5D) 4 [Grozoth](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrozoth%5D) 1 [Tunnel Vision](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTunnel%5D+%5BVision%5D) 1 [Dichotomancy](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDichotomancy%5D) 
-
-##### Multi colored (1)
-
-1 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 
-
-##### Colorless (45)
-
-24 [Snow-Covered Island](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 4 [Scrying Sheets](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D) 1 [Nullstone Gargoyle](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullstone%5D+%5BGargoyle%5D) 4 [Gauntlet of Power](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 4 [Booby Trap](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBooby%5D+%5BTrap%5D) 4 [Mishra's Bauble](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BBauble%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 
-
-60 Cards 
-
-##### 2 (4)
-
-4 [Coldsteel Heart](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 
-
-##### 5 (4)
-
-4 [Gauntlet of Power](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 
-
-##### 6 (10)
-
-4 [Ethereal Usher](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BUsher%5D) 1 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 4 [Booby Trap](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBooby%5D+%5BTrap%5D) 1 [Tunnel Vision](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTunnel%5D+%5BVision%5D) 
-
-##### 9 (10)
-
-4 [Grozoth](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrozoth%5D) 4 [Blazing Archon](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BArchon%5D) 1 [Nullstone Gargoyle](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullstone%5D+%5BGargoyle%5D) 1 [Dichotomancy](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDichotomancy%5D) 
-
-28 Cards 
-
-##### Common (24)
-
-24 [Snow-Covered Island](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 
-
-##### Uncommon (12)
-
-4 [Ethereal Usher](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BUsher%5D) 4 [Mishra's Bauble](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BBauble%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 
-
-##### Rare (20)
-
-4 [Scrying Sheets](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D) 1 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 4 [Grozoth](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrozoth%5D) 4 [Blazing Archon](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BArchon%5D) 1 [Nullstone Gargoyle](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullstone%5D+%5BGargoyle%5D) 4 [Booby Trap](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBooby%5D+%5BTrap%5D) 1 [Tunnel Vision](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTunnel%5D+%5BVision%5D) 1 [Dichotomancy](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDichotomancy%5D) 
-
-##### Mythic (4)
-
-4 [Gauntlet of Power](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-
-[Deal Another Hand](https://web.archive.org/web/20070221000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Booby+Trap)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grozoth)
-
-a:13:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Scrying Sheets";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ethereal Usher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Niv-Mizzet, the Firemind";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Grozoth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blazing Archon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nullstone Gargoyle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gauntlet of Power";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Booby Trap";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mishra's Bauble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tunnel Vision";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dichotomancy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Coldsteel Heart";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="standard_with_vanguard_braids_conjurer_adept_avatar">
+<h2>Standard with Vanguard Braids, Conjurer Adept avatar</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BUsher%5D">Ethereal Usher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D">Niv-Mizzet, the Firemind</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrozoth%5D">Grozoth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BArchon%5D">Blazing Archon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullstone%5D+%5BGargoyle%5D">Nullstone Gargoyle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTunnel%5D+%5BVision%5D">Tunnel Vision</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDichotomancy%5D">Dichotomancy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D">Gauntlet of Power</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBooby%5D+%5BTrap%5D">Booby Trap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BBauble%5D">Mishra's Bauble</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D">Coldsteel Heart</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (28)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D">Snow-Covered Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D">Scrying Sheets</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Note that this deck is just a casual fun deck, not a competitive one. I "broke" the first ability of Braids by playing 28 lands. That way, you should hold a land in hand more often than your opponent. I "broke" the second ability with [Gauntlet of Power](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet+of+Power) and [Booby Trap](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booby+Trap). [Gauntlet of Power](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet+of+Power) should obviously go in a mono-color deck. Snow lands plus [Scrying Sheets](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrying+Sheets) has traditionally been good in a mono-color deck, so that link was easily made. [Coldsteel Heart](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coldsteel+Heart) rounds out the snow theme. The deck hopes to just deal 20 damage with [Booby Trap](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booby+Trap)s; you even have Etheral Usher to fetch a second copy of the artifact. In order to name the right card, we have a playset of [Mishra's Bauble](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Bauble) and 1 [Tunnel Vision](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tunnel+Vision) that [Ethereal Usher](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Usher) can search for. That way, we know the top card of our opponent's library and [Booby Trap](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booby+Trap) will happily deal 10 damage (for the low, low price of just three mana, courtesy of Braids). I "broke" the third ability of Braids with a steady stream of fatties: [Grozoth](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grozoth) fetches 4 [Blazing Archon](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Archon) and a [Nullstone Gargoyle](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullstone+Gargoyle), ensuring that you can get good use out of that third ability over the next few turns. [Dichotomancy](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dichotomancy) is put in as a [Grozoth](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grozoth) transmute target; and [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Niv-Mizzet%2C+the+Firemind) is put in as an [Ethereal Usher](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Usher) target for value.
 
@@ -226,105 +174,57 @@ Basically, every creature you control becomes a mini-[Disciple of Tevesh Szat](h
 
 All things considered, I think the best way to build a Vanguard deck around this avatar is to build upon the token aspect. This is what I came up with:
 
-#### Standard with Vanguard Mirri the Cursed avatar
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Birds of Paradise](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Selesnya Guildmage](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 4 [Twilight Drover](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 4 [Thelonite Hermit](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BHermit%5D) 
-
-##### Sorcery (4)
-
-4 [Fertile Imagination](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BImagination%5D) 
-
-##### Instant (4)
-
-4 [Scatter the Seeds](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 
-
-##### Enchantment (8)
-
-4 [Fists of Ironwood](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 4 [Leyline of the Meek](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 
-
-##### Land (24)
-
-4 [Brushland](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Forest](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Pendelhaven](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Selesnya Sanctuary](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Temple Garden](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 3 [Flagstones of Trokair](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Twilight Drover](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 4 [Leyline of the Meek](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 
-
-##### Green (24)
-
-4 [Birds of Paradise](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Thelonite Hermit](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BHermit%5D) 4 [Fists of Ironwood](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 4 [Scatter the Seeds](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 4 [Fertile Imagination](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BImagination%5D) 
-
-##### Multi colored (4)
-
-4 [Selesnya Guildmage](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 
-
-##### Colorless (24)
-
-4 [Brushland](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Forest](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Pendelhaven](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Selesnya Sanctuary](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Temple Garden](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 3 [Flagstones of Trokair](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Birds of Paradise](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 
-
-##### 2 (8)
-
-4 [Selesnya Guildmage](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 4 [Fists of Ironwood](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 
-
-##### 3 (4)
-
-4 [Twilight Drover](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 
-
-##### 4 (12)
-
-4 [Thelonite Hermit](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BHermit%5D) 4 [Leyline of the Meek](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 4 [Fertile Imagination](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BImagination%5D) 
-
-##### 5 (4)
-
-4 [Scatter the Seeds](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 
-
-36 Cards 
-
-##### Common (16)
-
-4 [Forest](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Fists of Ironwood](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 4 [Scatter the Seeds](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 
-
-##### Uncommon (16)
-
-4 [Selesnya Sanctuary](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 4 [Selesnya Guildmage](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 4 [Fertile Imagination](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BImagination%5D) 
-
-##### Rare (28)
-
-4 [Brushland](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 1 [Pendelhaven](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Temple Garden](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 3 [Flagstones of Trokair](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D) 4 [Birds of Paradise](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Twilight Drover](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 4 [Thelonite Hermit](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BHermit%5D) 4 [Leyline of the Meek](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brushland)
-
-[Deal Another Hand](https://web.archive.org/web/20070221000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flagstones+of+Trokair)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flagstones+of+Trokair)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fertile+Imagination)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fists+of+Ironwood)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Brushland";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Vitu-Ghazi, the City-Tree";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Flagstones of Trokair";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Guildmage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Twilight Drover";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thelonite Hermit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fists of Ironwood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Leyline of the Meek";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scatter the Seeds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Fertile Imagination";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="standard_with_vanguard_mirri_the_cursed_avatar">
+<h2>Standard with Vanguard Mirri the Cursed avatar</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D">Selesnya Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D">Twilight Drover</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BHermit%5D">Thelonite Hermit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BImagination%5D">Fertile Imagination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D">Scatter the Seeds</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D">Fists of Ironwood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D">Leyline of the Meek</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D">Brushland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D">Vitu-Ghazi, the City-Tree</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D">Flagstones of Trokair</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 We start the deck with [Fists of Ironwood](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fists+of+Ironwood), [Scatter the Seeds](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+the+Seeds), [Fertile Imagination](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertile+Imagination), [Selesnya Guildmage](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage), Vitu-Ghazi, the City Tree, and [Thelonite Hermit](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelonite+Hermit), hoping that these cards can give us a large army of tokens quickly, at which point we can start taking down every opposing creature in sight. [Llanowar Elves](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) and [Birds of Paradise](https://web.archive.org/web/20070221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) allow us to get our cards in play even more quickly. In the late game - when we don't need their mana anymore - they can start using the ability granted by Mirri.
 

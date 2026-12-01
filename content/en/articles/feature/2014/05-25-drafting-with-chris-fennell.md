@@ -88,106 +88,60 @@ Fennell's *Born of the Gods* pack also continued to bolster his strength. A firs
 
 Ultimately, the deck did its job, earning Fennell his Top 8 goal, as well as Platinum status when he attends the next Pro Tour. Of course, another win here in the Quarterfinals would get him Platinum before the Pro Tour. You can see his final deck below.
 
-#### Chris Fennell
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Agent of Horizons](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5BHorizons%5D) 1 [Anthousa, Setessan Hero](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnthousa,%5D+%5BSetessan%5D+%5BHero%5D) 1 [Nessian Courser](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 2 [Vulpine Goliath](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulpine%5D+%5BGoliath%5D) 2 [Nyxborn Triton](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BTriton%5D) 1 [Siren of the Fanged Coast](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5Bof%5D+%5Bthe%5D+%5BFanged%5D+%5BCoast%5D) 1 [Kiora's Follower](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 1 [Crystalline Nautilus](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystalline%5D+%5BNautilus%5D) 1 [Daring Thief](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BThief%5D) 1 [Sigiled Starfish](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BStarfish%5D) 1 [Golden Hind](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BHind%5D) 1 [Ravenous Leucrocota](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BLeucrocota%5D) 
-
-##### Sorcery (1)
-
-1 [Rise of Eagles](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Bof%5D+%5BEagles%5D) 
-
-##### Instant (5)
-
-1 [Savage Surge](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BSurge%5D) 1 [Crypsis](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypsis%5D) 1 [Retraction Helix](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetraction%5D+%5BHelix%5D) 2 [Hubris](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHubris%5D) 
-
-##### Enchantment (2)
-
-1 [Stratus Walk](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 1 [Pin to the Earth](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPin%5D+%5Bto%5D+%5Bthe%5D+%5BEarth%5D) 
-
-##### Land (17)
-
-9 [Forest](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### Blue (13)
-
-1 [Crypsis](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypsis%5D) 2 [Nyxborn Triton](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BTriton%5D) 1 [Retraction Helix](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetraction%5D+%5BHelix%5D) 1 [Siren of the Fanged Coast](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5Bof%5D+%5Bthe%5D+%5BFanged%5D+%5BCoast%5D) 1 [Stratus Walk](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 1 [Crystalline Nautilus](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystalline%5D+%5BNautilus%5D) 1 [Daring Thief](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BThief%5D) 2 [Hubris](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHubris%5D) 1 [Pin to the Earth](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPin%5D+%5Bto%5D+%5Bthe%5D+%5BEarth%5D) 1 [Rise of Eagles](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Bof%5D+%5BEagles%5D) 1 [Sigiled Starfish](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BStarfish%5D) 
-
-##### Green (9)
-
-1 [Agent of Horizons](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5BHorizons%5D) 1 [Anthousa, Setessan Hero](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnthousa,%5D+%5BSetessan%5D+%5BHero%5D) 1 [Nessian Courser](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 1 [Savage Surge](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BSurge%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 2 [Vulpine Goliath](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulpine%5D+%5BGoliath%5D) 1 [Golden Hind](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BHind%5D) 1 [Ravenous Leucrocota](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BLeucrocota%5D) 
-
-##### Multi colored (1)
-
-1 [Kiora's Follower](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 
-
-##### Colorless (17)
-
-9 [Forest](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Retraction Helix](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetraction%5D+%5BHelix%5D) 
-
-##### 2 (10)
-
-1 [Savage Surge](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BSurge%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 1 [Crypsis](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypsis%5D) 1 [Stratus Walk](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 1 [Kiora's Follower](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 2 [Hubris](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHubris%5D) 1 [Pin to the Earth](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPin%5D+%5Bto%5D+%5Bthe%5D+%5BEarth%5D) 1 [Sigiled Starfish](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BStarfish%5D) 1 [Golden Hind](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BHind%5D) 
-
-##### 3 (6)
-
-1 [Agent of Horizons](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5BHorizons%5D) 1 [Nessian Courser](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 2 [Nyxborn Triton](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BTriton%5D) 1 [Crystalline Nautilus](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystalline%5D+%5BNautilus%5D) 1 [Daring Thief](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BThief%5D) 
-
-##### 4 (1)
-
-1 [Ravenous Leucrocota](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BLeucrocota%5D) 
-
-##### 5 (2)
-
-1 [Anthousa, Setessan Hero](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnthousa,%5D+%5BSetessan%5D+%5BHero%5D) 1 [Siren of the Fanged Coast](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5Bof%5D+%5Bthe%5D+%5BFanged%5D+%5BCoast%5D) 
-
-##### 6 (3)
-
-2 [Vulpine Goliath](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulpine%5D+%5BGoliath%5D) 1 [Rise of Eagles](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Bof%5D+%5BEagles%5D) 
-
-23 Cards 
-
-##### Common (34)
-
-1 [Agent of Horizons](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5BHorizons%5D) 1 [Nessian Courser](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 1 [Savage Surge](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BSurge%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 2 [Vulpine Goliath](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulpine%5D+%5BGoliath%5D) 1 [Crypsis](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypsis%5D) 2 [Nyxborn Triton](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BTriton%5D) 1 [Retraction Helix](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetraction%5D+%5BHelix%5D) 1 [Stratus Walk](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 2 [Hubris](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHubris%5D) 1 [Pin to the Earth](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPin%5D+%5Bto%5D+%5Bthe%5D+%5BEarth%5D) 1 [Rise of Eagles](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Bof%5D+%5BEagles%5D) 1 [Golden Hind](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BHind%5D) 1 [Ravenous Leucrocota](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BLeucrocota%5D) 9 [Forest](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (4)
-
-1 [Siren of the Fanged Coast](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5Bof%5D+%5Bthe%5D+%5BFanged%5D+%5BCoast%5D) 1 [Kiora's Follower](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 1 [Crystalline Nautilus](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystalline%5D+%5BNautilus%5D) 1 [Sigiled Starfish](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BStarfish%5D) 
-
-##### Rare (2)
-
-1 [Anthousa, Setessan Hero](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnthousa,%5D+%5BSetessan%5D+%5BHero%5D) 1 [Daring Thief](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BThief%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Agent+of+Horizons)
-
-[Deal Another Hand](https://web.archive.org/web/20140525000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daring+Thief)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crypsis)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiora%27s+Follower)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Surge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Agent of Horizons";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Anthousa, Setessan Hero";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nessian Courser";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Savage Surge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Voyaging Satyr";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vulpine Goliath";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Crypsis";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nyxborn Triton";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Retraction Helix";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Siren of the Fanged Coast";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Stratus Walk";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kiora's Follower";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Crystalline Nautilus";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Daring Thief";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Hubris";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Pin to the Earth";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rise of Eagles";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sigiled Starfish";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Golden Hind";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ravenous Leucrocota";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="chris_fennell">
+<h2>Chris Fennell</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5BHorizons%5D">Agent of Horizons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnthousa,%5D+%5BSetessan%5D+%5BHero%5D">Anthousa, Setessan Hero</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D">Nessian Courser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D">Voyaging Satyr</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulpine%5D+%5BGoliath%5D">Vulpine Goliath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BTriton%5D">Nyxborn Triton</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5Bof%5D+%5Bthe%5D+%5BFanged%5D+%5BCoast%5D">Siren of the Fanged Coast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D">Kiora's Follower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystalline%5D+%5BNautilus%5D">Crystalline Nautilus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BThief%5D">Daring Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BStarfish%5D">Sigiled Starfish</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BHind%5D">Golden Hind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BLeucrocota%5D">Ravenous Leucrocota</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Bof%5D+%5BEagles%5D">Rise of Eagles</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BSurge%5D">Savage Surge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypsis%5D">Crypsis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetraction%5D+%5BHelix%5D">Retraction Helix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHubris%5D">Hubris</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D">Stratus Walk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPin%5D+%5Bto%5D+%5Bthe%5D+%5BEarth%5D">Pin to the Earth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

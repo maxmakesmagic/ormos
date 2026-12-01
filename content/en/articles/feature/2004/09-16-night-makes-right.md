@@ -101,101 +101,61 @@ When you use Night Dealings to search for [Blaze](https://web.archive.org/web/20
 
 What could be more wholesome than arson? Try to follow this logic: Toss a cheap burn spell at your opponent. Tutor for a cheap burn spell. Repeat. With enough 1-mana bolt variants in your deck, Night Dealings becomes an enchantment that says “![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif): Deal 2 damage to target player.” 
 
-#### Arson City
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (11)
-
-3 [Earthquake](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthquake%5D) 4 [Firebolt](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Instant (7)
-
-4 [Shock](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 3 [Spark Spray](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BSpray%5D) 
-
-##### Artifact (11)
-
-4 [Pyrite Spellbomb](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 3 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 
-
-##### Enchantment (4)
-
-4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 
-
-##### Land (24)
-
-8 [Swamp](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Mountain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Barren Moor](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Forgotten Cave](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 
-
-##### Other (3)
-
-3 Assault/Battery 
-
-60 Cards 
-
-##### Black (4)
-
-4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 
-
-##### Red (18)
-
-3 [Earthquake](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthquake%5D) 4 [Firebolt](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Shock](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 3 [Spark Spray](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BSpray%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Colorless (38)
-
-8 [Swamp](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Mountain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Barren Moor](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Forgotten Cave](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 3 Assault/Battery 4 [Pyrite Spellbomb](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 3 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 
-
-60 Cards 
-
-##### 1 (18)
-
-3 [Earthquake](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthquake%5D) 4 [Firebolt](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Pyrite Spellbomb](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 4 [Shock](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 3 [Spark Spray](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BSpray%5D) 
-
-##### 2 (8)
-
-4 [Talisman of Indulgence](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### 4 (7)
-
-4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 3 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 
-
-33 Cards 
-
-##### Common (34)
-
-8 [Swamp](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Mountain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 Assault/Battery 4 [Pyrite Spellbomb](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 4 [Shock](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 3 [Spark Spray](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BSpray%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Uncommon (15)
-
-2 [Barren Moor](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D) 2 [Forgotten Cave](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 4 [Firebolt](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 3 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 
-
-##### Rare (7)
-
-3 [Earthquake](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthquake%5D) 4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 
-
-##### Mythic (4)
-
-4 [Bloodstained Mire](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040916000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talisman+of+Indulgence)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spark+Spray)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyrite+Spellbomb)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talisman+of+Indulgence)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Barren Moor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodstained Mire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Forgotten Cave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Earthquake";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Firebolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Night Dealings";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Pyrite Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Spark Spray";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Talisman of Indulgence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Talon of Pain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Hammer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="arson_city">
+<h2>Arson City</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthquake%5D">Earthquake</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D">Firebolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D">Volcanic Hammer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BSpray%5D">Spark Spray</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D">Pyrite Spellbomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D">Talisman of Indulgence</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D">Talon of Pain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D">Night Dealings</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D">Barren Moor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D">Forgotten Cave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Assault%2FBattery">Assault/Battery</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -203,113 +163,64 @@ a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"
 
 I used to live in New York City, where it's mandatory that you take either a self-defense class or a mugging class. As long as competitive balance is maintained, the city is happy. Night Dealings + [Reckless Assault](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Assault) is a tantalizing, purse-grabbing combo… if you've got 4 tutorable Life Bursts stashed away in your deck. Three [Life Burst](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+Burst)s = +24 life. All four = +40 life. Studies have shown that muggers do have exceptionally long lifespans.
 
-#### Midnight in Washington Square Park
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (3)
-
-3 [Plague Spitter](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 
-
-##### Sorcery (7)
-
-2 [Breath of Darigaaz](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BDarigaaz%5D) 1 [Infest](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 2 [Pyroclasm](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 2 [Volcanic Spray](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BSpray%5D) 
-
-##### Instant (8)
-
-4 [Life Burst](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BBurst%5D) 1 [Pulse of the Forge](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 3 [Shock](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Artifact (11)
-
-4 [Darksteel Ingot](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 3 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 
-
-##### Enchantment (7)
-
-4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 3 [Reckless Assault](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BAssault%5D) 
-
-##### Land (24)
-
-8 [Swamp](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Mountain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 1 [Grand Coliseum](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 
-
-60 Cards 
-
-##### White (4)
-
-4 [Life Burst](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BBurst%5D) 
-
-##### Black (8)
-
-3 [Plague Spitter](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 1 [Infest](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 
-
-##### Red (10)
-
-2 [Breath of Darigaaz](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BDarigaaz%5D) 1 [Pulse of the Forge](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 2 [Pyroclasm](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Shock](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Volcanic Spray](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BSpray%5D) 
-
-##### Multi colored (3)
-
-3 [Reckless Assault](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BAssault%5D) 
-
-##### Colorless (35)
-
-8 [Swamp](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Mountain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 1 [Grand Coliseum](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Darksteel Ingot](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 3 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Shock](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### 2 (14)
-
-2 [Breath of Darigaaz](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BDarigaaz%5D) 4 [Life Burst](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BBurst%5D) 2 [Pyroclasm](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 2 [Volcanic Spray](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BSpray%5D) 
-
-##### 3 (9)
-
-3 [Plague Spitter](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 4 [Darksteel Ingot](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 1 [Infest](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 1 [Pulse of the Forge](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 
-
-##### 4 (10)
-
-4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 3 [Reckless Assault](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BAssault%5D) 3 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 
-
-36 Cards 
-
-##### Common (23)
-
-8 [Swamp](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Mountain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Life Burst](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BBurst%5D) 3 [Shock](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Uncommon (24)
-
-3 [Mirrodin's Core](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 3 [Plague Spitter](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 2 [Breath of Darigaaz](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BDarigaaz%5D) 4 [Darksteel Ingot](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 1 [Infest](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 2 [Pyroclasm](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 3 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 2 [Volcanic Spray](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BSpray%5D) 
-
-##### Rare (9)
-
-1 [Grand Coliseum](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 1 [Pulse of the Forge](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 3 [Reckless Assault](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BAssault%5D) 
-
-##### Mythic (4)
-
-4 [Bloodstained Mire](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040916000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Night+Dealings)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pulse+of+the+Forge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+Burst)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Night+Dealings)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyroclasm)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodstained Mire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grand Coliseum";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Plague Spitter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Breath of Darigaaz";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Darksteel Ingot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Infest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Life Burst";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Night Dealings";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Pulse of the Forge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroclasm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Reckless Assault";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Talisman of Indulgence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Talon of Pain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Volcanic Spray";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="midnight_in_washington_square_park">
+<h2>Midnight in Washington Square Park</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D">Plague Spitter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BDarigaaz%5D">Breath of Darigaaz</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D">Infest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BSpray%5D">Volcanic Spray</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BBurst%5D">Life Burst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D">Pulse of the Forge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D">Darksteel Ingot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D">Talisman of Indulgence</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D">Talon of Pain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D">Night Dealings</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BAssault%5D">Reckless Assault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D">Grand Coliseum</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Sneaking Around in the Dark
 
@@ -317,209 +228,114 @@ a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"
 
 **Magic** has a word that describes the broadest category of repeatable damage sources: “creatures.” Many of them are sneaky, stealthy, snealthy critters that lurk in the shadows, steal behind enemy lines, and give you wet willies. (If any of you don't know what a wet willie is, please take this moment to step away from your computer, find your older brother, and ask him. He'll be glad to help.) Creatures with some sort of evasion ability can stack up the counters on your Dealings and/or Talon. Creatures with some sort of evasion ability that have a damage trigger are even better, and that's why [Shadowmage Infiltrator](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator) and [Scalpelexis](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalpelexis) make the next deck. If your creature lacks a damage trigger, give it one with [Sigil of Sleep](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+Sleep) (another nighttime activity: **Sleep**!) or [Curiosity](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curiosity) (another nighttime activity: **Being a Peeping Tom**!) If you creature lacks evasion, [Sleeper's Robe](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleeper%27s+Robe) (more Sleep!) will help, and it'll throw a damage trigger (hey, kids: **Burglary**!) on there for good measure. Note how cheap these creature enchantments are so you can easily dig them up with Night Dealings—and play them the same turn you find them.
 
-#### Sleeping & Peeping
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-2 [Carnophage](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnophage%5D) 4 [Escape Artist](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEscape%5D+%5BArtist%5D) 4 [Headhunter](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 2 [Scalpelexis](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalpelexis%5D) 4 [Shadowmage Infiltrator](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowmage%5D+%5BInfiltrator%5D) 2 [Stinging Barrier](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinging%5D+%5BBarrier%5D) 2 [Thieving Magpie](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieving%5D+%5BMagpie%5D) 
-
-##### Artifact (6)
-
-3 [Talisman of Dominance](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 3 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 
-
-##### Enchantment (10)
-
-2 [Curiosity](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 2 [Sigil of Sleep](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5BSleep%5D) 2 [Sleeper's Robe](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleeper%5D+%5BRobe%5D) 
-
-##### Land (24)
-
-8 [Island](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Polluted Delta](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Underground River](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 
-
-60 Cards 
-
-##### Blue (14)
-
-4 [Escape Artist](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEscape%5D+%5BArtist%5D) 2 [Scalpelexis](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalpelexis%5D) 2 [Stinging Barrier](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinging%5D+%5BBarrier%5D) 2 [Thieving Magpie](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieving%5D+%5BMagpie%5D) 2 [Curiosity](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 2 [Sigil of Sleep](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5BSleep%5D) 
-
-##### Black (10)
-
-2 [Carnophage](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnophage%5D) 4 [Headhunter](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 
-
-##### Multi colored (6)
-
-4 [Shadowmage Infiltrator](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowmage%5D+%5BInfiltrator%5D) 2 [Sleeper's Robe](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleeper%5D+%5BRobe%5D) 
-
-##### Colorless (30)
-
-8 [Island](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Polluted Delta](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Underground River](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 3 [Talisman of Dominance](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 3 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-2 [Carnophage](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnophage%5D) 2 [Curiosity](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 2 [Sigil of Sleep](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5BSleep%5D) 
-
-##### 2 (13)
-
-4 [Escape Artist](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEscape%5D+%5BArtist%5D) 4 [Headhunter](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 2 [Sleeper's Robe](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleeper%5D+%5BRobe%5D) 3 [Talisman of Dominance](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-##### 3 (4)
-
-4 [Shadowmage Infiltrator](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowmage%5D+%5BInfiltrator%5D) 
-
-##### 4 (11)
-
-2 [Stinging Barrier](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinging%5D+%5BBarrier%5D) 2 [Thieving Magpie](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieving%5D+%5BMagpie%5D) 4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 3 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 
-
-##### 5 (2)
-
-2 [Scalpelexis](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalpelexis%5D) 
-
-36 Cards 
-
-##### Common (26)
-
-8 [Island](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Carnophage](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnophage%5D) 4 [Escape Artist](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEscape%5D+%5BArtist%5D) 2 [Stinging Barrier](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinging%5D+%5BBarrier%5D) 2 [Sigil of Sleep](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5BSleep%5D) 
-
-##### Uncommon (16)
-
-4 [Headhunter](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 2 [Thieving Magpie](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieving%5D+%5BMagpie%5D) 2 [Curiosity](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 2 [Sleeper's Robe](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleeper%5D+%5BRobe%5D) 3 [Talisman of Dominance](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 3 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 
-
-##### Rare (14)
-
-4 [Underground River](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Scalpelexis](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalpelexis%5D) 4 [Shadowmage Infiltrator](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowmage%5D+%5BInfiltrator%5D) 4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 
-
-##### Mythic (4)
-
-4 [Polluted Delta](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040916000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalpelexis)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Escape+Artist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talisman+of+Dominance)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stinging+Barrier)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talon+of+Pain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Curiosity)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thieving+Magpie)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underground River";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Carnophage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Escape Artist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Headhunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Scalpelexis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Shadowmage Infiltrator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Stinging Barrier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Thieving Magpie";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Curiosity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Night Dealings";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sigil of Sleep";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sleeper's Robe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talisman of Dominance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Talon of Pain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="sleeping_amp_peeping">
+<h2>Sleeping &amp; Peeping</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnophage%5D">Carnophage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEscape%5D+%5BArtist%5D">Escape Artist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D">Headhunter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalpelexis%5D">Scalpelexis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowmage%5D+%5BInfiltrator%5D">Shadowmage Infiltrator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinging%5D+%5BBarrier%5D">Stinging Barrier</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieving%5D+%5BMagpie%5D">Thieving Magpie</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D">Talisman of Dominance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D">Talon of Pain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D">Curiosity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D">Night Dealings</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5BSleep%5D">Sigil of Sleep</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleeper%5D+%5BRobe%5D">Sleeper's Robe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Raising the Dead
 
 It's well documented that I'm a genius. I know it, you know it, and I know it. I feel I can safely say without exaggeration or hyperbole that this next combo is the most astoundingly brilliant combo ever discovered in the history of **Magic**: Night Dealings + [Deadapult](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadapult). Yes! [Deadapult](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadapult)! It finally comes into its own. A toolbox Zombie deck, a way to turn Zombies into direct damage (when they're not attacking), and a way to tutor up exactly the Zombie—or Lord—you need. Running out of Zombies? Pop out Mr. of the Undead and recycle your dead… um, deader… Zombies.
 
-#### A Deck with Deadapult in It
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-1 [Balthor the Defiled](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BDefiled%5D) 3 [Blind Creeper](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BCreeper%5D) 1 [Cabal Interrogator](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BInterrogator%5D) 2 [Carrion Feeder](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 1 [Corpse Harvester](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BHarvester%5D) 3 [Festering Goblin](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 2 [Lord of the Undead](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 1 [Nim Abomination](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BAbomination%5D) 1 [Noxious Ghoul](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 1 [Pyre Zombie](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyre%5D+%5BZombie%5D) 1 [Rotting Giant](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BGiant%5D) 1 [Soulless One](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BOne%5D) 2 [Undead Gladiator](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BGladiator%5D) 1 [Undead Warchief](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BWarchief%5D) 1 [Vengeful Dead](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDead%5D) 1 [Withered Wretch](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 1 [Zombie Trailblazer](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BTrailblazer%5D) 
-
-##### Artifact (4)
-
-2 [Talisman of Indulgence](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 2 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 
-
-##### Enchantment (8)
-
-4 [Deadapult](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadapult%5D) 4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 
-
-##### Land (24)
-
-12 [Swamp](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Mountain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 1 [Shadowblood Ridge](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 
-
-60 Cards 
-
-##### Black (27)
-
-1 [Balthor the Defiled](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BDefiled%5D) 3 [Blind Creeper](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BCreeper%5D) 1 [Cabal Interrogator](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BInterrogator%5D) 2 [Carrion Feeder](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 1 [Corpse Harvester](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BHarvester%5D) 3 [Festering Goblin](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 2 [Lord of the Undead](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 1 [Nim Abomination](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BAbomination%5D) 1 [Noxious Ghoul](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 1 [Rotting Giant](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BGiant%5D) 1 [Soulless One](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BOne%5D) 2 [Undead Gladiator](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BGladiator%5D) 1 [Undead Warchief](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BWarchief%5D) 1 [Vengeful Dead](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDead%5D) 1 [Withered Wretch](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 1 [Zombie Trailblazer](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BTrailblazer%5D) 4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 
-
-##### Red (4)
-
-4 [Deadapult](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadapult%5D) 
-
-##### Multi colored (1)
-
-1 [Pyre Zombie](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyre%5D+%5BZombie%5D) 
-
-##### Colorless (28)
-
-12 [Swamp](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Mountain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 1 [Shadowblood Ridge](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 2 [Talisman of Indulgence](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 2 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-2 [Carrion Feeder](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 3 [Festering Goblin](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 
-
-##### 2 (8)
-
-3 [Blind Creeper](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BCreeper%5D) 1 [Cabal Interrogator](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BInterrogator%5D) 1 [Rotting Giant](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BGiant%5D) 1 [Withered Wretch](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 2 [Talisman of Indulgence](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### 3 (11)
-
-2 [Lord of the Undead](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 1 [Nim Abomination](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BAbomination%5D) 1 [Pyre Zombie](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyre%5D+%5BZombie%5D) 2 [Undead Gladiator](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BGladiator%5D) 1 [Zombie Trailblazer](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BTrailblazer%5D) 4 [Deadapult](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadapult%5D) 
-
-##### 4 (10)
-
-1 [Balthor the Defiled](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BDefiled%5D) 1 [Soulless One](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BOne%5D) 1 [Undead Warchief](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BWarchief%5D) 1 [Vengeful Dead](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDead%5D) 4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 2 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 
-
-##### 5 (2)
-
-1 [Corpse Harvester](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BHarvester%5D) 1 [Noxious Ghoul](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 
-
-36 Cards 
-
-##### Common (22)
-
-12 [Swamp](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Mountain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Blind Creeper](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BCreeper%5D) 3 [Festering Goblin](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 1 [Vengeful Dead](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDead%5D) 
-
-##### Uncommon (17)
-
-1 [Cabal Interrogator](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BInterrogator%5D) 2 [Carrion Feeder](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 1 [Corpse Harvester](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BHarvester%5D) 1 [Nim Abomination](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BAbomination%5D) 1 [Noxious Ghoul](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 1 [Rotting Giant](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BGiant%5D) 1 [Soulless One](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BOne%5D) 2 [Undead Gladiator](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BGladiator%5D) 1 [Undead Warchief](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BWarchief%5D) 1 [Withered Wretch](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 1 [Zombie Trailblazer](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BTrailblazer%5D) 2 [Talisman of Indulgence](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 2 [Talon of Pain](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D) 
-
-##### Rare (17)
-
-1 [Shadowblood Ridge](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 1 [Balthor the Defiled](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BDefiled%5D) 2 [Lord of the Undead](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 1 [Pyre Zombie](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyre%5D+%5BZombie%5D) 4 [Deadapult](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadapult%5D) 4 [Night Dealings](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 
-
-##### Mythic (4)
-
-4 [Bloodstained Mire](https://web.archive.org/web/20040916000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040916000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Night+Dealings)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfurous+Springs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Withered+Wretch)
-
-a:26:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodstained Mire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shadowblood Ridge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Balthor the Defiled";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blind Creeper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cabal Interrogator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Carrion Feeder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Corpse Harvester";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Festering Goblin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Lord of the Undead";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nim Abomination";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Noxious Ghoul";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pyre Zombie";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rotting Giant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Soulless One";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Undead Gladiator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Undead Warchief";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Vengeful Dead";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Withered Wretch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Zombie Trailblazer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Deadapult";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Night Dealings";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Talisman of Indulgence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Talon of Pain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="a_deck_with_deadapult_in_it">
+<h2>A Deck with Deadapult in It</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BDefiled%5D">Balthor the Defiled</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BCreeper%5D">Blind Creeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BInterrogator%5D">Cabal Interrogator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D">Carrion Feeder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BHarvester%5D">Corpse Harvester</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D">Festering Goblin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D">Lord of the Undead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BAbomination%5D">Nim Abomination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D">Noxious Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyre%5D+%5BZombie%5D">Pyre Zombie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BGiant%5D">Rotting Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BOne%5D">Soulless One</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BGladiator%5D">Undead Gladiator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BWarchief%5D">Undead Warchief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDead%5D">Vengeful Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D">Withered Wretch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BTrailblazer%5D">Zombie Trailblazer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D">Talisman of Indulgence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalon%5D+%5Bof%5D+%5BPain%5D">Talon of Pain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadapult%5D">Deadapult</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D">Night Dealings</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D">Shadowblood Ridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 [](https://web.archive.org/web/20040916000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases)I hope everyone has fun at the [*Champions of Kamigawa* Prerelease](https://web.archive.org/web/20040916000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/229) this weekend. I'll be gunslinging at the Seattle event on Saturday. If you're not planning to go because you're a diehard casual player or because you find the tournament scene intimidating, trust me—Prereleases are too fun to miss, and they're pretty darn casual for a tournament where they keep track of, y'know, wins and losses and stuff. This is the sanctioned event that pulls the casual players out of the woodwork, so you'll be in good company. Of course, if you don't go, there might be… unpleasantness…
 

@@ -102,311 +102,177 @@ Standard-legal sets are filled with Clerics. [Ancestor's Chosen](https://web.arc
 
 Are there enough Clerics to make an interesting deck? I think so. In Standard, I might try something along these lines (again, avoiding any other new Clerics from *Onslaught* for now): 
 
-#### Doubtless White
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Beloved Chaplain](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeloved%5D+%5BChaplain%5D) 4 [Benevolent Bodyguard](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BBodyguard%5D) 4 [Devoted Caretaker](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BCaretaker%5D) 4 [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubtless%5D+%5BOne%5D) 4 [Master Apothecary](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BApothecary%5D) 3 [Teroh's Faithful](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeroh%5D+%5BFaithful%5D) 
-
-##### Sorcery (3)
-
-3 [Golden Wish](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BWish%5D) 
-
-##### Instant (4)
-
-4 [Shelter](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 
-
-##### Enchantment (6)
-
-4 [Divine Sacrament](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BSacrament%5D) 2 [Test of Endurance](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D) 
-
-##### Land (24)
-
-24 [Plains](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Test of Endurance](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D) 1 [Caltrops](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaltrops%5D) 1 [Circle of Protection: Green](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BGreen%5D) 1 [Circle of Protection: Red](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BRed%5D) 1 [Karmic Justice](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarmic%5D+%5BJustice%5D) 4 [Morningtide](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorningtide%5D) 4 [Stern Judge](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStern%5D+%5BJudge%5D) 2 [Worship](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 
-
-##### White (50)
-
-4 [Beloved Chaplain](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeloved%5D+%5BChaplain%5D) 4 [Benevolent Bodyguard](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BBodyguard%5D) 4 [Devoted Caretaker](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BCaretaker%5D) 4 [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubtless%5D+%5BOne%5D) 4 [Master Apothecary](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BApothecary%5D) 3 [Teroh's Faithful](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeroh%5D+%5BFaithful%5D) 4 [Divine Sacrament](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BSacrament%5D) 3 [Golden Wish](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BWish%5D) 4 [Shelter](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 3 [Test of Endurance](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D) 1 [Circle of Protection: Green](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BGreen%5D) 1 [Circle of Protection: Red](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BRed%5D) 1 [Karmic Justice](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarmic%5D+%5BJustice%5D) 4 [Morningtide](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorningtide%5D) 4 [Stern Judge](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStern%5D+%5BJudge%5D) 2 [Worship](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 
-
-##### Colorless (25)
-
-24 [Plains](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Caltrops](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaltrops%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Benevolent Bodyguard](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BBodyguard%5D) 4 [Devoted Caretaker](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BCaretaker%5D) 
-
-##### 2 (14)
-
-4 [Beloved Chaplain](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeloved%5D+%5BChaplain%5D) 4 [Shelter](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 1 [Circle of Protection: Green](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BGreen%5D) 1 [Circle of Protection: Red](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BRed%5D) 4 [Morningtide](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorningtide%5D) 
-
-##### 3 (14)
-
-4 [Master Apothecary](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BApothecary%5D) 4 [Divine Sacrament](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BSacrament%5D) 1 [Caltrops](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaltrops%5D) 1 [Karmic Justice](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarmic%5D+%5BJustice%5D) 4 [Stern Judge](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStern%5D+%5BJudge%5D) 
-
-##### 4 (12)
-
-4 [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubtless%5D+%5BOne%5D) 3 [Teroh's Faithful](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeroh%5D+%5BFaithful%5D) 3 [Test of Endurance](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D) 2 [Worship](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 
-
-##### 5 (3)
-
-3 [Golden Wish](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BWish%5D) 
-
-51 Cards 
-
-##### Common (37)
-
-24 [Plains](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Benevolent Bodyguard](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BBodyguard%5D) 3 [Teroh's Faithful](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeroh%5D+%5BFaithful%5D) 4 [Shelter](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 2 [Worship](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 
-
-##### Uncommon (15)
-
-4 [Beloved Chaplain](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeloved%5D+%5BChaplain%5D) 4 [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubtless%5D+%5BOne%5D) 1 [Caltrops](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaltrops%5D) 1 [Circle of Protection: Green](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BGreen%5D) 1 [Circle of Protection: Red](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BRed%5D) 4 [Stern Judge](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStern%5D+%5BJudge%5D) 
-
-##### Rare (23)
-
-4 [Devoted Caretaker](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BCaretaker%5D) 4 [Master Apothecary](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BApothecary%5D) 4 [Divine Sacrament](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BSacrament%5D) 3 [Golden Wish](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BWish%5D) 3 [Test of Endurance](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D) 1 [Karmic Justice](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarmic%5D+%5BJustice%5D) 4 [Morningtide](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorningtide%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20020926000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Test+of+Endurance)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Divine+Sacrament)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teroh%27s+Faithful)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shelter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golden+Wish)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shelter)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Beloved Chaplain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Benevolent Bodyguard";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Devoted Caretaker";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Doubtless One";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Master Apothecary";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Teroh's Faithful";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Divine Sacrament";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Golden Wish";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Shelter";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Test of Endurance";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Caltrops";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Circle of Protection: Green";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Circle of Protection: Red";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Karmic Justice";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Morningtide";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Stern Judge";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Worship";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="doubtless_white">
+<h2>Doubtless White</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeloved%5D+%5BChaplain%5D">Beloved Chaplain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BBodyguard%5D">Benevolent Bodyguard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BCaretaker%5D">Devoted Caretaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubtless%5D+%5BOne%5D">Doubtless One</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BApothecary%5D">Master Apothecary</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeroh%5D+%5BFaithful%5D">Teroh's Faithful</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BWish%5D">Golden Wish</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D">Shelter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BSacrament%5D">Divine Sacrament</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D">Test of Endurance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D">Test of Endurance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaltrops%5D">Caltrops</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BGreen%5D">Circle of Protection: Green</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BRed%5D">Circle of Protection: Red</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarmic%5D+%5BJustice%5D">Karmic Justice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorningtide%5D">Morningtide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStern%5D+%5BJudge%5D">Stern Judge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D">Worship</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 If you open up the card pool in a format like Extended, your options become virtually insane. The following are a few examples of the Clerics that can make up a [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubtless+One) army: [Academy Rector](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Rector); [Atalya, Samite Master](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atalya%2C+Samite+Master); [Faith Healer](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith+Healer); [False Prophet](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=False+Prophet); [Mother of Runes](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes); [Orim, Samite Healer](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orim%2C+Samite+Healer); [Soltari Priest](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari+Priest); and [Soul Warden](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Warden). Open the pool of sets still wider and you can include [Order of Leitbur](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+Leitbur), [Wandering Mage](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wandering+Mage), and even [Temple Acolyte](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Acolyte).
 
 An example of an Extended Cleric deck is below. You will note that both this deck and the Standard deck also make solid theme decks. Again, this is why I love creatures like [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubtless+One) so much.
 
-#### Fear The Clerics!
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-3 [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubtless%5D+%5BOne%5D) 4 [Master Apothecary](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BApothecary%5D) 4 [Mother of Runes](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 1 [Orim, Samite Healer](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim,%5D+%5BSamite%5D+%5BHealer%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 4 [Soltari Priest](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Soul Warden](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 
-
-##### Sorcery (8)
-
-4 [Armageddon](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 4 [Vindicate](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 
-
-##### Enchantment (4)
-
-4 [Shared Triumph](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShared%5D+%5BTriumph%5D) 
-
-##### Land (24)
-
-4 [Caves of Koilos](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [City of Brass](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 2 [Dromar's Cavern](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D) 14 [Plains](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (28)
-
-3 [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubtless%5D+%5BOne%5D) 4 [Master Apothecary](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BApothecary%5D) 4 [Mother of Runes](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 1 [Orim, Samite Healer](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim,%5D+%5BSamite%5D+%5BHealer%5D) 4 [Soltari Priest](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Soul Warden](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Armageddon](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 4 [Shared Triumph](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShared%5D+%5BTriumph%5D) 
-
-##### Black (4)
-
-4 [Rotlung Reanimator](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 
-
-##### Multi colored (4)
-
-4 [Vindicate](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 
-
-##### Colorless (24)
-
-4 [Caves of Koilos](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [City of Brass](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 2 [Dromar's Cavern](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D) 14 [Plains](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Mother of Runes](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Soul Warden](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 
-
-##### 2 (8)
-
-4 [Soltari Priest](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Shared Triumph](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShared%5D+%5BTriumph%5D) 
-
-##### 3 (13)
-
-4 [Master Apothecary](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BApothecary%5D) 1 [Orim, Samite Healer](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim,%5D+%5BSamite%5D+%5BHealer%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 4 [Vindicate](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 
-
-##### 4 (7)
-
-3 [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubtless%5D+%5BOne%5D) 4 [Armageddon](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 
-
-36 Cards 
-
-##### Common (18)
-
-14 [Plains](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Soul Warden](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 
-
-##### Uncommon (13)
-
-2 [Dromar's Cavern](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D) 3 [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubtless%5D+%5BOne%5D) 4 [Mother of Runes](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Soltari Priest](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 
-
-##### Rare (25)
-
-4 [Caves of Koilos](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [City of Brass](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Master Apothecary](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BApothecary%5D) 1 [Orim, Samite Healer](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim,%5D+%5BSamite%5D+%5BHealer%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 4 [Shared Triumph](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShared%5D+%5BTriumph%5D) 4 [Vindicate](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 
-
-##### Mythic (4)
-
-4 [Armageddon](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-
-[Deal Another Hand](https://web.archive.org/web/20020926000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doubtless+One)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armageddon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shared+Triumph)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doubtless+One)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Caves of Koilos";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dromar's Cavern";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Doubtless One";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Master Apothecary";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mother of Runes";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Orim, Samite Healer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rotlung Reanimator";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Soltari Priest";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Soul Warden";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Armageddon";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Shared Triumph";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Vindicate";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="fear_the_clerics">
+<h2>Fear The Clerics!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubtless%5D+%5BOne%5D">Doubtless One</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BApothecary%5D">Master Apothecary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D">Mother of Runes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim,%5D+%5BSamite%5D+%5BHealer%5D">Orim, Samite Healer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D">Rotlung Reanimator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D">Soltari Priest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D">Soul Warden</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D">Armageddon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D">Vindicate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShared%5D+%5BTriumph%5D">Shared Triumph</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D">Caves of Koilos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D">Dromar's Cavern</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Keep in mind, too, that my focus up to this point has been solely on the *white* Clerics. [Headhunter](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Headhunter) and [Rotlung Reanimator](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator) are black, but they aren't the only black Clerics in the *Onslaught* set. [Elder Druid](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Druid) has been largely ignored of late, but he's a green Cleric. Heck, [Sylvan Hierophant](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Hierophant) superbly fits in a white-green [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubtless+One) deck. [Storm Shaman](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Shaman), also overlooked, is from the *Seventh Edition* set and is a red Cleric. [Noble Benefactor](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Benefactor) and [Samite Archer](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samite+Archer) are examples of blue Clerics from older sets.
 
-#### CleriCon 2002
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-1 [Atalya, Samite Master](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtalya,%5D+%5BSamite%5D+%5BMaster%5D) 1 [Crimson Acolyte](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BAcolyte%5D) 4 [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubtless%5D+%5BOne%5D) 4 [Master Apothecary](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BApothecary%5D) 1 [Monk Realist](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonk%5D+%5BRealist%5D) 4 [Mother of Runes](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 3 [Noble Benefactor](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BBenefactor%5D) 1 [Orim, Samite Healer](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim,%5D+%5BSamite%5D+%5BHealer%5D) 1 [Pulsemage Advocate](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulsemage%5D+%5BAdvocate%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 1 [Samite Archer](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BArcher%5D) 1 [Stern Judge](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStern%5D+%5BJudge%5D) 4 [Sylvan Hierophant](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BHierophant%5D) 
-
-##### Sorcery (4)
-
-4 [Breath of Life](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BLife%5D) 
-
-##### Artifact (1)
-
-1 [Riptide Replicator](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-##### Enchantment (1)
-
-1 [Worship](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 
-
-##### Land (24)
-
-1 [Adarkar Wastes](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 2 [Brushland](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [City of Brass](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 5 [Plains](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Savannah](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 4 [Scrubland](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D) 4 [Tundra](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D) 
-
-60 Cards 
-
-##### White (23)
-
-1 [Atalya, Samite Master](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtalya,%5D+%5BSamite%5D+%5BMaster%5D) 1 [Crimson Acolyte](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BAcolyte%5D) 4 [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubtless%5D+%5BOne%5D) 4 [Master Apothecary](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BApothecary%5D) 1 [Monk Realist](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonk%5D+%5BRealist%5D) 4 [Mother of Runes](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 1 [Orim, Samite Healer](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim,%5D+%5BSamite%5D+%5BHealer%5D) 1 [Pulsemage Advocate](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulsemage%5D+%5BAdvocate%5D) 1 [Stern Judge](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStern%5D+%5BJudge%5D) 4 [Breath of Life](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BLife%5D) 1 [Worship](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 
-
-##### Blue (3)
-
-3 [Noble Benefactor](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BBenefactor%5D) 
-
-##### Black (4)
-
-4 [Rotlung Reanimator](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 
-
-##### Green (4)
-
-4 [Sylvan Hierophant](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BHierophant%5D) 
-
-##### Multi colored (1)
-
-1 [Samite Archer](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BArcher%5D) 
-
-##### Colorless (25)
-
-1 [Adarkar Wastes](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 2 [Brushland](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [City of Brass](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 5 [Plains](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Savannah](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 4 [Scrubland](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D) 4 [Tundra](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D) 1 [Riptide Replicator](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Mother of Runes](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 
-
-##### 2 (6)
-
-1 [Crimson Acolyte](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BAcolyte%5D) 1 [Monk Realist](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonk%5D+%5BRealist%5D) 4 [Sylvan Hierophant](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BHierophant%5D) 
-
-##### 3 (15)
-
-4 [Master Apothecary](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BApothecary%5D) 3 [Noble Benefactor](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BBenefactor%5D) 1 [Orim, Samite Healer](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim,%5D+%5BSamite%5D+%5BHealer%5D) 1 [Pulsemage Advocate](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulsemage%5D+%5BAdvocate%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 1 [Samite Archer](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BArcher%5D) 1 [Stern Judge](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStern%5D+%5BJudge%5D) 
-
-##### 4 (10)
-
-4 [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubtless%5D+%5BOne%5D) 4 [Breath of Life](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BLife%5D) 1 [Riptide Replicator](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 1 [Worship](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 
-
-##### 5 (1)
-
-1 [Atalya, Samite Master](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtalya,%5D+%5BSamite%5D+%5BMaster%5D) 
-
-36 Cards 
-
-##### Common (8)
-
-5 [Plains](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Crimson Acolyte](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BAcolyte%5D) 1 [Monk Realist](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonk%5D+%5BRealist%5D) 1 [Worship](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 
-
-##### Uncommon (21)
-
-4 [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubtless%5D+%5BOne%5D) 4 [Mother of Runes](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 3 [Noble Benefactor](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BBenefactor%5D) 1 [Samite Archer](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BArcher%5D) 1 [Stern Judge](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStern%5D+%5BJudge%5D) 4 [Sylvan Hierophant](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BHierophant%5D) 4 [Breath of Life](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BLife%5D) 
-
-##### Rare (31)
-
-1 [Adarkar Wastes](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 2 [Brushland](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [City of Brass](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Savannah](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 4 [Scrubland](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D) 4 [Tundra](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D) 1 [Atalya, Samite Master](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtalya,%5D+%5BSamite%5D+%5BMaster%5D) 4 [Master Apothecary](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BApothecary%5D) 1 [Orim, Samite Healer](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim,%5D+%5BSamite%5D+%5BHealer%5D) 1 [Pulsemage Advocate](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulsemage%5D+%5BAdvocate%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 1 [Riptide Replicator](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adarkar+Wastes)
-
-[Deal Another Hand](https://web.archive.org/web/20020926000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rotlung+Reanimator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rotlung+Reanimator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mother+of+Runes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Hierophant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noble+Benefactor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brushland)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Adarkar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Brushland";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Savannah";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Scrubland";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Tundra";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Atalya, Samite Master";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crimson Acolyte";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Doubtless One";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Master Apothecary";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Monk Realist";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mother of Runes";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Noble Benefactor";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Orim, Samite Healer";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Pulsemage Advocate";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rotlung Reanimator";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Samite Archer";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Stern Judge";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sylvan Hierophant";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Breath of Life";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Riptide Replicator";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Worship";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="clericon_">
+<h2>CleriCon 2002</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtalya,%5D+%5BSamite%5D+%5BMaster%5D">Atalya, Samite Master</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BAcolyte%5D">Crimson Acolyte</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubtless%5D+%5BOne%5D">Doubtless One</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BApothecary%5D">Master Apothecary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonk%5D+%5BRealist%5D">Monk Realist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D">Mother of Runes</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BBenefactor%5D">Noble Benefactor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim,%5D+%5BSamite%5D+%5BHealer%5D">Orim, Samite Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulsemage%5D+%5BAdvocate%5D">Pulsemage Advocate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D">Rotlung Reanimator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BArcher%5D">Samite Archer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStern%5D+%5BJudge%5D">Stern Judge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BHierophant%5D">Sylvan Hierophant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BLife%5D">Breath of Life</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D">Riptide Replicator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D">Worship</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D">Adarkar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D">Brushland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D">Savannah</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D">Scrubland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D">Tundra</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 In fact, toss a [Riptide Replicator](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Replicator), the new tribal token generator, into your deck and you can have an endless stream of Clerics of any color to fuel [Doubtless One](https://web.archive.org/web/20020926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubtless+One). Keen!
 

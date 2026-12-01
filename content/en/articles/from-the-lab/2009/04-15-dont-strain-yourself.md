@@ -134,105 +134,59 @@ There were still some missing pieces to the puzzle. [Etherium Astrolabe](https:/
 
  
 
-#### Time Servants
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Tezzeret the Seeker](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5Bthe%5D+%5BSeeker%5D) 
-
-##### Creature (16)
-
-4 [Myr Servitor](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 3 [Steel Wall](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5BWall%5D) 4 [Myr Retriever](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 2 [Shirei, Shizo's Caretaker](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShirei,%5D+%5BShizo%5D+%5BCaretaker%5D) 3 [Puppet Conjurer](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 
-
-##### Instant (4)
-
-4 [Thirst for Knowledge](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Artifact (14)
-
-4 [Time Sieve](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 4 [Dimir Signet](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 3 [Genesis Chamber](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 3 [Etherium Astrolabe](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BAstrolabe%5D) 
-
-##### Land (23)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Vault of Whispers](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Seat of the Synod](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 3 [Blinkmoth Nexus](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 4 [Watery Grave](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 2 [Island](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Blue (10)
-
-4 [Thirst for Knowledge](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 3 [Tezzeret the Seeker](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5Bthe%5D+%5BSeeker%5D) 3 [Etherium Astrolabe](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BAstrolabe%5D) 
-
-##### Black (5)
-
-2 [Shirei, Shizo's Caretaker](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShirei,%5D+%5BShizo%5D+%5BCaretaker%5D) 3 [Puppet Conjurer](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 
-
-##### Multi colored (4)
-
-4 [Time Sieve](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 
-
-##### Colorless (41)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Vault of Whispers](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Seat of the Synod](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 3 [Blinkmoth Nexus](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 4 [Watery Grave](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 2 [Island](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Myr Servitor](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 3 [Steel Wall](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5BWall%5D) 4 [Myr Retriever](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 4 [Dimir Signet](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 3 [Genesis Chamber](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Myr Servitor](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 3 [Steel Wall](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5BWall%5D) 
-
-##### 2 (18)
-
-4 [Myr Retriever](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 3 [Puppet Conjurer](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 4 [Time Sieve](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 4 [Dimir Signet](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 3 [Genesis Chamber](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 
-
-##### 3 (7)
-
-4 [Thirst for Knowledge](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 3 [Etherium Astrolabe](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BAstrolabe%5D) 
-
-##### 5 (5)
-
-2 [Shirei, Shizo's Caretaker](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShirei,%5D+%5BShizo%5D+%5BCaretaker%5D) 3 [Tezzeret the Seeker](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5Bthe%5D+%5BSeeker%5D) 
-
-37 Cards 
-
-##### Common (23)
-
-4 [Vault of Whispers](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Seat of the Synod](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 2 [Island](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Myr Servitor](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 3 [Steel Wall](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5BWall%5D) 4 [Dimir Signet](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-##### Uncommon (21)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Myr Retriever](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 3 [Puppet Conjurer](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 3 [Genesis Chamber](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 3 [Etherium Astrolabe](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BAstrolabe%5D) 
-
-##### Rare (13)
-
-3 [Blinkmoth Nexus](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 4 [Watery Grave](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 2 [Shirei, Shizo's Caretaker](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShirei,%5D+%5BShizo%5D+%5BCaretaker%5D) 4 [Time Sieve](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 
-
-##### Mythic (3)
-
-3 [Tezzeret the Seeker](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5Bthe%5D+%5BSeeker%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Citadel)
-
-[Deal Another Hand](https://web.archive.org/web/20090415000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Sieve)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Sieve)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Servitor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Retriever)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shirei%2C+Shizo%27s+Caretaker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vault+of+Whispers)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Darksteel Citadel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vault of Whispers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seat of the Synod";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Watery Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Myr Servitor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Steel Wall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Myr Retriever";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shirei, Shizo's Caretaker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Puppet Conjurer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Time Sieve";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dimir Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Genesis Chamber";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Tezzeret the Seeker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Etherium Astrolabe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="time_servants">
+<h2>Time Servants</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5Bthe%5D+%5BSeeker%5D">Tezzeret the Seeker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D">Myr Servitor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5BWall%5D">Steel Wall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D">Myr Retriever</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShirei,%5D+%5BShizo%5D+%5BCaretaker%5D">Shirei, Shizo's Caretaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D">Puppet Conjurer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D">Thirst for Knowledge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D">Time Sieve</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D">Dimir Signet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D">Genesis Chamber</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BAstrolabe%5D">Etherium Astrolabe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D">Darksteel Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D">Vault of Whispers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D">Seat of the Synod</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D">Blinkmoth Nexus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D">Watery Grave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -254,105 +208,47 @@ What artifact creatures to use? Well, it is *Alara Reborn* Preview Week 1 (gee, 
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Etherium Sculptor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Etherium+Sculptor"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Wingrattle Scarecrow" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wingrattle+Scarecrow"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
-#### Steel Curtain
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Ethercaste Knight](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthercaste%5D+%5BKnight%5D) 4 [Faerie Mechanist](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMechanist%5D) 1 [Sphinx of the Steel Wind](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5Bthe%5D+%5BSteel%5D+%5BWind%5D) 4 [Etherium Sculptor](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BSculptor%5D) 4 [Puppet Conjurer](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 3 [Master of Etherium](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BEtherium%5D) 3 [Wingrattle Scarecrow](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingrattle%5D+%5BScarecrow%5D) 4 [Sharding Sphinx](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSharding%5D+%5BSphinx%5D) 
-
-##### Artifact (9)
-
-2 [Time Sieve](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 3 [Etherium Astrolabe](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BAstrolabe%5D) 4 [Executioner's Capsule](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 
-
-##### Land (24)
-
-11 [Island](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Swamp](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Arcane Sanctum](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BSanctum%5D) 4 [Vivid Creek](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 2 [Vivid Marsh](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMarsh%5D) 
-
-60 Cards 
-
-##### Blue (18)
-
-4 [Faerie Mechanist](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMechanist%5D) 4 [Etherium Sculptor](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BSculptor%5D) 3 [Master of Etherium](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BEtherium%5D) 4 [Sharding Sphinx](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSharding%5D+%5BSphinx%5D) 3 [Etherium Astrolabe](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BAstrolabe%5D) 
-
-##### Black (8)
-
-4 [Puppet Conjurer](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 4 [Executioner's Capsule](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 
-
-##### Multi colored (7)
-
-4 [Ethercaste Knight](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthercaste%5D+%5BKnight%5D) 1 [Sphinx of the Steel Wind](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5Bthe%5D+%5BSteel%5D+%5BWind%5D) 2 [Time Sieve](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 
-
-##### Colorless (27)
-
-11 [Island](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Swamp](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Arcane Sanctum](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BSanctum%5D) 4 [Vivid Creek](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 2 [Vivid Marsh](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMarsh%5D) 3 [Wingrattle Scarecrow](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingrattle%5D+%5BScarecrow%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Executioner's Capsule](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 
-
-##### 2 (14)
-
-4 [Ethercaste Knight](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthercaste%5D+%5BKnight%5D) 4 [Etherium Sculptor](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BSculptor%5D) 4 [Puppet Conjurer](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 2 [Time Sieve](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 
-
-##### 3 (9)
-
-3 [Master of Etherium](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BEtherium%5D) 3 [Wingrattle Scarecrow](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingrattle%5D+%5BScarecrow%5D) 3 [Etherium Astrolabe](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BAstrolabe%5D) 
-
-##### 4 (4)
-
-4 [Faerie Mechanist](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMechanist%5D) 
-
-##### 6 (4)
-
-4 [Sharding Sphinx](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSharding%5D+%5BSphinx%5D) 
-
-##### 8 (1)
-
-1 [Sphinx of the Steel Wind](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5Bthe%5D+%5BSteel%5D+%5BWind%5D) 
-
-36 Cards 
-
-##### Common (29)
-
-11 [Island](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Swamp](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Faerie Mechanist](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMechanist%5D) 4 [Etherium Sculptor](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BSculptor%5D) 3 [Wingrattle Scarecrow](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingrattle%5D+%5BScarecrow%5D) 4 [Executioner's Capsule](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 
-
-##### Uncommon (21)
-
-4 [Arcane Sanctum](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BSanctum%5D) 4 [Vivid Creek](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 2 [Vivid Marsh](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMarsh%5D) 4 [Ethercaste Knight](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthercaste%5D+%5BKnight%5D) 4 [Puppet Conjurer](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 3 [Etherium Astrolabe](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BAstrolabe%5D) 
-
-##### Rare (9)
-
-3 [Master of Etherium](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BEtherium%5D) 4 [Sharding Sphinx](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSharding%5D+%5BSphinx%5D) 2 [Time Sieve](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D) 
-
-##### Mythic (1)
-
-1 [Sphinx of the Steel Wind](https://web.archive.org/web/20090415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5Bthe%5D+%5BSteel%5D+%5BWind%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20090415000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Creek)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Sieve)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ethercaste+Knight)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Executioner%27s+Capsule)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Etherium+Astrolabe)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Etherium)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Arcane Sanctum";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Creek";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Marsh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ethercaste Knight";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Faerie Mechanist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Sphinx of the Steel Wind";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Etherium Sculptor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Puppet Conjurer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Master of Etherium";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Wingrattle Scarecrow";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sharding Sphinx";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Time Sieve";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Etherium Astrolabe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Executioner's Capsule";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="steel_curtain">
+<h2>Steel Curtain</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthercaste%5D+%5BKnight%5D">Ethercaste Knight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMechanist%5D">Faerie Mechanist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5Bthe%5D+%5BSteel%5D+%5BWind%5D">Sphinx of the Steel Wind</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BSculptor%5D">Etherium Sculptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D">Puppet Conjurer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BEtherium%5D">Master of Etherium</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingrattle%5D+%5BScarecrow%5D">Wingrattle Scarecrow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSharding%5D+%5BSphinx%5D">Sharding Sphinx</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BSieve%5D">Time Sieve</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BAstrolabe%5D">Etherium Astrolabe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D">Executioner's Capsule</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BSanctum%5D">Arcane Sanctum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D">Vivid Creek</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMarsh%5D">Vivid Marsh</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

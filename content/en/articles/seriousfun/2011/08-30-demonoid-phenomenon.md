@@ -135,109 +135,73 @@ And since handling Demons is dangerous for our own non-Demon creatures, we could
 
 So what do we get when we put it all together? I think it would look something like this.
 
-#### Deck from the Abyss
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Reassembling Skeleton](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReassembling%5D+%5BSkeleton%5D) 2 [Bloodghast](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 2 [Nether Traitor](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 1 [Ob Nixilis, the Fallen](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis,%5D+%5Bthe%5D+%5BFallen%5D) 1 [Woebringer Demon](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoebringer%5D+%5BDemon%5D) 1 [Grinning Demon](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 1 [Viscera Seer](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 1 [Kjeldoran Dead](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BDead%5D) 3 [Neurok Commando](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BCommando%5D) 
-
-##### Sorcery (3)
-
-1 [Diabolic Intent](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 2 [Vivisection](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivisection%5D) 
-
-##### Instant (2)
-
-1 [Doom Blade](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 1 [Go for the Throat](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 
-
-##### Artifact (4)
-
-1 [Culling Dais](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDais%5D) 1 [Phyrexian Altar](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 1 [Nim Deathmantle](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BDeathmantle%5D) 1 [Lashwrithe](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLashwrithe%5D) 
-
-##### Enchantment (4)
-
-1 [Attrition](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttrition%5D) 1 [The Abyss](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BAbyss%5D) 1 [Grave Pact](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 1 [Zombie Infestation](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### Land (27)
-
-1 [Volrath's Stronghold](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D) 4 [Darkslick Shores](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkslick%5D+%5BShores%5D) 4 [Drowned Catacomb](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D) 3 [Evolving Wilds](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 3 [Island](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Swamp](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-56 Cards 
-
-##### Blue (5)
-
-3 [Neurok Commando](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BCommando%5D) 2 [Vivisection](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivisection%5D) 
-
-##### Black (20)
-
-4 [Reassembling Skeleton](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReassembling%5D+%5BSkeleton%5D) 2 [Bloodghast](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 2 [Nether Traitor](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 1 [Ob Nixilis, the Fallen](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis,%5D+%5Bthe%5D+%5BFallen%5D) 1 [Woebringer Demon](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoebringer%5D+%5BDemon%5D) 1 [Grinning Demon](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 1 [Viscera Seer](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 1 [Kjeldoran Dead](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BDead%5D) 1 [Attrition](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttrition%5D) 1 [The Abyss](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BAbyss%5D) 1 [Grave Pact](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 1 [Doom Blade](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 1 [Go for the Throat](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 1 [Diabolic Intent](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 1 [Zombie Infestation](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### Colorless (31)
-
-1 [Volrath's Stronghold](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D) 4 [Darkslick Shores](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkslick%5D+%5BShores%5D) 4 [Drowned Catacomb](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D) 3 [Evolving Wilds](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 3 [Island](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Swamp](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Culling Dais](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDais%5D) 1 [Phyrexian Altar](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 1 [Nim Deathmantle](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BDeathmantle%5D) 1 [Lashwrithe](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLashwrithe%5D) 
-
-56 Cards 
-
-##### 1 (2)
-
-1 [Viscera Seer](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 1 [Kjeldoran Dead](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BDead%5D) 
-
-##### 2 (14)
-
-4 [Reassembling Skeleton](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReassembling%5D+%5BSkeleton%5D) 2 [Bloodghast](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 2 [Nether Traitor](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 1 [Culling Dais](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDais%5D) 1 [Doom Blade](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 1 [Go for the Throat](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 1 [Diabolic Intent](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 1 [Nim Deathmantle](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BDeathmantle%5D) 1 [Zombie Infestation](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### 3 (5)
-
-3 [Neurok Commando](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BCommando%5D) 1 [Attrition](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttrition%5D) 1 [Phyrexian Altar](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 
-
-##### 4 (6)
-
-1 [Grinning Demon](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 1 [The Abyss](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BAbyss%5D) 1 [Grave Pact](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 1 [Lashwrithe](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLashwrithe%5D) 2 [Vivisection](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivisection%5D) 
-
-##### 5 (2)
-
-1 [Ob Nixilis, the Fallen](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis,%5D+%5Bthe%5D+%5BFallen%5D) 1 [Woebringer Demon](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoebringer%5D+%5BDemon%5D) 
-
-29 Cards 
-
-##### Common (23)
-
-3 [Evolving Wilds](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 3 [Island](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Swamp](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Viscera Seer](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 1 [Kjeldoran Dead](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BDead%5D) 1 [Doom Blade](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 2 [Vivisection](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivisection%5D) 
-
-##### Uncommon (10)
-
-4 [Reassembling Skeleton](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReassembling%5D+%5BSkeleton%5D) 3 [Neurok Commando](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BCommando%5D) 1 [Culling Dais](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDais%5D) 1 [Go for the Throat](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 1 [Zombie Infestation](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### Rare (21)
-
-4 [Darkslick Shores](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkslick%5D+%5BShores%5D) 4 [Drowned Catacomb](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D) 2 [Bloodghast](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 2 [Nether Traitor](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 1 [Woebringer Demon](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoebringer%5D+%5BDemon%5D) 1 [Grinning Demon](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 1 [Attrition](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttrition%5D) 1 [Phyrexian Altar](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 1 [The Abyss](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BAbyss%5D) 1 [Grave Pact](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 1 [Diabolic Intent](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 1 [Nim Deathmantle](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BDeathmantle%5D) 1 [Lashwrithe](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLashwrithe%5D) 
-
-##### Mythic (2)
-
-1 [Volrath's Stronghold](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D) 1 [Ob Nixilis, the Fallen](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis,%5D+%5Bthe%5D+%5BFallen%5D) 
-
-56 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volrath%27s+Stronghold)
-
-[Deal Another Hand](https://web.archive.org/web/20110830000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Neurok+Commando)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darkslick+Shores)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ob+Nixilis%2C+the+Fallen)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Volrath's Stronghold";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Darkslick Shores";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Drowned Catacomb";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Reassembling Skeleton";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Bloodghast";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nether Traitor";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Ob Nixilis, the Fallen";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Woebringer Demon";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grinning Demon";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Viscera Seer";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kjeldoran Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Neurok Commando";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Culling Dais";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Attrition";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Altar";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"The Abyss";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Grave Pact";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Go for the Throat";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Diabolic Intent";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nim Deathmantle";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Lashwrithe";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Zombie Infestation";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivisection";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="deck_from_the_abyss">
+<h2>Deck from the Abyss</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReassembling%5D+%5BSkeleton%5D">Reassembling Skeleton</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D">Bloodghast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D">Nether Traitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis,%5D+%5Bthe%5D+%5BFallen%5D">Ob Nixilis, the Fallen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoebringer%5D+%5BDemon%5D">Woebringer Demon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D">Grinning Demon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D">Viscera Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BDead%5D">Kjeldoran Dead</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BCommando%5D">Neurok Commando</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D">Diabolic Intent</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivisection%5D">Vivisection</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D">Go for the Throat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDais%5D">Culling Dais</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D">Phyrexian Altar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BDeathmantle%5D">Nim Deathmantle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLashwrithe%5D">Lashwrithe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttrition%5D">Attrition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BAbyss%5D">The Abyss</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D">Grave Pact</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D">Zombie Infestation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (27)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D">Volrath's Stronghold</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkslick%5D+%5BShores%5D">Darkslick Shores</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D">Drowned Catacomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

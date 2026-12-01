@@ -150,373 +150,209 @@ Here are the four Predatory decklists.
 
 **NOTE**: Decklists automatically pull the most recently printed card images from Gatherer. The card images you see here will differ from the received product depending on when you last visited this page, including any special frame treatments which aren't already in *Jumpstart*. Once *Jumpstart*has been added to Gatherer, you can view the exact printings there.
 
-#### Predatory 1
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-1 [Neyith of the Dire Hunt](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeyith%5D+%5Bof%5D+%5Bthe%5D+%5BDire%5D+%5BHunt%5D) 1 [Somberwald Stag](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BStag%5D) 1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 1 [Sylvan Brushstrider](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BBrushstrider%5D) 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D) 1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D)
-
-##### Sorcery (1)
-
-1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D)
-
-##### Instant (2)
-
-1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D)
-
-##### Land (7)
-
-1 [Thriving Grove](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D) 6 [Forest](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-##### Other (3)
-
-1 Marauder’s Axe 1 Predatory Forest 1 Time to Feed Forest
-
-20 Cards
-
-##### Green (10)
-
-1 [Neyith of the Dire Hunt](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeyith%5D+%5Bof%5D+%5Bthe%5D+%5BDire%5D+%5BHunt%5D) 1 [Somberwald Stag](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BStag%5D) 1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D) 1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 1 [Sylvan Brushstrider](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BBrushstrider%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D) 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D) 1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D)
-
-##### Colorless (10)
-
-1 Marauder’s Axe 1 [Thriving Grove](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D) 1 Predatory Forest 1 Time to Feed Forest 6 [Forest](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-20 Cards
-
-##### 1 (1)
-
-1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D)
-
-##### 2 (2)
-
-1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D)
-
-##### 3 (4)
-
-1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Sylvan Brushstrider](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BBrushstrider%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D) 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D)
-
-##### 4 (2)
-
-1 [Neyith of the Dire Hunt](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeyith%5D+%5Bof%5D+%5Bthe%5D+%5BDire%5D+%5BHunt%5D) 1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D)
-
-##### 5 (1)
-
-1 [Somberwald Stag](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BStag%5D)
-
-10 Cards
-
-##### Common (16)
-
-1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 1 Marauder’s Axe 1 [Thriving Grove](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D) 1 Predatory Forest 1 [Sylvan Brushstrider](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BBrushstrider%5D) 1 Time to Feed Forest 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D) 1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D) 6 [Forest](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-##### Uncommon (3)
-
-1 [Somberwald Stag](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BStag%5D) 1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D)
-
-##### Rare (1)
-
-1 [Neyith of the Dire Hunt](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeyith%5D+%5Bof%5D+%5Bthe%5D+%5BDire%5D+%5BHunt%5D)
-
-20 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Neyith+of+the+Dire+Hunt)
-
-[Deal Another Hand](https://web.archive.org/web/20200617000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Somberwald+Stag)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crushing+Canopy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Irresistible+Prey)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trufflesnout)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brindle+Shoat)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Neyith of the Dire Hunt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Somberwald Stag";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Brindle Shoat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Irresistible Prey";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crushing Canopy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dawntreader Elk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thriving Grove";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";i:1;}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Sylvan Brushstrider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fungal Rebirth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Trufflesnout";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sabertooth Mauler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}}
-
-#### Predatory 2
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-1 [Neyith of the Dire Hunt](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeyith%5D+%5Bof%5D+%5Bthe%5D+%5BDire%5D+%5BHunt%5D) 1 [Affectionate Indrik](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAffectionate%5D+%5BIndrik%5D) 1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 1 [Gingerbrute](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGingerbrute%5D) 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D) 1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D)
-
-##### Sorcery (2)
-
-1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D) 1 [Time to Feed](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D)
-
-##### Instant (2)
-
-1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D)
-
-##### Land (7)
-
-1 [Thriving Grove](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D) 6 [Forest](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-##### Other (2)
-
-1 Marauder’s Axe 1 Predatory Forest
-
-20 Cards
-
-##### Green (10)
-
-1 [Neyith of the Dire Hunt](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeyith%5D+%5Bof%5D+%5Bthe%5D+%5BDire%5D+%5BHunt%5D) 1 [Affectionate Indrik](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAffectionate%5D+%5BIndrik%5D) 1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D) 1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 1 [Time to Feed](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D) 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D) 1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D)
-
-##### Colorless (10)
-
-1 Marauder’s Axe 1 [Thriving Grove](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D) 1 [Gingerbrute](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGingerbrute%5D) 1 Predatory Forest 6 [Forest](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-20 Cards
-
-##### 1 (2)
-
-1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D) 1 [Gingerbrute](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGingerbrute%5D)
-
-##### 2 (2)
-
-1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D)
-
-##### 3 (4)
-
-1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Time to Feed](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D) 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D)
-
-##### 4 (2)
-
-1 [Neyith of the Dire Hunt](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeyith%5D+%5Bof%5D+%5Bthe%5D+%5BDire%5D+%5BHunt%5D) 1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D)
-
-##### 6 (1)
-
-1 [Affectionate Indrik](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAffectionate%5D+%5BIndrik%5D)
-
-11 Cards
-
-##### Common (16)
-
-1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 1 Marauder’s Axe 1 [Thriving Grove](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D) 1 [Time to Feed](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D) 1 [Gingerbrute](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGingerbrute%5D) 1 Predatory Forest 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D) 1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D) 6 [Forest](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-##### Uncommon (3)
-
-1 [Affectionate Indrik](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAffectionate%5D+%5BIndrik%5D) 1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D)
-
-##### Rare (1)
-
-1 [Neyith of the Dire Hunt](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeyith%5D+%5Bof%5D+%5Bthe%5D+%5BDire%5D+%5BHunt%5D)
-
-20 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Neyith+of+the+Dire+Hunt)
-
-[Deal Another Hand](https://web.archive.org/web/20200617000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dawntreader+Elk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Neyith+of+the+Dire+Hunt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sabertooth+Mauler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trufflesnout)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crushing+Canopy)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Neyith of the Dire Hunt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Affectionate Indrik";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Brindle Shoat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Irresistible Prey";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crushing Canopy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dawntreader Elk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thriving Grove";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";i:1;}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time to Feed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gingerbrute";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fungal Rebirth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Trufflesnout";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sabertooth Mauler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}}
-
-#### Predatory 3
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-1 [Thragtusk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThragtusk%5D) 1 [Somberwald Stag](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BStag%5D) 1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 1 [Gingerbrute](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGingerbrute%5D) 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D) 1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D)
-
-##### Sorcery (2)
-
-1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D) 1 [Time to Feed](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D)
-
-##### Instant (2)
-
-1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D)
-
-##### Land (7)
-
-1 [Thriving Grove](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D) 6 [Forest](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-##### Other (2)
-
-1 Marauder’s Axe 1 Predatory Forest
-
-20 Cards
-
-##### Green (10)
-
-1 [Thragtusk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThragtusk%5D) 1 [Somberwald Stag](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BStag%5D) 1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D) 1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 1 [Time to Feed](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D) 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D) 1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D)
-
-##### Colorless (10)
-
-1 Marauder’s Axe 1 [Thriving Grove](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D) 1 [Gingerbrute](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGingerbrute%5D) 1 Predatory Forest 6 [Forest](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-20 Cards
-
-##### 1 (2)
-
-1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D) 1 [Gingerbrute](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGingerbrute%5D)
-
-##### 2 (2)
-
-1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D)
-
-##### 3 (4)
-
-1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Time to Feed](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D) 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D)
-
-##### 4 (1)
-
-1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D)
-
-##### 5 (2)
-
-1 [Thragtusk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThragtusk%5D) 1 [Somberwald Stag](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BStag%5D)
-
-11 Cards
-
-##### Common (16)
-
-1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 1 Marauder’s Axe 1 [Thriving Grove](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D) 1 [Time to Feed](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D) 1 [Gingerbrute](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGingerbrute%5D) 1 Predatory Forest 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D) 1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D) 6 [Forest](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-##### Uncommon (3)
-
-1 [Somberwald Stag](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BStag%5D) 1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D)
-
-##### Rare (1)
-
-1 [Thragtusk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThragtusk%5D)
-
-20 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thragtusk)
-
-[Deal Another Hand](https://web.archive.org/web/20200617000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trufflesnout)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thragtusk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sabertooth+Mauler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gingerbrute)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+to+Feed)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Thragtusk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Somberwald Stag";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Brindle Shoat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Irresistible Prey";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crushing Canopy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dawntreader Elk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thriving Grove";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";i:1;}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time to Feed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gingerbrute";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fungal Rebirth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Trufflesnout";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sabertooth Mauler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}}
-
-#### Predatory 4
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-1 [Ravenous Baloth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BBaloth%5D) 1 [Affectionate Indrik](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAffectionate%5D+%5BIndrik%5D) 1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 1 [Sylvan Brushstrider](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BBrushstrider%5D) 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D) 1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D)
-
-##### Sorcery (2)
-
-1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D) 1 [Time to Feed](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D)
-
-##### Instant (3)
-
-1 [Momentous Fall](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentous%5D+%5BFall%5D) 1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D)
-
-##### Land (7)
-
-1 [Thriving Grove](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D) 6 [Forest](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-##### Other (1)
-
-1 Predatory Forest
-
-20 Cards
-
-##### Green (12)
-
-1 [Momentous Fall](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentous%5D+%5BFall%5D) 1 [Ravenous Baloth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BBaloth%5D) 1 [Affectionate Indrik](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAffectionate%5D+%5BIndrik%5D) 1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D) 1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 1 [Sylvan Brushstrider](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BBrushstrider%5D) 1 [Time to Feed](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D) 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D) 1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D)
-
-##### Colorless (8)
-
-1 [Thriving Grove](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D) 1 Predatory Forest 6 [Forest](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-20 Cards
-
-##### 1 (1)
-
-1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D)
-
-##### 2 (2)
-
-1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D)
-
-##### 3 (5)
-
-1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Sylvan Brushstrider](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BBrushstrider%5D) 1 [Time to Feed](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D) 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D)
-
-##### 4 (3)
-
-1 [Momentous Fall](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentous%5D+%5BFall%5D) 1 [Ravenous Baloth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BBaloth%5D) 1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D)
-
-##### 6 (1)
-
-1 [Affectionate Indrik](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAffectionate%5D+%5BIndrik%5D)
-
-12 Cards
-
-##### Common (15)
-
-1 [Brindle Shoat](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D) 1 [Crushing Canopy](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Dawntreader Elk](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 1 [Sylvan Brushstrider](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BBrushstrider%5D) 1 [Thriving Grove](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D) 1 [Time to Feed](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D) 1 Predatory Forest 1 [Trufflesnout](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D) 1 [Sabertooth Mauler](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D) 6 [Forest](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-##### Uncommon (3)
-
-1 [Affectionate Indrik](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAffectionate%5D+%5BIndrik%5D) 1 [Irresistible Prey](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D) 1 [Fungal Rebirth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D)
-
-##### Rare (2)
-
-1 [Momentous Fall](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentous%5D+%5BFall%5D) 1 [Ravenous Baloth](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BBaloth%5D)
-
-20 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Momentous+Fall)
-
-[Deal Another Hand](https://web.archive.org/web/20200617000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trufflesnout)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Brushstrider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Baloth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dawntreader+Elk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crushing+Canopy)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Momentous Fall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ravenous Baloth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Affectionate Indrik";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Irresistible Prey";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Brindle Shoat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crushing Canopy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dawntreader Elk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Sylvan Brushstrider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thriving Grove";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";i:1;}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time to Feed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fungal Rebirth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Trufflesnout";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sabertooth Mauler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}}
+<section class="archive-deck" data-deck id="predatory_">
+<h2>Predatory 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (20)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeyith%5D+%5Bof%5D+%5Bthe%5D+%5BDire%5D+%5BHunt%5D">Neyith of the Dire Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BStag%5D">Somberwald Stag</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D">Brindle Shoat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D">Dawntreader Elk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BBrushstrider%5D">Sylvan Brushstrider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D">Trufflesnout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D">Sabertooth Mauler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D">Irresistible Prey</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D">Crushing Canopy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D">Fungal Rebirth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D">Thriving Grove</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marauder%E2%80%99s+Axe">Marauder’s Axe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Predatory+Forest">Predatory Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Time+to+Feed+Forest">Time to Feed Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="predatory_">
+<h2>Predatory 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (20)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeyith%5D+%5Bof%5D+%5Bthe%5D+%5BDire%5D+%5BHunt%5D">Neyith of the Dire Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAffectionate%5D+%5BIndrik%5D">Affectionate Indrik</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D">Brindle Shoat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D">Dawntreader Elk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGingerbrute%5D">Gingerbrute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D">Trufflesnout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D">Sabertooth Mauler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D">Irresistible Prey</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D">Time to Feed</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D">Crushing Canopy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D">Fungal Rebirth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D">Thriving Grove</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marauder%E2%80%99s+Axe">Marauder’s Axe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Predatory+Forest">Predatory Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="predatory_">
+<h2>Predatory 3</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (20)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThragtusk%5D">Thragtusk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BStag%5D">Somberwald Stag</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D">Brindle Shoat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D">Dawntreader Elk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGingerbrute%5D">Gingerbrute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D">Trufflesnout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D">Sabertooth Mauler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D">Irresistible Prey</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D">Time to Feed</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D">Crushing Canopy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D">Fungal Rebirth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D">Thriving Grove</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marauder%E2%80%99s+Axe">Marauder’s Axe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Predatory+Forest">Predatory Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="predatory_">
+<h2>Predatory 4</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (20)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BBaloth%5D">Ravenous Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAffectionate%5D+%5BIndrik%5D">Affectionate Indrik</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrindle%5D+%5BShoat%5D">Brindle Shoat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D">Dawntreader Elk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BBrushstrider%5D">Sylvan Brushstrider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrufflesnout%5D">Trufflesnout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BMauler%5D">Sabertooth Mauler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrresistible%5D+%5BPrey%5D">Irresistible Prey</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D">Time to Feed</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentous%5D+%5BFall%5D">Momentous Fall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D">Crushing Canopy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BRebirth%5D">Fungal Rebirth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D">Thriving Grove</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Predatory+Forest">Predatory Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Now, let's jump back to the story of *Jumpstart*'s creation.
 
@@ -578,113 +414,66 @@ Let's take a look at one of those now: the Teferi booster. It's a pack that real
 
 **NOTE**: Decklists automatically pull the most recently printed card images from Gatherer. The card images you see here will differ from the received product depending on when you last visited this page, including any special frame treatments which aren't already in *Jumpstart*. Once *Jumpstart* has been added to Gatherer, you can view the exact printings there.
 
-#### Teferi
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Teferi, Master of Time](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMaster%5D+%5Bof%5D+%5BTime%5D)
-
-##### Creature (5)
-
-1 [Vodalian Arcanist](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVodalian%5D+%5BArcanist%5D) 1 [Tolarian Kraken](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BKraken%5D) 1 [Prescient Chimera](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrescient%5D+%5BChimera%5D) 1 [Sage's Row Savant](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BRow%5D+%5BSavant%5D) 1 [Teferi's Protege](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BProtege%5D)
-
-##### Sorcery (1)
-
-1 [Talrand's Invocation](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand%5D+%5BInvocation%5D)
-
-##### Instant (3)
-
-1 [Exclude](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 1 [Opt](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 1 [Leave in the Dust](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeave%5D+%5Bin%5D+%5Bthe%5D+%5BDust%5D)
-
-##### Enchantment (2)
-
-1 [Teferi's Ageless Insight](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BAgeless%5D+%5BInsight%5D) 1 [Teferi's Tutelage](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BTutelage%5D)
-
-##### Land (7)
-
-1 [Thriving Isle](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BIsle%5D) 6 [Island](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D)
-
-##### Other (1)
-
-1 Island (Showcase)
-
-20 Cards
-
-##### Blue (12)
-
-1 [Vodalian Arcanist](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVodalian%5D+%5BArcanist%5D) 1 [Teferi, Master of Time](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMaster%5D+%5Bof%5D+%5BTime%5D) 1 [Teferi's Ageless Insight](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BAgeless%5D+%5BInsight%5D) 1 [Tolarian Kraken](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BKraken%5D) 1 [Exclude](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 1 [Talrand's Invocation](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand%5D+%5BInvocation%5D) 1 [Teferi's Tutelage](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BTutelage%5D) 1 [Opt](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 1 [Leave in the Dust](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeave%5D+%5Bin%5D+%5Bthe%5D+%5BDust%5D) 1 [Prescient Chimera](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrescient%5D+%5BChimera%5D) 1 [Sage's Row Savant](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BRow%5D+%5BSavant%5D) 1 [Teferi's Protege](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BProtege%5D)
-
-##### Colorless (8)
-
-1 [Thriving Isle](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BIsle%5D) 1 Island (Showcase) 6 [Island](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D)
-
-20 Cards
-
-##### 1 (1)
-
-1 [Opt](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D)
-
-##### 2 (2)
-
-1 [Vodalian Arcanist](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVodalian%5D+%5BArcanist%5D) 1 [Sage's Row Savant](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BRow%5D+%5BSavant%5D)
-
-##### 3 (3)
-
-1 [Exclude](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 1 [Teferi's Tutelage](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BTutelage%5D) 1 [Teferi's Protege](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BProtege%5D)
-
-##### 4 (4)
-
-1 [Teferi, Master of Time](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMaster%5D+%5Bof%5D+%5BTime%5D) 1 [Teferi's Ageless Insight](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BAgeless%5D+%5BInsight%5D) 1 [Talrand's Invocation](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand%5D+%5BInvocation%5D) 1 [Leave in the Dust](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeave%5D+%5Bin%5D+%5Bthe%5D+%5BDust%5D)
-
-##### 5 (1)
-
-1 [Prescient Chimera](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrescient%5D+%5BChimera%5D)
-
-##### 6 (1)
-
-1 [Tolarian Kraken](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BKraken%5D)
-
-12 Cards
-
-##### Common (13)
-
-1 [Vodalian Arcanist](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVodalian%5D+%5BArcanist%5D) 1 [Leave in the Dust](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeave%5D+%5Bin%5D+%5Bthe%5D+%5BDust%5D) 1 [Prescient Chimera](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrescient%5D+%5BChimera%5D) 1 [Sage's Row Savant](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BRow%5D+%5BSavant%5D) 1 [Teferi's Protege](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BProtege%5D) 1 [Thriving Isle](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BIsle%5D) 1 Island (Showcase) 6 [Island](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D)
-
-##### Uncommon (5)
-
-1 [Tolarian Kraken](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BKraken%5D) 1 [Exclude](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 1 [Talrand's Invocation](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand%5D+%5BInvocation%5D) 1 [Teferi's Tutelage](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BTutelage%5D) 1 [Opt](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D)
-
-##### Rare (1)
-
-1 [Teferi's Ageless Insight](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BAgeless%5D+%5BInsight%5D)
-
-##### Mythic (1)
-
-1 [Teferi, Master of Time](https://web.archive.org/web/20200617000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMaster%5D+%5Bof%5D+%5BTime%5D)
-
-20 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vodalian+Arcanist)
-
-[Deal Another Hand](https://web.archive.org/web/20200617000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tolarian+Kraken)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%2C+Master+of+Time)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thriving+Isle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%27s+Protege)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vodalian Arcanist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Teferi, Master of Time";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Teferi's Ageless Insight";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tolarian Kraken";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Exclude";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Talrand's Invocation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Teferi's Tutelage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"Opt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Leave in the Dust";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Prescient Chimera";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sage's Row Savant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Teferi's Protege";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thriving Isle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}}
+<section class="archive-deck" data-deck id="teferi">
+<h2>Teferi</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (20)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMaster%5D+%5Bof%5D+%5BTime%5D">Teferi, Master of Time</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVodalian%5D+%5BArcanist%5D">Vodalian Arcanist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BKraken%5D">Tolarian Kraken</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrescient%5D+%5BChimera%5D">Prescient Chimera</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BRow%5D+%5BSavant%5D">Sage's Row Savant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BProtege%5D">Teferi's Protege</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand%5D+%5BInvocation%5D">Talrand's Invocation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D">Exclude</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D">Opt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeave%5D+%5Bin%5D+%5Bthe%5D+%5BDust%5D">Leave in the Dust</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BAgeless%5D+%5BInsight%5D">Teferi's Ageless Insight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BTutelage%5D">Teferi's Tutelage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BIsle%5D">Thriving Isle</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island+%28Showcase%29">Island (Showcase)</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The themed land for each of those five Planeswalker-themed *Jumpstart* packs is the showcase basic land themed to that character. So fancy!
 

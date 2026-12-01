@@ -129,89 +129,41 @@ Hammer of Purphoros is a great card for any aggressive red strategy. You probabl
 
 Red decks always want at least a little bit of reach. [Firefist Striker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefist+Striker) fills this role nicely, but Lightning Strike and [Dynacharge](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynacharge) should be enough to punch through for some nice damage. 
 
-#### Jacob Van Lunen's Mono-Red with Theros
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-4 [Ash Zealot](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D) 4 [Boros Reckoner](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BReckoner%5D) 4 [Burning-Tree Emissary](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 4 [Firefist Striker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D) 4 [Gore-House Chainwalker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore-House%5D+%5BChainwalker%5D) 4 [Legion Loyalist](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLoyalist%5D) 4 [Rakdos Cackler](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 4 [Rubblebelt Maaka](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BMaaka%5D) 
-
-##### Instant (1)
-
-1 [Dynacharge](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDynacharge%5D) 
-
-##### Land (18)
-
-18 [Mountain](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-51 Cards 
-
-##### Red (21)
-
-4 [Ash Zealot](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D) 4 [Firefist Striker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D) 4 [Gore-House Chainwalker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore-House%5D+%5BChainwalker%5D) 4 [Legion Loyalist](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLoyalist%5D) 4 [Rubblebelt Maaka](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BMaaka%5D) 1 [Dynacharge](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDynacharge%5D) 
-
-##### Multi colored (12)
-
-4 [Boros Reckoner](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BReckoner%5D) 4 [Burning-Tree Emissary](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 4 [Rakdos Cackler](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 
-
-##### Colorless (18)
-
-18 [Mountain](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-51 Cards 
-
-##### 1 (9)
-
-4 [Legion Loyalist](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLoyalist%5D) 4 [Rakdos Cackler](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 1 [Dynacharge](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDynacharge%5D) 
-
-##### 2 (16)
-
-4 [Ash Zealot](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D) 4 [Burning-Tree Emissary](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 4 [Firefist Striker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D) 4 [Gore-House Chainwalker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore-House%5D+%5BChainwalker%5D) 
-
-##### 3 (4)
-
-4 [Boros Reckoner](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BReckoner%5D) 
-
-##### 4 (4)
-
-4 [Rubblebelt Maaka](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BMaaka%5D) 
-
-33 Cards 
-
-##### Common (27)
-
-18 [Mountain](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Gore-House Chainwalker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore-House%5D+%5BChainwalker%5D) 4 [Rubblebelt Maaka](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BMaaka%5D) 1 [Dynacharge](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDynacharge%5D) 
-
-##### Uncommon (12)
-
-4 [Burning-Tree Emissary](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 4 [Firefist Striker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D) 4 [Rakdos Cackler](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 
-
-##### Rare (12)
-
-4 [Ash Zealot](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D) 4 [Boros Reckoner](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BReckoner%5D) 4 [Legion Loyalist](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLoyalist%5D) 
-
-51 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20130912000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Reckoner)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ash+Zealot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burning-Tree+Emissary)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ash+Zealot)
-
-a:10:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ash Zealot";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Boros Reckoner";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Burning-Tree Emissary";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Firefist Striker";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Gore-House Chainwalker";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Legion Loyalist";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rakdos Cackler";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rubblebelt Maaka";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Dynacharge";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="jacob_van_lunens_mono-red_with_theros">
+<h2>Jacob Van Lunen's Mono-Red with Theros</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (51)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D">Ash Zealot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BReckoner%5D">Boros Reckoner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D">Burning-Tree Emissary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D">Firefist Striker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore-House%5D+%5BChainwalker%5D">Gore-House Chainwalker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLoyalist%5D">Legion Loyalist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D">Rakdos Cackler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BMaaka%5D">Rubblebelt Maaka</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDynacharge%5D">Dynacharge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -221,85 +173,36 @@ We could also try Firedrinker Satyr in an aggressive Gruul deck. We get to upgra
 
   
 
-#### Jacob Van Lunen's Gruul with Theros
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Experiment One](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BOne%5D) 4 [Rakdos Cackler](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 4 [Burning-Tree Emissary](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 4 [Gore-House Chainwalker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore-House%5D+%5BChainwalker%5D) 4 [Firefist Striker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D) 2 [Skarrg Guildmage](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg%5D+%5BGuildmage%5D) 4 [Ghor-Clan Rampager](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhor-Clan%5D+%5BRampager%5D) 
-
-##### Land (22)
-
-4 [Stomping Ground](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 9 [Mountain](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Forest](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-48 Cards 
-
-##### Red (8)
-
-4 [Gore-House Chainwalker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore-House%5D+%5BChainwalker%5D) 4 [Firefist Striker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D) 
-
-##### Green (4)
-
-4 [Experiment One](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BOne%5D) 
-
-##### Multi colored (14)
-
-4 [Rakdos Cackler](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 4 [Burning-Tree Emissary](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 2 [Skarrg Guildmage](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg%5D+%5BGuildmage%5D) 4 [Ghor-Clan Rampager](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhor-Clan%5D+%5BRampager%5D) 
-
-##### Colorless (22)
-
-4 [Stomping Ground](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 9 [Mountain](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Forest](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-48 Cards 
-
-##### 1 (8)
-
-4 [Experiment One](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BOne%5D) 4 [Rakdos Cackler](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 
-
-##### 2 (14)
-
-4 [Burning-Tree Emissary](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 4 [Gore-House Chainwalker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore-House%5D+%5BChainwalker%5D) 4 [Firefist Striker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D) 2 [Skarrg Guildmage](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg%5D+%5BGuildmage%5D) 
-
-##### 4 (4)
-
-4 [Ghor-Clan Rampager](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhor-Clan%5D+%5BRampager%5D) 
-
-26 Cards 
-
-##### Common (22)
-
-9 [Mountain](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Forest](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Gore-House Chainwalker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore-House%5D+%5BChainwalker%5D) 
-
-##### Uncommon (22)
-
-4 [Experiment One](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BOne%5D) 4 [Rakdos Cackler](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 4 [Burning-Tree Emissary](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 4 [Firefist Striker](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D) 2 [Skarrg Guildmage](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg%5D+%5BGuildmage%5D) 4 [Ghor-Clan Rampager](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhor-Clan%5D+%5BRampager%5D) 
-
-##### Rare (4)
-
-4 [Stomping Ground](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 
-
-48 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)
-
-[Deal Another Hand](https://web.archive.org/web/20130912000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firefist+Striker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burning-Tree+Emissary)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gore-House+Chainwalker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Experiment+One)
-
-a:10:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stomping Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Experiment One";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rakdos Cackler";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Burning-Tree Emissary";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Gore-House Chainwalker";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Firefist Striker";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skarrg Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ghor-Clan Rampager";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="jacob_van_lunens_gruul_with_theros">
+<h2>Jacob Van Lunen's Gruul with Theros</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (48)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BOne%5D">Experiment One</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D">Rakdos Cackler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D">Burning-Tree Emissary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore-House%5D+%5BChainwalker%5D">Gore-House Chainwalker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirefist%5D+%5BStriker%5D">Firefist Striker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg%5D+%5BGuildmage%5D">Skarrg Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhor-Clan%5D+%5BRampager%5D">Ghor-Clan Rampager</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

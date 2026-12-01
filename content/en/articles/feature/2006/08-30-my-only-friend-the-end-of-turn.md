@@ -90,109 +90,58 @@ Not only is the newest Cat hep to the jive, but it also allows you to build a ni
 
 The Skyhunters are great for the deck and for the Leonin military, because not only do they save on showers (the knights bathe themselves), they also require very little supervision. With ample food and water, you can leave them home alone for days on end. Somehow, the pair still manages to get a lot done despite sleeping twenty hours a day. [King Cheetah](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=King+Cheetah), meanwhile, is the whole reason I'm featuring this deck during End of Turn Week. You can play him at instant speed, which means you can pop him out whenever you please. This will be at the end of a turn! [Congregation at Dawn](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregation+at+Dawn) is another nifty EOT play, and [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitu-Ghazi%2C+the+City-Tree) allows you to pump out creatures at EOT, too. That's three fun things you can do at the End of Turn!
 
-#### Cats! – Standard Tribal Wars
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Savannah Lions](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 4 [Leonin Skyhunter](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSkyhunter%5D) 4 [Kami of Ancient Law](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 4 [Skyhunter Prowler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyhunter%5D+%5BProwler%5D) 4 [King Cheetah](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKing%5D+%5BCheetah%5D) 1 [Indrik Stomphowler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Arctic Nishoba](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BNishoba%5D) 
-
-##### Sorcery (3)
-
-3 [Wrath of God](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Instant (2)
-
-2 [Congregation at Dawn](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 
-
-##### Enchantment (6)
-
-4 [Moldervine Cloak](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 2 [Glare of Subdual](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BSubdual%5D) 
-
-##### Land (24)
-
-7 [Plains](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Forest](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Temple Garden](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Brushland](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 3 [Selesnya Sanctuary](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 3 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 
-
-60 Cards 
-
-##### White (19)
-
-4 [Savannah Lions](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 4 [Leonin Skyhunter](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSkyhunter%5D) 4 [Kami of Ancient Law](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 4 [Skyhunter Prowler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyhunter%5D+%5BProwler%5D) 3 [Wrath of God](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Green (13)
-
-4 [King Cheetah](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKing%5D+%5BCheetah%5D) 1 [Indrik Stomphowler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Arctic Nishoba](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BNishoba%5D) 4 [Moldervine Cloak](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### Multi colored (4)
-
-2 [Glare of Subdual](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BSubdual%5D) 2 [Congregation at Dawn](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 
-
-##### Colorless (24)
-
-7 [Plains](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Forest](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Temple Garden](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Brushland](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 3 [Selesnya Sanctuary](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 3 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Savannah Lions](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 
-
-##### 2 (8)
-
-4 [Leonin Skyhunter](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSkyhunter%5D) 4 [Kami of Ancient Law](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 
-
-##### 3 (10)
-
-4 [Skyhunter Prowler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyhunter%5D+%5BProwler%5D) 4 [Moldervine Cloak](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 2 [Congregation at Dawn](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 
-
-##### 4 (9)
-
-4 [King Cheetah](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKing%5D+%5BCheetah%5D) 3 [Wrath of God](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Glare of Subdual](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BSubdual%5D) 
-
-##### 5 (1)
-
-1 [Indrik Stomphowler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 
-
-##### 6 (4)
-
-4 [Arctic Nishoba](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BNishoba%5D) 
-
-36 Cards 
-
-##### Common (26)
-
-7 [Plains](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Forest](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Savannah Lions](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 4 [Kami of Ancient Law](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 4 [Skyhunter Prowler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyhunter%5D+%5BProwler%5D) 4 [Moldervine Cloak](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### Uncommon (21)
-
-3 [Selesnya Sanctuary](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 3 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 4 [Leonin Skyhunter](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSkyhunter%5D) 4 [King Cheetah](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKing%5D+%5BCheetah%5D) 1 [Indrik Stomphowler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Arctic Nishoba](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BNishoba%5D) 2 [Congregation at Dawn](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 
-
-##### Rare (13)
-
-4 [Temple Garden](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Brushland](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 3 [Wrath of God](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Glare of Subdual](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BSubdual%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20060830000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arctic+Nishoba)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=King+Cheetah)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arctic+Nishoba)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moldervine+Cloak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brushland)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vitu-Ghazi%2C+the+City-Tree)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brushland)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Brushland";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Vitu-Ghazi, the City-Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Savannah Lions";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Leonin Skyhunter";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kami of Ancient Law";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Skyhunter Prowler";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"King Cheetah";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Indrik Stomphowler";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Arctic Nishoba";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Moldervine Cloak";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Glare of Subdual";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Congregation at Dawn";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="cats__standard_tribal_wars">
+<h2>Cats! – Standard Tribal Wars</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D">Savannah Lions</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSkyhunter%5D">Leonin Skyhunter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D">Kami of Ancient Law</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyhunter%5D+%5BProwler%5D">Skyhunter Prowler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKing%5D+%5BCheetah%5D">King Cheetah</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D">Indrik Stomphowler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BNishoba%5D">Arctic Nishoba</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D">Congregation at Dawn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D">Moldervine Cloak</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BSubdual%5D">Glare of Subdual</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D">Brushland</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D">Vitu-Ghazi, the City-Tree</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 For a while, I was using [Ronin Warclub](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Warclub) to complement the four Cloaks in the creature-pumping department. The Warclub is pretty neat with creatures that can be played at instant speed (*see Fig. 1.3: Ninjas*), and I was unnaturally fond of the idea of playing [King Cheetah](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=King+Cheetah) in the middle of combat, or, gasp, at end of turn. Surprise! [Ronin Warclub](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Warclub) gets even better in multiples, especially with your evasive creatures. One of the problems, though, was that they often interfered with [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitu-Ghazi%2C+the+City-Tree). If I was beating down with a Warclubbed [Skyhunter Prowler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Prowler), I couldn't make tokens at end of turn without the Saprolings stealing the Warclub. This wasn't that big of a problem, admittedly, but the deck had some weaknesses that needed to be shored up, so I replaced them with [Glare of Subdual](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual) and [Congregation at Dawn](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregation+at+Dawn).
 
@@ -210,109 +159,56 @@ I'm pretty sure that any Green (or partially Green) tribe based on smallish crea
 
 Despite the fact that Snakes and Apes are natural enemies (seriously, it was in a book), I included a set of [Ohran Viper](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ohran+Viper)s. They count as a Snow permanent to power up your [Skred](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred)s, they draw you cards (not an easy thing in R/G), and no one wants to block it because of its Basilisk-ability. [Moldervine Cloak](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak) will make blocking a necessity, however, and [Skarrg, the Rage Pits](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skarrg%2C+the+Rage+Pits) will often turn an opponent's chumpblocking into a win-win for you. The other non-Ape creature is the utilitarian [Indrik Stomphowler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indrik+Stomphowler). Its stomping and howling makes it fit right in with its simian teammates, and its comes-into-play ability will almost always have a target. Some of the more relevant ones include [Ghostly Prison](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison), [Faith's Fetters](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters), and [Glare of Subdual](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual). [Savage Twister](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister) rounds out the deck because sometimes you'll absolutely, positively have to kill every creature in the room. Accept no substitutes!
 
-#### Chimpan-A – Standard Tribal Wars
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Kird Ape](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BApe%5D) 4 [Tree Monkey](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5BMonkey%5D) 4 [Zodiac Monkey](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 4 [Ohran Viper](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 4 [Simian Brawler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BBrawler%5D) 3 [Indrik Stomphowler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Ancient Silverback](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BSilverback%5D) 
-
-##### Sorcery (2)
-
-2 [Savage Twister](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BTwister%5D) 
-
-##### Instant (4)
-
-4 [Skred](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkred%5D) 
-
-##### Enchantment (4)
-
-4 [Moldervine Cloak](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### Land (23)
-
-11 [Snow-Covered Forest](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 4 [Snow-Covered Mountain](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 4 [Stomping Ground](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 2 [Highland Weald](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BWeald%5D) 2 [Skarrg, the Rage Pits](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg,%5D+%5Bthe%5D+%5BRage%5D+%5BPits%5D) 
-
-60 Cards 
-
-##### Red (8)
-
-4 [Kird Ape](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BApe%5D) 4 [Skred](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkred%5D) 
-
-##### Green (27)
-
-4 [Tree Monkey](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5BMonkey%5D) 4 [Zodiac Monkey](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 4 [Ohran Viper](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 4 [Simian Brawler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BBrawler%5D) 3 [Indrik Stomphowler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Ancient Silverback](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BSilverback%5D) 4 [Moldervine Cloak](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### Multi colored (2)
-
-2 [Savage Twister](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BTwister%5D) 
-
-##### Colorless (23)
-
-11 [Snow-Covered Forest](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 4 [Snow-Covered Mountain](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 4 [Stomping Ground](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 2 [Highland Weald](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BWeald%5D) 2 [Skarrg, the Rage Pits](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg,%5D+%5Bthe%5D+%5BRage%5D+%5BPits%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Kird Ape](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BApe%5D) 4 [Tree Monkey](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5BMonkey%5D) 4 [Skred](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkred%5D) 
-
-##### 2 (6)
-
-4 [Zodiac Monkey](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 2 [Savage Twister](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BTwister%5D) 
-
-##### 3 (8)
-
-4 [Ohran Viper](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 4 [Moldervine Cloak](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### 4 (4)
-
-4 [Simian Brawler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BBrawler%5D) 
-
-##### 5 (3)
-
-3 [Indrik Stomphowler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 
-
-##### 6 (4)
-
-4 [Ancient Silverback](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BSilverback%5D) 
-
-37 Cards 
-
-##### Common (35)
-
-11 [Snow-Covered Forest](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 4 [Snow-Covered Mountain](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 4 [Tree Monkey](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5BMonkey%5D) 4 [Zodiac Monkey](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 4 [Simian Brawler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BBrawler%5D) 4 [Moldervine Cloak](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 4 [Skred](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkred%5D) 
-
-##### Uncommon (17)
-
-2 [Highland Weald](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BWeald%5D) 2 [Skarrg, the Rage Pits](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg,%5D+%5Bthe%5D+%5BRage%5D+%5BPits%5D) 4 [Kird Ape](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BApe%5D) 3 [Indrik Stomphowler](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Ancient Silverback](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BSilverback%5D) 2 [Savage Twister](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BTwister%5D) 
-
-##### Rare (8)
-
-4 [Stomping Ground](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Ohran Viper](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060830000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kird+Ape)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skarrg%2C+the+Rage+Pits)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zodiac+Monkey)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simian+Brawler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Silverback)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Twister)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Snow-Covered Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stomping Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Highland Weald";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Skarrg, the Rage Pits";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Kird Ape";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tree Monkey";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Zodiac Monkey";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ohran Viper";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Simian Brawler";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Indrik Stomphowler";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ancient Silverback";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Moldervine Cloak";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Skred";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Savage Twister";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="chimpan-a__standard_tribal_wars">
+<h2>Chimpan-A – Standard Tribal Wars</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BApe%5D">Kird Ape</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5BMonkey%5D">Tree Monkey</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D">Zodiac Monkey</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D">Ohran Viper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BBrawler%5D">Simian Brawler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D">Indrik Stomphowler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BSilverback%5D">Ancient Silverback</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BTwister%5D">Savage Twister</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkred%5D">Skred</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D">Moldervine Cloak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D">Snow-Covered Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D">Snow-Covered Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BWeald%5D">Highland Weald</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg,%5D+%5Bthe%5D+%5BRage%5D+%5BPits%5D">Skarrg, the Rage Pits</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Fly, fly, fly
 
@@ -328,101 +224,57 @@ The rest of the deck is made up of creature removal spells and a little extra ma
 
 Besides tapping a creature, what else can you do at End of Turn? Draw cards with [Mikokoro, Center of the Sea](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mikokoro%2C+Center+of+the+Sea)! The End of Turn fun just never, uh, ends.
 
-#### K.G. Bird – Standard Tribal Wars
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Squall Drifter](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BDrifter%5D) 4 [Pride of the Clouds](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPride%5D+%5Bof%5D+%5Bthe%5D+%5BClouds%5D) 4 [Jötun Owl Keeper](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJ%C3%B6tun%5D+%5BOwl%5D+%5BKeeper%5D) 4 [Air Elemental](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAir%5D+%5BElemental%5D) 4 [Celestial Ancient](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BAncient%5D) 4 [Windreaver](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindreaver%5D) 
-
-##### Sorcery (3)
-
-3 [Wrath of God](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Artifact (2)
-
-2 [Azorius Signet](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 
-
-##### Enchantment (7)
-
-4 [Cage of Hands](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 3 [Faith's Fetters](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Land (24)
-
-7 [Plains](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Island](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Azorius Chancery](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D) 4 [Hallowed Fountain](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 4 [Adarkar Wastes](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 1 [Mikokoro, Center of the Sea](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 
-
-60 Cards 
-
-##### White (22)
-
-4 [Squall Drifter](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BDrifter%5D) 4 [Jötun Owl Keeper](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJ%C3%B6tun%5D+%5BOwl%5D+%5BKeeper%5D) 4 [Celestial Ancient](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BAncient%5D) 4 [Cage of Hands](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 3 [Wrath of God](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Faith's Fetters](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Blue (4)
-
-4 [Air Elemental](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAir%5D+%5BElemental%5D) 
-
-##### Multi colored (8)
-
-4 [Pride of the Clouds](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPride%5D+%5Bof%5D+%5Bthe%5D+%5BClouds%5D) 4 [Windreaver](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindreaver%5D) 
-
-##### Colorless (26)
-
-7 [Plains](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Island](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Azorius Chancery](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D) 4 [Hallowed Fountain](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 4 [Adarkar Wastes](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 1 [Mikokoro, Center of the Sea](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 2 [Azorius Signet](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 2 (10)
-
-4 [Squall Drifter](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BDrifter%5D) 4 [Pride of the Clouds](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPride%5D+%5Bof%5D+%5Bthe%5D+%5BClouds%5D) 2 [Azorius Signet](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 
-
-##### 3 (8)
-
-4 [Jötun Owl Keeper](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJ%C3%B6tun%5D+%5BOwl%5D+%5BKeeper%5D) 4 [Cage of Hands](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 
-
-##### 4 (6)
-
-3 [Wrath of God](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Faith's Fetters](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### 5 (12)
-
-4 [Air Elemental](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAir%5D+%5BElemental%5D) 4 [Celestial Ancient](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BAncient%5D) 4 [Windreaver](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindreaver%5D) 
-
-36 Cards 
-
-##### Common (19)
-
-7 [Plains](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Island](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Squall Drifter](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BDrifter%5D) 4 [Cage of Hands](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 
-
-##### Uncommon (17)
-
-4 [Azorius Chancery](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D) 4 [Jötun Owl Keeper](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJ%C3%B6tun%5D+%5BOwl%5D+%5BKeeper%5D) 4 [Air Elemental](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAir%5D+%5BElemental%5D) 3 [Faith's Fetters](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 2 [Azorius Signet](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 
-
-##### Rare (24)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 4 [Adarkar Wastes](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 1 [Mikokoro, Center of the Sea](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 4 [Pride of the Clouds](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPride%5D+%5Bof%5D+%5Bthe%5D+%5BClouds%5D) 4 [Celestial Ancient](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BAncient%5D) 4 [Windreaver](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindreaver%5D) 3 [Wrath of God](https://web.archive.org/web/20060830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20060830000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cage+of+Hands)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windreaver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squall+Drifter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=J%C3%B6tun+Owl+Keeper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azorius+Signet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cage+of+Hands)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Azorius Chancery";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hallowed Fountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Adarkar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Mikokoro, Center of the Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Squall Drifter";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Pride of the Clouds";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Jötun Owl Keeper";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Air Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Celestial Ancient";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Windreaver";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cage of Hands";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Azorius Signet";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="kg_bird__standard_tribal_wars">
+<h2>K.G. Bird – Standard Tribal Wars</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BDrifter%5D">Squall Drifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPride%5D+%5Bof%5D+%5Bthe%5D+%5BClouds%5D">Pride of the Clouds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJ%C3%B6tun%5D+%5BOwl%5D+%5BKeeper%5D">Jötun Owl Keeper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAir%5D+%5BElemental%5D">Air Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BAncient%5D">Celestial Ancient</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindreaver%5D">Windreaver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D">Azorius Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D">Cage of Hands</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D">Azorius Chancery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D">Hallowed Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D">Adarkar Wastes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D">Mikokoro, Center of the Sea</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until next time, have some serious fun until end of turn!
 

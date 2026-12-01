@@ -108,109 +108,58 @@ No longer a Creature — [Squire](https://web.archive.org/web/20071227000000/htt
 
 For this deck, I wanted to do something fun with [Kjeldoran Royal Guard](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Royal+Guard). I have the opposite of fond memories of playing against my brother's Veteran "George Clooney" Bodyguard, which was piled high with Holy Armors and protected by Combat Medics. (This was in my pre-[Terror](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) days, apparently.) In order to recreate some of that old school magic, that fragile invincibility, I decided to pair the Royal Guard with [Molting Skin](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molting+Skin), which allows you to survive a creature onslaught of any size, turn after turn. [Molting Skin](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molting+Skin) also works well with some other recent cards, like [Magus of the Disk](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Disk) and *Tenth Edition*'s [Loyal Sentry](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Sentry). Here's the final list:
 
-#### National En-Squirer
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Icatian Javelineers](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BJavelineers%5D) 1 [Loyal Sentry](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BSentry%5D) 4 [Catapult Squad](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatapult%5D+%5BSquad%5D) 3 [Squire](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquire%5D) 4 [Field Marshal](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BMarshal%5D) 1 [Benalish Commander](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BCommander%5D) 1 [Daru Warchief](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BWarchief%5D) 1 [Magus of the Disk](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BDisk%5D) 1 [Goldmeadow Lookout](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BLookout%5D) 3 [Kjeldoran Royal Guard](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BRoyal%5D+%5BGuard%5D) 2 [Juniper Order Ranger](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuniper%5D+%5BOrder%5D+%5BRanger%5D) 1 [Darien, King of Kjeldor](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarien,%5D+%5BKing%5D+%5Bof%5D+%5BKjeldor%5D) 
-
-##### Instant (7)
-
-4 [Raise the Alarm](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 3 [Eladamri's Call](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 
-
-##### Enchantment (4)
-
-3 [Molting Skin](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolting%5D+%5BSkin%5D) 1 [Mobilization](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 
-
-##### Land (23)
-
-8 [Plains](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Brushland](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Windswept Heath](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 3 [Selesnya Sanctuary](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 3 [Forest](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 
-
-60 Cards 
-
-##### White (29)
-
-4 [Icatian Javelineers](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BJavelineers%5D) 1 [Loyal Sentry](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BSentry%5D) 4 [Catapult Squad](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatapult%5D+%5BSquad%5D) 3 [Squire](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquire%5D) 4 [Field Marshal](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BMarshal%5D) 1 [Benalish Commander](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BCommander%5D) 1 [Daru Warchief](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BWarchief%5D) 1 [Magus of the Disk](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BDisk%5D) 1 [Goldmeadow Lookout](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BLookout%5D) 3 [Kjeldoran Royal Guard](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BRoyal%5D+%5BGuard%5D) 1 [Darien, King of Kjeldor](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarien,%5D+%5BKing%5D+%5Bof%5D+%5BKjeldor%5D) 4 [Raise the Alarm](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 1 [Mobilization](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 
-
-##### Green (3)
-
-3 [Molting Skin](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolting%5D+%5BSkin%5D) 
-
-##### Multi colored (5)
-
-2 [Juniper Order Ranger](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuniper%5D+%5BOrder%5D+%5BRanger%5D) 3 [Eladamri's Call](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 
-
-##### Colorless (23)
-
-8 [Plains](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Brushland](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Windswept Heath](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 3 [Selesnya Sanctuary](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 3 [Forest](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-4 [Icatian Javelineers](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BJavelineers%5D) 1 [Loyal Sentry](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BSentry%5D) 
-
-##### 2 (14)
-
-4 [Catapult Squad](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatapult%5D+%5BSquad%5D) 3 [Squire](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquire%5D) 4 [Raise the Alarm](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 3 [Eladamri's Call](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 
-
-##### 3 (8)
-
-4 [Field Marshal](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BMarshal%5D) 3 [Molting Skin](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolting%5D+%5BSkin%5D) 1 [Mobilization](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 
-
-##### 4 (4)
-
-1 [Benalish Commander](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BCommander%5D) 1 [Daru Warchief](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BWarchief%5D) 1 [Magus of the Disk](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BDisk%5D) 1 [Goldmeadow Lookout](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BLookout%5D) 
-
-##### 5 (5)
-
-3 [Kjeldoran Royal Guard](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BRoyal%5D+%5BGuard%5D) 2 [Juniper Order Ranger](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuniper%5D+%5BOrder%5D+%5BRanger%5D) 
-
-##### 6 (1)
-
-1 [Darien, King of Kjeldor](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarien,%5D+%5BKing%5D+%5Bof%5D+%5BKjeldor%5D) 
-
-37 Cards 
-
-##### Common (23)
-
-8 [Plains](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Forest](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Icatian Javelineers](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BJavelineers%5D) 1 [Loyal Sentry](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BSentry%5D) 3 [Squire](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquire%5D) 4 [Raise the Alarm](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 
-
-##### Uncommon (15)
-
-3 [Selesnya Sanctuary](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 1 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 4 [Catapult Squad](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatapult%5D+%5BSquad%5D) 1 [Daru Warchief](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BWarchief%5D) 1 [Goldmeadow Lookout](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BLookout%5D) 2 [Juniper Order Ranger](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuniper%5D+%5BOrder%5D+%5BRanger%5D) 3 [Molting Skin](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolting%5D+%5BSkin%5D) 
-
-##### Rare (18)
-
-4 [Brushland](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Field Marshal](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BMarshal%5D) 1 [Benalish Commander](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BCommander%5D) 1 [Magus of the Disk](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BDisk%5D) 3 [Kjeldoran Royal Guard](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BRoyal%5D+%5BGuard%5D) 1 [Darien, King of Kjeldor](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarien,%5D+%5BKing%5D+%5Bof%5D+%5BKjeldor%5D) 3 [Eladamri's Call](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 1 [Mobilization](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 
-
-##### Mythic (4)
-
-4 [Windswept Heath](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20071227000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kjeldoran+Royal+Guard)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Catapult+Squad)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eladamri%27s+Call)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Field+Marshal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Catapult+Squad)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Field+Marshal)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Brushland";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Windswept Heath";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Vitu-Ghazi, the City-Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Icatian Javelineers";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Loyal Sentry";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Catapult Squad";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Squire";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Field Marshal";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Benalish Commander";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Daru Warchief";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Magus of the Disk";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goldmeadow Lookout";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Kjeldoran Royal Guard";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Juniper Order Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Darien, King of Kjeldor";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Raise the Alarm";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eladamri's Call";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Molting Skin";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mobilization";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="national_en-squirer">
+<h2>National En-Squirer</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BJavelineers%5D">Icatian Javelineers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BSentry%5D">Loyal Sentry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatapult%5D+%5BSquad%5D">Catapult Squad</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquire%5D">Squire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BMarshal%5D">Field Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BCommander%5D">Benalish Commander</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BWarchief%5D">Daru Warchief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BDisk%5D">Magus of the Disk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BLookout%5D">Goldmeadow Lookout</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BRoyal%5D+%5BGuard%5D">Kjeldoran Royal Guard</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuniper%5D+%5BOrder%5D+%5BRanger%5D">Juniper Order Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarien,%5D+%5BKing%5D+%5Bof%5D+%5BKjeldor%5D">Darien, King of Kjeldor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D">Raise the Alarm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D">Eladamri's Call</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolting%5D+%5BSkin%5D">Molting Skin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D">Mobilization</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D">Brushland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D">Vitu-Ghazi, the City-Tree</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until I hit upon [Molting Skin](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molting+Skin) (or [Broken Fall](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broken+Fall)) via a [Gatherer](https://web.archive.org/web/20071227000000/http://ww2.wizards.com/gatherer/) search, I was going to use [Fanatical Devotion](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatical+Devotion) as my regenerator of choice. It seemed like it might be good with all the Soldier tokens I could produce, but it doesn't have great synergy with [Magus of the Disk](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Disk) and it's much easier for your opponent to destroy. [Yavimaya Hollow](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Hollow) is probably the ideal regenerator, Kjeldoran Outpost is a great producer of Soldier tokens, and Ranger *en*-Vec is an on-theme Ranger that conveniently fits the colour scheme. Use 'em if you got 'em.
 
@@ -224,109 +173,54 @@ This deck was built using free association. I started with a combo I've been mea
 
 I began looking for other cheap ways to pump [Glade Gnarr](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glade+Gnarr) repeatedly and eventually opted for [Mystic Speculation](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Speculation). This led to another new Beast, [Cryptic Annelid](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Annelid), a.k.a. Scryborg. With all the this top-of-library manipulation, I squeezed in some [Bloodline Shaman](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodline+Shaman)s, a [Zoologist](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zoologist), and an [Animal Magnetism](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animal+Magnetism). After that, I rounded things out with the usual mana-fixers and accelerants, some more Beasts, and a pair of [One Dozen Eyes](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+Dozen+Eyes), which is particularly devilish with [Herd Gnarr](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herd+Gnarr). This one isn't quite legal in Classic Tribal Wars, mostly because I wanted to include more stuff.
 
-#### Wolfman Has Gnarrs
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Bloodline Shaman](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 3 [Trygon Predator](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D) 4 [Cryptic Annelid](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BAnnelid%5D) 3 [Herd Gnarr](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerd%5D+%5BGnarr%5D) 1 [Zoologist](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZoologist%5D) 2 [Bramble Elemental](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 4 [Glade Gnarr](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlade%5D+%5BGnarr%5D) 3 [Krosan Tusker](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 
-
-##### Sorcery (5)
-
-2 [Mystic Speculation](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSpeculation%5D) 2 [One Dozen Eyes](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BDozen%5D+%5BEyes%5D) 1 [Animal Magnetism](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimal%5D+%5BMagnetism%5D) 
-
-##### Enchantment (4)
-
-4 [Shimmering Wings](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BWings%5D) 
-
-##### Land (23)
-
-7 [Forest](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Breeding Pool](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Llanowar Reborn](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 1 [Pendelhaven](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### Blue (10)
-
-4 [Cryptic Annelid](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BAnnelid%5D) 4 [Shimmering Wings](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BWings%5D) 2 [Mystic Speculation](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSpeculation%5D) 
-
-##### Green (24)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Bloodline Shaman](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 3 [Herd Gnarr](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerd%5D+%5BGnarr%5D) 1 [Zoologist](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZoologist%5D) 2 [Bramble Elemental](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 4 [Glade Gnarr](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlade%5D+%5BGnarr%5D) 3 [Krosan Tusker](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 2 [One Dozen Eyes](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BDozen%5D+%5BEyes%5D) 1 [Animal Magnetism](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimal%5D+%5BMagnetism%5D) 
-
-##### Multi colored (3)
-
-3 [Trygon Predator](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D) 
-
-##### Colorless (23)
-
-7 [Forest](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Breeding Pool](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Llanowar Reborn](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 1 [Pendelhaven](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Shimmering Wings](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BWings%5D) 2 [Mystic Speculation](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSpeculation%5D) 
-
-##### 2 (8)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Bloodline Shaman](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 
-
-##### 3 (3)
-
-3 [Trygon Predator](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D) 
-
-##### 4 (8)
-
-4 [Cryptic Annelid](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BAnnelid%5D) 3 [Herd Gnarr](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerd%5D+%5BGnarr%5D) 1 [Zoologist](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZoologist%5D) 
-
-##### 5 (3)
-
-2 [Bramble Elemental](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Animal Magnetism](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimal%5D+%5BMagnetism%5D) 
-
-##### 6 (6)
-
-4 [Glade Gnarr](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlade%5D+%5BGnarr%5D) 2 [One Dozen Eyes](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BDozen%5D+%5BEyes%5D) 
-
-##### 7 (3)
-
-3 [Krosan Tusker](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 
-
-37 Cards 
-
-##### Common (34)
-
-7 [Forest](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Herd Gnarr](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerd%5D+%5BGnarr%5D) 2 [Bramble Elemental](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 4 [Glade Gnarr](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlade%5D+%5BGnarr%5D) 3 [Krosan Tusker](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 4 [Shimmering Wings](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BWings%5D) 
-
-##### Uncommon (19)
-
-4 [Llanowar Reborn](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 4 [Bloodline Shaman](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 3 [Trygon Predator](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D) 4 [Cryptic Annelid](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BAnnelid%5D) 2 [Mystic Speculation](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSpeculation%5D) 2 [One Dozen Eyes](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BDozen%5D+%5BEyes%5D) 
-
-##### Rare (7)
-
-4 [Breeding Pool](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Pendelhaven](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 1 [Zoologist](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZoologist%5D) 1 [Animal Magnetism](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimal%5D+%5BMagnetism%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20071227000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cryptic+Annelid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shimmering+Wings)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Tusker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cryptic+Annelid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Reborn";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bloodline Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Trygon Predator";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cryptic Annelid";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Herd Gnarr";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Zoologist";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bramble Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glade Gnarr";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Krosan Tusker";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Shimmering Wings";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mystic Speculation";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"One Dozen Eyes";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Animal Magnetism";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="wolfman_has_gnarrs">
+<h2>Wolfman Has Gnarrs</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D">Bloodline Shaman</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D">Trygon Predator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BAnnelid%5D">Cryptic Annelid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerd%5D+%5BGnarr%5D">Herd Gnarr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZoologist%5D">Zoologist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D">Bramble Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlade%5D+%5BGnarr%5D">Glade Gnarr</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D">Krosan Tusker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSpeculation%5D">Mystic Speculation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BDozen%5D+%5BEyes%5D">One Dozen Eyes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimal%5D+%5BMagnetism%5D">Animal Magnetism</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BWings%5D">Shimmering Wings</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D">Llanowar Reborn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 As you can see, I had to leave out [Bog Gnarr](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bog+Gnarr). Later on, it occurred to me that you can pump up all three Gnarrs simply by playing a [Cavern Harpy](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Harpy). The only problem would be the mana, but you could solve that by using [Aluren](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren). If you want some arbitrarily large Gnarrs (and who wouldn't?), I'd start there.
 
@@ -344,109 +238,66 @@ I used [Scout's Warning](https://web.archive.org/web/20071227000000/https://gath
 
 Oh, yeah, the White Sox. Check out the feet of [Children of Korlis](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Children+of+Korlis). They look white to me. All I know is I wouldn't want to be the Laundress of Korlis.
 
-#### Clerical Terrors
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Children of Korlis](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChildren%5D+%5Bof%5D+%5BKorlis%5D) 1 [Samite Censer-Bearer](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BCenser-Bearer%5D) 4 [Blightspeaker](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightspeaker%5D) 1 [Rathi Trapper](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRathi%5D+%5BTrapper%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 3 [Orzhov Pontiff](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BPontiff%5D) 2 [Defiant Vanguard](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D) 1 [Aven Riftwatcher](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 3 [Ramosian Revivalist](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BRevivalist%5D) 2 [Kiyomaro, First to Stand](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiyomaro,%5D+%5BFirst%5D+%5Bto%5D+%5BStand%5D) 1 [Fallen Angel](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BAngel%5D) 
-
-##### Sorcery (3)
-
-3 [Minions' Murmurs](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinions%27%5D+%5BMurmurs%5D) 
-
-##### Instant (4)
-
-4 [Scout's Warning](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5BWarning%5D) 
-
-##### Artifact (1)
-
-1 [Ashes of the Fallen](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshes%5D+%5Bof%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### Enchantment (3)
-
-3 [Bound in Silence](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBound%5D+%5Bin%5D+%5BSilence%5D) 
-
-##### Land (23)
-
-8 [Plains](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Orzhov Basilica](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Starlit Sanctum](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlit%5D+%5BSanctum%5D) 
-
-60 Cards 
-
-##### White (20)
-
-4 [Children of Korlis](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChildren%5D+%5Bof%5D+%5BKorlis%5D) 1 [Samite Censer-Bearer](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BCenser-Bearer%5D) 2 [Defiant Vanguard](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D) 1 [Aven Riftwatcher](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 3 [Ramosian Revivalist](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BRevivalist%5D) 2 [Kiyomaro, First to Stand](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiyomaro,%5D+%5BFirst%5D+%5Bto%5D+%5BStand%5D) 4 [Scout's Warning](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5BWarning%5D) 3 [Bound in Silence](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBound%5D+%5Bin%5D+%5BSilence%5D) 
-
-##### Black (13)
-
-4 [Blightspeaker](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightspeaker%5D) 1 [Rathi Trapper](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRathi%5D+%5BTrapper%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 1 [Fallen Angel](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BAngel%5D) 3 [Minions' Murmurs](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinions%27%5D+%5BMurmurs%5D) 
-
-##### Multi colored (3)
-
-3 [Orzhov Pontiff](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BPontiff%5D) 
-
-##### Colorless (24)
-
-8 [Plains](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Orzhov Basilica](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Starlit Sanctum](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlit%5D+%5BSanctum%5D) 1 [Ashes of the Fallen](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshes%5D+%5Bof%5D+%5Bthe%5D+%5BFallen%5D) 
-
-60 Cards 
-
-##### 1 (9)
-
-4 [Children of Korlis](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChildren%5D+%5Bof%5D+%5BKorlis%5D) 1 [Samite Censer-Bearer](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BCenser-Bearer%5D) 4 [Scout's Warning](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5BWarning%5D) 
-
-##### 2 (6)
-
-4 [Blightspeaker](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightspeaker%5D) 1 [Rathi Trapper](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRathi%5D+%5BTrapper%5D) 1 [Ashes of the Fallen](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshes%5D+%5Bof%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### 3 (13)
-
-4 [Rotlung Reanimator](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 3 [Orzhov Pontiff](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BPontiff%5D) 2 [Defiant Vanguard](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D) 1 [Aven Riftwatcher](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 3 [Bound in Silence](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBound%5D+%5Bin%5D+%5BSilence%5D) 
-
-##### 4 (6)
-
-3 [Ramosian Revivalist](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BRevivalist%5D) 3 [Minions' Murmurs](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinions%27%5D+%5BMurmurs%5D) 
-
-##### 5 (3)
-
-2 [Kiyomaro, First to Stand](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiyomaro,%5D+%5BFirst%5D+%5Bto%5D+%5BStand%5D) 1 [Fallen Angel](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BAngel%5D) 
-
-37 Cards 
-
-##### Common (34)
-
-8 [Plains](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Children of Korlis](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChildren%5D+%5Bof%5D+%5BKorlis%5D) 1 [Samite Censer-Bearer](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BCenser-Bearer%5D) 4 [Blightspeaker](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightspeaker%5D) 1 [Rathi Trapper](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRathi%5D+%5BTrapper%5D) 2 [Defiant Vanguard](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D) 1 [Aven Riftwatcher](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 3 [Bound in Silence](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBound%5D+%5Bin%5D+%5BSilence%5D) 
-
-##### Uncommon (12)
-
-4 [Orzhov Basilica](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 1 [Starlit Sanctum](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlit%5D+%5BSanctum%5D) 3 [Ramosian Revivalist](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BRevivalist%5D) 1 [Fallen Angel](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BAngel%5D) 3 [Minions' Murmurs](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinions%27%5D+%5BMurmurs%5D) 
-
-##### Rare (14)
-
-4 [Rotlung Reanimator](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 3 [Orzhov Pontiff](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BPontiff%5D) 2 [Kiyomaro, First to Stand](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiyomaro,%5D+%5BFirst%5D+%5Bto%5D+%5BStand%5D) 4 [Scout's Warning](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5BWarning%5D) 1 [Ashes of the Fallen](https://web.archive.org/web/20071227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshes%5D+%5Bof%5D+%5Bthe%5D+%5BFallen%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20071227000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rotlung+Reanimator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Minions%27+Murmurs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fallen+Angel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Children+of+Korlis)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rotlung+Reanimator)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orzhov Basilica";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Starlit Sanctum";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Children of Korlis";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Samite Censer-Bearer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blightspeaker";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rathi Trapper";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rotlung Reanimator";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Orzhov Pontiff";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Defiant Vanguard";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aven Riftwatcher";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ramosian Revivalist";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kiyomaro, First to Stand";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fallen Angel";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Scout's Warning";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bound in Silence";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Minions' Murmurs";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ashes of the Fallen";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="clerical_terrors">
+<h2>Clerical Terrors</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChildren%5D+%5Bof%5D+%5BKorlis%5D">Children of Korlis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BCenser-Bearer%5D">Samite Censer-Bearer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightspeaker%5D">Blightspeaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRathi%5D+%5BTrapper%5D">Rathi Trapper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D">Rotlung Reanimator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BPontiff%5D">Orzhov Pontiff</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D">Defiant Vanguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D">Aven Riftwatcher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BRevivalist%5D">Ramosian Revivalist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiyomaro,%5D+%5BFirst%5D+%5Bto%5D+%5BStand%5D">Kiyomaro, First to Stand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BAngel%5D">Fallen Angel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinions%27%5D+%5BMurmurs%5D">Minions' Murmurs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5BWarning%5D">Scout's Warning</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshes%5D+%5Bof%5D+%5Bthe%5D+%5BFallen%5D">Ashes of the Fallen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBound%5D+%5Bin%5D+%5BSilence%5D">Bound in Silence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D">Orzhov Basilica</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlit%5D+%5BSanctum%5D">Starlit Sanctum</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Well, that about does it for this week. A man's sixteen-year career summed up in three decks. I don't know if that's a good thing or a bad thing. I do know that this was a weird theme week. I wonder if it means something. I guess only time will tell. Also, no.
 

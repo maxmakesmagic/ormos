@@ -113,91 +113,57 @@ Since the creatures in this deck lack the protection of hexproof, I wanted a way
 
 [Rebuff the Wicked](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rebuff+the+Wicked) seemed perfect. It can counter an opponent's removal spell without screwing with your Auras. I knew I wanted more than four protective spells in the deck, but [Rebuff the Wicked](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rebuff+the+Wicked) didn't seem to have any analogs that didn't require blue mana. That's when I stumbled upon a card I had all but forgotten: [Not of This World](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Not+of+This+World). While this deck certainly isn't going to be reaching seven mana in most games, it can absolutely reach 7 power. That makes [Not of This World](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Not+of+This+World) essentially a completely free version of [Rebuff the Wicked](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rebuff+the+Wicked). Sounds pretty good to me.
 
-#### All-In Auras
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150504000000/http://magic.wizards.com/en/decklist/deck-list-45ccaa747c322f5b68237c537b3be562?n=All-In%20Auras)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Kor Spiritdancer](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kor]+[Spiritdancer]) 4 [Favored Hoplite](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 4 [Satyr Hoplite](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Hoplite]) 
-
-##### Instant (4)
-
-4 [Rebuff the Wicked](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuff]+[the]+[Wicked]) 
-
-##### Enchantment (20)
-
-4 [Daybreak Coronet](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daybreak]+[Coronet]) 4 [Madcap Skills](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Madcap]+[Skills]) 4 [Taste for Mayhem](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Taste]+[for]+[Mayhem]) 4 [Mob Mentality](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mob]+[Mentality]) 4 [Furor of the Bitten](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Furor]+[of]+[the]+[Bitten]) 
-
-##### Land (21)
-
-3 [Rugged Prairie](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]) 4 [Clifftop Retreat](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]) 4 [Sacred Foundry](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Arid Mesa](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 3 [Plains](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Mountain](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-##### Tribal instant (3)
-
-3 [Not of This World](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Not]+[of]+[This]+[World]) 
-
-60 Cards 
-
-##### White (16)
-
-4 [Daybreak Coronet](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daybreak]+[Coronet]) 4 [Kor Spiritdancer](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kor]+[Spiritdancer]) 4 [Rebuff the Wicked](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuff]+[the]+[Wicked]) 4 [Favored Hoplite](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 
-
-##### Red (20)
-
-4 [Madcap Skills](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Madcap]+[Skills]) 4 [Taste for Mayhem](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Taste]+[for]+[Mayhem]) 4 [Mob Mentality](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mob]+[Mentality]) 4 [Furor of the Bitten](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Furor]+[of]+[the]+[Bitten]) 4 [Satyr Hoplite](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Hoplite]) 
-
-##### Colorless (24)
-
-3 [Not of This World](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Not]+[of]+[This]+[World]) 3 [Rugged Prairie](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]) 4 [Clifftop Retreat](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]) 4 [Sacred Foundry](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Arid Mesa](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 3 [Plains](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Mountain](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-60 Cards 
-
-##### 1 (24)
-
-4 [Taste for Mayhem](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Taste]+[for]+[Mayhem]) 4 [Mob Mentality](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mob]+[Mentality]) 4 [Rebuff the Wicked](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuff]+[the]+[Wicked]) 4 [Furor of the Bitten](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Furor]+[of]+[the]+[Bitten]) 4 [Favored Hoplite](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 4 [Satyr Hoplite](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Hoplite]) 
-
-##### 2 (12)
-
-4 [Daybreak Coronet](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daybreak]+[Coronet]) 4 [Madcap Skills](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Madcap]+[Skills]) 4 [Kor Spiritdancer](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kor]+[Spiritdancer]) 
-
-##### 7 (3)
-
-3 [Not of This World](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Not]+[of]+[This]+[World]) 
-
-39 Cards 
-
-##### Common (22)
-
-4 [Madcap Skills](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Madcap]+[Skills]) 4 [Taste for Mayhem](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Taste]+[for]+[Mayhem]) 4 [Furor of the Bitten](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Furor]+[of]+[the]+[Bitten]) 3 [Plains](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Mountain](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Satyr Hoplite](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Hoplite]) 
-
-##### Uncommon (15)
-
-4 [Mob Mentality](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mob]+[Mentality]) 4 [Rebuff the Wicked](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuff]+[the]+[Wicked]) 3 [Not of This World](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Not]+[of]+[This]+[World]) 4 [Favored Hoplite](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 
-
-##### Rare (23)
-
-4 [Daybreak Coronet](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daybreak]+[Coronet]) 4 [Kor Spiritdancer](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kor]+[Spiritdancer]) 3 [Rugged Prairie](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]) 4 [Clifftop Retreat](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]) 4 [Sacred Foundry](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Arid Mesa](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daybreak+Coronet) 
-
-[Deal Another Hand](https://web.archive.org/web/20150504000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Satyr+Hoplite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Satyr+Hoplite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Furor+of+the+Bitten)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Madcap+Skills)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arid+Mesa)
+<section class="archive-deck" data-deck id="all-in_auras">
+<h2>All-In Auras</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kor]+[Spiritdancer]">Kor Spiritdancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]">Favored Hoplite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Hoplite]">Satyr Hoplite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rebuff]+[the]+[Wicked]">Rebuff the Wicked</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daybreak]+[Coronet]">Daybreak Coronet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Madcap]+[Skills]">Madcap Skills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Taste]+[for]+[Mayhem]">Taste for Mayhem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mob]+[Mentality]">Mob Mentality</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Furor]+[of]+[the]+[Bitten]">Furor of the Bitten</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]">Rugged Prairie</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]">Clifftop Retreat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]">Arid Mesa</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Not]+[of]+[This]+[World]">Not of This World</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 
@@ -233,91 +199,53 @@ Redundancy is everything in a deck like this, so I added a few more damage-deali
 
 Although dealing damage 1 or 2 at a time is one way to win the game, I wanted something a bit faster. Since the deck is built around gaining a bunch of life, [Chalice of Life](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+Life) seemed like a perfect fit. It doesn't take much to transform it, and as soon as you do your opponent will only have four turns to live. I also added in a few copies of [Test of Endurance](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Test+of+Endurance). While much harder to activate than the Chalice, it causes you to win the game outright at the beginning of your upkeep, giving your opponent only one turn to find an answer.
 
-#### Spiritual Artillery
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150504000000/http://magic.wizards.com/en/decklist/deck-list-9788b7030cfa613057d2d17d8b23c6b3?n=Spiritual%20Artillery)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Fireslinger](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireslinger]) 4 [Sparksmith](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sparksmith]) 4 [Orcish Artillery](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Artillery]) 4 [Orcish Cannoneers](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Cannoneers]) 
-
-##### Artifact (4)
-
-4 [Chalice of Life](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[Life]) 
-
-##### Enchantment (18)
-
-4 [Daybreak Coronet](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daybreak]+[Coronet]) 4 [Spirit Loop](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[Loop]) 4 [Spirit Link](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[Link]) 3 [Lifelink](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifelink]) 3 [Test of Endurance](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Test]+[of]+[Endurance]) 
-
-##### Land (22)
-
-4 [Sacred Foundry](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Arid Mesa](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 4 [Clifftop Retreat](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]) 3 [Rugged Prairie](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]) 3 [Mountain](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Plains](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Temple of Triumph](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 
-
-60 Cards 
-
-##### White (18)
-
-4 [Daybreak Coronet](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daybreak]+[Coronet]) 4 [Spirit Loop](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[Loop]) 4 [Spirit Link](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[Link]) 3 [Lifelink](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifelink]) 3 [Test of Endurance](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Test]+[of]+[Endurance]) 
-
-##### Red (16)
-
-4 [Fireslinger](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireslinger]) 4 [Sparksmith](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sparksmith]) 4 [Orcish Artillery](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Artillery]) 4 [Orcish Cannoneers](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Cannoneers]) 
-
-##### Colorless (26)
-
-4 [Chalice of Life](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[Life]) 4 [Sacred Foundry](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Arid Mesa](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 4 [Clifftop Retreat](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]) 3 [Rugged Prairie](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]) 3 [Mountain](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Plains](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Temple of Triumph](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Spirit Link](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[Link]) 3 [Lifelink](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifelink]) 
-
-##### 2 (16)
-
-4 [Daybreak Coronet](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daybreak]+[Coronet]) 4 [Spirit Loop](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[Loop]) 4 [Fireslinger](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireslinger]) 4 [Sparksmith](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sparksmith]) 
-
-##### 3 (12)
-
-4 [Orcish Artillery](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Artillery]) 4 [Orcish Cannoneers](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Cannoneers]) 4 [Chalice of Life](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[Life]) 
-
-##### 4 (3)
-
-3 [Test of Endurance](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Test]+[of]+[Endurance]) 
-
-38 Cards 
-
-##### Common (17)
-
-4 [Fireslinger](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireslinger]) 4 [Sparksmith](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sparksmith]) 3 [Lifelink](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifelink]) 3 [Mountain](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Plains](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-##### Uncommon (20)
-
-4 [Spirit Loop](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[Loop]) 4 [Spirit Link](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[Link]) 4 [Orcish Artillery](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Artillery]) 4 [Orcish Cannoneers](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Cannoneers]) 4 [Chalice of Life](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[Life]) 
-
-##### Rare (23)
-
-4 [Daybreak Coronet](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daybreak]+[Coronet]) 3 [Test of Endurance](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Test]+[of]+[Endurance]) 4 [Sacred Foundry](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Arid Mesa](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 4 [Clifftop Retreat](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]) 3 [Rugged Prairie](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]) 1 [Temple of Triumph](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daybreak+Coronet) 
-
-[Deal Another Hand](https://web.archive.org/web/20150504000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chalice+of+Life)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arid+Mesa)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orcish+Artillery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparksmith)
+<section class="archive-deck" data-deck id="spiritual_artillery">
+<h2>Spiritual Artillery</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireslinger]">Fireslinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sparksmith]">Sparksmith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Artillery]">Orcish Artillery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Cannoneers]">Orcish Cannoneers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[Life]">Chalice of Life</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daybreak]+[Coronet]">Daybreak Coronet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[Loop]">Spirit Loop</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[Link]">Spirit Link</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifelink]">Lifelink</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Test]+[of]+[Endurance]">Test of Endurance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]">Arid Mesa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]">Clifftop Retreat</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]">Rugged Prairie</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 

@@ -166,103 +166,58 @@ It is better to forget about the mana and treat the card as a way for everyone t
 
 In spite of that, I tried building a deck with Selvala, understanding that the mana isn't reliable. I don't see Selvala as the feature card in a deck, but she can be a great support character. If you can run Selvala with [Seedborn Muse](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn+Muse), the amount of card drawing everyone will enjoy should make your games wild!
 
-#### The Prodigal Explorer
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140617000000/http://magic.wizards.com/en/decklist/deck-list-9e1ed737eab6493f8e06b4e92560a67b.txt?n=The%20Prodigal%20Explorer)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Birds of Paradise](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise)3 [Selvala, Explorer Returned](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selvala%252C%2BExplorer%2BReturned)2 [Omnath, Locus of Mana](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omnath%252C%2BLocus%2Bof%2BMana)2 [Mikaeus, the Lunarch](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mikaeus%252C%2Bthe%2BLunarch)3 [Seedborn Muse](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seedborn%2BMuse)3 [Heroes' Bane](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heroes%2527%2BBane)3 [Ant Queen](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ant%2BQueen)4 [Imperious Perfect](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Imperious%2BPerfect)
-
-##### Sorcery (2)
-
-2 [Terminus](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Terminus)
-
-##### Instant (7)
-
-4 [Krosan Grip](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Krosan%2BGrip)3 [Path to Exile](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)
-
-##### Artifact (3)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sensei%2527s%2BDivining%2BTop)
-
-##### Land (24)
-
-4 [Temple of Plenty](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BPlenty)4 [Temple Garden](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)9 [Forest](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)6 [Plains](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)1 [Reliquary Tower](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reliquary%2BTower)
-
-60 Cards
-
-##### White (7)
-
-2 [Mikaeus, the Lunarch](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mikaeus%252C%2Bthe%2BLunarch)3 [Path to Exile](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)2 [Terminus](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Terminus)
-
-##### Green (23)
-
-4 [Birds of Paradise](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise)2 [Omnath, Locus of Mana](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omnath%252C%2BLocus%2Bof%2BMana)3 [Seedborn Muse](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seedborn%2BMuse)4 [Krosan Grip](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Krosan%2BGrip)3 [Heroes' Bane](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heroes%2527%2BBane)3 [Ant Queen](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ant%2BQueen)4 [Imperious Perfect](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Imperious%2BPerfect)
-
-##### Multi colored (3)
-
-3 [Selvala, Explorer Returned](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selvala%252C%2BExplorer%2BReturned)
-
-##### Colorless (27)
-
-4 [Temple of Plenty](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BPlenty)4 [Temple Garden](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)9 [Forest](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)6 [Plains](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)1 [Reliquary Tower](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reliquary%2BTower)3 [Sensei's Divining Top](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sensei%2527s%2BDivining%2BTop)
-
-60 Cards
-
-##### 1 (12)
-
-4 [Birds of Paradise](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise)2 [Mikaeus, the Lunarch](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mikaeus%252C%2Bthe%2BLunarch)3 [Path to Exile](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)3 [Sensei's Divining Top](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sensei%2527s%2BDivining%2BTop)
-
-##### 3 (13)
-
-3 [Selvala, Explorer Returned](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selvala%252C%2BExplorer%2BReturned)2 [Omnath, Locus of Mana](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omnath%252C%2BLocus%2Bof%2BMana)4 [Krosan Grip](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Krosan%2BGrip)4 [Imperious Perfect](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Imperious%2BPerfect)
-
-##### 5 (9)
-
-3 [Seedborn Muse](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seedborn%2BMuse)3 [Heroes' Bane](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heroes%2527%2BBane)3 [Ant Queen](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ant%2BQueen)
-
-##### 6 (2)
-
-2 [Terminus](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Terminus)
-
-36 Cards
-
-##### Common (15)
-
-9 [Forest](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)6 [Plains](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)
-
-##### Uncommon (12)
-
-1 [Reliquary Tower](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reliquary%2BTower)4 [Krosan Grip](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Krosan%2BGrip)3 [Path to Exile](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)4 [Imperious Perfect](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Imperious%2BPerfect)
-
-##### Rare (26)
-
-4 [Temple of Plenty](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BPlenty)4 [Temple Garden](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)4 [Birds of Paradise](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise)3 [Selvala, Explorer Returned](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selvala%252C%2BExplorer%2BReturned)3 [Seedborn Muse](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seedborn%2BMuse)2 [Terminus](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Terminus)3 [Heroes' Bane](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heroes%2527%2BBane)3 [Ant Queen](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ant%2BQueen)
-
-##### Mythic (7)
-
-2 [Omnath, Locus of Mana](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omnath%252C%2BLocus%2Bof%2BMana)2 [Mikaeus, the Lunarch](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mikaeus%252C%2Bthe%2BLunarch)3 [Sensei's Divining Top](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sensei%2527s%2BDivining%2BTop)
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Plenty)
-
-[Deal Another Hand](https://web.archive.org/web/20140617000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Omnath%2C+Locus+of+Mana)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Grip)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Grip)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Plenty)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
+<section class="archive-deck" data-deck id="the_prodigal_explorer">
+<h2>The Prodigal Explorer</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Birds%2Bof%2BParadise">Birds of Paradise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Selvala%252C%2BExplorer%2BReturned">Selvala, Explorer Returned</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Omnath%252C%2BLocus%2Bof%2BMana">Omnath, Locus of Mana</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mikaeus%252C%2Bthe%2BLunarch">Mikaeus, the Lunarch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Seedborn%2BMuse">Seedborn Muse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Heroes%2527%2BBane">Heroes' Bane</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ant%2BQueen">Ant Queen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Imperious%2BPerfect">Imperious Perfect</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Terminus">Terminus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Krosan%2BGrip">Krosan Grip</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Path%2Bto%2BExile">Path to Exile</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sensei%2527s%2BDivining%2BTop">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BPlenty">Temple of Plenty</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2BGarden">Temple Garden</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Reliquary%2BTower">Reliquary Tower</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### End of Parley
 

@@ -128,101 +128,64 @@ He set aside the blue cards and picked up the stack of black instead. "This look
 
 Why was Ochoa happier here? "The black cards you want to run – [Feast of Dreams](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feast+of+Dreams) and Erebos's Emissary – are good. I don't like [Shrike Harpy](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrike+Harpy) that much. It's not that good on defense and it's hard to make an [Air Elemental](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental), but out of all these spells [Necrobite](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrobite) is the one I want to run the least. It does help push through damage with [Bloodcrazed Hoplite](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodcrazed+Hoplite). You also don't want to play your Eidolon on turn 2, but it keeps your option to go aggro open. There are four creatures to return with the [Odunos River Trawler](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Odunos+River+Trawler), which is fine. Basically black has a few good cards but it makes your curve really good." 
 
-#### David Ochoa, Sealed Deck Exercise
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Cavalry Pegasus](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavalry%5D+%5BPegasus%5D) 1 [Leonin Snarecaster](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSnarecaster%5D) 2 [Bloodcrazed Hoplite](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodcrazed%5D+%5BHoplite%5D) 1 [Nyxborn Eidolon](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BEidolon%5D) 1 [Brimaz, King of Oreskos](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimaz,%5D+%5BKing%5D+%5Bof%5D+%5BOreskos%5D) 1 [Elite Skirmisher](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Observant Alseid](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObservant%5D+%5BAlseid%5D) 1 [Odunos River Trawler](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOdunos%5D+%5BRiver%5D+%5BTrawler%5D) 1 [Grim Guardian](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BGuardian%5D) 1 [Erebos's Emissary](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErebos%5D+%5BEmissary%5D) 1 [Skyspear Cavalry](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyspear%5D+%5BCavalry%5D) 1 [Shrike Harpy](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrike%5D+%5BHarpy%5D) 
-
-##### Instant (6)
-
-1 [Feast of Dreams](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeast%5D+%5Bof%5D+%5BDreams%5D) 1 [Ray of Dissolution](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D) 1 [Necrobite](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrobite%5D) 2 [Ajani's Presence](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPresence%5D) 1 [Glimpse the Sun God](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 
-
-##### Artifact (1)
-
-1 [Godsend](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodsend%5D) 
-
-##### Enchantment (3)
-
-1 [Chosen by Heliod](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChosen%5D+%5Bby%5D+%5BHeliod%5D) 1 [Scourgemark](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourgemark%5D) 1 [Banishing Light](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 
-
-##### Land (17)
-
-8 [Swamp](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Plains](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (13)
-
-1 [Cavalry Pegasus](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavalry%5D+%5BPegasus%5D) 1 [Leonin Snarecaster](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSnarecaster%5D) 1 [Brimaz, King of Oreskos](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimaz,%5D+%5BKing%5D+%5Bof%5D+%5BOreskos%5D) 1 [Elite Skirmisher](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Observant Alseid](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObservant%5D+%5BAlseid%5D) 1 [Skyspear Cavalry](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyspear%5D+%5BCavalry%5D) 1 [Chosen by Heliod](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChosen%5D+%5Bby%5D+%5BHeliod%5D) 1 [Godsend](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodsend%5D) 1 [Banishing Light](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 1 [Ray of Dissolution](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D) 2 [Ajani's Presence](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPresence%5D) 1 [Glimpse the Sun God](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 
-
-##### Black (10)
-
-2 [Bloodcrazed Hoplite](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodcrazed%5D+%5BHoplite%5D) 1 [Nyxborn Eidolon](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BEidolon%5D) 1 [Odunos River Trawler](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOdunos%5D+%5BRiver%5D+%5BTrawler%5D) 1 [Grim Guardian](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BGuardian%5D) 1 [Erebos's Emissary](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErebos%5D+%5BEmissary%5D) 1 [Shrike Harpy](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrike%5D+%5BHarpy%5D) 1 [Scourgemark](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourgemark%5D) 1 [Feast of Dreams](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeast%5D+%5Bof%5D+%5BDreams%5D) 1 [Necrobite](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrobite%5D) 
-
-##### Colorless (17)
-
-8 [Swamp](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Plains](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-2 [Ajani's Presence](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPresence%5D) 1 [Glimpse the Sun God](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 
-
-##### 2 (8)
-
-1 [Cavalry Pegasus](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavalry%5D+%5BPegasus%5D) 1 [Leonin Snarecaster](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSnarecaster%5D) 2 [Bloodcrazed Hoplite](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodcrazed%5D+%5BHoplite%5D) 1 [Nyxborn Eidolon](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BEidolon%5D) 1 [Chosen by Heliod](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChosen%5D+%5Bby%5D+%5BHeliod%5D) 1 [Scourgemark](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourgemark%5D) 1 [Feast of Dreams](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeast%5D+%5Bof%5D+%5BDreams%5D) 
-
-##### 3 (9)
-
-1 [Brimaz, King of Oreskos](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimaz,%5D+%5BKing%5D+%5Bof%5D+%5BOreskos%5D) 1 [Elite Skirmisher](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Observant Alseid](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObservant%5D+%5BAlseid%5D) 1 [Odunos River Trawler](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOdunos%5D+%5BRiver%5D+%5BTrawler%5D) 1 [Grim Guardian](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BGuardian%5D) 1 [Godsend](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodsend%5D) 1 [Banishing Light](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 1 [Ray of Dissolution](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D) 1 [Necrobite](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrobite%5D) 
-
-##### 4 (1)
-
-1 [Erebos's Emissary](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErebos%5D+%5BEmissary%5D) 
-
-##### 5 (2)
-
-1 [Skyspear Cavalry](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyspear%5D+%5BCavalry%5D) 1 [Shrike Harpy](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrike%5D+%5BHarpy%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-8 [Swamp](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Plains](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Cavalry Pegasus](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavalry%5D+%5BPegasus%5D) 1 [Leonin Snarecaster](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSnarecaster%5D) 2 [Bloodcrazed Hoplite](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodcrazed%5D+%5BHoplite%5D) 1 [Nyxborn Eidolon](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BEidolon%5D) 1 [Elite Skirmisher](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Observant Alseid](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObservant%5D+%5BAlseid%5D) 1 [Grim Guardian](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BGuardian%5D) 1 [Chosen by Heliod](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChosen%5D+%5Bby%5D+%5BHeliod%5D) 1 [Scourgemark](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourgemark%5D) 1 [Feast of Dreams](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeast%5D+%5Bof%5D+%5BDreams%5D) 1 [Banishing Light](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 1 [Ray of Dissolution](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D) 1 [Necrobite](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrobite%5D) 2 [Ajani's Presence](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPresence%5D) 
-
-##### Uncommon (5)
-
-1 [Odunos River Trawler](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOdunos%5D+%5BRiver%5D+%5BTrawler%5D) 1 [Erebos's Emissary](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErebos%5D+%5BEmissary%5D) 1 [Skyspear Cavalry](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyspear%5D+%5BCavalry%5D) 1 [Shrike Harpy](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrike%5D+%5BHarpy%5D) 1 [Glimpse the Sun God](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 
-
-##### Mythic (2)
-
-1 [Brimaz, King of Oreskos](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimaz,%5D+%5BKing%5D+%5Bof%5D+%5BOreskos%5D) 1 [Godsend](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodsend%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20140628000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glimpse+the+Sun+God)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leonin+Snarecaster)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brimaz%2C+King+of+Oreskos)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godsend)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cavalry Pegasus";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Leonin Snarecaster";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Bloodcrazed Hoplite";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nyxborn Eidolon";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Brimaz, King of Oreskos";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elite Skirmisher";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Observant Alseid";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Odunos River Trawler";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grim Guardian";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Erebos's Emissary";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skyspear Cavalry";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Shrike Harpy";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chosen by Heliod";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Scourgemark";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Feast of Dreams";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Godsend";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Banishing Light";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ray of Dissolution";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Necrobite";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ajani's Presence";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Glimpse the Sun God";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="david_ochoa_sealed_deck_exercise">
+<h2>David Ochoa, Sealed Deck Exercise</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavalry%5D+%5BPegasus%5D">Cavalry Pegasus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSnarecaster%5D">Leonin Snarecaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodcrazed%5D+%5BHoplite%5D">Bloodcrazed Hoplite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BEidolon%5D">Nyxborn Eidolon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimaz,%5D+%5BKing%5D+%5Bof%5D+%5BOreskos%5D">Brimaz, King of Oreskos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D">Elite Skirmisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObservant%5D+%5BAlseid%5D">Observant Alseid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOdunos%5D+%5BRiver%5D+%5BTrawler%5D">Odunos River Trawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BGuardian%5D">Grim Guardian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErebos%5D+%5BEmissary%5D">Erebos's Emissary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyspear%5D+%5BCavalry%5D">Skyspear Cavalry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrike%5D+%5BHarpy%5D">Shrike Harpy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeast%5D+%5Bof%5D+%5BDreams%5D">Feast of Dreams</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D">Ray of Dissolution</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrobite%5D">Necrobite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPresence%5D">Ajani's Presence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D">Glimpse the Sun God</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodsend%5D">Godsend</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChosen%5D+%5Bby%5D+%5BHeliod%5D">Chosen by Heliod</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourgemark%5D">Scourgemark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D">Banishing Light</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Do you think it's missing some cards? What about removal like [Oppressive Rays](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oppressive+Rays)? "[Oppressive Rays](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oppressive+Rays) basically goes into a really, really fast deck," Ochoa explained. "If your opponent never pays {o3} it's really bad. Removal like that wants a deck that can close games out fast." 
 

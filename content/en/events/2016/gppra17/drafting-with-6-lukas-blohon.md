@@ -97,101 +97,61 @@ The commons and uncommons that Blohon saw in the *Kaladesh* booster were of terr
 
 Blohon registered the following 40 cards.
 
-#### Lukas Blohon's Red-Green Deck – Grand Prix Prague 2017 Draft #1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Salivating Gremlins](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalivating%5D+%5BGremlins%5D) 1 [Ghirapur Guide](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGuide%5D) 1 [Sage of Shaila's Claim](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BShaila%5D+%5BClaim%5D) 1 [Narnam Cobra](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarnam%5D+%5BCobra%5D) 2 [Embraal Gear-Smasher](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbraal%5D+%5BGear-Smasher%5D) 1 [Lathnu Sailback](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLathnu%5D+%5BSailback%5D) 1 [Scrapper Champion](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapper%5D+%5BChampion%5D) 1 [Sweatworks Brawler](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweatworks%5D+%5BBrawler%5D) 2 [Aether Herder](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHerder%5D) 2 [Aetherstream Leopard](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherstream%5D+%5BLeopard%5D) 2 [Druid of the Cowl](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BCowl%5D) 
-
-##### Sorcery (1)
-
-1 [Chandra's Revolution](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BRevolution%5D) 
-
-##### Instant (3)
-
-1 [Chandra's Pyrohelix](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPyrohelix%5D) 1 [Precise Strike](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrecise%5D+%5BStrike%5D) 1 [Shock](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Artifact (6)
-
-1 [Smuggler's Copter](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 1 [Implement of Combustion](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BCombustion%5D) 4 [Implement of Ferocity](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BFerocity%5D) 
-
-##### Land (15)
-
-8 [Forest](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### Red (10)
-
-1 [Salivating Gremlins](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalivating%5D+%5BGremlins%5D) 1 [Chandra's Pyrohelix](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPyrohelix%5D) 1 [Chandra's Revolution](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BRevolution%5D) 2 [Embraal Gear-Smasher](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbraal%5D+%5BGear-Smasher%5D) 1 [Lathnu Sailback](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLathnu%5D+%5BSailback%5D) 1 [Precise Strike](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrecise%5D+%5BStrike%5D) 1 [Scrapper Champion](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapper%5D+%5BChampion%5D) 1 [Shock](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 1 [Sweatworks Brawler](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweatworks%5D+%5BBrawler%5D) 
-
-##### Green (8)
-
-1 [Ghirapur Guide](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGuide%5D) 1 [Sage of Shaila's Claim](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BShaila%5D+%5BClaim%5D) 2 [Aether Herder](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHerder%5D) 2 [Aetherstream Leopard](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherstream%5D+%5BLeopard%5D) 2 [Druid of the Cowl](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BCowl%5D) 
-
-##### Colorless (22)
-
-8 [Forest](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Narnam Cobra](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarnam%5D+%5BCobra%5D) 1 [Smuggler's Copter](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 1 [Implement of Combustion](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BCombustion%5D) 4 [Implement of Ferocity](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BFerocity%5D) 
-
-40 Cards 
-
-##### 1 (7)
-
-1 [Implement of Combustion](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BCombustion%5D) 4 [Implement of Ferocity](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BFerocity%5D) 1 [Precise Strike](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrecise%5D+%5BStrike%5D) 1 [Shock](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### 2 (6)
-
-1 [Chandra's Pyrohelix](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPyrohelix%5D) 1 [Sage of Shaila's Claim](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BShaila%5D+%5BClaim%5D) 1 [Narnam Cobra](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarnam%5D+%5BCobra%5D) 1 [Smuggler's Copter](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 2 [Druid of the Cowl](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BCowl%5D) 
-
-##### 3 (6)
-
-1 [Salivating Gremlins](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalivating%5D+%5BGremlins%5D) 1 [Ghirapur Guide](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGuide%5D) 2 [Embraal Gear-Smasher](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbraal%5D+%5BGear-Smasher%5D) 2 [Aetherstream Leopard](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherstream%5D+%5BLeopard%5D) 
-
-##### 4 (5)
-
-1 [Chandra's Revolution](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BRevolution%5D) 1 [Scrapper Champion](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapper%5D+%5BChampion%5D) 1 [Sweatworks Brawler](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweatworks%5D+%5BBrawler%5D) 2 [Aether Herder](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHerder%5D) 
-
-##### 5 (1)
-
-1 [Lathnu Sailback](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLathnu%5D+%5BSailback%5D) 
-
-25 Cards 
-
-##### Common (37)
-
-8 [Forest](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Salivating Gremlins](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalivating%5D+%5BGremlins%5D) 1 [Chandra's Pyrohelix](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPyrohelix%5D) 1 [Sage of Shaila's Claim](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BShaila%5D+%5BClaim%5D) 1 [Narnam Cobra](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarnam%5D+%5BCobra%5D) 1 [Implement of Combustion](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BCombustion%5D) 4 [Implement of Ferocity](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BFerocity%5D) 1 [Chandra's Revolution](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BRevolution%5D) 2 [Embraal Gear-Smasher](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbraal%5D+%5BGear-Smasher%5D) 1 [Lathnu Sailback](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLathnu%5D+%5BSailback%5D) 1 [Precise Strike](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrecise%5D+%5BStrike%5D) 1 [Shock](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 1 [Sweatworks Brawler](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweatworks%5D+%5BBrawler%5D) 2 [Aether Herder](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHerder%5D) 2 [Aetherstream Leopard](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherstream%5D+%5BLeopard%5D) 2 [Druid of the Cowl](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BCowl%5D) 
-
-##### Uncommon (2)
-
-1 [Ghirapur Guide](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGuide%5D) 1 [Scrapper Champion](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapper%5D+%5BChampion%5D) 
-
-##### Rare (1)
-
-1 [Smuggler's Copter](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20170129000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aether+Herder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smuggler%27s+Copter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Implement+of+Ferocity)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghirapur+Guide)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Embraal+Gear-Smasher)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Salivating Gremlins";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Chandra's Pyrohelix";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ghirapur Guide";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Sage of Shaila's Claim";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Narnam Cobra";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Smuggler's Copter";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Implement of Combustion";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Implement of Ferocity";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Chandra's Revolution";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Embraal Gear-Smasher";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lathnu Sailback";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Precise Strike";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scrapper Champion";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sweatworks Brawler";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Aether Herder";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Aetherstream Leopard";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Druid of the Cowl";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="lukas_blohons_red-green_deck__grand_prix_prague__draft_">
+<h2>Lukas Blohon's Red-Green Deck – Grand Prix Prague 2017 Draft #1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalivating%5D+%5BGremlins%5D">Salivating Gremlins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGuide%5D">Ghirapur Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BShaila%5D+%5BClaim%5D">Sage of Shaila's Claim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarnam%5D+%5BCobra%5D">Narnam Cobra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbraal%5D+%5BGear-Smasher%5D">Embraal Gear-Smasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLathnu%5D+%5BSailback%5D">Lathnu Sailback</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapper%5D+%5BChampion%5D">Scrapper Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweatworks%5D+%5BBrawler%5D">Sweatworks Brawler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHerder%5D">Aether Herder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherstream%5D+%5BLeopard%5D">Aetherstream Leopard</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BCowl%5D">Druid of the Cowl</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BRevolution%5D">Chandra's Revolution</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPyrohelix%5D">Chandra's Pyrohelix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrecise%5D+%5BStrike%5D">Precise Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D">Smuggler's Copter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BCombustion%5D">Implement of Combustion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BFerocity%5D">Implement of Ferocity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (15)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 "I'm happy with my deck; the quality of my cards is really high," Blohon said. "But I am a bit afraid of my opening hands—I'm only playing 15 lands! It's a bit awkward when you have so many Implements, and I hope I won't see too many one-landers."
 

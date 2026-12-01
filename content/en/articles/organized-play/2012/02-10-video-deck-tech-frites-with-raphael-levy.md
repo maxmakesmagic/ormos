@@ -74,120 +74,61 @@ render_recovery:
 ---
 Magic Pro Tour Hall of Famer Raphael Levy shows off his Standard deck that he worked on with Emmanuel Vernay, a five-color Re-animator deck that culminates with [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elesh+Norn%2C+Grand+Cenobite), [Inferno Titan](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan), and [Wurmcoil Engine](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine).
 
-#### Raphael Levy
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120210000000/http://magic.wizards.com/en/decklist/deck-list-25f8cf15f5f3340717b5317a9c454d64?n=Raphael%20Levy)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Birds of Paradise](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 1 [Llanowar Elves](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Elves]) 4 [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elesh]+[Norn,]+[Grand]+[Cenobite]) 2 [Inferno Titan](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inferno]+[Titan]) 2 [Wurmcoil Engine](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wurmcoil]+[Engine]) 
-
-##### Sorcery (20)
-
-4 [Tracker's Instincts](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tracker]+[Instincts]) 4 [Unburial Rites](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]) 4 [Faithless Looting](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faithless]+[Looting]) 4 [Mulch](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 4 [Lingering Souls](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 
-
-##### Land (23)
-
-2 [Darkslick Shores](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darkslick]+[Shores]) 4 [Copperline Gorge](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Copperline]+[Gorge]) 4 [Razorverge Thicket](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 4 [Blackcleave Cliffs](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackcleave]+[Cliffs]) 1 [Rootbound Crag](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootbound]+[Crag]) 6 [Forest](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Plains](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Mountain](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Unburial Rites](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]) 4 [Ancient Grudge](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 3 [Ray of Revelation](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ray]+[of]+[Revelation]) 2 [Memory's Journey](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Journey]) 1 [Purify the Grave](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purify]+[the]+[Grave]) 1 [Thrun, the Last Troll](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thrun,]+[the]+[Last]+[Troll]) 2 [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jin-Gitaxias,]+[Core]+[Augur]) 
-
-##### White (12)
-
-4 [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elesh]+[Norn,]+[Grand]+[Cenobite]) 4 [Lingering Souls](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 3 [Ray of Revelation](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ray]+[of]+[Revelation]) 1 [Purify the Grave](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purify]+[the]+[Grave]) 
-
-##### Blue (4)
-
-2 [Memory's Journey](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Journey]) 2 [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jin-Gitaxias,]+[Core]+[Augur]) 
-
-##### Black (6)
-
-6 [Unburial Rites](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]) 
-
-##### Red (10)
-
-2 [Inferno Titan](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inferno]+[Titan]) 4 [Faithless Looting](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faithless]+[Looting]) 4 [Ancient Grudge](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 
-
-##### Green (18)
-
-4 [Birds of Paradise](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 1 [Llanowar Elves](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Elves]) 4 [Tracker's Instincts](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tracker]+[Instincts]) 4 [Mulch](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 1 [Thrun, the Last Troll](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thrun,]+[the]+[Last]+[Troll]) 
-
-##### Colorless (25)
-
-2 [Darkslick Shores](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darkslick]+[Shores]) 4 [Copperline Gorge](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Copperline]+[Gorge]) 4 [Razorverge Thicket](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 4 [Blackcleave Cliffs](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackcleave]+[Cliffs]) 1 [Rootbound Crag](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootbound]+[Crag]) 6 [Forest](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Plains](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Mountain](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Wurmcoil Engine](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wurmcoil]+[Engine]) 
-
-75 Cards 
-
-##### 1 (14)
-
-4 [Birds of Paradise](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 1 [Llanowar Elves](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Elves]) 4 [Faithless Looting](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faithless]+[Looting]) 1 [Purify the Grave](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purify]+[the]+[Grave]) 
-
-##### 2 (17)
-
-4 [Tracker's Instincts](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tracker]+[Instincts]) 4 [Mulch](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 4 [Ancient Grudge](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 3 [Ray of Revelation](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ray]+[of]+[Revelation]) 2 [Memory's Journey](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Journey]) 
-
-##### 3 (4)
-
-4 [Lingering Souls](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 
-
-##### 4 (1)
-
-1 [Thrun, the Last Troll](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thrun,]+[the]+[Last]+[Troll]) 
-
-##### 5 (6)
-
-6 [Unburial Rites](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]) 
-
-##### 6 (4)
-
-2 [Inferno Titan](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inferno]+[Titan]) 2 [Wurmcoil Engine](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wurmcoil]+[Engine]) 
-
-##### 7 (4)
-
-4 [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elesh]+[Norn,]+[Grand]+[Cenobite]) 
-
-##### 10 (2)
-
-2 [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jin-Gitaxias,]+[Core]+[Augur]) 
-
-52 Cards 
-
-##### Common (28)
-
-6 [Forest](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Plains](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Mountain](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 1 [Llanowar Elves](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Elves]) 4 [Faithless Looting](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faithless]+[Looting]) 4 [Mulch](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 4 [Ancient Grudge](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 3 [Ray of Revelation](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ray]+[of]+[Revelation]) 
-
-##### Uncommon (17)
-
-4 [Tracker's Instincts](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tracker]+[Instincts]) 6 [Unburial Rites](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]) 4 [Lingering Souls](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 2 [Memory's Journey](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Journey]) 1 [Purify the Grave](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purify]+[the]+[Grave]) 
-
-##### Rare (19)
-
-2 [Darkslick Shores](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darkslick]+[Shores]) 4 [Copperline Gorge](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Copperline]+[Gorge]) 4 [Razorverge Thicket](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 4 [Blackcleave Cliffs](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackcleave]+[Cliffs]) 1 [Rootbound Crag](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootbound]+[Crag]) 4 [Birds of Paradise](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 
-
-##### Mythic (11)
-
-4 [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elesh]+[Norn,]+[Grand]+[Cenobite]) 2 [Inferno Titan](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inferno]+[Titan]) 2 [Wurmcoil Engine](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wurmcoil]+[Engine]) 1 [Thrun, the Last Troll](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thrun,]+[the]+[Last]+[Troll]) 2 [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jin-Gitaxias,]+[Core]+[Augur]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darkslick+Shores) 
-
-[Deal Another Hand](https://web.archive.org/web/20120210000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blackcleave+Cliffs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Razorverge+Thicket)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Copperline+Gorge)
+<section class="archive-deck" data-deck id="raphael_levy">
+<h2>Raphael Levy</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]">Avacyn's Pilgrim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Elves]">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elesh]+[Norn,]+[Grand]+[Cenobite]">Elesh Norn, Grand Cenobite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inferno]+[Titan]">Inferno Titan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wurmcoil]+[Engine]">Wurmcoil Engine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tracker]+[Instincts]">Tracker's Instincts</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]">Unburial Rites</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faithless]+[Looting]">Faithless Looting</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]">Mulch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]">Lingering Souls</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darkslick]+[Shores]">Darkslick Shores</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Copperline]+[Gorge]">Copperline Gorge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]">Razorverge Thicket</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackcleave]+[Cliffs]">Blackcleave Cliffs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootbound]+[Crag]">Rootbound Crag</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]">Unburial Rites</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]">Ancient Grudge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ray]+[of]+[Revelation]">Ray of Revelation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memory]+[Journey]">Memory's Journey</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purify]+[the]+[Grave]">Purify the Grave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thrun,]+[the]+[Last]+[Troll]">Thrun, the Last Troll</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jin-Gitaxias,]+[Core]+[Augur]">Jin-Gitaxias, Core Augur</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

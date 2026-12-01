@@ -105,97 +105,47 @@ I must admit, there is little that compares to the delight that is casting [Reiv
 
 Don't mess with Demons. They don't have trumpets, they've got horns.
 
-#### Building on a Budget: Demonic Hordes
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-3 [Havoc Demon](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 4 [Grinning Demon](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 4 [Grimclaw Bats](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrimclaw%5D+%5BBats%5D) 3 [Reiver Demon](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 
-
-##### Sorcery (20)
-
-4 [Vicious Hunger](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BHunger%5D) 4 [Essence Drain](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BDrain%5D) 4 [Consume Spirit](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 4 [Promise of Power](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BPower%5D) 4 [Barter in Blood](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarter%5D+%5Bin%5D+%5BBlood%5D) 
-
-##### Artifact (4)
-
-4 [Extraplanar Lens](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 
-
-##### Land (22)
-
-22 [Swamp](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (34)
-
-3 [Havoc Demon](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 4 [Grinning Demon](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 4 [Grimclaw Bats](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrimclaw%5D+%5BBats%5D) 3 [Reiver Demon](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 4 [Vicious Hunger](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BHunger%5D) 4 [Essence Drain](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BDrain%5D) 4 [Consume Spirit](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 4 [Promise of Power](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BPower%5D) 4 [Barter in Blood](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarter%5D+%5Bin%5D+%5BBlood%5D) 
-
-##### Colorless (26)
-
-22 [Swamp](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Extraplanar Lens](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 
-
-60 Cards 
-
-##### 2 (12)
-
-4 [Grimclaw Bats](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrimclaw%5D+%5BBats%5D) 4 [Vicious Hunger](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BHunger%5D) 4 [Consume Spirit](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 
-
-##### 3 (4)
-
-4 [Extraplanar Lens](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 
-
-##### 4 (8)
-
-4 [Grinning Demon](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 4 [Barter in Blood](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarter%5D+%5Bin%5D+%5BBlood%5D) 
-
-##### 5 (8)
-
-4 [Essence Drain](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BDrain%5D) 4 [Promise of Power](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BPower%5D) 
-
-##### 7 (3)
-
-3 [Havoc Demon](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 
-
-##### 8 (3)
-
-3 [Reiver Demon](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 
-
-38 Cards 
-
-##### Common (34)
-
-22 [Swamp](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Grimclaw Bats](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrimclaw%5D+%5BBats%5D) 4 [Vicious Hunger](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BHunger%5D) 4 [Essence Drain](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BDrain%5D) 
-
-##### Uncommon (8)
-
-4 [Consume Spirit](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 4 [Barter in Blood](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarter%5D+%5Bin%5D+%5BBlood%5D) 
-
-##### Rare (18)
-
-3 [Havoc Demon](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 4 [Grinning Demon](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 3 [Reiver Demon](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 4 [Promise of Power](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BPower%5D) 4 [Extraplanar Lens](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040709000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reiver+Demon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reiver+Demon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Essence+Drain)
-
-a:11:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Havoc Demon";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grinning Demon";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grimclaw Bats";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Reiver Demon";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vicious Hunger";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Essence Drain";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Consume Spirit";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Promise of Power";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Barter in Blood";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Extraplanar Lens";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="building_on_a_budget_demonic_hordes">
+<h2>Building on a Budget: Demonic Hordes</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D">Havoc Demon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D">Grinning Demon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrimclaw%5D+%5BBats%5D">Grimclaw Bats</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D">Reiver Demon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BHunger%5D">Vicious Hunger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BDrain%5D">Essence Drain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D">Consume Spirit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BPower%5D">Promise of Power</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarter%5D+%5Bin%5D+%5BBlood%5D">Barter in Blood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D">Extraplanar Lens</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck is very easy to play. Simply kill everything in sight with your removal, build up your mana base, and cast a large and in charge Demon. The only other creatures in the deck are [Grimclaw Bats](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grimclaw+Bats), and that is because they can take rather good advantage of the combination of large amounts of mana paired with similar amounts of life gain.
 

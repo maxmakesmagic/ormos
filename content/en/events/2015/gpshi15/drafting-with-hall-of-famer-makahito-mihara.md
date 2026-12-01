@@ -92,113 +92,64 @@ In the end, Mihara built a deck that aimed to assemble the combo of [Disowned An
 ![](http://media.wizards.com/2015/events/gpshi15/Miharas-final-deck.jpg)  
 *Mihara's final deck.* 
 
-#### Makahito Mihara – Abzan draft deck, Grand Prix Shizuoka 2015
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-2 [Disowned Ancestor](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D) 3 [Archers' Parapet](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchers%27%5D+%5BParapet%5D) 1 [Abzan Falconer](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BFalconer%5D) 1 [Grim Haruspex](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BHaruspex%5D) 1 [Abzan Guide](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BGuide%5D) 1 [Abomination of Gudul](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbomination%5D+%5Bof%5D+%5BGudul%5D) 1 [Bellowing Saddlebrute](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBellowing%5D+%5BSaddlebrute%5D) 1 [Mer-Ek Nightblade](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMer-Ek%5D+%5BNightblade%5D) 1 [Longshot Squad](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongshot%5D+%5BSquad%5D) 1 [Abzan Battle Priest](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D) 
-
-##### Sorcery (7)
-
-2 [Kin-Tree Invocation](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKin-Tree%5D+%5BInvocation%5D) 1 [Death Frenzy](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BFrenzy%5D) 3 [Rite of the Serpent](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5Bthe%5D+%5BSerpent%5D) 1 [Scout the Borders](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5Bthe%5D+%5BBorders%5D) 
-
-##### Instant (1)
-
-1 [Dragonscale Boon](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonscale%5D+%5BBoon%5D) 
-
-##### Enchantment (1)
-
-1 [Debilitating Injury](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebilitating%5D+%5BInjury%5D) 
-
-##### Land (18)
-
-1 [Blossoming Sands](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BSands%5D) 1 [Dismal Backwater](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismal%5D+%5BBackwater%5D) 1 [Tranquil Cove](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BCove%5D) 1 [Island](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Swamp](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### White (2)
-
-1 [Abzan Falconer](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BFalconer%5D) 1 [Abzan Battle Priest](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D) 
-
-##### Black (9)
-
-2 [Disowned Ancestor](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D) 1 [Grim Haruspex](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BHaruspex%5D) 1 [Bellowing Saddlebrute](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBellowing%5D+%5BSaddlebrute%5D) 1 [Mer-Ek Nightblade](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMer-Ek%5D+%5BNightblade%5D) 1 [Debilitating Injury](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebilitating%5D+%5BInjury%5D) 3 [Rite of the Serpent](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5Bthe%5D+%5BSerpent%5D) 
-
-##### Green (6)
-
-3 [Archers' Parapet](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchers%27%5D+%5BParapet%5D) 1 [Longshot Squad](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongshot%5D+%5BSquad%5D) 1 [Dragonscale Boon](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonscale%5D+%5BBoon%5D) 1 [Scout the Borders](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5Bthe%5D+%5BBorders%5D) 
-
-##### Multi colored (5)
-
-2 [Kin-Tree Invocation](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKin-Tree%5D+%5BInvocation%5D) 1 [Abzan Guide](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BGuide%5D) 1 [Abomination of Gudul](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbomination%5D+%5Bof%5D+%5BGudul%5D) 1 [Death Frenzy](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BFrenzy%5D) 
-
-##### Colorless (18)
-
-1 [Blossoming Sands](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BSands%5D) 1 [Dismal Backwater](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismal%5D+%5BBackwater%5D) 1 [Tranquil Cove](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BCove%5D) 1 [Island](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Swamp](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-2 [Disowned Ancestor](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D) 
-
-##### 2 (6)
-
-3 [Archers' Parapet](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchers%27%5D+%5BParapet%5D) 2 [Kin-Tree Invocation](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKin-Tree%5D+%5BInvocation%5D) 1 [Debilitating Injury](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebilitating%5D+%5BInjury%5D) 
-
-##### 3 (3)
-
-1 [Abzan Falconer](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BFalconer%5D) 1 [Grim Haruspex](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BHaruspex%5D) 1 [Scout the Borders](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5Bthe%5D+%5BBorders%5D) 
-
-##### 4 (5)
-
-1 [Bellowing Saddlebrute](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBellowing%5D+%5BSaddlebrute%5D) 1 [Mer-Ek Nightblade](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMer-Ek%5D+%5BNightblade%5D) 1 [Longshot Squad](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongshot%5D+%5BSquad%5D) 1 [Abzan Battle Priest](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D) 1 [Dragonscale Boon](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonscale%5D+%5BBoon%5D) 
-
-##### 5 (1)
-
-1 [Death Frenzy](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BFrenzy%5D) 
-
-##### 6 (5)
-
-1 [Abzan Guide](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BGuide%5D) 1 [Abomination of Gudul](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbomination%5D+%5Bof%5D+%5BGudul%5D) 3 [Rite of the Serpent](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5Bthe%5D+%5BSerpent%5D) 
-
-22 Cards 
-
-##### Common (32)
-
-2 [Disowned Ancestor](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D) 3 [Archers' Parapet](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchers%27%5D+%5BParapet%5D) 1 [Abzan Guide](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BGuide%5D) 1 [Abomination of Gudul](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbomination%5D+%5Bof%5D+%5BGudul%5D) 1 [Longshot Squad](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongshot%5D+%5BSquad%5D) 1 [Debilitating Injury](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebilitating%5D+%5BInjury%5D) 3 [Rite of the Serpent](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5Bthe%5D+%5BSerpent%5D) 1 [Dragonscale Boon](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonscale%5D+%5BBoon%5D) 1 [Scout the Borders](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5Bthe%5D+%5BBorders%5D) 1 [Blossoming Sands](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BSands%5D) 1 [Dismal Backwater](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismal%5D+%5BBackwater%5D) 1 [Tranquil Cove](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BCove%5D) 1 [Island](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Swamp](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (7)
-
-2 [Kin-Tree Invocation](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKin-Tree%5D+%5BInvocation%5D) 1 [Abzan Falconer](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BFalconer%5D) 1 [Bellowing Saddlebrute](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBellowing%5D+%5BSaddlebrute%5D) 1 [Mer-Ek Nightblade](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMer-Ek%5D+%5BNightblade%5D) 1 [Abzan Battle Priest](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D) 1 [Death Frenzy](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BFrenzy%5D) 
-
-##### Rare (1)
-
-1 [Grim Haruspex](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BHaruspex%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disowned+Ancestor)
-
-[Deal Another Hand](https://web.archive.org/web/20150111000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abzan+Falconer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Debilitating+Injury)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragonscale+Boon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abzan+Battle+Priest)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Disowned Ancestor";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Archers' Parapet";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kin-Tree Invocation";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Abzan Falconer";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grim Haruspex";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Abzan Guide";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Abomination of Gudul";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Bellowing Saddlebrute";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mer-Ek Nightblade";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Longshot Squad";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Abzan Battle Priest";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Debilitating Injury";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Death Frenzy";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rite of the Serpent";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Dragonscale Boon";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scout the Borders";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blossoming Sands";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Dismal Backwater";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tranquil Cove";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="makahito_mihara__abzan_draft_deck_grand_prix_shizuoka_">
+<h2>Makahito Mihara – Abzan draft deck, Grand Prix Shizuoka 2015</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D">Disowned Ancestor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchers%27%5D+%5BParapet%5D">Archers' Parapet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BFalconer%5D">Abzan Falconer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BHaruspex%5D">Grim Haruspex</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BGuide%5D">Abzan Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbomination%5D+%5Bof%5D+%5BGudul%5D">Abomination of Gudul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBellowing%5D+%5BSaddlebrute%5D">Bellowing Saddlebrute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMer-Ek%5D+%5BNightblade%5D">Mer-Ek Nightblade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongshot%5D+%5BSquad%5D">Longshot Squad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D">Abzan Battle Priest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKin-Tree%5D+%5BInvocation%5D">Kin-Tree Invocation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BFrenzy%5D">Death Frenzy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5Bthe%5D+%5BSerpent%5D">Rite of the Serpent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5Bthe%5D+%5BBorders%5D">Scout the Borders</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonscale%5D+%5BBoon%5D">Dragonscale Boon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebilitating%5D+%5BInjury%5D">Debilitating Injury</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BSands%5D">Blossoming Sands</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismal%5D+%5BBackwater%5D">Dismal Backwater</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BCove%5D">Tranquil Cove</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 [Scout the Borders](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scout+the+Borders) was a peculiar inclusion, but he could put the extra lands to good use with his outlast creatures and [Abomination of Gudul](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abomination+of+Gudul).
 

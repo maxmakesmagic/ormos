@@ -89,105 +89,52 @@ Welcome to the final installment of Double Life – the deck built around [Beaco
 
 Now I'm not the only one living a double life.
 
-#### Double Life 5 (Build 3 – Control)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (10)
-
-4 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 3 [Ribbons of Night](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRibbons%5D+%5Bof%5D+%5BNight%5D) 3 [Terashi's Grasp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 
-
-##### Instant (9)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Vanish into Memory](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanish%5D+%5Binto%5D+%5BMemory%5D) 
-
-##### Artifact (19)
-
-3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 [Sun Droplet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Land (22)
-
-4 [Island](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Orzhova, the Church of Deals](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D) 4 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 7 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (10)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 4 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 3 [Terashi's Grasp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 
-
-##### Black (6)
-
-3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Ribbons of Night](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRibbons%5D+%5Bof%5D+%5BNight%5D) 
-
-##### Multi colored (3)
-
-3 [Vanish into Memory](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanish%5D+%5Binto%5D+%5BMemory%5D) 
-
-##### Colorless (41)
-
-4 [Island](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Orzhova, the Church of Deals](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D) 4 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 7 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 [Sun Droplet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### 2 (14)
-
-3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Sun Droplet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 
-
-##### 3 (3)
-
-3 [Terashi's Grasp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 
-
-##### 4 (3)
-
-3 [Vanish into Memory](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanish%5D+%5Binto%5D+%5BMemory%5D) 
-
-##### 5 (3)
-
-3 [Ribbons of Night](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRibbons%5D+%5Bof%5D+%5BNight%5D) 
-
-##### 6 (7)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 4 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 
-
-38 Cards 
-
-##### Common (27)
-
-4 [Island](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 3 [Terashi's Grasp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Uncommon (16)
-
-2 [Orzhova, the Church of Deals](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D) 4 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 3 [Ribbons of Night](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRibbons%5D+%5Bof%5D+%5BNight%5D) 4 [Sun Droplet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 3 [Vanish into Memory](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanish%5D+%5Binto%5D+%5BMemory%5D) 
-
-##### Rare (17)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20061002000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ribbons+of+Night)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wayfarer%27s+Bauble)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Orzhova, the Church of Deals";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orzhov Basilica";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beacon of Immortality";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"False Cure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Journeyer's Kite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kirtar's Wrath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orzhov Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ribbons of Night";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sun Droplet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Terashi's Grasp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vanish into Memory";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="double_life__build___control">
+<h2>Double Life 5 (Build 3 – Control)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D">Kirtar's Wrath</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRibbons%5D+%5Bof%5D+%5BNight%5D">Ribbons of Night</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D">Terashi's Grasp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D">Beacon of Immortality</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D">False Cure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanish%5D+%5Binto%5D+%5BMemory%5D">Vanish into Memory</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D">Journeyer's Kite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D">Orzhov Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D">Sun Droplet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D">Orzhova, the Church of Deals</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D">Orzhov Basilica</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The first deck I decided to playtest was the control version of Double Life. I wanted to see if the deck could support a three-color manabase, and I really just wanted to fiddle around with [Vanish into Memory](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vanish+into+Memory). It seems like it should be a good card to move through my deck, plus act as a roadbump in my opponent's quest to put a damper on my twenty life.
 
@@ -211,105 +158,55 @@ Blue Lightning brings a mill strategy to the table, and gets me down to four car
 
 Wow, how discouraging. I'm pretty much right back where I started – I have a combo deck that can't win, gets run over by everybody, and is not even fun to play. Let's try a different build of the deck.
 
-#### Double Life 5 (Build 1 – Test of Endurance)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (7)
-
-4 [Castigate](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 
-
-##### Instant (6)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 
-
-##### Artifact (18)
-
-3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 3 [Tower of Eons](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5Bof%5D+%5BEons%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Enchantment (7)
-
-4 [Genju of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenju%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 3 [Test of Endurance](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D) 
-
-##### Land (22)
-
-4 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 10 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (10)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 4 [Genju of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenju%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 3 [Test of Endurance](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D) 
-
-##### Black (6)
-
-3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 
-
-##### Multi colored (4)
-
-4 [Castigate](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 
-
-##### Colorless (40)
-
-4 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 10 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 3 [Tower of Eons](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5Bof%5D+%5BEons%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Genju of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenju%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### 2 (14)
-
-4 [Castigate](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 
-
-##### 3 (3)
-
-3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 
-
-##### 4 (6)
-
-3 [Test of Endurance](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D) 3 [Tower of Eons](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5Bof%5D+%5BEons%5D) 
-
-##### 6 (3)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 
-
-38 Cards 
-
-##### Common (30)
-
-10 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Castigate](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Uncommon (11)
-
-4 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 4 [Genju of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenju%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 
-
-##### Rare (19)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 3 [Test of Endurance](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D) 3 [Tower of Eons](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5Bof%5D+%5BEons%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhov+Basilica)
-
-[Deal Another Hand](https://web.archive.org/web/20061002000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genju+of+the+Fields)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=False+Cure)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Castigate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=False+Cure)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=False+Cure)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orzhov Basilica";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beacon of Immortality";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Castigate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"False Cure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Genju of the Fields";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Infest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Journeyer's Kite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orzhov Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Test of Endurance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tower of Eons";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="double_life__build___test_of_endurance">
+<h2>Double Life 5 (Build 1 – Test of Endurance)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D">Castigate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D">Infest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D">Beacon of Immortality</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D">False Cure</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (18)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D">Journeyer's Kite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D">Orzhov Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5Bof%5D+%5BEons%5D">Tower of Eons</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenju%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D">Genju of the Fields</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D">Test of Endurance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D">Orzhov Basilica</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Unlike the control build of this deck, the [Test of Endurance](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Test+of+Endurance) build seeks to proactively win the game. Instead of focusing on controlling my opponent's board, I mix up threats ([Genju of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Fields)), discard ([Castigate](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate)) and two separate win conditions (both [Test of Endurance](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Test+of+Endurance) and [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=False+Cure)).
 
@@ -337,105 +234,61 @@ On back to back turns, I [Castigate](https://web.archive.org/web/20061002000000/
 
 That's much better – proactively gaining life ([Genju of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Fields), [Tower of Eons](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+of+Eons)) seems to work better than reactively killing creatures, but the presence of [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest) helped me win two of the three games. Clearly removal is needed, but what type? The answer might be found in the last build.
 
-#### Double Life 5 (Build 2 – Wall of Shards)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Wall of Shards](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShards%5D) 
-
-##### Sorcery (7)
-
-4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Terashi's Grasp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 
-
-##### Instant (12)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Hideous Laughter](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 3 [Pulse of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 
-
-##### Artifact (11)
-
-3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Enchantment (4)
-
-4 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Land (22)
-
-2 [Orzhova, the Church of Deals](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D) 4 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 8 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (17)
-
-4 [Wall of Shards](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShards%5D) 3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 4 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 3 [Pulse of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 3 [Terashi's Grasp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 
-
-##### Black (10)
-
-4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Hideous Laughter](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### Colorless (33)
-
-2 [Orzhova, the Church of Deals](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D) 4 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 8 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (14)
-
-4 [Wall of Shards](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShards%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 
-
-##### 3 (6)
-
-3 [Pulse of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 3 [Terashi's Grasp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 
-
-##### 4 (7)
-
-4 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 3 [Hideous Laughter](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### 6 (3)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 
-
-38 Cards 
-
-##### Common (27)
-
-8 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 3 [Terashi's Grasp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 
-
-##### Uncommon (17)
-
-2 [Orzhova, the Church of Deals](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D) 4 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 4 [Wall of Shards](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShards%5D) 4 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 3 [Hideous Laughter](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### Rare (16)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 3 [Pulse of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhova%2C+the+Church+of+Deals)
-
-[Deal Another Hand](https://web.archive.org/web/20061002000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhov+Basilica)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=False+Cure)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Journeyer%27s+Kite)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhov+Signet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beacon+of+Immortality)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhov+Signet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Orzhova, the Church of Deals";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orzhov Basilica";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wall of Shards";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beacon of Immortality";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"False Cure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Journeyer's Kite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orzhov Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Pulse of the Fields";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Terashi's Grasp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="double_life__build___wall_of_shards">
+<h2>Double Life 5 (Build 2 – Wall of Shards)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShards%5D">Wall of Shards</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D">Terashi's Grasp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D">Beacon of Immortality</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D">False Cure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D">Hideous Laughter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D">Pulse of the Fields</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D">Journeyer's Kite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D">Orzhov Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D">Orzhova, the Church of Deals</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D">Orzhov Basilica</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This last build of Double Life tries to abuse [Wall of Shards](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Shards) as both a blocker, and as a way to recur [Pulse of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Fields). It seeks to stall the game in a null-state until the combo of Beacon plus Cure can be drawn.
 
@@ -472,101 +325,55 @@ With all of these in mind, I decide to build off of the [Wall of Shards](https:/
 **Out**: 3 [Hideous Laughter](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter), 4 [Wall of Shards](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Shards)  
 **In**: 3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest), 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night%27s+Whisper)
 
-#### Double Life 6 (Combined)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (14)
-
-4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 3 [Terashi's Grasp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 
-
-##### Instant (9)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Pulse of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 
-
-##### Artifact (11)
-
-3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Enchantment (4)
-
-4 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Land (22)
-
-4 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 9 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (13)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 4 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 3 [Pulse of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 3 [Terashi's Grasp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 
-
-##### Black (14)
-
-4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 
-
-##### Colorless (33)
-
-4 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 9 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (14)
-
-3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 
-
-##### 3 (9)
-
-3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 3 [Pulse of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 3 [Terashi's Grasp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 
-
-##### 4 (4)
-
-4 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### 6 (3)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 
-
-38 Cards 
-
-##### Common (33)
-
-9 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 3 [Terashi's Grasp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 
-
-##### Uncommon (11)
-
-4 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 4 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 
-
-##### Rare (16)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 3 [Pulse of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhov+Basilica)
-
-[Deal Another Hand](https://web.archive.org/web/20061002000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Infest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pulse+of+the+Fields)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orzhov Basilica";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beacon of Immortality";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"False Cure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Infest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Journeyer's Kite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orzhov Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Pulse of the Fields";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Terashi's Grasp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="double_life__combined">
+<h2>Double Life 6 (Combined)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D">Infest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D">Night's Whisper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D">Terashi's Grasp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D">Beacon of Immortality</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D">False Cure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D">Pulse of the Fields</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D">Journeyer's Kite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D">Orzhov Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D">Orzhov Basilica</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Game 1: Tevesh\_Szat (Pro Tour Dredgeatog deck)**
 
@@ -597,101 +404,54 @@ All right – when your opponent would effectively have been discarding until tu
 **Out**: 3 [Terashi's Grasp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terashi%27s+Grasp), 4 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Basilica), 3 Plains, 3 [Pulse of the Fields](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Fields)  
 **In**: 3 Corrupt, 7 Swamp, 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeletal+Scrying)
 
-#### Double Life 7 – Black
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (14)
-
-3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 
-
-##### Instant (9)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### Artifact (11)
-
-3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Enchantment (4)
-
-4 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Land (22)
-
-6 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 16 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (7)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 4 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Black (20)
-
-3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### Colorless (33)
-
-6 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 16 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### 2 (14)
-
-3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 
-
-##### 3 (3)
-
-3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 
-
-##### 4 (4)
-
-4 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### 6 (6)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-38 Cards 
-
-##### Common (34)
-
-6 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 16 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 
-
-##### Uncommon (13)
-
-3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### Rare (13)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20061002000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Journeyer%27s+Kite)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Infest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skeletal+Scrying)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:13:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beacon of Immortality";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Corrupt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"False Cure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Infest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Journeyer's Kite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orzhov Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skeletal Scrying";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="double_life___black">
+<h2>Double Life 7 – Black</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D">Infest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D">Night's Whisper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D">Beacon of Immortality</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D">False Cure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D">Skeletal Scrying</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D">Journeyer's Kite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D">Orzhov Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Game 4: Armyless ([Firecat Blitz](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firecat+Blitz))**
 
@@ -724,101 +484,55 @@ I also put back in a single [Kirtar's Wrath](https://web.archive.org/web/2006100
 **Out**: 3 [Journeyer's Kite](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journeyer%27s+Kite), 4 [Sensei's Divining Top](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top), 1 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters)  
 **In**: 4 [Diabolic Tutor](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Tutor), 1 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kirtar%27s+Wrath), 3 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Basilica)
 
-#### Double Life 8
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (19)
-
-3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 1 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 
-
-##### Instant (9)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### Artifact (4)
-
-4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 
-
-##### Enchantment (3)
-
-3 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Land (25)
-
-3 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 6 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 16 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (7)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 
-
-##### Black (24)
-
-3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### Colorless (29)
-
-3 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 6 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 16 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### 2 (11)
-
-3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 
-
-##### 3 (3)
-
-3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 
-
-##### 4 (7)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### 6 (7)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 1 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 
-
-35 Cards 
-
-##### Common (34)
-
-6 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 16 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 
-
-##### Uncommon (19)
-
-3 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### Rare (7)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 1 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhov+Basilica)
-
-[Deal Another Hand](https://web.archive.org/web/20061002000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=False+Cure)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhov+Signet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orzhov Basilica";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beacon of Immortality";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Corrupt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"False Cure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Infest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kirtar's Wrath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orzhov Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skeletal Scrying";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="double_life_">
+<h2>Double Life 8</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D">Infest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D">Kirtar's Wrath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D">Night's Whisper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D">Beacon of Immortality</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D">False Cure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D">Skeletal Scrying</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D">Orzhov Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D">Orzhov Basilica</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Game 7: DaveB29 (Elves)**
 
@@ -831,101 +545,55 @@ This might go down as the world's quickest change, but I'm tired of losing to sp
 **Out**: 3 [Infest](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest)  
 **In**: 3 [Castigate](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate)
 
-#### Double Life 9
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (19)
-
-3 [Castigate](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 
-
-##### Instant (9)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### Artifact (4)
-
-4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 
-
-##### Enchantment (3)
-
-3 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Land (25)
-
-3 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 6 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 16 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (7)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 
-
-##### Black (21)
-
-3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### Multi colored (3)
-
-3 [Castigate](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 
-
-##### Colorless (29)
-
-3 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 6 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 16 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### 2 (14)
-
-3 [Castigate](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 
-
-##### 4 (7)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### 6 (7)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 1 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 
-
-35 Cards 
-
-##### Common (37)
-
-6 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 16 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Castigate](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 
-
-##### Uncommon (16)
-
-3 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### Rare (7)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 1 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhov+Basilica)
-
-[Deal Another Hand](https://web.archive.org/web/20061002000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=False+Cure)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diabolic+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beacon+of+Immortality)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Corrupt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diabolic+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=False+Cure)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orzhov Basilica";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beacon of Immortality";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Castigate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Corrupt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"False Cure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kirtar's Wrath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orzhov Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skeletal Scrying";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="double_life_">
+<h2>Double Life 9</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D">Castigate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D">Kirtar's Wrath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D">Night's Whisper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D">Beacon of Immortality</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D">False Cure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D">Skeletal Scrying</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D">Orzhov Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D">Orzhov Basilica</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Game 8: Age\_of\_Kings (B/G Masumaru Deck)**
 
@@ -948,97 +616,50 @@ I'm finding that A) I want more acceleration so I can combo off earlier, and B) 
 **Out**: 3 [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters), 3 [Orzhov Basilica](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Basilica), 1 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Signet)  
 **In**: 3 [Innocent Blood](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood), 4 [Wayfarer's Bauble](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble)
 
-#### Double Life 10
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (22)
-
-3 [Castigate](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Innocent Blood](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 1 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 
-
-##### Instant (9)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### Artifact (7)
-
-3 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Land (22)
-
-6 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 16 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (4)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 1 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 
-
-##### Black (24)
-
-3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 3 [Innocent Blood](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### Multi colored (3)
-
-3 [Castigate](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 
-
-##### Colorless (29)
-
-6 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 16 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-60 Cards 
-
-##### 1 (14)
-
-4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Innocent Blood](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### 2 (13)
-
-3 [Castigate](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 3 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 
-
-##### 4 (4)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### 6 (7)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 1 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 
-
-38 Cards 
-
-##### Common (43)
-
-6 [Plains](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 16 [Swamp](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Castigate](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 4 [Duress](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Innocent Blood](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 4 [Night's Whisper](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 3 [Orzhov Signet](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Uncommon (10)
-
-3 [Corrupt](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Skeletal Scrying](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### Rare (7)
-
-3 [Beacon of Immortality](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 3 [False Cure](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D) 1 [Kirtar's Wrath](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20061002000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Innocent+Blood)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diabolic+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=False+Cure)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beacon of Immortality";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Castigate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Corrupt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"False Cure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Innocent Blood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kirtar's Wrath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orzhov Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skeletal Scrying";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="double_life_">
+<h2>Double Life 10</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (22)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D">Castigate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D">Innocent Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D">Kirtar's Wrath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D">Night's Whisper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D">Beacon of Immortality</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalse%5D+%5BCure%5D">False Cure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D">Skeletal Scrying</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D">Orzhov Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Game 10: joeUCLApv ([Standstill](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill)/[Megrim](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim)/[Warped Devotion](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warped+Devotion))**
 

@@ -132,326 +132,169 @@ Next week: An alternate lifestyle.
 
 -j
 
-#### The Big Bewildering Boom
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Diligent Farmhand](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiligent%5D+%5BFarmhand%5D) 
-
-##### Sorcery (20)
-
-4 [Recoup](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 4 [Deep Reconnaissance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BReconnaissance%5D) 4 [Far Wanderings](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFar%5D+%5BWanderings%5D) 3 [Traumatize](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 3 [Crush of Wurms](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 2 [Time Stretch](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 
-
-##### Instant (8)
-
-4 [Moment's Peace](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 4 [Shaman's Trance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5BTrance%5D) 
-
-##### Artifact (4)
-
-4 [Catalyst Stone](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatalyst%5D+%5BStone%5D) 
-
-##### Land (24)
-
-12 [Forest](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Island](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Plains](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Blue (5)
-
-3 [Traumatize](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 2 [Time Stretch](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 
-
-##### Red (8)
-
-4 [Recoup](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 4 [Shaman's Trance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5BTrance%5D) 
-
-##### Green (19)
-
-4 [Diligent Farmhand](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiligent%5D+%5BFarmhand%5D) 4 [Moment's Peace](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 4 [Deep Reconnaissance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BReconnaissance%5D) 4 [Far Wanderings](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFar%5D+%5BWanderings%5D) 3 [Crush of Wurms](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 
-
-##### Colorless (28)
-
-12 [Forest](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Island](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Plains](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Catalyst Stone](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatalyst%5D+%5BStone%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Diligent Farmhand](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiligent%5D+%5BFarmhand%5D) 
-
-##### 2 (12)
-
-4 [Catalyst Stone](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatalyst%5D+%5BStone%5D) 4 [Moment's Peace](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 4 [Recoup](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 
-
-##### 3 (12)
-
-4 [Deep Reconnaissance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BReconnaissance%5D) 4 [Far Wanderings](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFar%5D+%5BWanderings%5D) 4 [Shaman's Trance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5BTrance%5D) 
-
-##### 5 (3)
-
-3 [Traumatize](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 
-
-##### 9 (3)
-
-3 [Crush of Wurms](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 
-
-##### 10 (2)
-
-2 [Time Stretch](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 
-
-36 Cards 
-
-##### Common (36)
-
-12 [Forest](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Island](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Plains](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Diligent Farmhand](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiligent%5D+%5BFarmhand%5D) 4 [Moment's Peace](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 4 [Far Wanderings](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFar%5D+%5BWanderings%5D) 
-
-##### Uncommon (8)
-
-4 [Recoup](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 4 [Deep Reconnaissance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BReconnaissance%5D) 
-
-##### Rare (16)
-
-4 [Catalyst Stone](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatalyst%5D+%5BStone%5D) 4 [Shaman's Trance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5BTrance%5D) 3 [Traumatize](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 3 [Crush of Wurms](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 2 [Time Stretch](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20020815000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deep+Reconnaissance)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Stretch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Diligent Farmhand";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Catalyst Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Moment's Peace";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Recoup";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Deep Reconnaissance";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Far Wanderings";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shaman's Trance";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Traumatize";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Crush of Wurms";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time Stretch";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-  
-
-#### Please Own Call of the Herd
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Birds of Paradise](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Quirion Elves](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BElves%5D) 4 [Quirion Explorer](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 4 [Cephalid Broker](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 
-
-##### Sorcery (4)
-
-4 [Traumatize](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 
-
-##### Instant (11)
-
-4 [Plagiarize](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagiarize%5D) 4 [Spelljack](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 3 [Shaman's Trance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5BTrance%5D) 
-
-##### Enchantment (3)
-
-3 [Planeswalker's Mischief](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaneswalker%5D+%5BMischief%5D) 
-
-##### Land (26)
-
-10 [Island](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Forest](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [City of Brass](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 2 [Shivan Oasis](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BOasis%5D) 
-
-60 Cards 
-
-##### Blue (19)
-
-4 [Cephalid Broker](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 4 [Plagiarize](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagiarize%5D) 4 [Traumatize](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 4 [Spelljack](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 3 [Planeswalker's Mischief](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaneswalker%5D+%5BMischief%5D) 
-
-##### Red (3)
-
-3 [Shaman's Trance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5BTrance%5D) 
-
-##### Green (12)
-
-4 [Birds of Paradise](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Quirion Elves](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BElves%5D) 4 [Quirion Explorer](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 
-
-##### Colorless (26)
-
-10 [Island](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Forest](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [City of Brass](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 2 [Shivan Oasis](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BOasis%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Birds of Paradise](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 
-
-##### 2 (8)
-
-4 [Quirion Elves](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BElves%5D) 4 [Quirion Explorer](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 
-
-##### 3 (6)
-
-3 [Shaman's Trance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5BTrance%5D) 3 [Planeswalker's Mischief](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaneswalker%5D+%5BMischief%5D) 
-
-##### 4 (8)
-
-4 [Cephalid Broker](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 4 [Plagiarize](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagiarize%5D) 
-
-##### 5 (4)
-
-4 [Traumatize](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 
-
-##### 6 (4)
-
-4 [Spelljack](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 
-
-34 Cards 
-
-##### Common (24)
-
-10 [Island](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Forest](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Quirion Elves](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BElves%5D) 4 [Quirion Explorer](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 
-
-##### Uncommon (6)
-
-2 [Shivan Oasis](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BOasis%5D) 4 [Cephalid Broker](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 
-
-##### Rare (30)
-
-4 [City of Brass](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Birds of Paradise](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Plagiarize](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagiarize%5D) 4 [Traumatize](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 4 [Spelljack](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 3 [Shaman's Trance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5BTrance%5D) 3 [Planeswalker's Mischief](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaneswalker%5D+%5BMischief%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20020815000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plagiarize)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Broker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Coast";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Shivan Oasis";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Quirion Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Quirion Explorer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cephalid Broker";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Plagiarize";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Traumatize";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Spelljack";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shaman's Trance";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Planeswalker's Mischief";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-  
-
-#### Mine, Mine, Mine!
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-4 [Birds of Paradise](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Quirion Explorer](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 2 [Scrivener](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrivener%5D) 
-
-##### Sorcery (6)
-
-4 [Rampant Growth](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Recoup](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 
-
-##### Instant (14)
-
-4 [Whispers of the Muse](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispers%5D+%5Bof%5D+%5Bthe%5D+%5BMuse%5D) 4 [Shaman's Trance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5BTrance%5D) 4 [Spelljack](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 2 [Harrow](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### Artifact (4)
-
-4 [Grinning Totem](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BTotem%5D) 
-
-##### Enchantment (2)
-
-2 [Planeswalker's Mischief](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaneswalker%5D+%5BMischief%5D) 
-
-##### Land (24)
-
-7 [Forest](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Island](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [City of Brass](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Shivan Oasis](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BOasis%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 
-
-60 Cards 
-
-##### Blue (12)
-
-2 [Scrivener](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrivener%5D) 4 [Whispers of the Muse](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispers%5D+%5Bof%5D+%5Bthe%5D+%5BMuse%5D) 4 [Spelljack](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 2 [Planeswalker's Mischief](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaneswalker%5D+%5BMischief%5D) 
-
-##### Red (6)
-
-4 [Shaman's Trance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5BTrance%5D) 2 [Recoup](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 
-
-##### Green (14)
-
-4 [Birds of Paradise](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Quirion Explorer](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 4 [Rampant Growth](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Harrow](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### Colorless (28)
-
-7 [Forest](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Island](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [City of Brass](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Shivan Oasis](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BOasis%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Grinning Totem](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BTotem%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Birds of Paradise](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Whispers of the Muse](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispers%5D+%5Bof%5D+%5Bthe%5D+%5BMuse%5D) 
-
-##### 2 (10)
-
-4 [Quirion Explorer](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 4 [Rampant Growth](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Recoup](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 
-
-##### 3 (8)
-
-4 [Shaman's Trance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5BTrance%5D) 2 [Harrow](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 2 [Planeswalker's Mischief](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaneswalker%5D+%5BMischief%5D) 
-
-##### 4 (4)
-
-4 [Grinning Totem](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BTotem%5D) 
-
-##### 5 (2)
-
-2 [Scrivener](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrivener%5D) 
-
-##### 6 (4)
-
-4 [Spelljack](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 
-
-36 Cards 
-
-##### Common (32)
-
-7 [Forest](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Island](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Quirion Explorer](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 2 [Scrivener](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrivener%5D) 4 [Whispers of the Muse](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispers%5D+%5Bof%5D+%5Bthe%5D+%5BMuse%5D) 4 [Rampant Growth](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 4 [Grinning Totem](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BTotem%5D) 2 [Harrow](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### Uncommon (6)
-
-4 [Shivan Oasis](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BOasis%5D) 2 [Recoup](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 
-
-##### Rare (22)
-
-4 [City of Brass](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Birds of Paradise](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Shaman's Trance](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5BTrance%5D) 4 [Spelljack](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 2 [Planeswalker's Mischief](https://web.archive.org/web/20020815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaneswalker%5D+%5BMischief%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20020815000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whispers+of+the+Muse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quirion+Explorer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grinning+Totem)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Shivan Oasis";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Coast";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Quirion Explorer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Scrivener";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Whispers of the Muse";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rampant Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shaman's Trance";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grinning Totem";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Spelljack";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Recoup";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Harrow";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Planeswalker's Mischief";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_big_bewildering_boom">
+<h2>The Big Bewildering Boom</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiligent%5D+%5BFarmhand%5D">Diligent Farmhand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D">Recoup</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BReconnaissance%5D">Deep Reconnaissance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFar%5D+%5BWanderings%5D">Far Wanderings</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D">Traumatize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D">Crush of Wurms</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D">Time Stretch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D">Moment's Peace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5BTrance%5D">Shaman's Trance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatalyst%5D+%5BStone%5D">Catalyst Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+
+<section class="archive-deck" data-deck id="please_own_call_of_the_herd">
+<h2>Please Own Call of the Herd</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BElves%5D">Quirion Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D">Quirion Explorer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D">Cephalid Broker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D">Traumatize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagiarize%5D">Plagiarize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D">Spelljack</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5BTrance%5D">Shaman's Trance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaneswalker%5D+%5BMischief%5D">Planeswalker's Mischief</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BOasis%5D">Shivan Oasis</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+
+<section class="archive-deck" data-deck id="mine_mine_mine">
+<h2>Mine, Mine, Mine!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D">Quirion Explorer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrivener%5D">Scrivener</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D">Recoup</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispers%5D+%5Bof%5D+%5Bthe%5D+%5BMuse%5D">Whispers of the Muse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5BTrance%5D">Shaman's Trance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D">Spelljack</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D">Harrow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BTotem%5D">Grinning Totem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaneswalker%5D+%5BMischief%5D">Planeswalker's Mischief</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BOasis%5D">Shivan Oasis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 *Jay may be reached at houseofcards@wizards.com.*

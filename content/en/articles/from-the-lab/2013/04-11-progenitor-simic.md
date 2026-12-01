@@ -133,91 +133,49 @@ Rather than accelerating into Progenitor Mimic like the Elf deck, I decided to c
 
 [Voidslime](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidslime) is another great control card for this deck. If you set aside the somewhat complex nature of rules text, [Voidslime](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidslime) basically says, "Counter target thing." It doesn't really matter what that thing is, you can probably counter it. [Genesis Wave](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave)? Countered. Progenitor Mimic's trigger? Countered. [Imperious Perfect](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperious+Perfect)'s activated ability? Countered. Unfortunately, mana abilities, like those of [Elvish Archdruid](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Archdruid) and [Priest of Titania](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Priest+of+Titania), don't use the stack and therefore can't be targeted with [Voidslime](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidslime), but pretty much anything else is just ripe for sliming. 
 
-#### Mimicontrol
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130411000000/http://magic.wizards.com/en/decklist/deck-list-52a7f20db525d5b861b62f9f3b97aa00.txt?n=Mimicontrol)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Sower of Temptation](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sower]+[of]+[Temptation]) 4 [Dungeon Geists](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dungeon]+[Geists]) 2 [Giant Oyster](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Giant]+[Oyster]) 4 [Clone](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clone]) 4 [Phyrexian Metamorph](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Metamorph]) 
-
-##### Instant (10)
-
-4 [Voidslime](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidslime]) 4 [Unsummon](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unsummon]) 2 [Mana Leak](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 
-
-##### Enchantment (4)
-
-4 [Followed Footsteps](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Followed]+[Footsteps]) 
-
-##### Land (24)
-
-4 [Breeding Pool](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Hinterland Harbor](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 10 [Island](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Forest](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-56 Cards 
-
-##### Blue (28)
-
-4 [Sower of Temptation](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sower]+[of]+[Temptation]) 4 [Dungeon Geists](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dungeon]+[Geists]) 2 [Giant Oyster](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Giant]+[Oyster]) 4 [Clone](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clone]) 4 [Phyrexian Metamorph](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Metamorph]) 4 [Followed Footsteps](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Followed]+[Footsteps]) 4 [Unsummon](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unsummon]) 2 [Mana Leak](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 
-
-##### Multi colored (4)
-
-4 [Voidslime](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidslime]) 
-
-##### Colorless (24)
-
-4 [Breeding Pool](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Hinterland Harbor](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 10 [Island](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Forest](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-56 Cards 
-
-##### 1 (4)
-
-4 [Unsummon](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unsummon]) 
-
-##### 2 (2)
-
-2 [Mana Leak](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 
-
-##### 3 (4)
-
-4 [Voidslime](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidslime]) 
-
-##### 4 (18)
-
-4 [Sower of Temptation](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sower]+[of]+[Temptation]) 4 [Dungeon Geists](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dungeon]+[Geists]) 2 [Giant Oyster](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Giant]+[Oyster]) 4 [Clone](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clone]) 4 [Phyrexian Metamorph](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Metamorph]) 
-
-##### 5 (4)
-
-4 [Followed Footsteps](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Followed]+[Footsteps]) 
-
-32 Cards 
-
-##### Common (24)
-
-10 [Island](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Forest](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Giant Oyster](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Giant]+[Oyster]) 4 [Unsummon](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unsummon]) 2 [Mana Leak](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 
-
-##### Rare (32)
-
-4 [Breeding Pool](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Hinterland Harbor](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 4 [Sower of Temptation](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sower]+[of]+[Temptation]) 4 [Dungeon Geists](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dungeon]+[Geists]) 4 [Clone](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clone]) 4 [Phyrexian Metamorph](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Metamorph]) 4 [Followed Footsteps](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Followed]+[Footsteps]) 4 [Voidslime](https://web.archive.org/web/20130411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidslime]) 
-
-56 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool) 
-
-[Deal Another Hand](https://web.archive.org/web/20130411000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unsummon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dungeon+Geists)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voidslime)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dungeon+Geists)
+<section class="archive-deck" data-deck id="mimicontrol">
+<h2>Mimicontrol</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sower]+[of]+[Temptation]">Sower of Temptation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dungeon]+[Geists]">Dungeon Geists</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Giant]+[Oyster]">Giant Oyster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clone]">Clone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Metamorph]">Phyrexian Metamorph</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidslime]">Voidslime</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unsummon]">Unsummon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]">Mana Leak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Followed]+[Footsteps]">Followed Footsteps</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]">Hinterland Harbor</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

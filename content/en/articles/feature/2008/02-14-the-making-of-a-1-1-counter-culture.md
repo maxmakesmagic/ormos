@@ -90,101 +90,54 @@ There are other offensive-minded, team-oriented creatures that induce disappoint
 
 I decided to include a number of mana-fetchers ([Sakura-Tribe Elder](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) and [Fertilid](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertilid)) because the deck can make use of any amount of mana, and then I added [Hunting Triad](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunting+Triad) which has two useful modes for this deck. The Elf Warriors can become Knights with [Mirror Entity](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity) (or, frankly, simply enormous), and the +1/+1 counters are a welcome addition to a lonely [Kinsbaile Cavalier](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Cavalier). You know who else likes token production, can become very large, very quickly, and just happens to be a Knight? That's right: "super-graft guy" [Juniper Order Ranger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juniper+Order+Ranger). Not only will he be a monster on offense with [Kinsbaile Cavalier](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Cavalier), but he helps out [Fertilid](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertilid) and makes [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitu-Ghazi%2C+the+City-Tree) twice as good.
 
-#### Knights of Vigor
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Fertilid](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertilid%5D) 3 [Mirror Entity](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 4 [Kinsbaile Cavalier](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKinsbaile%5D+%5BCavalier%5D) 3 [Chameleon Colossus](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 4 [Juniper Order Ranger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuniper%5D+%5BOrder%5D+%5BRanger%5D) 3 [Vigor](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 
-
-##### Sorcery (10)
-
-4 [Rampant Growth](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Sylvan Scrying](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 4 [Hunting Triad](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BTriad%5D) 
-
-##### Enchantment (1)
-
-1 [Doubling Season](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-##### Land (24)
-
-8 [Forest](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Selesnya Sanctuary](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 2 [Rustic Clachan](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRustic%5D+%5BClachan%5D) 2 [Llanowar Reborn](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 2 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 2 [Mutavault](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 
-
-60 Cards 
-
-##### White (7)
-
-3 [Mirror Entity](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 4 [Kinsbaile Cavalier](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKinsbaile%5D+%5BCavalier%5D) 
-
-##### Green (25)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Fertilid](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertilid%5D) 3 [Chameleon Colossus](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 3 [Vigor](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 4 [Rampant Growth](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Sylvan Scrying](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 4 [Hunting Triad](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BTriad%5D) 1 [Doubling Season](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-##### Multi colored (4)
-
-4 [Juniper Order Ranger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuniper%5D+%5BOrder%5D+%5BRanger%5D) 
-
-##### Colorless (24)
-
-8 [Forest](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Selesnya Sanctuary](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 2 [Rustic Clachan](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRustic%5D+%5BClachan%5D) 2 [Llanowar Reborn](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 2 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 2 [Mutavault](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 
-
-60 Cards 
-
-##### 2 (10)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Rampant Growth](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Sylvan Scrying](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 
-
-##### 3 (7)
-
-4 [Fertilid](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertilid%5D) 3 [Mirror Entity](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 
-
-##### 4 (11)
-
-4 [Kinsbaile Cavalier](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKinsbaile%5D+%5BCavalier%5D) 3 [Chameleon Colossus](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 4 [Hunting Triad](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BTriad%5D) 
-
-##### 5 (5)
-
-4 [Juniper Order Ranger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuniper%5D+%5BOrder%5D+%5BRanger%5D) 1 [Doubling Season](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-##### 6 (3)
-
-3 [Vigor](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 
-
-36 Cards 
-
-##### Common (25)
-
-8 [Forest](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Fertilid](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertilid%5D) 4 [Rampant Growth](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### Uncommon (17)
-
-3 [Selesnya Sanctuary](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 2 [Llanowar Reborn](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 2 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 4 [Juniper Order Ranger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuniper%5D+%5BOrder%5D+%5BRanger%5D) 2 [Sylvan Scrying](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 4 [Hunting Triad](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BTriad%5D) 
-
-##### Rare (18)
-
-2 [Rustic Clachan](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRustic%5D+%5BClachan%5D) 2 [Mutavault](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 3 [Mirror Entity](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 4 [Kinsbaile Cavalier](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKinsbaile%5D+%5BCavalier%5D) 3 [Chameleon Colossus](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 3 [Vigor](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 1 [Doubling Season](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20080214000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vigor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vigor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Scrying)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vitu-Ghazi%2C+the+City-Tree)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Reborn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunting+Triad)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rustic Clachan";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Reborn";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Vitu-Ghazi, the City-Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mutavault";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fertilid";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mirror Entity";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kinsbaile Cavalier";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Chameleon Colossus";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Juniper Order Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Vigor";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rampant Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sylvan Scrying";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunting Triad";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doubling Season";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="knights_of_vigor">
+<h2>Knights of Vigor</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertilid%5D">Fertilid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D">Mirror Entity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKinsbaile%5D+%5BCavalier%5D">Kinsbaile Cavalier</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D">Chameleon Colossus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuniper%5D+%5BOrder%5D+%5BRanger%5D">Juniper Order Ranger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D">Vigor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D">Sylvan Scrying</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BTriad%5D">Hunting Triad</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D">Doubling Season</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRustic%5D+%5BClachan%5D">Rustic Clachan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D">Llanowar Reborn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D">Vitu-Ghazi, the City-Tree</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D">Mutavault</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -200,101 +153,54 @@ The latest additions are [Immaculate Magistrate](https://web.archive.org/web/200
 
 In the interest of More Ideas and to hint at other ways to build such a deck, I included a [Balduvian Frostwaker](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balduvian+Frostwaker) and a [Spike Tiller](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Tiller). With a full complement of [Fertilid](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertilid)s fishing lands out of your deck, and some way to make your animated lands more robust combatants (like, say, [Vigor](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor)), you could soon find yourself with an overwhelming horde of 9/9 [Breeding Pool](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool)s.
 
-#### The Grafters
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (31)
-
-4 [Bloodline Shaman](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 4 [Rimewind Taskmage](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 3 [Simic Guildmage](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Sage of Fables](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 4 [Vigean Graftmage](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigean%5D+%5BGraftmage%5D) 2 [Fertilid](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertilid%5D) 1 [Balduvian Frostwaker](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BFrostwaker%5D) 3 [Immaculate Magistrate](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 1 [Cytoplast Manipulator](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 3 [Heidar, Rimewind Master](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeidar,%5D+%5BRimewind%5D+%5BMaster%5D) 1 [Spike Tiller](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BTiller%5D) 1 [Experiment Kraj](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BKraj%5D) 
-
-##### Artifact (2)
-
-2 [Evolution Vat](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BVat%5D) 
-
-##### Enchantment (3)
-
-3 [Pemmin's Aura](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 
-
-##### Land (24)
-
-12 [Snow-Covered Island](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 8 [Snow-Covered Forest](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 3 [Llanowar Reborn](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 1 [Scrying Sheets](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D) 
-
-60 Cards 
-
-##### Blue (20)
-
-4 [Rimewind Taskmage](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 4 [Sage of Fables](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 4 [Vigean Graftmage](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigean%5D+%5BGraftmage%5D) 1 [Balduvian Frostwaker](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BFrostwaker%5D) 1 [Cytoplast Manipulator](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 3 [Heidar, Rimewind Master](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeidar,%5D+%5BRimewind%5D+%5BMaster%5D) 3 [Pemmin's Aura](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 
-
-##### Green (10)
-
-4 [Bloodline Shaman](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 2 [Fertilid](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertilid%5D) 3 [Immaculate Magistrate](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 1 [Spike Tiller](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BTiller%5D) 
-
-##### Multi colored (4)
-
-3 [Simic Guildmage](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 1 [Experiment Kraj](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BKraj%5D) 
-
-##### Colorless (26)
-
-12 [Snow-Covered Island](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 8 [Snow-Covered Forest](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 3 [Llanowar Reborn](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 1 [Scrying Sheets](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D) 2 [Evolution Vat](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BVat%5D) 
-
-60 Cards 
-
-##### 2 (11)
-
-4 [Bloodline Shaman](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 4 [Rimewind Taskmage](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 3 [Simic Guildmage](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 
-
-##### 3 (16)
-
-4 [Sage of Fables](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 4 [Vigean Graftmage](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigean%5D+%5BGraftmage%5D) 2 [Fertilid](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertilid%5D) 1 [Balduvian Frostwaker](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BFrostwaker%5D) 3 [Pemmin's Aura](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 2 [Evolution Vat](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BVat%5D) 
-
-##### 4 (4)
-
-3 [Immaculate Magistrate](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 1 [Cytoplast Manipulator](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 
-
-##### 5 (4)
-
-3 [Heidar, Rimewind Master](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeidar,%5D+%5BRimewind%5D+%5BMaster%5D) 1 [Spike Tiller](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BTiller%5D) 
-
-##### 6 (1)
-
-1 [Experiment Kraj](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BKraj%5D) 
-
-36 Cards 
-
-##### Common (30)
-
-12 [Snow-Covered Island](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 8 [Snow-Covered Forest](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 4 [Rimewind Taskmage](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 4 [Vigean Graftmage](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigean%5D+%5BGraftmage%5D) 2 [Fertilid](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertilid%5D) 
-
-##### Uncommon (18)
-
-3 [Llanowar Reborn](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 4 [Bloodline Shaman](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 3 [Simic Guildmage](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Sage of Fables](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 1 [Balduvian Frostwaker](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BFrostwaker%5D) 3 [Pemmin's Aura](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 
-
-##### Rare (12)
-
-1 [Scrying Sheets](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D) 3 [Immaculate Magistrate](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 1 [Cytoplast Manipulator](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 3 [Heidar, Rimewind Master](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeidar,%5D+%5BRimewind%5D+%5BMaster%5D) 1 [Spike Tiller](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BTiller%5D) 1 [Experiment Kraj](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BKraj%5D) 2 [Evolution Vat](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BVat%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-
-[Deal Another Hand](https://web.archive.org/web/20080214000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fertilid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodline+Shaman)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cytoplast+Manipulator)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vigean+Graftmage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Immaculate+Magistrate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Reborn";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Scrying Sheets";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bloodline Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rimewind Taskmage";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Simic Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sage of Fables";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Vigean Graftmage";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fertilid";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Balduvian Frostwaker";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Immaculate Magistrate";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Cytoplast Manipulator";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Heidar, Rimewind Master";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spike Tiller";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Experiment Kraj";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Pemmin's Aura";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Evolution Vat";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_grafters">
+<h2>The Grafters</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D">Bloodline Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D">Rimewind Taskmage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D">Simic Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D">Sage of Fables</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigean%5D+%5BGraftmage%5D">Vigean Graftmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertilid%5D">Fertilid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BFrostwaker%5D">Balduvian Frostwaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D">Immaculate Magistrate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D">Cytoplast Manipulator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeidar,%5D+%5BRimewind%5D+%5BMaster%5D">Heidar, Rimewind Master</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BTiller%5D">Spike Tiller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BKraj%5D">Experiment Kraj</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BVat%5D">Evolution Vat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D">Pemmin's Aura</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D">Snow-Covered Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D">Snow-Covered Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D">Llanowar Reborn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D">Scrying Sheets</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -304,109 +210,51 @@ a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:
 
 The deck is heavy on Constructs. Besides the two I mentioned, I also included [Phyrexian Ironfoot](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Ironfoot), [Mindless Automaton](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindless+Automaton), the mana-ramping [Millikin](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millikin), and a single [Pentavus](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus). They don't all have +1/+1 counters, but that can be remedied with [Power Conduit](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit) (or, if you prefer, [Energy Chamber](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Energy+Chamber)). I went with the Conduit because it can put counters on the non-artifact creatures. Of course, [Power Conduit](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit) doesn't generate any counters, it can only transfer them from one permanent to another. To keep the counters flowing, the deck has a full set of both [Mirrodin's Core](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core) and [Coalition Relic](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Relic). Each of those cards can produce one counter a turn, which can then be used to put +1/+1 counters on your creatures or, better yet, charge counters on either [Riptide Replicator](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Replicator) or [Door of Destinies](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+of+Destinies). It's a shame I couldn't squeeze some [Vigor](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor)s in here:
 
-#### The Humans Are Dead
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Epochrasite](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpochrasite%5D) 4 [Millikin](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMillikin%5D) 4 [Phyrexian Ironfoot](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BIronfoot%5D) 4 [Mindless Automaton](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindless%5D+%5BAutomaton%5D) 1 [Bramblewood Paragon](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 1 [Rage Forger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BForger%5D) 1 [Sage of Fables](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 1 [Cenn's Tactician](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BTactician%5D) 1 [Oona's Blackguard](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BBlackguard%5D) 3 [Triskelion](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 1 [Pentavus](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 
-
-##### Artifact (11)
-
-4 [Power Conduit](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 4 [Coalition Relic](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 2 [Door of Destinies](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoor%5D+%5Bof%5D+%5BDestinies%5D) 1 [Riptide Replicator](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-##### Land (24)
-
-12 [Snow-Covered Island](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 4 [Llanowar Reborn](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 4 [Mirrodin's Core](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 3 [Vivid Creek](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 1 [Academy Ruins](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 
-
-60 Cards 
-
-##### White (1)
-
-1 [Cenn's Tactician](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BTactician%5D) 
-
-##### Blue (1)
-
-1 [Sage of Fables](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 
-
-##### Black (1)
-
-1 [Oona's Blackguard](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BBlackguard%5D) 
-
-##### Red (1)
-
-1 [Rage Forger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BForger%5D) 
-
-##### Green (1)
-
-1 [Bramblewood Paragon](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 
-
-##### Colorless (55)
-
-12 [Snow-Covered Island](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 4 [Llanowar Reborn](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 4 [Mirrodin's Core](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 3 [Vivid Creek](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 1 [Academy Ruins](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 4 [Epochrasite](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpochrasite%5D) 4 [Millikin](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMillikin%5D) 4 [Phyrexian Ironfoot](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BIronfoot%5D) 4 [Mindless Automaton](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindless%5D+%5BAutomaton%5D) 3 [Triskelion](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 1 [Pentavus](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 4 [Power Conduit](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 4 [Coalition Relic](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 2 [Door of Destinies](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoor%5D+%5Bof%5D+%5BDestinies%5D) 1 [Riptide Replicator](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-60 Cards 
-
-##### 1 (1)
-
-1 [Cenn's Tactician](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BTactician%5D) 
-
-##### 2 (14)
-
-4 [Epochrasite](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpochrasite%5D) 4 [Millikin](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMillikin%5D) 1 [Bramblewood Paragon](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 1 [Oona's Blackguard](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BBlackguard%5D) 4 [Power Conduit](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 
-
-##### 3 (10)
-
-4 [Phyrexian Ironfoot](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BIronfoot%5D) 1 [Rage Forger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BForger%5D) 1 [Sage of Fables](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 4 [Coalition Relic](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 
-
-##### 4 (7)
-
-4 [Mindless Automaton](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindless%5D+%5BAutomaton%5D) 2 [Door of Destinies](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoor%5D+%5Bof%5D+%5BDestinies%5D) 1 [Riptide Replicator](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-##### 6 (3)
-
-3 [Triskelion](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 
-
-##### 7 (1)
-
-1 [Pentavus](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 
-
-36 Cards 
-
-##### Common (12)
-
-12 [Snow-Covered Island](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 
-
-##### Uncommon (28)
-
-4 [Llanowar Reborn](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 4 [Mirrodin's Core](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 3 [Vivid Creek](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 4 [Millikin](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMillikin%5D) 4 [Phyrexian Ironfoot](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BIronfoot%5D) 1 [Bramblewood Paragon](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 1 [Rage Forger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BForger%5D) 1 [Sage of Fables](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 1 [Cenn's Tactician](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BTactician%5D) 1 [Oona's Blackguard](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BBlackguard%5D) 4 [Power Conduit](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 
-
-##### Rare (20)
-
-1 [Academy Ruins](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 4 [Epochrasite](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpochrasite%5D) 4 [Mindless Automaton](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindless%5D+%5BAutomaton%5D) 3 [Triskelion](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 1 [Pentavus](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 4 [Coalition Relic](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 2 [Door of Destinies](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoor%5D+%5Bof%5D+%5BDestinies%5D) 1 [Riptide Replicator](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-
-[Deal Another Hand](https://web.archive.org/web/20080214000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Millikin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Creek)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Reborn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Creek)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Creek)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Reborn";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Creek";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Academy Ruins";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Epochrasite";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Millikin";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Phyrexian Ironfoot";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mindless Automaton";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Bramblewood Paragon";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Rage Forger";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sage of Fables";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cenn's Tactician";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oona's Blackguard";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Triskelion";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pentavus";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Power Conduit";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Coalition Relic";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Door of Destinies";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Riptide Replicator";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_humans_are_dead">
+<h2>The Humans Are Dead</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpochrasite%5D">Epochrasite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMillikin%5D">Millikin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BIronfoot%5D">Phyrexian Ironfoot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindless%5D+%5BAutomaton%5D">Mindless Automaton</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D">Bramblewood Paragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BForger%5D">Rage Forger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D">Sage of Fables</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BTactician%5D">Cenn's Tactician</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BBlackguard%5D">Oona's Blackguard</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D">Triskelion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D">Pentavus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D">Power Conduit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D">Coalition Relic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoor%5D+%5Bof%5D+%5BDestinies%5D">Door of Destinies</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D">Riptide Replicator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D">Snow-Covered Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D">Llanowar Reborn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D">Vivid Creek</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D">Academy Ruins</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Vim/Vigor
 
@@ -418,101 +266,53 @@ Don't forget, as I did recently, that kinship is optional. You "may" look at the
 
 The deck was already pretty Shaman-heavy before I added the no-brainers ([Flamekin Harbinger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamekin+Harbinger) ([Vigor](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor)s five-through-eight) and [Smokebraider](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider)), so I decided to add a set of [Rage Forger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rage+Forger)s as well. Here's the final deck.
 
-#### Vigor Eight
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-4 [Martyr of Ashes](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BAshes%5D) 4 [Flamekin Harbinger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Smokebraider](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 3 [Ashling the Pilgrim](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshling%5D+%5Bthe%5D+%5BPilgrim%5D) 4 [Fertilid](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertilid%5D) 4 [Rage Forger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BForger%5D) 1 [Stingmoggie](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingmoggie%5D) 3 [Pyroclast Consul](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclast%5D+%5BConsul%5D) 4 [Vigor](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 1 [Hostility](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-##### Sorcery (5)
-
-3 [Molten Disaster](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 2 [Primal Command](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BCommand%5D) 
-
-##### Instant (1)
-
-1 [Wrap in Vigor](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrap%5D+%5Bin%5D+%5BVigor%5D) 
-
-##### Land (24)
-
-11 [Mountain](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Primal Beyond](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBeyond%5D) 2 [Llanowar Reborn](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 
-
-62 Cards 
-
-##### Red (27)
-
-4 [Martyr of Ashes](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BAshes%5D) 4 [Flamekin Harbinger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Smokebraider](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 3 [Ashling the Pilgrim](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshling%5D+%5Bthe%5D+%5BPilgrim%5D) 4 [Rage Forger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BForger%5D) 1 [Stingmoggie](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingmoggie%5D) 3 [Pyroclast Consul](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclast%5D+%5BConsul%5D) 1 [Hostility](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 3 [Molten Disaster](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 
-
-##### Green (11)
-
-4 [Fertilid](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertilid%5D) 4 [Vigor](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 2 [Primal Command](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BCommand%5D) 1 [Wrap in Vigor](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrap%5D+%5Bin%5D+%5BVigor%5D) 
-
-##### Colorless (24)
-
-11 [Mountain](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Primal Beyond](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBeyond%5D) 2 [Llanowar Reborn](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 
-
-62 Cards 
-
-##### 1 (8)
-
-4 [Martyr of Ashes](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BAshes%5D) 4 [Flamekin Harbinger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 
-
-##### 2 (11)
-
-4 [Smokebraider](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 3 [Ashling the Pilgrim](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshling%5D+%5Bthe%5D+%5BPilgrim%5D) 3 [Molten Disaster](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 1 [Wrap in Vigor](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrap%5D+%5Bin%5D+%5BVigor%5D) 
-
-##### 3 (8)
-
-4 [Fertilid](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertilid%5D) 4 [Rage Forger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BForger%5D) 
-
-##### 4 (1)
-
-1 [Stingmoggie](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingmoggie%5D) 
-
-##### 5 (5)
-
-3 [Pyroclast Consul](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclast%5D+%5BConsul%5D) 2 [Primal Command](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BCommand%5D) 
-
-##### 6 (5)
-
-4 [Vigor](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 1 [Hostility](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 
-
-38 Cards 
-
-##### Common (32)
-
-11 [Mountain](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Martyr of Ashes](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BAshes%5D) 4 [Smokebraider](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D) 4 [Fertilid](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertilid%5D) 1 [Stingmoggie](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingmoggie%5D) 1 [Wrap in Vigor](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrap%5D+%5Bin%5D+%5BVigor%5D) 
-
-##### Uncommon (13)
-
-2 [Llanowar Reborn](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 4 [Flamekin Harbinger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Rage Forger](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BForger%5D) 3 [Pyroclast Consul](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclast%5D+%5BConsul%5D) 
-
-##### Rare (17)
-
-4 [Primal Beyond](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBeyond%5D) 3 [Ashling the Pilgrim](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshling%5D+%5Bthe%5D+%5BPilgrim%5D) 4 [Vigor](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D) 1 [Hostility](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 3 [Molten Disaster](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 2 [Primal Command](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BCommand%5D) 
-
-62 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20080214000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Molten+Disaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stingmoggie)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rage+Forger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wrap+in+Vigor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamekin+Harbinger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashling+the+Pilgrim)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Primal Beyond";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Reborn";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Martyr of Ashes";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Flamekin Harbinger";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Smokebraider";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ashling the Pilgrim";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fertilid";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Rage Forger";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Stingmoggie";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Pyroclast Consul";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Vigor";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Molten Disaster";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Primal Command";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wrap in Vigor";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="vigor_eight">
+<h2>Vigor Eight</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (62)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BAshes%5D">Martyr of Ashes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D">Flamekin Harbinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokebraider%5D">Smokebraider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshling%5D+%5Bthe%5D+%5BPilgrim%5D">Ashling the Pilgrim</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertilid%5D">Fertilid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BForger%5D">Rage Forger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingmoggie%5D">Stingmoggie</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclast%5D+%5BConsul%5D">Pyroclast Consul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D">Vigor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D">Molten Disaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BCommand%5D">Primal Command</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrap%5D+%5Bin%5D+%5BVigor%5D">Wrap in Vigor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBeyond%5D">Primal Beyond</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D">Llanowar Reborn</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until next time, join the +1/+1 counter culture!
 

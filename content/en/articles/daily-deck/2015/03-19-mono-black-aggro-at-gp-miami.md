@@ -79,88 +79,60 @@ I'm interested in the contrast of [Thoughtseize](https://web.archive.org/web/201
 
 This is a good example of how a card's value can differ depending on how fast you plan to play the game. Keep in mind that against faster Mono-Red decks, these quickly change into [Pharika's Cure](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%27s+Cure)s.
 
-#### Tomoharu Saito's Mono-Black Aggro—GP Miami
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150319000000/http://magic.wizards.com/en/decklist/deck-list-af5adeb113d6adb5b2449e05f429d572?n=Tomoharu%20Saito%27s%20Mono-Black%20Aggro%E2%80%94GP%20Miami)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Bloodsoaked Champion](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 4 [Mardu Shadowspear](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BShadowspear%5D) 4 [Tormented Hero](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D) 4 [Gnarled Scarhide](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BScarhide%5D) 4 [Pain Seer](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BSeer%5D) 4 [Mardu Strike Leader](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BStrike%5D+%5BLeader%5D) 
-
-##### Sorcery (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Instant (11)
-
-4 [Bile Blight](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D) 4 [Hero's Downfall](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 3 [Murderous Cut](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 
-
-##### Land (21)
-
-13 [Swamp](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Polluted Delta](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Herald of Torment](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 3 [Diplomacy of the Wastes](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiplomacy%5D+%5Bof%5D+%5Bthe%5D+%5BWastes%5D) 2 [Pharika's Cure](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BCure%5D) 2 [Ulcerate](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlcerate%5D) 2 [Dark Betrayal](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBetrayal%5D) 1 [Merciless Executioner](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerciless%5D+%5BExecutioner%5D) 1 [Festergloom](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestergloom%5D) 
-
-##### Black (54)
-
-4 [Bloodsoaked Champion](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 4 [Mardu Shadowspear](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BShadowspear%5D) 4 [Tormented Hero](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D) 4 [Gnarled Scarhide](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BScarhide%5D) 4 [Pain Seer](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BSeer%5D) 4 [Mardu Strike Leader](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BStrike%5D+%5BLeader%5D) 4 [Thoughtseize](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 4 [Bile Blight](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D) 4 [Hero's Downfall](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 3 [Murderous Cut](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 4 [Herald of Torment](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 3 [Diplomacy of the Wastes](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiplomacy%5D+%5Bof%5D+%5Bthe%5D+%5BWastes%5D) 2 [Pharika's Cure](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BCure%5D) 2 [Ulcerate](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlcerate%5D) 2 [Dark Betrayal](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBetrayal%5D) 1 [Merciless Executioner](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerciless%5D+%5BExecutioner%5D) 1 [Festergloom](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestergloom%5D) 
-
-##### Colorless (21)
-
-13 [Swamp](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Polluted Delta](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 
-
-75 Cards 
-
-##### 1 (24)
-
-4 [Bloodsoaked Champion](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 4 [Mardu Shadowspear](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BShadowspear%5D) 4 [Tormented Hero](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D) 4 [Gnarled Scarhide](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BScarhide%5D) 4 [Thoughtseize](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 2 [Ulcerate](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlcerate%5D) 2 [Dark Betrayal](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBetrayal%5D) 
-
-##### 2 (10)
-
-4 [Pain Seer](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BSeer%5D) 4 [Bile Blight](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D) 2 [Pharika's Cure](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BCure%5D) 
-
-##### 3 (17)
-
-4 [Mardu Strike Leader](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BStrike%5D+%5BLeader%5D) 4 [Hero's Downfall](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 4 [Herald of Torment](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 3 [Diplomacy of the Wastes](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiplomacy%5D+%5Bof%5D+%5Bthe%5D+%5BWastes%5D) 1 [Merciless Executioner](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerciless%5D+%5BExecutioner%5D) 1 [Festergloom](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestergloom%5D) 
-
-##### 5 (3)
-
-3 [Murderous Cut](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 
-
-54 Cards 
-
-##### Common (16)
-
-13 [Swamp](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Pharika's Cure](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BCure%5D) 1 [Festergloom](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestergloom%5D) 
-
-##### Uncommon (27)
-
-4 [Mardu Shadowspear](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BShadowspear%5D) 4 [Tormented Hero](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D) 4 [Gnarled Scarhide](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BScarhide%5D) 4 [Bile Blight](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D) 3 [Murderous Cut](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 3 [Diplomacy of the Wastes](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiplomacy%5D+%5Bof%5D+%5Bthe%5D+%5BWastes%5D) 2 [Ulcerate](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlcerate%5D) 2 [Dark Betrayal](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBetrayal%5D) 1 [Merciless Executioner](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerciless%5D+%5BExecutioner%5D) 
-
-##### Rare (32)
-
-4 [Polluted Delta](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Bloodsoaked Champion](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 4 [Pain Seer](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BSeer%5D) 4 [Mardu Strike Leader](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BStrike%5D+%5BLeader%5D) 4 [Thoughtseize](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 4 [Hero's Downfall](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 4 [Herald of Torment](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20150319000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gnarled+Scarhide)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murderous+Cut)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mardu+Strike+Leader)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodsoaked+Champion)
+<section class="archive-deck" data-deck id="tomoharu_saitos_mono-black_aggrogp_miami">
+<h2>Tomoharu Saito's Mono-Black Aggro—GP Miami</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D">Bloodsoaked Champion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BShadowspear%5D">Mardu Shadowspear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D">Tormented Hero</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BScarhide%5D">Gnarled Scarhide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BSeer%5D">Pain Seer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BStrike%5D+%5BLeader%5D">Mardu Strike Leader</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D">Bile Blight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D">Murderous Cut</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D">Herald of Torment</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiplomacy%5D+%5Bof%5D+%5Bthe%5D+%5BWastes%5D">Diplomacy of the Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BCure%5D">Pharika's Cure</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlcerate%5D">Ulcerate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBetrayal%5D">Dark Betrayal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerciless%5D+%5BExecutioner%5D">Merciless Executioner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestergloom%5D">Festergloom</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

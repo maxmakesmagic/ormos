@@ -119,98 +119,53 @@ En esta ocasión la fortuna sonríe a nuestro protagonista en forma de [Flamebla
 
 [Cudgel Troll](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cudgel+Troll) encabeza un sobre lleno de criaturas de calidad para la baraja de David, a reseñar los dos [Garruk's Companion](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Companion) que ha obtenido, sobre todo el último. Fling parece que no hará malas migas con [Carnage Wurm](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Wurm). Tras ser preguntado sobre qué resultado espera conseguir su respuesta es: "3-0 facilito". Aquí tenéis cómo queda el mazo:
 
-#### David García Copete - Booster Draft M12
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Blood Ogre](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BOgre%5D) 1 [Carnage Wurm](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BWurm%5D) 1 [Cudgel Troll](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCudgel%5D+%5BTroll%5D) 1 [Dungrove Elder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungrove%5D+%5BElder%5D) 1 [Elvish Archdruid](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 1 [Flameblast Dragon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameblast%5D+%5BDragon%5D) 4 [Garruk's Companion](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BCompanion%5D) 1 [Giant Spider](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSpider%5D) 2 [Llanowar Elves](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Lurking Crocodile](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BCrocodile%5D) 1 [Vastwood Gorger](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVastwood%5D+%5BGorger%5D) 1 [Volcanic Dragon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BDragon%5D) 
-
-##### Sorcery (2)
-
-1 [Fireball](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 1 [Rampant Growth](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### Instant (5)
-
-1 [Chandra's Outrage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BOutrage%5D) 1 [Fling](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D) 1 [Slaughter Cry](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BCry%5D) 2 [Titanic Growth](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitanic%5D+%5BGrowth%5D) 
-
-##### Land (17)
-
-11 [Forest](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### Red (7)
-
-1 [Blood Ogre](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BOgre%5D) 1 [Flameblast Dragon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameblast%5D+%5BDragon%5D) 1 [Volcanic Dragon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BDragon%5D) 1 [Chandra's Outrage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BOutrage%5D) 1 [Fireball](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 1 [Fling](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D) 1 [Slaughter Cry](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BCry%5D) 
-
-##### Green (16)
-
-1 [Carnage Wurm](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BWurm%5D) 1 [Cudgel Troll](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCudgel%5D+%5BTroll%5D) 1 [Dungrove Elder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungrove%5D+%5BElder%5D) 1 [Elvish Archdruid](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 4 [Garruk's Companion](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BCompanion%5D) 1 [Giant Spider](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSpider%5D) 2 [Llanowar Elves](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Lurking Crocodile](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BCrocodile%5D) 1 [Vastwood Gorger](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVastwood%5D+%5BGorger%5D) 1 [Rampant Growth](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Titanic Growth](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitanic%5D+%5BGrowth%5D) 
-
-##### Colorless (17)
-
-11 [Forest](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-2 [Llanowar Elves](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Fireball](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### 2 (8)
-
-4 [Garruk's Companion](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BCompanion%5D) 1 [Fling](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D) 1 [Rampant Growth](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Titanic Growth](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitanic%5D+%5BGrowth%5D) 
-
-##### 3 (5)
-
-1 [Blood Ogre](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BOgre%5D) 1 [Dungrove Elder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungrove%5D+%5BElder%5D) 1 [Elvish Archdruid](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 1 [Lurking Crocodile](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BCrocodile%5D) 1 [Slaughter Cry](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BCry%5D) 
-
-##### 4 (3)
-
-1 [Cudgel Troll](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCudgel%5D+%5BTroll%5D) 1 [Giant Spider](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSpider%5D) 1 [Chandra's Outrage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BOutrage%5D) 
-
-##### 6 (3)
-
-1 [Flameblast Dragon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameblast%5D+%5BDragon%5D) 1 [Vastwood Gorger](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVastwood%5D+%5BGorger%5D) 1 [Volcanic Dragon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BDragon%5D) 
-
-##### 7 (1)
-
-1 [Carnage Wurm](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BWurm%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-11 [Forest](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Blood Ogre](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BOgre%5D) 4 [Garruk's Companion](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BCompanion%5D) 1 [Giant Spider](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSpider%5D) 2 [Llanowar Elves](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Lurking Crocodile](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BCrocodile%5D) 1 [Vastwood Gorger](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVastwood%5D+%5BGorger%5D) 1 [Chandra's Outrage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BOutrage%5D) 1 [Fling](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D) 1 [Rampant Growth](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 1 [Slaughter Cry](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BCry%5D) 2 [Titanic Growth](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitanic%5D+%5BGrowth%5D) 
-
-##### Uncommon (4)
-
-1 [Carnage Wurm](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BWurm%5D) 1 [Cudgel Troll](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCudgel%5D+%5BTroll%5D) 1 [Volcanic Dragon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BDragon%5D) 1 [Fireball](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### Rare (3)
-
-1 [Dungrove Elder](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungrove%5D+%5BElder%5D) 1 [Elvish Archdruid](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 1 [Flameblast Dragon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameblast%5D+%5BDragon%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20110813000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk%27s+Companion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Archdruid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rampant+Growth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Carnage+Wurm)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Blood Ogre";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Carnage Wurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cudgel Troll";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dungrove Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Archdruid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Flameblast Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Garruk's Companion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Spider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lurking Crocodile";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vastwood Gorger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Chandra's Outrage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fireball";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Fling";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rampant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Slaughter Cry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Titanic Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}}
+<section class="archive-deck" data-deck id="david_garca_copete_-_booster_draft_m">
+<h2>David García Copete - Booster Draft M12</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BOgre%5D">Blood Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BWurm%5D">Carnage Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCudgel%5D+%5BTroll%5D">Cudgel Troll</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungrove%5D+%5BElder%5D">Dungrove Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D">Elvish Archdruid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameblast%5D+%5BDragon%5D">Flameblast Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BCompanion%5D">Garruk's Companion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSpider%5D">Giant Spider</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BCrocodile%5D">Lurking Crocodile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVastwood%5D+%5BGorger%5D">Vastwood Gorger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BDragon%5D">Volcanic Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D">Fireball</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BOutrage%5D">Chandra's Outrage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D">Fling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BCry%5D">Slaughter Cry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitanic%5D+%5BGrowth%5D">Titanic Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

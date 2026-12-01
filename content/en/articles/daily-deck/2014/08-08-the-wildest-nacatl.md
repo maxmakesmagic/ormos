@@ -68,100 +68,65 @@ One of the more interesting things about this deck is its ability to get combo k
 
 Check out all of [the coverage from Pro Tour *Magic 2015* here](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events)!
 
-#### Pat Cox's Naya Beatdown
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140808000000/http://magic.wizards.com/en/decklist/deck-list-3d96358c670b795f3f2ea05c35d0f3f5.txt?n=Pat%20Cox%27s%20Naya%20Beatdown)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Ajani, Caller of the Pride](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%252C%2BCaller%2Bof%2Bthe%2BPride)
-
-##### Creature (26)
-
-4 [Soldier of the Pantheon](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soldier%2Bof%2Bthe%2BPantheon)4 [Dryad Militant](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dryad%2BMilitant)4 [Voice of Resurgence](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voice%2Bof%2BResurgence)4 [Fleecemane Lion](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fleecemane%2BLion)2 [Precinct Captain](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Precinct%2BCaptain)4 [Boros Reckoner](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BReckoner)4 [Ghor-Clan Rampager](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghor-Clan%2BRampager)
-
-##### Instant (9)
-
-4 [Brave the Elements](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brave%2Bthe%2BElements)4 [Selesnya Charm](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selesnya%2BCharm)1 [Boros Charm](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BCharm)
-
-##### Land (22)
-
-4 [Sacred Foundry](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sacred%2BFoundry)4 [Temple Garden](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)4 [Stomping Ground](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)4 [Temple of Plenty](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BPlenty)4 [Mana Confluence](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)2 [Battlefield Forge](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Battlefield%2BForge)
-
-60 Cards
-
-##### Sideboard (15)
-
-3 [Boros Charm](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BCharm)1 [Back to Nature](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Back%2Bto%2BNature)2 [Mizzium Mortars](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)1 [Xenagos, the Reveler](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)1 [Ajani Steadfast](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2BSteadfast)3 [Setessan Tactics](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Setessan%2BTactics)2 [Banisher Priest](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banisher%2BPriest)2 [Advent of the Wurm](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Advent%2Bof%2Bthe%2BWurm)
-
-##### White (16)
-
-4 [Soldier of the Pantheon](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soldier%2Bof%2Bthe%2BPantheon)2 [Precinct Captain](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Precinct%2BCaptain)4 [Brave the Elements](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brave%2Bthe%2BElements)3 [Ajani, Caller of the Pride](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%252C%2BCaller%2Bof%2Bthe%2BPride)1 [Ajani Steadfast](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2BSteadfast)2 [Banisher Priest](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banisher%2BPriest)
-
-##### Red (2)
-
-2 [Mizzium Mortars](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)
-
-##### Green (4)
-
-1 [Back to Nature](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Back%2Bto%2BNature)3 [Setessan Tactics](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Setessan%2BTactics)
-
-##### Multi colored (31)
-
-4 [Dryad Militant](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dryad%2BMilitant)4 [Voice of Resurgence](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voice%2Bof%2BResurgence)4 [Fleecemane Lion](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fleecemane%2BLion)4 [Boros Reckoner](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BReckoner)4 [Ghor-Clan Rampager](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghor-Clan%2BRampager)4 [Selesnya Charm](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selesnya%2BCharm)4 [Boros Charm](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BCharm)1 [Xenagos, the Reveler](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)2 [Advent of the Wurm](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Advent%2Bof%2Bthe%2BWurm)
-
-##### Colorless (22)
-
-4 [Sacred Foundry](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sacred%2BFoundry)4 [Temple Garden](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)4 [Stomping Ground](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)4 [Temple of Plenty](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BPlenty)4 [Mana Confluence](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)2 [Battlefield Forge](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Battlefield%2BForge)
-
-75 Cards
-
-##### 1 (12)
-
-4 [Soldier of the Pantheon](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soldier%2Bof%2Bthe%2BPantheon)4 [Dryad Militant](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dryad%2BMilitant)4 [Brave the Elements](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brave%2Bthe%2BElements)
-
-##### 2 (24)
-
-4 [Voice of Resurgence](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voice%2Bof%2BResurgence)4 [Fleecemane Lion](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fleecemane%2BLion)2 [Precinct Captain](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Precinct%2BCaptain)4 [Selesnya Charm](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selesnya%2BCharm)4 [Boros Charm](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BCharm)1 [Back to Nature](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Back%2Bto%2BNature)2 [Mizzium Mortars](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)3 [Setessan Tactics](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Setessan%2BTactics)
-
-##### 3 (9)
-
-4 [Boros Reckoner](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BReckoner)3 [Ajani, Caller of the Pride](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%252C%2BCaller%2Bof%2Bthe%2BPride)2 [Banisher Priest](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banisher%2BPriest)
-
-##### 4 (8)
-
-4 [Ghor-Clan Rampager](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghor-Clan%2BRampager)1 [Xenagos, the Reveler](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)1 [Ajani Steadfast](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2BSteadfast)2 [Advent of the Wurm](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Advent%2Bof%2Bthe%2BWurm)
-
-53 Cards
-
-##### Uncommon (23)
-
-4 [Dryad Militant](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dryad%2BMilitant)4 [Ghor-Clan Rampager](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghor-Clan%2BRampager)4 [Brave the Elements](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brave%2Bthe%2BElements)4 [Selesnya Charm](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selesnya%2BCharm)4 [Boros Charm](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BCharm)1 [Back to Nature](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Back%2Bto%2BNature)2 [Banisher Priest](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banisher%2BPriest)
-
-##### Rare (43)
-
-4 [Soldier of the Pantheon](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soldier%2Bof%2Bthe%2BPantheon)4 [Fleecemane Lion](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fleecemane%2BLion)2 [Precinct Captain](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Precinct%2BCaptain)4 [Boros Reckoner](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BReckoner)4 [Sacred Foundry](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sacred%2BFoundry)4 [Temple Garden](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)4 [Stomping Ground](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)4 [Temple of Plenty](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BPlenty)4 [Mana Confluence](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)2 [Battlefield Forge](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Battlefield%2BForge)2 [Mizzium Mortars](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)3 [Setessan Tactics](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Setessan%2BTactics)2 [Advent of the Wurm](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Advent%2Bof%2Bthe%2BWurm)
-
-##### Mythic (9)
-
-4 [Voice of Resurgence](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voice%2Bof%2BResurgence)3 [Ajani, Caller of the Pride](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%252C%2BCaller%2Bof%2Bthe%2BPride)1 [Xenagos, the Reveler](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)1 [Ajani Steadfast](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2BSteadfast)
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soldier+of+the+Pantheon)
-
-[Deal Another Hand](https://web.archive.org/web/20140808000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghor-Clan+Rampager)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fleecemane+Lion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Plenty)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fleecemane+Lion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Charm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voice+of+Resurgence)
+<section class="archive-deck" data-deck id="pat_coxs_naya_beatdown">
+<h2>Pat Cox's Naya Beatdown</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ajani%252C%2BCaller%2Bof%2Bthe%2BPride">Ajani, Caller of the Pride</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Soldier%2Bof%2Bthe%2BPantheon">Soldier of the Pantheon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dryad%2BMilitant">Dryad Militant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Voice%2Bof%2BResurgence">Voice of Resurgence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Fleecemane%2BLion">Fleecemane Lion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Precinct%2BCaptain">Precinct Captain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Boros%2BReckoner">Boros Reckoner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ghor-Clan%2BRampager">Ghor-Clan Rampager</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brave%2Bthe%2BElements">Brave the Elements</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Selesnya%2BCharm">Selesnya Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Boros%2BCharm">Boros Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sacred%2BFoundry">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2BGarden">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stomping%2BGround">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BPlenty">Temple of Plenty</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BConfluence">Mana Confluence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Battlefield%2BForge">Battlefield Forge</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Boros%2BCharm">Boros Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Back%2Bto%2BNature">Back to Nature</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mizzium%2BMortars">Mizzium Mortars</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Xenagos%252C%2Bthe%2BReveler">Xenagos, the Reveler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ajani%2BSteadfast">Ajani Steadfast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Setessan%2BTactics">Setessan Tactics</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Banisher%2BPriest">Banisher Priest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Advent%2Bof%2Bthe%2BWurm">Advent of the Wurm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

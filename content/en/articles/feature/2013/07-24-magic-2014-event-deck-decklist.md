@@ -74,104 +74,74 @@ With the release of ***Magic** 2014* comes a new Event Deck. This one is called 
 
 ![](https://i.ormos.uk/ba/cd/bacdd2f085ffb8bac8b75bfe07914da2f062d7d3da64408a1f5e497b0f7182a6.jpg)
 
-#### Rush of the Wild
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Elvish Mystic](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 2 [Rakdos Cackler](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 2 [Dryad Militant](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BMilitant%5D) 2 [Kalonian Tusker](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalonian%5D+%5BTusker%5D) 2 [Skarrg Guildmage](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg%5D+%5BGuildmage%5D) 2 [Burning-Tree Emissary](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 1 [Pyrewild Shaman](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrewild%5D+%5BShaman%5D) 3 [Slaughterhorn](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhorn%5D) 1 [Wild Beastmaster](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BBeastmaster%5D) 1 [Ogre Battledriver](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BBattledriver%5D) 1 [Deadbridge Goliath](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BGoliath%5D) 4 [Ghor-Clan Rampager](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhor-Clan%5D+%5BRampager%5D) 1 [Rubblebelt Raiders](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BRaiders%5D) 1 [Wrecking Ogre](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BOgre%5D) 
-
-##### Sorcery (5)
-
-1 [Mizzium Mortars](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMizzium%5D+%5BMortars%5D) 2 [Flames of the Firebrand](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlames%5D+%5Bof%5D+%5Bthe%5D+%5BFirebrand%5D) 1 [Clan Defiance](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClan%5D+%5BDefiance%5D) 1 [Armed // Dangerous](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmed%5D+%5B&%5D+%5BDangerous%5D) 
-
-##### Instant (4)
-
-3 [Shock](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 1 [Gruul Charm](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BCharm%5D) 
-
-##### Land (24)
-
-4 [Gruul Guildgate](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BGuildgate%5D) 1 [Rogue's Passage](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D) 1 [Stomping Ground](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 12 [Forest](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Gruul Charm](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BCharm%5D) 1 [Savage Summoning](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BSummoning%5D) 3 [Skullcrack](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D) 2 [Naturalize](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 2 [Act of Treason](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BTreason%5D) 3 [Annihilating Fire](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnihilating%5D+%5BFire%5D) 2 [Enlarge](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlarge%5D) 
-
-##### Red (18)
-
-1 [Pyrewild Shaman](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrewild%5D+%5BShaman%5D) 1 [Ogre Battledriver](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BBattledriver%5D) 1 [Wrecking Ogre](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BOgre%5D) 3 [Shock](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 1 [Mizzium Mortars](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMizzium%5D+%5BMortars%5D) 2 [Flames of the Firebrand](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlames%5D+%5Bof%5D+%5Bthe%5D+%5BFirebrand%5D) 1 [Armed // Dangerous](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmed%5D+%5B&%5D+%5BDangerous%5D) 3 [Skullcrack](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D) 2 [Act of Treason](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BTreason%5D) 3 [Annihilating Fire](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnihilating%5D+%5BFire%5D) 
-
-##### Green (16)
-
-4 [Elvish Mystic](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 2 [Kalonian Tusker](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalonian%5D+%5BTusker%5D) 3 [Slaughterhorn](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhorn%5D) 1 [Wild Beastmaster](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BBeastmaster%5D) 1 [Deadbridge Goliath](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BGoliath%5D) 1 [Savage Summoning](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BSummoning%5D) 2 [Naturalize](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 2 [Enlarge](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlarge%5D) 
-
-##### Multi colored (17)
-
-2 [Rakdos Cackler](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 2 [Dryad Militant](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BMilitant%5D) 2 [Skarrg Guildmage](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg%5D+%5BGuildmage%5D) 2 [Burning-Tree Emissary](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 4 [Ghor-Clan Rampager](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhor-Clan%5D+%5BRampager%5D) 1 [Rubblebelt Raiders](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BRaiders%5D) 3 [Gruul Charm](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BCharm%5D) 1 [Clan Defiance](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClan%5D+%5BDefiance%5D) 
-
-##### Colorless (24)
-
-4 [Gruul Guildgate](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BGuildgate%5D) 1 [Rogue's Passage](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D) 1 [Stomping Ground](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 12 [Forest](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-75 Cards 
-
-##### 1 (12)
-
-4 [Elvish Mystic](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 2 [Rakdos Cackler](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 2 [Dryad Militant](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BMilitant%5D) 3 [Shock](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 1 [Savage Summoning](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BSummoning%5D) 
-
-##### 2 (17)
-
-2 [Kalonian Tusker](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalonian%5D+%5BTusker%5D) 2 [Skarrg Guildmage](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg%5D+%5BGuildmage%5D) 2 [Burning-Tree Emissary](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 1 [Mizzium Mortars](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMizzium%5D+%5BMortars%5D) 3 [Gruul Charm](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BCharm%5D) 1 [Clan Defiance](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClan%5D+%5BDefiance%5D) 1 [Armed // Dangerous](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmed%5D+%5B&%5D+%5BDangerous%5D) 3 [Skullcrack](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D) 2 [Naturalize](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### 3 (12)
-
-1 [Pyrewild Shaman](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrewild%5D+%5BShaman%5D) 3 [Slaughterhorn](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhorn%5D) 1 [Wild Beastmaster](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BBeastmaster%5D) 2 [Flames of the Firebrand](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlames%5D+%5Bof%5D+%5Bthe%5D+%5BFirebrand%5D) 2 [Act of Treason](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BTreason%5D) 3 [Annihilating Fire](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnihilating%5D+%5BFire%5D) 
-
-##### 4 (7)
-
-1 [Ogre Battledriver](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BBattledriver%5D) 1 [Deadbridge Goliath](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BGoliath%5D) 4 [Ghor-Clan Rampager](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhor-Clan%5D+%5BRampager%5D) 1 [Rubblebelt Raiders](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BRaiders%5D) 
-
-##### 5 (3)
-
-1 [Wrecking Ogre](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BOgre%5D) 2 [Enlarge](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlarge%5D) 
-
-51 Cards 
-
-##### Common (39)
-
-4 [Gruul Guildgate](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BGuildgate%5D) 12 [Forest](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Elvish Mystic](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 3 [Slaughterhorn](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhorn%5D) 3 [Shock](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Naturalize](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 2 [Act of Treason](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BTreason%5D) 3 [Annihilating Fire](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnihilating%5D+%5BFire%5D) 
-
-##### Uncommon (26)
-
-1 [Rogue's Passage](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D) 2 [Rakdos Cackler](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 2 [Dryad Militant](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BMilitant%5D) 2 [Kalonian Tusker](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalonian%5D+%5BTusker%5D) 2 [Skarrg Guildmage](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg%5D+%5BGuildmage%5D) 2 [Burning-Tree Emissary](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 4 [Ghor-Clan Rampager](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhor-Clan%5D+%5BRampager%5D) 3 [Gruul Charm](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BCharm%5D) 2 [Flames of the Firebrand](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlames%5D+%5Bof%5D+%5Bthe%5D+%5BFirebrand%5D) 1 [Armed // Dangerous](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmed%5D+%5B&%5D+%5BDangerous%5D) 3 [Skullcrack](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D) 2 [Enlarge](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlarge%5D) 
-
-##### Rare (10)
-
-1 [Stomping Ground](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Pyrewild Shaman](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrewild%5D+%5BShaman%5D) 1 [Wild Beastmaster](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BBeastmaster%5D) 1 [Ogre Battledriver](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BBattledriver%5D) 1 [Deadbridge Goliath](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BGoliath%5D) 1 [Rubblebelt Raiders](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BRaiders%5D) 1 [Wrecking Ogre](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BOgre%5D) 1 [Mizzium Mortars](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMizzium%5D+%5BMortars%5D) 1 [Clan Defiance](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClan%5D+%5BDefiance%5D) 1 [Savage Summoning](https://web.archive.org/web/20130724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BSummoning%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gruul+Guildgate)
-
-[Deal Another Hand](https://web.archive.org/web/20130724000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mizzium+Mortars)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armed+%2F%2F+Dangerous)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dryad+Militant)
-
-a:31:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gruul Guildgate";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rogue's Passage";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stomping Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Elvish Mystic";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rakdos Cackler";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dryad Militant";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kalonian Tusker";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skarrg Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Burning-Tree Emissary";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pyrewild Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Slaughterhorn";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wild Beastmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ogre Battledriver";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Deadbridge Goliath";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ghor-Clan Rampager";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rubblebelt Raiders";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wrecking Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mizzium Mortars";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gruul Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Flames of the Firebrand";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Clan Defiance";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Armed // Dangerous";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Savage Summoning";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Skullcrack";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Act of Treason";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Annihilating Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Enlarge";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="rush_of_the_wild">
+<h2>Rush of the Wild</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D">Rakdos Cackler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BMilitant%5D">Dryad Militant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalonian%5D+%5BTusker%5D">Kalonian Tusker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg%5D+%5BGuildmage%5D">Skarrg Guildmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D">Burning-Tree Emissary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrewild%5D+%5BShaman%5D">Pyrewild Shaman</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhorn%5D">Slaughterhorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BBeastmaster%5D">Wild Beastmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BBattledriver%5D">Ogre Battledriver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BGoliath%5D">Deadbridge Goliath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhor-Clan%5D+%5BRampager%5D">Ghor-Clan Rampager</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BRaiders%5D">Rubblebelt Raiders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BOgre%5D">Wrecking Ogre</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMizzium%5D+%5BMortars%5D">Mizzium Mortars</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlames%5D+%5Bof%5D+%5Bthe%5D+%5BFirebrand%5D">Flames of the Firebrand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClan%5D+%5BDefiance%5D">Clan Defiance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmed%5D+%5B&amp;%5D+%5BDangerous%5D">Armed // Dangerous</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BCharm%5D">Gruul Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BGuildgate%5D">Gruul Guildgate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D">Rogue's Passage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BCharm%5D">Gruul Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BSummoning%5D">Savage Summoning</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D">Skullcrack</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BTreason%5D">Act of Treason</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnihilating%5D+%5BFire%5D">Annihilating Fire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlarge%5D">Enlarge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  

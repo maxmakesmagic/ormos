@@ -153,111 +153,55 @@ Morty: Hmm.... I know that [Footsteps of the Goryo](https://web.archive.org/web/
 
 Oh! Such a shame! The correct answer was dead. [Footsteps of the Goryo](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Footsteps+of+the+Goryo) can only be cast on your turn, and the opponent's Soldier could only have attacked if we had moved to his or her turn, so the reanimation effect would have expired. Sorry Morty, but that was your last life, and this round is over. Let's pull up a review for the folks at home.
 
-#### Ash
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130920000000/http://magic.wizards.com/en/decklist/deck-list-f1bc87af99b555064ff73eaf1c3d24f8.txt?n=Ash)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Apprentice Necromancer](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Apprentice]+[Necromancer]) 4 [Archon of Justice](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archon]+[of]+[Justice]) 4 [Hell's Caretaker](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hell]+[Caretaker]) 4 [Tireless Tribe](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tireless]+[Tribe]) 4 [Ashen Rider](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen]+[Rider]) 
-
-##### Sorcery (8)
-
-4 [Buried Alive](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Footsteps of the Goryo](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Footsteps]+[of]+[the]+[Goryo]) 
-
-##### Instant (4)
-
-4 [Entomb](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 
-
-##### Enchantment (4)
-
-4 [Recurring Nightmare](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Recurring]+[Nightmare]) 
-
-##### Land (24)
-
-4 [Godless Shrine](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Isolated Chapel](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]) 4 [Fetid Heath](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fetid]+[Heath]) 6 [Plains](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 6 [Swamp](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Archon of Justice](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archon]+[of]+[Justice]) 4 [Tireless Tribe](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tireless]+[Tribe]) 
-
-##### Black (24)
-
-4 [Apprentice Necromancer](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Apprentice]+[Necromancer]) 4 [Hell's Caretaker](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hell]+[Caretaker]) 4 [Entomb](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 4 [Buried Alive](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Footsteps of the Goryo](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Footsteps]+[of]+[the]+[Goryo]) 4 [Recurring Nightmare](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Recurring]+[Nightmare]) 
-
-##### Multi colored (4)
-
-4 [Ashen Rider](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen]+[Rider]) 
-
-##### Colorless (24)
-
-4 [Godless Shrine](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Isolated Chapel](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]) 4 [Fetid Heath](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fetid]+[Heath]) 6 [Plains](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 6 [Swamp](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Tireless Tribe](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tireless]+[Tribe]) 4 [Entomb](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 
-
-##### 2 (4)
-
-4 [Apprentice Necromancer](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Apprentice]+[Necromancer]) 
-
-##### 3 (12)
-
-4 [Buried Alive](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Footsteps of the Goryo](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Footsteps]+[of]+[the]+[Goryo]) 4 [Recurring Nightmare](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Recurring]+[Nightmare]) 
-
-##### 4 (4)
-
-4 [Hell's Caretaker](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hell]+[Caretaker]) 
-
-##### 5 (4)
-
-4 [Archon of Justice](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archon]+[of]+[Justice]) 
-
-##### 8 (4)
-
-4 [Ashen Rider](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen]+[Rider]) 
-
-36 Cards 
-
-##### Common (16)
-
-6 [Plains](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 6 [Swamp](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Tireless Tribe](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tireless]+[Tribe]) 
-
-##### Uncommon (8)
-
-4 [Buried Alive](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Footsteps of the Goryo](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Footsteps]+[of]+[the]+[Goryo]) 
-
-##### Rare (32)
-
-4 [Godless Shrine](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Isolated Chapel](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]) 4 [Fetid Heath](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fetid]+[Heath]) 4 [Apprentice Necromancer](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Apprentice]+[Necromancer]) 4 [Archon of Justice](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archon]+[of]+[Justice]) 4 [Hell's Caretaker](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hell]+[Caretaker]) 4 [Entomb](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 4 [Recurring Nightmare](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Recurring]+[Nightmare]) 
-
-##### Mythic (4)
-
-4 [Ashen Rider](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen]+[Rider]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine) 
-
-[Deal Another Hand](https://web.archive.org/web/20130920000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Footsteps+of+the+Goryo)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Apprentice+Necromancer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recurring+Nightmare)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashen+Rider)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Entomb)
+<section class="archive-deck" data-deck id="ash">
+<h2>Ash</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Apprentice]+[Necromancer]">Apprentice Necromancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archon]+[of]+[Justice]">Archon of Justice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hell]+[Caretaker]">Hell's Caretaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tireless]+[Tribe]">Tireless Tribe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen]+[Rider]">Ashen Rider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]">Buried Alive</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Footsteps]+[of]+[the]+[Goryo]">Footsteps of the Goryo</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]">Entomb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Recurring]+[Nightmare]">Recurring Nightmare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]">Isolated Chapel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fetid]+[Heath]">Fetid Heath</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
   
@@ -306,107 +250,62 @@ Okay! Here we go. Morty's Planeswalker [Ponder](https://web.archive.org/web/2013
 
 Wow, a whole sentence! Unfortunately, that's incorrect. [Morty](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Immortality) doesn't come back until the end of the turn, so at this point he's still dead. That's your last life, so this round is over! Once again let's take a look at the recap for this round.
 
-#### Morty
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130920000000/http://magic.wizards.com/en/decklist/deck-list-a2789d5b03396237f403befea20823db.txt?n=Morty)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Wormfang Manta](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wormfang]+[Manta]) 4 [Nevermaker](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nevermaker]) 
-
-##### Sorcery (4)
-
-4 [Ponder](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 
-
-##### Instant (8)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 4 [Counterspell](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counterspell]) 
-
-##### Artifact (12)
-
-1 [Seat of the Synod](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seat]+[of]+[the]+[Synod]) 1 [Ancient Den](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Den]) 3 [Conjurer's Closet](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Conjurer]+[Closet]) 4 [Torpor Orb](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Torpor]+[Orb]) 3 [Spawning Pit](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spawning]+[Pit]) 
-
-##### Enchantment (4)
-
-4 [Gift of Immortality](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gift]+[of]+[Immortality]) 
-
-##### Land (24)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 4 [Mystic Gate](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]) 4 [Glacial Fortress](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]) 8 [Island](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Plains](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 4 [Gift of Immortality](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gift]+[of]+[Immortality]) 
-
-##### Blue (16)
-
-4 [Wormfang Manta](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wormfang]+[Manta]) 4 [Nevermaker](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nevermaker]) 4 [Ponder](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 4 [Counterspell](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counterspell]) 
-
-##### Colorless (36)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 4 [Mystic Gate](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]) 4 [Glacial Fortress](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]) 8 [Island](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Plains](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Seat of the Synod](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seat]+[of]+[the]+[Synod]) 1 [Ancient Den](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Den]) 3 [Conjurer's Closet](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Conjurer]+[Closet]) 4 [Torpor Orb](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Torpor]+[Orb]) 3 [Spawning Pit](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spawning]+[Pit]) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 4 [Ponder](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 
-
-##### 2 (11)
-
-4 [Torpor Orb](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Torpor]+[Orb]) 3 [Spawning Pit](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spawning]+[Pit]) 4 [Counterspell](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counterspell]) 
-
-##### 3 (4)
-
-4 [Gift of Immortality](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gift]+[of]+[Immortality]) 
-
-##### 4 (4)
-
-4 [Nevermaker](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nevermaker]) 
-
-##### 5 (3)
-
-3 [Conjurer's Closet](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Conjurer]+[Closet]) 
-
-##### 7 (4)
-
-4 [Wormfang Manta](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wormfang]+[Manta]) 
-
-34 Cards 
-
-##### Common (22)
-
-8 [Island](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Plains](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Seat of the Synod](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seat]+[of]+[the]+[Synod]) 1 [Ancient Den](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Den]) 4 [Ponder](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 4 [Counterspell](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counterspell]) 
-
-##### Uncommon (11)
-
-4 [Nevermaker](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nevermaker]) 3 [Spawning Pit](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spawning]+[Pit]) 4 [Enlightened Tutor](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 
-
-##### Rare (27)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 4 [Mystic Gate](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]) 4 [Glacial Fortress](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]) 4 [Wormfang Manta](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wormfang]+[Manta]) 3 [Conjurer's Closet](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Conjurer]+[Closet]) 4 [Torpor Orb](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Torpor]+[Orb]) 4 [Gift of Immortality](https://web.archive.org/web/20130920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gift]+[of]+[Immortality]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain) 
-
-[Deal Another Hand](https://web.archive.org/web/20130920000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gift+of+Immortality)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spawning+Pit)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gift+of+Immortality)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gift+of+Immortality)
+<section class="archive-deck" data-deck id="morty">
+<h2>Morty</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wormfang]+[Manta]">Wormfang Manta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nevermaker]">Nevermaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]">Ponder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]">Enlightened Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counterspell]">Counterspell</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seat]+[of]+[the]+[Synod]">Seat of the Synod</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Den]">Ancient Den</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Conjurer]+[Closet]">Conjurer's Closet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Torpor]+[Orb]">Torpor Orb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spawning]+[Pit]">Spawning Pit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gift]+[of]+[Immortality]">Gift of Immortality</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]">Hallowed Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]">Mystic Gate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]">Glacial Fortress</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
   

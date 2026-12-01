@@ -79,116 +79,81 @@ There are many benefits to playing a deck that can win in two different ways. Th
 
 One thing that I think is really cool about Modern is that the mana bases are so strong that you can play as many colors as you want. If you don't mind losing 3 life per land drop (1 for a fetch land, 2 for a shock land), playing a four-color deck with heavy mana requirements such as this one is very feasible. [Twisted Abomination](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination) helps a lot in finding lands, as it finds any swamp card, such as [Blood Crypt](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Crypt) or [Watery Grave](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watery+Grave).
 
-#### Colten Anderson’s Twinning End
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150512000000/http://magic.wizards.com/en/decklist/deck-list-11827b31c118c53dd052c97657623b05?n=Colten%20Anderson%E2%80%99s%20Twinning%20End)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Deceiver Exarch](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deceiver]+[Exarch]) 4 [Deadshot Minotaur](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadshot]+[Minotaur]) 2 [Architects of Will](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Architects]+[of]+[Will]) 4 [Monstrous Carabid](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monstrous]+[Carabid]) 1 [Jungle Weaver](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jungle]+[Weaver]) 3 [Fulminator Mage](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fulminator]+[Mage]) 1 [Pestermite](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pestermite]) 4 [Street Wraith](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Street]+[Wraith]) 3 [Simian Spirit Guide](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Spirit]+[Guide]) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kiki-Jiki,]+[Mirror]+[Breaker]) 1 [Twisted Abomination](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twisted]+[Abomination]) 
-
-##### Sorcery (6)
-
-3 [Demonic Dread](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Dread]) 3 [Living End](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[End]) 
-
-##### Instant (4)
-
-4 [Violent Outburst](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Violent]+[Outburst]) 
-
-##### Enchantment (4)
-
-4 [Splinter Twin](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinter]+[Twin]) 
-
-##### Land (18)
-
-2 [Blackcleave Cliffs](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackcleave]+[Cliffs]) 2 [Grove of the Burnwillows](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grove]+[of]+[the]+[Burnwillows]) 1 [Blood Crypt](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 1 [Breeding Pool](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 1 [Steam Vents](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 1 [Stomping Ground](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 1 [Overgrown Tomb](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 1 [Watery Grave](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Bloodstained Mire](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Wooded Foothills](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 1 [Mountain](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Swamp](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Fulminator Mage](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fulminator]+[Mage]) 2 [Slaughter Games](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Games]) 3 [Gnaw to the Bone](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gnaw]+[to]+[the]+[Bone]) 1 [Dismember](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]) 1 [Brindle Boar](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brindle]+[Boar]) 2 [Ricochet Trap](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ricochet]+[Trap]) 1 [Faerie Macabre](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faerie]+[Macabre]) 2 [Shriekmaw](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 2 [Ingot Chewer](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ingot]+[Chewer]) 
-
-##### Blue (5)
-
-4 [Deceiver Exarch](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deceiver]+[Exarch]) 1 [Pestermite](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pestermite]) 
-
-##### Black (9)
-
-4 [Street Wraith](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Street]+[Wraith]) 1 [Twisted Abomination](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twisted]+[Abomination]) 1 [Dismember](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]) 1 [Faerie Macabre](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faerie]+[Macabre]) 2 [Shriekmaw](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 
-
-##### Red (12)
-
-4 [Splinter Twin](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinter]+[Twin]) 3 [Simian Spirit Guide](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Spirit]+[Guide]) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kiki-Jiki,]+[Mirror]+[Breaker]) 2 [Ricochet Trap](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ricochet]+[Trap]) 2 [Ingot Chewer](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ingot]+[Chewer]) 
-
-##### Green (5)
-
-1 [Jungle Weaver](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jungle]+[Weaver]) 3 [Gnaw to the Bone](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gnaw]+[to]+[the]+[Bone]) 1 [Brindle Boar](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brindle]+[Boar]) 
-
-##### Multi colored (23)
-
-4 [Deadshot Minotaur](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadshot]+[Minotaur]) 2 [Architects of Will](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Architects]+[of]+[Will]) 4 [Monstrous Carabid](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monstrous]+[Carabid]) 4 [Violent Outburst](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Violent]+[Outburst]) 3 [Demonic Dread](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Dread]) 4 [Fulminator Mage](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fulminator]+[Mage]) 2 [Slaughter Games](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Games]) 
-
-##### Colorless (21)
-
-2 [Blackcleave Cliffs](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackcleave]+[Cliffs]) 2 [Grove of the Burnwillows](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grove]+[of]+[the]+[Burnwillows]) 3 [Living End](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[End]) 1 [Blood Crypt](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 1 [Breeding Pool](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 1 [Steam Vents](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 1 [Stomping Ground](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 1 [Overgrown Tomb](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 1 [Watery Grave](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Bloodstained Mire](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Wooded Foothills](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 1 [Mountain](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Swamp](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-75 Cards 
-
-##### 3 (25)
-
-4 [Deceiver Exarch](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deceiver]+[Exarch]) 4 [Violent Outburst](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Violent]+[Outburst]) 3 [Demonic Dread](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Dread]) 4 [Fulminator Mage](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fulminator]+[Mage]) 1 [Pestermite](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pestermite]) 3 [Simian Spirit Guide](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Spirit]+[Guide]) 3 [Gnaw to the Bone](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gnaw]+[to]+[the]+[Bone]) 1 [Dismember](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]) 1 [Brindle Boar](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brindle]+[Boar]) 1 [Faerie Macabre](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faerie]+[Macabre]) 
-
-##### 4 (10)
-
-4 [Splinter Twin](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinter]+[Twin]) 2 [Architects of Will](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Architects]+[of]+[Will]) 2 [Slaughter Games](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Games]) 2 [Ricochet Trap](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ricochet]+[Trap]) 
-
-##### 5 (17)
-
-4 [Deadshot Minotaur](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadshot]+[Minotaur]) 4 [Monstrous Carabid](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monstrous]+[Carabid]) 4 [Street Wraith](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Street]+[Wraith]) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kiki-Jiki,]+[Mirror]+[Breaker]) 2 [Shriekmaw](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 2 [Ingot Chewer](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ingot]+[Chewer]) 
-
-##### 6 (1)
-
-1 [Twisted Abomination](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twisted]+[Abomination]) 
-
-##### 7 (1)
-
-1 [Jungle Weaver](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jungle]+[Weaver]) 
-
-54 Cards 
-
-##### Common (36)
-
-4 [Deadshot Minotaur](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadshot]+[Minotaur]) 2 [Architects of Will](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Architects]+[of]+[Will]) 4 [Monstrous Carabid](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monstrous]+[Carabid]) 4 [Violent Outburst](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Violent]+[Outburst]) 3 [Demonic Dread](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Dread]) 1 [Jungle Weaver](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jungle]+[Weaver]) 1 [Pestermite](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pestermite]) 4 [Street Wraith](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Street]+[Wraith]) 3 [Simian Spirit Guide](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Spirit]+[Guide]) 1 [Twisted Abomination](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twisted]+[Abomination]) 1 [Mountain](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Swamp](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Gnaw to the Bone](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gnaw]+[to]+[the]+[Bone]) 1 [Brindle Boar](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brindle]+[Boar]) 1 [Faerie Macabre](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faerie]+[Macabre]) 2 [Ingot Chewer](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ingot]+[Chewer]) 
-
-##### Uncommon (9)
-
-4 [Deceiver Exarch](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deceiver]+[Exarch]) 1 [Dismember](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]) 2 [Ricochet Trap](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ricochet]+[Trap]) 2 [Shriekmaw](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 
-
-##### Rare (27)
-
-2 [Blackcleave Cliffs](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackcleave]+[Cliffs]) 4 [Splinter Twin](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinter]+[Twin]) 4 [Fulminator Mage](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fulminator]+[Mage]) 3 [Living End](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[End]) 1 [Blood Crypt](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 1 [Breeding Pool](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 1 [Steam Vents](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 1 [Stomping Ground](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 1 [Overgrown Tomb](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 1 [Watery Grave](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Bloodstained Mire](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Wooded Foothills](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 2 [Slaughter Games](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Games]) 
-
-##### Mythic (3)
-
-2 [Grove of the Burnwillows](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grove]+[of]+[the]+[Burnwillows]) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kiki-Jiki,]+[Mirror]+[Breaker]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deceiver+Exarch) 
-
-[Deal Another Hand](https://web.archive.org/web/20150512000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grove+of+the+Burnwillows)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fulminator+Mage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Violent+Outburst)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Street+Wraith)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deceiver+Exarch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
+<section class="archive-deck" data-deck id="colten_andersons_twinning_end">
+<h2>Colten Anderson’s Twinning End</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deceiver]+[Exarch]">Deceiver Exarch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadshot]+[Minotaur]">Deadshot Minotaur</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Architects]+[of]+[Will]">Architects of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monstrous]+[Carabid]">Monstrous Carabid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jungle]+[Weaver]">Jungle Weaver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fulminator]+[Mage]">Fulminator Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pestermite]">Pestermite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Street]+[Wraith]">Street Wraith</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Spirit]+[Guide]">Simian Spirit Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kiki-Jiki,]+[Mirror]+[Breaker]">Kiki-Jiki, Mirror Breaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twisted]+[Abomination]">Twisted Abomination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Dread]">Demonic Dread</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[End]">Living End</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Violent]+[Outburst]">Violent Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinter]+[Twin]">Splinter Twin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackcleave]+[Cliffs]">Blackcleave Cliffs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grove]+[of]+[the]+[Burnwillows]">Grove of the Burnwillows</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]">Blood Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]">Breeding Pool</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]">Steam Vents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]">Bloodstained Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fulminator]+[Mage]">Fulminator Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Games]">Slaughter Games</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gnaw]+[to]+[the]+[Bone]">Gnaw to the Bone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]">Dismember</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brindle]+[Boar]">Brindle Boar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ricochet]+[Trap]">Ricochet Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faerie]+[Macabre]">Faerie Macabre</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]">Shriekmaw</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ingot]+[Chewer]">Ingot Chewer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

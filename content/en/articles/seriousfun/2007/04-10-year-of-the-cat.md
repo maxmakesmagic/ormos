@@ -167,105 +167,52 @@ Gosh, that sure sounds like a good card. If only there was some cheap way to ret
 
 Ah yes! And what other cats might we combine with this to create a silly kitty deck? Hmm. We all know that Tribal is a pretty darned strong theme in creature-based multiplayer games (at least the ones that haven't been taken over by combo and endless mono-black decks), so you might try this:
 
-#### Feed the Kitty
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Arctic Nishoba](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BNishoba%5D) 3 [Horned Cheetah](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BCheetah%5D) 2 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 3 [Penumbra Bobcat](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BBobcat%5D) 2 [Raksha Golden Cub](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaksha%5D+%5BGolden%5D+%5BCub%5D) 4 [Seht's Tiger](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeht%5D+%5BTiger%5D) 3 [Skyhunter Cub](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyhunter%5D+%5BCub%5D) 2 [Taj-Nar Swordsmith](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaj-Nar%5D+%5BSwordsmith%5D) 3 [Whitemane Lion](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhitemane%5D+%5BLion%5D) 
-
-##### Instant (5)
-
-2 [Bathe in Light](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBathe%5D+%5Bin%5D+%5BLight%5D) 3 [Congregation at Dawn](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 
-
-##### Artifact (4)
-
-4 [Ronin Warclub](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BWarclub%5D) 
-
-##### Land (25)
-
-7 [Forest](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Plains](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Selesnya Sanctuary](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Temple Garden](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 
-
-60 Cards 
-
-##### White (16)
-
-2 [Raksha Golden Cub](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaksha%5D+%5BGolden%5D+%5BCub%5D) 4 [Seht's Tiger](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeht%5D+%5BTiger%5D) 3 [Skyhunter Cub](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyhunter%5D+%5BCub%5D) 2 [Taj-Nar Swordsmith](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaj-Nar%5D+%5BSwordsmith%5D) 3 [Whitemane Lion](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhitemane%5D+%5BLion%5D) 2 [Bathe in Light](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBathe%5D+%5Bin%5D+%5BLight%5D) 
-
-##### Green (9)
-
-4 [Arctic Nishoba](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BNishoba%5D) 2 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 3 [Penumbra Bobcat](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BBobcat%5D) 
-
-##### Multi colored (6)
-
-3 [Horned Cheetah](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BCheetah%5D) 3 [Congregation at Dawn](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 
-
-##### Colorless (29)
-
-7 [Forest](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Plains](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Selesnya Sanctuary](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Temple Garden](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Ronin Warclub](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BWarclub%5D) 
-
-60 Cards 
-
-##### 2 (5)
-
-3 [Whitemane Lion](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhitemane%5D+%5BLion%5D) 2 [Bathe in Light](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBathe%5D+%5Bin%5D+%5BLight%5D) 
-
-##### 3 (13)
-
-3 [Penumbra Bobcat](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BBobcat%5D) 3 [Skyhunter Cub](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyhunter%5D+%5BCub%5D) 3 [Congregation at Dawn](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 4 [Ronin Warclub](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BWarclub%5D) 
-
-##### 4 (9)
-
-3 [Horned Cheetah](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BCheetah%5D) 4 [Seht's Tiger](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeht%5D+%5BTiger%5D) 2 [Taj-Nar Swordsmith](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaj-Nar%5D+%5BSwordsmith%5D) 
-
-##### 6 (6)
-
-4 [Arctic Nishoba](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BNishoba%5D) 2 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 
-
-##### 7 (2)
-
-2 [Raksha Golden Cub](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaksha%5D+%5BGolden%5D+%5BCub%5D) 
-
-35 Cards 
-
-##### Common (26)
-
-7 [Forest](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Plains](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Penumbra Bobcat](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BBobcat%5D) 3 [Skyhunter Cub](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyhunter%5D+%5BCub%5D) 3 [Whitemane Lion](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhitemane%5D+%5BLion%5D) 
-
-##### Uncommon (22)
-
-4 [Selesnya Sanctuary](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Arctic Nishoba](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BNishoba%5D) 3 [Horned Cheetah](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BCheetah%5D) 2 [Taj-Nar Swordsmith](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaj-Nar%5D+%5BSwordsmith%5D) 2 [Bathe in Light](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBathe%5D+%5Bin%5D+%5BLight%5D) 3 [Congregation at Dawn](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 4 [Ronin Warclub](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BWarclub%5D) 
-
-##### Rare (8)
-
-2 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 2 [Raksha Golden Cub](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaksha%5D+%5BGolden%5D+%5BCub%5D) 4 [Seht's Tiger](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeht%5D+%5BTiger%5D) 
-
-##### Mythic (4)
-
-4 [Temple Garden](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070410000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seht%27s+Tiger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ronin+Warclub)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arctic+Nishoba)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyhunter+Cub)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horned+Cheetah)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Arctic Nishoba";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Horned Cheetah";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Jedit Ojanen of Efrava";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Penumbra Bobcat";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Raksha Golden Cub";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seht's Tiger";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Skyhunter Cub";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Taj-Nar Swordsmith";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Whitemane Lion";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bathe in Light";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Congregation at Dawn";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ronin Warclub";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="feed_the_kitty">
+<h2>Feed the Kitty</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BNishoba%5D">Arctic Nishoba</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BCheetah%5D">Horned Cheetah</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D">Jedit Ojanen of Efrava</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BBobcat%5D">Penumbra Bobcat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaksha%5D+%5BGolden%5D+%5BCub%5D">Raksha Golden Cub</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeht%5D+%5BTiger%5D">Seht's Tiger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyhunter%5D+%5BCub%5D">Skyhunter Cub</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaj-Nar%5D+%5BSwordsmith%5D">Taj-Nar Swordsmith</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhitemane%5D+%5BLion%5D">Whitemane Lion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBathe%5D+%5Bin%5D+%5BLight%5D">Bathe in Light</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D">Congregation at Dawn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BWarclub%5D">Ronin Warclub</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The idea behind this deck is as simple as a kitty's mind: Generate a large and threatening army of kitties, protecting yourself when necessary with Seht's Tiger. When you're ready to explode, do an end-of-turn [Congregation at Dawn](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregation+at+Dawn) for [Raksha Golden Cub](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raksha+Golden+Cub) (hopefully with a [Ronin Warclub](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Warclub) out) and attack in with your large and very threatening kitties. 
 

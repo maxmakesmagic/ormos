@@ -99,105 +99,61 @@ Players looking for a little sealed practice might want to check for Friday Nigh
 
 Without a doubt, the best deck I have drafted so far was red-blue control with morphs, fliers, removal, and card drawing. This particular deck did have a little helping hand from a rare card that I played with for the fun of it but turned out to be quite amazing.
 
-#### Blue-red Control
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Venser's Sliver](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BSliver%5D) 2 [Brine Elemental](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 1 [Fathom Seer](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 2 [Coral Trickster](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoral%5D+%5BTrickster%5D) 1 [Basalt Gargoyle](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasalt%5D+%5BGargoyle%5D) 2 [Looter il-Kor](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 1 [Dragon Whelp](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BWhelp%5D) 1 [Bogardan Rager](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogardan%5D+%5BRager%5D) 1 [Spiketail Drakeling](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiketail%5D+%5BDrakeling%5D) 
-
-##### Sorcery (2)
-
-1 [Walk the Aeons](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalk%5D+%5Bthe%5D+%5BAeons%5D) 1 [Temporal Eddy](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BEddy%5D) 
-
-##### Instant (8)
-
-1 [Sulfurous Blast](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 2 [Think Twice](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 1 [Careful Consideration](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 2 [Mystical Teachings](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 1 [Spell Burst](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BBurst%5D) 1 [Sudden Shock](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 
-
-##### Artifact (1)
-
-1 [Foriysian Totem](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForiysian%5D+%5BTotem%5D) 
-
-##### Land (17)
-
-10 [Island](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### Blue (16)
-
-2 [Brine Elemental](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 1 [Fathom Seer](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 2 [Coral Trickster](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoral%5D+%5BTrickster%5D) 2 [Looter il-Kor](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 1 [Spiketail Drakeling](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiketail%5D+%5BDrakeling%5D) 1 [Walk the Aeons](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalk%5D+%5Bthe%5D+%5BAeons%5D) 2 [Think Twice](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 1 [Careful Consideration](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 1 [Temporal Eddy](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BEddy%5D) 2 [Mystical Teachings](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 1 [Spell Burst](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BBurst%5D) 
-
-##### Red (5)
-
-1 [Basalt Gargoyle](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasalt%5D+%5BGargoyle%5D) 1 [Dragon Whelp](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BWhelp%5D) 1 [Bogardan Rager](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogardan%5D+%5BRager%5D) 1 [Sulfurous Blast](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 1 [Sudden Shock](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 
-
-##### Colorless (19)
-
-10 [Island](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Venser's Sliver](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BSliver%5D) 1 [Foriysian Totem](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForiysian%5D+%5BTotem%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Spell Burst](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BBurst%5D) 
-
-##### 2 (8)
-
-1 [Fathom Seer](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 2 [Coral Trickster](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoral%5D+%5BTrickster%5D) 2 [Looter il-Kor](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 2 [Think Twice](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 1 [Sudden Shock](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 
-
-##### 3 (3)
-
-1 [Basalt Gargoyle](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasalt%5D+%5BGargoyle%5D) 1 [Spiketail Drakeling](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiketail%5D+%5BDrakeling%5D) 1 [Foriysian Totem](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForiysian%5D+%5BTotem%5D) 
-
-##### 4 (6)
-
-1 [Dragon Whelp](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BWhelp%5D) 1 [Sulfurous Blast](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 1 [Careful Consideration](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 1 [Temporal Eddy](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BEddy%5D) 2 [Mystical Teachings](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 
-
-##### 5 (1)
-
-1 [Venser's Sliver](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BSliver%5D) 
-
-##### 6 (4)
-
-2 [Brine Elemental](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 1 [Bogardan Rager](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogardan%5D+%5BRager%5D) 1 [Walk the Aeons](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalk%5D+%5Bthe%5D+%5BAeons%5D) 
-
-23 Cards 
-
-##### Common (28)
-
-10 [Island](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Venser's Sliver](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BSliver%5D) 1 [Fathom Seer](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 2 [Coral Trickster](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoral%5D+%5BTrickster%5D) 2 [Looter il-Kor](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 1 [Bogardan Rager](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogardan%5D+%5BRager%5D) 1 [Spiketail Drakeling](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiketail%5D+%5BDrakeling%5D) 2 [Think Twice](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 1 [Temporal Eddy](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BEddy%5D) 
-
-##### Uncommon (11)
-
-2 [Brine Elemental](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 1 [Basalt Gargoyle](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasalt%5D+%5BGargoyle%5D) 1 [Dragon Whelp](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BWhelp%5D) 1 [Sulfurous Blast](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 1 [Careful Consideration](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 1 [Foriysian Totem](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForiysian%5D+%5BTotem%5D) 2 [Mystical Teachings](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 1 [Spell Burst](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BBurst%5D) 1 [Sudden Shock](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 
-
-##### Rare (1)
-
-1 [Walk the Aeons](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalk%5D+%5Bthe%5D+%5BAeons%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20061006000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Whelp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coral+Trickster)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Venser%27s+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coral+Trickster)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Venser's Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Brine Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fathom Seer";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Coral Trickster";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Basalt Gargoyle";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Looter il-Kor";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dragon Whelp";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bogardan Rager";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Spiketail Drakeling";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Walk the Aeons";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sulfurous Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Think Twice";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Careful Consideration";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temporal Eddy";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Foriysian Totem";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mystical Teachings";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Spell Burst";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sudden Shock";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="blue-red_control">
+<h2>Blue-red Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BSliver%5D">Venser's Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D">Brine Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D">Fathom Seer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoral%5D+%5BTrickster%5D">Coral Trickster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasalt%5D+%5BGargoyle%5D">Basalt Gargoyle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D">Looter il-Kor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BWhelp%5D">Dragon Whelp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogardan%5D+%5BRager%5D">Bogardan Rager</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiketail%5D+%5BDrakeling%5D">Spiketail Drakeling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalk%5D+%5Bthe%5D+%5BAeons%5D">Walk the Aeons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BEddy%5D">Temporal Eddy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D">Sulfurous Blast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D">Think Twice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D">Careful Consideration</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D">Mystical Teachings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BBurst%5D">Spell Burst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D">Sudden Shock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForiysian%5D+%5BTotem%5D">Foriysian Totem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I had one match with this deck where I managed as big a comeback as you can muster in this game. I was up against a sliver-iffic opponent who had just tapped out to play [Might Sliver](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+Sliver) and sent in the team. I had been somewhat mana flooded in the early game and had almost twice as much mana in play, with only two morphs to show for it. I chump-blocked one of his creatures with one of my morphs and was reduced to one life. With damage on the stack I unmorphed to reveal [Coral Trickster](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coral+Trickster) and tapped down the [Might Sliver](https://web.archive.org/web/20061006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+Sliver).
 

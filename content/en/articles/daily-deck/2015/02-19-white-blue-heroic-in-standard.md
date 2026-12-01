@@ -79,96 +79,66 @@ From the opponent's point of view, Shu Yun is as much of a threat as [Fabled Her
 
 The same story goes for [Valorous Stance](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance). Removal was a missing piece of the heroic deck. This card doubles as a removal spell and a protection spell, which the deck can never have enough of. The ability to choose or force your opponent to make a difficult decision is always a huge advantage.
 
-#### RMTHOMSO's WU Heroic
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150219000000/http://magic.wizards.com/en/decklist/deck-list-9ab26948bf5ca6784bfe76ab3487c4ae?n=RMTHOMSO%27s%20WU%20Heroic)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Battlewise Hoplite](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlewise]+[Hoplite]) 4 [Favored Hoplite](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 4 [Hero of Iroas](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[of]+[Iroas]) 4 [Shu Yun, the Silent Tempest](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shu]+[Yun,]+[the]+[Silent]+[Tempest]) 
-
-##### Instant (13)
-
-1 [Ajani's Presence](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]) 4 [Defiant Strike](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 1 [Feat of Resistance](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feat]+[of]+[Resistance]) 4 [Gods Willing](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 1 [Triton Tactics](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triton]+[Tactics]) 2 [Valorous Stance](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 
-
-##### Enchantment (9)
-
-3 [Aqueous Form](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aqueous]+[Form]) 2 [Ordeal of Heliod](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Heliod]) 4 [Ordeal of Thassa](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Thassa]) 
-
-##### Land (22)
-
-4 [Flooded Strand](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Island](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 8 [Plains](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Temple of Enlightenment](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 2 [Tranquil Cove](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Ajani's Presence](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]) 1 [Aqueous Form](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aqueous]+[Form]) 2 [Ordeal of Heliod](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Heliod]) 2 [Valorous Stance](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 1 [Erase](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erase]) 1 [Lagonna-Band Trailblazer](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lagonna-Band]+[Trailblazer]) 4 [Stubborn Denial](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stubborn]+[Denial]) 3 [Treasure Cruise](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### White (29)
-
-4 [Favored Hoplite](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 4 [Hero of Iroas](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[of]+[Iroas]) 2 [Ajani's Presence](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]) 4 [Defiant Strike](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 1 [Feat of Resistance](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feat]+[of]+[Resistance]) 4 [Gods Willing](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 4 [Ordeal of Heliod](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Heliod]) 4 [Valorous Stance](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 1 [Erase](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erase]) 1 [Lagonna-Band Trailblazer](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lagonna-Band]+[Trailblazer]) 
-
-##### Blue (20)
-
-4 [Shu Yun, the Silent Tempest](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shu]+[Yun,]+[the]+[Silent]+[Tempest]) 4 [Aqueous Form](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aqueous]+[Form]) 4 [Ordeal of Thassa](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Thassa]) 1 [Triton Tactics](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triton]+[Tactics]) 4 [Stubborn Denial](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stubborn]+[Denial]) 3 [Treasure Cruise](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### Multi colored (4)
-
-4 [Battlewise Hoplite](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlewise]+[Hoplite]) 
-
-##### Colorless (22)
-
-4 [Flooded Strand](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Island](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 8 [Plains](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Temple of Enlightenment](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 2 [Tranquil Cove](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]) 
-
-75 Cards 
-
-##### 1 (25)
-
-4 [Favored Hoplite](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 2 [Ajani's Presence](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]) 4 [Aqueous Form](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aqueous]+[Form]) 4 [Defiant Strike](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Gods Willing](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 1 [Triton Tactics](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triton]+[Tactics]) 1 [Erase](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erase]) 1 [Lagonna-Band Trailblazer](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lagonna-Band]+[Trailblazer]) 4 [Stubborn Denial](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stubborn]+[Denial]) 
-
-##### 2 (21)
-
-4 [Battlewise Hoplite](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlewise]+[Hoplite]) 4 [Hero of Iroas](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[of]+[Iroas]) 1 [Feat of Resistance](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feat]+[of]+[Resistance]) 4 [Ordeal of Heliod](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Heliod]) 4 [Ordeal of Thassa](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Thassa]) 4 [Valorous Stance](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 
-
-##### 3 (4)
-
-4 [Shu Yun, the Silent Tempest](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shu]+[Yun,]+[the]+[Silent]+[Tempest]) 
-
-##### 8 (3)
-
-3 [Treasure Cruise](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-53 Cards 
-
-##### Common (34)
-
-4 [Island](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 8 [Plains](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Tranquil Cove](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]) 2 [Ajani's Presence](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]) 4 [Aqueous Form](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aqueous]+[Form]) 4 [Defiant Strike](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 1 [Feat of Resistance](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feat]+[of]+[Resistance]) 4 [Gods Willing](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 1 [Erase](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erase]) 1 [Lagonna-Band Trailblazer](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lagonna-Band]+[Trailblazer]) 3 [Treasure Cruise](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### Uncommon (25)
-
-4 [Battlewise Hoplite](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlewise]+[Hoplite]) 4 [Favored Hoplite](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 4 [Ordeal of Heliod](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Heliod]) 4 [Ordeal of Thassa](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Thassa]) 1 [Triton Tactics](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triton]+[Tactics]) 4 [Valorous Stance](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 4 [Stubborn Denial](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stubborn]+[Denial]) 
-
-##### Rare (16)
-
-4 [Flooded Strand](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Temple of Enlightenment](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 4 [Hero of Iroas](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[of]+[Iroas]) 4 [Shu Yun, the Silent Tempest](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shu]+[Yun,]+[the]+[Silent]+[Tempest]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand) 
-
-[Deal Another Hand](https://web.archive.org/web/20150219000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tranquil+Cove)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlewise+Hoplite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shu+Yun%2C+the+Silent+Tempest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ordeal+of+Heliod)
+<section class="archive-deck" data-deck id="rmthomsos_wu_heroic">
+<h2>RMTHOMSO's WU Heroic</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlewise]+[Hoplite]">Battlewise Hoplite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]">Favored Hoplite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[of]+[Iroas]">Hero of Iroas</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shu]+[Yun,]+[the]+[Silent]+[Tempest]">Shu Yun, the Silent Tempest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]">Ajani's Presence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]">Defiant Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feat]+[of]+[Resistance]">Feat of Resistance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]">Gods Willing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triton]+[Tactics]">Triton Tactics</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]">Valorous Stance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aqueous]+[Form]">Aqueous Form</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Heliod]">Ordeal of Heliod</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Thassa]">Ordeal of Thassa</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]">Temple of Enlightenment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]">Tranquil Cove</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]">Ajani's Presence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aqueous]+[Form]">Aqueous Form</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Heliod]">Ordeal of Heliod</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]">Valorous Stance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erase]">Erase</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lagonna-Band]+[Trailblazer]">Lagonna-Band Trailblazer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stubborn]+[Denial]">Stubborn Denial</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]">Treasure Cruise</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

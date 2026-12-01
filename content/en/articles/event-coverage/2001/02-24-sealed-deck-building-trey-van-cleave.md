@@ -172,109 +172,72 @@ Also he has Rushing River, and Exclude, which could nicely complement his strate
 
 Here is the Decklist that he registered:
 
-#### Trey Van Cleave
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-1 [Cavern Harpy](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BHarpy%5D) 1 [Mire Kavu](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 1 [Nightscape Apprentice](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BApprentice%5D) 1 [Pouncing Kavu](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPouncing%5D+%5BKavu%5D) 1 [Rogue Kavu](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BKavu%5D) 1 [Slingshot Goblin](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlingshot%5D+%5BGoblin%5D) 1 [Thunderscape Apprentice](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderscape%5D+%5BApprentice%5D) 1 [Trench Wurm](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrench%5D+%5BWurm%5D) 1 [Urborg Phantom](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BPhantom%5D) 1 [Maggot Carrier](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaggot%5D+%5BCarrier%5D) 
-
-##### Sorcery (1)
-
-1 [Soul Burn](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BBurn%5D) 
-
-##### Instant (7)
-
-1 [Backlash](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBacklash%5D) 1 [Confound](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfound%5D) 1 [Exclude](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 1 [Rushing River](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushing%5D+%5BRiver%5D) 1 [Stun](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStun%5D) 1 [Singe](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinge%5D) 1 [Terminate](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### Enchantment (3)
-
-1 [Maniacal Rage](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 1 [Planeswalker's Scorn](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaneswalker%5D+%5BScorn%5D) 1 [Sinister Strength](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinister%5D+%5BStrength%5D) 
-
-##### Land (16)
-
-3 [Island](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Other (2)
-
-1 Assault /Battery 1 Crosis' Catacombs 
-
-39 Cards 
-
-##### Blue (3)
-
-1 [Confound](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfound%5D) 1 [Exclude](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 1 [Rushing River](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushing%5D+%5BRiver%5D) 
-
-##### Black (7)
-
-1 [Nightscape Apprentice](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BApprentice%5D) 1 [Trench Wurm](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrench%5D+%5BWurm%5D) 1 [Urborg Phantom](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BPhantom%5D) 1 [Maggot Carrier](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaggot%5D+%5BCarrier%5D) 1 [Planeswalker's Scorn](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaneswalker%5D+%5BScorn%5D) 1 [Sinister Strength](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinister%5D+%5BStrength%5D) 1 [Soul Burn](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BBurn%5D) 
-
-##### Red (8)
-
-1 [Mire Kavu](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 1 [Pouncing Kavu](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPouncing%5D+%5BKavu%5D) 1 [Rogue Kavu](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BKavu%5D) 1 [Slingshot Goblin](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlingshot%5D+%5BGoblin%5D) 1 [Thunderscape Apprentice](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderscape%5D+%5BApprentice%5D) 1 [Maniacal Rage](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 1 [Stun](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStun%5D) 1 [Singe](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinge%5D) 
-
-##### Multi colored (3)
-
-1 [Cavern Harpy](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BHarpy%5D) 1 [Backlash](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBacklash%5D) 1 [Terminate](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### Colorless (18)
-
-1 Assault /Battery 1 Crosis' Catacombs 3 [Island](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-39 Cards 
-
-##### 1 (4)
-
-1 [Nightscape Apprentice](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BApprentice%5D) 1 [Thunderscape Apprentice](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderscape%5D+%5BApprentice%5D) 1 [Maggot Carrier](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaggot%5D+%5BCarrier%5D) 1 [Singe](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinge%5D) 
-
-##### 2 (8)
-
-1 [Cavern Harpy](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BHarpy%5D) 1 [Pouncing Kavu](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPouncing%5D+%5BKavu%5D) 1 [Rogue Kavu](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BKavu%5D) 1 [Confound](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfound%5D) 1 [Maniacal Rage](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 1 [Sinister Strength](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinister%5D+%5BStrength%5D) 1 [Stun](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStun%5D) 1 [Terminate](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### 3 (7)
-
-1 [Slingshot Goblin](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlingshot%5D+%5BGoblin%5D) 1 [Urborg Phantom](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BPhantom%5D) 1 [Backlash](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBacklash%5D) 1 [Exclude](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 1 [Planeswalker's Scorn](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaneswalker%5D+%5BScorn%5D) 1 [Rushing River](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushing%5D+%5BRiver%5D) 1 [Soul Burn](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BBurn%5D) 
-
-##### 4 (2)
-
-1 [Mire Kavu](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 1 [Trench Wurm](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrench%5D+%5BWurm%5D) 
-
-21 Cards 
-
-##### Common (34)
-
-1 [Cavern Harpy](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BHarpy%5D) 1 [Mire Kavu](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 1 [Nightscape Apprentice](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BApprentice%5D) 1 [Pouncing Kavu](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPouncing%5D+%5BKavu%5D) 1 [Rogue Kavu](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BKavu%5D) 1 [Slingshot Goblin](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlingshot%5D+%5BGoblin%5D) 1 [Thunderscape Apprentice](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderscape%5D+%5BApprentice%5D) 1 [Urborg Phantom](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BPhantom%5D) 1 Assault /Battery 1 [Confound](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfound%5D) 1 [Maggot Carrier](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaggot%5D+%5BCarrier%5D) 1 [Maniacal Rage](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 1 [Rushing River](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushing%5D+%5BRiver%5D) 1 [Sinister Strength](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinister%5D+%5BStrength%5D) 1 [Soul Burn](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BBurn%5D) 1 [Stun](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStun%5D) 1 [Singe](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinge%5D) 1 Crosis' Catacombs 3 [Island](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (4)
-
-1 [Trench Wurm](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrench%5D+%5BWurm%5D) 1 [Backlash](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBacklash%5D) 1 [Exclude](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 1 [Terminate](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### Rare (1)
-
-1 [Planeswalker's Scorn](https://web.archive.org/web/20010224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaneswalker%5D+%5BScorn%5D) 
-
-39 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cavern+Harpy)
-
-[Deal Another Hand](https://web.archive.org/web/20010224000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mire+Kavu)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Planeswalker%27s+Scorn)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cavern+Harpy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Confound)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trench+Wurm)
-
-a:26:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cavern Harpy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mire Kavu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Nightscape Apprentice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Pouncing Kavu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rogue Kavu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Slingshot Goblin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Thunderscape Apprentice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Trench Wurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Urborg Phantom";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Backlash";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Confound";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Exclude";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Maggot Carrier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Maniacal Rage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:1;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Planeswalker's Scorn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:1;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rushing River";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sinister Strength";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:1;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Soul Burn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Stun";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Singe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Terminate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}} 
+<section class="archive-deck" data-deck id="trey_van_cleave">
+<h2>Trey Van Cleave</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BHarpy%5D">Cavern Harpy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D">Mire Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BApprentice%5D">Nightscape Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPouncing%5D+%5BKavu%5D">Pouncing Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BKavu%5D">Rogue Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlingshot%5D+%5BGoblin%5D">Slingshot Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderscape%5D+%5BApprentice%5D">Thunderscape Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrench%5D+%5BWurm%5D">Trench Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BPhantom%5D">Urborg Phantom</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaggot%5D+%5BCarrier%5D">Maggot Carrier</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BBurn%5D">Soul Burn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBacklash%5D">Backlash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfound%5D">Confound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D">Exclude</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushing%5D+%5BRiver%5D">Rushing River</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStun%5D">Stun</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinge%5D">Singe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D">Terminate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D">Maniacal Rage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaneswalker%5D+%5BScorn%5D">Planeswalker's Scorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinister%5D+%5BStrength%5D">Sinister Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Assault+%2FBattery">Assault /Battery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crosis%27+Catacombs">Crosis' Catacombs</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Despite opening what is obviously a sub-par pool of cards, Trey did well to find a deck that was playable. He ignored his white cards despite them having the greatest amount of good spells, and found a deck that while it's cards are not individually powerful, has some good synergy and could quite easily be capable of taking him to the second day.
 

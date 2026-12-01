@@ -66,112 +66,83 @@ The backbone of this deck is its massive amount of discard spells. [Thoughtseize
 
 Discard is one of the most potent types of disruption in Modern, specifically against many of the combo decks. Back them up with some efficient and powerful threats, and you have a recipe for success!
 
-#### Christopher Dearing's White-Black Discard
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140721000000/http://magic.wizards.com/en/decklist/deck-list-5457ff7ed44b5bf6450c5f6136084e94.txt?n=Christopher%20Dearing%27s%20White-Black%20Discard)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Liliana of the Veil](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil)
-
-##### Creature (13)
-
-4 [Dark Confidant](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BConfidant)2 [Tidehollow Sculler](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tidehollow%2BSculler)2 [Brimaz, King of Oreskos](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos)2 [Baneslayer Angel](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Baneslayer%2BAngel)3 [Pack Rat](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pack%2BRat)
-
-##### Sorcery (11)
-
-3 [Inquisition of Kozilek](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek)4 [Thoughtseize](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)4 [Lingering Souls](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lingering%2BSouls)
-
-##### Instant (8)
-
-1 [Slaughter Pact](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BPact)1 [Smother](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Smother)1 [Darkblast](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Darkblast)4 [Path to Exile](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)1 [Dismember](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember)
-
-##### Enchantment (1)
-
-1 [Phyrexian Arena](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phyrexian%2BArena)
-
-##### Land (24)
-
-2 [Tectonic Edge](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tectonic%2BEdge)1 [Isolated Chapel](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Isolated%2BChapel)2 [Temple of Silence](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth)2 [Plains](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)1 [Vault of the Archangel](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vault%2Bof%2Bthe%2BArchangel)2 [Swamp](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)3 [Mutavault](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)4 [Marsh Flats](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats)2 [Verdant Catacombs](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)4 [Godless Shrine](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine)
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Rest in Peace](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rest%2Bin%2BPeace)2 [Disenchant](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disenchant)2 [Stony Silence](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stony%2BSilence)3 [Fulminator Mage](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fulminator%2BMage)2 [Memoricide](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Memoricide)3 [Leyline of Sanctity](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leyline%2Bof%2BSanctity)2 [Damnation](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Damnation)
-
-##### White (20)
-
-2 [Brimaz, King of Oreskos](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos)2 [Baneslayer Angel](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Baneslayer%2BAngel)4 [Path to Exile](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)4 [Lingering Souls](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lingering%2BSouls)1 [Rest in Peace](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rest%2Bin%2BPeace)2 [Disenchant](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disenchant)2 [Stony Silence](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stony%2BSilence)3 [Leyline of Sanctity](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leyline%2Bof%2BSanctity)
-
-##### Black (25)
-
-4 [Dark Confidant](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BConfidant)3 [Pack Rat](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pack%2BRat)1 [Phyrexian Arena](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phyrexian%2BArena)3 [Inquisition of Kozilek](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek)1 [Smother](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Smother)1 [Darkblast](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Darkblast)1 [Dismember](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember)4 [Thoughtseize](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)3 [Liliana of the Veil](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil)2 [Memoricide](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Memoricide)2 [Damnation](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Damnation)
-
-##### Multi colored (5)
-
-2 [Tidehollow Sculler](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tidehollow%2BSculler)3 [Fulminator Mage](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fulminator%2BMage)
-
-##### Colorless (25)
-
-2 [Tectonic Edge](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tectonic%2BEdge)1 [Isolated Chapel](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Isolated%2BChapel)2 [Temple of Silence](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth)2 [Plains](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)1 [Vault of the Archangel](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vault%2Bof%2Bthe%2BArchangel)2 [Swamp](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)3 [Mutavault](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)4 [Marsh Flats](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats)2 [Verdant Catacombs](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)4 [Godless Shrine](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine)1 [Slaughter Pact](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BPact)
-
-75 Cards
-
-##### 1 (12)
-
-3 [Inquisition of Kozilek](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek)1 [Darkblast](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Darkblast)4 [Path to Exile](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)4 [Thoughtseize](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)
-
-##### 2 (15)
-
-4 [Dark Confidant](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BConfidant)2 [Tidehollow Sculler](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tidehollow%2BSculler)3 [Pack Rat](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pack%2BRat)1 [Smother](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Smother)1 [Rest in Peace](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rest%2Bin%2BPeace)2 [Disenchant](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disenchant)2 [Stony Silence](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stony%2BSilence)
-
-##### 3 (14)
-
-2 [Brimaz, King of Oreskos](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos)1 [Phyrexian Arena](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phyrexian%2BArena)1 [Dismember](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember)4 [Lingering Souls](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lingering%2BSouls)3 [Liliana of the Veil](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil)3 [Fulminator Mage](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fulminator%2BMage)
-
-##### 4 (7)
-
-2 [Memoricide](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Memoricide)3 [Leyline of Sanctity](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leyline%2Bof%2BSanctity)2 [Damnation](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Damnation)
-
-##### 5 (2)
-
-2 [Baneslayer Angel](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Baneslayer%2BAngel)
-
-50 Cards
-
-##### Common (6)
-
-2 [Plains](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)2 [Swamp](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)2 [Disenchant](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disenchant)
-
-##### Uncommon (18)
-
-2 [Tectonic Edge](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tectonic%2BEdge)2 [Tidehollow Sculler](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tidehollow%2BSculler)3 [Inquisition of Kozilek](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek)1 [Smother](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Smother)1 [Darkblast](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Darkblast)4 [Path to Exile](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)1 [Dismember](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember)4 [Lingering Souls](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lingering%2BSouls)
-
-##### Rare (40)
-
-1 [Isolated Chapel](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Isolated%2BChapel)2 [Temple of Silence](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth)1 [Vault of the Archangel](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vault%2Bof%2Bthe%2BArchangel)3 [Mutavault](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)4 [Marsh Flats](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats)2 [Verdant Catacombs](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)4 [Godless Shrine](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine)3 [Pack Rat](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pack%2BRat)1 [Slaughter Pact](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BPact)1 [Phyrexian Arena](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phyrexian%2BArena)4 [Thoughtseize](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)1 [Rest in Peace](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rest%2Bin%2BPeace)2 [Stony Silence](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stony%2BSilence)3 [Fulminator Mage](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fulminator%2BMage)2 [Memoricide](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Memoricide)3 [Leyline of Sanctity](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leyline%2Bof%2BSanctity)2 [Damnation](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Damnation)
-
-##### Mythic (11)
-
-4 [Dark Confidant](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BConfidant)2 [Brimaz, King of Oreskos](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos)2 [Baneslayer Angel](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Baneslayer%2BAngel)3 [Liliana of the Veil](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil)
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tectonic+Edge)
-
-[Deal Another Hand](https://web.archive.org/web/20140721000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Baneslayer+Angel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lingering+Souls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urborg%2C+Tomb+of+Yawgmoth)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brimaz%2C+King+of+Oreskos)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="christopher_dearings_white-black_discard">
+<h2>Christopher Dearing's White-Black Discard</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Liliana%2Bof%2Bthe%2BVeil">Liliana of the Veil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dark%2BConfidant">Dark Confidant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tidehollow%2BSculler">Tidehollow Sculler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brimaz%252C%2BKing%2Bof%2BOreskos">Brimaz, King of Oreskos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Baneslayer%2BAngel">Baneslayer Angel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pack%2BRat">Pack Rat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Inquisition%2Bof%2BKozilek">Inquisition of Kozilek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lingering%2BSouls">Lingering Souls</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Slaughter%2BPact">Slaughter Pact</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Smother">Smother</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Darkblast">Darkblast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Path%2Bto%2BExile">Path to Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dismember">Dismember</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Phyrexian%2BArena">Phyrexian Arena</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tectonic%2BEdge">Tectonic Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Isolated%2BChapel">Isolated Chapel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BSilence">Temple of Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Urborg%252C%2BTomb%2Bof%2BYawgmoth">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Vault%2Bof%2Bthe%2BArchangel">Vault of the Archangel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mutavault">Mutavault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Marsh%2BFlats">Marsh Flats</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Verdant%2BCatacombs">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Godless%2BShrine">Godless Shrine</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rest%2Bin%2BPeace">Rest in Peace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Disenchant">Disenchant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stony%2BSilence">Stony Silence</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Fulminator%2BMage">Fulminator Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Memoricide">Memoricide</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Leyline%2Bof%2BSanctity">Leyline of Sanctity</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Damnation">Damnation</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

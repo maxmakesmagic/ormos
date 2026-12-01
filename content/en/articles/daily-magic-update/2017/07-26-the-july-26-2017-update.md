@@ -123,102 +123,56 @@ Amonkhet as a lot of animal-people on it. Bull-people, bird-people, snake-people
 
 Robert took two of *Hour of Devastation*'s most powerful tribal cards and showed just how powerful they can be . . . without any other cards from those tribes. Honestly, it shouldn't be a huge surprise that [Crested Sunmare](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crested+Sunmare) and [Pride Sovereign](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pride+Sovereign) are powerful in their own right. I'm sure Robert would have loved to open a [Regal Caracal](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regal+Caracal) in pack three, but it's pretty obvious now that it would have been overkill. Well done!
 
-#### Robert Anderson's Hour of Devastation Draft
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Angel of the God-Pharaoh](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5Bthe%5D+%5BGod-Pharaoh%5D) 1 [Crested Sunmare](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrested%5D+%5BSunmare%5D) 3 [Oketra's Avenger](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOketra%5D+%5BAvenger%5D) 1 [Solitary Camel](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolitary%5D+%5BCamel%5D) 1 [Vizier of the True](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5Bthe%5D+%5BTrue%5D) 1 [Frilled Sandwalla](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrilled%5D+%5BSandwalla%5D) 1 [Harrier Naga](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrier%5D+%5BNaga%5D) 1 [Pride Sovereign](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPride%5D+%5BSovereign%5D) 1 [Quarry Beetle](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarry%5D+%5BBeetle%5D) 1 [Rampaging Hippo](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BHippo%5D) 1 [Sidewinder Naga](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidewinder%5D+%5BNaga%5D) 1 [Fan Bearer](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFan%5D+%5BBearer%5D) 1 [Oketra's Attendant](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOketra%5D+%5BAttendant%5D) 1 [Rhet-Crop Spearmaster](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhet-Crop%5D+%5BSpearmaster%5D) 
-
-##### Instant (7)
-
-2 [Sandblast](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandblast%5D) 1 [Ambuscade](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbuscade%5D) 1 [Djeru's Resolve](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjeru%5D+%5BResolve%5D) 1 [Mighty Leap](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 2 [Spidery Grasp](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpidery%5D+%5BGrasp%5D) 
-
-##### Enchantment (1)
-
-1 [Cartouche of Solidarity](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BSolidarity%5D) 
-
-##### Land (16)
-
-7 [Forest](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Plains](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Shefet Dunes](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BDunes%5D) 
-
-40 Cards 
-
-##### White (15)
-
-1 [Angel of the God-Pharaoh](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5Bthe%5D+%5BGod-Pharaoh%5D) 1 [Crested Sunmare](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrested%5D+%5BSunmare%5D) 3 [Oketra's Avenger](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOketra%5D+%5BAvenger%5D) 1 [Solitary Camel](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolitary%5D+%5BCamel%5D) 1 [Vizier of the True](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5Bthe%5D+%5BTrue%5D) 1 [Fan Bearer](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFan%5D+%5BBearer%5D) 1 [Oketra's Attendant](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOketra%5D+%5BAttendant%5D) 1 [Rhet-Crop Spearmaster](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhet-Crop%5D+%5BSpearmaster%5D) 1 [Cartouche of Solidarity](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BSolidarity%5D) 2 [Sandblast](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandblast%5D) 1 [Djeru's Resolve](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjeru%5D+%5BResolve%5D) 1 [Mighty Leap](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 
-
-##### Green (9)
-
-1 [Frilled Sandwalla](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrilled%5D+%5BSandwalla%5D) 1 [Harrier Naga](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrier%5D+%5BNaga%5D) 1 [Pride Sovereign](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPride%5D+%5BSovereign%5D) 1 [Quarry Beetle](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarry%5D+%5BBeetle%5D) 1 [Rampaging Hippo](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BHippo%5D) 1 [Sidewinder Naga](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidewinder%5D+%5BNaga%5D) 1 [Ambuscade](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbuscade%5D) 2 [Spidery Grasp](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpidery%5D+%5BGrasp%5D) 
-
-##### Colorless (16)
-
-7 [Forest](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Plains](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Shefet Dunes](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BDunes%5D) 
-
-40 Cards 
-
-##### 1 (4)
-
-1 [Frilled Sandwalla](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrilled%5D+%5BSandwalla%5D) 1 [Fan Bearer](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFan%5D+%5BBearer%5D) 1 [Cartouche of Solidarity](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BSolidarity%5D) 1 [Djeru's Resolve](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjeru%5D+%5BResolve%5D) 
-
-##### 2 (4)
-
-3 [Oketra's Avenger](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOketra%5D+%5BAvenger%5D) 1 [Mighty Leap](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 
-
-##### 3 (10)
-
-1 [Solitary Camel](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolitary%5D+%5BCamel%5D) 1 [Harrier Naga](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrier%5D+%5BNaga%5D) 1 [Pride Sovereign](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPride%5D+%5BSovereign%5D) 1 [Sidewinder Naga](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidewinder%5D+%5BNaga%5D) 1 [Rhet-Crop Spearmaster](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhet-Crop%5D+%5BSpearmaster%5D) 2 [Sandblast](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandblast%5D) 1 [Ambuscade](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbuscade%5D) 2 [Spidery Grasp](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpidery%5D+%5BGrasp%5D) 
-
-##### 4 (1)
-
-1 [Vizier of the True](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5Bthe%5D+%5BTrue%5D) 
-
-##### 5 (3)
-
-1 [Crested Sunmare](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrested%5D+%5BSunmare%5D) 1 [Quarry Beetle](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarry%5D+%5BBeetle%5D) 1 [Oketra's Attendant](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOketra%5D+%5BAttendant%5D) 
-
-##### 6 (2)
-
-1 [Angel of the God-Pharaoh](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5Bthe%5D+%5BGod-Pharaoh%5D) 1 [Rampaging Hippo](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BHippo%5D) 
-
-24 Cards 
-
-##### Common (33)
-
-3 [Oketra's Avenger](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOketra%5D+%5BAvenger%5D) 1 [Solitary Camel](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolitary%5D+%5BCamel%5D) 1 [Frilled Sandwalla](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrilled%5D+%5BSandwalla%5D) 1 [Harrier Naga](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrier%5D+%5BNaga%5D) 1 [Rampaging Hippo](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BHippo%5D) 1 [Sidewinder Naga](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidewinder%5D+%5BNaga%5D) 1 [Fan Bearer](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFan%5D+%5BBearer%5D) 1 [Rhet-Crop Spearmaster](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhet-Crop%5D+%5BSpearmaster%5D) 7 [Forest](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Plains](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Cartouche of Solidarity](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BSolidarity%5D) 2 [Sandblast](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandblast%5D) 1 [Ambuscade](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbuscade%5D) 1 [Djeru's Resolve](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjeru%5D+%5BResolve%5D) 1 [Mighty Leap](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 2 [Spidery Grasp](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpidery%5D+%5BGrasp%5D) 
-
-##### Uncommon (5)
-
-1 [Angel of the God-Pharaoh](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5Bthe%5D+%5BGod-Pharaoh%5D) 1 [Vizier of the True](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5Bthe%5D+%5BTrue%5D) 1 [Quarry Beetle](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarry%5D+%5BBeetle%5D) 1 [Oketra's Attendant](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOketra%5D+%5BAttendant%5D) 1 [Shefet Dunes](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BDunes%5D) 
-
-##### Rare (1)
-
-1 [Pride Sovereign](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPride%5D+%5BSovereign%5D) 
-
-##### Mythic (1)
-
-1 [Crested Sunmare](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrested%5D+%5BSunmare%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angel+of+the+God-Pharaoh)
-
-[Deal Another Hand](https://web.archive.org/web/20170726000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spidery+Grasp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crested+Sunmare)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sidewinder+Naga)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spidery+Grasp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sandblast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Angel of the God-Pharaoh";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crested Sunmare";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Oketra's Avenger";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Solitary Camel";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vizier of the True";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Frilled Sandwalla";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Harrier Naga";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pride Sovereign";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Quarry Beetle";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rampaging Hippo";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sidewinder Naga";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Fan Bearer";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Oketra's Attendant";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Rhet-Crop Spearmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Shefet Dunes";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Cartouche of Solidarity";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Sandblast";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Ambuscade";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Djeru's Resolve";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mighty Leap";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Spidery Grasp";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="robert_andersons_hour_of_devastation_draft">
+<h2>Robert Anderson's Hour of Devastation Draft</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5Bthe%5D+%5BGod-Pharaoh%5D">Angel of the God-Pharaoh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrested%5D+%5BSunmare%5D">Crested Sunmare</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOketra%5D+%5BAvenger%5D">Oketra's Avenger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolitary%5D+%5BCamel%5D">Solitary Camel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5Bthe%5D+%5BTrue%5D">Vizier of the True</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrilled%5D+%5BSandwalla%5D">Frilled Sandwalla</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrier%5D+%5BNaga%5D">Harrier Naga</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPride%5D+%5BSovereign%5D">Pride Sovereign</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarry%5D+%5BBeetle%5D">Quarry Beetle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BHippo%5D">Rampaging Hippo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidewinder%5D+%5BNaga%5D">Sidewinder Naga</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFan%5D+%5BBearer%5D">Fan Bearer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOketra%5D+%5BAttendant%5D">Oketra's Attendant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhet-Crop%5D+%5BSpearmaster%5D">Rhet-Crop Spearmaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandblast%5D">Sandblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbuscade%5D">Ambuscade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjeru%5D+%5BResolve%5D">Djeru's Resolve</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D">Mighty Leap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpidery%5D+%5BGrasp%5D">Spidery Grasp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BSolidarity%5D">Cartouche of Solidarity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BDunes%5D">Shefet Dunes</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

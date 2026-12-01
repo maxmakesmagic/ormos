@@ -139,209 +139,113 @@ Apparently there were some unusual drafting happening during the second draft of
 
  
 
-#### Akira Asahara - Crash
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Inkfathom Divers](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkfathom%5D+%5BDivers%5D) 1 [Paperfin Rascal](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 2 [Ringskipper](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRingskipper%5D) 1 [Sentinels of Glen Elendra](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinels%5D+%5Bof%5D+%5BGlen%5D+%5BElendra%5D) 2 [Silvergill Douser](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BDouser%5D) 1 [Sower of Temptation](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSower%5D+%5Bof%5D+%5BTemptation%5D) 1 [Streambed Aquitects](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreambed%5D+%5BAquitects%5D) 2 [Adder-Staff Boggart](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdder-Staff%5D+%5BBoggart%5D) 1 [Tar Pitcher](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTar%5D+%5BPitcher%5D) 
-
-##### Sorcery (3)
-
-2 [Ponder](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 1 [Consuming Bonfire](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BBonfire%5D) 
-
-##### Instant (5)
-
-1 [Broken Ambitions](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 3 [Whirlpool Whelm](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlpool%5D+%5BWhelm%5D) 1 [Lash Out](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 
-
-##### Enchantment (3)
-
-3 [Rebellion of the Flamekin](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebellion%5D+%5Bof%5D+%5Bthe%5D+%5BFlamekin%5D) 
-
-##### Land (16)
-
-9 [Island](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-39 Cards 
-
-##### Blue (15)
-
-1 [Inkfathom Divers](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkfathom%5D+%5BDivers%5D) 1 [Paperfin Rascal](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 2 [Ringskipper](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRingskipper%5D) 1 [Sentinels of Glen Elendra](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinels%5D+%5Bof%5D+%5BGlen%5D+%5BElendra%5D) 2 [Silvergill Douser](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BDouser%5D) 1 [Sower of Temptation](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSower%5D+%5Bof%5D+%5BTemptation%5D) 1 [Streambed Aquitects](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreambed%5D+%5BAquitects%5D) 1 [Broken Ambitions](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 2 [Ponder](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 3 [Whirlpool Whelm](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlpool%5D+%5BWhelm%5D) 
-
-##### Red (8)
-
-2 [Adder-Staff Boggart](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdder-Staff%5D+%5BBoggart%5D) 1 [Tar Pitcher](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTar%5D+%5BPitcher%5D) 1 [Consuming Bonfire](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BBonfire%5D) 1 [Lash Out](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 3 [Rebellion of the Flamekin](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebellion%5D+%5Bof%5D+%5Bthe%5D+%5BFlamekin%5D) 
-
-##### Colorless (16)
-
-9 [Island](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-39 Cards 
-
-##### 1 (3)
-
-1 [Broken Ambitions](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 2 [Ponder](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### 2 (10)
-
-2 [Ringskipper](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRingskipper%5D) 2 [Silvergill Douser](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BDouser%5D) 2 [Adder-Staff Boggart](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdder-Staff%5D+%5BBoggart%5D) 3 [Whirlpool Whelm](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlpool%5D+%5BWhelm%5D) 1 [Lash Out](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 
-
-##### 3 (2)
-
-1 [Paperfin Rascal](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 1 [Streambed Aquitects](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreambed%5D+%5BAquitects%5D) 
-
-##### 4 (6)
-
-1 [Sentinels of Glen Elendra](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinels%5D+%5Bof%5D+%5BGlen%5D+%5BElendra%5D) 1 [Sower of Temptation](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSower%5D+%5Bof%5D+%5BTemptation%5D) 1 [Tar Pitcher](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTar%5D+%5BPitcher%5D) 3 [Rebellion of the Flamekin](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebellion%5D+%5Bof%5D+%5Bthe%5D+%5BFlamekin%5D) 
-
-##### 5 (2)
-
-1 [Inkfathom Divers](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkfathom%5D+%5BDivers%5D) 1 [Consuming Bonfire](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BBonfire%5D) 
-
-23 Cards 
-
-##### Common (34)
-
-9 [Island](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Inkfathom Divers](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkfathom%5D+%5BDivers%5D) 1 [Paperfin Rascal](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 2 [Ringskipper](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRingskipper%5D) 1 [Sentinels of Glen Elendra](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinels%5D+%5Bof%5D+%5BGlen%5D+%5BElendra%5D) 2 [Silvergill Douser](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BDouser%5D) 1 [Streambed Aquitects](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreambed%5D+%5BAquitects%5D) 2 [Adder-Staff Boggart](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdder-Staff%5D+%5BBoggart%5D) 1 [Broken Ambitions](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 2 [Ponder](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 3 [Whirlpool Whelm](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlpool%5D+%5BWhelm%5D) 1 [Consuming Bonfire](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BBonfire%5D) 1 [Lash Out](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 
-
-##### Uncommon (4)
-
-1 [Tar Pitcher](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTar%5D+%5BPitcher%5D) 3 [Rebellion of the Flamekin](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebellion%5D+%5Bof%5D+%5Bthe%5D+%5BFlamekin%5D) 
-
-##### Rare (1)
-
-1 [Sower of Temptation](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSower%5D+%5Bof%5D+%5BTemptation%5D) 
-
-39 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20071111000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tar+Pitcher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ringskipper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sower+of+Temptation)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Inkfathom Divers";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Paperfin Rascal";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ringskipper";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Sentinels of Glen Elendra";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Silvergill Douser";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Sower of Temptation";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Streambed Aquitects";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Adder-Staff Boggart";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tar Pitcher";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Broken Ambitions";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Whirlpool Whelm";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Consuming Bonfire";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Lash Out";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Rebellion of the Flamekin";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="akira_asahara_-_crash">
+<h2>Akira Asahara - Crash</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkfathom%5D+%5BDivers%5D">Inkfathom Divers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D">Paperfin Rascal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRingskipper%5D">Ringskipper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinels%5D+%5Bof%5D+%5BGlen%5D+%5BElendra%5D">Sentinels of Glen Elendra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BDouser%5D">Silvergill Douser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSower%5D+%5Bof%5D+%5BTemptation%5D">Sower of Temptation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreambed%5D+%5BAquitects%5D">Streambed Aquitects</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdder-Staff%5D+%5BBoggart%5D">Adder-Staff Boggart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTar%5D+%5BPitcher%5D">Tar Pitcher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BBonfire%5D">Consuming Bonfire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D">Broken Ambitions</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlpool%5D+%5BWhelm%5D">Whirlpool Whelm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D">Lash Out</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebellion%5D+%5Bof%5D+%5Bthe%5D+%5BFlamekin%5D">Rebellion of the Flamekin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Kenji Tsumura picked up an interesting deck as well, ending up building a Treefolk deck around no less than six [Battlewand Oak](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewand+Oak)s. Starting on turn four, you could almost guarantee Kenji would be marching a sizeable herd of trees all over his opponent. He plays a Forest, they get bigger for the turn. He plays a Treefolk, they get bigger for the turn again. He plays one of his two [Incremental Growth](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Growth)s, several of them get bigger and not just for the turn. He plays his [Timber Protector](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timber+Protector), they aaaall get bigger, but probably only for a few seconds as his opponent invariably just packs up their cards.
 
  
 
-#### Kenji Tsumura - Treefolk
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-6 [Battlewand Oak](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewand%5D+%5BOak%5D) 1 [Bog-Strider Ash](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog-Strider%5D+%5BAsh%5D) 1 [Elvish Harbinger](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 1 [Immaculate Magistrate](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 1 [Jagged-Scar Archers](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged-Scar%5D+%5BArchers%5D) 2 [Kithkin Daggerdare](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BDaggerdare%5D) 1 [Timber Protector](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BProtector%5D) 1 [Doran, the Siege Tower](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoran,%5D+%5Bthe%5D+%5BSiege%5D+%5BTower%5D) 
-
-##### Sorcery (2)
-
-2 [Incremental Growth](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncremental%5D+%5BGrowth%5D) 
-
-##### Enchantment (3)
-
-1 [Epic Proportions](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BProportions%5D) 2 [Fertile Ground](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 
-
-##### Land (17)
-
-13 [Forest](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Swamp](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Tribal instant (3)
-
-1 [Gilt-Leaf Ambush](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 2 [Nameless Inversion](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 
-
-39 Cards 
-
-##### Black (2)
-
-2 [Nameless Inversion](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 
-
-##### Green (19)
-
-6 [Battlewand Oak](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewand%5D+%5BOak%5D) 1 [Bog-Strider Ash](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog-Strider%5D+%5BAsh%5D) 1 [Elvish Harbinger](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 1 [Immaculate Magistrate](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 1 [Jagged-Scar Archers](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged-Scar%5D+%5BArchers%5D) 2 [Kithkin Daggerdare](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BDaggerdare%5D) 1 [Timber Protector](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BProtector%5D) 1 [Epic Proportions](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BProportions%5D) 2 [Fertile Ground](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 1 [Gilt-Leaf Ambush](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 2 [Incremental Growth](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncremental%5D+%5BGrowth%5D) 
-
-##### Multi colored (1)
-
-1 [Doran, the Siege Tower](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoran,%5D+%5Bthe%5D+%5BSiege%5D+%5BTower%5D) 
-
-##### Colorless (17)
-
-13 [Forest](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Swamp](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-39 Cards 
-
-##### 2 (6)
-
-2 [Kithkin Daggerdare](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BDaggerdare%5D) 2 [Fertile Ground](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 2 [Nameless Inversion](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 
-
-##### 3 (10)
-
-6 [Battlewand Oak](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewand%5D+%5BOak%5D) 1 [Elvish Harbinger](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 1 [Jagged-Scar Archers](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged-Scar%5D+%5BArchers%5D) 1 [Doran, the Siege Tower](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoran,%5D+%5Bthe%5D+%5BSiege%5D+%5BTower%5D) 1 [Gilt-Leaf Ambush](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 
-
-##### 4 (2)
-
-1 [Bog-Strider Ash](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog-Strider%5D+%5BAsh%5D) 1 [Immaculate Magistrate](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 
-
-##### 5 (3)
-
-1 [Timber Protector](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BProtector%5D) 2 [Incremental Growth](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncremental%5D+%5BGrowth%5D) 
-
-##### 6 (1)
-
-1 [Epic Proportions](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BProportions%5D) 
-
-22 Cards 
-
-##### Common (31)
-
-13 [Forest](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Swamp](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 6 [Battlewand Oak](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewand%5D+%5BOak%5D) 1 [Bog-Strider Ash](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog-Strider%5D+%5BAsh%5D) 2 [Kithkin Daggerdare](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BDaggerdare%5D) 2 [Fertile Ground](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 1 [Gilt-Leaf Ambush](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 2 [Nameless Inversion](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 
-
-##### Uncommon (4)
-
-1 [Elvish Harbinger](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 1 [Jagged-Scar Archers](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged-Scar%5D+%5BArchers%5D) 2 [Incremental Growth](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncremental%5D+%5BGrowth%5D) 
-
-##### Rare (3)
-
-1 [Immaculate Magistrate](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 1 [Timber Protector](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BProtector%5D) 1 [Epic Proportions](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BProportions%5D) 
-
-##### Mythic (1)
-
-1 [Doran, the Siege Tower](https://web.archive.org/web/20071111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoran,%5D+%5Bthe%5D+%5BSiege%5D+%5BTower%5D) 
-
-39 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20071111000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timber+Protector)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlewand+Oak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jagged-Scar+Archers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlewand+Oak)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Battlewand Oak";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Bog-Strider Ash";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Harbinger";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Immaculate Magistrate";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Jagged-Scar Archers";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kithkin Daggerdare";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Timber Protector";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Doran, the Siege Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Epic Proportions";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fertile Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gilt-Leaf Ambush";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Incremental Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nameless Inversion";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="kenji_tsumura_-_treefolk">
+<h2>Kenji Tsumura - Treefolk</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewand%5D+%5BOak%5D">Battlewand Oak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog-Strider%5D+%5BAsh%5D">Bog-Strider Ash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D">Elvish Harbinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D">Immaculate Magistrate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged-Scar%5D+%5BArchers%5D">Jagged-Scar Archers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BDaggerdare%5D">Kithkin Daggerdare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BProtector%5D">Timber Protector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoran,%5D+%5Bthe%5D+%5BSiege%5D+%5BTower%5D">Doran, the Siege Tower</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncremental%5D+%5BGrowth%5D">Incremental Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BProportions%5D">Epic Proportions</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D">Fertile Ground</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D">Gilt-Leaf Ambush</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D">Nameless Inversion</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkit07/tsumura_draft02.jpg)
 

@@ -142,97 +142,52 @@ For each mana you spend, you tap a creature. Except... each creature you target 
 
 Yes, it's true: a real power of the Thaumaturge lies in X spells like [Glimpse the Sun God](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+the+Sun+God) and (I never expected to say this) *[Gridlock](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gridlock)*. Now that you know the X spell trick with this card, it sounds like it's time for you to graduate onto Thaumaturgy 102. 
 
-#### Gavin Verhey's Thaumaturgy 101 Class Project
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Battlefield Thaumaturge](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BThaumaturge%5D) 4 [Battlewise Hoplite](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 4 [Fabled Hero](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabled%5D+%5BHero%5D) 4 [Favored Hoplite](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFavored%5D+%5BHoplite%5D) 4 [Phalanx Leader](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BLeader%5D) 4 [Vanguard of Brimaz](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanguard%5D+%5Bof%5D+%5BBrimaz%5D) 
-
-##### Sorcery (4)
-
-4 [Launch the Fleet](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaunch%5D+%5Bthe%5D+%5BFleet%5D) 
-
-##### Instant (10)
-
-1 [Ajani's Presence](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPresence%5D) 4 [Dauntless Onslaught](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BOnslaught%5D) 4 [Glimpse the Sun God](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 1 [Gridlock](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGridlock%5D) 
-
-##### Land (22)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 4 [Island](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mana Confluence](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 8 [Plains](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Temple of Enlightenment](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 
-
-60 Cards 
-
-##### White (29)
-
-4 [Fabled Hero](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabled%5D+%5BHero%5D) 4 [Favored Hoplite](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFavored%5D+%5BHoplite%5D) 4 [Phalanx Leader](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BLeader%5D) 4 [Vanguard of Brimaz](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanguard%5D+%5Bof%5D+%5BBrimaz%5D) 1 [Ajani's Presence](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPresence%5D) 4 [Dauntless Onslaught](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BOnslaught%5D) 4 [Glimpse the Sun God](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 4 [Launch the Fleet](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaunch%5D+%5Bthe%5D+%5BFleet%5D) 
-
-##### Blue (5)
-
-4 [Battlefield Thaumaturge](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BThaumaturge%5D) 1 [Gridlock](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGridlock%5D) 
-
-##### Multi colored (4)
-
-4 [Battlewise Hoplite](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 
-
-##### Colorless (22)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 4 [Island](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mana Confluence](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 8 [Plains](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Temple of Enlightenment](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 
-
-60 Cards 
-
-##### 1 (14)
-
-4 [Favored Hoplite](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFavored%5D+%5BHoplite%5D) 1 [Ajani's Presence](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPresence%5D) 4 [Glimpse the Sun God](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 1 [Gridlock](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGridlock%5D) 4 [Launch the Fleet](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaunch%5D+%5Bthe%5D+%5BFleet%5D) 
-
-##### 2 (16)
-
-4 [Battlefield Thaumaturge](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BThaumaturge%5D) 4 [Battlewise Hoplite](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 4 [Phalanx Leader](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BLeader%5D) 4 [Vanguard of Brimaz](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanguard%5D+%5Bof%5D+%5BBrimaz%5D) 
-
-##### 3 (8)
-
-4 [Fabled Hero](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabled%5D+%5BHero%5D) 4 [Dauntless Onslaught](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BOnslaught%5D) 
-
-38 Cards 
-
-##### Common (13)
-
-4 [Island](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Plains](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Ajani's Presence](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPresence%5D) 
-
-##### Uncommon (25)
-
-4 [Battlewise Hoplite](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 4 [Favored Hoplite](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFavored%5D+%5BHoplite%5D) 4 [Phalanx Leader](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BLeader%5D) 4 [Vanguard of Brimaz](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanguard%5D+%5Bof%5D+%5BBrimaz%5D) 4 [Dauntless Onslaught](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BOnslaught%5D) 4 [Glimpse the Sun God](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 1 [Gridlock](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGridlock%5D) 
-
-##### Rare (20)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 4 [Temple of Enlightenment](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 4 [Battlefield Thaumaturge](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BThaumaturge%5D) 4 [Fabled Hero](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabled%5D+%5BHero%5D) 4 [Launch the Fleet](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaunch%5D+%5Bthe%5D+%5BFleet%5D) 
-
-##### Mythic (2)
-
-2 [Mana Confluence](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-
-[Deal Another Hand](https://web.archive.org/web/20140415000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glimpse+the+Sun+God)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlewise+Hoplite)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dauntless+Onslaught)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Enlightenment)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phalanx+Leader)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Thaumaturge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hallowed Fountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mana Confluence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Temple of Enlightenment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Battlefield Thaumaturge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Battlewise Hoplite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fabled Hero";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Favored Hoplite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Phalanx Leader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vanguard of Brimaz";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ajani's Presence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Dauntless Onslaught";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Glimpse the Sun God";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Gridlock";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Launch the Fleet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="gavin_verheys_thaumaturgy__class_project">
+<h2>Gavin Verhey's Thaumaturgy 101 Class Project</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BThaumaturge%5D">Battlefield Thaumaturge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D">Battlewise Hoplite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabled%5D+%5BHero%5D">Fabled Hero</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFavored%5D+%5BHoplite%5D">Favored Hoplite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BLeader%5D">Phalanx Leader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanguard%5D+%5Bof%5D+%5BBrimaz%5D">Vanguard of Brimaz</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaunch%5D+%5Bthe%5D+%5BFleet%5D">Launch the Fleet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BPresence%5D">Ajani's Presence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BOnslaught%5D">Dauntless Onslaught</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D">Glimpse the Sun God</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGridlock%5D">Gridlock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D">Hallowed Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D">Mana Confluence</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D">Temple of Enlightenment</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Thaumaturgy 102: X Marks the Spot
 
@@ -258,109 +213,58 @@ Of course, using the Battlefield Thaumaturge and enough mana, you can *also* jus
 
 If you've managed to let this all sink in, then perhaps it's time for you to move onto to Thaumaturgy 103...
 
-#### Gavin Verhey's Thaumaturgy 102 Class Project
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Battlefield Thaumaturge](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BThaumaturge%5D) 4 [Elvish Mystic](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Kiora's Follower](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 4 [Master Biomancer](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BBiomancer%5D) 4 [Master of Waves](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Zameck Guildmage](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZameck%5D+%5BGuildmage%5D) 
-
-##### Sorcery (4)
-
-4 [Curse of the Swine](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BSwine%5D) 
-
-##### Instant (3)
-
-1 [Gridlock](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGridlock%5D) 2 [Polymorphous Rush](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolymorphous%5D+%5BRush%5D) 
-
-##### Enchantment (2)
-
-2 [Dismiss into Dream](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D+%5Binto%5D+%5BDream%5D) 
-
-##### Land (23)
-
-4 [Breeding Pool](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 7 [Forest](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Island](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mana Confluence](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 2 [Mutavault](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 4 [Temple of Mystery](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 
-
-60 Cards 
-
-##### Blue (17)
-
-4 [Battlefield Thaumaturge](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BThaumaturge%5D) 4 [Master of Waves](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 4 [Curse of the Swine](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BSwine%5D) 2 [Dismiss into Dream](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D+%5Binto%5D+%5BDream%5D) 1 [Gridlock](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGridlock%5D) 2 [Polymorphous Rush](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolymorphous%5D+%5BRush%5D) 
-
-##### Green (8)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 
-
-##### Multi colored (12)
-
-4 [Kiora's Follower](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 4 [Master Biomancer](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BBiomancer%5D) 4 [Zameck Guildmage](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZameck%5D+%5BGuildmage%5D) 
-
-##### Colorless (23)
-
-4 [Breeding Pool](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 7 [Forest](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Island](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mana Confluence](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 2 [Mutavault](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 4 [Temple of Mystery](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 1 [Gridlock](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGridlock%5D) 
-
-##### 2 (20)
-
-4 [Battlefield Thaumaturge](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BThaumaturge%5D) 4 [Kiora's Follower](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Zameck Guildmage](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZameck%5D+%5BGuildmage%5D) 4 [Curse of the Swine](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BSwine%5D) 
-
-##### 3 (2)
-
-2 [Polymorphous Rush](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolymorphous%5D+%5BRush%5D) 
-
-##### 4 (8)
-
-4 [Master Biomancer](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BBiomancer%5D) 4 [Master of Waves](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 
-
-##### 7 (2)
-
-2 [Dismiss into Dream](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D+%5Binto%5D+%5BDream%5D) 
-
-37 Cards 
-
-##### Common (15)
-
-7 [Forest](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Island](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Elvish Mystic](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 
-
-##### Uncommon (9)
-
-4 [Kiora's Follower](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 4 [Zameck Guildmage](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZameck%5D+%5BGuildmage%5D) 1 [Gridlock](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGridlock%5D) 
-
-##### Rare (26)
-
-4 [Breeding Pool](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 2 [Mutavault](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 4 [Temple of Mystery](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 4 [Battlefield Thaumaturge](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BThaumaturge%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Curse of the Swine](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BSwine%5D) 2 [Dismiss into Dream](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D+%5Binto%5D+%5BDream%5D) 2 [Polymorphous Rush](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolymorphous%5D+%5BRush%5D) 
-
-##### Mythic (10)
-
-2 [Mana Confluence](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 4 [Master Biomancer](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BBiomancer%5D) 4 [Master of Waves](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-
-[Deal Another Hand](https://web.archive.org/web/20140415000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Curse+of+the+Swine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+Biomancer)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mana Confluence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mutavault";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Temple of Mystery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Battlefield Thaumaturge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Elvish Mystic";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kiora's Follower";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Master Biomancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Master of Waves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sylvan Caryatid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Zameck Guildmage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Curse of the Swine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dismiss into Dream";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Gridlock";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Polymorphous Rush";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="gavin_verheys_thaumaturgy__class_project">
+<h2>Gavin Verhey's Thaumaturgy 102 Class Project</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BThaumaturge%5D">Battlefield Thaumaturge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D">Kiora's Follower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BBiomancer%5D">Master Biomancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D">Master of Waves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZameck%5D+%5BGuildmage%5D">Zameck Guildmage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BSwine%5D">Curse of the Swine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGridlock%5D">Gridlock</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolymorphous%5D+%5BRush%5D">Polymorphous Rush</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D+%5Binto%5D+%5BDream%5D">Dismiss into Dream</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D">Mana Confluence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D">Mutavault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D">Temple of Mystery</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Thaumaturgy 103: Double Thaumaturgy
 
@@ -386,105 +290,54 @@ But what if you had three Thaumaturges and your opponent had those same three cr
 
 Now, what are the chances of that? Four Battlefield Thaumaturges, really? Well, it's time to bring everything we learned together for the Thaumaturgy final—and as we all were taught in *Jurassic Park*, with cloning, anything is possible... 
 
-#### Gavin Verhey's Thaumaturgy 103 Class Project
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Akroan Crusader](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BCrusader%5D) 4 [Artisan of Forms](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtisan%5D+%5Bof%5D+%5BForms%5D) 4 [Battlefield Thaumaturge](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BThaumaturge%5D) 1 [Clone](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 4 [Vanguard of Brimaz](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanguard%5D+%5Bof%5D+%5BBrimaz%5D) 
-
-##### Sorcery (7)
-
-3 [Hidden Strings](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BStrings%5D) 4 [Launch the Fleet](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaunch%5D+%5Bthe%5D+%5BFleet%5D) 
-
-##### Instant (12)
-
-4 [Aurelia's Fury](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia%5D+%5BFury%5D) 4 [Glimpse the Sun God](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 4 [Polymorphous Rush](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolymorphous%5D+%5BRush%5D) 
-
-##### Land (24)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 2 [Island](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mana Confluence](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 1 [Mountain](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Steam Vents](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Temple of Enlightenment](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 4 [Temple of Triumph](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 
-
-60 Cards 
-
-##### White (12)
-
-4 [Vanguard of Brimaz](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanguard%5D+%5Bof%5D+%5BBrimaz%5D) 4 [Glimpse the Sun God](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 4 [Launch the Fleet](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaunch%5D+%5Bthe%5D+%5BFleet%5D) 
-
-##### Blue (16)
-
-4 [Artisan of Forms](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtisan%5D+%5Bof%5D+%5BForms%5D) 4 [Battlefield Thaumaturge](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BThaumaturge%5D) 1 [Clone](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 3 [Hidden Strings](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BStrings%5D) 4 [Polymorphous Rush](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolymorphous%5D+%5BRush%5D) 
-
-##### Red (4)
-
-4 [Akroan Crusader](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BCrusader%5D) 
-
-##### Multi colored (4)
-
-4 [Aurelia's Fury](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia%5D+%5BFury%5D) 
-
-##### Colorless (24)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 2 [Island](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mana Confluence](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 1 [Mountain](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Steam Vents](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Temple of Enlightenment](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 4 [Temple of Triumph](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Akroan Crusader](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BCrusader%5D) 4 [Glimpse the Sun God](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 4 [Launch the Fleet](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaunch%5D+%5Bthe%5D+%5BFleet%5D) 
-
-##### 2 (19)
-
-4 [Artisan of Forms](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtisan%5D+%5Bof%5D+%5BForms%5D) 4 [Battlefield Thaumaturge](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BThaumaturge%5D) 4 [Vanguard of Brimaz](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanguard%5D+%5Bof%5D+%5BBrimaz%5D) 4 [Aurelia's Fury](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia%5D+%5BFury%5D) 3 [Hidden Strings](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BStrings%5D) 
-
-##### 3 (4)
-
-4 [Polymorphous Rush](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolymorphous%5D+%5BRush%5D) 
-
-##### 4 (1)
-
-1 [Clone](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 
-
-36 Cards 
-
-##### Common (12)
-
-2 [Island](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Akroan Crusader](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BCrusader%5D) 3 [Hidden Strings](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BStrings%5D) 
-
-##### Uncommon (8)
-
-4 [Vanguard of Brimaz](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanguard%5D+%5Bof%5D+%5BBrimaz%5D) 4 [Glimpse the Sun God](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 
-
-##### Rare (33)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 4 [Steam Vents](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Temple of Enlightenment](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 4 [Temple of Triumph](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 4 [Artisan of Forms](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtisan%5D+%5Bof%5D+%5BForms%5D) 4 [Battlefield Thaumaturge](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BThaumaturge%5D) 1 [Clone](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 4 [Launch the Fleet](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaunch%5D+%5Bthe%5D+%5BFleet%5D) 4 [Polymorphous Rush](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolymorphous%5D+%5BRush%5D) 
-
-##### Mythic (7)
-
-3 [Mana Confluence](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 4 [Aurelia's Fury](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia%5D+%5BFury%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-
-[Deal Another Hand](https://web.archive.org/web/20140415000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Enlightenment)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Artisan+of+Forms)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Thaumaturge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Artisan+of+Forms)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Launch+the+Fleet)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hallowed Fountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mana Confluence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Steam Vents";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Temple of Enlightenment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Temple of Triumph";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Akroan Crusader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Artisan of Forms";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Battlefield Thaumaturge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Clone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vanguard of Brimaz";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Aurelia's Fury";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Glimpse the Sun God";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hidden Strings";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Launch the Fleet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Polymorphous Rush";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="gavin_verheys_thaumaturgy__class_project">
+<h2>Gavin Verhey's Thaumaturgy 103 Class Project</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BCrusader%5D">Akroan Crusader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtisan%5D+%5Bof%5D+%5BForms%5D">Artisan of Forms</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BThaumaturge%5D">Battlefield Thaumaturge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D">Clone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanguard%5D+%5Bof%5D+%5BBrimaz%5D">Vanguard of Brimaz</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BStrings%5D">Hidden Strings</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaunch%5D+%5Bthe%5D+%5BFleet%5D">Launch the Fleet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia%5D+%5BFury%5D">Aurelia's Fury</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D">Glimpse the Sun God</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolymorphous%5D+%5BRush%5D">Polymorphous Rush</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D">Hallowed Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D">Mana Confluence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D">Temple of Enlightenment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D">Temple of Triumph</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Thaumaturgy 104: Electives
 

@@ -600,7 +600,51 @@ I have mentioned the new avatars already when I was talking about prize support,
 
 I think the best way to build a Vanguard deck around this avatar is to play cards that happen to deal damage to you as part of their effect – for example, Char. Char is perfectly acceptable card that which gets better with the Stuffy Doll avatar, because it suddenly deals 5 to your opponent and 1 to you. This is what I came up with:
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Standard with Vanguard – Stuffy Doll avatar</div>&#10;<div>By Frank Karsten</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20061025000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/fk11&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>2 &#10;                            <a>Battlefield Forge</a><br>2 &#10;                            <a>Brushland</a><br>2 &#10;                            <a>Forest</a><br>4 &#10;                            <a>Karplusan Forest</a><br>3 &#10;                            <a>Mountain</a><br>1 &#10;                            <a>Plains</a><br>2 &#10;                            <a>Sacred Foundry</a><br>4 &#10;                            <a>Stomping Ground</a><br>2 &#10;                            <a>Temple Garden</a><br>2 &#10;                            <a>Gemstone Caverns</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Stuffy Doll</a><br>4 &#10;                            <a>Tamanoa</a><br><hr>8 creatures</td>&#10;<td>4 &#10;                            <a>Blockbuster</a><br>4 &#10;                            <a>Char</a><br>4 &#10;                            <a>Farseek</a><br>4 &#10;                            <a>Orcish Cannonade</a><br>4 &#10;                            <a>Search for Tomorrow</a><br>4 &#10;                            <a>Squall Line</a><br>4 &#10;                            <a>Sulfurous Blast</a><br><hr>28 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Standard with Vanguard – Stuffy Doll avatar</h2>
+<p class="archive-deck-subtitle">By Frank Karsten</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battlefield+Forge">Battlefield Forge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brushland">Brushland</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karplusan+Forest">Karplusan Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Foundry">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gemstone+Caverns">Gemstone Caverns</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stuffy+Doll">Stuffy Doll</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tamanoa">Tamanoa</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blockbuster">Blockbuster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Char">Char</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Farseek">Farseek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orcish+Cannonade">Orcish Cannonade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Search+for+Tomorrow">Search for Tomorrow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squall+Line">Squall Line</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfurous+Blast">Sulfurous Blast</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Apart from Char, I also put in Squall Line and Orcish Cannonade, which have a similar purpose. For example, a Squall Line for X=6 now deals 3 to you and 9 to your opponent. Furthermore, I included Blockbuster and Sulfurous Blast, since those cards work equally well with the Stuffy Doll avatar. The real Stuffy Doll (the card, not the avatar) is a great combo with the aforementioned Earthquake variants, so I incorporated that as well. If you have Stuffy Doll in play and activate the avatar, then Sulfurous Blast will deal 2 damage to you and 8 damage to your opponent. Now that's breaking a symmetrical effect! Stuffy Doll also works well with Blockbuster since it can tap itself at will.
 
@@ -615,7 +659,44 @@ There is just one problem with this strategy: the Stuffy Doll avatar decreases y
 
 Breaking this avatar was hard. I considered building a combo that that aims to get infinite mana, since it could use Jaya Ballard as a win condition. I also thought about a Zoo-style deck that just plays assorted fast efficient creatures such as Savannah Lions and Watchwolf on the first couple turns, and then uses the avatar to deal the last couple points of damage to the dome. But those decks wouldn't be any fun, would they? Instead I looked for a deck that could generate ridiculous amounts of mana to pump into Jaya Ballard's ability. I finally found a use for Braid of Fire and went from there.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Standard with Vanguard – Jaya Ballard Avatar</div>&#10;<div>By Frank Karsten</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20061025000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/fk11&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>16 &#10;                            <a>Mountain</a><br>4 &#10;                            <a>Urza's Mine</a><br>4 &#10;                            <a>Urza's Power Plant</a><br>4 &#10;                            <a>Urza's Tower</a><br><hr>28 lands</td>&#10;<td>4 &#10;                            <a>Orcish Librarian</a><br>4 &#10;                            <a>Bogardan Hellkite</a><br>4 &#10;                            <a>Coal Stoker</a><br><hr>12 creatures</td>&#10;<td>4 &#10;                            <a>Fellwar Stone</a><br>4 &#10;                            <a>Furnace of Rath</a><br>4 &#10;                            <a>Braid of Fire</a><br>4 &#10;                            <a>Foriysian Totem</a><br>4 &#10;                            <a>Gauntlet of Power</a><br><hr>20 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Standard with Vanguard – Jaya Ballard Avatar</h2>
+<p class="archive-deck-subtitle">By Frank Karsten</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>28 lands</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Mine">Urza's Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Power+Plant">Urza's Power Plant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Tower">Urza's Tower</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orcish+Librarian">Orcish Librarian</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bogardan+Hellkite">Bogardan Hellkite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coal+Stoker">Coal Stoker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fellwar+Stone">Fellwar Stone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Furnace+of+Rath">Furnace of Rath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Braid+of+Fire">Braid of Fire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Foriysian+Totem">Foriysian Totem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gauntlet+of+Power">Gauntlet of Power</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 To be fair, the above deck looks horrendous, but I was trying to make a fun deck, not a competitive one. Apart from Braid of Fire, this deck generates lots of mana with Gauntlet of Power. If you don't have that artifact to turn your Mountains into super lands, then you can try to collect the three Urza lands for equally large amounts of mana. Orcish Librarian is a cool and random way to get closer to assembling the Urzatron, and I just wanted to include him because I love the picture of the card. I mean, he eats books! The rest of the deck consists of mana artifacts, Furnace of Rath (which doubles Jaya Ballard's efficiency), Coal Stoker (which gives you extra mana to pump into the avatar when it hits play), and Bogardan Hellkite (this deck has so much mana, so why not?). 
 

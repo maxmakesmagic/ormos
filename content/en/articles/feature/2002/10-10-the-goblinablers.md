@@ -96,89 +96,48 @@ To use [Airdrop Condor](https://web.archive.org/web/20021010000000/https://gathe
 
 Here's an example:
 
-#### Goblin Droppings
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Goblin Taskmaster](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 4 [Goblin Glider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGlider%5D) 4 [Goblin Sky Raider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSky%5D+%5BRaider%5D) 4 [Reckless One](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BOne%5D) 3 [Flamestick Courier](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamestick%5D+%5BCourier%5D) 3 [Airdrop Condor](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAirdrop%5D+%5BCondor%5D) 
-
-##### Sorcery (12)
-
-4 [Firebolt](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Reckless Charge](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 4 [Browbeat](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 
-
-##### Enchantment (2)
-
-2 [Granite Grip](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGranite%5D+%5BGrip%5D) 
-
-##### Land (24)
-
-20 [Mountain](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Goblin Burrows](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 
-
-60 Cards 
-
-##### Red (36)
-
-4 [Goblin Taskmaster](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 4 [Goblin Glider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGlider%5D) 4 [Goblin Sky Raider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSky%5D+%5BRaider%5D) 4 [Reckless One](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BOne%5D) 3 [Flamestick Courier](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamestick%5D+%5BCourier%5D) 3 [Airdrop Condor](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAirdrop%5D+%5BCondor%5D) 4 [Firebolt](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Reckless Charge](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 4 [Browbeat](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 2 [Granite Grip](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGranite%5D+%5BGrip%5D) 
-
-##### Colorless (24)
-
-20 [Mountain](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Goblin Burrows](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Goblin Taskmaster](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 4 [Firebolt](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Reckless Charge](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 
-
-##### 2 (4)
-
-4 [Goblin Glider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGlider%5D) 
-
-##### 3 (13)
-
-4 [Goblin Sky Raider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSky%5D+%5BRaider%5D) 3 [Flamestick Courier](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamestick%5D+%5BCourier%5D) 4 [Browbeat](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 2 [Granite Grip](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGranite%5D+%5BGrip%5D) 
-
-##### 4 (4)
-
-4 [Reckless One](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BOne%5D) 
-
-##### 5 (3)
-
-3 [Airdrop Condor](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAirdrop%5D+%5BCondor%5D) 
-
-36 Cards 
-
-##### Common (34)
-
-20 [Mountain](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Goblin Taskmaster](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 4 [Goblin Sky Raider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSky%5D+%5BRaider%5D) 4 [Reckless Charge](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 2 [Granite Grip](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGranite%5D+%5BGrip%5D) 
-
-##### Uncommon (26)
-
-4 [Goblin Burrows](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 4 [Goblin Glider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGlider%5D) 4 [Reckless One](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BOne%5D) 3 [Flamestick Courier](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamestick%5D+%5BCourier%5D) 3 [Airdrop Condor](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAirdrop%5D+%5BCondor%5D) 4 [Firebolt](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Browbeat](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20021010000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamestick+Courier)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Browbeat)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Burrows)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamestick+Courier)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sky+Raider)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Burrows";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Taskmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Goblin Glider";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Sky Raider";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Reckless One";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Flamestick Courier";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Airdrop Condor";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Firebolt";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reckless Charge";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Browbeat";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Granite Grip";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="goblin_droppings">
+<h2>Goblin Droppings</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D">Goblin Taskmaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGlider%5D">Goblin Glider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSky%5D+%5BRaider%5D">Goblin Sky Raider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BOne%5D">Reckless One</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamestick%5D+%5BCourier%5D">Flamestick Courier</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAirdrop%5D+%5BCondor%5D">Airdrop Condor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D">Firebolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D">Reckless Charge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D">Browbeat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGranite%5D+%5BGrip%5D">Granite Grip</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D">Goblin Burrows</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 If you want to add rares, cards like [Goblin King](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King), [Goblin Piledriver](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver), and [Goblin Pyromancer](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Pyromancer) fit this strategy perfectly. My favorite addition, however, is a Goblin that normally sits neglected in your trade binder -- you can use [Okk](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okk)! How cool is that? 
 
@@ -190,93 +149,59 @@ If you want to add rares, cards like [Goblin King](https://web.archive.org/web/2
 
 So what can you do with a lot of Goblin-fueled mana? The obvious answer is to use red "X" spells like [Blaze](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze) and [Firecat Blitz](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firecat+Blitz). You can drop your usual horde of 1- and 2-cost Goblins onto the table, and just when you are about to run out of steam . . . WHAM! It's time to end the game with a big doozy of a card. Or, as I've tried below, you can use Goblins that largely replace themselves -- like [Goblin Matron](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Matron) and [Embermage Goblin](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embermage+Goblin) -- to ensure your steady stream of Goblins: 
 
-#### Mmmm... Shiny
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Skirk Prospector](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 4 [Goblin Matron](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 4 [Embermage Goblin](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbermage%5D+%5BGoblin%5D) 3 [Goblin Raider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRaider%5D) 2 [Goblin Machinist](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMachinist%5D) 1 [Goblin Digging Team](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDigging%5D+%5BTeam%5D) 1 [Sparksmith](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 1 [Goblin Spelunkers](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 1 [Nosy Goblin](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNosy%5D+%5BGoblin%5D) 1 [Reckless One](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BOne%5D) 
-
-##### Sorcery (9)
-
-3 [Blaze](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 3 [Firecat Blitz](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 2 [Recoup](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 1 [Shower of Coals](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShower%5D+%5Bof%5D+%5BCoals%5D) 
-
-##### Instant (4)
-
-4 [Brightstone Ritual](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightstone%5D+%5BRitual%5D) 
-
-##### Artifact (4)
-
-4 [Fire Diamond](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 
-
-##### Land (21)
-
-19 [Mountain](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Goblin Burrows](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 
-
-60 Cards 
-
-##### Red (35)
-
-4 [Skirk Prospector](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 4 [Goblin Matron](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 4 [Embermage Goblin](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbermage%5D+%5BGoblin%5D) 3 [Goblin Raider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRaider%5D) 2 [Goblin Machinist](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMachinist%5D) 1 [Goblin Digging Team](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDigging%5D+%5BTeam%5D) 1 [Sparksmith](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 1 [Goblin Spelunkers](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 1 [Nosy Goblin](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNosy%5D+%5BGoblin%5D) 1 [Reckless One](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BOne%5D) 4 [Brightstone Ritual](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightstone%5D+%5BRitual%5D) 3 [Blaze](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 3 [Firecat Blitz](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 2 [Recoup](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 1 [Shower of Coals](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShower%5D+%5Bof%5D+%5BCoals%5D) 
-
-##### Colorless (25)
-
-19 [Mountain](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Goblin Burrows](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 4 [Fire Diamond](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Skirk Prospector](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 1 [Goblin Digging Team](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDigging%5D+%5BTeam%5D) 4 [Brightstone Ritual](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightstone%5D+%5BRitual%5D) 3 [Blaze](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 
-
-##### 2 (13)
-
-3 [Goblin Raider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRaider%5D) 1 [Sparksmith](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 4 [Fire Diamond](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 3 [Firecat Blitz](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 2 [Recoup](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 
-
-##### 3 (6)
-
-4 [Goblin Matron](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 1 [Goblin Spelunkers](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 1 [Nosy Goblin](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNosy%5D+%5BGoblin%5D) 
-
-##### 4 (5)
-
-4 [Embermage Goblin](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbermage%5D+%5BGoblin%5D) 1 [Reckless One](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BOne%5D) 
-
-##### 5 (3)
-
-2 [Goblin Machinist](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMachinist%5D) 1 [Shower of Coals](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShower%5D+%5Bof%5D+%5BCoals%5D) 
-
-39 Cards 
-
-##### Common (38)
-
-19 [Mountain](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Skirk Prospector](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 3 [Goblin Raider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRaider%5D) 1 [Goblin Digging Team](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDigging%5D+%5BTeam%5D) 1 [Sparksmith](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 1 [Goblin Spelunkers](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 1 [Nosy Goblin](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNosy%5D+%5BGoblin%5D) 4 [Brightstone Ritual](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightstone%5D+%5BRitual%5D) 4 [Fire Diamond](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 
-
-##### Uncommon (22)
-
-2 [Goblin Burrows](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 4 [Goblin Matron](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 4 [Embermage Goblin](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbermage%5D+%5BGoblin%5D) 2 [Goblin Machinist](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMachinist%5D) 1 [Reckless One](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BOne%5D) 3 [Blaze](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 3 [Firecat Blitz](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 2 [Recoup](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 1 [Shower of Coals](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShower%5D+%5Bof%5D+%5BCoals%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20021010000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brightstone+Ritual)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Burrows)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skirk+Prospector)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Embermage+Goblin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recoup)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fire+Diamond)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Burrows";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skirk Prospector";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Goblin Matron";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Embermage Goblin";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Goblin Raider";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Goblin Machinist";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Goblin Digging Team";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Sparksmith";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Spelunkers";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Nosy Goblin";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Reckless One";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Brightstone Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fire Diamond";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Blaze";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Firecat Blitz";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Recoup";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shower of Coals";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="mmmm_shiny">
+<h2>Mmmm... Shiny</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D">Skirk Prospector</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D">Goblin Matron</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbermage%5D+%5BGoblin%5D">Embermage Goblin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRaider%5D">Goblin Raider</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMachinist%5D">Goblin Machinist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDigging%5D+%5BTeam%5D">Goblin Digging Team</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D">Sparksmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D">Goblin Spelunkers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNosy%5D+%5BGoblin%5D">Nosy Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BOne%5D">Reckless One</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D">Blaze</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D">Firecat Blitz</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D">Recoup</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShower%5D+%5Bof%5D+%5BCoals%5D">Shower of Coals</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightstone%5D+%5BRitual%5D">Brightstone Ritual</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D">Fire Diamond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D">Goblin Burrows</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 When adding rares, your options start to get silly. [Mana Echoes](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Echoes) can help produce additional mana for cards like [Gratuitous Violence](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gratuitous+Violence), [Aggravated Assault](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aggravated+Assault), [Shivan Dragon](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon), or [Volley of Boulders](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volley+of+Boulders). [Riptide Replicator](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Replicator) actually has some nice synergy with a deck built around [Brightstone Ritual](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brightstone+Ritual). And of course you can always use [Overmaster](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overmaster) to make sure your big WHAM! resolves against a blue mage.
 
@@ -290,85 +215,49 @@ There isn't a lot of subtlety when using [Cabal Slaver](https://web.archive.org/
 
 In the deck below, I have gone a little overboard trying to ensure my Goblins won't get blocked. The decks in "House of Cards" are meant to push this kind of mental envelope, but you should obviously try what you think is best.
 
-#### Chain of Fools
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Festering Goblin](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 4 [Goblin Taskmaster](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 4 [Goblin Raider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRaider%5D) 4 [Goblin Glider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGlider%5D) 4 [Cabal Slaver](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BSlaver%5D) 4 [Goblin Chariot](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChariot%5D) 
-
-##### Sorcery (8)
-
-4 [Chainer's Edict](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Dirge of Dread](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 
-
-##### Instant (8)
-
-4 [Chain of Plasma](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BPlasma%5D) 4 [Smother](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 
-
-##### Land (20)
-
-9 [Mountain](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Goblin Burrows](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 
-
-60 Cards 
-
-##### Black (20)
-
-4 [Festering Goblin](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 4 [Cabal Slaver](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BSlaver%5D) 4 [Chainer's Edict](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Smother](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 4 [Dirge of Dread](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 
-
-##### Red (20)
-
-4 [Goblin Taskmaster](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 4 [Goblin Raider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRaider%5D) 4 [Goblin Glider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGlider%5D) 4 [Goblin Chariot](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChariot%5D) 4 [Chain of Plasma](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BPlasma%5D) 
-
-##### Colorless (20)
-
-9 [Mountain](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Goblin Burrows](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Festering Goblin](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 4 [Goblin Taskmaster](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 
-
-##### 2 (20)
-
-4 [Goblin Raider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRaider%5D) 4 [Goblin Glider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGlider%5D) 4 [Chain of Plasma](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BPlasma%5D) 4 [Chainer's Edict](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Smother](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 
-
-##### 3 (12)
-
-4 [Cabal Slaver](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BSlaver%5D) 4 [Goblin Chariot](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChariot%5D) 4 [Dirge of Dread](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 
-
-40 Cards 
-
-##### Common (38)
-
-9 [Mountain](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Festering Goblin](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 4 [Goblin Taskmaster](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 4 [Goblin Raider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRaider%5D) 4 [Goblin Chariot](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChariot%5D) 4 [Dirge of Dread](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 
-
-##### Uncommon (22)
-
-2 [Goblin Burrows](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 4 [Goblin Glider](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGlider%5D) 4 [Cabal Slaver](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BSlaver%5D) 4 [Chain of Plasma](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BPlasma%5D) 4 [Chainer's Edict](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Smother](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20021010000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chain+of+Plasma)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Chariot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Festering+Goblin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dirge+of+Dread)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Raider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Taskmaster)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Burrows";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Festering Goblin";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Taskmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Goblin Raider";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Goblin Glider";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cabal Slaver";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Chariot";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chain of Plasma";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chainer's Edict";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Smother";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dirge of Dread";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="chain_of_fools">
+<h2>Chain of Fools</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D">Festering Goblin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D">Goblin Taskmaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRaider%5D">Goblin Raider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGlider%5D">Goblin Glider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BSlaver%5D">Cabal Slaver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChariot%5D">Goblin Chariot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D">Chainer's Edict</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D">Dirge of Dread</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BPlasma%5D">Chain of Plasma</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D">Smother</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D">Goblin Burrows</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 If this article were discussing rares, I might discuss the fifth and final Goblinabler in *Onslaught:* [Tribal Golem](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Golem). Suffice it to say, a Goblin deck with [Tribal Golem](https://web.archive.org/web/20021010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Golem) won't resemble a normal Goblin deck either.
 

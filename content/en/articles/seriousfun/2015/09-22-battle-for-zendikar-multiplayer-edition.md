@@ -125,111 +125,73 @@ Better in multiplayer, much better in mill.
 
 I do love some [Drain Life](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drain+Life)/[Syphon Soul](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syphon+Soul) action, and in this set it comes in the form of Zulaport Cutthroat. It's not nearly the "everyone loses 3, you gain 3" of [Siege Rhino](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), but the Cutthroat costs far less, is only one color, and happens whenever a creature you control dies. I am currently running a wonderful deck that uses [Blood Artist](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) as a way to kill off my opponents. The Cutthroat only hits my creatures, but instead of one person taking damage, the Human Rogue Ally gives the damage to everyone!
 
-#### Zulaport Stairwell
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-1 [Ludevic's Test Subject](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLudevic%5D+%5BTest%5D+%5BSubject%5D) 4 [Zulaport Cutthroat](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZulaport%5D+%5BCutthroat%5D) 1 [Cephalid Looter](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 1 [Civilized Scholar](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivilized%5D+%5BScholar%5D) 1 [Deranged Assistant](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 1 [Drake Familiar](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BFamiliar%5D) 2 [Falkenrath Noble](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 1 [Ghastlord of Fugue](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastlord%5D+%5Bof%5D+%5BFugue%5D) 2 [Havengul Lich](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavengul%5D+%5BLich%5D) 1 [Mirror-Mad Phantasm](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror-Mad%5D+%5BPhantasm%5D) 1 [Murder of Crows](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D+%5Bof%5D+%5BCrows%5D) 1 [Sengir Autocrat](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 1 [Thought Courier](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 1 [Vedalken Æthermage](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5B%C3%86thermage%5D) 3 [Vela the Night-Clad](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVela%5D+%5Bthe%5D+%5BNight-Clad%5D) 2 [Sire of Stagnation](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSire%5D+%5Bof%5D+%5BStagnation%5D) 1 [Wingcrafter](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingcrafter%5D) 1 [Withered Wretch](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 1 [Wonder](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWonder%5D) 
-
-##### Instant (2)
-
-1 [Clutch of the Undercity](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 1 [Swan Song](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwan%5D+%5BSong%5D) 
-
-##### Artifact (4)
-
-3 [Dimir Signet](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Mistvein Borderpost](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 
-
-##### Enchantment (3)
-
-3 [Tombstone Stairwell](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstone%5D+%5BStairwell%5D) 
-
-##### Land (24)
-
-1 [Bojuka Bog](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBog%5D) 3 [Creeping Tar Pit](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BTar%5D+%5BPit%5D) 3 [Darkslick Shores](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkslick%5D+%5BShores%5D) 2 [Dimir Aqueduct](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 8 [Island](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Swamp](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Urborg](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 
-
-60 Cards 
-
-##### Blue (12)
-
-1 [Ludevic's Test Subject](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLudevic%5D+%5BTest%5D+%5BSubject%5D) 1 [Cephalid Looter](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 1 [Civilized Scholar](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivilized%5D+%5BScholar%5D) 1 [Deranged Assistant](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 1 [Drake Familiar](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BFamiliar%5D) 1 [Mirror-Mad Phantasm](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror-Mad%5D+%5BPhantasm%5D) 1 [Murder of Crows](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D+%5Bof%5D+%5BCrows%5D) 1 [Swan Song](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwan%5D+%5BSong%5D) 1 [Thought Courier](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 1 [Vedalken Æthermage](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5B%C3%86thermage%5D) 1 [Wingcrafter](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingcrafter%5D) 1 [Wonder](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWonder%5D) 
-
-##### Black (11)
-
-4 [Zulaport Cutthroat](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZulaport%5D+%5BCutthroat%5D) 2 [Falkenrath Noble](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 1 [Sengir Autocrat](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 3 [Tombstone Stairwell](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstone%5D+%5BStairwell%5D) 1 [Withered Wretch](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 
-
-##### Multi colored (8)
-
-1 [Clutch of the Undercity](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 1 [Ghastlord of Fugue](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastlord%5D+%5Bof%5D+%5BFugue%5D) 2 [Havengul Lich](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavengul%5D+%5BLich%5D) 1 [Mistvein Borderpost](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 3 [Vela the Night-Clad](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVela%5D+%5Bthe%5D+%5BNight-Clad%5D) 
-
-##### Colorless (29)
-
-1 [Bojuka Bog](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBog%5D) 3 [Creeping Tar Pit](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BTar%5D+%5BPit%5D) 3 [Darkslick Shores](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkslick%5D+%5BShores%5D) 2 [Dimir Aqueduct](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 3 [Dimir Signet](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 8 [Island](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Swamp](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Urborg](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 2 [Sire of Stagnation](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSire%5D+%5Bof%5D+%5BStagnation%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-1 [Swan Song](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwan%5D+%5BSong%5D) 1 [Wingcrafter](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingcrafter%5D) 
-
-##### 2 (13)
-
-1 [Ludevic's Test Subject](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLudevic%5D+%5BTest%5D+%5BSubject%5D) 4 [Zulaport Cutthroat](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZulaport%5D+%5BCutthroat%5D) 1 [Deranged Assistant](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 3 [Dimir Signet](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Drake Familiar](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BFamiliar%5D) 1 [Thought Courier](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 1 [Vedalken Æthermage](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5B%C3%86thermage%5D) 1 [Withered Wretch](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 
-
-##### 3 (3)
-
-1 [Cephalid Looter](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 1 [Civilized Scholar](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivilized%5D+%5BScholar%5D) 1 [Mistvein Borderpost](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 
-
-##### 4 (8)
-
-1 [Clutch of the Undercity](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 2 [Falkenrath Noble](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 1 [Sengir Autocrat](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 3 [Tombstone Stairwell](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstone%5D+%5BStairwell%5D) 1 [Wonder](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWonder%5D) 
-
-##### 5 (5)
-
-1 [Ghastlord of Fugue](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastlord%5D+%5Bof%5D+%5BFugue%5D) 2 [Havengul Lich](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavengul%5D+%5BLich%5D) 1 [Mirror-Mad Phantasm](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror-Mad%5D+%5BPhantasm%5D) 1 [Murder of Crows](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D+%5Bof%5D+%5BCrows%5D) 
-
-##### 6 (5)
-
-3 [Vela the Night-Clad](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVela%5D+%5Bthe%5D+%5BNight-Clad%5D) 2 [Sire of Stagnation](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSire%5D+%5Bof%5D+%5BStagnation%5D) 
-
-36 Cards 
-
-##### Common (25)
-
-1 [Bojuka Bog](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBog%5D) 1 [Cephalid Looter](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 1 [Deranged Assistant](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 3 [Dimir Signet](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Drake Familiar](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BFamiliar%5D) 8 [Island](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mistvein Borderpost](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 1 [Sengir Autocrat](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 5 [Swamp](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Thought Courier](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 1 [Vedalken Æthermage](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5B%C3%86thermage%5D) 1 [Wingcrafter](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingcrafter%5D) 
-
-##### Uncommon (14)
-
-4 [Zulaport Cutthroat](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZulaport%5D+%5BCutthroat%5D) 1 [Civilized Scholar](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivilized%5D+%5BScholar%5D) 1 [Clutch of the Undercity](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 2 [Dimir Aqueduct](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 2 [Falkenrath Noble](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 1 [Murder of Crows](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D+%5Bof%5D+%5BCrows%5D) 1 [Urborg](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D) 1 [Withered Wretch](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 1 [Wonder](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWonder%5D) 
-
-##### Rare (13)
-
-1 [Ludevic's Test Subject](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLudevic%5D+%5BTest%5D+%5BSubject%5D) 3 [Creeping Tar Pit](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BTar%5D+%5BPit%5D) 3 [Darkslick Shores](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkslick%5D+%5BShores%5D) 1 [Ghastlord of Fugue](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastlord%5D+%5Bof%5D+%5BFugue%5D) 1 [Swan Song](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwan%5D+%5BSong%5D) 3 [Tombstone Stairwell](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstone%5D+%5BStairwell%5D) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 
-
-##### Mythic (8)
-
-2 [Havengul Lich](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavengul%5D+%5BLich%5D) 1 [Mirror-Mad Phantasm](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror-Mad%5D+%5BPhantasm%5D) 3 [Vela the Night-Clad](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVela%5D+%5Bthe%5D+%5BNight-Clad%5D) 2 [Sire of Stagnation](https://web.archive.org/web/20150922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSire%5D+%5Bof%5D+%5BStagnation%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ludevic%27s+Test+Subject)
-
-[Deal Another Hand](https://web.archive.org/web/20150922000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Aqueduct)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistvein+Borderpost)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sire+of+Stagnation)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murder+of+Crows)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tombstone+Stairwell)
+<section class="archive-deck" data-deck id="zulaport_stairwell">
+<h2>Zulaport Stairwell</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLudevic%5D+%5BTest%5D+%5BSubject%5D">Ludevic's Test Subject</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZulaport%5D+%5BCutthroat%5D">Zulaport Cutthroat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D">Cephalid Looter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivilized%5D+%5BScholar%5D">Civilized Scholar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D">Deranged Assistant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BFamiliar%5D">Drake Familiar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D">Falkenrath Noble</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastlord%5D+%5Bof%5D+%5BFugue%5D">Ghastlord of Fugue</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavengul%5D+%5BLich%5D">Havengul Lich</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror-Mad%5D+%5BPhantasm%5D">Mirror-Mad Phantasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D+%5Bof%5D+%5BCrows%5D">Murder of Crows</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D">Sengir Autocrat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D">Thought Courier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5B%C3%86thermage%5D">Vedalken Æthermage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVela%5D+%5Bthe%5D+%5BNight-Clad%5D">Vela the Night-Clad</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSire%5D+%5Bof%5D+%5BStagnation%5D">Sire of Stagnation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingcrafter%5D">Wingcrafter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D">Withered Wretch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWonder%5D">Wonder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D">Clutch of the Undercity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwan%5D+%5BSong%5D">Swan Song</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D">Dimir Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D">Mistvein Borderpost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstone%5D+%5BStairwell%5D">Tombstone Stairwell</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBog%5D">Bojuka Bog</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BTar%5D+%5BPit%5D">Creeping Tar Pit</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkslick%5D+%5BShores%5D">Darkslick Shores</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D">Urborg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D">Urborg, Tomb of Yawgmoth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![](http://media.wizards.com/2015/bfz_8asdifk2Sk2cs/en_TcJSPnETZH.png)
 

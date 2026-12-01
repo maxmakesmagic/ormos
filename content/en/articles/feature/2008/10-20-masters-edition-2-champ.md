@@ -68,121 +68,86 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### Izzvergg
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-2 [Armored Griffin](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BGriffin%5D) 1 [Aysen Bureaucrats](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAysen%5D+%5BBureaucrats%5D) 1 [Aysen Crusader](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAysen%5D+%5BCrusader%5D) 1 [Combat Medic](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombat%5D+%5BMedic%5D) 2 [Icatian Javelineers](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BJavelineers%5D) 2 [Icatian Scout](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BScout%5D) 2 [Ironclaw Orcs](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronclaw%5D+%5BOrcs%5D) 1 [Kjeldoran Elite Guard](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BElite%5D+%5BGuard%5D) 2 [Royal Trooper](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BTrooper%5D) 
-
-##### Sorcery (2)
-
-1 [Lava Burst](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BBurst%5D) 1 [Righteous Fury](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BFury%5D) 
-
-##### Instant (6)
-
-2 [Death Spark](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BSpark%5D) 1 [Incinerate](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 3 [Panic](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D) 
-
-##### Artifact (2)
-
-1 [Lodestone Bauble](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BBauble%5D) 1 [Whirling Catapult](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirling%5D+%5BCatapult%5D) 
-
-##### Land (16)
-
-1 [Dwarven Ruins](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BRuins%5D) 7 [Mountain](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Ruins of Trokair](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuins%5D+%5Bof%5D+%5BTrokair%5D) 
-
-40 Cards 
-
-##### Sideboard (19)
-
-1 [Armor of Faith](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmor%5D+%5Bof%5D+%5BFaith%5D) 1 [Brainstorm](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Carapace](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarapace%5D) 1 [Cloak of Confusion](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloak%5D+%5Bof%5D+%5BConfusion%5D) 1 [Enervate](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnervate%5D) 1 [Errantry](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrantry%5D) 1 [Goblin Ski Patrol](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSki%5D+%5BPatrol%5D) 1 [Orcish Farmer](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BFarmer%5D) 1 [Orcish Lumberjack](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BLumberjack%5D) 1 [Portent](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D) 1 [Reinforcements](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReinforcements%5D) 1 [Snow-Covered Plains](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 1 [Snow-Covered Swamp](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D) 2 [Songs of the Damned](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSongs%5D+%5Bof%5D+%5Bthe%5D+%5BDamned%5D) 1 [Soul Kiss](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BKiss%5D) 1 [Underground Sea](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 1 [Wings of Aesthir](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWings%5D+%5Bof%5D+%5BAesthir%5D) 1 [Winter's Night](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BNight%5D) 
-
-##### White (15)
-
-2 [Armored Griffin](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BGriffin%5D) 1 [Aysen Bureaucrats](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAysen%5D+%5BBureaucrats%5D) 1 [Aysen Crusader](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAysen%5D+%5BCrusader%5D) 1 [Combat Medic](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombat%5D+%5BMedic%5D) 2 [Icatian Javelineers](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BJavelineers%5D) 2 [Icatian Scout](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BScout%5D) 1 [Kjeldoran Elite Guard](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BElite%5D+%5BGuard%5D) 2 [Royal Trooper](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BTrooper%5D) 1 [Righteous Fury](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BFury%5D) 1 [Armor of Faith](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmor%5D+%5Bof%5D+%5BFaith%5D) 1 [Reinforcements](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReinforcements%5D) 
-
-##### Blue (3)
-
-1 [Brainstorm](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Enervate](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnervate%5D) 1 [Portent](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D) 
-
-##### Black (4)
-
-1 [Cloak of Confusion](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloak%5D+%5Bof%5D+%5BConfusion%5D) 2 [Songs of the Damned](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSongs%5D+%5Bof%5D+%5Bthe%5D+%5BDamned%5D) 1 [Soul Kiss](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BKiss%5D) 
-
-##### Red (13)
-
-2 [Ironclaw Orcs](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronclaw%5D+%5BOrcs%5D) 2 [Death Spark](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BSpark%5D) 1 [Incinerate](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 1 [Lava Burst](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BBurst%5D) 3 [Panic](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D) 1 [Errantry](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrantry%5D) 1 [Goblin Ski Patrol](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSki%5D+%5BPatrol%5D) 1 [Orcish Farmer](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BFarmer%5D) 1 [Orcish Lumberjack](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BLumberjack%5D) 
-
-##### Green (1)
-
-1 [Carapace](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarapace%5D) 
-
-##### Multi colored (2)
-
-1 [Wings of Aesthir](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWings%5D+%5Bof%5D+%5BAesthir%5D) 1 [Winter's Night](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BNight%5D) 
-
-##### Colorless (21)
-
-1 [Dwarven Ruins](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BRuins%5D) 7 [Mountain](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Ruins of Trokair](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuins%5D+%5Bof%5D+%5BTrokair%5D) 1 [Lodestone Bauble](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BBauble%5D) 1 [Whirling Catapult](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirling%5D+%5BCatapult%5D) 1 [Snow-Covered Plains](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 1 [Snow-Covered Swamp](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D) 1 [Underground Sea](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 
-
-59 Cards 
-
-##### 1 (18)
-
-2 [Icatian Javelineers](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BJavelineers%5D) 2 [Icatian Scout](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BScout%5D) 2 [Death Spark](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BSpark%5D) 1 [Lava Burst](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BBurst%5D) 3 [Panic](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D) 1 [Armor of Faith](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmor%5D+%5Bof%5D+%5BFaith%5D) 1 [Brainstorm](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Carapace](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarapace%5D) 1 [Orcish Lumberjack](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BLumberjack%5D) 1 [Portent](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D) 1 [Reinforcements](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReinforcements%5D) 2 [Songs of the Damned](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSongs%5D+%5Bof%5D+%5Bthe%5D+%5BDamned%5D) 
-
-##### 2 (9)
-
-1 [Aysen Bureaucrats](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAysen%5D+%5BBureaucrats%5D) 2 [Ironclaw Orcs](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronclaw%5D+%5BOrcs%5D) 1 [Incinerate](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 1 [Cloak of Confusion](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloak%5D+%5Bof%5D+%5BConfusion%5D) 1 [Enervate](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnervate%5D) 1 [Errantry](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrantry%5D) 1 [Goblin Ski Patrol](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSki%5D+%5BPatrol%5D) 1 [Wings of Aesthir](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWings%5D+%5Bof%5D+%5BAesthir%5D) 
-
-##### 3 (6)
-
-1 [Combat Medic](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombat%5D+%5BMedic%5D) 2 [Royal Trooper](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BTrooper%5D) 1 [Orcish Farmer](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BFarmer%5D) 1 [Soul Kiss](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BKiss%5D) 1 [Winter's Night](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BNight%5D) 
-
-##### 4 (5)
-
-2 [Armored Griffin](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BGriffin%5D) 1 [Aysen Crusader](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAysen%5D+%5BCrusader%5D) 1 [Kjeldoran Elite Guard](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BElite%5D+%5BGuard%5D) 1 [Whirling Catapult](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirling%5D+%5BCatapult%5D) 
-
-##### 6 (1)
-
-1 [Righteous Fury](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BFury%5D) 
-
-39 Cards 
-
-##### Common (46)
-
-7 [Mountain](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Aysen Bureaucrats](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAysen%5D+%5BBureaucrats%5D) 1 [Combat Medic](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombat%5D+%5BMedic%5D) 2 [Icatian Javelineers](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BJavelineers%5D) 2 [Icatian Scout](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BScout%5D) 2 [Ironclaw Orcs](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronclaw%5D+%5BOrcs%5D) 1 [Kjeldoran Elite Guard](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BElite%5D+%5BGuard%5D) 2 [Royal Trooper](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BTrooper%5D) 2 [Death Spark](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BSpark%5D) 1 [Incinerate](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 3 [Panic](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D) 1 [Armor of Faith](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmor%5D+%5Bof%5D+%5BFaith%5D) 1 [Brainstorm](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Carapace](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarapace%5D) 1 [Cloak of Confusion](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloak%5D+%5Bof%5D+%5BConfusion%5D) 1 [Enervate](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnervate%5D) 1 [Errantry](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrantry%5D) 1 [Goblin Ski Patrol](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSki%5D+%5BPatrol%5D) 1 [Orcish Farmer](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BFarmer%5D) 1 [Orcish Lumberjack](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BLumberjack%5D) 1 [Portent](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D) 1 [Reinforcements](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReinforcements%5D) 1 [Snow-Covered Plains](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 1 [Snow-Covered Swamp](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D) 2 [Songs of the Damned](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSongs%5D+%5Bof%5D+%5Bthe%5D+%5BDamned%5D) 
-
-##### Uncommon (9)
-
-1 [Dwarven Ruins](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BRuins%5D) 1 [Ruins of Trokair](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuins%5D+%5Bof%5D+%5BTrokair%5D) 2 [Armored Griffin](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BGriffin%5D) 1 [Aysen Crusader](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAysen%5D+%5BCrusader%5D) 1 [Lava Burst](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BBurst%5D) 1 [Whirling Catapult](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirling%5D+%5BCatapult%5D) 1 [Soul Kiss](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BKiss%5D) 1 [Wings of Aesthir](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWings%5D+%5Bof%5D+%5BAesthir%5D) 
-
-##### Rare (4)
-
-1 [Lodestone Bauble](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BBauble%5D) 1 [Righteous Fury](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BFury%5D) 1 [Underground Sea](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 1 [Winter's Night](https://web.archive.org/web/20081020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BNight%5D) 
-
-59 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dwarven+Ruins)
-
-[Deal Another Hand](https://web.archive.org/web/20081020000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armored+Griffin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ironclaw+Orcs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Death+Spark)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Panic)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Death+Spark)
-
-a:38:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dwarven Ruins";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ruins of Trokair";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Armored Griffin";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Aysen Bureaucrats";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Aysen Crusader";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Combat Medic";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Icatian Javelineers";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Icatian Scout";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ironclaw Orcs";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Kjeldoran Elite Guard";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Royal Trooper";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Death Spark";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Lava Burst";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lodestone Bauble";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Panic";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Righteous Fury";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Whirling Catapult";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Armor of Faith";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Carapace";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cloak of Confusion";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Enervate";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Errantry";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Ski Patrol";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orcish Farmer";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Orcish Lumberjack";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Portent";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Reinforcements";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Snow-Covered Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Songs of the Damned";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Soul Kiss";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wings of Aesthir";s:22:"field\_card\_image\_front";a:0:{}}}i:37;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Winter's Night";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="izzvergg">
+<h2>Izzvergg</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BGriffin%5D">Armored Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAysen%5D+%5BBureaucrats%5D">Aysen Bureaucrats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAysen%5D+%5BCrusader%5D">Aysen Crusader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombat%5D+%5BMedic%5D">Combat Medic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BJavelineers%5D">Icatian Javelineers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BScout%5D">Icatian Scout</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronclaw%5D+%5BOrcs%5D">Ironclaw Orcs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BElite%5D+%5BGuard%5D">Kjeldoran Elite Guard</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BTrooper%5D">Royal Trooper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BBurst%5D">Lava Burst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BFury%5D">Righteous Fury</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BSpark%5D">Death Spark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D">Panic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BBauble%5D">Lodestone Bauble</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirling%5D+%5BCatapult%5D">Whirling Catapult</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BRuins%5D">Dwarven Ruins</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuins%5D+%5Bof%5D+%5BTrokair%5D">Ruins of Trokair</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (19)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmor%5D+%5Bof%5D+%5BFaith%5D">Armor of Faith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarapace%5D">Carapace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloak%5D+%5Bof%5D+%5BConfusion%5D">Cloak of Confusion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnervate%5D">Enervate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrantry%5D">Errantry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSki%5D+%5BPatrol%5D">Goblin Ski Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BFarmer%5D">Orcish Farmer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BLumberjack%5D">Orcish Lumberjack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D">Portent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReinforcements%5D">Reinforcements</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D">Snow-Covered Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D">Snow-Covered Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSongs%5D+%5Bof%5D+%5Bthe%5D+%5BDamned%5D">Songs of the Damned</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BKiss%5D">Soul Kiss</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D">Underground Sea</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWings%5D+%5Bof%5D+%5BAesthir%5D">Wings of Aesthir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BNight%5D">Winter's Night</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

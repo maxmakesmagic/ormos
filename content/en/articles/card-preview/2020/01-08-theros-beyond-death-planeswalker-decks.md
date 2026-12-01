@@ -79,218 +79,117 @@ You can view the *Theros Beyond Death* cards in the [Card Image Gallery](/en/art
 
 ![Eidolon of Inspiration](https://media.wizards.com/2019/thb/en_sXpTojDi37.png)![Elspeth's Devotee](https://media.wizards.com/2019/thb/en_rHILWwqhrW.png)![Sunlit Hoplite](https://media.wizards.com/2019/thb/en_8FOvNapFI4.png)
 
-#### Elspeth, Undaunted Hero
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Elspeth, Undaunted Hero](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BUndaunted%5D+%5BHero%5D) 
-
-##### Creature (23)
-
-1 [Taranika, Akroan Veteran](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaranika,%5D+%5BAkroan%5D+%5BVeteran%5D) 2 [Elspeth's Devotee](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth%5D+%5BDevotee%5D) 1 [Daxos, Blessed by the Sun](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaxos,%5D+%5BBlessed%5D+%5Bby%5D+%5Bthe%5D+%5BSun%5D) 2 [Archon of Falling Stars](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchon%5D+%5Bof%5D+%5BFalling%5D+%5BStars%5D) 4 [Daybreak Chimera](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BChimera%5D) 2 [Hero of the Winds](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5Bthe%5D+%5BWinds%5D) 4 [Leonin of the Lost Pride](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5Bof%5D+%5Bthe%5D+%5BLost%5D+%5BPride%5D) 3 [Eidolon of Inspiration](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BInspiration%5D) 4 [Sunlit Hoplite](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunlit%5D+%5BHoplite%5D) 
-
-##### Instant (5)
-
-3 [Karametra's Blessing](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra%5D+%5BBlessing%5D) 2 [Phalanx Tactics](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BTactics%5D) 
-
-##### Enchantment (6)
-
-3 [Indomitable Will](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndomitable%5D+%5BWill%5D) 3 [Dreadful Apathy](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadful%5D+%5BApathy%5D) 
-
-##### Land (25)
-
-25 [Plains](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (35)
-
-3 [Indomitable Will](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndomitable%5D+%5BWill%5D) 1 [Taranika, Akroan Veteran](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaranika,%5D+%5BAkroan%5D+%5BVeteran%5D) 2 [Elspeth's Devotee](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth%5D+%5BDevotee%5D) 1 [Daxos, Blessed by the Sun](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaxos,%5D+%5BBlessed%5D+%5Bby%5D+%5Bthe%5D+%5BSun%5D) 2 [Archon of Falling Stars](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchon%5D+%5Bof%5D+%5BFalling%5D+%5BStars%5D) 4 [Daybreak Chimera](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BChimera%5D) 2 [Hero of the Winds](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5Bthe%5D+%5BWinds%5D) 4 [Leonin of the Lost Pride](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5Bof%5D+%5Bthe%5D+%5BLost%5D+%5BPride%5D) 3 [Eidolon of Inspiration](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BInspiration%5D) 4 [Sunlit Hoplite](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunlit%5D+%5BHoplite%5D) 3 [Dreadful Apathy](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadful%5D+%5BApathy%5D) 3 [Karametra's Blessing](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra%5D+%5BBlessing%5D) 2 [Phalanx Tactics](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BTactics%5D) 1 [Elspeth, Undaunted Hero](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BUndaunted%5D+%5BHero%5D) 
-
-##### Colorless (25)
-
-25 [Plains](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Karametra's Blessing](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra%5D+%5BBlessing%5D) 
-
-##### 2 (14)
-
-3 [Indomitable Will](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndomitable%5D+%5BWill%5D) 1 [Daxos, Blessed by the Sun](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaxos,%5D+%5BBlessed%5D+%5Bby%5D+%5Bthe%5D+%5BSun%5D) 4 [Leonin of the Lost Pride](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5Bof%5D+%5Bthe%5D+%5BLost%5D+%5BPride%5D) 4 [Sunlit Hoplite](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunlit%5D+%5BHoplite%5D) 2 [Phalanx Tactics](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BTactics%5D) 
-
-##### 3 (7)
-
-1 [Taranika, Akroan Veteran](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaranika,%5D+%5BAkroan%5D+%5BVeteran%5D) 3 [Eidolon of Inspiration](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BInspiration%5D) 3 [Dreadful Apathy](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadful%5D+%5BApathy%5D) 
-
-##### 4 (4)
-
-2 [Elspeth's Devotee](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth%5D+%5BDevotee%5D) 2 [Hero of the Winds](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5Bthe%5D+%5BWinds%5D) 
-
-##### 5 (5)
-
-4 [Daybreak Chimera](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BChimera%5D) 1 [Elspeth, Undaunted Hero](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BUndaunted%5D+%5BHero%5D) 
-
-##### 6 (2)
-
-2 [Archon of Falling Stars](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchon%5D+%5Bof%5D+%5BFalling%5D+%5BStars%5D) 
-
-35 Cards 
-
-##### Common (46)
-
-3 [Indomitable Will](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndomitable%5D+%5BWill%5D) 4 [Daybreak Chimera](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BChimera%5D) 4 [Leonin of the Lost Pride](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5Bof%5D+%5Bthe%5D+%5BLost%5D+%5BPride%5D) 4 [Sunlit Hoplite](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunlit%5D+%5BHoplite%5D) 25 [Plains](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Dreadful Apathy](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadful%5D+%5BApathy%5D) 3 [Karametra's Blessing](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra%5D+%5BBlessing%5D) 
-
-##### Uncommon (10)
-
-1 [Daxos, Blessed by the Sun](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaxos,%5D+%5BBlessed%5D+%5Bby%5D+%5Bthe%5D+%5BSun%5D) 2 [Archon of Falling Stars](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchon%5D+%5Bof%5D+%5BFalling%5D+%5BStars%5D) 2 [Hero of the Winds](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5Bthe%5D+%5BWinds%5D) 3 [Eidolon of Inspiration](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BInspiration%5D) 2 [Phalanx Tactics](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BTactics%5D) 
-
-##### Rare (3)
-
-1 [Taranika, Akroan Veteran](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaranika,%5D+%5BAkroan%5D+%5BVeteran%5D) 2 [Elspeth's Devotee](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth%5D+%5BDevotee%5D) 
-
-##### Mythic (1)
-
-1 [Elspeth, Undaunted Hero](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BUndaunted%5D+%5BHero%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Indomitable+Will)
-
-[Deal Another Hand](https://web.archive.org/web/20200108000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Indomitable+Will)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elspeth%27s+Devotee)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dreadful+Apathy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Indomitable Will";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Taranika, Akroan Veteran";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Elspeth's Devotee";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Daxos, Blessed by the Sun";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Archon of Falling Stars";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Daybreak Chimera";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hero of the Winds";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Leonin of the Lost Pride";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Eidolon of Inspiration";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sunlit Hoplite";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"25";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dreadful Apathy";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Karametra's Blessing";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phalanx Tactics";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Elspeth, Undaunted Hero";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="elspeth_undaunted_hero">
+<h2>Elspeth, Undaunted Hero</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BUndaunted%5D+%5BHero%5D">Elspeth, Undaunted Hero</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaranika,%5D+%5BAkroan%5D+%5BVeteran%5D">Taranika, Akroan Veteran</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth%5D+%5BDevotee%5D">Elspeth's Devotee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaxos,%5D+%5BBlessed%5D+%5Bby%5D+%5Bthe%5D+%5BSun%5D">Daxos, Blessed by the Sun</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchon%5D+%5Bof%5D+%5BFalling%5D+%5BStars%5D">Archon of Falling Stars</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BChimera%5D">Daybreak Chimera</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5Bthe%5D+%5BWinds%5D">Hero of the Winds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5Bof%5D+%5Bthe%5D+%5BLost%5D+%5BPride%5D">Leonin of the Lost Pride</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BInspiration%5D">Eidolon of Inspiration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunlit%5D+%5BHoplite%5D">Sunlit Hoplite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra%5D+%5BBlessing%5D">Karametra's Blessing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BTactics%5D">Phalanx Tactics</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndomitable%5D+%5BWill%5D">Indomitable Will</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadful%5D+%5BApathy%5D">Dreadful Apathy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="25"><span class="archive-deck-quantity">25</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Tymaret, Chosen from Death](https://media.wizards.com/2019/thb/en_okNLbA3APn.png)![Ashiok, Sculptor of Fears](https://media.wizards.com/2019/thb/en_6A1S5M9G8T.png)
 
 ![Swimmer in Nightmares](https://media.wizards.com/2019/thb/en_Uctb1CiuY3.png)![Mindwrack Harpy](https://media.wizards.com/2019/thb/en_HPct7mKP5M.png)![Ashiok's Forerunner](https://media.wizards.com/2019/thb/en_nafzOjzs4s.png)
 
-#### Ashiok, Sculptor of Fears
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Ashiok, Sculptor of Fears](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshiok,%5D+%5BSculptor%5D+%5Bof%5D+%5BFears%5D) 
-
-##### Creature (23)
-
-1 [Gravebreaker Lamia](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravebreaker%5D+%5BLamia%5D) 1 [Tymaret, Chosen from Death](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTymaret,%5D+%5BChosen%5D+%5Bfrom%5D+%5BDeath%5D) 3 [Towering-Wave Mystic](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering-Wave%5D+%5BMystic%5D) 2 [Devourer of Memory](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevourer%5D+%5Bof%5D+%5BMemory%5D) 3 [Swimmer in Nightmares](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwimmer%5D+%5Bin%5D+%5BNightmares%5D) 2 [Elite Instructor](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInstructor%5D) 3 [Underworld Charger](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BCharger%5D) 4 [Mindwrack Harpy](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindwrack%5D+%5BHarpy%5D) 2 [Pharika's Spawn](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BSpawn%5D) 2 [Ashiok's Forerunner](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshiok%5D+%5BForerunner%5D) 
-
-##### Sorcery (5)
-
-3 [Sleep of the Dead](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 2 [Funeral Rites](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuneral%5D+%5BRites%5D) 
-
-##### Instant (4)
-
-2 [Glimpse of Freedom](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bof%5D+%5BFreedom%5D) 2 [Final Death](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BDeath%5D) 
-
-##### Enchantment (2)
-
-2 [Mire's Grasp](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BGrasp%5D) 
-
-##### Land (25)
-
-2 [Unknown Shores](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnknown%5D+%5BShores%5D) 12 [Swamp](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 11 [Island](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (13)
-
-3 [Sleep of the Dead](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 3 [Towering-Wave Mystic](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering-Wave%5D+%5BMystic%5D) 2 [Glimpse of Freedom](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bof%5D+%5BFreedom%5D) 3 [Swimmer in Nightmares](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwimmer%5D+%5Bin%5D+%5BNightmares%5D) 2 [Elite Instructor](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInstructor%5D) 
-
-##### Black (17)
-
-1 [Gravebreaker Lamia](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravebreaker%5D+%5BLamia%5D) 1 [Tymaret, Chosen from Death](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTymaret,%5D+%5BChosen%5D+%5Bfrom%5D+%5BDeath%5D) 2 [Mire's Grasp](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BGrasp%5D) 3 [Underworld Charger](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BCharger%5D) 2 [Funeral Rites](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuneral%5D+%5BRites%5D) 4 [Mindwrack Harpy](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindwrack%5D+%5BHarpy%5D) 2 [Pharika's Spawn](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BSpawn%5D) 2 [Final Death](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BDeath%5D) 
-
-##### Multi colored (5)
-
-2 [Devourer of Memory](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevourer%5D+%5Bof%5D+%5BMemory%5D) 2 [Ashiok's Forerunner](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshiok%5D+%5BForerunner%5D) 1 [Ashiok, Sculptor of Fears](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshiok,%5D+%5BSculptor%5D+%5Bof%5D+%5BFears%5D) 
-
-##### Colorless (25)
-
-2 [Unknown Shores](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnknown%5D+%5BShores%5D) 12 [Swamp](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 11 [Island](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Sleep of the Dead](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 
-
-##### 2 (10)
-
-1 [Tymaret, Chosen from Death](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTymaret,%5D+%5BChosen%5D+%5Bfrom%5D+%5BDeath%5D) 3 [Towering-Wave Mystic](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering-Wave%5D+%5BMystic%5D) 2 [Devourer of Memory](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevourer%5D+%5Bof%5D+%5BMemory%5D) 2 [Mire's Grasp](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BGrasp%5D) 2 [Glimpse of Freedom](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bof%5D+%5BFreedom%5D) 
-
-##### 3 (10)
-
-3 [Swimmer in Nightmares](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwimmer%5D+%5Bin%5D+%5BNightmares%5D) 2 [Elite Instructor](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInstructor%5D) 3 [Underworld Charger](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BCharger%5D) 2 [Funeral Rites](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuneral%5D+%5BRites%5D) 
-
-##### 4 (6)
-
-4 [Mindwrack Harpy](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindwrack%5D+%5BHarpy%5D) 2 [Pharika's Spawn](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BSpawn%5D) 
-
-##### 5 (5)
-
-1 [Gravebreaker Lamia](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravebreaker%5D+%5BLamia%5D) 2 [Ashiok's Forerunner](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshiok%5D+%5BForerunner%5D) 2 [Final Death](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BDeath%5D) 
-
-##### 6 (1)
-
-1 [Ashiok, Sculptor of Fears](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshiok,%5D+%5BSculptor%5D+%5Bof%5D+%5BFears%5D) 
-
-35 Cards 
-
-##### Common (46)
-
-2 [Unknown Shores](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnknown%5D+%5BShores%5D) 3 [Sleep of the Dead](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 3 [Towering-Wave Mystic](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering-Wave%5D+%5BMystic%5D) 2 [Mire's Grasp](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BGrasp%5D) 2 [Elite Instructor](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInstructor%5D) 3 [Underworld Charger](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BCharger%5D) 2 [Funeral Rites](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuneral%5D+%5BRites%5D) 4 [Mindwrack Harpy](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindwrack%5D+%5BHarpy%5D) 2 [Final Death](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BDeath%5D) 12 [Swamp](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 11 [Island](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (10)
-
-1 [Tymaret, Chosen from Death](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTymaret,%5D+%5BChosen%5D+%5Bfrom%5D+%5BDeath%5D) 2 [Devourer of Memory](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevourer%5D+%5Bof%5D+%5BMemory%5D) 2 [Glimpse of Freedom](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bof%5D+%5BFreedom%5D) 3 [Swimmer in Nightmares](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwimmer%5D+%5Bin%5D+%5BNightmares%5D) 2 [Pharika's Spawn](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BSpawn%5D) 
-
-##### Rare (3)
-
-1 [Gravebreaker Lamia](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravebreaker%5D+%5BLamia%5D) 2 [Ashiok's Forerunner](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshiok%5D+%5BForerunner%5D) 
-
-##### Mythic (1)
-
-1 [Ashiok, Sculptor of Fears](https://web.archive.org/web/20200108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshiok,%5D+%5BSculptor%5D+%5Bof%5D+%5BFears%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unknown+Shores)
-
-[Deal Another Hand](https://web.archive.org/web/20200108000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindwrack+Harpy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashiok%2C+Sculptor+of+Fears)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devourer+of+Memory)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Unknown Shores";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gravebreaker Lamia";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sleep of the Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Tymaret, Chosen from Death";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Towering-Wave Mystic";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Devourer of Memory";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mire's Grasp";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Glimpse of Freedom";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Swimmer in Nightmares";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elite Instructor";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Underworld Charger";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Funeral Rites";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mindwrack Harpy";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pharika's Spawn";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ashiok's Forerunner";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Final Death";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Ashiok, Sculptor of Fears";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="ashiok_sculptor_of_fears">
+<h2>Ashiok, Sculptor of Fears</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshiok,%5D+%5BSculptor%5D+%5Bof%5D+%5BFears%5D">Ashiok, Sculptor of Fears</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravebreaker%5D+%5BLamia%5D">Gravebreaker Lamia</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTymaret,%5D+%5BChosen%5D+%5Bfrom%5D+%5BDeath%5D">Tymaret, Chosen from Death</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering-Wave%5D+%5BMystic%5D">Towering-Wave Mystic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevourer%5D+%5Bof%5D+%5BMemory%5D">Devourer of Memory</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwimmer%5D+%5Bin%5D+%5BNightmares%5D">Swimmer in Nightmares</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInstructor%5D">Elite Instructor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BCharger%5D">Underworld Charger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindwrack%5D+%5BHarpy%5D">Mindwrack Harpy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BSpawn%5D">Pharika's Spawn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshiok%5D+%5BForerunner%5D">Ashiok's Forerunner</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D">Sleep of the Dead</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuneral%5D+%5BRites%5D">Funeral Rites</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bof%5D+%5BFreedom%5D">Glimpse of Freedom</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BDeath%5D">Final Death</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BGrasp%5D">Mire's Grasp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnknown%5D+%5BShores%5D">Unknown Shores</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

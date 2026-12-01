@@ -72,97 +72,59 @@ This morning, we posted the Sealed pool of a mystery player who is playing in th
 
 The Deck
 
-#### Mystery Sealed Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Heliod's Emissary](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BEmissary%5D) 2 [Hopeful Eidolon](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHopeful%5D+%5BEidolon%5D) 1 [Centaur Battlemaster](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BBattlemaster%5D) 1 [Vulpine Goliath](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulpine%5D+%5BGoliath%5D) 1 [Elite Skirmisher](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Griffin Dreamfinder](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BDreamfinder%5D) 1 [Oreskos Sun Guide](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSun%5D+%5BGuide%5D) 1 [Nyxborn Wolf](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 1 [Pheres-Band Tromper](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BTromper%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 1 [Akroan Mastiff](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BMastiff%5D) 1 [Harvestguard Alseids](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvestguard%5D+%5BAlseids%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 1 [Stonewise Fortifier](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewise%5D+%5BFortifier%5D) 2 [Golden Hind](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BHind%5D) 1 [Oakheart Dryads](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOakheart%5D+%5BDryads%5D) 
-
-##### Instant (3)
-
-1 [Consign to Dust](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsign%5D+%5Bto%5D+%5BDust%5D) 1 [Aspect of Hydra](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 1 [Acolyte's Reward](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5BReward%5D) 
-
-##### Enchantment (2)
-
-1 [Chosen by Heliod](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChosen%5D+%5Bby%5D+%5BHeliod%5D) 1 [Feral Invocation](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BInvocation%5D) 
-
-##### Land (17)
-
-9 [Forest](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Plains](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (12)
-
-1 [Heliod's Emissary](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BEmissary%5D) 2 [Hopeful Eidolon](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHopeful%5D+%5BEidolon%5D) 1 [Elite Skirmisher](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Griffin Dreamfinder](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BDreamfinder%5D) 1 [Oreskos Sun Guide](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSun%5D+%5BGuide%5D) 1 [Akroan Mastiff](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BMastiff%5D) 1 [Harvestguard Alseids](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvestguard%5D+%5BAlseids%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 1 [Stonewise Fortifier](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewise%5D+%5BFortifier%5D) 1 [Chosen by Heliod](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChosen%5D+%5Bby%5D+%5BHeliod%5D) 1 [Acolyte's Reward](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5BReward%5D) 
-
-##### Green (11)
-
-1 [Centaur Battlemaster](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BBattlemaster%5D) 1 [Vulpine Goliath](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulpine%5D+%5BGoliath%5D) 1 [Nyxborn Wolf](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 1 [Pheres-Band Tromper](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BTromper%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 2 [Golden Hind](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BHind%5D) 1 [Oakheart Dryads](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOakheart%5D+%5BDryads%5D) 1 [Consign to Dust](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsign%5D+%5Bto%5D+%5BDust%5D) 1 [Feral Invocation](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BInvocation%5D) 1 [Aspect of Hydra](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 
-
-##### Colorless (17)
-
-9 [Forest](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Plains](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-2 [Hopeful Eidolon](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHopeful%5D+%5BEidolon%5D) 1 [Aspect of Hydra](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 
-
-##### 2 (8)
-
-1 [Oreskos Sun Guide](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSun%5D+%5BGuide%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 1 [Stonewise Fortifier](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewise%5D+%5BFortifier%5D) 2 [Golden Hind](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BHind%5D) 1 [Chosen by Heliod](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChosen%5D+%5Bby%5D+%5BHeliod%5D) 1 [Acolyte's Reward](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5BReward%5D) 
-
-##### 3 (6)
-
-1 [Elite Skirmisher](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Nyxborn Wolf](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 1 [Harvestguard Alseids](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvestguard%5D+%5BAlseids%5D) 1 [Oakheart Dryads](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOakheart%5D+%5BDryads%5D) 1 [Consign to Dust](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsign%5D+%5Bto%5D+%5BDust%5D) 1 [Feral Invocation](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BInvocation%5D) 
-
-##### 4 (3)
-
-1 [Heliod's Emissary](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BEmissary%5D) 1 [Pheres-Band Tromper](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BTromper%5D) 1 [Akroan Mastiff](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BMastiff%5D) 
-
-##### 5 (2)
-
-1 [Centaur Battlemaster](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BBattlemaster%5D) 1 [Griffin Dreamfinder](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BDreamfinder%5D) 
-
-##### 6 (1)
-
-1 [Vulpine Goliath](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulpine%5D+%5BGoliath%5D) 
-
-23 Cards 
-
-##### Common (36)
-
-9 [Forest](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Plains](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Hopeful Eidolon](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHopeful%5D+%5BEidolon%5D) 1 [Vulpine Goliath](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulpine%5D+%5BGoliath%5D) 1 [Elite Skirmisher](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Griffin Dreamfinder](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BDreamfinder%5D) 1 [Oreskos Sun Guide](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSun%5D+%5BGuide%5D) 1 [Nyxborn Wolf](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 1 [Pheres-Band Tromper](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BTromper%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 1 [Akroan Mastiff](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BMastiff%5D) 1 [Harvestguard Alseids](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvestguard%5D+%5BAlseids%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 1 [Stonewise Fortifier](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewise%5D+%5BFortifier%5D) 2 [Golden Hind](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BHind%5D) 1 [Oakheart Dryads](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOakheart%5D+%5BDryads%5D) 1 [Chosen by Heliod](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChosen%5D+%5Bby%5D+%5BHeliod%5D) 1 [Feral Invocation](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BInvocation%5D) 1 [Aspect of Hydra](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 
-
-##### Uncommon (4)
-
-1 [Heliod's Emissary](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BEmissary%5D) 1 [Centaur Battlemaster](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BBattlemaster%5D) 1 [Consign to Dust](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsign%5D+%5Bto%5D+%5BDust%5D) 1 [Acolyte's Reward](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5BReward%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20140628000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Acolyte%27s+Reward)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oakheart+Dryads)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Centaur+Battlemaster)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Heliod's Emissary";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hopeful Eidolon";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Centaur Battlemaster";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vulpine Goliath";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elite Skirmisher";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Griffin Dreamfinder";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oreskos Sun Guide";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nyxborn Wolf";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Pheres-Band Tromper";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Swordwise Centaur";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Akroan Mastiff";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Harvestguard Alseids";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oreskos Swiftclaw";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stonewise Fortifier";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Golden Hind";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Oakheart Dryads";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chosen by Heliod";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Consign to Dust";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Feral Invocation";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aspect of Hydra";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Acolyte's Reward";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="mystery_sealed_deck">
+<h2>Mystery Sealed Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BEmissary%5D">Heliod's Emissary</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHopeful%5D+%5BEidolon%5D">Hopeful Eidolon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BBattlemaster%5D">Centaur Battlemaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulpine%5D+%5BGoliath%5D">Vulpine Goliath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D">Elite Skirmisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BDreamfinder%5D">Griffin Dreamfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSun%5D+%5BGuide%5D">Oreskos Sun Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D">Nyxborn Wolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BTromper%5D">Pheres-Band Tromper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D">Swordwise Centaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BMastiff%5D">Akroan Mastiff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvestguard%5D+%5BAlseids%5D">Harvestguard Alseids</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D">Oreskos Swiftclaw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewise%5D+%5BFortifier%5D">Stonewise Fortifier</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BHind%5D">Golden Hind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOakheart%5D+%5BDryads%5D">Oakheart Dryads</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsign%5D+%5Bto%5D+%5BDust%5D">Consign to Dust</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D">Aspect of Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5BReward%5D">Acolyte's Reward</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChosen%5D+%5Bby%5D+%5BHeliod%5D">Chosen by Heliod</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BInvocation%5D">Feral Invocation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The Player? None other than Pro Tour *Journey into Nyx* top 8 competitor and tournament report rapper [Jamie Parke](http://www.youtube.com/watch?v=KVxS5cvSZmk). The New York resident turned out to be touring Europe with his newly retired father. Other than visiting the beautiful lakes of the area, he decided to stop by for a shot at a few extra Pro Points and the chance to kiss *Theros* Block farewell here in Milan.
 

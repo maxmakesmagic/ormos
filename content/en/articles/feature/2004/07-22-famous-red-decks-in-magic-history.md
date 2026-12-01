@@ -105,95 +105,73 @@ Indeed, Sligh's deck list featured a number of cards never before seen at the to
 Paul Sligh  
  
 
-#### 
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20040722000000/http://magic.wizards.com/es/decklist/deck-list-147be1a4e1b7a9a2c7d2298f5c61eda1?n=)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-2 [Dragon Whelp](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Whelp]) 2 [Brothers of Fire](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brothers]+[of]+[Fire]) 2 [Orcish Artillery](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Artillery]) 2 [Orcish Cannoneers](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Cannoneers]) 4 [Ironclaw Orcs](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ironclaw]+[Orcs]) 3 [Dwarven Lieutenant](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dwarven]+[Lieutenant]) 2 [Orcish Librarian](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Librarian]) 4 [Brass Man](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brass]+[Man]) 2 [Dwarven Trader](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dwarven]+[Trader]) 2 [Goblins of the Flarg](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblins]+[of]+[the]+[Flarg]) 
-
-##### Sorcery (2)
-
-1 [Detonate](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detonate]) 1 [Fireball](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireball]) 
-
-##### Instant (12)
-
-1 [Shatter](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shatter]) 4 [Lightning Bolt](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 4 [Incinerate](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incinerate]) 3 [Active Volcano](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Active]+[Volcano]) 
-
-##### Artifact (5)
-
-1 [Black Vise](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Vise]) 1 [Meekstone](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meekstone]) 1 [Zuran Orb](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zuran]+[Orb]) 2 [Serrated Arrows](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serrated]+[Arrows]) 
-
-##### Enchantment (6)
-
-1 [Immolation](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Immolation]) 1 [An-Zerrin Ruins](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[An-Zerrin]+[Ruins]) 4 [Manabarbs](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manabarbs]) 
-
-##### Land (23)
-
-4 [Strip Mine](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 4 [Mishra's Factory](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Factory]) 2 [Dwarven Ruins](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dwarven]+[Ruins]) 13 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-73 Cards 
-
-##### Red (41)
-
-2 [Dragon Whelp](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Whelp]) 2 [Brothers of Fire](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brothers]+[of]+[Fire]) 2 [Orcish Artillery](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Artillery]) 2 [Orcish Cannoneers](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Cannoneers]) 4 [Ironclaw Orcs](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ironclaw]+[Orcs]) 3 [Dwarven Lieutenant](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dwarven]+[Lieutenant]) 2 [Orcish Librarian](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Librarian]) 2 [Dwarven Trader](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dwarven]+[Trader]) 2 [Goblins of the Flarg](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblins]+[of]+[the]+[Flarg]) 1 [Shatter](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shatter]) 1 [Detonate](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detonate]) 4 [Lightning Bolt](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 4 [Incinerate](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incinerate]) 1 [Fireball](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireball]) 1 [Immolation](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Immolation]) 3 [Active Volcano](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Active]+[Volcano]) 1 [An-Zerrin Ruins](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[An-Zerrin]+[Ruins]) 4 [Manabarbs](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manabarbs]) 
-
-##### Colorless (32)
-
-4 [Strip Mine](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 4 [Mishra's Factory](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Factory]) 2 [Dwarven Ruins](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dwarven]+[Ruins]) 13 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Brass Man](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brass]+[Man]) 1 [Black Vise](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Vise]) 1 [Meekstone](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meekstone]) 1 [Zuran Orb](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zuran]+[Orb]) 2 [Serrated Arrows](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serrated]+[Arrows]) 
-
-73 Cards 
-
-##### 1 (20)
-
-4 [Brass Man](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brass]+[Man]) 2 [Dwarven Trader](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dwarven]+[Trader]) 2 [Goblins of the Flarg](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblins]+[of]+[the]+[Flarg]) 1 [Black Vise](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Vise]) 1 [Detonate](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detonate]) 4 [Lightning Bolt](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 1 [Fireball](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireball]) 1 [Immolation](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Immolation]) 1 [Meekstone](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meekstone]) 3 [Active Volcano](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Active]+[Volcano]) 
-
-##### 2 (14)
-
-4 [Ironclaw Orcs](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ironclaw]+[Orcs]) 3 [Dwarven Lieutenant](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dwarven]+[Lieutenant]) 2 [Orcish Librarian](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Librarian]) 1 [Shatter](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shatter]) 4 [Incinerate](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incinerate]) 
-
-##### 3 (6)
-
-2 [Brothers of Fire](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brothers]+[of]+[Fire]) 2 [Orcish Artillery](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Artillery]) 2 [Orcish Cannoneers](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Cannoneers]) 
-
-##### 4 (9)
-
-2 [Dragon Whelp](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Whelp]) 2 [Serrated Arrows](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serrated]+[Arrows]) 1 [An-Zerrin Ruins](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[An-Zerrin]+[Ruins]) 4 [Manabarbs](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manabarbs]) 
-
-49 Cards 
-
-##### Common (37)
-
-13 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Brothers of Fire](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brothers]+[of]+[Fire]) 4 [Ironclaw Orcs](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ironclaw]+[Orcs]) 2 [Orcish Librarian](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Librarian]) 4 [Brass Man](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brass]+[Man]) 2 [Dwarven Trader](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dwarven]+[Trader]) 2 [Goblins of the Flarg](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblins]+[of]+[the]+[Flarg]) 1 [Shatter](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shatter]) 4 [Incinerate](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incinerate]) 1 [Immolation](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Immolation]) 2 [Serrated Arrows](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serrated]+[Arrows]) 
-
-##### Uncommon (26)
-
-4 [Mishra's Factory](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Factory]) 2 [Dwarven Ruins](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dwarven]+[Ruins]) 2 [Dragon Whelp](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Whelp]) 2 [Orcish Artillery](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Artillery]) 2 [Orcish Cannoneers](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Cannoneers]) 3 [Dwarven Lieutenant](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dwarven]+[Lieutenant]) 1 [Black Vise](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Vise]) 1 [Detonate](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detonate]) 4 [Lightning Bolt](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 1 [Fireball](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireball]) 1 [Zuran Orb](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zuran]+[Orb]) 3 [Active Volcano](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Active]+[Volcano]) 
-
-##### Rare (10)
-
-4 [Strip Mine](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 1 [Meekstone](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meekstone]) 1 [An-Zerrin Ruins](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[An-Zerrin]+[Ruins]) 4 [Manabarbs](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manabarbs]) 
-
-73 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Strip+Mine) 
-
-[Deal Another Hand](https://web.archive.org/web/20040722000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brass+Man)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ironclaw+Orcs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Manabarbs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incinerate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Manabarbs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Vise)
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (73)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Whelp]">Dragon Whelp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brothers]+[of]+[Fire]">Brothers of Fire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Artillery]">Orcish Artillery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Cannoneers]">Orcish Cannoneers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ironclaw]+[Orcs]">Ironclaw Orcs</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dwarven]+[Lieutenant]">Dwarven Lieutenant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Librarian]">Orcish Librarian</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brass]+[Man]">Brass Man</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dwarven]+[Trader]">Dwarven Trader</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblins]+[of]+[the]+[Flarg]">Goblins of the Flarg</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detonate]">Detonate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireball]">Fireball</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shatter]">Shatter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incinerate]">Incinerate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Active]+[Volcano]">Active Volcano</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Vise]">Black Vise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meekstone]">Meekstone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zuran]+[Orb]">Zuran Orb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serrated]+[Arrows]">Serrated Arrows</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Immolation]">Immolation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[An-Zerrin]+[Ruins]">An-Zerrin Ruins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manabarbs]">Manabarbs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]">Strip Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Factory]">Mishra's Factory</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dwarven]+[Ruins]">Dwarven Ruins</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 One of the things to remember looking at this deck list is that the format it was played in required you to build the deck using 5 cards from every legal expansion set (this was the format used in Pro Tour 1 and the subsequent round of qualifiers for Pro Tour 2).
 
@@ -210,206 +188,127 @@ Dave Price, already a popular player and writer for The Dojo and *Duelist* mag
 Dave Price  
  
 
-#### 
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20040722000000/http://magic.wizards.com/es/decklist/deck-list-6df3fa369b4e0d9cf3587b4ee46bb83f?n=)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Canyon Wildcat](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Canyon]+[Wildcat]) 4 [Fireslinger](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireslinger]) 4 [Jackal Pup](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jackal]+[Pup]) 4 [Mogg Conscripts](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Conscripts]) 4 [Mogg Fanatic](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Fanatic]) 4 [Mogg Raider](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Raider]) 1 [Rathi Dragon](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rathi]+[Dragon]) 
-
-##### Sorcery (5)
-
-1 [Apocalypse](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Apocalypse]) 4 [Stone Rain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stone]+[Rain]) 
-
-##### Instant (8)
-
-4 [Kindle](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kindle]) 4 [Shatter](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shatter]) 
-
-##### Artifact (9)
-
-4 [Cursed Scroll](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Scroll]) 2 [Scalding Tongs](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tongs]) 2 [Jinxed Idol](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jinxed]+[Idol]) 1 [Torture Chamber](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Torture]+[Chamber]) 
-
-##### Enchantment (4)
-
-4 [Giant Strength](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Giant]+[Strength]) 
-
-##### Land (20)
-
-16 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Wasteland](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 
-
-71 Cards 
-
-##### Red (42)
-
-4 [Canyon Wildcat](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Canyon]+[Wildcat]) 4 [Fireslinger](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireslinger]) 4 [Jackal Pup](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jackal]+[Pup]) 4 [Mogg Conscripts](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Conscripts]) 4 [Mogg Fanatic](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Fanatic]) 4 [Mogg Raider](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Raider]) 1 [Rathi Dragon](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rathi]+[Dragon]) 4 [Giant Strength](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Giant]+[Strength]) 4 [Kindle](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kindle]) 1 [Apocalypse](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Apocalypse]) 4 [Shatter](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shatter]) 4 [Stone Rain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stone]+[Rain]) 
-
-##### Colorless (29)
-
-16 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Wasteland](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 4 [Cursed Scroll](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Scroll]) 2 [Scalding Tongs](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tongs]) 2 [Jinxed Idol](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jinxed]+[Idol]) 1 [Torture Chamber](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Torture]+[Chamber]) 
-
-71 Cards 
-
-##### 1 (20)
-
-4 [Jackal Pup](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jackal]+[Pup]) 4 [Mogg Conscripts](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Conscripts]) 4 [Mogg Fanatic](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Fanatic]) 4 [Mogg Raider](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Raider]) 4 [Cursed Scroll](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Scroll]) 
-
-##### 2 (24)
-
-4 [Canyon Wildcat](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Canyon]+[Wildcat]) 4 [Fireslinger](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireslinger]) 4 [Giant Strength](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Giant]+[Strength]) 4 [Kindle](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kindle]) 2 [Scalding Tongs](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tongs]) 2 [Jinxed Idol](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jinxed]+[Idol]) 4 [Shatter](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shatter]) 
-
-##### 3 (5)
-
-4 [Stone Rain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stone]+[Rain]) 1 [Torture Chamber](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Torture]+[Chamber]) 
-
-##### 4 (1)
-
-1 [Rathi Dragon](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rathi]+[Dragon]) 
-
-##### 5 (1)
-
-1 [Apocalypse](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Apocalypse]) 
-
-51 Cards 
-
-##### Common (52)
-
-16 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Canyon Wildcat](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Canyon]+[Wildcat]) 4 [Fireslinger](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireslinger]) 4 [Mogg Conscripts](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Conscripts]) 4 [Mogg Fanatic](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Fanatic]) 4 [Mogg Raider](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Raider]) 4 [Giant Strength](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Giant]+[Strength]) 4 [Kindle](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kindle]) 4 [Shatter](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shatter]) 4 [Stone Rain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stone]+[Rain]) 
-
-##### Uncommon (4)
-
-4 [Jackal Pup](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jackal]+[Pup]) 
-
-##### Rare (11)
-
-4 [Wasteland](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 1 [Rathi Dragon](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rathi]+[Dragon]) 2 [Scalding Tongs](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tongs]) 1 [Apocalypse](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Apocalypse]) 2 [Jinxed Idol](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jinxed]+[Idol]) 1 [Torture Chamber](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Torture]+[Chamber]) 
-
-##### Mythic (4)
-
-4 [Cursed Scroll](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Scroll]) 
-
-71 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain) 
-
-[Deal Another Hand](https://web.archive.org/web/20040722000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Conscripts)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Canyon+Wildcat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Conscripts)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jackal+Pup)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Raider)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kindle)
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (71)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Canyon]+[Wildcat]">Canyon Wildcat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireslinger]">Fireslinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jackal]+[Pup]">Jackal Pup</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Conscripts]">Mogg Conscripts</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Fanatic]">Mogg Fanatic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Raider]">Mogg Raider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rathi]+[Dragon]">Rathi Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Apocalypse]">Apocalypse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stone]+[Rain]">Stone Rain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kindle]">Kindle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shatter]">Shatter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Scroll]">Cursed Scroll</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tongs]">Scalding Tongs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jinxed]+[Idol]">Jinxed Idol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Torture]+[Chamber]">Torture Chamber</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Giant]+[Strength]">Giant Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]">Wasteland</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Sligh once again returned to the premier event spotlight in the round of Extended qualifiers in 2000. Seth Burn, a New York deck builder with a weak spot for Mountains, has done much to advance the archetype. His most successful Sligh build came in this format, and like Jay Schneider he was not the one to directly benefit. Seth gave me his deck list for Grand Prix: Seattle where I made top 8 with it, losing to the eventual champion Bob Maher. I then earned two more GP top 8's with the deck that season and it could have become the most successful archetype of the format if NecroDonate had not reared its ugly head right around that time.
 
 Alex Shvartsman  
  
 
-#### 
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20040722000000/http://magic.wizards.com/es/decklist/deck-list-d8e8f64e6b20ffb60962269777c04a70?n=)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-3 [Ball Lightning](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ball]+[Lightning]) 4 [Jackal Pup](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jackal]+[Pup]) 4 [Mogg Fanatic](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Fanatic]) 3 [Viashino Sandstalker](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Sandstalker]) 4 [Keldon Vandals](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Keldon]+[Vandals]) 
-
-##### Sorcery (6)
-
-3 [Hammer of Bogardan](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Bogardan]) 3 [Anarchy](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anarchy]) 
-
-##### Instant (17)
-
-4 [Fireblast](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireblast]) 4 [Incinerate](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incinerate]) 1 [Price of Progress](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Price]+[of]+[Progress]) 4 [Shock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 4 [Pyroblast](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 
-
-##### Artifact (4)
-
-4 [Cursed Scroll](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Scroll]) 
-
-##### Enchantment (3)
-
-3 [Spellshock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellshock]) 
-
-##### Land (24)
-
-3 [Ghitu Encampment](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghitu]+[Encampment]) 17 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Wasteland](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 
-
-72 Cards 
-
-##### Red (44)
-
-3 [Ball Lightning](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ball]+[Lightning]) 4 [Jackal Pup](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jackal]+[Pup]) 4 [Mogg Fanatic](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Fanatic]) 3 [Viashino Sandstalker](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Sandstalker]) 4 [Fireblast](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireblast]) 3 [Hammer of Bogardan](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Bogardan]) 4 [Incinerate](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incinerate]) 1 [Price of Progress](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Price]+[of]+[Progress]) 4 [Shock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 3 [Anarchy](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anarchy]) 4 [Keldon Vandals](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Keldon]+[Vandals]) 4 [Pyroblast](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 3 [Spellshock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellshock]) 
-
-##### Colorless (28)
-
-3 [Ghitu Encampment](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghitu]+[Encampment]) 17 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Wasteland](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 4 [Cursed Scroll](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Scroll]) 
-
-72 Cards 
-
-##### 1 (20)
-
-4 [Jackal Pup](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jackal]+[Pup]) 4 [Mogg Fanatic](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Fanatic]) 4 [Cursed Scroll](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Scroll]) 4 [Shock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 4 [Pyroblast](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 
-
-##### 2 (5)
-
-4 [Incinerate](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incinerate]) 1 [Price of Progress](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Price]+[of]+[Progress]) 
-
-##### 3 (16)
-
-3 [Ball Lightning](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ball]+[Lightning]) 3 [Viashino Sandstalker](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Sandstalker]) 3 [Hammer of Bogardan](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Bogardan]) 4 [Keldon Vandals](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Keldon]+[Vandals]) 3 [Spellshock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellshock]) 
-
-##### 4 (3)
-
-3 [Anarchy](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anarchy]) 
-
-##### 6 (4)
-
-4 [Fireblast](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireblast]) 
-
-48 Cards 
-
-##### Common (37)
-
-17 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Mogg Fanatic](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Fanatic]) 4 [Incinerate](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incinerate]) 4 [Shock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 4 [Keldon Vandals](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Keldon]+[Vandals]) 4 [Pyroblast](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 
-
-##### Uncommon (21)
-
-3 [Ghitu Encampment](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghitu]+[Encampment]) 4 [Jackal Pup](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jackal]+[Pup]) 3 [Viashino Sandstalker](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Sandstalker]) 4 [Fireblast](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireblast]) 1 [Price of Progress](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Price]+[of]+[Progress]) 3 [Anarchy](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anarchy]) 3 [Spellshock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellshock]) 
-
-##### Rare (10)
-
-4 [Wasteland](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 3 [Ball Lightning](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ball]+[Lightning]) 3 [Hammer of Bogardan](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Bogardan]) 
-
-##### Mythic (4)
-
-4 [Cursed Scroll](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Scroll]) 
-
-72 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghitu+Encampment) 
-
-[Deal Another Hand](https://web.archive.org/web/20040722000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anarchy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Viashino+Sandstalker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cursed+Scroll)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jackal+Pup)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Keldon+Vandals)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (72)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ball]+[Lightning]">Ball Lightning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jackal]+[Pup]">Jackal Pup</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Fanatic]">Mogg Fanatic</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Sandstalker]">Viashino Sandstalker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Keldon]+[Vandals]">Keldon Vandals</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Bogardan]">Hammer of Bogardan</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anarchy]">Anarchy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fireblast]">Fireblast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incinerate]">Incinerate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Price]+[of]+[Progress]">Price of Progress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]">Pyroblast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Scroll]">Cursed Scroll</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellshock]">Spellshock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghitu]+[Encampment]">Ghitu Encampment</a></li>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]">Wasteland</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 <table><tbody><tr><td><img src="http://www.wizards.comhttp//www.wizards.com/sideboard/USNAT00/images/USFBenafel.JPG"></td>&#10;		</tr><tr><td>Benafel, US Nationals '00</td>&#10;		</tr></tbody></table>
 
@@ -418,198 +317,131 @@ While Sligh continues to be the dominant way of building red decks, other strate
 Crhis Benafel  
  
 
-#### 
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20040722000000/http://magic.wizards.com/es/decklist/deck-list-a31a4168927af4178f321ecdb42222c6?n=)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-4 [Avalanche Riders](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avalanche]+[Riders]) 3 [Masticore](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masticore]) 
-
-##### Sorcery (17)
-
-3 [Cave-In](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cave-In]) 1 [Earthquake](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthquake]) 3 [Hammer of Bogardan](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Bogardan]) 4 [Pillage](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillage]) 4 [Stone Rain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stone]+[Rain]) 2 [Tectonic Break](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tectonic]+[Break]) 
-
-##### Instant (6)
-
-2 [Shock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 4 [Boil](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boil]) 
-
-##### Artifact (11)
-
-3 [Fire Diamond](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fire]+[Diamond]) 4 [Cursed Totem](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Totem]) 4 [Thran Foundry](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thran]+[Foundry]) 
-
-##### Enchantment (4)
-
-4 [Seal of Fire](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seal]+[of]+[Fire]) 
-
-##### Land (25)
-
-4 [Rishadan Port](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]) 3 [Dust Bowl](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dust]+[Bowl]) 4 [Ghitu Encampment](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghitu]+[Encampment]) 14 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-70 Cards 
-
-##### Red (31)
-
-4 [Avalanche Riders](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avalanche]+[Riders]) 3 [Cave-In](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cave-In]) 1 [Earthquake](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthquake]) 3 [Hammer of Bogardan](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Bogardan]) 4 [Pillage](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillage]) 4 [Seal of Fire](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seal]+[of]+[Fire]) 2 [Shock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 4 [Stone Rain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stone]+[Rain]) 2 [Tectonic Break](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tectonic]+[Break]) 4 [Boil](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boil]) 
-
-##### Colorless (39)
-
-4 [Rishadan Port](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]) 3 [Dust Bowl](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dust]+[Bowl]) 4 [Ghitu Encampment](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghitu]+[Encampment]) 14 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Masticore](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masticore]) 3 [Fire Diamond](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fire]+[Diamond]) 4 [Cursed Totem](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Totem]) 4 [Thran Foundry](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thran]+[Foundry]) 
-
-70 Cards 
-
-##### 1 (11)
-
-1 [Earthquake](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthquake]) 4 [Seal of Fire](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seal]+[of]+[Fire]) 2 [Shock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 4 [Thran Foundry](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thran]+[Foundry]) 
-
-##### 2 (9)
-
-3 [Fire Diamond](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fire]+[Diamond]) 2 [Tectonic Break](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tectonic]+[Break]) 4 [Cursed Totem](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Totem]) 
-
-##### 3 (11)
-
-3 [Hammer of Bogardan](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Bogardan]) 4 [Pillage](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillage]) 4 [Stone Rain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stone]+[Rain]) 
-
-##### 4 (11)
-
-4 [Avalanche Riders](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avalanche]+[Riders]) 3 [Masticore](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masticore]) 4 [Boil](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boil]) 
-
-##### 5 (3)
-
-3 [Cave-In](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cave-In]) 
-
-45 Cards 
-
-##### Common (28)
-
-14 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Avalanche Riders](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avalanche]+[Riders]) 4 [Seal of Fire](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seal]+[of]+[Fire]) 2 [Shock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 4 [Stone Rain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stone]+[Rain]) 
-
-##### Uncommon (19)
-
-4 [Ghitu Encampment](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghitu]+[Encampment]) 3 [Fire Diamond](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fire]+[Diamond]) 4 [Pillage](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillage]) 4 [Boil](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boil]) 4 [Thran Foundry](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thran]+[Foundry]) 
-
-##### Rare (23)
-
-4 [Rishadan Port](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]) 3 [Dust Bowl](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dust]+[Bowl]) 3 [Masticore](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masticore]) 3 [Cave-In](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cave-In]) 1 [Earthquake](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthquake]) 3 [Hammer of Bogardan](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Bogardan]) 2 [Tectonic Break](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tectonic]+[Break]) 4 [Cursed Totem](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Totem]) 
-
-70 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rishadan+Port) 
-
-[Deal Another Hand](https://web.archive.org/web/20040722000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Earthquake)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boil)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fire+Diamond)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avalanche+Riders)
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (70)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avalanche]+[Riders]">Avalanche Riders</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masticore]">Masticore</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (17)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cave-In]">Cave-In</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthquake]">Earthquake</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Bogardan]">Hammer of Bogardan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillage]">Pillage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stone]+[Rain]">Stone Rain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tectonic]+[Break]">Tectonic Break</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boil]">Boil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fire]+[Diamond]">Fire Diamond</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Totem]">Cursed Totem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thran]+[Foundry]">Thran Foundry</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seal]+[of]+[Fire]">Seal of Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]">Rishadan Port</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dust]+[Bowl]">Dust Bowl</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghitu]+[Encampment]">Ghitu Encampment</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Another historically important mono-red build is "Red Deck Wins" (also referred to as RDW, Red Deck Wins 2000, RDW2K, you name it) by John Ormerod. Ormerod is one of the top deck designers in the game and has worked with many of the game's best-known players, including Zvi Mowshowitz and Kai Budde. He's also enjoyed recent success by winning this year's England National Championships. His Red Deck Wins creation was played by Dan Paskins in the 2000 English National Championship. It went on to show up at the top of the standings both at the European Championships and Worlds that year. Sigurd Eskeland made top 16 at Euros with this build.
 
 Sigurd Eskeland  
  
 
-#### 
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20040722000000/http://magic.wizards.com/es/decklist/deck-list-08149541885cc172b1688bcd75dfd37a?n=)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Goblin Patrol](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Patrol]) 1 [Kris Mage](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kris]+[Mage]) 4 [Goblin Cadets](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Cadets]) 2 [Viashino Cutthroat](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Cutthroat]) 2 [Viashino Heretic](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Heretic]) 2 [Lightning Dragon](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Dragon]) 
-
-##### Sorcery (12)
-
-4 [Hammer of Bogardan](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Bogardan]) 1 [Pillage](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillage]) 4 [Arc Lightning](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 3 [Cave-In](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cave-In]) 
-
-##### Instant (13)
-
-2 [Lightning Blast](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Blast]) 3 [Rhystic Lightning](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rhystic]+[Lightning]) 4 [Shock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 2 [Parch](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Parch]) 2 [Fault Line](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fault]+[Line]) 
-
-##### Artifact (2)
-
-2 [Thran Foundry](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thran]+[Foundry]) 
-
-##### Enchantment (7)
-
-4 [Seal of Fire](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seal]+[of]+[Fire]) 3 [Scald](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scald]) 
-
-##### Land (23)
-
-16 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Ghitu Encampment](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghitu]+[Encampment]) 4 [Rishadan Port](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]) 
-
-72 Cards 
-
-##### Red (47)
-
-4 [Goblin Patrol](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Patrol]) 1 [Kris Mage](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kris]+[Mage]) 4 [Goblin Cadets](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Cadets]) 2 [Viashino Cutthroat](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Cutthroat]) 4 [Hammer of Bogardan](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Bogardan]) 2 [Lightning Blast](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Blast]) 3 [Rhystic Lightning](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rhystic]+[Lightning]) 4 [Shock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 4 [Seal of Fire](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seal]+[of]+[Fire]) 1 [Pillage](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillage]) 4 [Arc Lightning](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 2 [Parch](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Parch]) 2 [Viashino Heretic](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Heretic]) 2 [Lightning Dragon](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Dragon]) 2 [Fault Line](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fault]+[Line]) 3 [Scald](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scald]) 3 [Cave-In](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cave-In]) 
-
-##### Colorless (25)
-
-16 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Ghitu Encampment](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghitu]+[Encampment]) 4 [Rishadan Port](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]) 2 [Thran Foundry](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thran]+[Foundry]) 
-
-72 Cards 
-
-##### 1 (19)
-
-4 [Goblin Patrol](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Patrol]) 1 [Kris Mage](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kris]+[Mage]) 4 [Goblin Cadets](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Cadets]) 4 [Shock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 4 [Seal of Fire](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seal]+[of]+[Fire]) 2 [Thran Foundry](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thran]+[Foundry]) 
-
-##### 2 (7)
-
-2 [Parch](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Parch]) 2 [Fault Line](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fault]+[Line]) 3 [Scald](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scald]) 
-
-##### 3 (14)
-
-4 [Hammer of Bogardan](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Bogardan]) 3 [Rhystic Lightning](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rhystic]+[Lightning]) 1 [Pillage](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillage]) 4 [Arc Lightning](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 2 [Viashino Heretic](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Heretic]) 
-
-##### 4 (6)
-
-2 [Viashino Cutthroat](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Cutthroat]) 2 [Lightning Blast](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Blast]) 2 [Lightning Dragon](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Dragon]) 
-
-##### 5 (3)
-
-3 [Cave-In](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cave-In]) 
-
-49 Cards 
-
-##### Common (36)
-
-16 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Goblin Patrol](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Patrol]) 1 [Kris Mage](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kris]+[Mage]) 2 [Lightning Blast](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Blast]) 3 [Rhystic Lightning](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rhystic]+[Lightning]) 4 [Shock](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 4 [Seal of Fire](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seal]+[of]+[Fire]) 2 [Parch](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Parch]) 
-
-##### Uncommon (21)
-
-3 [Ghitu Encampment](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghitu]+[Encampment]) 4 [Goblin Cadets](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Cadets]) 2 [Viashino Cutthroat](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Cutthroat]) 1 [Pillage](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillage]) 4 [Arc Lightning](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 2 [Viashino Heretic](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Heretic]) 2 [Thran Foundry](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thran]+[Foundry]) 3 [Scald](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scald]) 
-
-##### Rare (15)
-
-4 [Rishadan Port](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]) 4 [Hammer of Bogardan](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Bogardan]) 2 [Lightning Dragon](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Dragon]) 2 [Fault Line](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fault]+[Line]) 3 [Cave-In](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cave-In]) 
-
-72 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain) 
-
-[Deal Another Hand](https://web.archive.org/web/20040722000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Dragon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cave-In)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cave-In)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fault+Line)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seal+of+Fire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (72)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Patrol]">Goblin Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kris]+[Mage]">Kris Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Cadets]">Goblin Cadets</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Cutthroat]">Viashino Cutthroat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Heretic]">Viashino Heretic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Dragon]">Lightning Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Bogardan]">Hammer of Bogardan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillage]">Pillage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]">Arc Lightning</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cave-In]">Cave-In</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Blast]">Lightning Blast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rhystic]+[Lightning]">Rhystic Lightning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]">Shock</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Parch]">Parch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fault]+[Line]">Fault Line</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thran]+[Foundry]">Thran Foundry</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seal]+[of]+[Fire]">Seal of Fire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scald]">Scald</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghitu]+[Encampment]">Ghitu Encampment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]">Rishadan Port</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 From that year on, Dan Paskins (who also wrote [this week's feature article](https://web.archive.org/web/20040722000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/221) on**magicthegathering.com**) became the champion of the Red Deck Wins strategy. He has been updating the deck year after year, always trying to find the best way to win with Mountains.
 
@@ -618,95 +450,50 @@ It wasn't Dan, but Wolfgang Eder who made the most recent important addition to 
 Olivier Ruel  
  
 
-#### 
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20040722000000/http://magic.wizards.com/es/decklist/deck-list-ec66cd7cada3b60e526d4d6e82e94621?n=)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (31)
-
-4 [Skirk Prospector](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skirk]+[Prospector]) 4 [Goblin Sledder](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sledder]) 4 [Goblin Sharpshooter](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sharpshooter]) 4 [Goblin Warchief](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Warchief]) 4 [Siege-Gang Commander](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege-Gang]+[Commander]) 3 [Clickslither](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clickslither]) 4 [Sparksmith](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sparksmith]) 4 [Goblin Piledriver](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Piledriver]) 
-
-##### Sorcery (2)
-
-2 [Patriarch's Bidding](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Patriarch]+[Bidding]) 
-
-##### Instant (4)
-
-4 [Electrostatic Bolt](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Electrostatic]+[Bolt]) 
-
-##### Land (23)
-
-13 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Swamp](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [City of Brass](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[City]+[of]+[Brass]) 4 [Bloodstained Mire](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 
-
-60 Cards 
-
-##### Black (2)
-
-2 [Patriarch's Bidding](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Patriarch]+[Bidding]) 
-
-##### Red (35)
-
-4 [Skirk Prospector](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skirk]+[Prospector]) 4 [Goblin Sledder](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sledder]) 4 [Goblin Sharpshooter](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sharpshooter]) 4 [Goblin Warchief](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Warchief]) 4 [Siege-Gang Commander](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege-Gang]+[Commander]) 3 [Clickslither](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clickslither]) 4 [Sparksmith](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sparksmith]) 4 [Goblin Piledriver](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Piledriver]) 4 [Electrostatic Bolt](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Electrostatic]+[Bolt]) 
-
-##### Colorless (23)
-
-13 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Swamp](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [City of Brass](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[City]+[of]+[Brass]) 4 [Bloodstained Mire](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Skirk Prospector](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skirk]+[Prospector]) 4 [Goblin Sledder](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sledder]) 4 [Electrostatic Bolt](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Electrostatic]+[Bolt]) 
-
-##### 2 (8)
-
-4 [Sparksmith](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sparksmith]) 4 [Goblin Piledriver](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Piledriver]) 
-
-##### 3 (8)
-
-4 [Goblin Sharpshooter](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sharpshooter]) 4 [Goblin Warchief](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Warchief]) 
-
-##### 4 (3)
-
-3 [Clickslither](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clickslither]) 
-
-##### 5 (6)
-
-4 [Siege-Gang Commander](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege-Gang]+[Commander]) 2 [Patriarch's Bidding](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Patriarch]+[Bidding]) 
-
-37 Cards 
-
-##### Common (32)
-
-13 [Mountain](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Swamp](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Skirk Prospector](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skirk]+[Prospector]) 4 [Goblin Sledder](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sledder]) 4 [Sparksmith](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sparksmith]) 4 [Electrostatic Bolt](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Electrostatic]+[Bolt]) 
-
-##### Uncommon (4)
-
-4 [Goblin Warchief](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Warchief]) 
-
-##### Rare (24)
-
-3 [City of Brass](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[City]+[of]+[Brass]) 4 [Bloodstained Mire](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Goblin Sharpshooter](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sharpshooter]) 4 [Siege-Gang Commander](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege-Gang]+[Commander]) 3 [Clickslither](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clickslither]) 4 [Goblin Piledriver](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Piledriver]) 2 [Patriarch's Bidding](https://web.archive.org/web/20040722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Patriarch]+[Bidding]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain) 
-
-[Deal Another Hand](https://web.archive.org/web/20040722000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Warchief)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparksmith)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Warchief)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Piledriver)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skirk+Prospector)
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skirk]+[Prospector]">Skirk Prospector</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sledder]">Goblin Sledder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sharpshooter]">Goblin Sharpshooter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Warchief]">Goblin Warchief</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege-Gang]+[Commander]">Siege-Gang Commander</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clickslither]">Clickslither</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sparksmith]">Sparksmith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Piledriver]">Goblin Piledriver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Patriarch]+[Bidding]">Patriarch's Bidding</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Electrostatic]+[Bolt]">Electrostatic Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[City]+[of]+[Brass]">City of Brass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]">Bloodstained Mire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 French players clearly knew this would be Red Week! Ruel won the tournament with Goblin Bidding, defeating Nassif's mono-red land destruction (which you might call Ponza) in the finals. They are joined on the national team by Alexandre Peset, who also played Goblin Bidding. A total of 6 of the top 8 decks in that tournament were mono- or primarily red!
 

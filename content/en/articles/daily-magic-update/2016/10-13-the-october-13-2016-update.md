@@ -133,94 +133,64 @@ What else could it be but Pro Tour *Kaladesh*?! [Be sure to tune in this weekend
 
 Kocsis drafted a Red-White Aggro deck at [GP London](/en/articles/event-coverage/undated/grand-prix-london-2016), a popular archetype so far in *Kaladesh*. With a cadre of fast creatures backed by some speedy burn and removal spells, Kocsis was able to take the number-two spot in London without using a single rare.
 
-#### Red-White Aggro Kaladesh Draft
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-2 [Reckless Fireweaver](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BFireweaver%5D) 2 [Thriving Grubs](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrubs%5D) 1 [Eager Construct](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BConstruct%5D) 1 [Foundry Inspector](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BInspector%5D) 1 [Gearshift Ace](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearshift%5D+%5BAce%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Trusty Companion](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrusty%5D+%5BCompanion%5D) 1 [Brazen Scourge](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BScourge%5D) 1 [Salivating Gremlins](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalivating%5D+%5BGremlins%5D) 1 [Spireside Infiltrator](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpireside%5D+%5BInfiltrator%5D) 1 [Spontaneous Artist](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpontaneous%5D+%5BArtist%5D) 
-
-##### Sorcery (1)
-
-1 [Furious Reprisal](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BReprisal%5D) 
-
-##### Instant (5)
-
-2 [Skywhaler's Shot](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywhaler%5D+%5BShot%5D) 2 [Chandra's Pyrohelix](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPyrohelix%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 
-
-##### Artifact (3)
-
-1 [Ovalchase Dragster](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvalchase%5D+%5BDragster%5D) 1 [Ballista Charger](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBallista%5D+%5BCharger%5D) 1 [Cogworker's Puzzleknot](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCogworker%5D+%5BPuzzleknot%5D) 
-
-##### Enchantment (2)
-
-2 [Revoke Privileges](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BPrivileges%5D) 
-
-##### Land (16)
-
-8 [Mountain](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (8)
-
-1 [Gearshift Ace](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearshift%5D+%5BAce%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Trusty Companion](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrusty%5D+%5BCompanion%5D) 2 [Skywhaler's Shot](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywhaler%5D+%5BShot%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 2 [Revoke Privileges](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BPrivileges%5D) 
-
-##### Red (11)
-
-2 [Reckless Fireweaver](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BFireweaver%5D) 2 [Thriving Grubs](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrubs%5D) 1 [Brazen Scourge](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BScourge%5D) 1 [Salivating Gremlins](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalivating%5D+%5BGremlins%5D) 1 [Spireside Infiltrator](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpireside%5D+%5BInfiltrator%5D) 1 [Spontaneous Artist](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpontaneous%5D+%5BArtist%5D) 1 [Furious Reprisal](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BReprisal%5D) 2 [Chandra's Pyrohelix](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPyrohelix%5D) 
-
-##### Colorless (21)
-
-1 [Ovalchase Dragster](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvalchase%5D+%5BDragster%5D) 1 [Eager Construct](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BConstruct%5D) 1 [Foundry Inspector](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BInspector%5D) 1 [Ballista Charger](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBallista%5D+%5BCharger%5D) 1 [Cogworker's Puzzleknot](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCogworker%5D+%5BPuzzleknot%5D) 8 [Mountain](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 2 (11)
-
-2 [Reckless Fireweaver](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BFireweaver%5D) 2 [Thriving Grubs](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrubs%5D) 1 [Eager Construct](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BConstruct%5D) 1 [Gearshift Ace](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearshift%5D+%5BAce%5D) 1 [Trusty Companion](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrusty%5D+%5BCompanion%5D) 2 [Chandra's Pyrohelix](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPyrohelix%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 1 [Cogworker's Puzzleknot](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCogworker%5D+%5BPuzzleknot%5D) 
-
-##### 3 (9)
-
-1 [Foundry Inspector](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BInspector%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Brazen Scourge](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BScourge%5D) 1 [Salivating Gremlins](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalivating%5D+%5BGremlins%5D) 1 [Spireside Infiltrator](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpireside%5D+%5BInfiltrator%5D) 2 [Skywhaler's Shot](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywhaler%5D+%5BShot%5D) 2 [Revoke Privileges](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BPrivileges%5D) 
-
-##### 4 (3)
-
-1 [Ovalchase Dragster](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvalchase%5D+%5BDragster%5D) 1 [Spontaneous Artist](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpontaneous%5D+%5BArtist%5D) 1 [Furious Reprisal](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BReprisal%5D) 
-
-##### 5 (1)
-
-1 [Ballista Charger](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBallista%5D+%5BCharger%5D) 
-
-24 Cards 
-
-##### Common (31)
-
-2 [Reckless Fireweaver](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BFireweaver%5D) 2 [Thriving Grubs](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrubs%5D) 1 [Eager Construct](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BConstruct%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Salivating Gremlins](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalivating%5D+%5BGremlins%5D) 1 [Spireside Infiltrator](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpireside%5D+%5BInfiltrator%5D) 1 [Spontaneous Artist](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpontaneous%5D+%5BArtist%5D) 2 [Chandra's Pyrohelix](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPyrohelix%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 1 [Cogworker's Puzzleknot](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCogworker%5D+%5BPuzzleknot%5D) 2 [Revoke Privileges](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BPrivileges%5D) 8 [Mountain](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (9)
-
-1 [Ovalchase Dragster](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvalchase%5D+%5BDragster%5D) 1 [Foundry Inspector](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BInspector%5D) 1 [Gearshift Ace](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearshift%5D+%5BAce%5D) 1 [Trusty Companion](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrusty%5D+%5BCompanion%5D) 1 [Brazen Scourge](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BScourge%5D) 1 [Furious Reprisal](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BReprisal%5D) 2 [Skywhaler's Shot](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywhaler%5D+%5BShot%5D) 1 [Ballista Charger](https://web.archive.org/web/20161013000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBallista%5D+%5BCharger%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ovalchase+Dragster)
-
-[Deal Another Hand](https://web.archive.org/web/20161013000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Revoke+Privileges)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Salivating+Gremlins)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Foundry+Inspector)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reckless+Fireweaver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skywhaler%27s+Shot)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ovalchase Dragster";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Reckless Fireweaver";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thriving Grubs";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eager Construct";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Foundry Inspector";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gearshift Ace";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Glint-Sleeve Artisan";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Trusty Companion";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Brazen Scourge";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Salivating Gremlins";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Spireside Infiltrator";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Spontaneous Artist";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Furious Reprisal";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skywhaler's Shot";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Chandra's Pyrohelix";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Impeccable Timing";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ballista Charger";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Cogworker's Puzzleknot";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Revoke Privileges";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="red-white_aggro_kaladesh_draft">
+<h2>Red-White Aggro Kaladesh Draft</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BFireweaver%5D">Reckless Fireweaver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrubs%5D">Thriving Grubs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BConstruct%5D">Eager Construct</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BInspector%5D">Foundry Inspector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearshift%5D+%5BAce%5D">Gearshift Ace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D">Glint-Sleeve Artisan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrusty%5D+%5BCompanion%5D">Trusty Companion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BScourge%5D">Brazen Scourge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalivating%5D+%5BGremlins%5D">Salivating Gremlins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpireside%5D+%5BInfiltrator%5D">Spireside Infiltrator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpontaneous%5D+%5BArtist%5D">Spontaneous Artist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BReprisal%5D">Furious Reprisal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywhaler%5D+%5BShot%5D">Skywhaler's Shot</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPyrohelix%5D">Chandra's Pyrohelix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D">Impeccable Timing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvalchase%5D+%5BDragster%5D">Ovalchase Dragster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBallista%5D+%5BCharger%5D">Ballista Charger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCogworker%5D+%5BPuzzleknot%5D">Cogworker's Puzzleknot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BPrivileges%5D">Revoke Privileges</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

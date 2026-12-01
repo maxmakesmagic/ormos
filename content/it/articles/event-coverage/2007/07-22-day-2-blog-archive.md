@@ -262,97 +262,55 @@ Alessandro Selvaggi
  10 [Swamp](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)  
  7 [Island](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)
 
-#### Alessandro Selvaggi
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-2 [Deepcavern Imp](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeepcavern%5D+%5BImp%5D) 1 [Skirk Ridge Exhumer](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BRidge%5D+%5BExhumer%5D) 1 [Chronozoa](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronozoa%5D) 1 [Deathspore Thallid](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathspore%5D+%5BThallid%5D) 1 [Nightshade Assassin](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BAssassin%5D) 3 [Brain Gorgers](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BGorgers%5D) 1 [Augur of Skulls](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugur%5D+%5Bof%5D+%5BSkulls%5D) 1 [Fathom Seer](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 1 [Deep-Sea Kraken](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D) 1 [Body Double](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 1 [Unblinking Bleb](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnblinking%5D+%5BBleb%5D) 3 [Veiling Oddity](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeiling%5D+%5BOddity%5D) 
-
-##### Sorcery (3)
-
-1 [Ichor Slick](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchor%5D+%5BSlick%5D) 1 [Smallpox](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 1 [Foresee](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 
-
-##### Instant (3)
-
-1 [Treacherous Urge](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreacherous%5D+%5BUrge%5D) 2 [Tendrils of Corruption](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 
-
-##### Land (17)
-
-10 [Swamp](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Island](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### Blue (9)
-
-1 [Chronozoa](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronozoa%5D) 1 [Fathom Seer](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 1 [Deep-Sea Kraken](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D) 1 [Body Double](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 1 [Unblinking Bleb](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnblinking%5D+%5BBleb%5D) 3 [Veiling Oddity](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeiling%5D+%5BOddity%5D) 1 [Foresee](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 
-
-##### Black (14)
-
-2 [Deepcavern Imp](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeepcavern%5D+%5BImp%5D) 1 [Skirk Ridge Exhumer](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BRidge%5D+%5BExhumer%5D) 1 [Deathspore Thallid](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathspore%5D+%5BThallid%5D) 1 [Nightshade Assassin](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BAssassin%5D) 3 [Brain Gorgers](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BGorgers%5D) 1 [Augur of Skulls](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugur%5D+%5Bof%5D+%5BSkulls%5D) 1 [Ichor Slick](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchor%5D+%5BSlick%5D) 1 [Smallpox](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 1 [Treacherous Urge](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreacherous%5D+%5BUrge%5D) 2 [Tendrils of Corruption](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 
-
-##### Colorless (17)
-
-10 [Swamp](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Island](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### 2 (5)
-
-1 [Skirk Ridge Exhumer](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BRidge%5D+%5BExhumer%5D) 1 [Deathspore Thallid](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathspore%5D+%5BThallid%5D) 1 [Augur of Skulls](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugur%5D+%5Bof%5D+%5BSkulls%5D) 1 [Fathom Seer](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 1 [Smallpox](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### 3 (3)
-
-2 [Deepcavern Imp](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeepcavern%5D+%5BImp%5D) 1 [Ichor Slick](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchor%5D+%5BSlick%5D) 
-
-##### 4 (12)
-
-1 [Chronozoa](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronozoa%5D) 1 [Nightshade Assassin](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BAssassin%5D) 3 [Brain Gorgers](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BGorgers%5D) 1 [Unblinking Bleb](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnblinking%5D+%5BBleb%5D) 3 [Veiling Oddity](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeiling%5D+%5BOddity%5D) 2 [Tendrils of Corruption](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 1 [Foresee](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 
-
-##### 5 (2)
-
-1 [Body Double](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 1 [Treacherous Urge](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreacherous%5D+%5BUrge%5D) 
-
-##### 10 (1)
-
-1 [Deep-Sea Kraken](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-10 [Swamp](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Island](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Deepcavern Imp](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeepcavern%5D+%5BImp%5D) 1 [Deathspore Thallid](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathspore%5D+%5BThallid%5D) 3 [Brain Gorgers](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BGorgers%5D) 1 [Augur of Skulls](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugur%5D+%5Bof%5D+%5BSkulls%5D) 1 [Fathom Seer](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 1 [Unblinking Bleb](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnblinking%5D+%5BBleb%5D) 3 [Veiling Oddity](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeiling%5D+%5BOddity%5D) 1 [Ichor Slick](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchor%5D+%5BSlick%5D) 2 [Tendrils of Corruption](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 1 [Foresee](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 
-
-##### Uncommon (5)
-
-1 [Skirk Ridge Exhumer](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BRidge%5D+%5BExhumer%5D) 1 [Nightshade Assassin](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BAssassin%5D) 1 [Body Double](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D) 1 [Smallpox](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 1 [Treacherous Urge](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreacherous%5D+%5BUrge%5D) 
-
-##### Rare (2)
-
-1 [Chronozoa](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronozoa%5D) 1 [Deep-Sea Kraken](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20070722000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Foresee)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deathspore+Thallid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Veiling+Oddity)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Deepcavern Imp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Skirk Ridge Exhumer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Chronozoa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Deathspore Thallid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Nightshade Assassin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Brain Gorgers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Augur of Skulls";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fathom Seer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Deep-Sea Kraken";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Body Double";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Unblinking Bleb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Veiling Oddity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ichor Slick";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Smallpox";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Treacherous Urge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Tendrils of Corruption";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Foresee";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="alessandro_selvaggi">
+<h2>Alessandro Selvaggi</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeepcavern%5D+%5BImp%5D">Deepcavern Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BRidge%5D+%5BExhumer%5D">Skirk Ridge Exhumer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronozoa%5D">Chronozoa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathspore%5D+%5BThallid%5D">Deathspore Thallid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BAssassin%5D">Nightshade Assassin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BGorgers%5D">Brain Gorgers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugur%5D+%5Bof%5D+%5BSkulls%5D">Augur of Skulls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D">Fathom Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D">Deep-Sea Kraken</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5BDouble%5D">Body Double</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnblinking%5D+%5BBleb%5D">Unblinking Bleb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeiling%5D+%5BOddity%5D">Veiling Oddity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchor%5D+%5BSlick%5D">Ichor Slick</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D">Smallpox</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D">Foresee</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreacherous%5D+%5BUrge%5D">Treacherous Urge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D">Tendrils of Corruption</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -372,105 +330,63 @@ Future sight ha portato qualche carta blu ([Infiltrator il-Kor](https://web.arch
 
 Alla fine il mazzo era:
 
-#### 
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Fathom Seer](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 1 [Ivory Giant](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BGiant%5D) 1 [Amrou Scout](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmrou%5D+%5BScout%5D) 1 [Aven Riftwatcher](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 2 [Saltfield Recluse](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltfield%5D+%5BRecluse%5D) 1 [Cloudchaser Kestrel](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BKestrel%5D) 1 [Calciderm](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciderm%5D) 1 [Dust Elemental](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BElemental%5D) 1 [Shade of Trokair](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShade%5D+%5Bof%5D+%5BTrokair%5D) 1 [Knight of Sursi](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BSursi%5D) 2 [Blade of the Sixth Pride](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BSixth%5D+%5BPride%5D) 1 [Lucent Liminid](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLucent%5D+%5BLiminid%5D) 1 [Looter il-Kor](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 1 [Infiltrator il-Kor](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfiltrator%5D+%5Bil-Kor%5D) 
-
-##### Sorcery (1)
-
-1 [Saltblast](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltblast%5D) 
-
-##### Instant (4)
-
-2 [Venser's Diffusion](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BDiffusion%5D) 1 [Piracy Charm](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiracy%5D+%5BCharm%5D) 1 [Mana Tithe](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BTithe%5D) 
-
-##### Enchantment (2)
-
-1 [Leaden Fists](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BFists%5D) 1 [Temporal Isolation](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BIsolation%5D) 
-
-##### Land (17)
-
-10 [Plains](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Island](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### White (16)
-
-1 [Ivory Giant](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BGiant%5D) 1 [Amrou Scout](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmrou%5D+%5BScout%5D) 1 [Aven Riftwatcher](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 2 [Saltfield Recluse](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltfield%5D+%5BRecluse%5D) 1 [Cloudchaser Kestrel](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BKestrel%5D) 1 [Calciderm](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciderm%5D) 1 [Dust Elemental](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BElemental%5D) 1 [Shade of Trokair](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShade%5D+%5Bof%5D+%5BTrokair%5D) 1 [Knight of Sursi](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BSursi%5D) 2 [Blade of the Sixth Pride](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BSixth%5D+%5BPride%5D) 1 [Lucent Liminid](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLucent%5D+%5BLiminid%5D) 1 [Mana Tithe](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BTithe%5D) 1 [Saltblast](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltblast%5D) 1 [Temporal Isolation](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BIsolation%5D) 
-
-##### Blue (7)
-
-1 [Fathom Seer](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 1 [Looter il-Kor](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 1 [Infiltrator il-Kor](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfiltrator%5D+%5Bil-Kor%5D) 2 [Venser's Diffusion](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BDiffusion%5D) 1 [Leaden Fists](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BFists%5D) 1 [Piracy Charm](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiracy%5D+%5BCharm%5D) 
-
-##### Colorless (17)
-
-10 [Plains](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Island](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Piracy Charm](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiracy%5D+%5BCharm%5D) 1 [Mana Tithe](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BTithe%5D) 
-
-##### 2 (6)
-
-1 [Fathom Seer](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 1 [Amrou Scout](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmrou%5D+%5BScout%5D) 2 [Blade of the Sixth Pride](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BSixth%5D+%5BPride%5D) 1 [Looter il-Kor](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 1 [Temporal Isolation](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BIsolation%5D) 
-
-##### 3 (7)
-
-1 [Aven Riftwatcher](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 2 [Saltfield Recluse](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltfield%5D+%5BRecluse%5D) 1 [Cloudchaser Kestrel](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BKestrel%5D) 2 [Venser's Diffusion](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BDiffusion%5D) 1 [Leaden Fists](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BFists%5D) 
-
-##### 4 (4)
-
-1 [Calciderm](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciderm%5D) 1 [Dust Elemental](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BElemental%5D) 1 [Shade of Trokair](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShade%5D+%5Bof%5D+%5BTrokair%5D) 1 [Knight of Sursi](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BSursi%5D) 
-
-##### 5 (3)
-
-1 [Lucent Liminid](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLucent%5D+%5BLiminid%5D) 1 [Infiltrator il-Kor](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfiltrator%5D+%5Bil-Kor%5D) 1 [Saltblast](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltblast%5D) 
-
-##### 7 (1)
-
-1 [Ivory Giant](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BGiant%5D) 
-
-23 Cards 
-
-##### Common (34)
-
-10 [Plains](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Island](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Fathom Seer](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 1 [Ivory Giant](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BGiant%5D) 1 [Amrou Scout](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmrou%5D+%5BScout%5D) 1 [Aven Riftwatcher](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 1 [Cloudchaser Kestrel](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BKestrel%5D) 1 [Shade of Trokair](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShade%5D+%5Bof%5D+%5BTrokair%5D) 1 [Knight of Sursi](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BSursi%5D) 2 [Blade of the Sixth Pride](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BSixth%5D+%5BPride%5D) 1 [Lucent Liminid](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLucent%5D+%5BLiminid%5D) 1 [Looter il-Kor](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 1 [Infiltrator il-Kor](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfiltrator%5D+%5Bil-Kor%5D) 2 [Venser's Diffusion](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BDiffusion%5D) 1 [Leaden Fists](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BFists%5D) 1 [Piracy Charm](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiracy%5D+%5BCharm%5D) 1 [Temporal Isolation](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BIsolation%5D) 
-
-##### Uncommon (4)
-
-2 [Saltfield Recluse](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltfield%5D+%5BRecluse%5D) 1 [Calciderm](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciderm%5D) 1 [Saltblast](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltblast%5D) 
-
-##### Rare (2)
-
-1 [Dust Elemental](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BElemental%5D) 1 [Mana Tithe](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BTithe%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20070722000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Looter+il-Kor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Amrou+Scout)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fathom Seer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ivory Giant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Amrou Scout";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aven Riftwatcher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Saltfield Recluse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Cloudchaser Kestrel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Calciderm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dust Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Shade of Trokair";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Knight of Sursi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Blade of the Sixth Pride";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lucent Liminid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Looter il-Kor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Infiltrator il-Kor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Venser's Diffusion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Leaden Fists";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Piracy Charm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Tithe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Saltblast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Temporal Isolation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D">Fathom Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BGiant%5D">Ivory Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmrou%5D+%5BScout%5D">Amrou Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D">Aven Riftwatcher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltfield%5D+%5BRecluse%5D">Saltfield Recluse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BKestrel%5D">Cloudchaser Kestrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciderm%5D">Calciderm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BElemental%5D">Dust Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShade%5D+%5Bof%5D+%5BTrokair%5D">Shade of Trokair</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BSursi%5D">Knight of Sursi</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BSixth%5D+%5BPride%5D">Blade of the Sixth Pride</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLucent%5D+%5BLiminid%5D">Lucent Liminid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D">Looter il-Kor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfiltrator%5D+%5Bil-Kor%5D">Infiltrator il-Kor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltblast%5D">Saltblast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser%5D+%5BDiffusion%5D">Venser's Diffusion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiracy%5D+%5BCharm%5D">Piracy Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BTithe%5D">Mana Tithe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BFists%5D">Leaden Fists</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BIsolation%5D">Temporal Isolation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Alessandro è soddisfatto del suo mazzo, un po' di rimpianti per la [Sulfurous Blast](https://web.archive.org/web/20070722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfurous+Blast) inutilizzata ma è contento della combinazione di colori. Spera di poter fare 2-1 col suo mazzo e noi gli auguriamo il massimo della fortuna!
 

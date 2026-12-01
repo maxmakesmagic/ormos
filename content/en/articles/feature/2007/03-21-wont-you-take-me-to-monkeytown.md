@@ -86,109 +86,58 @@ The inspiration for the this week's article came from, uh, Robby B., who has sup
 
 Now, normally I wouldn't use [Eye of the Storm](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm) (for reasons I will outline a little later), but I will make an exception in this case. The deck is a sort of mono-blue control deck, with a small red splash. The only difference is that the deck eschews [Teferi, Mage of Zhalfir](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir) and instead wins with infinity-plus-one hasty Apes. [Seething Song](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song) accelerates you to [Stuffy Doll](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll), [Djinn Illuminatus](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Djinn+Illuminatus), or [Eye of the Storm](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm), and the lone [Surge of Zeal](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surge+of+Zeal) will ensure that you can win the turn you make your legions of angry Apes.
 
-#### Sock Monkey – Standard Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-4 [Stuffy Doll](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStuffy%5D+%5BDoll%5D) 2 [Djinn Illuminatus](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5BIlluminatus%5D) 
-
-##### Sorcery (4)
-
-4 [Sleight of Hand](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BHand%5D) 
-
-##### Instant (26)
-
-4 [Pongify](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPongify%5D) 4 [Remand](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 4 [Telling Time](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 4 [Think Twice](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Seething Song](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 3 [Rewind](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRewind%5D) 2 [Mystical Teachings](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 1 [Surge of Zeal](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5Bof%5D+%5BZeal%5D) 
-
-##### Enchantment (3)
-
-3 [Eye of the Storm](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEye%5D+%5Bof%5D+%5Bthe%5D+%5BStorm%5D) 
-
-##### Land (21)
-
-9 [Island](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Izzet Boilerworks](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 4 [Shivan Reef](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 3 [Dreadship Reef](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 1 [Molten Slagheap](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BSlagheap%5D) 
-
-60 Cards 
-
-##### Blue (28)
-
-4 [Pongify](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPongify%5D) 4 [Sleight of Hand](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BHand%5D) 4 [Remand](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 4 [Telling Time](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 4 [Think Twice](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 3 [Rewind](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRewind%5D) 2 [Mystical Teachings](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 3 [Eye of the Storm](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEye%5D+%5Bof%5D+%5Bthe%5D+%5BStorm%5D) 
-
-##### Red (5)
-
-4 [Seething Song](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 1 [Surge of Zeal](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5Bof%5D+%5BZeal%5D) 
-
-##### Multi colored (2)
-
-2 [Djinn Illuminatus](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5BIlluminatus%5D) 
-
-##### Colorless (25)
-
-9 [Island](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Izzet Boilerworks](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 4 [Shivan Reef](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 3 [Dreadship Reef](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 1 [Molten Slagheap](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BSlagheap%5D) 4 [Stuffy Doll](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStuffy%5D+%5BDoll%5D) 
-
-60 Cards 
-
-##### 1 (9)
-
-4 [Pongify](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPongify%5D) 4 [Sleight of Hand](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BHand%5D) 1 [Surge of Zeal](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5Bof%5D+%5BZeal%5D) 
-
-##### 2 (12)
-
-4 [Remand](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 4 [Telling Time](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 4 [Think Twice](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 
-
-##### 3 (4)
-
-4 [Seething Song](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 
-
-##### 4 (5)
-
-3 [Rewind](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRewind%5D) 2 [Mystical Teachings](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 
-
-##### 5 (4)
-
-4 [Stuffy Doll](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStuffy%5D+%5BDoll%5D) 
-
-##### 7 (5)
-
-2 [Djinn Illuminatus](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5BIlluminatus%5D) 3 [Eye of the Storm](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEye%5D+%5Bof%5D+%5Bthe%5D+%5BStorm%5D) 
-
-39 Cards 
-
-##### Common (30)
-
-9 [Island](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Sleight of Hand](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BHand%5D) 4 [Remand](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 4 [Telling Time](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 4 [Think Twice](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Seething Song](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 1 [Surge of Zeal](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5Bof%5D+%5BZeal%5D) 
-
-##### Uncommon (17)
-
-4 [Izzet Boilerworks](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 3 [Dreadship Reef](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 1 [Molten Slagheap](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BSlagheap%5D) 4 [Pongify](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPongify%5D) 3 [Rewind](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRewind%5D) 2 [Mystical Teachings](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 
-
-##### Rare (13)
-
-4 [Shivan Reef](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Stuffy Doll](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStuffy%5D+%5BDoll%5D) 2 [Djinn Illuminatus](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5BIlluminatus%5D) 3 [Eye of the Storm](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEye%5D+%5Bof%5D+%5Bthe%5D+%5BStorm%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20070321000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystical+Teachings)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Think+Twice)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Reef)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stuffy+Doll)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Izzet Boilerworks";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Reef";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dreadship Reef";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Molten Slagheap";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Stuffy Doll";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Djinn Illuminatus";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Pongify";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sleight of Hand";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Remand";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Telling Time";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Think Twice";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Seething Song";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Rewind";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mystical Teachings";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Eye of the Storm";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Surge of Zeal";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sock_monkey__standard_legal">
+<h2>Sock Monkey – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStuffy%5D+%5BDoll%5D">Stuffy Doll</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5BIlluminatus%5D">Djinn Illuminatus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BHand%5D">Sleight of Hand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPongify%5D">Pongify</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D">Telling Time</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D">Think Twice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D">Seething Song</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRewind%5D">Rewind</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D">Mystical Teachings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5Bof%5D+%5BZeal%5D">Surge of Zeal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEye%5D+%5Bof%5D+%5Bthe%5D+%5BStorm%5D">Eye of the Storm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D">Izzet Boilerworks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D">Dreadship Reef</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BSlagheap%5D">Molten Slagheap</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I tried to limit the avenues to victory as much as possible, which is the reason I excluded cards like [Pyroclasm](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm). Sure, you can win with Stuffy alone, but that'll take a while, and, yeah, you can just attack with the Djinn seven times. Other than that, though, you're stuck doing battle with monkeys. And they're not even flying monkeys.
 
@@ -224,113 +173,67 @@ To buy the necessary time, I've included [Moment's Peace](https://web.archive.or
 
 I'm sure there's a better way to build this deck, but here's what I ended up with after a little fiddling:
 
-#### Radiape - Extended Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (5)
-
-4 [Ink-Treader Nephilim](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Treader%5D+%5BNephilim%5D) 1 [Jolrael, Empress of Beasts](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael,%5D+%5BEmpress%5D+%5Bof%5D+%5BBeasts%5D) 
-
-##### Sorcery (8)
-
-3 [Quiet Speculation](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuiet%5D+%5BSpeculation%5D) 2 [Deep Analysis](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 2 [Peer Pressure](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BPressure%5D) 1 [Acorn Harvest](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 
-
-##### Instant (15)
-
-4 [Pongify](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPongify%5D) 4 [Think Twice](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Moment's Peace](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 3 [Radiate](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 
-
-##### Artifact (4)
-
-4 [Isochron Scepter](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 
-
-##### Enchantment (4)
-
-3 [Nature's Revolt](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BRevolt%5D) 1 [Doubling Season](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-##### Land (24)
-
-8 [Forest](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Krosan Verge](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVerge%5D) 1 [Breeding Pool](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Sacred Foundry](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 1 [Stomping Ground](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Temple Garden](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Hallowed Fountain](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 
-
-60 Cards 
-
-##### Blue (15)
-
-4 [Pongify](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPongify%5D) 4 [Think Twice](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 3 [Quiet Speculation](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuiet%5D+%5BSpeculation%5D) 2 [Deep Analysis](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 2 [Peer Pressure](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BPressure%5D) 
-
-##### Red (3)
-
-3 [Radiate](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 
-
-##### Green (10)
-
-1 [Jolrael, Empress of Beasts](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael,%5D+%5BEmpress%5D+%5Bof%5D+%5BBeasts%5D) 4 [Moment's Peace](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 1 [Acorn Harvest](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 3 [Nature's Revolt](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BRevolt%5D) 1 [Doubling Season](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-##### Multi colored (4)
-
-4 [Ink-Treader Nephilim](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Treader%5D+%5BNephilim%5D) 
-
-##### Colorless (28)
-
-8 [Forest](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Krosan Verge](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVerge%5D) 1 [Breeding Pool](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Sacred Foundry](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 1 [Stomping Ground](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Temple Garden](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Hallowed Fountain](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 4 [Isochron Scepter](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Pongify](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPongify%5D) 
-
-##### 2 (15)
-
-4 [Think Twice](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Moment's Peace](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 4 [Isochron Scepter](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 3 [Quiet Speculation](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuiet%5D+%5BSpeculation%5D) 
-
-##### 4 (9)
-
-4 [Ink-Treader Nephilim](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Treader%5D+%5BNephilim%5D) 2 [Deep Analysis](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 2 [Peer Pressure](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BPressure%5D) 1 [Acorn Harvest](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 
-
-##### 5 (8)
-
-1 [Jolrael, Empress of Beasts](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael,%5D+%5BEmpress%5D+%5Bof%5D+%5BBeasts%5D) 3 [Nature's Revolt](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BRevolt%5D) 3 [Radiate](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 1 [Doubling Season](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-36 Cards 
-
-##### Common (27)
-
-8 [Forest](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Jolrael, Empress of Beasts](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael,%5D+%5BEmpress%5D+%5Bof%5D+%5BBeasts%5D) 4 [Think Twice](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Moment's Peace](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 2 [Deep Analysis](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 1 [Acorn Harvest](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 
-
-##### Uncommon (15)
-
-4 [Krosan Verge](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVerge%5D) 4 [Pongify](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPongify%5D) 4 [Isochron Scepter](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 3 [Quiet Speculation](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuiet%5D+%5BSpeculation%5D) 
-
-##### Rare (17)
-
-1 [Breeding Pool](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Sacred Foundry](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 1 [Stomping Ground](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Temple Garden](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Hallowed Fountain](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 4 [Ink-Treader Nephilim](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Treader%5D+%5BNephilim%5D) 2 [Peer Pressure](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BPressure%5D) 3 [Nature's Revolt](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BRevolt%5D) 3 [Radiate](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 
-
-##### Mythic (1)
-
-1 [Doubling Season](https://web.archive.org/web/20070321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070321000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moment%27s+Peace)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pongify)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ink-Treader+Nephilim)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moment%27s+Peace)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nature%27s+Revolt)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Krosan Verge";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sacred Foundry";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stomping Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hallowed Fountain";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Ink-Treader Nephilim";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Jolrael, Empress of Beasts";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Pongify";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Think Twice";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Moment's Peace";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Isochron Scepter";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Quiet Speculation";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Deep Analysis";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Peer Pressure";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Acorn Harvest";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nature's Revolt";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Radiate";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doubling Season";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="radiape_-_extended_legal">
+<h2>Radiape - Extended Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Treader%5D+%5BNephilim%5D">Ink-Treader Nephilim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael,%5D+%5BEmpress%5D+%5Bof%5D+%5BBeasts%5D">Jolrael, Empress of Beasts</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuiet%5D+%5BSpeculation%5D">Quiet Speculation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D">Deep Analysis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BPressure%5D">Peer Pressure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D">Acorn Harvest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPongify%5D">Pongify</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D">Think Twice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D">Moment's Peace</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D">Radiate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D">Isochron Scepter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BRevolt%5D">Nature's Revolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D">Doubling Season</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVerge%5D">Krosan Verge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D">Hallowed Fountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Game 1: Planet of the Apes**
 

@@ -102,113 +102,56 @@ The word “play” is also bad news for blue mages. Since all of the copies go 
 
 Now it is clear from looking at this card that no one is going to be content casting[Dragonstorm](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Dragonstorm) for only one Dragon. For starters, it is more expensive to play than most Dragons! Besides, where would the fun in that be? As soon as I saw this card I started looking for my [Early Harvest](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest)s and began hatching plans for a fourth or fifth turn army of Dragons.
 
-#### Storm of Dragons
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Shivan Dragon](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 4 [Kilnmouth Dragon](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKilnmouth%5D+%5BDragon%5D) 2 [Rorix Bladewing](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 2 [Anger](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D) 4 [Wall of Mulch](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 
-
-##### Sorcery (10)
-
-4 [Dragonstorm](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonstorm%5D) 4 [Rampant Growth](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Rites of Spring](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BSpring%5D) 
-
-##### Instant (6)
-
-4 [Early Harvest](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarly%5D+%5BHarvest%5D) 2 [Krosan Reclamation](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BReclamation%5D) 
-
-##### Enchantment (4)
-
-4 [Wild Growth](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGrowth%5D) 
-
-##### Land (24)
-
-4 [Wooded Foothills](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Karplusan Forest](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Forest](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Red (16)
-
-4 [Shivan Dragon](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 4 [Kilnmouth Dragon](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKilnmouth%5D+%5BDragon%5D) 2 [Rorix Bladewing](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 2 [Anger](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D) 4 [Dragonstorm](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonstorm%5D) 
-
-##### Green (20)
-
-4 [Wall of Mulch](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 4 [Wild Growth](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGrowth%5D) 4 [Rampant Growth](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 4 [Early Harvest](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarly%5D+%5BHarvest%5D) 2 [Rites of Spring](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BSpring%5D) 2 [Krosan Reclamation](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BReclamation%5D) 
-
-##### Colorless (24)
-
-4 [Wooded Foothills](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Karplusan Forest](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Forest](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Wild Growth](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGrowth%5D) 
-
-##### 2 (12)
-
-4 [Wall of Mulch](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 4 [Rampant Growth](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Rites of Spring](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BSpring%5D) 2 [Krosan Reclamation](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BReclamation%5D) 
-
-##### 3 (4)
-
-4 [Early Harvest](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarly%5D+%5BHarvest%5D) 
-
-##### 4 (2)
-
-2 [Anger](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D) 
-
-##### 6 (6)
-
-4 [Shivan Dragon](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 2 [Rorix Bladewing](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 
-
-##### 7 (4)
-
-4 [Kilnmouth Dragon](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKilnmouth%5D+%5BDragon%5D) 
-
-##### 9 (4)
-
-4 [Dragonstorm](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonstorm%5D) 
-
-36 Cards 
-
-##### Common (26)
-
-6 [Mountain](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Forest](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Wild Growth](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGrowth%5D) 4 [Rampant Growth](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Rites of Spring](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BSpring%5D) 
-
-##### Uncommon (8)
-
-2 [Anger](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D) 4 [Wall of Mulch](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 2 [Krosan Reclamation](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BReclamation%5D) 
-
-##### Rare (22)
-
-4 [Karplusan Forest](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 4 [Shivan Dragon](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 4 [Kilnmouth Dragon](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKilnmouth%5D+%5BDragon%5D) 2 [Rorix Bladewing](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 4 [Dragonstorm](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonstorm%5D) 4 [Early Harvest](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarly%5D+%5BHarvest%5D) 
-
-##### Mythic (4)
-
-4 [Wooded Foothills](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-
-[Deal Another Hand](https://web.archive.org/web/20030430000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rampant+Growth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karplusan+Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragonstorm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Mulch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Reclamation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kilnmouth+Dragon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragonstorm)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wooded Foothills";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Karplusan Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shivan Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kilnmouth Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rorix Bladewing";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Anger";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Mulch";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dragonstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Wild Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rampant Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Early Harvest";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rites of Spring";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Krosan Reclamation";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="storm_of_dragons">
+<h2>Storm of Dragons</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D">Shivan Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKilnmouth%5D+%5BDragon%5D">Kilnmouth Dragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D">Rorix Bladewing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D">Anger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D">Wall of Mulch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonstorm%5D">Dragonstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BSpring%5D">Rites of Spring</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarly%5D+%5BHarvest%5D">Early Harvest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BReclamation%5D">Krosan Reclamation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGrowth%5D">Wild Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D">Karplusan Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 [Wall of Mulch](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Mulch) is to slow your opponent down and allow you to draw a card to replace it—this deck requires a handful of spells to exploit [Dragonstorm](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm). Without a lot of opportunity for playtesting—I can’t tell anyone else about the cards prior to the article—I don’t know if I want the [Krosan Reclamation](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Reclamation)s or just more Dragons. [Anger](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger) and [Rites of Spring](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Spring) are also question marks but I really wanted some way to kill an opponent the turn I played [Dragonstorm](https://web.archive.org/web/20030430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm).
 

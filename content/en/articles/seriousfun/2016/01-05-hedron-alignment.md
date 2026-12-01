@@ -177,101 +177,55 @@ Finally, we'll want more creatures. It seems very unlikely that our opponents wi
 
 *3 [Vexing Sphinx](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vexing+Sphinx)*
 
-#### When Stars Align
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-2 [Clever Impersonator](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClever%5D+%5BImpersonator%5D) 3 [Zephyr Scribe](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephyr%5D+%5BScribe%5D) 4 [Burnished Hart](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurnished%5D+%5BHart%5D) 4 [Silver Myr](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 3 [Drift of Phantasms](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 3 [Vexing Sphinx](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BSphinx%5D) 
-
-##### Sorcery (3)
-
-3 [Recall](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecall%5D) 
-
-##### Instant (7)
-
-4 [Dig Through Time](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 3 [Snapback](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 
-
-##### Enchantment (7)
-
-3 [Monastery Siege](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSiege%5D) 4 [Hedron Alignment](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BAlignment%5D) 
-
-##### Land (24)
-
-3 [Myriad Landscape](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyriad%5D+%5BLandscape%5D) 17 [Island](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Faerie Conclave](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BConclave%5D) 
-
-60 Cards 
-
-##### Blue (28)
-
-2 [Clever Impersonator](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClever%5D+%5BImpersonator%5D) 4 [Dig Through Time](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 3 [Snapback](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 3 [Monastery Siege](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSiege%5D) 3 [Zephyr Scribe](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephyr%5D+%5BScribe%5D) 3 [Recall](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecall%5D) 3 [Drift of Phantasms](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 3 [Vexing Sphinx](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BSphinx%5D) 4 [Hedron Alignment](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BAlignment%5D) 
-
-##### Colorless (32)
-
-4 [Burnished Hart](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurnished%5D+%5BHart%5D) 4 [Silver Myr](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 3 [Myriad Landscape](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyriad%5D+%5BLandscape%5D) 17 [Island](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Faerie Conclave](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BConclave%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Recall](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecall%5D) 
-
-##### 2 (7)
-
-3 [Snapback](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 4 [Silver Myr](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 
-
-##### 3 (20)
-
-3 [Monastery Siege](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSiege%5D) 3 [Zephyr Scribe](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephyr%5D+%5BScribe%5D) 4 [Burnished Hart](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurnished%5D+%5BHart%5D) 3 [Drift of Phantasms](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 3 [Vexing Sphinx](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BSphinx%5D) 4 [Hedron Alignment](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BAlignment%5D) 
-
-##### 4 (2)
-
-2 [Clever Impersonator](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClever%5D+%5BImpersonator%5D) 
-
-##### 8 (4)
-
-4 [Dig Through Time](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 
-
-36 Cards 
-
-##### Common (30)
-
-3 [Snapback](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 3 [Zephyr Scribe](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephyr%5D+%5BScribe%5D) 4 [Silver Myr](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 3 [Drift of Phantasms](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 17 [Island](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (14)
-
-3 [Recall](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecall%5D) 4 [Burnished Hart](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurnished%5D+%5BHart%5D) 3 [Myriad Landscape](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyriad%5D+%5BLandscape%5D) 4 [Faerie Conclave](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BConclave%5D) 
-
-##### Rare (14)
-
-4 [Dig Through Time](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 3 [Monastery Siege](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSiege%5D) 3 [Vexing Sphinx](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BSphinx%5D) 4 [Hedron Alignment](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BAlignment%5D) 
-
-##### Mythic (2)
-
-2 [Clever Impersonator](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClever%5D+%5BImpersonator%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clever+Impersonator)
-
-[Deal Another Hand](https://web.archive.org/web/20160105000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burnished+Hart)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zephyr+Scribe)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hedron+Alignment)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Clever Impersonator";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Dig Through Time";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Snapback";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Monastery Siege";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Zephyr Scribe";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Recall";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Burnished Hart";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Silver Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Drift of Phantasms";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Vexing Sphinx";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Myriad Landscape";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faerie Conclave";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hedron Alignment";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="when_stars_align">
+<h2>When Stars Align</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClever%5D+%5BImpersonator%5D">Clever Impersonator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephyr%5D+%5BScribe%5D">Zephyr Scribe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurnished%5D+%5BHart%5D">Burnished Hart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D">Silver Myr</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D">Drift of Phantasms</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BSphinx%5D">Vexing Sphinx</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecall%5D">Recall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D">Dig Through Time</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D">Snapback</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSiege%5D">Monastery Siege</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BAlignment%5D">Hedron Alignment</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyriad%5D+%5BLandscape%5D">Myriad Landscape</a></li>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BConclave%5D">Faerie Conclave</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This is very much an all-or-nothing build. You are unlikely to win many games with the creatures in the deck, particularly when you have no removal. I'm sure a better build could include green. Hedron Alignment would benefit greatly from [Prophet of Kruphix](https://web.archive.org/web/20160105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophet+of+Kruphix) letting you untap all your creatures and lands every untap step!
 

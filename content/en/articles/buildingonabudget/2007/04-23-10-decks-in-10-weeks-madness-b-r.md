@@ -95,75 +95,38 @@ Out: 3 [Aven Riftwatcher](https://web.archive.org/web/20070423000000/http://gath
 
   
 
-#### Sheer Pandemonium No White
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-3 [Sparkmage Apprentice](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 
-
-##### Enchantment (3)
-
-3 [Pandemonium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-##### Land (10)
-
-7 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-23 Cards 
-
-##### Red (13)
-
-3 [Sparkmage Apprentice](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 3 [Pandemonium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-##### Colorless (10)
-
-7 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-23 Cards 
-
-##### 2 (9)
-
-3 [Sparkmage Apprentice](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 
-
-##### 4 (3)
-
-3 [Pandemonium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-##### 8 (1)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 
-
-13 Cards 
-
-##### Common (19)
-
-7 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Sparkmage Apprentice](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 
-
-##### Rare (4)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 3 [Pandemonium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-23 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070423000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Keldon+Marauders)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparkmage+Apprentice)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
+<section class="archive-deck" data-deck id="sheer_pandemonium_no_white">
+<h2>Sheer Pandemonium No White</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (23)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D">Sparkmage Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D">Akroma, Angel of Fury</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D">Keldon Marauders</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D">Stingscourger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D">Pandemonium</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (10)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Since this deck is going to center around the madness mechanic, we need to include two different types of cards: madness cards and madness enablers. All of the madness cards in *Time Spiral* and *Planar Chaos* have been black or red. They include:
 
@@ -214,111 +177,63 @@ This leaves me with seven slots left to build with. In previous builds I've run 
 
 In: 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Totem), 3 [Conflagrate](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate)
 
-#### BR Madness 1
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-3 [Sparkmage Apprentice](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 3 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 1 [Muck Drubb](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BDrubb%5D) 1 [Phantasmagorian](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmagorian%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 
-
-##### Sorcery (7)
-
-3 [Conflagrate](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Instant (4)
-
-4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### Artifact (4)
-
-4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-##### Enchantment (3)
-
-3 [Pandemonium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-##### Land (23)
-
-7 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Black (6)
-
-1 [Muck Drubb](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BDrubb%5D) 1 [Phantasmagorian](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmagorian%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Red (27)
-
-3 [Sparkmage Apprentice](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 3 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Pandemonium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 3 [Conflagrate](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 
-
-##### Colorless (27)
-
-7 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Conflagrate](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 
-
-##### 2 (13)
-
-3 [Sparkmage Apprentice](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### 3 (11)
-
-3 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-##### 4 (3)
-
-3 [Pandemonium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-##### 5 (5)
-
-1 [Muck Drubb](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BDrubb%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 
-
-##### 7 (1)
-
-1 [Phantasmagorian](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmagorian%5D) 
-
-##### 8 (1)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 
-
-37 Cards 
-
-##### Common (32)
-
-7 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Sparkmage Apprentice](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### Uncommon (21)
-
-4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 1 [Muck Drubb](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BDrubb%5D) 1 [Phantasmagorian](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmagorian%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Conflagrate](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Rare (7)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 3 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Pandemonium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070423000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smallpox)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparkmage+Apprentice)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiery+Temper)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Muck+Drubb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pandemonium)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="br_madness_">
+<h2>BR Madness 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D">Sparkmage Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D">Akroma, Angel of Fury</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D">Jaya Ballard, Task Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D">Keldon Marauders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BDrubb%5D">Muck Drubb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmagorian%5D">Phantasmagorian</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D">Reckless Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D">Stingscourger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D">Conflagrate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D">Smallpox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D">Phyrexian Totem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D">Pandemonium</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Game 1: Aquacadet92 (U/B [Leyline of Singularity](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Singularity)/Hunted Creatures)  
  He gets stuck on two mana, and I beat him down with [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keldon+Marauders) and [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Totem). I didn't really get an opportunity to try out any of the madness cards.  
@@ -352,103 +267,58 @@ In their place, I add in [Lightning Axe](https://web.archive.org/web/20070423000
 Out: 3 [Pandemonium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pandemonium), 3 [Sparkmage Apprentice](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparkmage+Apprentice)  
  In: 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Axe), 3 [Strangling Soot](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot)
 
-#### BR Madness 2
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 3 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 1 [Muck Drubb](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BDrubb%5D) 1 [Phantasmagorian](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmagorian%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 
-
-##### Sorcery (7)
-
-3 [Conflagrate](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Instant (10)
-
-4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 3 [Strangling Soot](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangling%5D+%5BSoot%5D) 
-
-##### Artifact (4)
-
-4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-##### Land (23)
-
-7 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Black (9)
-
-1 [Muck Drubb](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BDrubb%5D) 1 [Phantasmagorian](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmagorian%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 3 [Strangling Soot](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangling%5D+%5BSoot%5D) 
-
-##### Red (24)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 3 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Conflagrate](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Colorless (27)
-
-7 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-3 [Conflagrate](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### 2 (10)
-
-3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### 3 (14)
-
-3 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 3 [Strangling Soot](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangling%5D+%5BSoot%5D) 
-
-##### 5 (5)
-
-1 [Muck Drubb](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BDrubb%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 
-
-##### 7 (1)
-
-1 [Phantasmagorian](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmagorian%5D) 
-
-##### 8 (1)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 
-
-37 Cards 
-
-##### Common (32)
-
-7 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Strangling Soot](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangling%5D+%5BSoot%5D) 
-
-##### Uncommon (24)
-
-4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 1 [Muck Drubb](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BDrubb%5D) 1 [Phantasmagorian](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmagorian%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Conflagrate](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Rare (4)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 3 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070423000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%2C+Angel+of+Fury)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Axe)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Keldon+Marauders)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Carnarium)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jaya+Ballard%2C+Task+Mage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reckless+Wurm)
+<section class="archive-deck" data-deck id="br_madness_">
+<h2>BR Madness 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D">Akroma, Angel of Fury</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D">Jaya Ballard, Task Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D">Keldon Marauders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BDrubb%5D">Muck Drubb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmagorian%5D">Phantasmagorian</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D">Reckless Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D">Stingscourger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D">Conflagrate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D">Smallpox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D">Lightning Axe</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangling%5D+%5BSoot%5D">Strangling Soot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D">Phyrexian Totem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Game 6: pburkart (G/W Control)  
  Talk about irony! Pburkart drops several fat creatures this game, including double [Serra Angel](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel), [Shambling Strider](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Strider), and [Silklash Spider](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silklash+Spider). I manage to kill all of them with direct damage, including taking out [Silklash Spider](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silklash+Spider) with Lighting Axe plus [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper). [Conflagrate](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) takes out one [Serra Angel](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel), and a flashbacked [Conflagrate](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) with [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) takes out the second.
@@ -493,99 +363,57 @@ Since I'm playing [Phyrexian Totem](https://web.archive.org/web/20070423000000/h
 
 In: 3 [Psychotic Episode](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychotic+Episode), 1 Jaya Ballard
 
-#### BR Madness 3
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 1 [Muck Drubb](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BDrubb%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 
-
-##### Sorcery (7)
-
-3 [Psychotic Episode](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BEpisode%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Instant (10)
-
-4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 3 [Strangling Soot](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangling%5D+%5BSoot%5D) 
-
-##### Artifact (4)
-
-4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-##### Land (23)
-
-7 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Black (11)
-
-1 [Muck Drubb](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BDrubb%5D) 3 [Psychotic Episode](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BEpisode%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 3 [Strangling Soot](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangling%5D+%5BSoot%5D) 
-
-##### Red (22)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Colorless (27)
-
-7 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### 2 (10)
-
-3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### 3 (18)
-
-4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 3 [Psychotic Episode](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BEpisode%5D) 3 [Strangling Soot](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangling%5D+%5BSoot%5D) 
-
-##### 5 (5)
-
-1 [Muck Drubb](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BDrubb%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 
-
-##### 8 (1)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 
-
-37 Cards 
-
-##### Common (35)
-
-7 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Psychotic Episode](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BEpisode%5D) 3 [Strangling Soot](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangling%5D+%5BSoot%5D) 
-
-##### Uncommon (20)
-
-4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 1 [Muck Drubb](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BDrubb%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Rare (5)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070423000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Keldon+Marauders)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reckless+Wurm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Muck+Drubb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
+<section class="archive-deck" data-deck id="br_madness_">
+<h2>BR Madness 3</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D">Akroma, Angel of Fury</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D">Jaya Ballard, Task Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D">Keldon Marauders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BDrubb%5D">Muck Drubb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D">Reckless Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D">Stingscourger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BEpisode%5D">Psychotic Episode</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D">Smallpox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D">Lightning Axe</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangling%5D+%5BSoot%5D">Strangling Soot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D">Phyrexian Totem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Game 12: Forrest Gump (R/W Boros)  
  He double-mulligans into a one-land hand, and drops [Boros Recruit](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Recruit). I make them go away with [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox). I drop a [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Wurm), and kill him before he gets another land into play.  
@@ -606,99 +434,57 @@ I also kick [Muck Drubb](https://web.archive.org/web/20070423000000/http://gathe
 Out: 3 [Strangling Soot](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot), 1 [Muck Drubb](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muck+Drubb)  
  In: 3 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), 1 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haakon%2C+Stromgald+Scourge)
 
-#### BR Madness 4
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 1 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 
-
-##### Sorcery (10)
-
-3 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Psychotic Episode](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BEpisode%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Instant (7)
-
-4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Artifact (4)
-
-4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-##### Land (23)
-
-7 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Black (8)
-
-1 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 3 [Psychotic Episode](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BEpisode%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Red (25)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Colorless (27)
-
-7 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### 2 (13)
-
-3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 3 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### 3 (16)
-
-1 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 3 [Psychotic Episode](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BEpisode%5D) 
-
-##### 5 (4)
-
-4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 
-
-##### 8 (1)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 
-
-37 Cards 
-
-##### Common (32)
-
-7 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Psychotic Episode](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BEpisode%5D) 
-
-##### Uncommon (22)
-
-4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Rare (6)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 1 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070423000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Psychotic+Episode)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reckless+Wurm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stingscourger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Totem)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Totem)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="br_madness_">
+<h2>BR Madness 4</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D">Akroma, Angel of Fury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D">Haakon, Stromgald Scourge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D">Jaya Ballard, Task Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D">Keldon Marauders</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D">Reckless Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D">Stingscourger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BEpisode%5D">Psychotic Episode</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D">Smallpox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D">Lightning Axe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D">Phyrexian Totem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Game 15: dynamoottori (B/G Saprolings)  
  I double-mulligan. Get run over by Saprolings with [Life and Limb](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+and+Limb), stuck at two mana. I would note that a [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) at any time would have completely wiped out my opponent's side of the board, Life *and* Limb.  
@@ -711,99 +497,56 @@ I've drawn [Psychotic Episode](https://web.archive.org/web/20070423000000/http:/
 Out: 3 [Psychotic Episode](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychotic+Episode)  
  In: 1 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), 1 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), 1 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)
 
-#### BR Madness 5
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 1 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 
-
-##### Sorcery (8)
-
-4 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Instant (7)
-
-4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Artifact (4)
-
-4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-##### Land (25)
-
-8 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Black (5)
-
-1 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Red (26)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Colorless (29)
-
-8 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### 2 (14)
-
-3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### 3 (13)
-
-1 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-##### 5 (4)
-
-4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 
-
-##### 8 (1)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 
-
-35 Cards 
-
-##### Common (31)
-
-8 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### Uncommon (23)
-
-4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 4 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 4 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 4 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Rare (6)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 1 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070423000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiery+Temper)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stingscourger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiery+Temper)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Axe)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%2C+Angel+of+Fury)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
+<section class="archive-deck" data-deck id="br_madness_">
+<h2>BR Madness 5</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D">Akroma, Angel of Fury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D">Haakon, Stromgald Scourge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D">Jaya Ballard, Task Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D">Keldon Marauders</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D">Reckless Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D">Stingscourger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D">Smallpox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D">Lightning Axe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D">Phyrexian Totem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Game 16: Leahanne01 (Mono-Black Control)  
  I get Haakon early, but he gets [Phyrexian Arena](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena), and hits me with double [Persecute](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute)— once black, and once red. The red one lets me drop [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Wurm) into play, but he kills the Wurm, kills Haakon five times ([Sudden Death](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Death), [Last Gasp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp), [Cruel Edict](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Edict)) and then beats me to death with [Twisted Abomination](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination).  
@@ -816,107 +559,62 @@ Since I didn't get to be a part of *Future Sight* preview week here on **magicth
 Out: 1 Jaya Ballard, 1 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Wurm), 1 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox), 1 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse)  
  In: 4 [Null Profusion](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Null+Profusion)
 
-#### BR Madness 6
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 1 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 3 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 
-
-##### Sorcery (7)
-
-4 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Instant (7)
-
-4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Artifact (4)
-
-4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-##### Enchantment (4)
-
-4 [Null Profusion](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BProfusion%5D) 
-
-##### Land (24)
-
-8 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Black (8)
-
-1 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 4 [Null Profusion](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BProfusion%5D) 3 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Red (24)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 3 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Colorless (28)
-
-8 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### 2 (13)
-
-3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### 3 (12)
-
-1 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 3 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-##### 5 (3)
-
-3 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 
-
-##### 6 (4)
-
-4 [Null Profusion](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BProfusion%5D) 
-
-##### 8 (1)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 
-
-36 Cards 
-
-##### Common (30)
-
-8 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Keldon Marauders](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### Uncommon (21)
-
-4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 3 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 4 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 3 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Rare (9)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 1 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 3 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 4 [Null Profusion](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BProfusion%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070423000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stingscourger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Totem)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiery+Temper)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyroclasm)
+<section class="archive-deck" data-deck id="br_madness_">
+<h2>BR Madness 6</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D">Akroma, Angel of Fury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D">Haakon, Stromgald Scourge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D">Jaya Ballard, Task Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMarauders%5D">Keldon Marauders</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D">Reckless Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D">Stingscourger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D">Smallpox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D">Lightning Axe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D">Phyrexian Totem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BProfusion%5D">Null Profusion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Game 17: hmfic ([Roiling Horror](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roiling+Horror))  
  I play abysmally bad **Magic** and lose. This is no shot at hmfic—this is just fact. He drops a [Mourning Thrull](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mourning+Thrull), and I drop [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Totem). He swings and suspends [Roiling Horror](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roiling+Horror). I then [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stingscourger) his Thrull (instead of holding it back for his Horror) and tap myself out of red while holding a [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Axe). He untaps, plays [Tendrils of Corruption](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Corruption) during his upkeep to kill my [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stingscourger) (and gain four life) and hits me with the Horror, making it a 10/10. I burn his [Mourning Thrull](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mourning+Thrull), [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox) away his first Horror, but he drops another and decimates me.  
@@ -952,107 +650,61 @@ Out: 1 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizard
 
 Just smoothing the mana a little.
 
-#### BR Madness 8
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 3 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 
-
-##### Sorcery (7)
-
-4 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Instant (7)
-
-4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Artifact (4)
-
-4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-##### Enchantment (4)
-
-4 [Null Profusion](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BProfusion%5D) 
-
-##### Land (24)
-
-9 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Black (10)
-
-3 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 4 [Null Profusion](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BProfusion%5D) 3 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Red (22)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Colorless (28)
-
-9 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### 2 (10)
-
-3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### 3 (15)
-
-3 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-##### 5 (3)
-
-3 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 
-
-##### 6 (4)
-
-4 [Null Profusion](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BProfusion%5D) 
-
-##### 8 (1)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 
-
-36 Cards 
-
-##### Common (27)
-
-9 [Mountain](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Stingscourger](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### Uncommon (21)
-
-4 [Rakdos Carnarium](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 3 [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 4 [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Lightning Axe](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 3 [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D) 
-
-##### Rare (12)
-
-1 [Akroma, Angel of Fury](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 3 [Haakon, Stromgald Scourge](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 4 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 4 [Null Profusion](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BProfusion%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070423000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Totem)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smallpox)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reckless+Wurm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Null+Profusion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="br_madness_">
+<h2>BR Madness 8</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D">Akroma, Angel of Fury</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D">Haakon, Stromgald Scourge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D">Jaya Ballard, Task Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D">Reckless Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D">Stingscourger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmallpox%5D">Smallpox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D">Lightning Axe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D">Phyrexian Totem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BProfusion%5D">Null Profusion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Game 22: bconrados (R/W Slivers)  
  He gets [Sidewinder Sliver](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sidewinder%2BSliver) and [Quilled Sliver](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quilled+Sliver), puts [Griffin Guide](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griffin+Guide) on one. I kill that one with Jaya, and then kill the Griffin token plus the other Sliver with Jaya plus [Reckless Wurm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Wurm). I then drop [Null Profusion](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Null+Profusion), and play Haakon from my graveyard the next turn. During my cleanup step, I discard double [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) (6 damage for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)) and a [Pyroclasm](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm). He drops Leonin Skyknight plus [Vulshok Morningstar](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Morningstar) on it. I play [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox), kill Haakon, discard another [Fiery Temper](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper), redraw from [Smallpox](https://web.archive.org/web/20070423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox) and the Temper, and win the game.  

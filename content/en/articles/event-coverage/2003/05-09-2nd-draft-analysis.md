@@ -148,102 +148,60 @@ render_recovery:
 
 青赤決め打ち戦略は、はたして池田剛を栄光に導いてくれるのだろうか？
 
-#### Tsuyosi Ikeda
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Aven Fateshaper](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFateshaper%5D) 1 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 3 [Mistform Dreamer](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BDreamer%5D) 1 [Mistform Wall](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BWall%5D) 1 [Charging Slateback](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BSlateback%5D) 1 [Master of the Veil](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BVeil%5D) 2 [Mistform Seaswift](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BSeaswift%5D) 1 [Primoc Escapee](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimoc%5D+%5BEscapee%5D) 1 [Synapse Sliver](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynapse%5D+%5BSliver%5D) 1 [Willbender](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 1 [Gempalm Incinerator](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 1 [Skirk Marauder](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BMarauder%5D) 1 [Unstable Hulk](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnstable%5D+%5BHulk%5D) 
-
-##### Sorcery (2)
-
-1 [Erratic Explosion](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BExplosion%5D) 1 [Searing Flesh](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BFlesh%5D) 
-
-##### Instant (3)
-
-1 [Choking Tethers](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BTethers%5D) 1 [Shock](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 1 [Starstorm](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 
-
-##### Land (18)
-
-8 [Island](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Lonely Sandbar](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 
-
-##### Other (1)
-
-1 Skirk Drill Sergent 
-
-40 Cards 
-
-##### Blue (13)
-
-1 [Aven Fateshaper](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFateshaper%5D) 1 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 3 [Mistform Dreamer](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BDreamer%5D) 1 [Mistform Wall](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BWall%5D) 1 [Master of the Veil](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BVeil%5D) 2 [Mistform Seaswift](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BSeaswift%5D) 1 [Primoc Escapee](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimoc%5D+%5BEscapee%5D) 1 [Synapse Sliver](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynapse%5D+%5BSliver%5D) 1 [Willbender](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 1 [Choking Tethers](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BTethers%5D) 
-
-##### Red (8)
-
-1 [Charging Slateback](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BSlateback%5D) 1 [Gempalm Incinerator](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 1 [Skirk Marauder](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BMarauder%5D) 1 [Unstable Hulk](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnstable%5D+%5BHulk%5D) 1 [Erratic Explosion](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BExplosion%5D) 1 [Searing Flesh](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BFlesh%5D) 1 [Shock](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 1 [Starstorm](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 
-
-##### Colorless (19)
-
-8 [Island](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Lonely Sandbar](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 Skirk Drill Sergent 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Shock](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### 2 (3)
-
-1 [Willbender](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 1 [Skirk Marauder](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BMarauder%5D) 1 [Starstorm](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 
-
-##### 3 (7)
-
-3 [Mistform Dreamer](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BDreamer%5D) 1 [Mistform Wall](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BWall%5D) 1 [Gempalm Incinerator](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 1 [Unstable Hulk](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnstable%5D+%5BHulk%5D) 1 [Erratic Explosion](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BExplosion%5D) 
-
-##### 4 (4)
-
-1 [Master of the Veil](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BVeil%5D) 2 [Mistform Seaswift](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BSeaswift%5D) 1 [Choking Tethers](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BTethers%5D) 
-
-##### 5 (3)
-
-1 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 1 [Charging Slateback](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BSlateback%5D) 1 [Synapse Sliver](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynapse%5D+%5BSliver%5D) 
-
-##### 7 (3)
-
-1 [Aven Fateshaper](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFateshaper%5D) 1 [Primoc Escapee](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimoc%5D+%5BEscapee%5D) 1 [Searing Flesh](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BFlesh%5D) 
-
-21 Cards 
-
-##### Common (29)
-
-8 [Island](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Mistform Dreamer](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BDreamer%5D) 1 [Mistform Wall](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BWall%5D) 1 [Charging Slateback](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BSlateback%5D) 2 [Mistform Seaswift](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BSeaswift%5D) 1 Skirk Drill Sergent 1 [Skirk Marauder](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BMarauder%5D) 1 [Choking Tethers](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BTethers%5D) 1 [Erratic Explosion](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BExplosion%5D) 1 [Shock](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Uncommon (7)
-
-1 [Lonely Sandbar](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 [Aven Fateshaper](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFateshaper%5D) 1 [Master of the Veil](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BVeil%5D) 1 [Primoc Escapee](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimoc%5D+%5BEscapee%5D) 1 [Willbender](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 1 [Gempalm Incinerator](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 1 [Searing Flesh](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BFlesh%5D) 
-
-##### Rare (4)
-
-1 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 1 [Synapse Sliver](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynapse%5D+%5BSliver%5D) 1 [Unstable Hulk](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnstable%5D+%5BHulk%5D) 1 [Starstorm](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20030509000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unstable+Hulk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Synapse+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ixidor%2C+Reality+Sculptor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistform+Dreamer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aven Fateshaper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ixidor, Reality Sculptor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mistform Dreamer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mistform Wall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Charging Slateback";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Master of the Veil";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mistform Seaswift";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Primoc Escapee";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Synapse Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Willbender";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Gempalm Incinerator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Skirk Marauder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Unstable Hulk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Choking Tethers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Erratic Explosion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Searing Flesh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Starstorm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}}
+<section class="archive-deck" data-deck id="tsuyosi_ikeda">
+<h2>Tsuyosi Ikeda</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFateshaper%5D">Aven Fateshaper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D">Ixidor, Reality Sculptor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BDreamer%5D">Mistform Dreamer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BWall%5D">Mistform Wall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BSlateback%5D">Charging Slateback</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BVeil%5D">Master of the Veil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BSeaswift%5D">Mistform Seaswift</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimoc%5D+%5BEscapee%5D">Primoc Escapee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynapse%5D+%5BSliver%5D">Synapse Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D">Willbender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D">Gempalm Incinerator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BMarauder%5D">Skirk Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnstable%5D+%5BHulk%5D">Unstable Hulk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BExplosion%5D">Erratic Explosion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BFlesh%5D">Searing Flesh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BTethers%5D">Choking Tethers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D">Starstorm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skirk+Drill+Sergent">Skirk Drill Sergent</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

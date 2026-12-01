@@ -72,115 +72,61 @@ When it comes to multiplayer games, what's not to love? White, black, and green 
 
 For cards that are all three of those colors, the wedge was a little weak before *Khans of Tarkir*. You could make it work, but generally, if you were going to use the WBG wedge, you were going to focus on more single-colored creatures and less on three-colored gold cards. Teneb, Doran, and Ghave made for some fun decks, but there was always something lacking. Then *Khans of Tarkir* and the Abzan clan came along. Suddenly, a deck like [the one I featured last week](/en/articles/seriousfun/2014/09-23-khans-of-tarkir-multiplayer-edition) can work.
 
-#### Abzan Tough
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140930000000/http://magic.wizards.com/en/decklist/deck-list-d135ff0a8bed33e2636eb3101f3cdebf.txt?n=Abzan%20Tough)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Ajani Goldmane](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2BGoldmane) 
-
-##### Creature (31)
-
-3 [Siege Rhino](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 3 [Ivorytusk Fortress](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ivorytusk%2BFortress) 4 [Forgotten Ancient](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forgotten%2BAncient) 3 [Ghave, Guru of Spores](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghave%252C%2BGuru%2Bof%2BSpores) 4 [Birds of Paradise](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 4 [Gyre Sage](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gyre%2BSage) 3 [Kazandu Blademaster](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster) 2 [Crowned Ceratok](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crowned%2BCeratok) 2 [Vigor](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vigor) 3 [Doran, the Siege Tower](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doran%252C%2Bthe%2BSiege%2BTower) 
-
-##### Sorcery (2)
-
-2 [Duneblast](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duneblast) 
-
-##### Instant (2)
-
-2 [Scars of the Veteran](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scars%2Bof%2Bthe%2BVeteran) 
-
-##### Land (24)
-
-4 [Sandsteppe Citadel](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sandsteppe%2BCitadel) 4 [Overgrown Tomb](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 4 [Temple Garden](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden) 2 [Karakas](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karakas) 2 [Plains](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 4 [Swamp](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 4 [Forest](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 
-
-60 Cards 
-
-##### White (6)
-
-2 [Scars of the Veteran](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scars%2Bof%2Bthe%2BVeteran) 3 [Kazandu Blademaster](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster) 1 [Ajani Goldmane](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2BGoldmane) 
-
-##### Green (16)
-
-4 [Forgotten Ancient](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forgotten%2BAncient) 4 [Birds of Paradise](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 4 [Gyre Sage](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gyre%2BSage) 2 [Crowned Ceratok](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crowned%2BCeratok) 2 [Vigor](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vigor) 
-
-##### Multi colored (14)
-
-3 [Siege Rhino](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 3 [Ivorytusk Fortress](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ivorytusk%2BFortress) 2 [Duneblast](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duneblast) 3 [Ghave, Guru of Spores](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghave%252C%2BGuru%2Bof%2BSpores) 3 [Doran, the Siege Tower](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doran%252C%2Bthe%2BSiege%2BTower) 
-
-##### Colorless (24)
-
-4 [Sandsteppe Citadel](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sandsteppe%2BCitadel) 4 [Overgrown Tomb](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 4 [Temple Garden](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden) 2 [Karakas](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karakas) 2 [Plains](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 4 [Swamp](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 4 [Forest](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Birds of Paradise](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 
-
-##### 2 (7)
-
-4 [Gyre Sage](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gyre%2BSage) 3 [Kazandu Blademaster](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster) 
-
-##### 3 (3)
-
-3 [Doran, the Siege Tower](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doran%252C%2Bthe%2BSiege%2BTower) 
-
-##### 4 (10)
-
-3 [Siege Rhino](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 4 [Forgotten Ancient](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forgotten%2BAncient) 2 [Crowned Ceratok](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crowned%2BCeratok) 1 [Ajani Goldmane](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2BGoldmane) 
-
-##### 5 (8)
-
-3 [Ivorytusk Fortress](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ivorytusk%2BFortress) 3 [Ghave, Guru of Spores](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghave%252C%2BGuru%2Bof%2BSpores) 2 [Scars of the Veteran](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scars%2Bof%2Bthe%2BVeteran) 
-
-##### 6 (2)
-
-2 [Vigor](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vigor) 
-
-##### 7 (2)
-
-2 [Duneblast](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duneblast) 
-
-36 Cards 
-
-##### Common (10)
-
-2 [Plains](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 4 [Swamp](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 4 [Forest](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 
-
-##### Uncommon (9)
-
-3 [Kazandu Blademaster](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster) 2 [Crowned Ceratok](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crowned%2BCeratok) 4 [Sandsteppe Citadel](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sandsteppe%2BCitadel) 
-
-##### Rare (34)
-
-3 [Siege Rhino](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 3 [Ivorytusk Fortress](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ivorytusk%2BFortress) 4 [Forgotten Ancient](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forgotten%2BAncient) 2 [Duneblast](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duneblast) 2 [Scars of the Veteran](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scars%2Bof%2Bthe%2BVeteran) 4 [Birds of Paradise](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 4 [Gyre Sage](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gyre%2BSage) 2 [Vigor](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vigor) 4 [Overgrown Tomb](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 4 [Temple Garden](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden) 2 [Karakas](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karakas) 
-
-##### Mythic (7)
-
-3 [Ghave, Guru of Spores](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghave%252C%2BGuru%2Bof%2BSpores) 1 [Ajani Goldmane](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2BGoldmane) 3 [Doran, the Siege Tower](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doran%252C%2Bthe%2BSiege%2BTower) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Siege+Rhino) 
-
-[Deal Another Hand](https://web.archive.org/web/20140930000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ivorytusk+Fortress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forgotten+Ancient)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duneblast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kazandu+Blademaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
+<section class="archive-deck" data-deck id="abzan_tough">
+<h2>Abzan Tough</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ajani%2BGoldmane">Ajani Goldmane</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Siege%2BRhino">Siege Rhino</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ivorytusk%2BFortress">Ivorytusk Fortress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forgotten%2BAncient">Forgotten Ancient</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ghave%252C%2BGuru%2Bof%2BSpores">Ghave, Guru of Spores</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Birds%2Bof%2BParadise">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gyre%2BSage">Gyre Sage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kazandu%2BBlademaster">Kazandu Blademaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Crowned%2BCeratok">Crowned Ceratok</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Vigor">Vigor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Doran%252C%2Bthe%2BSiege%2BTower">Doran, the Siege Tower</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Duneblast">Duneblast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Scars%2Bof%2Bthe%2BVeteran">Scars of the Veteran</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sandsteppe%2BCitadel">Sandsteppe Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Overgrown%2BTomb">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2BGarden">Temple Garden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Karakas">Karakas</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 You can go through each card in the deck and understand the value of that card. Abzan did get several [multiplayer powerhouse cards](/en/articles/seriousfun/2014/09-23-khans-of-tarkir-multiplayer-edition). However, the more I looked at the deck, and the more I heard from you, it just didn't quite make sense when you saw it all together. Doran is a great card, but beyond [Birds of Paradise](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and [Scars of the Veteran](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scars+of+the+Veteran), it really doesn't offer much except as a cheap fatty. Ajani and Ghave each like to see plenty of creatures in play, but [Duneblast](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast) is best suited to a deck that aims to hit with a single huge creature. After hearing from some of you, I decided to rehash things and take this deck in a new direction.
 
@@ -236,107 +182,50 @@ The deck needs more ways to deal with fliers and [Restoration Angel](https://web
 
 Where does the deck sit now?
 
-#### Abzan Clan's Master Plan
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140930000000/http://magic.wizards.com/en/decklist/deck-list-d867a11edc74c042861dc674958ca5bd.txt?n=Abzan%20Clan%27s%20Master%20Plan)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (33)
-
-4 [Siege Rhino](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 2 [Restoration Angel](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Restoration%2BAngel) 4 [Forgotten Ancient](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forgotten%2BAncient) 3 [Anafenza, the Foremost](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anafenza%252C%2Bthe%2BForemost) 3 [Ghave, Guru of Spores](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghave%252C%2BGuru%2Bof%2BSpores) 2 [Vish Kal, Blood Arbiter](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vish%2BKal%252C%2BBlood%2BArbiter) 3 [Kazandu Blademaster](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster) 2 [Crowned Ceratok](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crowned%2BCeratok) 2 [Vigor](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vigor) 4 [Birds of Paradise](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 4 [Gyre Sage](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gyre%2BSage) 
-
-##### Enchantment (3)
-
-3 [Flickerform](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flickerform) 
-
-##### Land (24)
-
-4 [Sandsteppe Citadel](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sandsteppe%2BCitadel) 4 [Khalni Garden](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Khalni%2BGarden) 4 [Overgrown Tomb](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 4 [Temple Garden](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden) 2 [Karakas](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karakas) 3 [Plains](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 3 [Swamp](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 
-
-60 Cards 
-
-##### White (8)
-
-3 [Flickerform](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flickerform) 2 [Restoration Angel](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Restoration%2BAngel) 3 [Kazandu Blademaster](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster) 
-
-##### Green (16)
-
-4 [Forgotten Ancient](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forgotten%2BAncient) 2 [Crowned Ceratok](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crowned%2BCeratok) 2 [Vigor](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vigor) 4 [Birds of Paradise](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 4 [Gyre Sage](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gyre%2BSage) 
-
-##### Multi colored (12)
-
-4 [Siege Rhino](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 3 [Anafenza, the Foremost](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anafenza%252C%2Bthe%2BForemost) 3 [Ghave, Guru of Spores](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghave%252C%2BGuru%2Bof%2BSpores) 2 [Vish Kal, Blood Arbiter](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vish%2BKal%252C%2BBlood%2BArbiter) 
-
-##### Colorless (24)
-
-4 [Sandsteppe Citadel](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sandsteppe%2BCitadel) 4 [Khalni Garden](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Khalni%2BGarden) 4 [Overgrown Tomb](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 4 [Temple Garden](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden) 2 [Karakas](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karakas) 3 [Plains](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 3 [Swamp](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Birds of Paradise](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 
-
-##### 2 (10)
-
-3 [Flickerform](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flickerform) 3 [Kazandu Blademaster](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster) 4 [Gyre Sage](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gyre%2BSage) 
-
-##### 3 (3)
-
-3 [Anafenza, the Foremost](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anafenza%252C%2Bthe%2BForemost) 
-
-##### 4 (12)
-
-4 [Siege Rhino](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 2 [Restoration Angel](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Restoration%2BAngel) 4 [Forgotten Ancient](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forgotten%2BAncient) 2 [Crowned Ceratok](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crowned%2BCeratok) 
-
-##### 5 (3)
-
-3 [Ghave, Guru of Spores](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghave%252C%2BGuru%2Bof%2BSpores) 
-
-##### 6 (2)
-
-2 [Vigor](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vigor) 
-
-##### 7 (2)
-
-2 [Vish Kal, Blood Arbiter](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vish%2BKal%252C%2BBlood%2BArbiter) 
-
-36 Cards 
-
-##### Common (10)
-
-4 [Khalni Garden](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Khalni%2BGarden) 3 [Plains](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 3 [Swamp](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 
-
-##### Uncommon (9)
-
-3 [Kazandu Blademaster](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster) 2 [Crowned Ceratok](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crowned%2BCeratok) 4 [Sandsteppe Citadel](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sandsteppe%2BCitadel) 
-
-##### Rare (35)
-
-4 [Siege Rhino](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 3 [Flickerform](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flickerform) 2 [Restoration Angel](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Restoration%2BAngel) 4 [Forgotten Ancient](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forgotten%2BAncient) 2 [Vish Kal, Blood Arbiter](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vish%2BKal%252C%2BBlood%2BArbiter) 2 [Vigor](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vigor) 4 [Birds of Paradise](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 4 [Gyre Sage](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gyre%2BSage) 4 [Overgrown Tomb](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 4 [Temple Garden](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden) 2 [Karakas](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karakas) 
-
-##### Mythic (6)
-
-3 [Anafenza, the Foremost](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anafenza%252C%2Bthe%2BForemost) 3 [Ghave, Guru of Spores](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghave%252C%2BGuru%2Bof%2BSpores) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Siege+Rhino) 
-
-[Deal Another Hand](https://web.archive.org/web/20140930000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghave%2C+Guru+of+Spores)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crowned+Ceratok)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghave%2C+Guru+of+Spores)
+<section class="archive-deck" data-deck id="abzan_clans_master_plan">
+<h2>Abzan Clan's Master Plan</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (33)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Siege%2BRhino">Siege Rhino</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Restoration%2BAngel">Restoration Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forgotten%2BAncient">Forgotten Ancient</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Anafenza%252C%2Bthe%2BForemost">Anafenza, the Foremost</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ghave%252C%2BGuru%2Bof%2BSpores">Ghave, Guru of Spores</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Vish%2BKal%252C%2BBlood%2BArbiter">Vish Kal, Blood Arbiter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kazandu%2BBlademaster">Kazandu Blademaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Crowned%2BCeratok">Crowned Ceratok</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Vigor">Vigor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Birds%2Bof%2BParadise">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gyre%2BSage">Gyre Sage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Flickerform">Flickerform</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sandsteppe%2BCitadel">Sandsteppe Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Khalni%2BGarden">Khalni Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Overgrown%2BTomb">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2BGarden">Temple Garden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Karakas">Karakas</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 A nine-card [Siege Rhino](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) package with the rest of the deck racing to overwhelm your opponents with +1/+1 counters. [Forgotten Ancient](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient) can get all the +1/+1 counters you will need all on its own, spreading them to all your creatures or just loading up Vish Kal to kill a particularly large opposing creature.
 

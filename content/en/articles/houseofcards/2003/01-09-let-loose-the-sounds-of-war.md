@@ -122,393 +122,202 @@ A belated Happy New Year to everyone and stay tuned for more *Legions* info in t
 
 —j
 
-#### CHARGE!
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Avarax](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarax%5D) 4 [Goblin Taskmaster](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 4 [Pitchstone Wall](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 
-
-##### Sorcery (8)
-
-1 [Blaze](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 3 [Firecat Blitz](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 4 [Firebolt](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 
-
-##### Instant (7)
-
-4 [Rites of Initiation](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BInitiation%5D) 3 [Violent Eruption](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 
-
-##### Artifact (4)
-
-4 [Fire Diamond](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 
-
-##### Land (25)
-
-3 [Barbarian Ring](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 1 [Goblin Burrows](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 21 [Mountain](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (31)
-
-4 [Avarax](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarax%5D) 4 [Goblin Taskmaster](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 4 [Pitchstone Wall](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 1 [Blaze](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 3 [Firecat Blitz](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 4 [Firebolt](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Rites of Initiation](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BInitiation%5D) 3 [Violent Eruption](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 
-
-##### Colorless (29)
-
-3 [Barbarian Ring](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 1 [Goblin Burrows](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 21 [Mountain](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Fire Diamond](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 
-
-60 Cards 
-
-##### 1 (17)
-
-4 [Goblin Taskmaster](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 1 [Blaze](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 4 [Firebolt](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Rites of Initiation](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BInitiation%5D) 
-
-##### 2 (7)
-
-4 [Fire Diamond](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 3 [Firecat Blitz](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 
-
-##### 3 (4)
-
-4 [Pitchstone Wall](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 
-
-##### 4 (3)
-
-3 [Violent Eruption](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 
-
-##### 5 (4)
-
-4 [Avarax](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarax%5D) 
-
-35 Cards 
-
-##### Common (29)
-
-21 [Mountain](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Goblin Taskmaster](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 4 [Fire Diamond](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 
-
-##### Uncommon (31)
-
-3 [Barbarian Ring](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 1 [Goblin Burrows](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 4 [Avarax](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarax%5D) 4 [Pitchstone Wall](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 1 [Blaze](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 3 [Firecat Blitz](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 4 [Firebolt](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Rites of Initiation](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BInitiation%5D) 3 [Violent Eruption](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barbarian+Ring)
-
-[Deal Another Hand](https://web.archive.org/web/20030109000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warbreak+Trumpeter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Taskmaster)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firecat+Blitz)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Barbarian Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Burrows";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"21";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Avarax";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Taskmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pitchstone Wall";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Warbreak Trumpeter";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Blaze";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fire Diamond";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Firecat Blitz";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Firebolt";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rites of Initiation";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Violent Eruption";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### War and Struggle
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Birds of Paradise](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Broodhatch Nantuko](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodhatch%5D+%5BNantuko%5D) 4 [Llanowar Elves](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Symbiotic Beast](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BBeast%5D) 4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 
-
-##### Sorcery (11)
-
-4 [Acorn Harvest](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 3 [Explosive Vegetation](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BVegetation%5D) 2 [Grizzly Fate](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 2 [Parallel Evolution](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BEvolution%5D) 
-
-##### Artifact (5)
-
-4 [Ensnaring Bridge](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 1 [Riptide Replicator](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-##### Enchantment (4)
-
-4 [Epic Struggle](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BStruggle%5D) 
-
-##### Land (22)
-
-16 [Forest](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Karplusan Forest](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (4)
-
-4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 
-
-##### Green (29)
-
-4 [Birds of Paradise](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Broodhatch Nantuko](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodhatch%5D+%5BNantuko%5D) 4 [Llanowar Elves](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Symbiotic Beast](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BBeast%5D) 4 [Acorn Harvest](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 4 [Epic Struggle](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BStruggle%5D) 3 [Explosive Vegetation](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BVegetation%5D) 2 [Grizzly Fate](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 2 [Parallel Evolution](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BEvolution%5D) 
-
-##### Colorless (27)
-
-16 [Forest](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Karplusan Forest](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Ensnaring Bridge](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 1 [Riptide Replicator](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Birds of Paradise](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Llanowar Elves](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 
-
-##### 2 (4)
-
-4 [Broodhatch Nantuko](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodhatch%5D+%5BNantuko%5D) 
-
-##### 3 (4)
-
-4 [Ensnaring Bridge](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 
-
-##### 4 (12)
-
-4 [Acorn Harvest](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 4 [Epic Struggle](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BStruggle%5D) 3 [Explosive Vegetation](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BVegetation%5D) 1 [Riptide Replicator](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-##### 5 (4)
-
-2 [Grizzly Fate](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 2 [Parallel Evolution](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BEvolution%5D) 
-
-##### 6 (2)
-
-2 [Symbiotic Beast](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BBeast%5D) 
-
-38 Cards 
-
-##### Common (26)
-
-16 [Forest](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Llanowar Elves](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Acorn Harvest](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 
-
-##### Uncommon (15)
-
-4 [Broodhatch Nantuko](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodhatch%5D+%5BNantuko%5D) 2 [Symbiotic Beast](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BBeast%5D) 4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 3 [Explosive Vegetation](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BVegetation%5D) 2 [Grizzly Fate](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 
-
-##### Rare (15)
-
-4 [Karplusan Forest](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 4 [Birds of Paradise](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Epic Struggle](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BStruggle%5D) 2 [Parallel Evolution](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BEvolution%5D) 1 [Riptide Replicator](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-##### Mythic (4)
-
-4 [Ensnaring Bridge](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20030109000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Epic+Struggle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Parallel+Evolution)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Epic+Struggle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Symbiotic+Beast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karplusan+Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Broodhatch+Nantuko)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Karplusan Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Broodhatch Nantuko";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Symbiotic Beast";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Warbreak Trumpeter";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Acorn Harvest";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ensnaring Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Epic Struggle";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Explosive Vegetation";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Grizzly Fate";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Parallel Evolution";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Riptide Replicator";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### Goblin Echoes
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Embermage Goblin](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbermage%5D+%5BGoblin%5D) 4 [Goblin Machinist](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMachinist%5D) 3 [Goblin Matron](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 1 [Goblin Pyromancer](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPyromancer%5D) 1 [Reckless One](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BOne%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 1 [Sparksmith](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 
-
-##### Sorcery (4)
-
-4 [Firecat Blitz](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 
-
-##### Artifact (8)
-
-4 [Fire Diamond](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 2 [Jayemdae Tome](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJayemdae%5D+%5BTome%5D) 2 [Riptide Replicator](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-##### Enchantment (4)
-
-4 [Mana Echoes](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BEchoes%5D) 
-
-##### Land (25)
-
-3 [Goblin Burrows](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 22 [Mountain](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (27)
-
-4 [Embermage Goblin](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbermage%5D+%5BGoblin%5D) 4 [Goblin Machinist](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMachinist%5D) 3 [Goblin Matron](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 1 [Goblin Pyromancer](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPyromancer%5D) 1 [Reckless One](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BOne%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 1 [Sparksmith](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 4 [Firecat Blitz](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 4 [Mana Echoes](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BEchoes%5D) 
-
-##### Colorless (33)
-
-3 [Goblin Burrows](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 22 [Mountain](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Fire Diamond](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 2 [Jayemdae Tome](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJayemdae%5D+%5BTome%5D) 2 [Riptide Replicator](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 
-
-##### 2 (9)
-
-1 [Sparksmith](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 4 [Fire Diamond](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 4 [Firecat Blitz](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 
-
-##### 3 (3)
-
-3 [Goblin Matron](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 
-
-##### 4 (14)
-
-4 [Embermage Goblin](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbermage%5D+%5BGoblin%5D) 1 [Goblin Pyromancer](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPyromancer%5D) 1 [Reckless One](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BOne%5D) 2 [Jayemdae Tome](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJayemdae%5D+%5BTome%5D) 4 [Mana Echoes](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BEchoes%5D) 2 [Riptide Replicator](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-##### 5 (5)
-
-4 [Goblin Machinist](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMachinist%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 
-
-35 Cards 
-
-##### Common (27)
-
-22 [Mountain](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Sparksmith](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 4 [Fire Diamond](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 
-
-##### Uncommon (25)
-
-3 [Goblin Burrows](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 4 [Embermage Goblin](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbermage%5D+%5BGoblin%5D) 4 [Goblin Machinist](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMachinist%5D) 3 [Goblin Matron](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 1 [Reckless One](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BOne%5D) 4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 4 [Firecat Blitz](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 2 [Jayemdae Tome](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJayemdae%5D+%5BTome%5D) 
-
-##### Rare (8)
-
-1 [Goblin Pyromancer](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPyromancer%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 4 [Mana Echoes](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BEchoes%5D) 2 [Riptide Replicator](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Burrows)
-
-[Deal Another Hand](https://web.archive.org/web/20030109000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warbreak+Trumpeter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Burrows)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Embermage+Goblin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jayemdae+Tome)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparksmith)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Burrows)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fire+Diamond)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Burrows";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Embermage Goblin";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Goblin Machinist";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Goblin Matron";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Pyromancer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Reckless One";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Skirk Fire Marshal";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Sparksmith";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Warbreak Trumpeter";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fire Diamond";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Firecat Blitz";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jayemdae Tome";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mana Echoes";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Riptide Replicator";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### Recharger
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-2 [Exalted Angel](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 3 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 2 [Nantuko Vigilante](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BVigilante%5D) 1 [Scrivener](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrivener%5D) 3 [Shaleskin Plower](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaleskin%5D+%5BPlower%5D) 4 [Skinthinner](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 
-
-##### Instant (8)
-
-4 [Backslide](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 2 [Chain of Vapor](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 2 [Opportunity](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpportunity%5D) 
-
-##### Land (26)
-
-4 [City of Brass](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Grand Coliseum](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 18 [Island](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Other (7)
-
-3 \[See Randy's article tomorrow…\] 4 AEther Burst 
-
-60 Cards 
-
-##### White (2)
-
-2 [Exalted Angel](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 
-
-##### Blue (12)
-
-3 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 1 [Scrivener](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrivener%5D) 4 [Backslide](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 2 [Chain of Vapor](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 2 [Opportunity](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpportunity%5D) 
-
-##### Black (4)
-
-4 [Skinthinner](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 
-
-##### Red (7)
-
-3 [Shaleskin Plower](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaleskin%5D+%5BPlower%5D) 4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 
-
-##### Green (2)
-
-2 [Nantuko Vigilante](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BVigilante%5D) 
-
-##### Colorless (33)
-
-4 [City of Brass](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Grand Coliseum](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 18 [Island](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 \[See Randy's article tomorrow…\] 4 AEther Burst 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 2 [Chain of Vapor](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 
-
-##### 2 (8)
-
-4 [Skinthinner](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 4 [Backslide](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 
-
-##### 4 (5)
-
-2 [Nantuko Vigilante](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BVigilante%5D) 3 [Shaleskin Plower](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaleskin%5D+%5BPlower%5D) 
-
-##### 5 (4)
-
-3 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 1 [Scrivener](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrivener%5D) 
-
-##### 6 (4)
-
-2 [Exalted Angel](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 2 [Opportunity](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpportunity%5D) 
-
-27 Cards 
-
-##### Common (39)
-
-18 [Island](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Nantuko Vigilante](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BVigilante%5D) 3 \[See Randy's article tomorrow…\] 1 [Scrivener](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrivener%5D) 3 [Shaleskin Plower](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaleskin%5D+%5BPlower%5D) 4 [Skinthinner](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 4 AEther Burst 4 [Backslide](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 
-
-##### Uncommon (8)
-
-4 [Warbreak Trumpeter](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 2 [Chain of Vapor](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 2 [Opportunity](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpportunity%5D) 
-
-##### Rare (13)
-
-4 [City of Brass](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Grand Coliseum](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 2 [Exalted Angel](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 3 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)
-
-[Deal Another Hand](https://web.archive.org/web/20030109000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warbreak+Trumpeter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ixidor%2C+Reality+Sculptor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Backslide)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skinthinner)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warbreak+Trumpeter)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grand Coliseum";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Exalted Angel";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ixidor, Reality Sculptor";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Nantuko Vigilante";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Scrivener";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Shaleskin Plower";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Skinthinner";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Warbreak Trumpeter";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Backslide";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chain of Vapor";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Opportunity";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="charge">
+<h2>CHARGE!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarax%5D">Avarax</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D">Goblin Taskmaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D">Pitchstone Wall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D">Warbreak Trumpeter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D">Blaze</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D">Firecat Blitz</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D">Firebolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BInitiation%5D">Rites of Initiation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D">Violent Eruption</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D">Fire Diamond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D">Barbarian Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D">Goblin Burrows</a></li>
+<li data-quantity="21"><span class="archive-deck-quantity">21</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="war_and_struggle">
+<h2>War and Struggle</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodhatch%5D+%5BNantuko%5D">Broodhatch Nantuko</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BBeast%5D">Symbiotic Beast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D">Warbreak Trumpeter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D">Acorn Harvest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BVegetation%5D">Explosive Vegetation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D">Grizzly Fate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BEvolution%5D">Parallel Evolution</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D">Ensnaring Bridge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D">Riptide Replicator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BStruggle%5D">Epic Struggle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D">Karplusan Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="goblin_echoes">
+<h2>Goblin Echoes</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbermage%5D+%5BGoblin%5D">Embermage Goblin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMachinist%5D">Goblin Machinist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D">Goblin Matron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPyromancer%5D">Goblin Pyromancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BOne%5D">Reckless One</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D">Skirk Fire Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D">Sparksmith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D">Warbreak Trumpeter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D">Firecat Blitz</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D">Fire Diamond</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJayemdae%5D+%5BTome%5D">Jayemdae Tome</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BReplicator%5D">Riptide Replicator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BEchoes%5D">Mana Echoes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D">Goblin Burrows</a></li>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="recharger">
+<h2>Recharger</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D">Exalted Angel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D">Ixidor, Reality Sculptor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BVigilante%5D">Nantuko Vigilante</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrivener%5D">Scrivener</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaleskin%5D+%5BPlower%5D">Shaleskin Plower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D">Skinthinner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D">Warbreak Trumpeter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D">Backslide</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D">Chain of Vapor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpportunity%5D">Opportunity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D">Grand Coliseum</a></li>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%5BSee+Randy%27s+article+tomorrow%E2%80%A6%5D">[See Randy's article tomorrow…]</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=AEther+Burst">AEther Burst</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### “A Card for doctorjay”: The Big Losers
 

@@ -68,112 +68,73 @@ Not only is the color commitment for [Treasure Cruise](https://web.archive.org/w
 
 Of course, one of the distinguishing features of Legacy is that each card is incredibly strong, but it's still a nice bonus when [Jace, the Mind Sculptor](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) or [Tarmogoyf](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) comes with an extra two cards.
 
-#### Sultai Delver
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141015000000/http://magic.wizards.com/en/decklist/deck-list-b2115ea55a762852853ac148c50ed5c5.txt?n=Sultai%20Delver)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Liliana of the Veil](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil) 
-
-##### Creature (12)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deathrite%2BShaman) 4 [Delver of Secrets](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Delver%2Bof%2BSecrets) 4 [Tarmogoyf](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf) 
-
-##### Sorcery (9)
-
-4 [Ponder](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder) 3 [Thoughtseize](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 2 [Treasure Cruise](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treasure%2BCruise) 
-
-##### Instant (17)
-
-4 [Abrupt Decay](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay) 4 [Brainstorm](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 4 [Daze](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Daze) 4 [Force of Will](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill) 1 [Sultai Charm](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sultai%2BCharm) 
-
-##### Land (20)
-
-2 [Bayou](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bayou) 4 [Misty Rainforest](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest) 1 [Polluted Delta](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 1 [Tropical Island](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tropical%2BIsland) 4 [Underground Sea](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Underground%2BSea) 4 [Verdant Catacombs](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs) 4 [Wasteland](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wasteland) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Grafdigger's Cage](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage) 1 [Null Rod](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Null%2BRod) 2 [True-Name Nemesis](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=True-Name%2BNemesis) 1 [Dismember](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember) 2 [Golgari Charm](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm) 2 [Spell Snare](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BSnare) 2 [Submerge](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Submerge) 2 [Vendilion Clique](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vendilion%2BClique) 1 [Life from the Loam](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Life%2Bfrom%2Bthe%2BLoam) 
-
-##### Blue (30)
-
-4 [Delver of Secrets](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Delver%2Bof%2BSecrets) 4 [Brainstorm](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 4 [Daze](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Daze) 4 [Force of Will](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill) 4 [Ponder](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder) 2 [Treasure Cruise](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treasure%2BCruise) 2 [True-Name Nemesis](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=True-Name%2BNemesis) 2 [Spell Snare](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BSnare) 2 [Submerge](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Submerge) 2 [Vendilion Clique](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vendilion%2BClique) 
-
-##### Black (6)
-
-2 [Liliana of the Veil](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil) 3 [Thoughtseize](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 1 [Dismember](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember) 
-
-##### Green (5)
-
-4 [Tarmogoyf](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf) 1 [Life from the Loam](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Life%2Bfrom%2Bthe%2BLoam) 
-
-##### Multi colored (11)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deathrite%2BShaman) 4 [Abrupt Decay](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay) 1 [Sultai Charm](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sultai%2BCharm) 2 [Golgari Charm](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm) 
-
-##### Colorless (23)
-
-2 [Bayou](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bayou) 4 [Misty Rainforest](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest) 1 [Polluted Delta](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 1 [Tropical Island](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tropical%2BIsland) 4 [Underground Sea](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Underground%2BSea) 4 [Verdant Catacombs](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs) 4 [Wasteland](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wasteland) 2 [Grafdigger's Cage](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage) 1 [Null Rod](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Null%2BRod) 
-
-75 Cards 
-
-##### 1 (23)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deathrite%2BShaman) 4 [Delver of Secrets](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Delver%2Bof%2BSecrets) 4 [Brainstorm](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 4 [Ponder](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder) 3 [Thoughtseize](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 2 [Grafdigger's Cage](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage) 2 [Spell Snare](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BSnare) 
-
-##### 2 (16)
-
-4 [Tarmogoyf](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf) 4 [Abrupt Decay](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay) 4 [Daze](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Daze) 1 [Null Rod](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Null%2BRod) 2 [Golgari Charm](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm) 1 [Life from the Loam](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Life%2Bfrom%2Bthe%2BLoam) 
-
-##### 3 (8)
-
-2 [Liliana of the Veil](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil) 1 [Sultai Charm](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sultai%2BCharm) 2 [True-Name Nemesis](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=True-Name%2BNemesis) 1 [Dismember](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember) 2 [Vendilion Clique](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vendilion%2BClique) 
-
-##### 5 (6)
-
-4 [Force of Will](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill) 2 [Submerge](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Submerge) 
-
-##### 8 (2)
-
-2 [Treasure Cruise](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treasure%2BCruise) 
-
-55 Cards 
-
-##### Common (18)
-
-4 [Delver of Secrets](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Delver%2Bof%2BSecrets) 4 [Brainstorm](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 4 [Daze](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Daze) 4 [Ponder](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder) 2 [Treasure Cruise](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treasure%2BCruise) 
-
-##### Uncommon (12)
-
-4 [Wasteland](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wasteland) 1 [Sultai Charm](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sultai%2BCharm) 1 [Dismember](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember) 2 [Golgari Charm](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm) 2 [Spell Snare](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BSnare) 2 [Submerge](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Submerge) 
-
-##### Rare (37)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deathrite%2BShaman) 2 [Bayou](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bayou) 4 [Misty Rainforest](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest) 1 [Polluted Delta](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 1 [Tropical Island](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tropical%2BIsland) 4 [Underground Sea](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Underground%2BSea) 4 [Verdant Catacombs](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs) 4 [Abrupt Decay](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay) 4 [Force of Will](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill) 3 [Thoughtseize](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 2 [Grafdigger's Cage](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage) 1 [Null Rod](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Null%2BRod) 2 [True-Name Nemesis](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=True-Name%2BNemesis) 1 [Life from the Loam](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Life%2Bfrom%2Bthe%2BLoam) 
-
-##### Mythic (8)
-
-4 [Tarmogoyf](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf) 2 [Liliana of the Veil](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil) 2 [Vendilion Clique](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vendilion%2BClique) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deathrite+Shaman) 
-
-[Deal Another Hand](https://web.archive.org/web/20141015000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+Sea)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misty+Rainforest)
+<section class="archive-deck" data-deck id="sultai_delver">
+<h2>Sultai Delver</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Liliana%2Bof%2Bthe%2BVeil">Liliana of the Veil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Deathrite%2BShaman">Deathrite Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Delver%2Bof%2BSecrets">Delver of Secrets</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tarmogoyf">Tarmogoyf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ponder">Ponder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Treasure%2BCruise">Treasure Cruise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Abrupt%2BDecay">Abrupt Decay</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brainstorm">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Daze">Daze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Force%2Bof%2BWill">Force of Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sultai%2BCharm">Sultai Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bayou">Bayou</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Misty%2BRainforest">Misty Rainforest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Polluted%2BDelta">Polluted Delta</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tropical%2BIsland">Tropical Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Underground%2BSea">Underground Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Verdant%2BCatacombs">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wasteland">Wasteland</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Grafdigger%2527s%2BCage">Grafdigger's Cage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Null%2BRod">Null Rod</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=True-Name%2BNemesis">True-Name Nemesis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dismember">Dismember</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Golgari%2BCharm">Golgari Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spell%2BSnare">Spell Snare</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Submerge">Submerge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Vendilion%2BClique">Vendilion Clique</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Life%2Bfrom%2Bthe%2BLoam">Life from the Loam</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

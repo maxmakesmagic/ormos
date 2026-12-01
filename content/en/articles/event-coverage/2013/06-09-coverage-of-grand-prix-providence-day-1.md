@@ -698,335 +698,190 @@ After settling on the final conformations, they had the final task of divvying u
 
 Here's what they ended up with after much deliberation:
 
-#### Owen Turtenwald
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-2 [Haazda Snare Squad](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaazda%5D+%5BSnare%5D+%5BSquad%5D) 1 [Fencing Ace](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFencing%5D+%5BAce%5D) 2 [Keening Apparition](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BApparition%5D) 1 [Ash Zealot](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D) 2 [Ember Beast](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D) 1 [Scorchwalker](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorchwalker%5D) 1 [Aurelia, the Warleader](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia,%5D+%5Bthe%5D+%5BWarleader%5D) 1 [Ordruun Veteran](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdruun%5D+%5BVeteran%5D) 1 [Skyknight Legionnaire](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Boros Mastiff](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BMastiff%5D) 1 [Scion of Vitu-Ghazi](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 1 [Blaze Commando](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D+%5BCommando%5D) 1 [Tajic, Blade of the Legion](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajic,%5D+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 
-
-##### Sorcery (2)
-
-1 [Traitorous Instinct](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 1 [Mugging](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMugging%5D) 
-
-##### Instant (3)
-
-1 [Explosive Impact](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BImpact%5D) 1 [Street Spasm](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreet%5D+%5BSpasm%5D) 1 [Punish the Enemy](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPunish%5D+%5Bthe%5D+%5BEnemy%5D) 
-
-##### Enchantment (2)
-
-1 [Blind Obedience](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BObedience%5D) 1 [Assemble the Legion](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssemble%5D+%5Bthe%5D+%5BLegion%5D) 
-
-##### Land (17)
-
-9 [Mountain](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (8)
-
-2 [Haazda Snare Squad](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaazda%5D+%5BSnare%5D+%5BSquad%5D) 1 [Fencing Ace](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFencing%5D+%5BAce%5D) 2 [Keening Apparition](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BApparition%5D) 1 [Boros Mastiff](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BMastiff%5D) 1 [Scion of Vitu-Ghazi](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 1 [Blind Obedience](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BObedience%5D) 
-
-##### Red (9)
-
-1 [Ash Zealot](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D) 2 [Ember Beast](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D) 1 [Scorchwalker](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorchwalker%5D) 1 [Explosive Impact](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BImpact%5D) 1 [Street Spasm](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreet%5D+%5BSpasm%5D) 1 [Traitorous Instinct](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 1 [Mugging](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMugging%5D) 1 [Punish the Enemy](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPunish%5D+%5Bthe%5D+%5BEnemy%5D) 
-
-##### Multi colored (6)
-
-1 [Aurelia, the Warleader](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia,%5D+%5Bthe%5D+%5BWarleader%5D) 1 [Ordruun Veteran](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdruun%5D+%5BVeteran%5D) 1 [Skyknight Legionnaire](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Blaze Commando](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D+%5BCommando%5D) 1 [Tajic, Blade of the Legion](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajic,%5D+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 1 [Assemble the Legion](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssemble%5D+%5Bthe%5D+%5BLegion%5D) 
-
-##### Colorless (17)
-
-9 [Mountain](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Street Spasm](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreet%5D+%5BSpasm%5D) 1 [Mugging](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMugging%5D) 
-
-##### 2 (6)
-
-1 [Fencing Ace](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFencing%5D+%5BAce%5D) 2 [Keening Apparition](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BApparition%5D) 1 [Ash Zealot](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D) 1 [Boros Mastiff](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BMastiff%5D) 1 [Blind Obedience](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BObedience%5D) 
-
-##### 3 (5)
-
-2 [Haazda Snare Squad](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaazda%5D+%5BSnare%5D+%5BSquad%5D) 2 [Ember Beast](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D) 1 [Skyknight Legionnaire](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 
-
-##### 4 (4)
-
-1 [Scorchwalker](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorchwalker%5D) 1 [Ordruun Veteran](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdruun%5D+%5BVeteran%5D) 1 [Tajic, Blade of the Legion](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajic,%5D+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 1 [Traitorous Instinct](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 
-
-##### 5 (4)
-
-1 [Scion of Vitu-Ghazi](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 1 [Blaze Commando](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D+%5BCommando%5D) 1 [Assemble the Legion](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssemble%5D+%5Bthe%5D+%5BLegion%5D) 1 [Punish the Enemy](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPunish%5D+%5Bthe%5D+%5BEnemy%5D) 
-
-##### 6 (2)
-
-1 [Aurelia, the Warleader](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia,%5D+%5Bthe%5D+%5BWarleader%5D) 1 [Explosive Impact](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BImpact%5D) 
-
-23 Cards 
-
-##### Common (30)
-
-9 [Mountain](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Haazda Snare Squad](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaazda%5D+%5BSnare%5D+%5BSquad%5D) 2 [Keening Apparition](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BApparition%5D) 2 [Ember Beast](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D) 1 [Scorchwalker](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorchwalker%5D) 1 [Skyknight Legionnaire](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Boros Mastiff](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BMastiff%5D) 1 [Explosive Impact](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BImpact%5D) 1 [Traitorous Instinct](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 1 [Mugging](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMugging%5D) 1 [Punish the Enemy](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPunish%5D+%5Bthe%5D+%5BEnemy%5D) 
-
-##### Uncommon (4)
-
-1 [Fencing Ace](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFencing%5D+%5BAce%5D) 1 [Ordruun Veteran](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdruun%5D+%5BVeteran%5D) 1 [Blaze Commando](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D+%5BCommando%5D) 1 [Street Spasm](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreet%5D+%5BSpasm%5D) 
-
-##### Rare (5)
-
-1 [Ash Zealot](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D) 1 [Scion of Vitu-Ghazi](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 1 [Tajic, Blade of the Legion](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajic,%5D+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 1 [Blind Obedience](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BObedience%5D) 1 [Assemble the Legion](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssemble%5D+%5Bthe%5D+%5BLegion%5D) 
-
-##### Mythic (1)
-
-1 [Aurelia, the Warleader](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia,%5D+%5Bthe%5D+%5BWarleader%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20130609000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Traitorous+Instinct)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scion+of+Vitu-Ghazi)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Keening+Apparition)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ash+Zealot)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Haazda Snare Squad";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fencing Ace";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Keening Apparition";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ash Zealot";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ember Beast";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Scorchwalker";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Aurelia, the Warleader";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ordruun Veteran";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Skyknight Legionnaire";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Boros Mastiff";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Scion of Vitu-Ghazi";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blaze Commando";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Tajic, Blade of the Legion";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Explosive Impact";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Street Spasm";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Traitorous Instinct";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blind Obedience";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Mugging";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Assemble the Legion";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Punish the Enemy";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="owen_turtenwald">
+<h2>Owen Turtenwald</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaazda%5D+%5BSnare%5D+%5BSquad%5D">Haazda Snare Squad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFencing%5D+%5BAce%5D">Fencing Ace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BApparition%5D">Keening Apparition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D">Ash Zealot</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D">Ember Beast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorchwalker%5D">Scorchwalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia,%5D+%5Bthe%5D+%5BWarleader%5D">Aurelia, the Warleader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdruun%5D+%5BVeteran%5D">Ordruun Veteran</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D">Skyknight Legionnaire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BMastiff%5D">Boros Mastiff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5BVitu-Ghazi%5D">Scion of Vitu-Ghazi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D+%5BCommando%5D">Blaze Commando</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajic,%5D+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D">Tajic, Blade of the Legion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D">Traitorous Instinct</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMugging%5D">Mugging</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BImpact%5D">Explosive Impact</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreet%5D+%5BSpasm%5D">Street Spasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPunish%5D+%5Bthe%5D+%5BEnemy%5D">Punish the Enemy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BObedience%5D">Blind Obedience</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssemble%5D+%5Bthe%5D+%5BLegion%5D">Assemble the Legion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![](https://i.ormos.uk/75/11/7511ea2b869f94f0f037b95d56ad2c620ceb9e509c102db69fb1774d70fb94e9.jpg)  
 *Owen Turtenwald's Deck*
 
-#### William Jensen
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-2 [Sunspire Griffin](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspire%5D+%5BGriffin%5D) 1 [Runewing](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 1 [Tower Drake](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDrake%5D) 1 [Isperia, Supreme Judge](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsperia,%5D+%5BSupreme%5D+%5BJudge%5D) 1 [Skymark Roc](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkymark%5D+%5BRoc%5D) 1 [Frostburn Weird](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 2 [Syndic of Tithes](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyndic%5D+%5Bof%5D+%5BTithes%5D) 1 [Sapphire Drake](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSapphire%5D+%5BDrake%5D) 1 [Maze Glider](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaze%5D+%5BGlider%5D) 1 [Ascended Lawmage](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAscended%5D+%5BLawmage%5D) 1 [Deputy of Acquittals](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeputy%5D+%5Bof%5D+%5BAcquittals%5D) 1 [Jelenn Sphinx](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJelenn%5D+%5BSphinx%5D) 
-
-##### Instant (5)
-
-1 [Avenging Arrow](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenging%5D+%5BArrow%5D) 1 [Swift Justice](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwift%5D+%5BJustice%5D) 1 [Cancel](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Dispel](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 1 [Rapid Hybridization](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BHybridization%5D) 
-
-##### Artifact (2)
-
-2 [Azorius Cluestone](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BCluestone%5D) 
-
-##### Enchantment (2)
-
-1 [Debtor's Pulpit](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebtor%5D+%5BPulpit%5D) 1 [Soul Tithe](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BTithe%5D) 
-
-##### Land (17)
-
-8 [Island](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (8)
-
-2 [Sunspire Griffin](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspire%5D+%5BGriffin%5D) 2 [Syndic of Tithes](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyndic%5D+%5Bof%5D+%5BTithes%5D) 1 [Debtor's Pulpit](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebtor%5D+%5BPulpit%5D) 1 [Avenging Arrow](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenging%5D+%5BArrow%5D) 1 [Soul Tithe](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BTithe%5D) 1 [Swift Justice](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwift%5D+%5BJustice%5D) 
-
-##### Blue (7)
-
-1 [Runewing](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 1 [Tower Drake](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDrake%5D) 1 [Sapphire Drake](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSapphire%5D+%5BDrake%5D) 1 [Maze Glider](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaze%5D+%5BGlider%5D) 1 [Cancel](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Dispel](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 1 [Rapid Hybridization](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BHybridization%5D) 
-
-##### Multi colored (6)
-
-1 [Isperia, Supreme Judge](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsperia,%5D+%5BSupreme%5D+%5BJudge%5D) 1 [Skymark Roc](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkymark%5D+%5BRoc%5D) 1 [Frostburn Weird](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 1 [Ascended Lawmage](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAscended%5D+%5BLawmage%5D) 1 [Deputy of Acquittals](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeputy%5D+%5Bof%5D+%5BAcquittals%5D) 1 [Jelenn Sphinx](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJelenn%5D+%5BSphinx%5D) 
-
-##### Colorless (19)
-
-8 [Island](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Azorius Cluestone](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BCluestone%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Swift Justice](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwift%5D+%5BJustice%5D) 1 [Dispel](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 1 [Rapid Hybridization](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BHybridization%5D) 
-
-##### 2 (5)
-
-1 [Frostburn Weird](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 2 [Syndic of Tithes](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyndic%5D+%5Bof%5D+%5BTithes%5D) 1 [Deputy of Acquittals](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeputy%5D+%5Bof%5D+%5BAcquittals%5D) 1 [Soul Tithe](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BTithe%5D) 
-
-##### 3 (7)
-
-2 [Sunspire Griffin](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspire%5D+%5BGriffin%5D) 1 [Tower Drake](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDrake%5D) 1 [Avenging Arrow](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenging%5D+%5BArrow%5D) 1 [Cancel](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 2 [Azorius Cluestone](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BCluestone%5D) 
-
-##### 4 (3)
-
-1 [Runewing](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 1 [Skymark Roc](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkymark%5D+%5BRoc%5D) 1 [Ascended Lawmage](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAscended%5D+%5BLawmage%5D) 
-
-##### 5 (2)
-
-1 [Jelenn Sphinx](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJelenn%5D+%5BSphinx%5D) 1 [Debtor's Pulpit](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebtor%5D+%5BPulpit%5D) 
-
-##### 6 (3)
-
-1 [Isperia, Supreme Judge](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsperia,%5D+%5BSupreme%5D+%5BJudge%5D) 1 [Sapphire Drake](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSapphire%5D+%5BDrake%5D) 1 [Maze Glider](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaze%5D+%5BGlider%5D) 
-
-23 Cards 
-
-##### Common (32)
-
-8 [Island](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Sunspire Griffin](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspire%5D+%5BGriffin%5D) 1 [Runewing](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 1 [Tower Drake](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDrake%5D) 1 [Frostburn Weird](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 2 [Syndic of Tithes](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyndic%5D+%5Bof%5D+%5BTithes%5D) 1 [Maze Glider](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaze%5D+%5BGlider%5D) 1 [Deputy of Acquittals](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeputy%5D+%5Bof%5D+%5BAcquittals%5D) 1 [Avenging Arrow](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenging%5D+%5BArrow%5D) 1 [Swift Justice](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwift%5D+%5BJustice%5D) 1 [Cancel](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Dispel](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Azorius Cluestone](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BCluestone%5D) 
-
-##### Uncommon (7)
-
-1 [Skymark Roc](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkymark%5D+%5BRoc%5D) 1 [Sapphire Drake](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSapphire%5D+%5BDrake%5D) 1 [Ascended Lawmage](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAscended%5D+%5BLawmage%5D) 1 [Jelenn Sphinx](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJelenn%5D+%5BSphinx%5D) 1 [Debtor's Pulpit](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebtor%5D+%5BPulpit%5D) 1 [Soul Tithe](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BTithe%5D) 1 [Rapid Hybridization](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BHybridization%5D) 
-
-##### Mythic (1)
-
-1 [Isperia, Supreme Judge](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsperia,%5D+%5BSupreme%5D+%5BJudge%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20130609000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maze+Glider)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jelenn+Sphinx)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sapphire+Drake)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deputy+of+Acquittals)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sunspire Griffin";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Runewing";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tower Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Isperia, Supreme Judge";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Skymark Roc";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Frostburn Weird";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Syndic of Tithes";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sapphire Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Maze Glider";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ascended Lawmage";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Deputy of Acquittals";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jelenn Sphinx";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Debtor's Pulpit";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Avenging Arrow";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Soul Tithe";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Swift Justice";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Cancel";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Dispel";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rapid Hybridization";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Azorius Cluestone";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="william_jensen">
+<h2>William Jensen</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspire%5D+%5BGriffin%5D">Sunspire Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D">Runewing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDrake%5D">Tower Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsperia,%5D+%5BSupreme%5D+%5BJudge%5D">Isperia, Supreme Judge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkymark%5D+%5BRoc%5D">Skymark Roc</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D">Frostburn Weird</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyndic%5D+%5Bof%5D+%5BTithes%5D">Syndic of Tithes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSapphire%5D+%5BDrake%5D">Sapphire Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaze%5D+%5BGlider%5D">Maze Glider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAscended%5D+%5BLawmage%5D">Ascended Lawmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeputy%5D+%5Bof%5D+%5BAcquittals%5D">Deputy of Acquittals</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJelenn%5D+%5BSphinx%5D">Jelenn Sphinx</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenging%5D+%5BArrow%5D">Avenging Arrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwift%5D+%5BJustice%5D">Swift Justice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D">Cancel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BHybridization%5D">Rapid Hybridization</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BCluestone%5D">Azorius Cluestone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebtor%5D+%5BPulpit%5D">Debtor's Pulpit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BTithe%5D">Soul Tithe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![](https://i.ormos.uk/ce/d7/ced7e2450e3bf68bb13ff44343b2314446e01a87836009b667d4452923828ac9.jpg)  
 *William Jensen's Deck*
 
-#### Reid Duke
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Mirko Vosk, Mind Drinker](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirko%5D+%5BVosk,%5D+%5BMind%5D+%5BDrinker%5D) 1 [Woodlot Crawler](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodlot%5D+%5BCrawler%5D) 1 [Carnival Hellsteed](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnival%5D+%5BHellsteed%5D) 1 [Centaur Healer](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BHealer%5D) 1 [Dreg Mangler](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreg%5D+%5BMangler%5D) 1 [Sluiceway Scorpion](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSluiceway%5D+%5BScorpion%5D) 2 [Axebane Guardian](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAxebane%5D+%5BGuardian%5D) 1 [Basilica Screecher](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilica%5D+%5BScreecher%5D) 1 [Opal Lake Gatekeepers](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpal%5D+%5BLake%5D+%5BGatekeepers%5D) 1 [Thrashing Mossdog](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BMossdog%5D) 2 [Beetleform Mage](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeetleform%5D+%5BMage%5D) 1 [Haunter of Nightveil](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunter%5D+%5Bof%5D+%5BNightveil%5D) 1 [Korozda Gorgon](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKorozda%5D+%5BGorgon%5D) 
-
-##### Sorcery (3)
-
-1 [Pilfered Plans](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPilfered%5D+%5BPlans%5D) 1 [Alive // Well](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlive%5D+%5B&%5D+%5BWell%5D) 1 [Beck // Call](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeck%5D+%5B&%5D+%5BCall%5D) 
-
-##### Instant (2)
-
-2 [Grisly Spectacle](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrisly%5D+%5BSpectacle%5D) 
-
-##### Enchantment (2)
-
-1 [Hold the Gates](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHold%5D+%5Bthe%5D+%5BGates%5D) 1 [Krasis Incubation](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrasis%5D+%5BIncubation%5D) 
-
-##### Land (18)
-
-1 [Forest](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Swamp](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Selesnya Guildgate](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildgate%5D) 1 [Temple Garden](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 2 [Gruul Guildgate](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BGuildgate%5D) 1 [Dimir Guildgate](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildgate%5D) 1 [Golgari Guildgate](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D) 
-
-40 Cards 
-
-##### White (2)
-
-1 [Hold the Gates](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHold%5D+%5Bthe%5D+%5BGates%5D) 1 [Alive // Well](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlive%5D+%5B&%5D+%5BWell%5D) 
-
-##### Blue (1)
-
-1 [Opal Lake Gatekeepers](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpal%5D+%5BLake%5D+%5BGatekeepers%5D) 
-
-##### Black (3)
-
-1 [Basilica Screecher](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilica%5D+%5BScreecher%5D) 2 [Grisly Spectacle](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrisly%5D+%5BSpectacle%5D) 
-
-##### Green (3)
-
-2 [Axebane Guardian](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAxebane%5D+%5BGuardian%5D) 1 [Thrashing Mossdog](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BMossdog%5D) 
-
-##### Multi colored (13)
-
-1 [Mirko Vosk, Mind Drinker](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirko%5D+%5BVosk,%5D+%5BMind%5D+%5BDrinker%5D) 1 [Woodlot Crawler](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodlot%5D+%5BCrawler%5D) 1 [Carnival Hellsteed](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnival%5D+%5BHellsteed%5D) 1 [Centaur Healer](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BHealer%5D) 1 [Dreg Mangler](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreg%5D+%5BMangler%5D) 1 [Sluiceway Scorpion](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSluiceway%5D+%5BScorpion%5D) 2 [Beetleform Mage](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeetleform%5D+%5BMage%5D) 1 [Haunter of Nightveil](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunter%5D+%5Bof%5D+%5BNightveil%5D) 1 [Korozda Gorgon](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKorozda%5D+%5BGorgon%5D) 1 [Krasis Incubation](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrasis%5D+%5BIncubation%5D) 1 [Pilfered Plans](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPilfered%5D+%5BPlans%5D) 1 [Beck // Call](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeck%5D+%5B&%5D+%5BCall%5D) 
-
-##### Colorless (18)
-
-1 [Forest](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Swamp](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Selesnya Guildgate](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildgate%5D) 1 [Temple Garden](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 2 [Gruul Guildgate](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BGuildgate%5D) 1 [Dimir Guildgate](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildgate%5D) 1 [Golgari Guildgate](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Alive // Well](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlive%5D+%5B&%5D+%5BWell%5D) 
-
-##### 2 (2)
-
-1 [Woodlot Crawler](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodlot%5D+%5BCrawler%5D) 1 [Basilica Screecher](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilica%5D+%5BScreecher%5D) 
-
-##### 3 (8)
-
-1 [Centaur Healer](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BHealer%5D) 1 [Dreg Mangler](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreg%5D+%5BMangler%5D) 2 [Axebane Guardian](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAxebane%5D+%5BGuardian%5D) 2 [Beetleform Mage](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeetleform%5D+%5BMage%5D) 1 [Hold the Gates](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHold%5D+%5Bthe%5D+%5BGates%5D) 1 [Pilfered Plans](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPilfered%5D+%5BPlans%5D) 
-
-##### 4 (6)
-
-1 [Sluiceway Scorpion](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSluiceway%5D+%5BScorpion%5D) 1 [Opal Lake Gatekeepers](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpal%5D+%5BLake%5D+%5BGatekeepers%5D) 1 [Thrashing Mossdog](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BMossdog%5D) 2 [Grisly Spectacle](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrisly%5D+%5BSpectacle%5D) 1 [Krasis Incubation](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrasis%5D+%5BIncubation%5D) 
-
-##### 5 (3)
-
-1 [Mirko Vosk, Mind Drinker](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirko%5D+%5BVosk,%5D+%5BMind%5D+%5BDrinker%5D) 1 [Haunter of Nightveil](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunter%5D+%5Bof%5D+%5BNightveil%5D) 1 [Korozda Gorgon](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKorozda%5D+%5BGorgon%5D) 
-
-##### 6 (2)
-
-1 [Carnival Hellsteed](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnival%5D+%5BHellsteed%5D) 1 [Beck // Call](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeck%5D+%5B&%5D+%5BCall%5D) 
-
-22 Cards 
-
-##### Common (29)
-
-1 [Forest](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Swamp](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Selesnya Guildgate](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildgate%5D) 2 [Gruul Guildgate](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BGuildgate%5D) 1 [Dimir Guildgate](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildgate%5D) 1 [Golgari Guildgate](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D) 1 [Centaur Healer](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BHealer%5D) 1 [Sluiceway Scorpion](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSluiceway%5D+%5BScorpion%5D) 2 [Axebane Guardian](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAxebane%5D+%5BGuardian%5D) 1 [Basilica Screecher](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilica%5D+%5BScreecher%5D) 1 [Opal Lake Gatekeepers](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpal%5D+%5BLake%5D+%5BGatekeepers%5D) 1 [Thrashing Mossdog](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BMossdog%5D) 2 [Beetleform Mage](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeetleform%5D+%5BMage%5D) 2 [Grisly Spectacle](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrisly%5D+%5BSpectacle%5D) 1 [Pilfered Plans](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPilfered%5D+%5BPlans%5D) 
-
-##### Uncommon (7)
-
-1 [Woodlot Crawler](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodlot%5D+%5BCrawler%5D) 1 [Dreg Mangler](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreg%5D+%5BMangler%5D) 1 [Haunter of Nightveil](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunter%5D+%5Bof%5D+%5BNightveil%5D) 1 [Korozda Gorgon](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKorozda%5D+%5BGorgon%5D) 1 [Hold the Gates](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHold%5D+%5Bthe%5D+%5BGates%5D) 1 [Krasis Incubation](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrasis%5D+%5BIncubation%5D) 1 [Alive // Well](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlive%5D+%5B&%5D+%5BWell%5D) 
-
-##### Rare (4)
-
-1 [Temple Garden](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Mirko Vosk, Mind Drinker](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirko%5D+%5BVosk,%5D+%5BMind%5D+%5BDrinker%5D) 1 [Carnival Hellsteed](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnival%5D+%5BHellsteed%5D) 1 [Beck // Call](https://web.archive.org/web/20130609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeck%5D+%5B&%5D+%5BCall%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20130609000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thrashing+Mossdog)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodlot+Crawler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grisly+Spectacle)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Centaur+Healer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Basilica+Screecher)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grisly+Spectacle)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Axebane+Guardian)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Guildgate";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gruul Guildgate";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dimir Guildgate";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Golgari Guildgate";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Mirko Vosk, Mind Drinker";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Woodlot Crawler";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Carnival Hellsteed";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Centaur Healer";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dreg Mangler";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sluiceway Scorpion";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Axebane Guardian";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Basilica Screecher";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Opal Lake Gatekeepers";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thrashing Mossdog";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Beetleform Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Haunter of Nightveil";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Korozda Gorgon";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hold the Gates";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Grisly Spectacle";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Krasis Incubation";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pilfered Plans";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Alive // Well";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Beck // Call";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="reid_duke">
+<h2>Reid Duke</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirko%5D+%5BVosk,%5D+%5BMind%5D+%5BDrinker%5D">Mirko Vosk, Mind Drinker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodlot%5D+%5BCrawler%5D">Woodlot Crawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnival%5D+%5BHellsteed%5D">Carnival Hellsteed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BHealer%5D">Centaur Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreg%5D+%5BMangler%5D">Dreg Mangler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSluiceway%5D+%5BScorpion%5D">Sluiceway Scorpion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAxebane%5D+%5BGuardian%5D">Axebane Guardian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilica%5D+%5BScreecher%5D">Basilica Screecher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpal%5D+%5BLake%5D+%5BGatekeepers%5D">Opal Lake Gatekeepers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BMossdog%5D">Thrashing Mossdog</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeetleform%5D+%5BMage%5D">Beetleform Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunter%5D+%5Bof%5D+%5BNightveil%5D">Haunter of Nightveil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKorozda%5D+%5BGorgon%5D">Korozda Gorgon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPilfered%5D+%5BPlans%5D">Pilfered Plans</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlive%5D+%5B&amp;%5D+%5BWell%5D">Alive // Well</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeck%5D+%5B&amp;%5D+%5BCall%5D">Beck // Call</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrisly%5D+%5BSpectacle%5D">Grisly Spectacle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHold%5D+%5Bthe%5D+%5BGates%5D">Hold the Gates</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrasis%5D+%5BIncubation%5D">Krasis Incubation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildgate%5D">Selesnya Guildgate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BGuildgate%5D">Gruul Guildgate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildgate%5D">Dimir Guildgate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D">Golgari Guildgate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![](https://i.ormos.uk/bc/08/bc0856b096e84efe2f192185de16c67d65b0dc80a5c037746257ae0aaaaed523.jpg)  
 *Reid Duke's Deck*

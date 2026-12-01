@@ -73,111 +73,62 @@ When deciding which existing deck to update, it didn't take me long to settle on
 
 First, the decklist before adding any new cards:
 
-#### Jeskai Ascendancy Tokens
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150327000000/http://magic.wizards.com/en/decklist/deck-list-eacd95adc7cdf3311bc900c47d9f99d3?n=Jeskai%20Ascendancy%20Tokens)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-2 [Soulfire Grand Master](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulfire]+[Grand]+[Master]) 4 [Monastery Mentor](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Mentor]) 
-
-##### Sorcery (8)
-
-4 [Treasure Cruise](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 4 [Hordeling Outburst](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 
-
-##### Instant (17)
-
-2 [Gods Willing](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 2 [Valorous Stance](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 3 [Wild Slash](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 2 [Lightning Strike](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Stoke the Flames](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 4 [Raise the Alarm](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 
-
-##### Enchantment (5)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 1 [Outpost Siege](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 
-
-##### Land (24)
-
-4 [Mystic Monastery](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 3 [Temple of Triumph](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Temple of Epiphany](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 3 [Flooded Strand](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 2 [Island](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Plains](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Mountain](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Battlefield Forge](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 1 [Shivan Reef](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 
-
-60 Cards 
-
-##### White (14)
-
-2 [Gods Willing](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 2 [Valorous Stance](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 2 [Soulfire Grand Master](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulfire]+[Grand]+[Master]) 4 [Monastery Mentor](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Mentor]) 4 [Raise the Alarm](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 
-
-##### Blue (4)
-
-4 [Treasure Cruise](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### Red (14)
-
-1 [Outpost Siege](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 3 [Wild Slash](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 2 [Lightning Strike](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Stoke the Flames](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 4 [Hordeling Outburst](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 
-
-##### Multi colored (4)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 
-
-##### Colorless (24)
-
-4 [Mystic Monastery](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 3 [Temple of Triumph](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Temple of Epiphany](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 3 [Flooded Strand](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 2 [Island](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Plains](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Mountain](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Battlefield Forge](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 1 [Shivan Reef](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 
-
-60 Cards 
-
-##### 1 (5)
-
-2 [Gods Willing](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 3 [Wild Slash](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 
-
-##### 2 (10)
-
-2 [Valorous Stance](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 2 [Lightning Strike](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 2 [Soulfire Grand Master](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulfire]+[Grand]+[Master]) 4 [Raise the Alarm](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 
-
-##### 3 (12)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 4 [Monastery Mentor](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Mentor]) 4 [Hordeling Outburst](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 
-
-##### 4 (5)
-
-1 [Outpost Siege](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 4 [Stoke the Flames](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 
-
-##### 8 (4)
-
-4 [Treasure Cruise](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-36 Cards 
-
-##### Common (19)
-
-2 [Gods Willing](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 2 [Lightning Strike](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Treasure Cruise](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 4 [Raise the Alarm](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 2 [Island](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Plains](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Mountain](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-##### Uncommon (17)
-
-2 [Valorous Stance](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 3 [Wild Slash](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 4 [Stoke the Flames](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 4 [Hordeling Outburst](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 4 [Mystic Monastery](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 
-
-##### Rare (18)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 1 [Outpost Siege](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 3 [Temple of Triumph](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Temple of Epiphany](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 3 [Flooded Strand](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 3 [Battlefield Forge](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 1 [Shivan Reef](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 
-
-##### Mythic (6)
-
-2 [Soulfire Grand Master](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulfire]+[Grand]+[Master]) 4 [Monastery Mentor](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Mentor]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jeskai+Ascendancy) 
-
-[Deal Another Hand](https://web.archive.org/web/20150327000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystic+Monastery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Monastery+Mentor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hordeling+Outburst)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Monastery+Mentor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jeskai+Ascendancy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)
+<section class="archive-deck" data-deck id="jeskai_ascendancy_tokens">
+<h2>Jeskai Ascendancy Tokens</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulfire]+[Grand]+[Master]">Soulfire Grand Master</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Mentor]">Monastery Mentor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]">Treasure Cruise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]">Hordeling Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]">Gods Willing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]">Valorous Stance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]">Wild Slash</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]">Stoke the Flames</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]">Raise the Alarm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]">Jeskai Ascendancy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]">Outpost Siege</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]">Mystic Monastery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]">Temple of Epiphany</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]">Battlefield Forge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]">Shivan Reef</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There are many reasons I liked this deck, and knowing those reasons will help evaluate which new cards I'm looking to add:
 
@@ -209,111 +160,64 @@ While [Dragon Fodder](https://web.archive.org/web/20150327000000/http://gatherer
 
 After looking at the new cards and the prior decklist, here's what I'm going to start with.
 
-#### Dragons Ascendency Tokens
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150327000000/http://magic.wizards.com/en/decklist/deck-list-b615b8044c80e4b8d7952bf3ebc255a8?n=Dragons%20Ascendency%20Tokens)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (5)
-
-1 [Soulfire Grand Master](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulfire]+[Grand]+[Master]) 4 [Monastery Mentor](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Mentor]) 
-
-##### Sorcery (12)
-
-2 [Roast](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Roast]) 4 [Treasure Cruise](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 4 [Dragon Fodder](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Fodder]) 2 [Hordeling Outburst](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 
-
-##### Instant (15)
-
-2 [Anticipate](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anticipate]) 2 [Gods Willing](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 1 [Valorous Stance](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 2 [Wild Slash](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 4 [Stoke the Flames](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 2 [Raise the Alarm](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 2 [Secure the Wastes](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Secure]+[the]+[Wastes]) 
-
-##### Enchantment (4)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 
-
-##### Land (24)
-
-4 [Mystic Monastery](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 3 [Temple of Triumph](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Temple of Epiphany](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 3 [Flooded Strand](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 2 [Island](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Plains](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Mountain](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Battlefield Forge](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 1 [Shivan Reef](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 
-
-60 Cards 
-
-##### White (12)
-
-2 [Gods Willing](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 1 [Valorous Stance](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 1 [Soulfire Grand Master](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulfire]+[Grand]+[Master]) 4 [Monastery Mentor](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Mentor]) 2 [Raise the Alarm](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 2 [Secure the Wastes](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Secure]+[the]+[Wastes]) 
-
-##### Blue (6)
-
-2 [Anticipate](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anticipate]) 4 [Treasure Cruise](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### Red (14)
-
-2 [Roast](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Roast]) 2 [Wild Slash](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 4 [Stoke the Flames](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 4 [Dragon Fodder](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Fodder]) 2 [Hordeling Outburst](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 
-
-##### Multi colored (4)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 
-
-##### Colorless (24)
-
-4 [Mystic Monastery](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 3 [Temple of Triumph](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Temple of Epiphany](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 3 [Flooded Strand](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 2 [Island](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Plains](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Mountain](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Battlefield Forge](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 1 [Shivan Reef](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 
-
-60 Cards 
-
-##### 1 (6)
-
-2 [Gods Willing](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 2 [Wild Slash](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 2 [Secure the Wastes](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Secure]+[the]+[Wastes]) 
-
-##### 2 (12)
-
-2 [Anticipate](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anticipate]) 1 [Valorous Stance](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 2 [Roast](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Roast]) 1 [Soulfire Grand Master](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulfire]+[Grand]+[Master]) 4 [Dragon Fodder](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Fodder]) 2 [Raise the Alarm](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 
-
-##### 3 (10)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 4 [Monastery Mentor](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Mentor]) 2 [Hordeling Outburst](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 
-
-##### 4 (4)
-
-4 [Stoke the Flames](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 
-
-##### 8 (4)
-
-4 [Treasure Cruise](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-36 Cards 
-
-##### Common (21)
-
-2 [Anticipate](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anticipate]) 2 [Gods Willing](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 4 [Treasure Cruise](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 4 [Dragon Fodder](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Fodder]) 2 [Raise the Alarm](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 2 [Island](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Plains](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Mountain](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-##### Uncommon (15)
-
-1 [Valorous Stance](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 2 [Roast](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Roast]) 2 [Wild Slash](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 4 [Stoke the Flames](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 2 [Hordeling Outburst](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 4 [Mystic Monastery](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 
-
-##### Rare (19)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 2 [Secure the Wastes](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Secure]+[the]+[Wastes]) 3 [Temple of Triumph](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Temple of Epiphany](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 3 [Flooded Strand](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 3 [Battlefield Forge](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 1 [Shivan Reef](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 
-
-##### Mythic (5)
-
-1 [Soulfire Grand Master](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulfire]+[Grand]+[Master]) 4 [Monastery Mentor](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Mentor]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anticipate) 
-
-[Deal Another Hand](https://web.archive.org/web/20150327000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Monastery+Mentor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Reef)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jeskai+Ascendancy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Epiphany)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Epiphany)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
+<section class="archive-deck" data-deck id="dragons_ascendency_tokens">
+<h2>Dragons Ascendency Tokens</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulfire]+[Grand]+[Master]">Soulfire Grand Master</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Mentor]">Monastery Mentor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Roast]">Roast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]">Treasure Cruise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Fodder]">Dragon Fodder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]">Hordeling Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anticipate]">Anticipate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]">Gods Willing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]">Valorous Stance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]">Wild Slash</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]">Stoke the Flames</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]">Raise the Alarm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Secure]+[the]+[Wastes]">Secure the Wastes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]">Jeskai Ascendancy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]">Mystic Monastery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]">Temple of Epiphany</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]">Battlefield Forge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]">Shivan Reef</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Despite the awesome [Soulfire Grandmaster](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulfire+Grandmaster) plus [Roast](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roast) combo, I think I want to just play one Grandmaster. [Dragon Fodder](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder) and [Secure the Wastes](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes) offer good new threats, and room must be made. I chose this mix to enable [Stoke the Flames](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames), though it's far from being set in stone, and I expect the number of token-makers to fluctuate wildly through testing.
 
@@ -331,91 +235,42 @@ I still think the combination of power and resiliency that Jeskai Tokens offers 
 
 Mono-Blue Devotion disappeared without a trace when Ravnica block rotated out, but the printing of [Shorecrasher Elemental](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shorecrasher+Elemental) (plus a couple other goodies) may have changed that. This initial sketch is looking to harness the power of [Master of Waves](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) and Thassa by using cards like Shorecrasher and [Silumgar Sorcerer](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar+Sorcerer) to provide the blue pips necessary to secure devotion.
 
-#### Mono-Blue Devotion
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150327000000/http://magic.wizards.com/en/decklist/deck-list-db112bbba262c0ee6ea8cb96e47315b6?n=Mono-Blue%20Devotion)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (33)
-
-4 [Shorecrasher Elemental](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shorecrasher]+[Elemental]) 4 [Gudul Lurker](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gudul]+[Lurker]) 2 [Sidisi's Faithful](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sidisi]+[Faithful]) 4 [Stratus Dancer](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stratus]+[Dancer]) 4 [Frost Walker](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frost]+[Walker]) 4 [Thassa, God of the Sea](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Master of Waves](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 4 [Silumgar Sorcerer](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar]+[Sorcerer]) 3 [Icefall Regent](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefall]+[Regent]) 
-
-##### Artifact (2)
-
-2 [Bident of Thassa](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 
-
-##### Land (25)
-
-25 [Island](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### Blue (35)
-
-4 [Shorecrasher Elemental](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shorecrasher]+[Elemental]) 4 [Gudul Lurker](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gudul]+[Lurker]) 2 [Sidisi's Faithful](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sidisi]+[Faithful]) 4 [Stratus Dancer](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stratus]+[Dancer]) 4 [Frost Walker](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frost]+[Walker]) 4 [Thassa, God of the Sea](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Master of Waves](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 4 [Silumgar Sorcerer](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar]+[Sorcerer]) 3 [Icefall Regent](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefall]+[Regent]) 2 [Bident of Thassa](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 
-
-##### Colorless (25)
-
-25 [Island](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Gudul Lurker](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gudul]+[Lurker]) 2 [Sidisi's Faithful](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sidisi]+[Faithful]) 
-
-##### 2 (8)
-
-4 [Stratus Dancer](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stratus]+[Dancer]) 4 [Frost Walker](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frost]+[Walker]) 
-
-##### 3 (12)
-
-4 [Shorecrasher Elemental](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shorecrasher]+[Elemental]) 4 [Thassa, God of the Sea](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Silumgar Sorcerer](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar]+[Sorcerer]) 
-
-##### 4 (6)
-
-4 [Master of Waves](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 2 [Bident of Thassa](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 
-
-##### 5 (3)
-
-3 [Icefall Regent](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefall]+[Regent]) 
-
-35 Cards 
-
-##### Common (27)
-
-25 [Island](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Sidisi's Faithful](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sidisi]+[Faithful]) 
-
-##### Uncommon (12)
-
-4 [Gudul Lurker](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gudul]+[Lurker]) 4 [Frost Walker](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frost]+[Walker]) 4 [Silumgar Sorcerer](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar]+[Sorcerer]) 
-
-##### Rare (9)
-
-4 [Stratus Dancer](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stratus]+[Dancer]) 3 [Icefall Regent](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefall]+[Regent]) 2 [Bident of Thassa](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 
-
-##### Mythic (12)
-
-4 [Shorecrasher Elemental](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shorecrasher]+[Elemental]) 4 [Thassa, God of the Sea](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Master of Waves](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shorecrasher+Elemental) 
-
-[Deal Another Hand](https://web.archive.org/web/20150327000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frost+Walker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thassa%2C+God+of+the+Sea)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gudul+Lurker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sidisi%27s+Faithful)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="mono-blue_devotion">
+<h2>Mono-Blue Devotion</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (33)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shorecrasher]+[Elemental]">Shorecrasher Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gudul]+[Lurker]">Gudul Lurker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sidisi]+[Faithful]">Sidisi's Faithful</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stratus]+[Dancer]">Stratus Dancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frost]+[Walker]">Frost Walker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]">Thassa, God of the Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]">Master of Waves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar]+[Sorcerer]">Silumgar Sorcerer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefall]+[Regent]">Icefall Regent</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]">Bident of Thassa</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="25"><span class="archive-deck-quantity">25</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The idea here is simple: cast blue cards, cast Bident, cast Thassa, cast Master, and profit. [Gudul Lurker](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gudul+Lurker) and [Stratus Dancer](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stratus+Dancer) are good cheap evasion creatures that double as late-game threats due to megamorph, and both combine quite well with Bident. The fact that [Silumgar Sorcerer](https://web.archive.org/web/20150327000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar+Sorcerer) doubles as an evasive threat and a counterspell is very good for this deck, and the deck has plenty of chumps to sacrifice.
 

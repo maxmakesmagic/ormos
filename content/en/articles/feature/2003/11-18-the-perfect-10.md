@@ -118,89 +118,41 @@ The Quest mode in Battlegrounds is robust and allows you to go through each colo
 
 While the Quest mode is rewarding and allows you to unlock all the cards for all the colors while learning the strengths of each card, the Duel is where the game really shines. What follows is a list of our favorite decks we've been playing with along with a little strategy advice.
 
-#### Elvish Beefcake
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (5)
-
-1 [Llanowar Elves](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Suntail Hawk](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuntail%5D+%5BHawk%5D) 1 [Elvish Warrior](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 1 [Youthful Knight](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYouthful%5D+%5BKnight%5D) 1 [Warrior Angel](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5BAngel%5D) 
-
-##### Sorcery (2)
-
-1 [Tranquility](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquility%5D) 1 [Wrath of God](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Instant (3)
-
-1 [Giant Growth](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 1 [Guided Strike](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuided%5D+%5BStrike%5D) 1 [Run Wild](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRun%5D+%5BWild%5D) 
-
-10 Cards 
-
-##### White (5)
-
-1 [Suntail Hawk](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuntail%5D+%5BHawk%5D) 1 [Youthful Knight](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYouthful%5D+%5BKnight%5D) 1 [Warrior Angel](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5BAngel%5D) 1 [Guided Strike](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuided%5D+%5BStrike%5D) 1 [Wrath of God](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Green (5)
-
-1 [Llanowar Elves](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Elvish Warrior](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 1 [Giant Growth](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 1 [Run Wild](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRun%5D+%5BWild%5D) 1 [Tranquility](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquility%5D) 
-
-10 Cards 
-
-##### 1 (4)
-
-1 [Llanowar Elves](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Suntail Hawk](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuntail%5D+%5BHawk%5D) 1 [Giant Growth](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 1 [Run Wild](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRun%5D+%5BWild%5D) 
-
-##### 2 (3)
-
-1 [Elvish Warrior](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 1 [Youthful Knight](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYouthful%5D+%5BKnight%5D) 1 [Guided Strike](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuided%5D+%5BStrike%5D) 
-
-##### 3 (1)
-
-1 [Tranquility](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquility%5D) 
-
-##### 4 (1)
-
-1 [Wrath of God](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### 6 (1)
-
-1 [Warrior Angel](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5BAngel%5D) 
-
-10 Cards 
-
-##### Common (7)
-
-1 [Llanowar Elves](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Suntail Hawk](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuntail%5D+%5BHawk%5D) 1 [Elvish Warrior](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 1 [Youthful Knight](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYouthful%5D+%5BKnight%5D) 1 [Giant Growth](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 1 [Guided Strike](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuided%5D+%5BStrike%5D) 1 [Wrath of God](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Uncommon (2)
-
-1 [Run Wild](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRun%5D+%5BWild%5D) 1 [Tranquility](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquility%5D) 
-
-##### Rare (1)
-
-1 [Warrior Angel](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5BAngel%5D) 
-
-10 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-
-[Deal Another Hand](https://web.archive.org/web/20031118000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tranquility)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Warrior)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Growth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Youthful+Knight)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wrath+of+God)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warrior+Angel)
-
-a:10:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Suntail Hawk";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elvish Warrior";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Youthful Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Warrior Angel";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Guided Strike";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Run Wild";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tranquility";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="elvish_beefcake">
+<h2>Elvish Beefcake</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (10)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuntail%5D+%5BHawk%5D">Suntail Hawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D">Elvish Warrior</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYouthful%5D+%5BKnight%5D">Youthful Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5BAngel%5D">Warrior Angel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquility%5D">Tranquility</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D">Giant Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuided%5D+%5BStrike%5D">Guided Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRun%5D+%5BWild%5D">Run Wild</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Strategy:**
 
@@ -215,89 +167,41 @@ Keep the Warrior alive with [Guided Strike](https://web.archive.org/web/20031118
   
   
 
-#### Speed Gorilla
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-1 [Llanowar Elves](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Priest of Titania](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 1 [Elvish Warrior](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 1 [Giant Spider](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSpider%5D) 1 [Gorilla Chieftain](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorilla%5D+%5BChieftain%5D) 1 [Avatar of Might](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BMight%5D) 
-
-##### Sorcery (3)
-
-1 [Untamed Wilds](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUntamed%5D+%5BWilds%5D) 1 [Tranquility](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquility%5D) 1 [Overrun](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Instant (1)
-
-1 [Giant Growth](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 
-
-10 Cards 
-
-##### Green (10)
-
-1 [Llanowar Elves](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Priest of Titania](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 1 [Elvish Warrior](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 1 [Giant Spider](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSpider%5D) 1 [Gorilla Chieftain](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorilla%5D+%5BChieftain%5D) 1 [Avatar of Might](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BMight%5D) 1 [Untamed Wilds](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUntamed%5D+%5BWilds%5D) 1 [Giant Growth](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 1 [Tranquility](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquility%5D) 1 [Overrun](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-10 Cards 
-
-##### 1 (2)
-
-1 [Llanowar Elves](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Giant Growth](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 
-
-##### 2 (2)
-
-1 [Priest of Titania](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 1 [Elvish Warrior](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 
-
-##### 3 (2)
-
-1 [Untamed Wilds](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUntamed%5D+%5BWilds%5D) 1 [Tranquility](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquility%5D) 
-
-##### 4 (2)
-
-1 [Giant Spider](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSpider%5D) 1 [Gorilla Chieftain](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorilla%5D+%5BChieftain%5D) 
-
-##### 5 (1)
-
-1 [Overrun](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### 8 (1)
-
-1 [Avatar of Might](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BMight%5D) 
-
-10 Cards 
-
-##### Common (6)
-
-1 [Llanowar Elves](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Priest of Titania](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 1 [Elvish Warrior](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 1 [Giant Spider](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSpider%5D) 1 [Gorilla Chieftain](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorilla%5D+%5BChieftain%5D) 1 [Giant Growth](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 
-
-##### Uncommon (3)
-
-1 [Untamed Wilds](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUntamed%5D+%5BWilds%5D) 1 [Tranquility](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquility%5D) 1 [Overrun](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Rare (1)
-
-1 [Avatar of Might](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BMight%5D) 
-
-10 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-
-[Deal Another Hand](https://web.archive.org/web/20031118000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gorilla+Chieftain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Untamed+Wilds)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Warrior)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tranquility)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Growth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Spider)
-
-a:10:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Priest of Titania";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elvish Warrior";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Spider";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gorilla Chieftain";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Avatar of Might";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Untamed Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tranquility";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Overrun";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="speed_gorilla">
+<h2>Speed Gorilla</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (10)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D">Priest of Titania</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D">Elvish Warrior</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSpider%5D">Giant Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorilla%5D+%5BChieftain%5D">Gorilla Chieftain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BMight%5D">Avatar of Might</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUntamed%5D+%5BWilds%5D">Untamed Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquility%5D">Tranquility</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D">Overrun</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D">Giant Growth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Strategy:**
 
@@ -310,89 +214,41 @@ If you've lost control of the game, a [Giant Growth](https://web.archive.org/web
   
   
 
-#### Monoblue Control
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (3)
-
-1 [Fighting Drake](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFighting%5D+%5BDrake%5D) 1 [Horned Turtle](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BTurtle%5D) 1 [Mahamoti Djinn](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMahamoti%5D+%5BDjinn%5D) 
-
-##### Instant (5)
-
-1 [Counterspell](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 1 [Deluge](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 1 [Spelljack](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 1 [Unsummon](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Mana Short](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BShort%5D) 
-
-##### Enchantment (2)
-
-1 [Cowardice](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCowardice%5D) 1 [Pendrell Mists](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendrell%5D+%5BMists%5D) 
-
-10 Cards 
-
-##### Blue (10)
-
-1 [Fighting Drake](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFighting%5D+%5BDrake%5D) 1 [Horned Turtle](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BTurtle%5D) 1 [Mahamoti Djinn](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMahamoti%5D+%5BDjinn%5D) 1 [Counterspell](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 1 [Deluge](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 1 [Spelljack](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 1 [Unsummon](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Mana Short](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BShort%5D) 1 [Cowardice](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCowardice%5D) 1 [Pendrell Mists](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendrell%5D+%5BMists%5D) 
-
-10 Cards 
-
-##### 1 (1)
-
-1 [Unsummon](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 
-
-##### 2 (1)
-
-1 [Counterspell](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-##### 3 (3)
-
-1 [Horned Turtle](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BTurtle%5D) 1 [Deluge](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 1 [Mana Short](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BShort%5D) 
-
-##### 4 (2)
-
-1 [Fighting Drake](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFighting%5D+%5BDrake%5D) 1 [Pendrell Mists](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendrell%5D+%5BMists%5D) 
-
-##### 5 (1)
-
-1 [Cowardice](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCowardice%5D) 
-
-##### 6 (2)
-
-1 [Mahamoti Djinn](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMahamoti%5D+%5BDjinn%5D) 1 [Spelljack](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 
-
-10 Cards 
-
-##### Common (2)
-
-1 [Horned Turtle](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BTurtle%5D) 1 [Unsummon](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 
-
-##### Uncommon (4)
-
-1 [Fighting Drake](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFighting%5D+%5BDrake%5D) 1 [Mahamoti Djinn](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMahamoti%5D+%5BDjinn%5D) 1 [Counterspell](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 1 [Deluge](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 
-
-##### Rare (4)
-
-1 [Spelljack](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 1 [Mana Short](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BShort%5D) 1 [Cowardice](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCowardice%5D) 1 [Pendrell Mists](https://web.archive.org/web/20031118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendrell%5D+%5BMists%5D) 
-
-10 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fighting+Drake)
-
-[Deal Another Hand](https://web.archive.org/web/20031118000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Short)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pendrell+Mists)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mahamoti+Djinn)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horned+Turtle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fighting+Drake)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spelljack)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cowardice)
-
-a:10:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fighting Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Horned Turtle";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mahamoti Djinn";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Deluge";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Spelljack";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Unsummon";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Short";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cowardice";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pendrell Mists";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="monoblue_control">
+<h2>Monoblue Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (10)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFighting%5D+%5BDrake%5D">Fighting Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BTurtle%5D">Horned Turtle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMahamoti%5D+%5BDjinn%5D">Mahamoti Djinn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D">Deluge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D">Spelljack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D">Unsummon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BShort%5D">Mana Short</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCowardice%5D">Cowardice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendrell%5D+%5BMists%5D">Pendrell Mists</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Strategy:**
 

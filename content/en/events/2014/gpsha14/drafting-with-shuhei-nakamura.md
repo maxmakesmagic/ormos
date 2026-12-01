@@ -101,123 +101,70 @@ What more could the Abzan player ask for other than [Siege Rhino](https://web.ar
 
 <table><tbody><tr><td>&#10;        <p></p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <strong>Nakamura's pick</strong>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <strong>Other possible picks</strong>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>1</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino">Siege Rhino</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disowned+Ancestor">Disowned Ancestor</a>, <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archers%27+Parapet">Archers' Parapet</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>2</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Citadel">Sandsteppe Citadel</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feat+of+Resistance">Feat of Resistance</a>, <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throttle">Throttle</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>3</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury">Debilitating Injury</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watcher+of+the+Roost">Watcher of the Roost</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>4</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite+the+Monstrous">Smite the Monstrous</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide">Abzan Guide</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>5</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Skullhunter">Mardu Skullhunter</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throttle">Throttle</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>6</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+the+Serpent">Rite of the Serpent</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Despise">Despise</a>, <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+the+Inward+Eye">Sage of the Inward Eye</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>7</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throttle">Throttle</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blossoming+Sands">Blossoming Sands</a>, <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smoke+Teller">Smoke Teller</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>8</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite+the+Monstrous">Smite the Monstrous</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krumar+Bond-Kin">Krumar Bond-Kin</a>, <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burn+Away">Burn Away</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>9</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swarm+of+Bloodflies">Swarm of Bloodflies</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa%27s+Secret">Rakshasa's Secret</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>10</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Skullhunter">Mardu Skullhunter</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p></p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>11</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trumpet+Blast">Trumpet Blast</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p></p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>12</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Revelation">Bitter Revelation</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p></p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>13</p>&#10;      </td>&#10;      <td>&#10;        <p>Firehoof Calvary</p>&#10;      </td>&#10;      <td>&#10;        <p></p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>14</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swift+Kick">Swift Kick</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p></p>&#10;      </td>&#10;    </tr></tbody></table>
 
-#### Shuhei Nakamura-Grand Prix Shanghai 2014 – Booster Draft 1
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Ainok Bond-Kin](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BBond-Kin%5D) 2 [Alabaster Kirin](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BKirin%5D) 1 [Seeker of the Way](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 2 [Timely Hordemate](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BHordemate%5D) 1 [War Behemoth](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBehemoth%5D) 1 [Kheru Bloodsucker](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKheru%5D+%5BBloodsucker%5D) 2 [Mardu Skullhunter](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BSkullhunter%5D) 1 [Sidisi's Pet](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BPet%5D) 1 [Swarm of Bloodflies](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BBloodflies%5D) 1 [Hooded Hydra](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BHydra%5D) 1 [Armament Corps](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5BCorps%5D) 1 [Chief of the Edge](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BEdge%5D) 1 [Siege Rhino](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BRhino%5D) 
-
-##### Sorcery (2)
-
-2 [Rite of the Serpent](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5Bthe%5D+%5BSerpent%5D) 
-
-##### Instant (2)
-
-1 [Smite the Monstrous](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 1 [Throttle](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrottle%5D) 
-
-##### Enchantment (2)
-
-1 [Debilitating Injury](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebilitating%5D+%5BInjury%5D) 1 [Molting Snakeskin](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolting%5D+%5BSnakeskin%5D) 
-
-##### Land (17)
-
-2 [Forest](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Swamp](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Jungle Hollow](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BHollow%5D) 1 [Sandsteppe Citadel](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 
-
-##### Other (1)
-
-1 Blinding Ramparts 
-
-40 Cards 
-
-##### White (8)
-
-1 [Ainok Bond-Kin](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BBond-Kin%5D) 2 [Alabaster Kirin](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BKirin%5D) 1 [Seeker of the Way](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 2 [Timely Hordemate](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BHordemate%5D) 1 [War Behemoth](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBehemoth%5D) 
-
-##### Black (10)
-
-1 [Debilitating Injury](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebilitating%5D+%5BInjury%5D) 1 [Kheru Bloodsucker](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKheru%5D+%5BBloodsucker%5D) 2 [Mardu Skullhunter](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BSkullhunter%5D) 1 [Molting Snakeskin](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolting%5D+%5BSnakeskin%5D) 2 [Rite of the Serpent](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5Bthe%5D+%5BSerpent%5D) 1 [Sidisi's Pet](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BPet%5D) 1 [Swarm of Bloodflies](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BBloodflies%5D) 1 [Throttle](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrottle%5D) 
-
-##### Green (1)
-
-1 [Hooded Hydra](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BHydra%5D) 
-
-##### Multi colored (3)
-
-1 [Armament Corps](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5BCorps%5D) 1 [Chief of the Edge](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BEdge%5D) 1 [Siege Rhino](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BRhino%5D) 
-
-##### Colorless (18)
-
-2 [Forest](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Swamp](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Jungle Hollow](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BHollow%5D) 1 [Sandsteppe Citadel](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 1 Blinding Ramparts 
-
-40 Cards 
-
-##### (1)
-
-1 Blinding Ramparts 
-
-##### 1 (1)
-
-1 [Molting Snakeskin](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolting%5D+%5BSnakeskin%5D) 
-
-##### 2 (7)
-
-1 [Ainok Bond-Kin](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BBond-Kin%5D) 1 [Seeker of the Way](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 1 [Debilitating Injury](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebilitating%5D+%5BInjury%5D) 2 [Mardu Skullhunter](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BSkullhunter%5D) 1 [Hooded Hydra](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BHydra%5D) 1 [Chief of the Edge](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BEdge%5D) 
-
-##### 3 (1)
-
-1 [Kheru Bloodsucker](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKheru%5D+%5BBloodsucker%5D) 
-
-##### 4 (7)
-
-2 [Alabaster Kirin](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BKirin%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 2 [Timely Hordemate](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BHordemate%5D) 1 [Sidisi's Pet](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BPet%5D) 1 [Siege Rhino](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BRhino%5D) 
-
-##### 5 (3)
-
-1 [Swarm of Bloodflies](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BBloodflies%5D) 1 [Throttle](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrottle%5D) 1 [Armament Corps](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5BCorps%5D) 
-
-##### 6 (3)
-
-1 [War Behemoth](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBehemoth%5D) 2 [Rite of the Serpent](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5Bthe%5D+%5BSerpent%5D) 
-
-23 Cards 
-
-##### Common (30)
-
-2 [Forest](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Swamp](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Jungle Hollow](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BHollow%5D) 1 [Ainok Bond-Kin](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BBond-Kin%5D) 2 [Alabaster Kirin](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BKirin%5D) 1 Blinding Ramparts 1 [Smite the Monstrous](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 1 [War Behemoth](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBehemoth%5D) 1 [Debilitating Injury](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebilitating%5D+%5BInjury%5D) 2 [Mardu Skullhunter](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BSkullhunter%5D) 1 [Molting Snakeskin](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolting%5D+%5BSnakeskin%5D) 2 [Rite of the Serpent](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5Bthe%5D+%5BSerpent%5D) 1 [Sidisi's Pet](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BPet%5D) 1 [Throttle](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrottle%5D) 
-
-##### Uncommon (8)
-
-1 [Sandsteppe Citadel](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 1 [Seeker of the Way](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 2 [Timely Hordemate](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BHordemate%5D) 1 [Kheru Bloodsucker](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKheru%5D+%5BBloodsucker%5D) 1 [Swarm of Bloodflies](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BBloodflies%5D) 1 [Armament Corps](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5BCorps%5D) 1 [Chief of the Edge](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BEdge%5D) 
-
-##### Rare (1)
-
-1 [Siege Rhino](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BRhino%5D) 
-
-##### Mythic (1)
-
-1 [Hooded Hydra](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BHydra%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20141004000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timely+Hordemate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sidisi%27s+Pet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timely+Hordemate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alabaster+Kirin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mardu+Skullhunter)
+<section class="archive-deck" data-deck id="shuhei_nakamura-grand_prix_shanghai___booster_draft_">
+<h2>Shuhei Nakamura-Grand Prix Shanghai 2014 – Booster Draft 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BBond-Kin%5D">Ainok Bond-Kin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BKirin%5D">Alabaster Kirin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D">Seeker of the Way</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BHordemate%5D">Timely Hordemate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBehemoth%5D">War Behemoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKheru%5D+%5BBloodsucker%5D">Kheru Bloodsucker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BSkullhunter%5D">Mardu Skullhunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BPet%5D">Sidisi's Pet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BBloodflies%5D">Swarm of Bloodflies</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BHydra%5D">Hooded Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5BCorps%5D">Armament Corps</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BEdge%5D">Chief of the Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BRhino%5D">Siege Rhino</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5Bthe%5D+%5BSerpent%5D">Rite of the Serpent</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D">Smite the Monstrous</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrottle%5D">Throttle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebilitating%5D+%5BInjury%5D">Debilitating Injury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolting%5D+%5BSnakeskin%5D">Molting Snakeskin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BHollow%5D">Jungle Hollow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D">Sandsteppe Citadel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blinding+Ramparts">Blinding Ramparts</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![](http://media.wizards.com/2014/events/gpsha14/Shuhei-with-Cards.jpg)
 

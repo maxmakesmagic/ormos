@@ -123,123 +123,67 @@ We want to reduce the cost of our [Endless Obedience](https://web.archive.org/we
 
 [Murderous Cut](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) is too good to pass up in a deck like this. By the time the opponent plays a card that we'll want to be using this on, it will almost assuredly cost only a single black mana.
 
-#### Sidisi's Siege
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150101000000/http://magic.wizards.com/en/decklist/deck-list-dd6cbcf8a478cded6e81fa5a5f490a18?n=Sidisi%27s%20Siege)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Sidisi, Brood Tyrant](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sidisi,]+[Brood]+[Tyrant]) 4 [Satyr Wayfinder](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Wayfinder]) 4 [Sylvan Caryatid](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Courser of Kruphix](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 4 [Hornet Queen](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Queen]) 2 [Ashen Rider](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen]+[Rider]) 
-
-##### Sorcery (5)
-
-4 [Endless Obedience](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Endless]+[Obedience]) 1 [Commune with the Gods](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Commune]+[with]+[the]+[Gods]) 
-
-##### Instant (4)
-
-4 [Murderous Cut](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 
-
-##### Artifact (2)
-
-2 [Whip of Erebos](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 
-
-##### Enchantment (4)
-
-4 [Monastery Siege](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Siege]) 
-
-##### Land (23)
-
-4 [Opulent Palace](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Opulent]+[Palace]) 2 [Temple of Deceit](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Polluted Delta](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 1 [Island](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Swamp](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Temple of Mystery](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Mystery]) 2 [Temple of Malady](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 4 [Forest](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Windswept Heath](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 1 [Wooded Foothills](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-60 Cards 
-
-##### Blue (4)
-
-4 [Monastery Siege](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Siege]) 
-
-##### Black (10)
-
-4 [Endless Obedience](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Endless]+[Obedience]) 4 [Murderous Cut](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 2 [Whip of Erebos](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 
-
-##### Green (17)
-
-4 [Satyr Wayfinder](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Wayfinder]) 4 [Sylvan Caryatid](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Courser of Kruphix](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 1 [Commune with the Gods](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Commune]+[with]+[the]+[Gods]) 4 [Hornet Queen](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Queen]) 
-
-##### Multi colored (6)
-
-4 [Sidisi, Brood Tyrant](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sidisi,]+[Brood]+[Tyrant]) 2 [Ashen Rider](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen]+[Rider]) 
-
-##### Colorless (23)
-
-4 [Opulent Palace](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Opulent]+[Palace]) 2 [Temple of Deceit](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Polluted Delta](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 1 [Island](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Swamp](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Temple of Mystery](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Mystery]) 2 [Temple of Malady](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 4 [Forest](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Windswept Heath](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 1 [Wooded Foothills](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-60 Cards 
-
-##### 2 (9)
-
-4 [Satyr Wayfinder](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Wayfinder]) 4 [Sylvan Caryatid](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 1 [Commune with the Gods](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Commune]+[with]+[the]+[Gods]) 
-
-##### 3 (8)
-
-4 [Monastery Siege](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Siege]) 4 [Courser of Kruphix](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 
-
-##### 4 (6)
-
-4 [Sidisi, Brood Tyrant](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sidisi,]+[Brood]+[Tyrant]) 2 [Whip of Erebos](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 
-
-##### 5 (4)
-
-4 [Murderous Cut](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 
-
-##### 6 (4)
-
-4 [Endless Obedience](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Endless]+[Obedience]) 
-
-##### 7 (4)
-
-4 [Hornet Queen](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Queen]) 
-
-##### 8 (2)
-
-2 [Ashen Rider](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen]+[Rider]) 
-
-37 Cards 
-
-##### Common (12)
-
-4 [Satyr Wayfinder](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Wayfinder]) 1 [Commune with the Gods](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Commune]+[with]+[the]+[Gods]) 1 [Island](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Swamp](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Forest](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-##### Uncommon (12)
-
-4 [Endless Obedience](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Endless]+[Obedience]) 4 [Murderous Cut](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 4 [Opulent Palace](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Opulent]+[Palace]) 
-
-##### Rare (30)
-
-4 [Monastery Siege](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Siege]) 4 [Sylvan Caryatid](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Courser of Kruphix](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 2 [Whip of Erebos](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 4 [Hornet Queen](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Queen]) 2 [Temple of Deceit](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Polluted Delta](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 2 [Temple of Mystery](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Mystery]) 2 [Temple of Malady](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 1 [Windswept Heath](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 1 [Wooded Foothills](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-##### Mythic (6)
-
-4 [Sidisi, Brood Tyrant](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sidisi,]+[Brood]+[Tyrant]) 2 [Ashen Rider](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen]+[Rider]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Monastery+Siege) 
-
-[Deal Another Hand](https://web.archive.org/web/20150101000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Satyr+Wayfinder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Monastery+Siege)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opulent+Palace)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Malady)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)
+<section class="archive-deck" data-deck id="sidisis_siege">
+<h2>Sidisi's Siege</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sidisi,]+[Brood]+[Tyrant]">Sidisi, Brood Tyrant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Wayfinder]">Satyr Wayfinder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Queen]">Hornet Queen</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen]+[Rider]">Ashen Rider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Endless]+[Obedience]">Endless Obedience</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Commune]+[with]+[the]+[Gods]">Commune with the Gods</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]">Murderous Cut</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]">Whip of Erebos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Siege]">Monastery Siege</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Opulent]+[Palace]">Opulent Palace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]">Temple of Deceit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Mystery]">Temple of Mystery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]">Temple of Malady</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Going forward, it may be wise to remove the [Endless Obedience](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Obedience) package and become a more streamlined deck with more delve cards and [Doomwake Giant](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomwake+Giant), which conveniently gets triggered by Monastery Siege.
 

@@ -80,113 +80,74 @@ I recently showed my friend and former Swimming with Sharks columnist Brian Davi
 
 I got the chance to play in the very last flight at the Neutral Ground New York *Champions of Kamigawa* Prerelease. It was only three rounds, but I was anxious to get my hands on the cards. My sealed deck had [Isamaru, Hound of Konda](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda), so I went straight to white, but eventually decided against it because of the mana presented in other colors. The presence of the above lauded [Kodama's Reach](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) and two bridge lands kind of made my decision for me. Notice how I was able to play a single Mountain to consistently splash two excellent red removal spells.
 
-#### Champions of Kamigawa Prerelease
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Ashen-Skin Zubera](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 1 [Cruel Deceiver](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 1 [He Who Hungers](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 1 [Nezumi Graverobber](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Nezumi Ronin](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BRonin%5D) 1 [Wicked Akuba](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 1 [Humble Budoka](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BBudoka%5D) 1 [Kami of the Hunt](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Kashi-Tribe Warriors](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKashi-Tribe%5D+%5BWarriors%5D) 1 [Matsu-Tribe Decoy](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D) 1 [Moss Kami](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 1 [Orochi Ranger](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 1 [Rootrunner](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootrunner%5D) 
-
-##### Sorcery (3)
-
-1 [Befoul](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 1 [Waking Nightmare](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 1 [Kodama's Reach](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Instant (4)
-
-1 [Hideous Laughter](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 1 [Rend Flesh](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Glacial Ray](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 1 [Yamabushi's Flame](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYamabushi%5D+%5BFlame%5D) 
-
-##### Artifact (2)
-
-1 [Hankyu](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHankyu%5D) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 
-
-##### Enchantment (1)
-
-1 [Honden of Night's Reach](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 
-
-##### Land (17)
-
-6 [Forest](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Lantern-Lit Graveyard](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern-Lit%5D+%5BGraveyard%5D) 1 [Mountain](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Pinecrest Ridge](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPinecrest%5D+%5BRidge%5D) 8 [Swamp](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Black (11)
-
-1 [Ashen-Skin Zubera](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 1 [Cruel Deceiver](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 1 [He Who Hungers](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 1 [Nezumi Graverobber](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Nezumi Ronin](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BRonin%5D) 1 [Wicked Akuba](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 1 [Befoul](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 1 [Hideous Laughter](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 1 [Honden of Night's Reach](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 1 [Rend Flesh](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Waking Nightmare](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 
-
-##### Red (2)
-
-1 [Glacial Ray](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 1 [Yamabushi's Flame](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYamabushi%5D+%5BFlame%5D) 
-
-##### Green (8)
-
-1 [Humble Budoka](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BBudoka%5D) 1 [Kami of the Hunt](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Kashi-Tribe Warriors](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKashi-Tribe%5D+%5BWarriors%5D) 1 [Matsu-Tribe Decoy](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D) 1 [Moss Kami](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 1 [Orochi Ranger](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 1 [Rootrunner](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootrunner%5D) 1 [Kodama's Reach](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Colorless (19)
-
-6 [Forest](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Lantern-Lit Graveyard](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern-Lit%5D+%5BGraveyard%5D) 1 [Mountain](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Pinecrest Ridge](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPinecrest%5D+%5BRidge%5D) 8 [Swamp](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Hankyu](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHankyu%5D) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Hankyu](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHankyu%5D) 
-
-##### 2 (7)
-
-1 [Ashen-Skin Zubera](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 1 [Cruel Deceiver](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 1 [Nezumi Graverobber](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Wicked Akuba](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 1 [Humble Budoka](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BBudoka%5D) 1 [Orochi Ranger](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 1 [Glacial Ray](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 
-
-##### 3 (7)
-
-1 [Nezumi Ronin](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BRonin%5D) 1 [Kami of the Hunt](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Matsu-Tribe Decoy](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D) 1 [Rend Flesh](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Waking Nightmare](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 1 [Kodama's Reach](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Yamabushi's Flame](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYamabushi%5D+%5BFlame%5D) 
-
-##### 4 (4)
-
-1 [Rootrunner](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootrunner%5D) 1 [Befoul](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 1 [Hideous Laughter](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 1 [Honden of Night's Reach](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 
-
-##### 5 (2)
-
-1 [He Who Hungers](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 1 [Kashi-Tribe Warriors](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKashi-Tribe%5D+%5BWarriors%5D) 
-
-##### 6 (2)
-
-1 [Moss Kami](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 
-
-23 Cards 
-
-##### Common (31)
-
-6 [Forest](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Ashen-Skin Zubera](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 1 [Cruel Deceiver](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 1 [Nezumi Ronin](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BRonin%5D) 1 [Wicked Akuba](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 1 [Humble Budoka](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BBudoka%5D) 1 [Kami of the Hunt](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Kashi-Tribe Warriors](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKashi-Tribe%5D+%5BWarriors%5D) 1 [Matsu-Tribe Decoy](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D) 1 [Moss Kami](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 1 [Orochi Ranger](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 1 [Befoul](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 1 [Rend Flesh](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Waking Nightmare](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 1 [Kodama's Reach](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Glacial Ray](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 1 [Yamabushi's Flame](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYamabushi%5D+%5BFlame%5D) 
-
-##### Uncommon (7)
-
-1 [Lantern-Lit Graveyard](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern-Lit%5D+%5BGraveyard%5D) 1 [Pinecrest Ridge](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPinecrest%5D+%5BRidge%5D) 1 [Nezumi Graverobber](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Rootrunner](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootrunner%5D) 1 [Hankyu](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHankyu%5D) 1 [Hideous Laughter](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 1 [Honden of Night's Reach](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 
-
-##### Rare (2)
-
-1 [He Who Hungers](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20040922000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=He+Who+Hungers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wicked+Akuba)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Humble+Budoka)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Ronin)
-
-a:28:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Lantern-Lit Graveyard";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pinecrest Ridge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ashen-Skin Zubera";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cruel Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"He Who Hungers";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nezumi Ronin";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wicked Akuba";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Humble Budoka";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kami of the Hunt";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Kashi-Tribe Warriors";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Matsu-Tribe Decoy";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Moss Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orochi Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rootrunner";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Hankyu";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Tatsumasa, the Dragon's Fang";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Befoul";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Honden of Night's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rend Flesh";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Waking Nightmare";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Yamabushi's Flame";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="champions_of_kamigawa_prerelease">
+<h2>Champions of Kamigawa Prerelease</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D">Ashen-Skin Zubera</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D">Cruel Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D">He Who Hungers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BRonin%5D">Nezumi Ronin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D">Wicked Akuba</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BBudoka%5D">Humble Budoka</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D">Kami of the Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKashi-Tribe%5D+%5BWarriors%5D">Kashi-Tribe Warriors</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D">Matsu-Tribe Decoy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D">Moss Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D">Orochi Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootrunner%5D">Rootrunner</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D">Befoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D">Waking Nightmare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D">Hideous Laughter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D">Rend Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D">Glacial Ray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYamabushi%5D+%5BFlame%5D">Yamabushi's Flame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHankyu%5D">Hankyu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D">Tatsumasa, the Dragon's Fang</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D">Honden of Night's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern-Lit%5D+%5BGraveyard%5D">Lantern-Lit Graveyard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPinecrest%5D+%5BRidge%5D">Pinecrest Ridge</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I was actually going to play [Serpent's Skin](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpent%27s+Skin) or [Vine Kami](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vine+Kami) over [Wicked Akuba](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wicked+Akuba) – I was a little apprehensive of his mana cost on two – but [Wicked Akuba](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wicked+Akuba) ended up drawing a lot of removal. People were terrified of this little guy 2/2 who plays like a 3/2.
 

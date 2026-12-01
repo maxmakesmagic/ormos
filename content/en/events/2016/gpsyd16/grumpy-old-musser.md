@@ -95,113 +95,71 @@ The removal kept flowing Pack 3. A [Kindly Stranger](https://web.archive.org/web
 
 ![](http://media.wizards.com/2016/events/gpsyd16/DM_Deckbuilding.jpg)
 
-#### Dan Musser's Black/Red Control Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-1 [Dusk Feaster](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BFeaster%5D) 1 [Gavony Unhallowed](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BUnhallowed%5D) 1 [Noosegraf Mob](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoosegraf%5D+%5BMob%5D) 1 [Wailing Ghoul](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWailing%5D+%5BGhoul%5D) 1 [Weirded Vampire](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirded%5D+%5BVampire%5D) 1 [Deranged Whelp](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BWhelp%5D) 1 [Falkenrath Reaver](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BReaver%5D) 1 [Smoldering Werewolf](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BWerewolf%5D) 1 [Field Creeper](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BCreeper%5D) 1 [Kindly Stranger](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKindly%5D+%5BStranger%5D) 1 [Rancid Rats](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancid%5D+%5BRats%5D) 
-
-##### Sorcery (7)
-
-1 [Cemetery Recruitment](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BRecruitment%5D) 1 [Certain Death](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCertain%5D+%5BDeath%5D) 2 [Alchemist's Greeting](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlchemist%5D+%5BGreeting%5D) 1 [Murderous Compulsion](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCompulsion%5D) 1 [Reduce to Ashes](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReduce%5D+%5Bto%5D+%5BAshes%5D) 1 [Tormenting Voice](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 
-
-##### Instant (3)
-
-1 [Galvanic Bombardment](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 1 [Fiery Temper](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Inner Struggle](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BStruggle%5D) 
-
-##### Enchantment (1)
-
-1 [Oath of Liliana](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BLiliana%5D) 
-
-##### Land (17)
-
-8 [Mountain](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Geier Reach Sanitarium](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeier%5D+%5BReach%5D+%5BSanitarium%5D) 
-
-##### Other (1)
-
-1 Thraben Foubloods 
-
-40 Cards 
-
-##### Black (11)
-
-1 [Cemetery Recruitment](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BRecruitment%5D) 1 [Certain Death](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCertain%5D+%5BDeath%5D) 1 [Dusk Feaster](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BFeaster%5D) 1 [Gavony Unhallowed](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BUnhallowed%5D) 1 [Noosegraf Mob](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoosegraf%5D+%5BMob%5D) 1 [Oath of Liliana](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BLiliana%5D) 1 [Wailing Ghoul](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWailing%5D+%5BGhoul%5D) 1 [Weirded Vampire](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirded%5D+%5BVampire%5D) 1 [Kindly Stranger](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKindly%5D+%5BStranger%5D) 1 [Murderous Compulsion](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCompulsion%5D) 1 [Rancid Rats](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancid%5D+%5BRats%5D) 
-
-##### Red (10)
-
-2 [Alchemist's Greeting](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlchemist%5D+%5BGreeting%5D) 1 [Deranged Whelp](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BWhelp%5D) 1 [Falkenrath Reaver](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BReaver%5D) 1 [Galvanic Bombardment](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 1 [Smoldering Werewolf](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BWerewolf%5D) 1 [Fiery Temper](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Inner Struggle](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BStruggle%5D) 1 [Reduce to Ashes](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReduce%5D+%5Bto%5D+%5BAshes%5D) 1 [Tormenting Voice](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 
-
-##### Colorless (19)
-
-1 Thraben Foubloods 1 [Field Creeper](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BCreeper%5D) 8 [Mountain](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Geier Reach Sanitarium](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeier%5D+%5BReach%5D+%5BSanitarium%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Galvanic Bombardment](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 
-
-##### 2 (8)
-
-1 [Cemetery Recruitment](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BRecruitment%5D) 1 [Wailing Ghoul](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWailing%5D+%5BGhoul%5D) 1 [Deranged Whelp](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BWhelp%5D) 1 [Falkenrath Reaver](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BReaver%5D) 1 [Field Creeper](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BCreeper%5D) 1 [Murderous Compulsion](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCompulsion%5D) 1 [Rancid Rats](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancid%5D+%5BRats%5D) 1 [Tormenting Voice](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 
-
-##### 3 (3)
-
-1 [Oath of Liliana](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BLiliana%5D) 1 [Kindly Stranger](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKindly%5D+%5BStranger%5D) 1 [Fiery Temper](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### 4 (4)
-
-1 [Gavony Unhallowed](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BUnhallowed%5D) 1 [Weirded Vampire](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirded%5D+%5BVampire%5D) 1 [Smoldering Werewolf](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BWerewolf%5D) 1 [Inner Struggle](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BStruggle%5D) 
-
-##### 5 (3)
-
-2 [Alchemist's Greeting](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlchemist%5D+%5BGreeting%5D) 1 [Reduce to Ashes](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReduce%5D+%5Bto%5D+%5BAshes%5D) 
-
-##### 6 (2)
-
-1 [Certain Death](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCertain%5D+%5BDeath%5D) 1 [Noosegraf Mob](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoosegraf%5D+%5BMob%5D) 
-
-##### 7 (1)
-
-1 [Dusk Feaster](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BFeaster%5D) 
-
-22 Cards 
-
-##### Common (32)
-
-1 [Cemetery Recruitment](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BRecruitment%5D) 1 [Certain Death](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCertain%5D+%5BDeath%5D) 1 [Gavony Unhallowed](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BUnhallowed%5D) 1 Thraben Foubloods 1 [Wailing Ghoul](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWailing%5D+%5BGhoul%5D) 1 [Weirded Vampire](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirded%5D+%5BVampire%5D) 2 [Alchemist's Greeting](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlchemist%5D+%5BGreeting%5D) 1 [Falkenrath Reaver](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BReaver%5D) 1 [Galvanic Bombardment](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 1 [Field Creeper](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BCreeper%5D) 1 [Murderous Compulsion](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCompulsion%5D) 1 [Rancid Rats](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancid%5D+%5BRats%5D) 1 [Fiery Temper](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Reduce to Ashes](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReduce%5D+%5Bto%5D+%5BAshes%5D) 1 [Tormenting Voice](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 8 [Mountain](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (5)
-
-1 [Dusk Feaster](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BFeaster%5D) 1 [Deranged Whelp](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BWhelp%5D) 1 [Smoldering Werewolf](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BWerewolf%5D) 1 [Kindly Stranger](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKindly%5D+%5BStranger%5D) 1 [Inner Struggle](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BStruggle%5D) 
-
-##### Rare (3)
-
-1 [Noosegraf Mob](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoosegraf%5D+%5BMob%5D) 1 [Oath of Liliana](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BLiliana%5D) 1 [Geier Reach Sanitarium](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeier%5D+%5BReach%5D+%5BSanitarium%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cemetery+Recruitment)
-
-[Deal Another Hand](https://web.archive.org/web/20160731000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Galvanic+Bombardment)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alchemist%27s+Greeting)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Field+Creeper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cemetery+Recruitment)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Cemetery Recruitment";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Certain Death";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dusk Feaster";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gavony Unhallowed";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Noosegraf Mob";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Oath of Liliana";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wailing Ghoul";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Weirded Vampire";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Alchemist's Greeting";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Deranged Whelp";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Falkenrath Reaver";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Galvanic Bombardment";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Smoldering Werewolf";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Field Creeper";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kindly Stranger";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Murderous Compulsion";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Rancid Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiery Temper";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Inner Struggle";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reduce to Ashes";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tormenting Voice";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Geier Reach Sanitarium";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dan_mussers_blackred_control_deck">
+<h2>Dan Musser's Black/Red Control Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BFeaster%5D">Dusk Feaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BUnhallowed%5D">Gavony Unhallowed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoosegraf%5D+%5BMob%5D">Noosegraf Mob</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWailing%5D+%5BGhoul%5D">Wailing Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirded%5D+%5BVampire%5D">Weirded Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BWhelp%5D">Deranged Whelp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BReaver%5D">Falkenrath Reaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BWerewolf%5D">Smoldering Werewolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BCreeper%5D">Field Creeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKindly%5D+%5BStranger%5D">Kindly Stranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancid%5D+%5BRats%5D">Rancid Rats</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BRecruitment%5D">Cemetery Recruitment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCertain%5D+%5BDeath%5D">Certain Death</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlchemist%5D+%5BGreeting%5D">Alchemist's Greeting</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCompulsion%5D">Murderous Compulsion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReduce%5D+%5Bto%5D+%5BAshes%5D">Reduce to Ashes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D">Tormenting Voice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D">Galvanic Bombardment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BStruggle%5D">Inner Struggle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BLiliana%5D">Oath of Liliana</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeier%5D+%5BReach%5D+%5BSanitarium%5D">Geier Reach Sanitarium</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thraben+Foubloods">Thraben Foubloods</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 "I don't feel insanely well positioned or anything. I think the deck is ok but missing some key things. I don't have quite enough creatures or discard outlets. I've a bomb, maybe a bomb and a half. Hopefully that's good. First pick I took the [Noosegraf Mob](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noosegraf+Mob), and I'm hoping I can return him a couple of times. I haven't played with [Dusk Feaster](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dusk+Feaster), but my deck seems controlly enough to not care about casting a finisher for seven mana."
 

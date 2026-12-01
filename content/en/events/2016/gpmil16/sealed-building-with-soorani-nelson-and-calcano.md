@@ -117,102 +117,61 @@ When the question whether to play or draw in the format came up, they all snappe
 
 In that way, their Green-White deck, though pretty mediocre, is doing exactly what they want to be doing in the format. And without big bombs to compensate, this is probably the best way to go. Even if Calcano's [Accomplished Automaton](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accomplished+Automaton) *and* [Aradara Express](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aradara+Express) remained unused.
 
-#### Soorani, Nelson, Calcano's G/W – GP Mil Practice Sealed
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-2 [Servant of the Conduit](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 1 [Kujar Seedsculptor](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 1 [Fairgrounds Warden](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFairgrounds%5D+%5BWarden%5D) 1 [Highspire Artisan](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 1 [Fairgrounds Trumpeter](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFairgrounds%5D+%5BTrumpeter%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Peema Outrider](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 1 [Wild Wanderer](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BWanderer%5D) 1 [Consul's Shieldguard](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BShieldguard%5D) 1 [Propeller Pioneer](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropeller%5D+%5BPioneer%5D) 1 [Cultivator of Blades](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivator%5D+%5Bof%5D+%5BBlades%5D) 2 [Skyswirl Harrier](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyswirl%5D+%5BHarrier%5D) 1 [Cowl Prowler](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCowl%5D+%5BProwler%5D) 
-
-##### Sorcery (2)
-
-1 [Fragmentize](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFragmentize%5D) 1 [Hunt the Weak](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 
-
-##### Instant (5)
-
-1 [Blossoming Defense](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 1 [Built to Last](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BLast%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 1 [Skywhaler's Shot](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywhaler%5D+%5BShot%5D) 1 [Ornamental Courage](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnamental%5D+%5BCourage%5D) 
-
-##### Artifact (1)
-
-1 [Sky Skiff](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSkiff%5D) 
-
-##### Land (17)
-
-10 [Forest](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (10)
-
-1 [Fairgrounds Warden](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFairgrounds%5D+%5BWarden%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Consul's Shieldguard](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BShieldguard%5D) 1 [Propeller Pioneer](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropeller%5D+%5BPioneer%5D) 2 [Skyswirl Harrier](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyswirl%5D+%5BHarrier%5D) 1 [Fragmentize](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFragmentize%5D) 1 [Built to Last](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BLast%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 1 [Skywhaler's Shot](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywhaler%5D+%5BShot%5D) 
-
-##### Green (12)
-
-2 [Servant of the Conduit](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 1 [Kujar Seedsculptor](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 1 [Highspire Artisan](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 1 [Fairgrounds Trumpeter](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFairgrounds%5D+%5BTrumpeter%5D) 1 [Peema Outrider](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 1 [Wild Wanderer](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BWanderer%5D) 1 [Cultivator of Blades](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivator%5D+%5Bof%5D+%5BBlades%5D) 1 [Cowl Prowler](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCowl%5D+%5BProwler%5D) 1 [Blossoming Defense](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 1 [Hunt the Weak](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 1 [Ornamental Courage](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnamental%5D+%5BCourage%5D) 
-
-##### Colorless (18)
-
-1 [Sky Skiff](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSkiff%5D) 10 [Forest](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 1 (4)
-
-1 [Blossoming Defense](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 1 [Fragmentize](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFragmentize%5D) 1 [Built to Last](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BLast%5D) 1 [Ornamental Courage](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnamental%5D+%5BCourage%5D) 
-
-##### 2 (5)
-
-2 [Servant of the Conduit](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 1 [Kujar Seedsculptor](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 1 [Sky Skiff](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSkiff%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 
-
-##### 3 (5)
-
-1 [Fairgrounds Warden](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFairgrounds%5D+%5BWarden%5D) 1 [Highspire Artisan](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 1 [Fairgrounds Trumpeter](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFairgrounds%5D+%5BTrumpeter%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Skywhaler's Shot](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywhaler%5D+%5BShot%5D) 
-
-##### 4 (5)
-
-1 [Peema Outrider](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 1 [Wild Wanderer](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BWanderer%5D) 1 [Consul's Shieldguard](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BShieldguard%5D) 1 [Propeller Pioneer](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropeller%5D+%5BPioneer%5D) 1 [Hunt the Weak](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 
-
-##### 5 (3)
-
-1 [Cultivator of Blades](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivator%5D+%5Bof%5D+%5BBlades%5D) 2 [Skyswirl Harrier](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyswirl%5D+%5BHarrier%5D) 
-
-##### 6 (1)
-
-1 [Cowl Prowler](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCowl%5D+%5BProwler%5D) 
-
-23 Cards 
-
-##### Common (32)
-
-1 [Kujar Seedsculptor](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 1 [Sky Skiff](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSkiff%5D) 1 [Highspire Artisan](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Peema Outrider](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 1 [Wild Wanderer](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BWanderer%5D) 1 [Propeller Pioneer](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropeller%5D+%5BPioneer%5D) 2 [Skyswirl Harrier](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyswirl%5D+%5BHarrier%5D) 1 [Cowl Prowler](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCowl%5D+%5BProwler%5D) 1 [Fragmentize](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFragmentize%5D) 1 [Built to Last](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BLast%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 1 [Hunt the Weak](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 1 [Ornamental Courage](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnamental%5D+%5BCourage%5D) 10 [Forest](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (7)
-
-2 [Servant of the Conduit](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 1 [Fairgrounds Warden](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFairgrounds%5D+%5BWarden%5D) 1 [Fairgrounds Trumpeter](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFairgrounds%5D+%5BTrumpeter%5D) 1 [Consul's Shieldguard](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BShieldguard%5D) 1 [Blossoming Defense](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 1 [Skywhaler's Shot](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywhaler%5D+%5BShot%5D) 
-
-##### Rare (1)
-
-1 [Cultivator of Blades](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivator%5D+%5Bof%5D+%5BBlades%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Servant+of+the+Conduit)
-
-[Deal Another Hand](https://web.archive.org/web/20161210000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fairgrounds+Warden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Built+to+Last)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyswirl+Harrier)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impeccable+Timing)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Servant+of+the+Conduit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Servant of the Conduit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kujar Seedsculptor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Sky Skiff";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:1;}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Fairgrounds Warden";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Highspire Artisan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Fairgrounds Trumpeter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Glint-Sleeve Artisan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Peema Outrider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wild Wanderer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Consul's Shieldguard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Propeller Pioneer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Cultivator of Blades";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skyswirl Harrier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cowl Prowler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blossoming Defense";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fragmentize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Built to Last";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Impeccable Timing";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skywhaler's Shot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunt the Weak";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ornamental Courage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}}
+<section class="archive-deck" data-deck id="soorani_nelson_calcanos_gw__gp_mil_practice_sealed">
+<h2>Soorani, Nelson, Calcano's G/W – GP Mil Practice Sealed</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D">Servant of the Conduit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D">Kujar Seedsculptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFairgrounds%5D+%5BWarden%5D">Fairgrounds Warden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D">Highspire Artisan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFairgrounds%5D+%5BTrumpeter%5D">Fairgrounds Trumpeter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D">Glint-Sleeve Artisan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D">Peema Outrider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BWanderer%5D">Wild Wanderer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BShieldguard%5D">Consul's Shieldguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropeller%5D+%5BPioneer%5D">Propeller Pioneer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivator%5D+%5Bof%5D+%5BBlades%5D">Cultivator of Blades</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyswirl%5D+%5BHarrier%5D">Skyswirl Harrier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCowl%5D+%5BProwler%5D">Cowl Prowler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFragmentize%5D">Fragmentize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D">Hunt the Weak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D">Blossoming Defense</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BLast%5D">Built to Last</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D">Impeccable Timing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywhaler%5D+%5BShot%5D">Skywhaler's Shot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnamental%5D+%5BCourage%5D">Ornamental Courage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSkiff%5D">Sky Skiff</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

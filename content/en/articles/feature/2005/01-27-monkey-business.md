@@ -83,93 +83,55 @@ So yeah, I stole Gottlieb's decks. Want to know what's in them? Let's start with
 
 Gottlieb filled the rest of his deck with artifact mana. [Gold Myr](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr) untaps each turn, and it can either make mana or attack. [Guardian Idol](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardian+Idol) does the same thing, though mustering the mana to wake it up can prove to be difficult. The comes-into-play-tapped drawbacks on [Star Compass](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Star+Compass) and [Guardian Idol](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardian+Idol) don't seem to matter that much when [Orb of Dreams](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orb+of+Dreams) is in play. [Pacifism](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) and [Echoing Truth](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth) can take care of most obstacles your opponent gets down. I suppose this deck just expects to win by attacking with measly 1/1, 1/2, and 2/2 creatures. The real fun seems to be locking down the board; if you win too fast, you won't get to watch your opponent squirm for as long as possible.
 
-#### Lockness
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Floodbringer](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloodbringer%5D) 4 [Gold Myr](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 4 [Hokori, Dust Drinker](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHokori,%5D+%5BDust%5D+%5BDrinker%5D) 
-
-##### Instant (4)
-
-4 [Echoing Truth](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 
-
-##### Artifact (16)
-
-4 [Guardian Idol](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5BIdol%5D) 4 [Orb of Dreams](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrb%5D+%5Bof%5D+%5BDreams%5D) 4 [Star Compass](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStar%5D+%5BCompass%5D) 4 [Talisman of Progress](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 
-
-##### Enchantment (4)
-
-4 [Pacifism](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 
-
-##### Land (24)
-
-6 [Plains](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Island](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Cloudcrest Lake](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudcrest%5D+%5BLake%5D) 4 [Coastal Tower](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Hokori, Dust Drinker](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHokori,%5D+%5BDust%5D+%5BDrinker%5D) 4 [Pacifism](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 
-
-##### Blue (8)
-
-4 [Floodbringer](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloodbringer%5D) 4 [Echoing Truth](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 
-
-##### Colorless (44)
-
-6 [Plains](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Island](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Cloudcrest Lake](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudcrest%5D+%5BLake%5D) 4 [Coastal Tower](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 4 [Gold Myr](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 4 [Guardian Idol](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5BIdol%5D) 4 [Orb of Dreams](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrb%5D+%5Bof%5D+%5BDreams%5D) 4 [Star Compass](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStar%5D+%5BCompass%5D) 4 [Talisman of Progress](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 
-
-60 Cards 
-
-##### 2 (28)
-
-4 [Floodbringer](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloodbringer%5D) 4 [Gold Myr](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 4 [Echoing Truth](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 4 [Guardian Idol](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5BIdol%5D) 4 [Pacifism](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 4 [Star Compass](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStar%5D+%5BCompass%5D) 4 [Talisman of Progress](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 
-
-##### 3 (4)
-
-4 [Orb of Dreams](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrb%5D+%5Bof%5D+%5BDreams%5D) 
-
-##### 4 (4)
-
-4 [Hokori, Dust Drinker](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHokori,%5D+%5BDust%5D+%5BDrinker%5D) 
-
-36 Cards 
-
-##### Common (32)
-
-6 [Plains](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Island](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Floodbringer](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloodbringer%5D) 4 [Gold Myr](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 4 [Echoing Truth](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 4 [Pacifism](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 4 [Star Compass](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStar%5D+%5BCompass%5D) 
-
-##### Uncommon (16)
-
-4 [Cloudcrest Lake](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudcrest%5D+%5BLake%5D) 4 [Coastal Tower](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D) 4 [Guardian Idol](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5BIdol%5D) 4 [Talisman of Progress](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 
-
-##### Rare (12)
-
-4 [Tendo Ice Bridge](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 4 [Hokori, Dust Drinker](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHokori,%5D+%5BDust%5D+%5BDrinker%5D) 4 [Orb of Dreams](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrb%5D+%5Bof%5D+%5BDreams%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20050127000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Star+Compass)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gold+Myr)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Echoing+Truth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talisman+of+Progress)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cloudcrest Lake";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Coastal Tower";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Floodbringer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Gold Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Hokori, Dust Drinker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Truth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Guardian Idol";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orb of Dreams";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pacifism";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Star Compass";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Talisman of Progress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="lockness">
+<h2>Lockness</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloodbringer%5D">Floodbringer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D">Gold Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHokori,%5D+%5BDust%5D+%5BDrinker%5D">Hokori, Dust Drinker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D">Echoing Truth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5BIdol%5D">Guardian Idol</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrb%5D+%5Bof%5D+%5BDreams%5D">Orb of Dreams</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStar%5D+%5BCompass%5D">Star Compass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D">Talisman of Progress</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D">Pacifism</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudcrest%5D+%5BLake%5D">Cloudcrest Lake</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D">Coastal Tower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 It sure is a good thing there aren't any free spells or creatures that automatically generate mana in this set.
 
@@ -187,97 +149,60 @@ Want to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/
 
 [Tangleroot](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangleroot) allows you to wash blue mana into green mana by playing the Drake. [Tangleroot](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangleroot) plus [Mycosynth Lattice](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice) plus [Shrieking Drake](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrieking+Drake) allows you to go infinite. The Drake costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif), Tangleroot makes ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif), the Lattice says you can spend that ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to pay for the Drake. You can put a million ki counters on [Budoka Pupil](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Budoka+Pupil)—but since it only flips at the end of the turn, you still have to wait a turn before attacking with a 2,000,004/2,000,003 trampler. It's a weakness to be sure. On the other hand, a few million ki counters on Jaraku the Interloper is probably going to put a crimp in your opponent's style, unless he can dispatch it immediately.
 
-#### Shriek & Flip
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Budoka Pupil](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBudoka%5D+%5BPupil%5D) 4 [Callow Jushi](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallow%5D+%5BJushi%5D) 4 [Shrieking Drake](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrieking%5D+%5BDrake%5D) 
-
-##### Sorcery (9)
-
-4 [Glimpse of Nature](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bof%5D+%5BNature%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Relearn](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelearn%5D) 
-
-##### Instant (12)
-
-4 [Artificial Evolution](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificial%5D+%5BEvolution%5D) 2 [Mystical Tutor](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 2 [Worldly Tutor](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 
-
-##### Artifact (4)
-
-2 [Mycosynth Lattice](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BLattice%5D) 2 [Tangleroot](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangleroot%5D) 
-
-##### Land (23)
-
-6 [Island](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Forest](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [City of Brass](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Seat of the Synod](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Tree of Tales](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 1 [Tendo Ice Bridge](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 
-
-60 Cards 
-
-##### Blue (19)
-
-4 [Callow Jushi](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallow%5D+%5BJushi%5D) 4 [Shrieking Drake](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrieking%5D+%5BDrake%5D) 4 [Artificial Evolution](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificial%5D+%5BEvolution%5D) 2 [Mystical Tutor](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 1 [Relearn](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelearn%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Green (14)
-
-4 [Budoka Pupil](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBudoka%5D+%5BPupil%5D) 4 [Glimpse of Nature](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bof%5D+%5BNature%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 2 [Worldly Tutor](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 
-
-##### Colorless (27)
-
-6 [Island](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Forest](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [City of Brass](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Seat of the Synod](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Tree of Tales](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 1 [Tendo Ice Bridge](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 2 [Mycosynth Lattice](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BLattice%5D) 2 [Tangleroot](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangleroot%5D) 
-
-60 Cards 
-
-##### 1 (16)
-
-4 [Shrieking Drake](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrieking%5D+%5BDrake%5D) 4 [Artificial Evolution](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificial%5D+%5BEvolution%5D) 4 [Glimpse of Nature](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bof%5D+%5BNature%5D) 2 [Mystical Tutor](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 2 [Worldly Tutor](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 
-
-##### 3 (19)
-
-4 [Budoka Pupil](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBudoka%5D+%5BPupil%5D) 4 [Callow Jushi](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallow%5D+%5BJushi%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Relearn](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelearn%5D) 2 [Tangleroot](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangleroot%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### 6 (2)
-
-2 [Mycosynth Lattice](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BLattice%5D) 
-
-37 Cards 
-
-##### Common (24)
-
-6 [Island](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Forest](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Seat of the Synod](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Tree of Tales](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 4 [Shrieking Drake](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrieking%5D+%5BDrake%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Uncommon (13)
-
-4 [Budoka Pupil](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBudoka%5D+%5BPupil%5D) 4 [Callow Jushi](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallow%5D+%5BJushi%5D) 1 [Relearn](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelearn%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Rare (19)
-
-2 [City of Brass](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 1 [Tendo Ice Bridge](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 4 [Artificial Evolution](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificial%5D+%5BEvolution%5D) 4 [Glimpse of Nature](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bof%5D+%5BNature%5D) 2 [Tangleroot](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangleroot%5D) 2 [Worldly Tutor](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 
-
-##### Mythic (4)
-
-2 [Mycosynth Lattice](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BLattice%5D) 2 [Mystical Tutor](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20050127000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Budoka+Pupil)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tangleroot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seat+of+the+Synod)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Worldly+Tutor)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seat of the Synod";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tree of Tales";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Coast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Budoka Pupil";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Callow Jushi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shrieking Drake";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Artificial Evolution";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Glimpse of Nature";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mycosynth Lattice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mystical Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Relearn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Tangleroot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Worldly Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="shriek_amp_flip">
+<h2>Shriek &amp; Flip</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBudoka%5D+%5BPupil%5D">Budoka Pupil</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallow%5D+%5BJushi%5D">Callow Jushi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrieking%5D+%5BDrake%5D">Shrieking Drake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bof%5D+%5BNature%5D">Glimpse of Nature</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelearn%5D">Relearn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificial%5D+%5BEvolution%5D">Artificial Evolution</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D">Mystical Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D">Thirst for Knowledge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D">Worldly Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BLattice%5D">Mycosynth Lattice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangleroot%5D">Tangleroot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D">Seat of the Synod</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D">Tree of Tales</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Duct Ape
 
@@ -291,101 +216,52 @@ I have two words for you: [Rukh Egg](https://web.archive.org/web/20050127000000/
 
 How about naturally 0/0 creatures that come into play with counters? The Affinity deck is too fast to add a 5-mana 2/2 creature, but casual decks can combine Shirei with Arcbound creatures to good effect. [Karstoderm](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karstoderm) comes into play as a 4-mana 5/5; after it wastes away to nothing, Shirei restores it to full vigor. Triskelion can ping your opponent or his creatures twice each turn, then ping itself so it dies and comes back refreshed.
 
-#### The Weak Shall Inherit
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (35)
-
-2 [Birds of Paradise](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 2 [Cabal Trainee](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTrainee%5D) 2 [Carrion Feeder](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 3 [Desecration Elemental](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BElemental%5D) 2 [Festering Goblin](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 1 [Karstoderm](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarstoderm%5D) 1 [Pentavus](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 4 [Phyrexian Plaguelord](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 2 [Ravenous Rats](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 2 [Rukh Egg](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRukh%5D+%5BEgg%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Shirei, Shizo's Caretaker](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShirei,%5D+%5BShizo%5D+%5BCaretaker%5D) 1 [Summoner's Egg](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummoner%5D+%5BEgg%5D) 1 [Triskelion](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 4 [Wall of Mulch](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 
-
-##### Artifact (2)
-
-2 [Spawning Pit](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-##### Land (24)
-
-8 [Swamp](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Mountain](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Forest](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 
-
-61 Cards 
-
-##### Black (19)
-
-2 [Cabal Trainee](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTrainee%5D) 2 [Carrion Feeder](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 3 [Desecration Elemental](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BElemental%5D) 2 [Festering Goblin](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 4 [Phyrexian Plaguelord](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 2 [Ravenous Rats](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Shirei, Shizo's Caretaker](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShirei,%5D+%5BShizo%5D+%5BCaretaker%5D) 
-
-##### Red (2)
-
-2 [Rukh Egg](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRukh%5D+%5BEgg%5D) 
-
-##### Green (11)
-
-2 [Birds of Paradise](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 1 [Karstoderm](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarstoderm%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Wall of Mulch](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 
-
-##### Colorless (29)
-
-8 [Swamp](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Mountain](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Forest](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 1 [Pentavus](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 1 [Summoner's Egg](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummoner%5D+%5BEgg%5D) 1 [Triskelion](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 2 [Spawning Pit](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-61 Cards 
-
-##### 1 (8)
-
-2 [Birds of Paradise](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 2 [Cabal Trainee](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTrainee%5D) 2 [Carrion Feeder](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 2 [Festering Goblin](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 
-
-##### 2 (12)
-
-2 [Ravenous Rats](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Wall of Mulch](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 2 [Spawning Pit](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-##### 4 (7)
-
-3 [Desecration Elemental](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BElemental%5D) 1 [Karstoderm](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarstoderm%5D) 2 [Rukh Egg](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRukh%5D+%5BEgg%5D) 1 [Summoner's Egg](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummoner%5D+%5BEgg%5D) 
-
-##### 5 (8)
-
-4 [Phyrexian Plaguelord](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 4 [Shirei, Shizo's Caretaker](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShirei,%5D+%5BShizo%5D+%5BCaretaker%5D) 
-
-##### 6 (1)
-
-1 [Triskelion](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 
-
-##### 7 (1)
-
-1 [Pentavus](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 
-
-37 Cards 
-
-##### Common (28)
-
-8 [Swamp](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Mountain](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Forest](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Cabal Trainee](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTrainee%5D) 2 [Festering Goblin](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 2 [Ravenous Rats](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### Uncommon (11)
-
-2 [Mirrodin's Core](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 2 [Carrion Feeder](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 1 [Karstoderm](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarstoderm%5D) 4 [Wall of Mulch](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 2 [Spawning Pit](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-##### Rare (22)
-
-4 [Llanowar Wastes](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 2 [Birds of Paradise](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Desecration Elemental](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BElemental%5D) 1 [Pentavus](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 4 [Phyrexian Plaguelord](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 2 [Rukh Egg](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRukh%5D+%5BEgg%5D) 4 [Shirei, Shizo's Caretaker](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShirei,%5D+%5BShizo%5D+%5BCaretaker%5D) 1 [Summoner's Egg](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummoner%5D+%5BEgg%5D) 1 [Triskelion](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20050127000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desecration+Elemental)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rukh+Egg)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Festering+Goblin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Mulch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Mulch)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Trainee";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Carrion Feeder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Desecration Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Festering Goblin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Karstoderm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pentavus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Phyrexian Plaguelord";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Rukh Egg";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shirei, Shizo's Caretaker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Summoner's Egg";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Triskelion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Mulch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spawning Pit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="the_weak_shall_inherit">
+<h2>The Weak Shall Inherit</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (35)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTrainee%5D">Cabal Trainee</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D">Carrion Feeder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BElemental%5D">Desecration Elemental</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D">Festering Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarstoderm%5D">Karstoderm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D">Pentavus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D">Phyrexian Plaguelord</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRukh%5D+%5BEgg%5D">Rukh Egg</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShirei,%5D+%5BShizo%5D+%5BCaretaker%5D">Shirei, Shizo's Caretaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummoner%5D+%5BEgg%5D">Summoner's Egg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D">Triskelion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D">Wall of Mulch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D">Spawning Pit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Plaguelord is the secondary centerpiece of that deck. It often owns the board by itself, so it's sick when paired with Shirei. There's a whole Shirei-[Summoner's Egg](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Egg)-gigantic stuff deck out there; Gottlieb skipped it this time out but kept an Egg in there just for fun. The little creatures are… um… they're there to… heh, they're small. Wittle, tiny creatures. Hello, [Birds of Paradise](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)! Hel-looooo! They're not answering me. Birdie, birdie, birdie. Whoa. What's happening to me? I suddenly feel like watching NASCAR and buying lottery tickets. Aw, damn, it's a whole *Flowers for Algernon* thing! Blast you Gottlieb for making such a crappy smart ray! And blast you for being so predictable! Who didn't see this coming? Who? Whooo? Whooo-hoo-haaa-haaaaaaaa!
 

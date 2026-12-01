@@ -188,113 +188,57 @@ Turian: “I moved him up as time has gone on. While not a card for me (reminds 
 
 I'm with the readers here. [Draining Whelk](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk) has been a big hit for me. I can see where Mike is coming from, in that it's a very reactive card and won't necessarily get you out of a losing spot. On the other hand, anytime there's parity or you're even a little ahead, [Draining Whelk](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk) is a gigantic nail in their coffin. In other blocks I might lower the score slightly, but Whelk has a few extra benefits coming into *Time Spiral*. One is storage lands giving you a potential extra push in mana. The second is the suspend creatures giving you the information on when to tap out and when to keep your mana open to make a gigantic flier. And the final boon is the little common [Momentary Blink](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink). [Draining Whelk](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk) doesn't really need the extra help, but Whelk plus Blink can set up a devastating soft lock while your creatures deal plenty of damage. Which brings up the best *Time Spiral* deck I've drafted to date, this one from a side draft at PT – Kobe:
 
-#### Momentary Blink Shenanigans
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-2 [Thallid Shell-Dweller](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BShell-Dweller%5D) 2 [Mystic Snake](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 1 [Looter il-Kor](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 1 [Draining Whelk](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 2 [Durkwood Baloth](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDurkwood%5D+%5BBaloth%5D) 1 [Viscerid Deepwalker](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscerid%5D+%5BDeepwalker%5D) 1 [Errant Ephemeron](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrant%5D+%5BEphemeron%5D) 1 [Sporesower Thallid](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSporesower%5D+%5BThallid%5D) 1 [Thallid Germinator](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BGerminator%5D) 2 [Fathom Seer](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 1 [Brine Elemental](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 1 [Crookclaw Transmuter](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrookclaw%5D+%5BTransmuter%5D) 
-
-##### Sorcery (1)
-
-1 [Search for Tomorrow](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 
-
-##### Instant (6)
-
-2 [Momentary Blink](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 2 [Snapback](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 1 [Careful Consideration](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 1 [Might of Old Krosa](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOld%5D+%5BKrosa%5D) 
-
-##### Land (17)
-
-8 [Island](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Forest](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Saltcrusted Steppe](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltcrusted%5D+%5BSteppe%5D) 1 [Plains](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (2)
-
-2 [Momentary Blink](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 
-
-##### Blue (11)
-
-1 [Looter il-Kor](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 1 [Draining Whelk](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 1 [Viscerid Deepwalker](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscerid%5D+%5BDeepwalker%5D) 1 [Errant Ephemeron](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrant%5D+%5BEphemeron%5D) 2 [Fathom Seer](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 1 [Brine Elemental](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 1 [Crookclaw Transmuter](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrookclaw%5D+%5BTransmuter%5D) 2 [Snapback](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 1 [Careful Consideration](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### Green (8)
-
-2 [Thallid Shell-Dweller](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BShell-Dweller%5D) 2 [Durkwood Baloth](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDurkwood%5D+%5BBaloth%5D) 1 [Sporesower Thallid](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSporesower%5D+%5BThallid%5D) 1 [Thallid Germinator](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BGerminator%5D) 1 [Search for Tomorrow](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 1 [Might of Old Krosa](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOld%5D+%5BKrosa%5D) 
-
-##### Multi colored (2)
-
-2 [Mystic Snake](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 
-
-##### Colorless (17)
-
-8 [Island](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Forest](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Saltcrusted Steppe](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltcrusted%5D+%5BSteppe%5D) 1 [Plains](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Might of Old Krosa](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOld%5D+%5BKrosa%5D) 
-
-##### 2 (9)
-
-2 [Thallid Shell-Dweller](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BShell-Dweller%5D) 1 [Looter il-Kor](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 2 [Fathom Seer](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 2 [Momentary Blink](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 2 [Snapback](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 
-
-##### 3 (2)
-
-1 [Thallid Germinator](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BGerminator%5D) 1 [Search for Tomorrow](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 
-
-##### 4 (5)
-
-2 [Mystic Snake](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 1 [Sporesower Thallid](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSporesower%5D+%5BThallid%5D) 1 [Crookclaw Transmuter](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrookclaw%5D+%5BTransmuter%5D) 1 [Careful Consideration](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### 5 (1)
-
-1 [Viscerid Deepwalker](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscerid%5D+%5BDeepwalker%5D) 
-
-##### 6 (4)
-
-1 [Draining Whelk](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 2 [Durkwood Baloth](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDurkwood%5D+%5BBaloth%5D) 1 [Brine Elemental](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 
-
-##### 7 (1)
-
-1 [Errant Ephemeron](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrant%5D+%5BEphemeron%5D) 
-
-23 Cards 
-
-##### Common (32)
-
-8 [Island](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Forest](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Plains](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Thallid Shell-Dweller](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BShell-Dweller%5D) 1 [Looter il-Kor](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 2 [Durkwood Baloth](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDurkwood%5D+%5BBaloth%5D) 1 [Viscerid Deepwalker](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscerid%5D+%5BDeepwalker%5D) 1 [Errant Ephemeron](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrant%5D+%5BEphemeron%5D) 1 [Thallid Germinator](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BGerminator%5D) 2 [Fathom Seer](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 1 [Crookclaw Transmuter](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrookclaw%5D+%5BTransmuter%5D) 2 [Momentary Blink](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 1 [Search for Tomorrow](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 2 [Snapback](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 
-
-##### Uncommon (5)
-
-1 [Saltcrusted Steppe](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltcrusted%5D+%5BSteppe%5D) 1 [Sporesower Thallid](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSporesower%5D+%5BThallid%5D) 1 [Brine Elemental](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 1 [Careful Consideration](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 1 [Might of Old Krosa](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOld%5D+%5BKrosa%5D) 
-
-##### Rare (3)
-
-2 [Mystic Snake](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 1 [Draining Whelk](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20061212000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fathom+Seer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Momentary+Blink)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Saltcrusted Steppe";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Thallid Shell-Dweller";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mystic Snake";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Looter il-Kor";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Draining Whelk";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Durkwood Baloth";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Viscerid Deepwalker";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Errant Ephemeron";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sporesower Thallid";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Thallid Germinator";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fathom Seer";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Brine Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Crookclaw Transmuter";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Momentary Blink";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Search for Tomorrow";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Snapback";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Careful Consideration";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Might of Old Krosa";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="momentary_blink_shenanigans">
+<h2>Momentary Blink Shenanigans</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BShell-Dweller%5D">Thallid Shell-Dweller</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D">Mystic Snake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D">Looter il-Kor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D">Draining Whelk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDurkwood%5D+%5BBaloth%5D">Durkwood Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscerid%5D+%5BDeepwalker%5D">Viscerid Deepwalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrant%5D+%5BEphemeron%5D">Errant Ephemeron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSporesower%5D+%5BThallid%5D">Sporesower Thallid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BGerminator%5D">Thallid Germinator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D">Fathom Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D">Brine Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrookclaw%5D+%5BTransmuter%5D">Crookclaw Transmuter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D">Search for Tomorrow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D">Momentary Blink</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D">Snapback</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D">Careful Consideration</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOld%5D+%5BKrosa%5D">Might of Old Krosa</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaltcrusted%5D+%5BSteppe%5D">Saltcrusted Steppe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 If you manage to draft two [Mystic Snake](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) and a [Draining Whelk](https://web.archive.org/web/20061212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk), I recommend something similar. Wow, did this deck hum.
 

@@ -70,97 +70,57 @@ render_recovery:
 ---
 Welcome back! [Last week's article](/en/articles/intotheaether/2004/11-23-way-of-intotheaether) had a nice response, so let's keep at it. How did those recent changes I made to the Way of the Warrior preconstructed deck pan out? Let's peek in on a few games with this decklist:
 
-#### Way of the Warrior v.1.2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Devoted Retainer](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 4 [Samurai of the Pale Curtain](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamurai%5D+%5Bof%5D+%5Bthe%5D+%5BPale%5D+%5BCurtain%5D) 4 [Kitsune Blademaster](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 4 [Mothrider Samurai](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 3 [Konda's Hatamoto](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 3 [Nagao, Bound by Honor](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D) 1 [Takeno, Samurai General](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D) 
-
-##### Instant (7)
-
-2 [Reciprocate](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReciprocate%5D) 2 [Call to Glory](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D) 1 [Blessed Breath](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 1 [Candles' Glow](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 1 [Otherworldly Journey](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 
-
-##### Artifact (2)
-
-2 [No-Dachi](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo-Dachi%5D) 
-
-##### Enchantment (4)
-
-2 [Indomitable Will](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndomitable%5D+%5BWill%5D) 2 [Cage of Hands](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 
-
-##### Land (24)
-
-24 [Plains](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (34)
-
-4 [Devoted Retainer](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 4 [Samurai of the Pale Curtain](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamurai%5D+%5Bof%5D+%5Bthe%5D+%5BPale%5D+%5BCurtain%5D) 4 [Kitsune Blademaster](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 4 [Mothrider Samurai](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 3 [Konda's Hatamoto](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 3 [Nagao, Bound by Honor](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D) 1 [Takeno, Samurai General](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D) 2 [Reciprocate](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReciprocate%5D) 2 [Call to Glory](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D) 2 [Indomitable Will](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndomitable%5D+%5BWill%5D) 2 [Cage of Hands](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 1 [Blessed Breath](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 1 [Candles' Glow](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 1 [Otherworldly Journey](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 
-
-##### Colorless (26)
-
-24 [Plains](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [No-Dachi](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo-Dachi%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Devoted Retainer](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 2 [Reciprocate](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReciprocate%5D) 1 [Blessed Breath](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 
-
-##### 2 (15)
-
-4 [Samurai of the Pale Curtain](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamurai%5D+%5Bof%5D+%5Bthe%5D+%5BPale%5D+%5BCurtain%5D) 3 [Konda's Hatamoto](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 2 [No-Dachi](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo-Dachi%5D) 2 [Call to Glory](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D) 2 [Indomitable Will](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndomitable%5D+%5BWill%5D) 1 [Candles' Glow](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 1 [Otherworldly Journey](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 
-
-##### 3 (6)
-
-4 [Kitsune Blademaster](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 2 [Cage of Hands](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 
-
-##### 4 (7)
-
-4 [Mothrider Samurai](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 3 [Nagao, Bound by Honor](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D) 
-
-##### 6 (1)
-
-1 [Takeno, Samurai General](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D) 
-
-36 Cards 
-
-##### Common (44)
-
-24 [Plains](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Devoted Retainer](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 4 [Kitsune Blademaster](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 4 [Mothrider Samurai](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 2 [Call to Glory](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D) 2 [Indomitable Will](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndomitable%5D+%5BWill%5D) 2 [Cage of Hands](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 1 [Blessed Breath](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 1 [Otherworldly Journey](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 
-
-##### Uncommon (15)
-
-4 [Samurai of the Pale Curtain](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamurai%5D+%5Bof%5D+%5Bthe%5D+%5BPale%5D+%5BCurtain%5D) 3 [Konda's Hatamoto](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 3 [Nagao, Bound by Honor](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D) 2 [Reciprocate](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReciprocate%5D) 2 [No-Dachi](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo-Dachi%5D) 1 [Candles' Glow](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 
-
-##### Rare (1)
-
-1 [Takeno, Samurai General](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20041130000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devoted+Retainer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Samurai+of+the+Pale+Curtain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=No-Dachi)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitsune+Blademaster)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Devoted Retainer";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Samurai of the Pale Curtain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kitsune Blademaster";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mothrider Samurai";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Konda's Hatamoto";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Nagao, Bound by Honor";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Takeno, Samurai General";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Reciprocate";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"No-Dachi";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Call to Glory";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Indomitable Will";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cage of Hands";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blessed Breath";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Candles' Glow";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Otherworldly Journey";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="way_of_the_warrior_v">
+<h2>Way of the Warrior v.1.2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D">Devoted Retainer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamurai%5D+%5Bof%5D+%5Bthe%5D+%5BPale%5D+%5BCurtain%5D">Samurai of the Pale Curtain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D">Kitsune Blademaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D">Mothrider Samurai</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D">Konda's Hatamoto</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D">Nagao, Bound by Honor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D">Takeno, Samurai General</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReciprocate%5D">Reciprocate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D">Call to Glory</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D">Blessed Breath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D">Candles' Glow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D">Otherworldly Journey</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo-Dachi%5D">No-Dachi</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndomitable%5D+%5BWill%5D">Indomitable Will</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D">Cage of Hands</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 *Game 12: Black/Blue/Green Spirits*
 
@@ -222,93 +182,52 @@ What's this? Samurai working in cahoots with the spirit world? Theme purists wil
 
 The deck now looks thusly:
 
-#### Way of the Warrior v.1.3
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Devoted Retainer](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 4 [Samurai of the Pale Curtain](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamurai%5D+%5Bof%5D+%5Bthe%5D+%5BPale%5D+%5BCurtain%5D) 4 [Kitsune Blademaster](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 4 [Mothrider Samurai](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 3 [Kami of Ancient Law](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 3 [Konda's Hatamoto](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 3 [Nagao, Bound by Honor](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D) 1 [Sensei Golden-Tail](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 1 [Takeno, Samurai General](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D) 
-
-##### Instant (8)
-
-3 [Call to Glory](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D) 2 [Reciprocate](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReciprocate%5D) 1 [Blessed Breath](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 1 [Candles' Glow](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 1 [Otherworldly Journey](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 
-
-##### Enchantment (2)
-
-2 [Cage of Hands](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 
-
-##### Land (23)
-
-23 [Plains](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (37)
-
-4 [Devoted Retainer](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 4 [Samurai of the Pale Curtain](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamurai%5D+%5Bof%5D+%5Bthe%5D+%5BPale%5D+%5BCurtain%5D) 4 [Kitsune Blademaster](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 4 [Mothrider Samurai](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 3 [Kami of Ancient Law](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 3 [Konda's Hatamoto](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 3 [Nagao, Bound by Honor](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D) 1 [Sensei Golden-Tail](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 1 [Takeno, Samurai General](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D) 3 [Call to Glory](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D) 2 [Reciprocate](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReciprocate%5D) 2 [Cage of Hands](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 1 [Blessed Breath](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 1 [Candles' Glow](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 1 [Otherworldly Journey](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 
-
-##### Colorless (23)
-
-23 [Plains](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Devoted Retainer](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 2 [Reciprocate](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReciprocate%5D) 1 [Blessed Breath](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 
-
-##### 2 (16)
-
-4 [Samurai of the Pale Curtain](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamurai%5D+%5Bof%5D+%5Bthe%5D+%5BPale%5D+%5BCurtain%5D) 3 [Kami of Ancient Law](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 3 [Konda's Hatamoto](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 1 [Sensei Golden-Tail](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 3 [Call to Glory](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D) 1 [Candles' Glow](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 1 [Otherworldly Journey](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 
-
-##### 3 (6)
-
-4 [Kitsune Blademaster](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 2 [Cage of Hands](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 
-
-##### 4 (7)
-
-4 [Mothrider Samurai](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 3 [Nagao, Bound by Honor](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D) 
-
-##### 6 (1)
-
-1 [Takeno, Samurai General](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D) 
-
-37 Cards 
-
-##### Common (45)
-
-23 [Plains](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Devoted Retainer](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 4 [Kitsune Blademaster](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 4 [Mothrider Samurai](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 3 [Kami of Ancient Law](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 3 [Call to Glory](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D) 2 [Cage of Hands](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 1 [Blessed Breath](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 1 [Otherworldly Journey](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 
-
-##### Uncommon (13)
-
-4 [Samurai of the Pale Curtain](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamurai%5D+%5Bof%5D+%5Bthe%5D+%5BPale%5D+%5BCurtain%5D) 3 [Konda's Hatamoto](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 3 [Nagao, Bound by Honor](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D) 2 [Reciprocate](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReciprocate%5D) 1 [Candles' Glow](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 
-
-##### Rare (2)
-
-1 [Sensei Golden-Tail](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 1 [Takeno, Samurai General](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20041130000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Konda%27s+Hatamoto)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Samurai+of+the+Pale+Curtain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitsune+Blademaster)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cage+of+Hands)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devoted+Retainer)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"23";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Devoted Retainer";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Samurai of the Pale Curtain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kitsune Blademaster";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mothrider Samurai";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kami of Ancient Law";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Konda's Hatamoto";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Nagao, Bound by Honor";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sensei Golden-Tail";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Takeno, Samurai General";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Call to Glory";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Reciprocate";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cage of Hands";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blessed Breath";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Candles' Glow";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Otherworldly Journey";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="way_of_the_warrior_v">
+<h2>Way of the Warrior v.1.3</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D">Devoted Retainer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamurai%5D+%5Bof%5D+%5Bthe%5D+%5BPale%5D+%5BCurtain%5D">Samurai of the Pale Curtain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D">Kitsune Blademaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D">Mothrider Samurai</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D">Kami of Ancient Law</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D">Konda's Hatamoto</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D">Nagao, Bound by Honor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D">Sensei Golden-Tail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D">Takeno, Samurai General</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D">Call to Glory</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReciprocate%5D">Reciprocate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D">Blessed Breath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D">Candles' Glow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D">Otherworldly Journey</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D">Cage of Hands</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 To be perfectly honest, I'm getting a little anxious about the percentage of tricks in the deck. The creature base looks solid enough, but I worry that the deck won't be interesting for me to play with a bunch of bushido creatures and not much else. Keep in mind that this is my pet deck, and pet decks often need to do wacky things to satisfy their master. More thoughts on the “fun factor” after a few more games.
 
@@ -376,89 +295,45 @@ I now have five legendary Samurai in the deck, which is surely enough to justify
 
 After those five card-swaps, my Samurai deck looks like this:
 
-#### Way of the Warrior v.1.4
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Devoted Retainer](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 4 [Samurai of the Pale Curtain](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamurai%5D+%5Bof%5D+%5Bthe%5D+%5BPale%5D+%5BCurtain%5D) 4 [Kitsune Blademaster](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 4 [Mothrider Samurai](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 3 [Kami of Ancient Law](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 3 [Konda's Hatamoto](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 3 [Nagao, Bound by Honor](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D) 1 [Sensei Golden-Tail](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 1 [Takeno, Samurai General](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D) 
-
-##### Instant (10)
-
-4 [Blessed Breath](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 3 [Reciprocate](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReciprocate%5D) 3 [Call to Glory](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D) 
-
-##### Land (23)
-
-1 [Eiganjo Castle](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo%5D+%5BCastle%5D) 22 [Plains](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (37)
-
-4 [Devoted Retainer](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 4 [Samurai of the Pale Curtain](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamurai%5D+%5Bof%5D+%5Bthe%5D+%5BPale%5D+%5BCurtain%5D) 4 [Kitsune Blademaster](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 4 [Mothrider Samurai](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 3 [Kami of Ancient Law](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 3 [Konda's Hatamoto](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 3 [Nagao, Bound by Honor](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D) 1 [Sensei Golden-Tail](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 1 [Takeno, Samurai General](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D) 4 [Blessed Breath](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 3 [Reciprocate](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReciprocate%5D) 3 [Call to Glory](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D) 
-
-##### Colorless (23)
-
-1 [Eiganjo Castle](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo%5D+%5BCastle%5D) 22 [Plains](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-4 [Devoted Retainer](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 4 [Blessed Breath](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 3 [Reciprocate](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReciprocate%5D) 
-
-##### 2 (14)
-
-4 [Samurai of the Pale Curtain](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamurai%5D+%5Bof%5D+%5Bthe%5D+%5BPale%5D+%5BCurtain%5D) 3 [Kami of Ancient Law](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 3 [Konda's Hatamoto](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 1 [Sensei Golden-Tail](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 3 [Call to Glory](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D) 
-
-##### 3 (4)
-
-4 [Kitsune Blademaster](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 
-
-##### 4 (7)
-
-4 [Mothrider Samurai](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 3 [Nagao, Bound by Honor](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D) 
-
-##### 6 (1)
-
-1 [Takeno, Samurai General](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D) 
-
-37 Cards 
-
-##### Common (44)
-
-22 [Plains](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Devoted Retainer](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 4 [Kitsune Blademaster](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 4 [Mothrider Samurai](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 3 [Kami of Ancient Law](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 4 [Blessed Breath](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D) 3 [Call to Glory](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D) 
-
-##### Uncommon (13)
-
-4 [Samurai of the Pale Curtain](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamurai%5D+%5Bof%5D+%5Bthe%5D+%5BPale%5D+%5BCurtain%5D) 3 [Konda's Hatamoto](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 3 [Nagao, Bound by Honor](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D) 3 [Reciprocate](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReciprocate%5D) 
-
-##### Rare (3)
-
-1 [Eiganjo Castle](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo%5D+%5BCastle%5D) 1 [Sensei Golden-Tail](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 1 [Takeno, Samurai General](https://web.archive.org/web/20041130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eiganjo+Castle)
-
-[Deal Another Hand](https://web.archive.org/web/20041130000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitsune+Blademaster)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blessed+Breath)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devoted+Retainer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mothrider+Samurai)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Eiganjo Castle";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Devoted Retainer";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Samurai of the Pale Curtain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kitsune Blademaster";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mothrider Samurai";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kami of Ancient Law";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Konda's Hatamoto";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Nagao, Bound by Honor";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sensei Golden-Tail";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Takeno, Samurai General";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blessed Breath";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Reciprocate";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Call to Glory";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="way_of_the_warrior_v">
+<h2>Way of the Warrior v.1.4</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D">Devoted Retainer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamurai%5D+%5Bof%5D+%5Bthe%5D+%5BPale%5D+%5BCurtain%5D">Samurai of the Pale Curtain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D">Kitsune Blademaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D">Mothrider Samurai</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D">Kami of Ancient Law</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D">Konda's Hatamoto</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNagao,%5D+%5BBound%5D+%5Bby%5D+%5BHonor%5D">Nagao, Bound by Honor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D">Sensei Golden-Tail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakeno,%5D+%5BSamurai%5D+%5BGeneral%5D">Takeno, Samurai General</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BBreath%5D">Blessed Breath</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReciprocate%5D">Reciprocate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BGlory%5D">Call to Glory</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo%5D+%5BCastle%5D">Eiganjo Castle</a></li>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I'll post a few more games before my thoughts on what happens next week. Suffice it to say, I'm feeling at a bit of a crossroads right now.
 

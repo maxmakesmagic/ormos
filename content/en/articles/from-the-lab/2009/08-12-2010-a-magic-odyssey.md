@@ -139,95 +139,45 @@ Since lots of Wolf tokens is the goal here, two *Shadowmoor* cards can help out.
 
 It's a shame there are no actual Wolf creatures in Standard, so I'll have to make do with the annoyingly mind-slipping Changelings. [Woodland Changeling](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Changeling) and [Chameleon Colossus](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus) seem good at crying ... er, playing Wolf.
 
-#### Minnesota Masters
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-3 [Rhys the Redeemed](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 4 [Llanowar Elves](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Wolf-Skull Shaman](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolf-Skull%5D+%5BShaman%5D) 4 [Woodland Changeling](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 4 [Elvish Visionary](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 3 [Elvish Harbinger](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 2 [Elvish Archdruid](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 4 [Master of the Wild Hunt](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D+%5BHunt%5D) 3 [Wren's Run Packmaster](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 1 [Chameleon Colossus](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 
-
-##### Sorcery (4)
-
-2 [Howl of the Night Pack](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowl%5D+%5Bof%5D+%5Bthe%5D+%5BNight%5D+%5BPack%5D) 2 [Nature's Spiral](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BSpiral%5D) 
-
-##### Land (24)
-
-20 [Forest](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mutavault](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 
-
-60 Cards 
-
-##### Green (33)
-
-4 [Llanowar Elves](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Wolf-Skull Shaman](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolf-Skull%5D+%5BShaman%5D) 4 [Woodland Changeling](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 4 [Elvish Visionary](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 3 [Elvish Harbinger](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 2 [Elvish Archdruid](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 4 [Master of the Wild Hunt](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D+%5BHunt%5D) 3 [Wren's Run Packmaster](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 1 [Chameleon Colossus](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 2 [Howl of the Night Pack](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowl%5D+%5Bof%5D+%5Bthe%5D+%5BNight%5D+%5BPack%5D) 2 [Nature's Spiral](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BSpiral%5D) 
-
-##### Multi colored (3)
-
-3 [Rhys the Redeemed](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 
-
-##### Colorless (24)
-
-20 [Forest](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mutavault](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-3 [Rhys the Redeemed](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 4 [Llanowar Elves](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 
-
-##### 2 (14)
-
-4 [Wolf-Skull Shaman](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolf-Skull%5D+%5BShaman%5D) 4 [Woodland Changeling](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 4 [Elvish Visionary](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 2 [Nature's Spiral](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BSpiral%5D) 
-
-##### 3 (5)
-
-3 [Elvish Harbinger](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 2 [Elvish Archdruid](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 
-
-##### 4 (8)
-
-4 [Master of the Wild Hunt](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D+%5BHunt%5D) 3 [Wren's Run Packmaster](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 1 [Chameleon Colossus](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 
-
-##### 7 (2)
-
-2 [Howl of the Night Pack](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowl%5D+%5Bof%5D+%5Bthe%5D+%5BNight%5D+%5BPack%5D) 
-
-36 Cards 
-
-##### Common (32)
-
-20 [Forest](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Woodland Changeling](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 4 [Elvish Visionary](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 
-
-##### Uncommon (11)
-
-4 [Wolf-Skull Shaman](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolf-Skull%5D+%5BShaman%5D) 3 [Elvish Harbinger](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 2 [Howl of the Night Pack](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowl%5D+%5Bof%5D+%5Bthe%5D+%5BNight%5D+%5BPack%5D) 2 [Nature's Spiral](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BSpiral%5D) 
-
-##### Rare (13)
-
-4 [Mutavault](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 3 [Rhys the Redeemed](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 2 [Elvish Archdruid](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 3 [Wren's Run Packmaster](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 1 [Chameleon Colossus](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 
-
-##### Mythic (4)
-
-4 [Master of the Wild Hunt](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D+%5BHunt%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20090812000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wolf-Skull+Shaman)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wolf-Skull+Shaman)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rhys+the+Redeemed)
+<section class="archive-deck" data-deck id="minnesota_masters">
+<h2>Minnesota Masters</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D">Rhys the Redeemed</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolf-Skull%5D+%5BShaman%5D">Wolf-Skull Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D">Woodland Changeling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D">Elvish Visionary</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D">Elvish Harbinger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D">Elvish Archdruid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D+%5BHunt%5D">Master of the Wild Hunt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D">Wren's Run Packmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D">Chameleon Colossus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowl%5D+%5Bof%5D+%5Bthe%5D+%5BNight%5D+%5BPack%5D">Howl of the Night Pack</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BSpiral%5D">Nature's Spiral</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D">Mutavault</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -259,107 +209,54 @@ To answer burn on [Sunscape Apprentice](https://web.archive.org/web/200908120000
 
 It gets tricky when your opponent wises up and stops playing spells. When that happens, you'll be forced to draw your [Mystic Snake](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake). Unless, of course, you have a [Words of Wilding](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Words+of+Wilding) in play. Not only does the *Onslaught* enchantment keep your Snake ready for Lurking, but it steadily creates a winning swarm of Bear tokens.
 
-#### Quirky Lurking
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Sunscape Apprentice](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscape%5D+%5BApprentice%5D) 4 [Mystic Snake](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 4 [Noble Hierarch](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BHierarch%5D) 3 [Nulltread Gargantuan](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNulltread%5D+%5BGargantuan%5D) 2 [Venser, Shaper Savant](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D) 
-
-##### Instant (13)
-
-2 [Congregation at Dawn](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 4 [Brainstorm](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 3 [Momentary Blink](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 4 [Remand](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### Enchantment (8)
-
-2 [Arcane Laboratory](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BLaboratory%5D) 4 [Lurking Predators](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BPredators%5D) 2 [Words of Wilding](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWilding%5D) 
-
-##### Land (22)
-
-2 [Windswept Heath](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 2 [Flooded Strand](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Seaside Citadel](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 2 [Plains](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### White (7)
-
-4 [Sunscape Apprentice](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscape%5D+%5BApprentice%5D) 3 [Momentary Blink](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 
-
-##### Blue (12)
-
-2 [Venser, Shaper Savant](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D) 2 [Arcane Laboratory](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BLaboratory%5D) 4 [Brainstorm](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Remand](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### Green (10)
-
-4 [Noble Hierarch](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BHierarch%5D) 4 [Lurking Predators](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BPredators%5D) 2 [Words of Wilding](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWilding%5D) 
-
-##### Multi colored (9)
-
-4 [Mystic Snake](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 3 [Nulltread Gargantuan](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNulltread%5D+%5BGargantuan%5D) 2 [Congregation at Dawn](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 
-
-##### Colorless (22)
-
-2 [Windswept Heath](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 2 [Flooded Strand](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Seaside Citadel](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 2 [Plains](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Sunscape Apprentice](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscape%5D+%5BApprentice%5D) 4 [Noble Hierarch](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BHierarch%5D) 4 [Brainstorm](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 
-
-##### 2 (7)
-
-3 [Momentary Blink](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 4 [Remand](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### 3 (9)
-
-3 [Nulltread Gargantuan](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNulltread%5D+%5BGargantuan%5D) 2 [Arcane Laboratory](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BLaboratory%5D) 2 [Congregation at Dawn](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 2 [Words of Wilding](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWilding%5D) 
-
-##### 4 (6)
-
-4 [Mystic Snake](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 2 [Venser, Shaper Savant](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D) 
-
-##### 6 (4)
-
-4 [Lurking Predators](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BPredators%5D) 
-
-38 Cards 
-
-##### Common (25)
-
-2 [Plains](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Sunscape Apprentice](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscape%5D+%5BApprentice%5D) 4 [Brainstorm](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 3 [Momentary Blink](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 
-
-##### Uncommon (15)
-
-4 [Seaside Citadel](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 3 [Nulltread Gargantuan](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNulltread%5D+%5BGargantuan%5D) 2 [Arcane Laboratory](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BLaboratory%5D) 2 [Congregation at Dawn](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 4 [Remand](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### Rare (16)
-
-4 [Mystic Snake](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 4 [Noble Hierarch](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BHierarch%5D) 2 [Venser, Shaper Savant](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D) 4 [Lurking Predators](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BPredators%5D) 2 [Words of Wilding](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWilding%5D) 
-
-##### Mythic (4)
-
-2 [Windswept Heath](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 2 [Flooded Strand](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
-
-[Deal Another Hand](https://web.archive.org/web/20090812000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Momentary+Blink)
+<section class="archive-deck" data-deck id="quirky_lurking">
+<h2>Quirky Lurking</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscape%5D+%5BApprentice%5D">Sunscape Apprentice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D">Mystic Snake</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BHierarch%5D">Noble Hierarch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNulltread%5D+%5BGargantuan%5D">Nulltread Gargantuan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D">Venser, Shaper Savant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D">Congregation at Dawn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D">Momentary Blink</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D">Remand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BLaboratory%5D">Arcane Laboratory</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BPredators%5D">Lurking Predators</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWilding%5D">Words of Wilding</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D">Seaside Citadel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -395,103 +292,52 @@ Now that we're firmly in blue, let's use a new ***Magic** 2010* card that Doug a
 
 Hmm .... drawing cards, protecting growing threats, +1/+1 counters, green and blue ... nope, I got noth-[LORESCALE COATL](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=LORESCALE+COATL)-ing. Nope. Not a thing.
 
-#### Proper Hydration
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-1 [Experiment Kraj](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BKraj%5D) 2 [Alluring Siren](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlluring%5D+%5BSiren%5D) 4 [Sage of Fables](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 4 [Simic Guildmage](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Lorescale Coatl](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLorescale%5D+%5BCoatl%5D) 3 [Novijen Sages](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNovijen%5D+%5BSages%5D) 3 [Plaxcaster Frogling](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxcaster%5D+%5BFrogling%5D) 4 [Protean Hydra](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProtean%5D+%5BHydra%5D) 2 [Gilder Bairn](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilder%5D+%5BBairn%5D) 
-
-##### Sorcery (4)
-
-4 [Rampant Growth](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### Enchantment (5)
-
-1 [Doubling Season](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 4 [Utopia Vow](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BVow%5D) 
-
-##### Land (24)
-
-4 [Breeding Pool](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Novijen, Heart of Progress](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNovijen,%5D+%5BHeart%5D+%5Bof%5D+%5BProgress%5D) 10 [Forest](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Island](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (9)
-
-2 [Alluring Siren](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlluring%5D+%5BSiren%5D) 4 [Sage of Fables](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 3 [Novijen Sages](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNovijen%5D+%5BSages%5D) 
-
-##### Green (13)
-
-4 [Protean Hydra](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProtean%5D+%5BHydra%5D) 1 [Doubling Season](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 4 [Utopia Vow](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BVow%5D) 4 [Rampant Growth](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### Multi colored (14)
-
-1 [Experiment Kraj](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BKraj%5D) 4 [Simic Guildmage](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Lorescale Coatl](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLorescale%5D+%5BCoatl%5D) 3 [Plaxcaster Frogling](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxcaster%5D+%5BFrogling%5D) 2 [Gilder Bairn](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilder%5D+%5BBairn%5D) 
-
-##### Colorless (24)
-
-4 [Breeding Pool](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Novijen, Heart of Progress](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNovijen,%5D+%5BHeart%5D+%5Bof%5D+%5BProgress%5D) 10 [Forest](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Island](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Protean Hydra](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProtean%5D+%5BHydra%5D) 
-
-##### 2 (14)
-
-2 [Alluring Siren](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlluring%5D+%5BSiren%5D) 4 [Simic Guildmage](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Utopia Vow](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BVow%5D) 4 [Rampant Growth](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### 3 (13)
-
-4 [Sage of Fables](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 4 [Lorescale Coatl](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLorescale%5D+%5BCoatl%5D) 3 [Plaxcaster Frogling](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxcaster%5D+%5BFrogling%5D) 2 [Gilder Bairn](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilder%5D+%5BBairn%5D) 
-
-##### 5 (1)
-
-1 [Doubling Season](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-##### 6 (4)
-
-1 [Experiment Kraj](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BKraj%5D) 3 [Novijen Sages](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNovijen%5D+%5BSages%5D) 
-
-36 Cards 
-
-##### Common (27)
-
-10 [Forest](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Island](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Utopia Vow](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BVow%5D) 4 [Rampant Growth](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### Uncommon (23)
-
-1 [Novijen, Heart of Progress](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNovijen,%5D+%5BHeart%5D+%5Bof%5D+%5BProgress%5D) 2 [Alluring Siren](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlluring%5D+%5BSiren%5D) 4 [Sage of Fables](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D) 4 [Simic Guildmage](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Lorescale Coatl](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLorescale%5D+%5BCoatl%5D) 3 [Novijen Sages](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNovijen%5D+%5BSages%5D) 3 [Plaxcaster Frogling](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxcaster%5D+%5BFrogling%5D) 2 [Gilder Bairn](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilder%5D+%5BBairn%5D) 
-
-##### Rare (2)
-
-1 [Experiment Kraj](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BKraj%5D) 1 [Doubling Season](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-##### Mythic (8)
-
-4 [Breeding Pool](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Protean Hydra](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProtean%5D+%5BHydra%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-
-[Deal Another Hand](https://web.archive.org/web/20090812000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gilder+Bairn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Novijen+Sages)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Guildmage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lorescale+Coatl)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Novijen+Sages)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="proper_hydration">
+<h2>Proper Hydration</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BKraj%5D">Experiment Kraj</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlluring%5D+%5BSiren%5D">Alluring Siren</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BFables%5D">Sage of Fables</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D">Simic Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLorescale%5D+%5BCoatl%5D">Lorescale Coatl</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNovijen%5D+%5BSages%5D">Novijen Sages</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxcaster%5D+%5BFrogling%5D">Plaxcaster Frogling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProtean%5D+%5BHydra%5D">Protean Hydra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilder%5D+%5BBairn%5D">Gilder Bairn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D">Doubling Season</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BVow%5D">Utopia Vow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNovijen,%5D+%5BHeart%5D+%5Bof%5D+%5BProgress%5D">Novijen, Heart of Progress</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

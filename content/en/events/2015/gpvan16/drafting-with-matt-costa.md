@@ -85,116 +85,76 @@ Matt looked pretty happy with his deck and when asked what his best cards were, 
 
 Matt went 2-1 with his draft deck. While a 3-0 would have been ideal, his 2-1 put him at a 9-3 record and still in the running for his Pro Tour invite. Matt needs a 3-0 in Draft 2 and feels he can get there after playing these three rounds and learning the format a bit more. “The deck was good, pilot was bad,” he joked. “I'll do better in the next draft.”
 
-#### Matt Costa - Grand Prix Vancouver Draft 1
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Grove Rumbler](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5BRumbler%5D) 1 [Omnath, Locus of Rage](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmnath,%5D+%5BLocus%5D+%5Bof%5D+%5BRage%5D) 1 [Akoum Hellkite](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BHellkite%5D) 1 [Territorial Baloth](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerritorial%5D+%5BBaloth%5D) 1 [Cinder Hellion](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BHellion%5D) 1 [Maw of Kozilek](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaw%5D+%5Bof%5D+%5BKozilek%5D) 1 [Zada's Commando](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada%5D+%5BCommando%5D) 1 [Relentless Hunter](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BHunter%5D) 2 [Hedron Crawler](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrawler%5D) 1 [Stalking Drone](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BDrone%5D) 2 [Seed Guardian](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeed%5D+%5BGuardian%5D) 2 [Scion Summoner](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5BSummoner%5D) 2 [Netcaster Spider](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetcaster%5D+%5BSpider%5D) 1 [Loam Larva](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoam%5D+%5BLarva%5D) 
-
-##### Sorcery (1)
-
-1 [Coastal Discovery](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BDiscovery%5D) 
-
-##### Instant (3)
-
-1 [Infuse with the Elements](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfuse%5D+%5Bwith%5D+%5Bthe%5D+%5BElements%5D) 2 [Unnatural Aggression](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BAggression%5D) 
-
-##### Land (18)
-
-7 [Forest](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Evolving Wilds](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Holdout Settlement](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoldout%5D+%5BSettlement%5D) 1 [Timber Gorge](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BGorge%5D) 1 [Unknown Shores](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnknown%5D+%5BShores%5D) 1 [Wandering Fumarole](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D) 
-
-40 Cards 
-
-##### Sideboard (14)
-
-1 [Netcaster Spider](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetcaster%5D+%5BSpider%5D) 1 [Cinder Barrens](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BBarrens%5D) 2 [Mighty Leap](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 3 [Kozilek's Pathfinder](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPathfinder%5D) 1 [Joraga Auxiliary](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BAuxiliary%5D) 1 [Gladehart Cavalry](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGladehart%5D+%5BCavalry%5D) 1 [Noyan Dar, Roil Shaper](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoyan%5D+%5BDar,%5D+%5BRoil%5D+%5BShaper%5D) 1 [Felidar Cub](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelidar%5D+%5BCub%5D) 1 [Fortified Rampart](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BRampart%5D) 1 [Roil's Retribution](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoil%5D+%5BRetribution%5D) 1 [Brilliant Spectrum](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrilliant%5D+%5BSpectrum%5D) 
-
-##### White (5)
-
-2 [Mighty Leap](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 1 [Felidar Cub](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelidar%5D+%5BCub%5D) 1 [Fortified Rampart](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BRampart%5D) 1 [Roil's Retribution](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoil%5D+%5BRetribution%5D) 
-
-##### Blue (2)
-
-1 [Coastal Discovery](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BDiscovery%5D) 1 [Brilliant Spectrum](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrilliant%5D+%5BSpectrum%5D) 
-
-##### Red (3)
-
-1 [Akoum Hellkite](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BHellkite%5D) 1 [Cinder Hellion](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BHellion%5D) 1 [Zada's Commando](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada%5D+%5BCommando%5D) 
-
-##### Green (9)
-
-1 [Infuse with the Elements](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfuse%5D+%5Bwith%5D+%5Bthe%5D+%5BElements%5D) 1 [Territorial Baloth](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerritorial%5D+%5BBaloth%5D) 2 [Seed Guardian](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeed%5D+%5BGuardian%5D) 3 [Netcaster Spider](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetcaster%5D+%5BSpider%5D) 1 [Loam Larva](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoam%5D+%5BLarva%5D) 1 [Gladehart Cavalry](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGladehart%5D+%5BCavalry%5D) 
-
-##### Multi colored (5)
-
-1 [Grove Rumbler](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5BRumbler%5D) 1 [Omnath, Locus of Rage](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmnath,%5D+%5BLocus%5D+%5Bof%5D+%5BRage%5D) 1 [Relentless Hunter](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BHunter%5D) 1 [Joraga Auxiliary](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BAuxiliary%5D) 1 [Noyan Dar, Roil Shaper](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoyan%5D+%5BDar,%5D+%5BRoil%5D+%5BShaper%5D) 
-
-##### Colorless (30)
-
-7 [Forest](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Evolving Wilds](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 2 [Unnatural Aggression](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BAggression%5D) 1 [Holdout Settlement](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoldout%5D+%5BSettlement%5D) 1 [Timber Gorge](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BGorge%5D) 1 [Unknown Shores](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnknown%5D+%5BShores%5D) 1 [Wandering Fumarole](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D) 1 [Maw of Kozilek](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaw%5D+%5Bof%5D+%5BKozilek%5D) 2 [Hedron Crawler](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrawler%5D) 1 [Stalking Drone](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BDrone%5D) 2 [Scion Summoner](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5BSummoner%5D) 1 [Cinder Barrens](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BBarrens%5D) 3 [Kozilek's Pathfinder](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPathfinder%5D) 
-
-54 Cards 
-
-##### 2 (9)
-
-1 [Zada's Commando](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada%5D+%5BCommando%5D) 2 [Hedron Crawler](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrawler%5D) 1 [Stalking Drone](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BDrone%5D) 1 [Loam Larva](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoam%5D+%5BLarva%5D) 2 [Mighty Leap](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 1 [Felidar Cub](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelidar%5D+%5BCub%5D) 1 [Fortified Rampart](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BRampart%5D) 
-
-##### 3 (9)
-
-2 [Unnatural Aggression](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BAggression%5D) 1 [Relentless Hunter](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BHunter%5D) 2 [Scion Summoner](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5BSummoner%5D) 3 [Netcaster Spider](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetcaster%5D+%5BSpider%5D) 1 [Joraga Auxiliary](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BAuxiliary%5D) 
-
-##### 4 (7)
-
-1 [Grove Rumbler](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5BRumbler%5D) 1 [Coastal Discovery](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BDiscovery%5D) 1 [Infuse with the Elements](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfuse%5D+%5Bwith%5D+%5Bthe%5D+%5BElements%5D) 1 [Maw of Kozilek](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaw%5D+%5Bof%5D+%5BKozilek%5D) 2 [Seed Guardian](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeed%5D+%5BGuardian%5D) 1 [Brilliant Spectrum](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrilliant%5D+%5BSpectrum%5D) 
-
-##### 5 (4)
-
-1 [Territorial Baloth](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerritorial%5D+%5BBaloth%5D) 1 [Cinder Hellion](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BHellion%5D) 1 [Noyan Dar, Roil Shaper](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoyan%5D+%5BDar,%5D+%5BRoil%5D+%5BShaper%5D) 1 [Roil's Retribution](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoil%5D+%5BRetribution%5D) 
-
-##### 6 (4)
-
-1 [Akoum Hellkite](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BHellkite%5D) 3 [Kozilek's Pathfinder](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPathfinder%5D) 
-
-##### 7 (2)
-
-1 [Omnath, Locus of Rage](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmnath,%5D+%5BLocus%5D+%5Bof%5D+%5BRage%5D) 1 [Gladehart Cavalry](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGladehart%5D+%5BCavalry%5D) 
-
-35 Cards 
-
-##### Common (39)
-
-7 [Forest](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Evolving Wilds](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Territorial Baloth](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerritorial%5D+%5BBaloth%5D) 2 [Unnatural Aggression](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BAggression%5D) 1 [Holdout Settlement](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoldout%5D+%5BSettlement%5D) 1 [Unknown Shores](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnknown%5D+%5BShores%5D) 1 [Cinder Hellion](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BHellion%5D) 1 [Maw of Kozilek](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaw%5D+%5Bof%5D+%5BKozilek%5D) 1 [Zada's Commando](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada%5D+%5BCommando%5D) 2 [Hedron Crawler](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrawler%5D) 1 [Stalking Drone](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BDrone%5D) 2 [Scion Summoner](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5BSummoner%5D) 3 [Netcaster Spider](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetcaster%5D+%5BSpider%5D) 1 [Loam Larva](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoam%5D+%5BLarva%5D) 2 [Mighty Leap](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 3 [Kozilek's Pathfinder](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPathfinder%5D) 1 [Felidar Cub](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelidar%5D+%5BCub%5D) 1 [Fortified Rampart](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BRampart%5D) 1 [Brilliant Spectrum](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrilliant%5D+%5BSpectrum%5D) 
-
-##### Uncommon (10)
-
-1 [Grove Rumbler](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5BRumbler%5D) 1 [Coastal Discovery](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BDiscovery%5D) 1 [Infuse with the Elements](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfuse%5D+%5Bwith%5D+%5Bthe%5D+%5BElements%5D) 1 [Timber Gorge](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BGorge%5D) 1 [Relentless Hunter](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BHunter%5D) 2 [Seed Guardian](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeed%5D+%5BGuardian%5D) 1 [Cinder Barrens](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BBarrens%5D) 1 [Joraga Auxiliary](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BAuxiliary%5D) 1 [Roil's Retribution](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoil%5D+%5BRetribution%5D) 
-
-##### Rare (4)
-
-1 [Akoum Hellkite](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BHellkite%5D) 1 [Wandering Fumarole](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D) 1 [Gladehart Cavalry](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGladehart%5D+%5BCavalry%5D) 1 [Noyan Dar, Roil Shaper](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoyan%5D+%5BDar,%5D+%5BRoil%5D+%5BShaper%5D) 
-
-##### Mythic (1)
-
-1 [Omnath, Locus of Rage](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmnath,%5D+%5BLocus%5D+%5Bof%5D+%5BRage%5D) 
-
-54 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grove+Rumbler)
-
-[Deal Another Hand](https://web.archive.org/web/20160131000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coastal+Discovery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scion+Summoner)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Territorial+Baloth)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grove+Rumbler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="matt_costa_-_grand_prix_vancouver_draft_">
+<h2>Matt Costa - Grand Prix Vancouver Draft 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5BRumbler%5D">Grove Rumbler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmnath,%5D+%5BLocus%5D+%5Bof%5D+%5BRage%5D">Omnath, Locus of Rage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BHellkite%5D">Akoum Hellkite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerritorial%5D+%5BBaloth%5D">Territorial Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BHellion%5D">Cinder Hellion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaw%5D+%5Bof%5D+%5BKozilek%5D">Maw of Kozilek</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada%5D+%5BCommando%5D">Zada's Commando</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BHunter%5D">Relentless Hunter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrawler%5D">Hedron Crawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BDrone%5D">Stalking Drone</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeed%5D+%5BGuardian%5D">Seed Guardian</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5BSummoner%5D">Scion Summoner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetcaster%5D+%5BSpider%5D">Netcaster Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoam%5D+%5BLarva%5D">Loam Larva</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BDiscovery%5D">Coastal Discovery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfuse%5D+%5Bwith%5D+%5Bthe%5D+%5BElements%5D">Infuse with the Elements</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BAggression%5D">Unnatural Aggression</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoldout%5D+%5BSettlement%5D">Holdout Settlement</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BGorge%5D">Timber Gorge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnknown%5D+%5BShores%5D">Unknown Shores</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D">Wandering Fumarole</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (14)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetcaster%5D+%5BSpider%5D">Netcaster Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BBarrens%5D">Cinder Barrens</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D">Mighty Leap</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPathfinder%5D">Kozilek's Pathfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BAuxiliary%5D">Joraga Auxiliary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGladehart%5D+%5BCavalry%5D">Gladehart Cavalry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoyan%5D+%5BDar,%5D+%5BRoil%5D+%5BShaper%5D">Noyan Dar, Roil Shaper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelidar%5D+%5BCub%5D">Felidar Cub</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortified%5D+%5BRampart%5D">Fortified Rampart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoil%5D+%5BRetribution%5D">Roil's Retribution</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrilliant%5D+%5BSpectrum%5D">Brilliant Spectrum</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

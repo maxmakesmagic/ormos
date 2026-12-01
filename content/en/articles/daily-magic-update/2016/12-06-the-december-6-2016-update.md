@@ -141,114 +141,67 @@ But even if Partisan isn't available, the deck can still do a ton of damage with
 
 The deck is fun and potentially explosive, and it looks like a lot of care has gone into balancing the numbers for the deck, so I would highly recommend this fun, aggressive, combo-ish deck for your next Standard Showdown. Just be sure to bring a lot of Wolf tokens.
 
-#### Zada and the Wolves
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-2 [Arlinn Kord](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArlinn%5D+%5BKord%5D) 1 [Nissa, Voice of Zendikar](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### Creature (22)
-
-4 [Silverfur Partisan](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverfur%5D+%5BPartisan%5D) 4 [Mirrorwing Dragon](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorwing%5D+%5BDragon%5D) 3 [Duskwatch Recruiter](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskwatch%5D+%5BRecruiter%5D) 4 [Lambholt Pacifist](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLambholt%5D+%5BPacifist%5D) 3 [Kessig Prowler](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BProwler%5D) 4 [Zada, Hedron Grinder](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada,%5D+%5BHedron%5D+%5BGrinder%5D) 
-
-##### Sorcery (4)
-
-4 [Prey Upon](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BUpon%5D) 
-
-##### Instant (7)
-
-1 [Expedite](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedite%5D) 4 [Vines of the Recluse](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5Bthe%5D+%5BRecluse%5D) 2 [Rush of Adrenaline](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BAdrenaline%5D) 
-
-##### Land (24)
-
-4 [Cinder Glade](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 4 [Game Trail](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D) 8 [Mountain](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Forest](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Expedite](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedite%5D) 2 [Rush of Adrenaline](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BAdrenaline%5D) 2 [Earthen Arms](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthen%5D+%5BArms%5D) 3 [Otherworldly Outburst](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BOutburst%5D) 4 [Sure Strike](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSure%5D+%5BStrike%5D) 1 [Chandra, Flamecaller](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 
-
-##### Red (24)
-
-4 [Mirrorwing Dragon](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorwing%5D+%5BDragon%5D) 4 [Expedite](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedite%5D) 4 [Rush of Adrenaline](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BAdrenaline%5D) 4 [Zada, Hedron Grinder](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada,%5D+%5BHedron%5D+%5BGrinder%5D) 3 [Otherworldly Outburst](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BOutburst%5D) 4 [Sure Strike](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSure%5D+%5BStrike%5D) 1 [Chandra, Flamecaller](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 
-
-##### Green (25)
-
-4 [Silverfur Partisan](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverfur%5D+%5BPartisan%5D) 3 [Duskwatch Recruiter](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskwatch%5D+%5BRecruiter%5D) 4 [Lambholt Pacifist](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLambholt%5D+%5BPacifist%5D) 4 [Prey Upon](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BUpon%5D) 4 [Vines of the Recluse](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5Bthe%5D+%5BRecluse%5D) 3 [Kessig Prowler](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BProwler%5D) 1 [Nissa, Voice of Zendikar](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 2 [Earthen Arms](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthen%5D+%5BArms%5D) 
-
-##### Multi colored (2)
-
-2 [Arlinn Kord](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArlinn%5D+%5BKord%5D) 
-
-##### Colorless (24)
-
-4 [Cinder Glade](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 4 [Game Trail](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D) 8 [Mountain](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Forest](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-75 Cards 
-
-##### 1 (22)
-
-4 [Expedite](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedite%5D) 4 [Prey Upon](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BUpon%5D) 4 [Vines of the Recluse](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5Bthe%5D+%5BRecluse%5D) 3 [Kessig Prowler](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BProwler%5D) 4 [Rush of Adrenaline](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BAdrenaline%5D) 3 [Otherworldly Outburst](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BOutburst%5D) 
-
-##### 2 (13)
-
-3 [Duskwatch Recruiter](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskwatch%5D+%5BRecruiter%5D) 4 [Lambholt Pacifist](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLambholt%5D+%5BPacifist%5D) 2 [Earthen Arms](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthen%5D+%5BArms%5D) 4 [Sure Strike](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSure%5D+%5BStrike%5D) 
-
-##### 3 (5)
-
-4 [Silverfur Partisan](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverfur%5D+%5BPartisan%5D) 1 [Nissa, Voice of Zendikar](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### 4 (6)
-
-2 [Arlinn Kord](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArlinn%5D+%5BKord%5D) 4 [Zada, Hedron Grinder](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada,%5D+%5BHedron%5D+%5BGrinder%5D) 
-
-##### 5 (4)
-
-4 [Mirrorwing Dragon](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorwing%5D+%5BDragon%5D) 
-
-##### 6 (1)
-
-1 [Chandra, Flamecaller](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 
-
-51 Cards 
-
-##### Common (41)
-
-4 [Expedite](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedite%5D) 4 [Prey Upon](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BUpon%5D) 4 [Vines of the Recluse](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5Bthe%5D+%5BRecluse%5D) 4 [Rush of Adrenaline](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BAdrenaline%5D) 8 [Mountain](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Forest](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Earthen Arms](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthen%5D+%5BArms%5D) 3 [Otherworldly Outburst](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BOutburst%5D) 4 [Sure Strike](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSure%5D+%5BStrike%5D) 
-
-##### Uncommon (14)
-
-3 [Duskwatch Recruiter](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskwatch%5D+%5BRecruiter%5D) 4 [Lambholt Pacifist](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLambholt%5D+%5BPacifist%5D) 3 [Kessig Prowler](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BProwler%5D) 4 [Zada, Hedron Grinder](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada,%5D+%5BHedron%5D+%5BGrinder%5D) 
-
-##### Rare (12)
-
-4 [Silverfur Partisan](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverfur%5D+%5BPartisan%5D) 4 [Cinder Glade](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 4 [Game Trail](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D) 
-
-##### Mythic (8)
-
-4 [Mirrorwing Dragon](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorwing%5D+%5BDragon%5D) 2 [Arlinn Kord](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArlinn%5D+%5BKord%5D) 1 [Nissa, Voice of Zendikar](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 1 [Chandra, Flamecaller](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silverfur+Partisan)
-
-[Deal Another Hand](https://web.archive.org/web/20161206000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rush+of+Adrenaline)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrorwing+Dragon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vines+of+the+Recluse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrorwing+Dragon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duskwatch+Recruiter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Silverfur Partisan";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mirrorwing Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Expedite";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Duskwatch Recruiter";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lambholt Pacifist";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Prey Upon";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Arlinn Kord";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Vines of the Recluse";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kessig Prowler";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rush of Adrenaline";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Zada, Hedron Grinder";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Nissa, Voice of Zendikar";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cinder Glade";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Game Trail";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Earthen Arms";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Otherworldly Outburst";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sure Strike";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Chandra, Flamecaller";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="zada_and_the_wolves">
+<h2>Zada and the Wolves</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArlinn%5D+%5BKord%5D">Arlinn Kord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D">Nissa, Voice of Zendikar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverfur%5D+%5BPartisan%5D">Silverfur Partisan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorwing%5D+%5BDragon%5D">Mirrorwing Dragon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskwatch%5D+%5BRecruiter%5D">Duskwatch Recruiter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLambholt%5D+%5BPacifist%5D">Lambholt Pacifist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BProwler%5D">Kessig Prowler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada,%5D+%5BHedron%5D+%5BGrinder%5D">Zada, Hedron Grinder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrey%5D+%5BUpon%5D">Prey Upon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedite%5D">Expedite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5Bthe%5D+%5BRecluse%5D">Vines of the Recluse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BAdrenaline%5D">Rush of Adrenaline</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D">Cinder Glade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D">Game Trail</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedite%5D">Expedite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BAdrenaline%5D">Rush of Adrenaline</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthen%5D+%5BArms%5D">Earthen Arms</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BOutburst%5D">Otherworldly Outburst</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSure%5D+%5BStrike%5D">Sure Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D">Chandra, Flamecaller</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

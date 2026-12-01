@@ -101,101 +101,54 @@ I'm not sure there's a better win condition than [Blue Sun's Zenith](https://web
 
 [Merchant Scroll](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merchant+Scroll) is an excellent way to tutor for [High Tide](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide) or [Blue Sun's Zenith](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blue+Sun%27s+Zenith), and [Ponder](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) can help you find the creatures and Auras. [Counterspell](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) will help keep you alive while you get everything set up.
 
-#### High Tide
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Magus of the Candelabra](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BCandelabra%5D) 4 [Fatestitcher](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 
-
-##### Sorcery (8)
-
-4 [Merchant Scroll](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BScroll%5D) 4 [Ponder](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### Instant (12)
-
-4 [High Tide](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BTide%5D) 4 [Blue Sun's Zenith](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BSun%5D+%5BZenith%5D) 4 [Counterspell](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-##### Enchantment (8)
-
-4 [Freed from the Real](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFreed%5D+%5Bfrom%5D+%5Bthe%5D+%5BReal%5D) 4 [Pemmin's Aura](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 
-
-##### Land (24)
-
-4 [Breeding Pool](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 12 [Island](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Misty Rainforest](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Scalding Tarn](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 
-
-60 Cards 
-
-##### Blue (32)
-
-4 [Fatestitcher](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 4 [High Tide](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BTide%5D) 4 [Merchant Scroll](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BScroll%5D) 4 [Blue Sun's Zenith](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BSun%5D+%5BZenith%5D) 4 [Counterspell](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Freed from the Real](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFreed%5D+%5Bfrom%5D+%5Bthe%5D+%5BReal%5D) 4 [Pemmin's Aura](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 4 [Ponder](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### Green (4)
-
-4 [Magus of the Candelabra](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BCandelabra%5D) 
-
-##### Colorless (24)
-
-4 [Breeding Pool](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 12 [Island](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Misty Rainforest](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Scalding Tarn](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Magus of the Candelabra](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BCandelabra%5D) 4 [High Tide](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BTide%5D) 4 [Ponder](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### 2 (8)
-
-4 [Merchant Scroll](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BScroll%5D) 4 [Counterspell](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-##### 3 (12)
-
-4 [Blue Sun's Zenith](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BSun%5D+%5BZenith%5D) 4 [Freed from the Real](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFreed%5D+%5Bfrom%5D+%5Bthe%5D+%5BReal%5D) 4 [Pemmin's Aura](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 
-
-##### 4 (4)
-
-4 [Fatestitcher](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 
-
-36 Cards 
-
-##### Common (16)
-
-12 [Island](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Ponder](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### Uncommon (24)
-
-4 [Fatestitcher](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 4 [High Tide](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BTide%5D) 4 [Merchant Scroll](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BScroll%5D) 4 [Counterspell](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Freed from the Real](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFreed%5D+%5Bfrom%5D+%5Bthe%5D+%5BReal%5D) 4 [Pemmin's Aura](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 
-
-##### Rare (16)
-
-4 [Breeding Pool](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Misty Rainforest](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Scalding Tarn](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Magus of the Candelabra](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BCandelabra%5D) 
-
-##### Mythic (4)
-
-4 [Blue Sun's Zenith](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BSun%5D+%5BZenith%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-
-[Deal Another Hand](https://web.archive.org/web/20131223000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blue+Sun%27s+Zenith)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merchant+Scroll)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pemmin%27s+Aura)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=High+Tide)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=High+Tide)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalding+Tarn)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misty+Rainforest)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Misty Rainforest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Magus of the Candelabra";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fatestitcher";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"High Tide";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Merchant Scroll";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Blue Sun's Zenith";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Freed from the Real";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Pemmin's Aura";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="high_tide">
+<h2>High Tide</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BCandelabra%5D">Magus of the Candelabra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D">Fatestitcher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BScroll%5D">Merchant Scroll</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BTide%5D">High Tide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BSun%5D+%5BZenith%5D">Blue Sun's Zenith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFreed%5D+%5Bfrom%5D+%5Bthe%5D+%5BReal%5D">Freed from the Real</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D">Pemmin's Aura</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -211,101 +164,55 @@ There are some other cards we can include that want all your opponent's cards to
 
 [Wayfarer's Bauble](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble) gets you to the six mana you need for your Dragons a turn sooner, and [Doom Blade](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) will help keep you alive. After you find a [Painter's Servant](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painter%27s+Servant), [Deathmark](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmark) can kill any creature for only one mana. Just remember to always choose green or white with the Servant, unless you have a very good reason not to.
 
-#### Darigaaz, the Igniter
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-3 [Darigaaz, the Igniter](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarigaaz,%5D+%5Bthe%5D+%5BIgniter%5D) 4 [Painter's Servant](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainter%5D+%5BServant%5D) 3 [Crosis, the Purger](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis,%5D+%5Bthe%5D+%5BPurger%5D) 
-
-##### Sorcery (18)
-
-4 [Head Games](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHead%5D+%5BGames%5D) 4 [Persecute](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Increasing Ambition](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BAmbition%5D) 4 [Deathmark](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmark%5D) 
-
-##### Instant (4)
-
-4 [Doom Blade](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Artifact (4)
-
-4 [Wayfarer's Bauble](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Land (24)
-
-4 [Vivid Marsh](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMarsh%5D) 4 [City of Brass](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 12 [Swamp](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (22)
-
-4 [Head Games](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHead%5D+%5BGames%5D) 4 [Persecute](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Increasing Ambition](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BAmbition%5D) 4 [Doom Blade](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 4 [Deathmark](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmark%5D) 
-
-##### Multi colored (6)
-
-3 [Darigaaz, the Igniter](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarigaaz,%5D+%5Bthe%5D+%5BIgniter%5D) 3 [Crosis, the Purger](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis,%5D+%5Bthe%5D+%5BPurger%5D) 
-
-##### Colorless (32)
-
-4 [Vivid Marsh](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMarsh%5D) 4 [City of Brass](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 12 [Swamp](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Painter's Servant](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainter%5D+%5BServant%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Deathmark](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmark%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### 2 (8)
-
-4 [Painter's Servant](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainter%5D+%5BServant%5D) 4 [Doom Blade](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### 4 (8)
-
-4 [Persecute](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### 5 (6)
-
-4 [Head Games](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHead%5D+%5BGames%5D) 2 [Increasing Ambition](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BAmbition%5D) 
-
-##### 6 (6)
-
-3 [Darigaaz, the Igniter](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarigaaz,%5D+%5Bthe%5D+%5BIgniter%5D) 3 [Crosis, the Purger](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis,%5D+%5Bthe%5D+%5BPurger%5D) 
-
-36 Cards 
-
-##### Common (16)
-
-12 [Swamp](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Uncommon (12)
-
-4 [Vivid Marsh](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMarsh%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Deathmark](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmark%5D) 
-
-##### Rare (32)
-
-4 [City of Brass](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 3 [Darigaaz, the Igniter](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarigaaz,%5D+%5Bthe%5D+%5BIgniter%5D) 4 [Painter's Servant](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainter%5D+%5BServant%5D) 3 [Crosis, the Purger](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis,%5D+%5Bthe%5D+%5BPurger%5D) 4 [Head Games](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHead%5D+%5BGames%5D) 4 [Persecute](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 2 [Increasing Ambition](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BAmbition%5D) 4 [Doom Blade](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Marsh)
-
-[Deal Another Hand](https://web.archive.org/web/20131223000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tendo+Ice+Bridge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Persecute)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Head+Games)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crosis%2C+the+Purger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wayfarer%27s+Bauble)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darigaaz%2C+the+Igniter)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Marsh";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Darigaaz, the Igniter";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Painter's Servant";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crosis, the Purger";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Head Games";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Persecute";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Increasing Ambition";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Deathmark";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="darigaaz_the_igniter">
+<h2>Darigaaz, the Igniter</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarigaaz,%5D+%5Bthe%5D+%5BIgniter%5D">Darigaaz, the Igniter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainter%5D+%5BServant%5D">Painter's Servant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis,%5D+%5Bthe%5D+%5BPurger%5D">Crosis, the Purger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHead%5D+%5BGames%5D">Head Games</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D">Persecute</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BAmbition%5D">Increasing Ambition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmark%5D">Deathmark</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMarsh%5D">Vivid Marsh</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -317,101 +224,56 @@ Another click of the Random button presents me with... [Snap](https://web.archiv
 
 [Merchant Scroll](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merchant+Scroll) can search for [Snap](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snap), and [Mystical Tutor](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor) can find either [Snap](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snap) or [Increasing Confusion](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Increasing+Confusion). [Expedition Map](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedition+Map) and [Sylvan Scrying](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Scrying) make sure you get the [Lotus Vale](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Vale)s and [Scorched Ruins](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorched+Ruins) you need. Finally, [Dispel](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) prevents your opponent from disrupting your combo with a removal spell.
 
-#### Snap
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Archaeomancer](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchaeomancer%5D) 4 [Eternal Witness](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 
-
-##### Sorcery (12)
-
-4 [Sylvan Scrying](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 4 [Merchant Scroll](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BScroll%5D) 4 [Increasing Confusion](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BConfusion%5D) 
-
-##### Instant (12)
-
-4 [Snap](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnap%5D) 4 [Mystical Tutor](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 4 [Dispel](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 
-
-##### Artifact (4)
-
-4 [Expedition Map](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BMap%5D) 
-
-##### Land (24)
-
-4 [Lotus Vale](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BVale%5D) 4 [Scorched Ruins](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRuins%5D) 4 [Breeding Pool](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Hinterland Harbor](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 5 [Forest](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Island](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (24)
-
-4 [Archaeomancer](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchaeomancer%5D) 4 [Snap](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnap%5D) 4 [Merchant Scroll](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BScroll%5D) 4 [Mystical Tutor](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 4 [Dispel](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 4 [Increasing Confusion](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BConfusion%5D) 
-
-##### Green (8)
-
-4 [Eternal Witness](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Sylvan Scrying](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 
-
-##### Colorless (28)
-
-4 [Lotus Vale](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BVale%5D) 4 [Scorched Ruins](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRuins%5D) 4 [Breeding Pool](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Hinterland Harbor](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 5 [Forest](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Island](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Expedition Map](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BMap%5D) 
-
-60 Cards 
-
-##### 1 (16)
-
-4 [Expedition Map](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BMap%5D) 4 [Mystical Tutor](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 4 [Dispel](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 4 [Increasing Confusion](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BConfusion%5D) 
-
-##### 2 (12)
-
-4 [Snap](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnap%5D) 4 [Sylvan Scrying](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 4 [Merchant Scroll](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BScroll%5D) 
-
-##### 3 (4)
-
-4 [Eternal Witness](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 
-
-##### 4 (4)
-
-4 [Archaeomancer](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchaeomancer%5D) 
-
-36 Cards 
-
-##### Common (24)
-
-5 [Forest](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Island](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Archaeomancer](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchaeomancer%5D) 4 [Snap](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnap%5D) 4 [Sylvan Scrying](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 4 [Dispel](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 
-
-##### Uncommon (12)
-
-4 [Eternal Witness](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Expedition Map](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BMap%5D) 4 [Merchant Scroll](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BScroll%5D) 
-
-##### Rare (20)
-
-4 [Lotus Vale](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BVale%5D) 4 [Scorched Ruins](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRuins%5D) 4 [Breeding Pool](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Hinterland Harbor](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 4 [Increasing Confusion](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BConfusion%5D) 
-
-##### Mythic (4)
-
-4 [Mystical Tutor](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Vale)
-
-[Deal Another Hand](https://web.archive.org/web/20131223000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dispel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Expedition+Map)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snap)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Archaeomancer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Vale)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snap)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Lotus Vale";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Scorched Ruins";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hinterland Harbor";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Archaeomancer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eternal Witness";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Snap";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sylvan Scrying";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Expedition Map";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Merchant Scroll";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mystical Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Dispel";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Increasing Confusion";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="snap">
+<h2>Snap</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchaeomancer%5D">Archaeomancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D">Sylvan Scrying</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BScroll%5D">Merchant Scroll</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BConfusion%5D">Increasing Confusion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnap%5D">Snap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D">Mystical Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BMap%5D">Expedition Map</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BVale%5D">Lotus Vale</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRuins%5D">Scorched Ruins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D">Hinterland Harbor</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -427,105 +289,56 @@ Card number four is... [Tsunami](https://web.archive.org/web/20131223000000/http
 
 You'll want to make sure none of your lands are affected by [Tsunami](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tsunami) and [Choke](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choke) unless you have the [Leviathan](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leviathan) in play, so there are no Islands in this deck. Instead, various dual lands will provide the blue mana you need.
 
-#### Tsunami
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Stormtide Leviathan](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D) 
-
-##### Sorcery (4)
-
-4 [Tsunami](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTsunami%5D) 
-
-##### Instant (4)
-
-4 [Evacuation](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvacuation%5D) 
-
-##### Enchantment (24)
-
-4 [Sea's Claim](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BClaim%5D) 4 [Lingering Mirage](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLingering%5D+%5BMirage%5D) 4 [Spreading Seas](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BSeas%5D) 4 [Choke](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoke%5D) 4 [Convincing Mirage](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvincing%5D+%5BMirage%5D) 4 [Phantasmal Terrain](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BTerrain%5D) 
-
-##### Land (24)
-
-4 [Hinterland Harbor](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 4 [Flooded Grove](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BGrove%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Simic Growth Chamber](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Forest](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Seaside Citadel](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 
-
-60 Cards 
-
-##### Blue (28)
-
-4 [Stormtide Leviathan](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D) 4 [Sea's Claim](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BClaim%5D) 4 [Lingering Mirage](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLingering%5D+%5BMirage%5D) 4 [Spreading Seas](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BSeas%5D) 4 [Convincing Mirage](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvincing%5D+%5BMirage%5D) 4 [Phantasmal Terrain](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BTerrain%5D) 4 [Evacuation](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvacuation%5D) 
-
-##### Green (8)
-
-4 [Tsunami](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTsunami%5D) 4 [Choke](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoke%5D) 
-
-##### Colorless (24)
-
-4 [Hinterland Harbor](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 4 [Flooded Grove](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BGrove%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Simic Growth Chamber](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Forest](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Seaside Citadel](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Sea's Claim](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BClaim%5D) 
-
-##### 2 (16)
-
-4 [Lingering Mirage](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLingering%5D+%5BMirage%5D) 4 [Spreading Seas](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BSeas%5D) 4 [Convincing Mirage](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvincing%5D+%5BMirage%5D) 4 [Phantasmal Terrain](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BTerrain%5D) 
-
-##### 3 (4)
-
-4 [Choke](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoke%5D) 
-
-##### 4 (4)
-
-4 [Tsunami](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTsunami%5D) 
-
-##### 5 (4)
-
-4 [Evacuation](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvacuation%5D) 
-
-##### 8 (4)
-
-4 [Stormtide Leviathan](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D) 
-
-36 Cards 
-
-##### Common (24)
-
-4 [Forest](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Sea's Claim](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BClaim%5D) 4 [Spreading Seas](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BSeas%5D) 4 [Choke](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoke%5D) 4 [Convincing Mirage](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvincing%5D+%5BMirage%5D) 4 [Phantasmal Terrain](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BTerrain%5D) 
-
-##### Uncommon (12)
-
-4 [Simic Growth Chamber](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Seaside Citadel](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 4 [Lingering Mirage](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLingering%5D+%5BMirage%5D) 
-
-##### Rare (24)
-
-4 [Hinterland Harbor](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 4 [Flooded Grove](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BGrove%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Stormtide Leviathan](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D) 4 [Tsunami](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTsunami%5D) 4 [Evacuation](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvacuation%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hinterland+Harbor)
-
-[Deal Another Hand](https://web.archive.org/web/20131223000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phantasmal+Terrain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Choke)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tsunami)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Choke)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seaside+Citadel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hinterland Harbor";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Flooded Grove";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Coast";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Simic Growth Chamber";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Seaside Citadel";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stormtide Leviathan";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Tsunami";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sea's Claim";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lingering Mirage";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spreading Seas";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Choke";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Convincing Mirage";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Phantasmal Terrain";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Evacuation";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="tsunami">
+<h2>Tsunami</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D">Stormtide Leviathan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTsunami%5D">Tsunami</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvacuation%5D">Evacuation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BClaim%5D">Sea's Claim</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLingering%5D+%5BMirage%5D">Lingering Mirage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BSeas%5D">Spreading Seas</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoke%5D">Choke</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvincing%5D+%5BMirage%5D">Convincing Mirage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BTerrain%5D">Phantasmal Terrain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D">Hinterland Harbor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BGrove%5D">Flooded Grove</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D">Simic Growth Chamber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D">Seaside Citadel</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -539,97 +352,55 @@ Before all that happens, though, you'll need some Goblins to pump up. [Krenko's 
 
 [Krenko, Mob Boss](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krenko%2C+Mob+Boss) can really pump out the Goblins if he survives until your next turn. He'll immediately double the number of Goblins you control, leaving you with a horde that should be plenty big enough to take down your opponent with the help of Mannichi. We'll also include [Time of Need](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need), which helps ensure you won't be stranded with a bunch of 1/3 Goblins and no Mannichi. If you already have the Spirit, getting Krenko doesn't seem too bad either.
 
-#### Goblin Caves
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Mannichi, the Fevered Dream](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMannichi,%5D+%5Bthe%5D+%5BFevered%5D+%5BDream%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Beetleback Chief](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeetleback%5D+%5BChief%5D) 2 [Siege-Gang Commander](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 2 [Krenko, Mob Boss](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko,%5D+%5BMob%5D+%5BBoss%5D) 
-
-##### Sorcery (12)
-
-4 [Time of Need](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 4 [Dragon Fodder](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Krenko's Command](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BCommand%5D) 
-
-##### Instant (4)
-
-4 [Tower Defense](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDefense%5D) 
-
-##### Enchantment (4)
-
-4 [Goblin Caves](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BCaves%5D) 
-
-##### Land (24)
-
-4 [Stomping Ground](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Rootbound Crag](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 4 [Forest](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Mountain](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (28)
-
-4 [Mannichi, the Fevered Dream](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMannichi,%5D+%5Bthe%5D+%5BFevered%5D+%5BDream%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Beetleback Chief](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeetleback%5D+%5BChief%5D) 2 [Siege-Gang Commander](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 2 [Krenko, Mob Boss](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko,%5D+%5BMob%5D+%5BBoss%5D) 4 [Goblin Caves](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BCaves%5D) 4 [Dragon Fodder](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Krenko's Command](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BCommand%5D) 
-
-##### Green (8)
-
-4 [Tower Defense](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDefense%5D) 4 [Time of Need](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Colorless (24)
-
-4 [Stomping Ground](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Rootbound Crag](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 4 [Forest](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Mountain](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 2 (20)
-
-4 [Mogg War Marshal](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Tower Defense](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDefense%5D) 4 [Time of Need](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 4 [Dragon Fodder](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Krenko's Command](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BCommand%5D) 
-
-##### 3 (8)
-
-4 [Mannichi, the Fevered Dream](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMannichi,%5D+%5Bthe%5D+%5BFevered%5D+%5BDream%5D) 4 [Goblin Caves](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BCaves%5D) 
-
-##### 4 (6)
-
-4 [Beetleback Chief](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeetleback%5D+%5BChief%5D) 2 [Krenko, Mob Boss](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko,%5D+%5BMob%5D+%5BBoss%5D) 
-
-##### 5 (2)
-
-2 [Siege-Gang Commander](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 
-
-36 Cards 
-
-##### Common (36)
-
-4 [Forest](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Mountain](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Goblin Caves](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BCaves%5D) 4 [Time of Need](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 4 [Dragon Fodder](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Krenko's Command](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BCommand%5D) 
-
-##### Uncommon (8)
-
-4 [Beetleback Chief](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeetleback%5D+%5BChief%5D) 4 [Tower Defense](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDefense%5D) 
-
-##### Rare (16)
-
-4 [Stomping Ground](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Rootbound Crag](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 4 [Mannichi, the Fevered Dream](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMannichi,%5D+%5Bthe%5D+%5BFevered%5D+%5BDream%5D) 2 [Siege-Gang Commander](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 2 [Krenko, Mob Boss](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko,%5D+%5BMob%5D+%5BBoss%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)
-
-[Deal Another Hand](https://web.archive.org/web/20131223000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mannichi%2C+the+Fevered+Dream)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beetleback+Chief)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rootbound+Crag)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beetleback+Chief)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Caves)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stomping Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rootbound Crag";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Mannichi, the Fevered Dream";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mogg War Marshal";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Beetleback Chief";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Siege-Gang Commander";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Krenko, Mob Boss";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Goblin Caves";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tower Defense";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time of Need";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dragon Fodder";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Krenko's Command";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="goblin_caves">
+<h2>Goblin Caves</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMannichi,%5D+%5Bthe%5D+%5BFevered%5D+%5BDream%5D">Mannichi, the Fevered Dream</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D">Mogg War Marshal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeetleback%5D+%5BChief%5D">Beetleback Chief</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D">Siege-Gang Commander</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko,%5D+%5BMob%5D+%5BBoss%5D">Krenko, Mob Boss</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D">Time of Need</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D">Dragon Fodder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BCommand%5D">Krenko's Command</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDefense%5D">Tower Defense</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BCaves%5D">Goblin Caves</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D">Rootbound Crag</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

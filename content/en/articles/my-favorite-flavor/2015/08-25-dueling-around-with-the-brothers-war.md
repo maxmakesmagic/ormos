@@ -164,103 +164,67 @@ We have to take advantage of our [Mightstone](https://web.archive.org/web/201508
 
 This unassuming piece of pottery is the doomsday weapon that Urza unleashed to end the war, flattening both armies and giving him his Planeswalker spark. It did so much damage to the atmosphere that it helped cause the ice age that we all remember from, well, *Ice Age*. Even though [Golgothian Sylex](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgothian+Sylex) is a very silly card from a mechanical perspective, there are quite a lot of cards from *Antiquities* in both of these decks, so it's far from useless.
 
-####   Urza
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Ornithopter](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 4 [Yotian Soldier](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYotian%5D+%5BSoldier%5D) 4 [Clay Statue](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClay%5D+%5BStatue%5D) 3 [Triskelion](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 3 [Tetravus](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTetravus%5D) 2 [Urza's Avenger](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BAvenger%5D) 2 [Mantis Engine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMantis%5D+%5BEngine%5D) 1 [Karn, Silver Golem](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn,%5D+%5BSilver%5D+%5BGolem%5D) 
-
-##### Instant (2)
-
-2 [Urza's Rage](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BRage%5D) 
-
-##### Artifact (8)
-
-1 [Jalum Tome](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJalum%5D+%5BTome%5D) 1 [Mightstone](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMightstone%5D) 1 [Urza's Bauble](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BBauble%5D) 1 [Urza's Chalice](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BChalice%5D) 1 [Urza's Miter](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMiter%5D) 1 [Golgothian Sylex](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgothian%5D+%5BSylex%5D) 2 [Thran Dynamo](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 
-
-##### Enchantment (2)
-
-1 [Mind Over Matter](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 1 [Opposition](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpposition%5D) 
-
-##### Land (25)
-
-4 [Urza's Tower](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 4 [Urza's Mine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 2 [Urza's Factory](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 2 [Strip Mine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 1 [Tolarian Academy](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BAcademy%5D) 5 [Island](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Blue (2)
-
-1 [Mind Over Matter](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 1 [Opposition](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpposition%5D) 
-
-##### Red (2)
-
-2 [Urza's Rage](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BRage%5D) 
-
-##### Colorless (56)
-
-4 [Urza's Tower](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 4 [Urza's Mine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 2 [Urza's Factory](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 2 [Strip Mine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 1 [Tolarian Academy](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BAcademy%5D) 5 [Island](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Jalum Tome](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJalum%5D+%5BTome%5D) 1 [Mightstone](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMightstone%5D) 1 [Urza's Bauble](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BBauble%5D) 4 [Ornithopter](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 1 [Urza's Chalice](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BChalice%5D) 1 [Urza's Miter](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMiter%5D) 1 [Golgothian Sylex](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgothian%5D+%5BSylex%5D) 4 [Yotian Soldier](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYotian%5D+%5BSoldier%5D) 4 [Clay Statue](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClay%5D+%5BStatue%5D) 2 [Thran Dynamo](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 3 [Triskelion](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 3 [Tetravus](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTetravus%5D) 2 [Urza's Avenger](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BAvenger%5D) 2 [Mantis Engine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMantis%5D+%5BEngine%5D) 1 [Karn, Silver Golem](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn,%5D+%5BSilver%5D+%5BGolem%5D) 
-
-60 Cards 
-
-##### 1 (1)
-
-1 [Urza's Chalice](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BChalice%5D) 
-
-##### 3 (8)
-
-2 [Urza's Rage](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BRage%5D) 1 [Jalum Tome](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJalum%5D+%5BTome%5D) 1 [Urza's Miter](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMiter%5D) 4 [Yotian Soldier](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYotian%5D+%5BSoldier%5D) 
-
-##### 4 (9)
-
-1 [Mightstone](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMightstone%5D) 1 [Golgothian Sylex](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgothian%5D+%5BSylex%5D) 4 [Clay Statue](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClay%5D+%5BStatue%5D) 2 [Thran Dynamo](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 1 [Opposition](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpposition%5D) 
-
-##### 5 (3)
-
-2 [Mantis Engine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMantis%5D+%5BEngine%5D) 1 [Karn, Silver Golem](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn,%5D+%5BSilver%5D+%5BGolem%5D) 
-
-##### 6 (9)
-
-1 [Mind Over Matter](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 3 [Triskelion](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 3 [Tetravus](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTetravus%5D) 2 [Urza's Avenger](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BAvenger%5D) 
-
-30 Cards 
-
-##### Common (30)
-
-4 [Urza's Tower](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 4 [Urza's Mine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 5 [Island](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Mightstone](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMightstone%5D) 4 [Ornithopter](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 1 [Urza's Chalice](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BChalice%5D) 4 [Yotian Soldier](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYotian%5D+%5BSoldier%5D) 
-
-##### Uncommon (11)
-
-2 [Urza's Factory](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 1 [Urza's Bauble](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BBauble%5D) 4 [Clay Statue](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClay%5D+%5BStatue%5D) 2 [Thran Dynamo](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 2 [Mantis Engine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMantis%5D+%5BEngine%5D) 
-
-##### Rare (17)
-
-1 [Mind Over Matter](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 1 [Tolarian Academy](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BAcademy%5D) 2 [Urza's Rage](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BRage%5D) 1 [Jalum Tome](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJalum%5D+%5BTome%5D) 1 [Urza's Miter](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMiter%5D) 1 [Golgothian Sylex](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgothian%5D+%5BSylex%5D) 3 [Triskelion](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 3 [Tetravus](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTetravus%5D) 2 [Urza's Avenger](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BAvenger%5D) 1 [Opposition](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpposition%5D) 1 [Karn, Silver Golem](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn,%5D+%5BSilver%5D+%5BGolem%5D) 
-
-##### Mythic (2)
-
-2 [Strip Mine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Over+Matter)
-
-[Deal Another Hand](https://web.archive.org/web/20150825000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clay+Statue)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yotian+Soldier)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opposition)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Factory)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Triskelion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karn%2C+Silver+Golem)
+<section class="archive-deck" data-deck id="_urza">
+<h2>Urza</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D">Ornithopter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYotian%5D+%5BSoldier%5D">Yotian Soldier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClay%5D+%5BStatue%5D">Clay Statue</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D">Triskelion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTetravus%5D">Tetravus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BAvenger%5D">Urza's Avenger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMantis%5D+%5BEngine%5D">Mantis Engine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn,%5D+%5BSilver%5D+%5BGolem%5D">Karn, Silver Golem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BRage%5D">Urza's Rage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJalum%5D+%5BTome%5D">Jalum Tome</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMightstone%5D">Mightstone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BBauble%5D">Urza's Bauble</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BChalice%5D">Urza's Chalice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMiter%5D">Urza's Miter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgothian%5D+%5BSylex%5D">Golgothian Sylex</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D">Thran Dynamo</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D">Mind Over Matter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpposition%5D">Opposition</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D">Urza's Tower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D">Urza's Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D">Urza's Power Plant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D">Urza's Factory</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D">Strip Mine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BAcademy%5D">Tolarian Academy</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Building Mishra
 
@@ -324,102 +288,62 @@ This endoskeleton was given to a very ill Mishra on Phyrexia, resulting in his c
 
 If Urza feels guilty about the tragic end of the war, Mishra's deck gets to benefit from it, right? I think so, too.
 
-####   Mishra
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-1 [Mishra, Artificer Prodigy](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 4 [Mishra's War Machine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BWar%5D+%5BMachine%5D) 4 [Dragon Engine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BEngine%5D) 4 [Su-Chi](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSu-Chi%5D) 4 [Assembly-Worker](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssembly-Worker%5D) 4 [Priest of Gix](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BGix%5D) 
-
-##### Sorcery (1)
-
-1 [Urza's Guilt](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BGuilt%5D) 
-
-##### Artifact (12)
-
-2 [Mishra's Groundbreaker](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BGroundbreaker%5D) 1 [Weakstone](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeakstone%5D) 1 [Mishra's Bauble](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BBauble%5D) 2 [Ankh of Mishra](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnkh%5D+%5Bof%5D+%5BMishra%5D) 2 [Mishra's Helix](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 1 [Ashnod's Altar](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 1 [Ring of Gix](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRing%5D+%5Bof%5D+%5BGix%5D) 2 [Endoskeleton](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndoskeleton%5D) 
-
-##### Enchantment (1)
-
-1 [Gate to Phyrexia](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5BPhyrexia%5D) 
-
-##### Land (25)
-
-2 [Strip Mine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 4 [Mishra's Factory](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D) 9 [Swamp](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 5 [Island](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Caves of Koilos](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 
-
-60 Cards 
-
-##### Black (5)
-
-1 [Gate to Phyrexia](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5BPhyrexia%5D) 4 [Priest of Gix](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BGix%5D) 
-
-##### Multi colored (2)
-
-1 [Mishra, Artificer Prodigy](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 1 [Urza's Guilt](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BGuilt%5D) 
-
-##### Colorless (53)
-
-2 [Strip Mine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 4 [Mishra's Factory](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D) 9 [Swamp](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 5 [Island](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Caves of Koilos](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [Mishra's War Machine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BWar%5D+%5BMachine%5D) 4 [Dragon Engine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BEngine%5D) 4 [Su-Chi](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSu-Chi%5D) 2 [Mishra's Groundbreaker](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BGroundbreaker%5D) 4 [Assembly-Worker](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssembly-Worker%5D) 1 [Weakstone](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeakstone%5D) 1 [Mishra's Bauble](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BBauble%5D) 2 [Ankh of Mishra](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnkh%5D+%5Bof%5D+%5BMishra%5D) 2 [Mishra's Helix](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 1 [Ashnod's Altar](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 1 [Ring of Gix](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRing%5D+%5Bof%5D+%5BGix%5D) 2 [Endoskeleton](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndoskeleton%5D) 
-
-60 Cards 
-
-##### 2 (5)
-
-2 [Ankh of Mishra](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnkh%5D+%5Bof%5D+%5BMishra%5D) 1 [Gate to Phyrexia](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5BPhyrexia%5D) 2 [Endoskeleton](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndoskeleton%5D) 
-
-##### 3 (14)
-
-4 [Dragon Engine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BEngine%5D) 4 [Assembly-Worker](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssembly-Worker%5D) 1 [Ashnod's Altar](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 4 [Priest of Gix](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BGix%5D) 1 [Ring of Gix](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRing%5D+%5Bof%5D+%5BGix%5D) 
-
-##### 4 (9)
-
-1 [Mishra, Artificer Prodigy](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 4 [Su-Chi](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSu-Chi%5D) 2 [Mishra's Groundbreaker](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BGroundbreaker%5D) 1 [Weakstone](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeakstone%5D) 1 [Urza's Guilt](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BGuilt%5D) 
-
-##### 5 (2)
-
-2 [Mishra's Helix](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 
-
-##### 7 (4)
-
-4 [Mishra's War Machine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BWar%5D+%5BMachine%5D) 
-
-34 Cards 
-
-##### Common (22)
-
-9 [Swamp](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 5 [Island](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Dragon Engine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BEngine%5D) 
-
-##### Uncommon (23)
-
-4 [Mishra's Factory](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D) 4 [Su-Chi](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSu-Chi%5D) 2 [Mishra's Groundbreaker](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BGroundbreaker%5D) 4 [Assembly-Worker](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssembly-Worker%5D) 1 [Weakstone](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeakstone%5D) 1 [Mishra's Bauble](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BBauble%5D) 1 [Gate to Phyrexia](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5BPhyrexia%5D) 4 [Priest of Gix](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BGix%5D) 2 [Endoskeleton](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndoskeleton%5D) 
-
-##### Rare (13)
-
-1 [Mishra, Artificer Prodigy](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 1 [Caves of Koilos](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [Mishra's War Machine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BWar%5D+%5BMachine%5D) 2 [Ankh of Mishra](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnkh%5D+%5Bof%5D+%5BMishra%5D) 2 [Mishra's Helix](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 1 [Ashnod's Altar](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 1 [Ring of Gix](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRing%5D+%5Bof%5D+%5BGix%5D) 1 [Urza's Guilt](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BGuilt%5D) 
-
-##### Mythic (2)
-
-2 [Strip Mine](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%2C+Artificer+Prodigy)
-
-[Deal Another Hand](https://web.archive.org/web/20150825000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Su-Chi)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Priest+of+Gix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gate+to+Phyrexia)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%27s+Groundbreaker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Priest+of+Gix)
+<section class="archive-deck" data-deck id="_mishra">
+<h2>Mishra</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D">Mishra, Artificer Prodigy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BWar%5D+%5BMachine%5D">Mishra's War Machine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BEngine%5D">Dragon Engine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSu-Chi%5D">Su-Chi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssembly-Worker%5D">Assembly-Worker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BGix%5D">Priest of Gix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BGuilt%5D">Urza's Guilt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BGroundbreaker%5D">Mishra's Groundbreaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeakstone%5D">Weakstone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BBauble%5D">Mishra's Bauble</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnkh%5D+%5Bof%5D+%5BMishra%5D">Ankh of Mishra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D">Mishra's Helix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D">Ashnod's Altar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRing%5D+%5Bof%5D+%5BGix%5D">Ring of Gix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndoskeleton%5D">Endoskeleton</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5BPhyrexia%5D">Gate to Phyrexia</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D">Strip Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D">Mishra's Factory</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D">Caves of Koilos</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I hope you enjoyed this look into *Magic*'s distant past. If you put these decks together and try them out, email me your best gameplay stories at candres@gmail.com. Otherwise, I'd love to hear what custom duel deck you'd like to make. I might even take on your suggestion in a future article!

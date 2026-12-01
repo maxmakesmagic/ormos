@@ -194,117 +194,70 @@ I sat down with Pro Tour *Ixalan* finalist Pascal Maynard and talked a bit about
 
 Here's an example of the deck, from *Magic Online*:
 
-#### Runeskjold's Izzet Phoenix – 5-0 Magic Online
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Arclight Phoenix](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArclight%5D+%5BPhoenix%5D) 4 [Crackling Drake](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BDrake%5D) 4 [Enigma Drake](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnigma%5D+%5BDrake%5D) 2 [Murmuring Mystic](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BMystic%5D) 
-
-##### Sorcery (18)
-
-4 [Chart a Course](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChart%5D+%5Ba%5D+%5BCourse%5D) 4 [Crash Through](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrash%5D+%5BThrough%5D) 2 [Maximize Velocity](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaximize%5D+%5BVelocity%5D) 4 [Tormenting Voice](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 4 [Warlord's Fury](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarlord%5D+%5BFury%5D) 
-
-##### Instant (8)
-
-4 [Lightning Strike](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Opt](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 
-
-##### Enchantment (2)
-
-2 [Search for Azcanta](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BAzcanta%5D) 
-
-##### Land (18)
-
-5 [Island](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Steam Vents](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Sulfur Falls](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Beacon Bolt](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5BBolt%5D) 2 [Dive Down](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BDown%5D) 4 [Fiery Cannonade](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BCannonade%5D) 3 [Negate](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Niv-Mizzet, Parun](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5BParun%5D) 1 [Ral, Izzet Viceroy](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRal,%5D+%5BIzzet%5D+%5BViceroy%5D) 
-
-##### Blue (17)
-
-2 [Murmuring Mystic](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BMystic%5D) 4 [Chart a Course](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChart%5D+%5Ba%5D+%5BCourse%5D) 4 [Opt](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 2 [Search for Azcanta](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BAzcanta%5D) 2 [Dive Down](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BDown%5D) 3 [Negate](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Red (26)
-
-4 [Arclight Phoenix](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArclight%5D+%5BPhoenix%5D) 4 [Crash Through](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrash%5D+%5BThrough%5D) 2 [Maximize Velocity](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaximize%5D+%5BVelocity%5D) 4 [Tormenting Voice](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 4 [Warlord's Fury](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarlord%5D+%5BFury%5D) 4 [Lightning Strike](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Fiery Cannonade](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BCannonade%5D) 
-
-##### Multi colored (14)
-
-4 [Crackling Drake](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BDrake%5D) 4 [Enigma Drake](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnigma%5D+%5BDrake%5D) 3 [Beacon Bolt](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5BBolt%5D) 2 [Niv-Mizzet, Parun](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5BParun%5D) 1 [Ral, Izzet Viceroy](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRal,%5D+%5BIzzet%5D+%5BViceroy%5D) 
-
-##### Colorless (18)
-
-5 [Island](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Steam Vents](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Sulfur Falls](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 
-
-75 Cards 
-
-##### 1 (16)
-
-4 [Crash Through](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrash%5D+%5BThrough%5D) 2 [Maximize Velocity](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaximize%5D+%5BVelocity%5D) 4 [Warlord's Fury](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarlord%5D+%5BFury%5D) 4 [Opt](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 2 [Dive Down](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BDown%5D) 
-
-##### 2 (17)
-
-4 [Chart a Course](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChart%5D+%5Ba%5D+%5BCourse%5D) 4 [Tormenting Voice](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 4 [Lightning Strike](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 2 [Search for Azcanta](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BAzcanta%5D) 3 [Negate](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### 3 (11)
-
-4 [Enigma Drake](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnigma%5D+%5BDrake%5D) 3 [Beacon Bolt](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5BBolt%5D) 4 [Fiery Cannonade](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BCannonade%5D) 
-
-##### 4 (10)
-
-4 [Arclight Phoenix](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArclight%5D+%5BPhoenix%5D) 4 [Crackling Drake](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BDrake%5D) 2 [Murmuring Mystic](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BMystic%5D) 
-
-##### 5 (1)
-
-1 [Ral, Izzet Viceroy](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRal,%5D+%5BIzzet%5D+%5BViceroy%5D) 
-
-##### 6 (2)
-
-2 [Niv-Mizzet, Parun](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5BParun%5D) 
-
-57 Cards 
-
-##### Common (34)
-
-4 [Crash Through](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrash%5D+%5BThrough%5D) 2 [Maximize Velocity](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaximize%5D+%5BVelocity%5D) 4 [Tormenting Voice](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 4 [Warlord's Fury](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarlord%5D+%5BFury%5D) 4 [Lightning Strike](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 5 [Island](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Dive Down](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BDown%5D) 4 [Fiery Cannonade](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BCannonade%5D) 
-
-##### Uncommon (24)
-
-4 [Crackling Drake](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BDrake%5D) 4 [Enigma Drake](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnigma%5D+%5BDrake%5D) 2 [Murmuring Mystic](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BMystic%5D) 4 [Chart a Course](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChart%5D+%5Ba%5D+%5BCourse%5D) 4 [Opt](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 3 [Beacon Bolt](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5BBolt%5D) 3 [Negate](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Rare (12)
-
-2 [Search for Azcanta](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BAzcanta%5D) 4 [Steam Vents](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Sulfur Falls](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 2 [Niv-Mizzet, Parun](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5BParun%5D) 
-
-##### Mythic (5)
-
-4 [Arclight Phoenix](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArclight%5D+%5BPhoenix%5D) 1 [Ral, Izzet Viceroy](https://web.archive.org/web/20181028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRal,%5D+%5BIzzet%5D+%5BViceroy%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arclight+Phoenix)
-
-[Deal Another Hand](https://web.archive.org/web/20181028000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chart+a+Course)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warlord%27s+Fury)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crackling+Drake)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfur+Falls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfur+Falls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Arclight Phoenix";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crackling Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Enigma Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Murmuring Mystic";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chart a Course";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Crash Through";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Maximize Velocity";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tormenting Voice";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Warlord's Fury";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lightning Strike";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"Opt";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Search for Azcanta";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Steam Vents";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sulfur Falls";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Beacon Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dive Down";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Fiery Cannonade";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Negate";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Niv-Mizzet, Parun";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ral, Izzet Viceroy";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="runeskjolds_izzet_phoenix__-_magic_online">
+<h2>Runeskjold's Izzet Phoenix – 5-0 Magic Online</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArclight%5D+%5BPhoenix%5D">Arclight Phoenix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BDrake%5D">Crackling Drake</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnigma%5D+%5BDrake%5D">Enigma Drake</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BMystic%5D">Murmuring Mystic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChart%5D+%5Ba%5D+%5BCourse%5D">Chart a Course</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrash%5D+%5BThrough%5D">Crash Through</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaximize%5D+%5BVelocity%5D">Maximize Velocity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D">Tormenting Voice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarlord%5D+%5BFury%5D">Warlord's Fury</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D">Opt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BAzcanta%5D">Search for Azcanta</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D">Sulfur Falls</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5BBolt%5D">Beacon Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BDown%5D">Dive Down</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BCannonade%5D">Fiery Cannonade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5BParun%5D">Niv-Mizzet, Parun</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRal,%5D+%5BIzzet%5D+%5BViceroy%5D">Ral, Izzet Viceroy</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 “It starts with Electromancer turn two," Maynard said. “If you have it, it's easy game ... You chain spells, draw cards, kill everything, and attack for a million."
 

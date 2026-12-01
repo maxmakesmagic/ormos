@@ -53,121 +53,73 @@ render_recovery:
 ---
 OK so here's the scenario. You've played a blinder and you're lying in tenth place going into the final draft. You know you need a minimum of 2-1 to make the top eight. After building your deck with the best cards available to you this is the list you come up with. The question is would you feel comfortable of your chances?
 
-#### Kai Budde
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Hallowed Healer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BHealer%5D) 1 [Aven Fisher](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFisher%5D) 1 [Balshan Griffin](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BGriffin%5D) 1 [Bomb Squad](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomb%5D+%5BSquad%5D) 1 [Cartographer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 1 [Diligent Farmhand](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiligent%5D+%5BFarmhand%5D) 1 [Krosan Archer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BArcher%5D) 1 [Krosan Avenger](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BAvenger%5D) 1 [Metamorphic Wurm](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphic%5D+%5BWurm%5D) 1 [Possessed Aven](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPossessed%5D+%5BAven%5D) 2 [Basking Rootwalla](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 1 [Centaur Veteran](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BVeteran%5D) 1 [Krosan Restorer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BRestorer%5D) 1 [Nantuko Blightcutter](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BBlightcutter%5D) 
-
-##### Sorcery (3)
-
-1 [Rites of Spring](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BSpring%5D) 1 [Roar of the Wurm](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 1 [Acorn Harvest](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 
-
-##### Instant (3)
-
-1 [Shelter](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 1 [Repel](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepel%5D) 1 [Circular Logic](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 
-
-##### Artifact (1)
-
-1 [Skycloud Egg](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkycloud%5D+%5BEgg%5D) 
-
-##### Enchantment (1)
-
-1 [Ghostly Wings](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BWings%5D) 
-
-##### Land (17)
-
-8 [Forest](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Timberland Ruins](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberland%5D+%5BRuins%5D) 
-
-40 Cards 
-
-##### White (2)
-
-1 [Hallowed Healer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BHealer%5D) 1 [Shelter](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 
-
-##### Blue (6)
-
-1 [Aven Fisher](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFisher%5D) 1 [Balshan Griffin](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BGriffin%5D) 1 [Possessed Aven](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPossessed%5D+%5BAven%5D) 1 [Repel](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepel%5D) 1 [Circular Logic](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 1 [Ghostly Wings](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BWings%5D) 
-
-##### Red (1)
-
-1 [Bomb Squad](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomb%5D+%5BSquad%5D) 
-
-##### Green (13)
-
-1 [Cartographer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 1 [Diligent Farmhand](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiligent%5D+%5BFarmhand%5D) 1 [Krosan Archer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BArcher%5D) 1 [Krosan Avenger](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BAvenger%5D) 1 [Metamorphic Wurm](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphic%5D+%5BWurm%5D) 2 [Basking Rootwalla](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 1 [Centaur Veteran](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BVeteran%5D) 1 [Krosan Restorer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BRestorer%5D) 1 [Nantuko Blightcutter](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BBlightcutter%5D) 1 [Rites of Spring](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BSpring%5D) 1 [Roar of the Wurm](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 1 [Acorn Harvest](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 
-
-##### Colorless (18)
-
-8 [Forest](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Timberland Ruins](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberland%5D+%5BRuins%5D) 1 [Skycloud Egg](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkycloud%5D+%5BEgg%5D) 
-
-40 Cards 
-
-##### 1 (4)
-
-1 [Diligent Farmhand](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiligent%5D+%5BFarmhand%5D) 2 [Basking Rootwalla](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 1 [Skycloud Egg](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkycloud%5D+%5BEgg%5D) 
-
-##### 2 (3)
-
-1 [Shelter](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 1 [Rites of Spring](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BSpring%5D) 1 [Ghostly Wings](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BWings%5D) 
-
-##### 3 (6)
-
-1 [Hallowed Healer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BHealer%5D) 1 [Cartographer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 1 [Krosan Avenger](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BAvenger%5D) 1 [Krosan Restorer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BRestorer%5D) 1 [Nantuko Blightcutter](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BBlightcutter%5D) 1 [Circular Logic](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 
-
-##### 4 (6)
-
-1 [Aven Fisher](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFisher%5D) 1 [Bomb Squad](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomb%5D+%5BSquad%5D) 1 [Krosan Archer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BArcher%5D) 1 [Possessed Aven](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPossessed%5D+%5BAven%5D) 1 [Repel](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepel%5D) 1 [Acorn Harvest](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 
-
-##### 5 (2)
-
-1 [Balshan Griffin](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BGriffin%5D) 1 [Metamorphic Wurm](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphic%5D+%5BWurm%5D) 
-
-##### 6 (1)
-
-1 [Centaur Veteran](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BVeteran%5D) 
-
-##### 7 (1)
-
-1 [Roar of the Wurm](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-8 [Forest](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Timberland Ruins](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberland%5D+%5BRuins%5D) 1 [Hallowed Healer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BHealer%5D) 1 [Aven Fisher](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFisher%5D) 1 [Cartographer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 1 [Diligent Farmhand](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiligent%5D+%5BFarmhand%5D) 1 [Krosan Archer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BArcher%5D) 1 [Krosan Avenger](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BAvenger%5D) 2 [Basking Rootwalla](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 1 [Centaur Veteran](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BVeteran%5D) 1 [Krosan Restorer](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BRestorer%5D) 1 [Shelter](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 1 [Repel](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepel%5D) 1 [Rites of Spring](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BSpring%5D) 1 [Circular Logic](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 1 [Ghostly Wings](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BWings%5D) 1 [Acorn Harvest](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 
-
-##### Uncommon (4)
-
-1 [Balshan Griffin](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BGriffin%5D) 1 [Metamorphic Wurm](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphic%5D+%5BWurm%5D) 1 [Skycloud Egg](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkycloud%5D+%5BEgg%5D) 1 [Roar of the Wurm](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 
-
-##### Rare (3)
-
-1 [Bomb Squad](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomb%5D+%5BSquad%5D) 1 [Possessed Aven](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPossessed%5D+%5BAven%5D) 1 [Nantuko Blightcutter](https://web.archive.org/web/20020303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BBlightcutter%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20020303000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Repel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Centaur+Veteran)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bomb+Squad)
-
-a:27:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Timberland Ruins";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hallowed Healer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Aven Fisher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Balshan Griffin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Bomb Squad";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cartographer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Diligent Farmhand";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Krosan Archer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Krosan Avenger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Metamorphic Wurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Possessed Aven";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Basking Rootwalla";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Centaur Veteran";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Krosan Restorer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Nantuko Blightcutter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Skycloud Egg";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Shelter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Repel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rites of Spring";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Roar of the Wurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Circular Logic";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ghostly Wings";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Acorn Harvest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="kai_budde">
+<h2>Kai Budde</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BHealer%5D">Hallowed Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFisher%5D">Aven Fisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BGriffin%5D">Balshan Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomb%5D+%5BSquad%5D">Bomb Squad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D">Cartographer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiligent%5D+%5BFarmhand%5D">Diligent Farmhand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BArcher%5D">Krosan Archer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BAvenger%5D">Krosan Avenger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphic%5D+%5BWurm%5D">Metamorphic Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPossessed%5D+%5BAven%5D">Possessed Aven</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D">Basking Rootwalla</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BVeteran%5D">Centaur Veteran</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BRestorer%5D">Krosan Restorer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BBlightcutter%5D">Nantuko Blightcutter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BSpring%5D">Rites of Spring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D">Roar of the Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D">Acorn Harvest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D">Shelter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepel%5D">Repel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D">Circular Logic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkycloud%5D+%5BEgg%5D">Skycloud Egg</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BWings%5D">Ghostly Wings</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberland%5D+%5BRuins%5D">Timberland Ruins</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

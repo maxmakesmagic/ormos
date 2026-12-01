@@ -97,119 +97,65 @@ So what is the best way to use [All Suns' Dawn](https://web.archive.org/web/2015
 
 I will leave that to you to figure out. I suspect that may prove to be a tricky build. I'll go a little more traditional and opt for a straight five-color build. The mana base will need plenty of help, but I think I've managed to make it all work. You'll be looking to include cards of every color that will end up in the graveyard. Just remember that [All Suns' Dawn](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Suns%27+Dawn) costs five mana, so you are probably not going to be casting the cards you get back from the graveyard on the same turn…well, not *all* of them.
 
-#### The Suns Will Come Out Tomorrow
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Shaman of Forgotten Ways](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5BForgotten%5D+%5BWays%5D) 4 [Dragonlord's Servant](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BServant%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Dragonlord Dromoka](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BDromoka%5D) 1 [Dragonlord Ojutai](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BOjutai%5D) 1 [Dragonlord Kolaghan](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BKolaghan%5D) 1 [Dragonlord Silumgar](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D) 1 [Atarka, World Render](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtarka,%5D+%5BWorld%5D+%5BRender%5D) 4 [Qasali Pridemage](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 1 [Mystic Snake](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 
-
-##### Sorcery (7)
-
-3 [All Suns' Dawn](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAll%5D+%5BSuns%27%5D+%5BDawn%5D) 4 [Kodama's Reach](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Instant (2)
-
-2 [Hero's Downfall](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Artifact (5)
-
-4 [Dragon Arch](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BArch%5D) 1 [Sensei's Divining Top](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Land (26)
-
-5 [Forest](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Temple of Abandon](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 2 [Temple of Plenty](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 2 [Temple of Malady](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 2 [Temple of Mystery](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 3 [Island](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-62 Cards 
-
-##### Black (2)
-
-2 [Hero's Downfall](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Red (4)
-
-4 [Dragonlord's Servant](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BServant%5D) 
-
-##### Green (15)
-
-4 [Shaman of Forgotten Ways](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5BForgotten%5D+%5BWays%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [All Suns' Dawn](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAll%5D+%5BSuns%27%5D+%5BDawn%5D) 4 [Kodama's Reach](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Multi colored (10)
-
-1 [Dragonlord Dromoka](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BDromoka%5D) 1 [Dragonlord Ojutai](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BOjutai%5D) 1 [Dragonlord Kolaghan](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BKolaghan%5D) 1 [Dragonlord Silumgar](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D) 1 [Atarka, World Render](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtarka,%5D+%5BWorld%5D+%5BRender%5D) 4 [Qasali Pridemage](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 1 [Mystic Snake](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 
-
-##### Colorless (31)
-
-4 [Dragon Arch](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BArch%5D) 1 [Sensei's Divining Top](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 5 [Forest](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Temple of Abandon](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 2 [Temple of Plenty](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 2 [Temple of Malady](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 2 [Temple of Mystery](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 3 [Island](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-62 Cards 
-
-##### 1 (1)
-
-1 [Sensei's Divining Top](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (12)
-
-4 [Dragonlord's Servant](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BServant%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Qasali Pridemage](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 
-
-##### 3 (10)
-
-4 [Shaman of Forgotten Ways](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5BForgotten%5D+%5BWays%5D) 2 [Hero's Downfall](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 4 [Kodama's Reach](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### 4 (1)
-
-1 [Mystic Snake](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 
-
-##### 5 (8)
-
-1 [Dragonlord Ojutai](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BOjutai%5D) 3 [All Suns' Dawn](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAll%5D+%5BSuns%27%5D+%5BDawn%5D) 4 [Dragon Arch](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BArch%5D) 
-
-##### 6 (3)
-
-1 [Dragonlord Dromoka](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BDromoka%5D) 1 [Dragonlord Kolaghan](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BKolaghan%5D) 1 [Dragonlord Silumgar](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D) 
-
-##### 7 (1)
-
-1 [Atarka, World Render](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtarka,%5D+%5BWorld%5D+%5BRender%5D) 
-
-36 Cards 
-
-##### Common (30)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Qasali Pridemage](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D) 4 [Kodama's Reach](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 5 [Forest](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Island](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (8)
-
-4 [Dragonlord's Servant](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BServant%5D) 4 [Dragon Arch](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BArch%5D) 
-
-##### Rare (15)
-
-1 [Atarka, World Render](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtarka,%5D+%5BWorld%5D+%5BRender%5D) 3 [All Suns' Dawn](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAll%5D+%5BSuns%27%5D+%5BDawn%5D) 2 [Hero's Downfall](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 1 [Mystic Snake](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D) 2 [Temple of Abandon](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 2 [Temple of Plenty](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 2 [Temple of Malady](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 2 [Temple of Mystery](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 
-
-##### Mythic (9)
-
-4 [Shaman of Forgotten Ways](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5BForgotten%5D+%5BWays%5D) 1 [Dragonlord Dromoka](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BDromoka%5D) 1 [Dragonlord Ojutai](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BOjutai%5D) 1 [Dragonlord Kolaghan](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BKolaghan%5D) 1 [Dragonlord Silumgar](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D) 1 [Sensei's Divining Top](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-62 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shaman+of+Forgotten+Ways)
-
-[Deal Another Hand](https://web.archive.org/web/20150505000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=All+Suns%27+Dawn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Qasali+Pridemage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Arch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="the_suns_will_come_out_tomorrow">
+<h2>The Suns Will Come Out Tomorrow</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (62)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5BForgotten%5D+%5BWays%5D">Shaman of Forgotten Ways</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BServant%5D">Dragonlord's Servant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BDromoka%5D">Dragonlord Dromoka</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BOjutai%5D">Dragonlord Ojutai</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BKolaghan%5D">Dragonlord Kolaghan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D">Dragonlord Silumgar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtarka,%5D+%5BWorld%5D+%5BRender%5D">Atarka, World Render</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQasali%5D+%5BPridemage%5D">Qasali Pridemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSnake%5D">Mystic Snake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAll%5D+%5BSuns%27%5D+%5BDawn%5D">All Suns' Dawn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BArch%5D">Dragon Arch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D">Temple of Abandon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D">Temple of Plenty</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D">Temple of Malady</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D">Temple of Mystery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The deck leans on [Shaman of Forgotten Ways](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+Forgotten+Ways), [Sakura-Tribe Elder](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), and [Kodama's Reach](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) to find the lands we need. [Dragonlord's Servant](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord%27s+Servant) is there to make the dragons cheaper to cast, while [Dragon Arch](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Arch) simply makes all our multicolored cards much easier to cast.
 
@@ -233,103 +179,57 @@ Art by [Matt Cavotta](https://web.archive.org/web/20150505000000/http://gatherer
 
 The fun part of the Oracle is that you can spend one mana and remove four +1/+1 counters to draw three cards. Basically, if you used four different colors of mana to cast [Etched Oracle](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Oracle), you get a bonus. There are plenty of ways to add +1/+1 counters to creatures, so it is certainly possible to start with fewer counters and work your way up to four. You could even get industrious and find ways to add plenty of counters in the hopes of drawing three cards multiple times. If only there was a creature that you could tap to double the number of counters on another creature…
 
-#### Glasses for an Oracle
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Vorel of the Hull Clade](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorel%5D+%5Bof%5D+%5Bthe%5D+%5BHull%5D+%5BClade%5D) 4 [Etched Oracle](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 4 [Trygon Predator](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D) 4 [Forgotten Ancient](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BAncient%5D) 4 [Gyre Sage](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGyre%5D+%5BSage%5D) 4 [Zameck Guildmage](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZameck%5D+%5BGuildmage%5D) 2 [Cytospawn Shambler](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytospawn%5D+%5BShambler%5D) 
-
-##### Sorcery (4)
-
-4 [Increasing Savagery](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BSavagery%5D) 
-
-##### Instant (3)
-
-3 [Hunger of the Howlpack](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunger%5D+%5Bof%5D+%5Bthe%5D+%5BHowlpack%5D) 
-
-##### Artifact (3)
-
-3 [Chromatic Lantern](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 
-
-##### Land (28)
-
-4 [Vivid Grove](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 4 [Vivid Creek](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 4 [Temple of Mystery](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 4 [Breeding Pool](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 7 [Forest](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-64 Cards 
-
-##### Green (17)
-
-4 [Forgotten Ancient](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BAncient%5D) 4 [Gyre Sage](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGyre%5D+%5BSage%5D) 4 [Increasing Savagery](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BSavagery%5D) 3 [Hunger of the Howlpack](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunger%5D+%5Bof%5D+%5Bthe%5D+%5BHowlpack%5D) 2 [Cytospawn Shambler](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytospawn%5D+%5BShambler%5D) 
-
-##### Multi colored (12)
-
-4 [Vorel of the Hull Clade](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorel%5D+%5Bof%5D+%5Bthe%5D+%5BHull%5D+%5BClade%5D) 4 [Trygon Predator](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D) 4 [Zameck Guildmage](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZameck%5D+%5BGuildmage%5D) 
-
-##### Colorless (35)
-
-4 [Etched Oracle](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 3 [Chromatic Lantern](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 4 [Vivid Grove](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 4 [Vivid Creek](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 4 [Temple of Mystery](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 4 [Breeding Pool](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 7 [Forest](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-64 Cards 
-
-##### 1 (3)
-
-3 [Hunger of the Howlpack](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunger%5D+%5Bof%5D+%5Bthe%5D+%5BHowlpack%5D) 
-
-##### 2 (8)
-
-4 [Gyre Sage](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGyre%5D+%5BSage%5D) 4 [Zameck Guildmage](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZameck%5D+%5BGuildmage%5D) 
-
-##### 3 (11)
-
-4 [Vorel of the Hull Clade](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorel%5D+%5Bof%5D+%5Bthe%5D+%5BHull%5D+%5BClade%5D) 4 [Trygon Predator](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D) 3 [Chromatic Lantern](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 
-
-##### 4 (12)
-
-4 [Etched Oracle](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 4 [Forgotten Ancient](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BAncient%5D) 4 [Increasing Savagery](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BSavagery%5D) 
-
-##### 7 (2)
-
-2 [Cytospawn Shambler](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytospawn%5D+%5BShambler%5D) 
-
-36 Cards 
-
-##### Common (17)
-
-3 [Hunger of the Howlpack](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunger%5D+%5Bof%5D+%5Bthe%5D+%5BHowlpack%5D) 2 [Cytospawn Shambler](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytospawn%5D+%5BShambler%5D) 7 [Forest](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (20)
-
-4 [Etched Oracle](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 4 [Trygon Predator](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D) 4 [Zameck Guildmage](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZameck%5D+%5BGuildmage%5D) 4 [Vivid Grove](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 4 [Vivid Creek](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 
-
-##### Rare (23)
-
-4 [Vorel of the Hull Clade](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorel%5D+%5Bof%5D+%5Bthe%5D+%5BHull%5D+%5BClade%5D) 4 [Forgotten Ancient](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BAncient%5D) 4 [Gyre Sage](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGyre%5D+%5BSage%5D) 4 [Increasing Savagery](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BSavagery%5D) 3 [Chromatic Lantern](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 4 [Temple of Mystery](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 
-
-##### Mythic (4)
-
-4 [Breeding Pool](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 
-
-64 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vorel+of+the+Hull+Clade)
-
-[Deal Another Hand](https://web.archive.org/web/20150505000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cytospawn+Shambler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vorel+of+the+Hull+Clade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vorel+of+the+Hull+Clade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Etched+Oracle)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trygon+Predator)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Creek)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromatic+Lantern)
+<section class="archive-deck" data-deck id="glasses_for_an_oracle">
+<h2>Glasses for an Oracle</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (64)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorel%5D+%5Bof%5D+%5Bthe%5D+%5BHull%5D+%5BClade%5D">Vorel of the Hull Clade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D">Etched Oracle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D">Trygon Predator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BAncient%5D">Forgotten Ancient</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGyre%5D+%5BSage%5D">Gyre Sage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZameck%5D+%5BGuildmage%5D">Zameck Guildmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytospawn%5D+%5BShambler%5D">Cytospawn Shambler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BSavagery%5D">Increasing Savagery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunger%5D+%5Bof%5D+%5Bthe%5D+%5BHowlpack%5D">Hunger of the Howlpack</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D">Chromatic Lantern</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D">Vivid Grove</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D">Vivid Creek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D">Temple of Mystery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The idea is pretty straightforward: use [Vorel of the Hull Clade](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vorel+of+the+Hull+Clade) to double the number of +1/+1 counters on the [Etched Oracle](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Oracle). Attack with an 8/8 Oracle, then look at removing counters to draw more cards. [Forgotten Ancient](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient) always accumulates counters, and the Elemental is happy to share them. [Increasing Savagery](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Increasing+Savagery) and [Hunger of the Howlpack](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunger+of+the+Howlpack) add to the +1/+1 counter fun. [Gyre Sage](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gyre+Sage) also likes counters and can really help with the larger mana costs as it gets bigger. [Cytospawn Shambler](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cytospawn+Shambler) offers trample to all its friends and since the creatures should be getting pretty big, trample is probably a good plan. [Chromatic Lantern](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Lantern) and the Vivid lands can be used to make all colors of mana, so the [Etched Oracle](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Oracle) should always start with four counters, even though the deck is only two colors.
 
@@ -339,111 +239,59 @@ The idea is pretty straightforward: use [Vorel of the Hull Clade](https://web.ar
 
 Most decks I've seen with [Etched Monstrosity](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Monstrosity) ignore the draw three card bonus, and just get rid of the -1/-1 counters. [Melira, Sylvok Outcast](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%2C+Sylvok+Outcast) keeps -1/-1 counters off your creatures, so the [Etched Monstrosity](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Monstrosity) would come out as a 10/10 for five. While I can see the allure of that—especially when you give it infect so it kills in a single turn—I'm greedy and want it all!
 
-#### Monsters by Lantern
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Etched Monstrosity](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BMonstrosity%5D) 4 [Wall of Blossoms](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBlossoms%5D) 4 [Hornet Nest](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 3 [Acidic Slime](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 
-
-##### Sorcery (4)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Instant (4)
-
-4 [Unnatural Predation](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BPredation%5D) 
-
-##### Artifact (4)
-
-4 [Chromatic Lantern](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 
-
-##### Enchantment (9)
-
-3 [Asceticism](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsceticism%5D) 3 [Glistening Oil](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlistening%5D+%5BOil%5D) 3 [Pernicious Deed](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D) 
-
-##### Land (24)
-
-4 [Temple of Malady](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 11 [Forest](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Swamp](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (7)
-
-3 [Glistening Oil](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlistening%5D+%5BOil%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Green (18)
-
-4 [Unnatural Predation](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BPredation%5D) 3 [Asceticism](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsceticism%5D) 4 [Wall of Blossoms](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBlossoms%5D) 4 [Hornet Nest](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 3 [Acidic Slime](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 
-
-##### Multi colored (3)
-
-3 [Pernicious Deed](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D) 
-
-##### Colorless (32)
-
-4 [Etched Monstrosity](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BMonstrosity%5D) 4 [Chromatic Lantern](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 4 [Temple of Malady](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 11 [Forest](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Swamp](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Unnatural Predation](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BPredation%5D) 
-
-##### 2 (7)
-
-3 [Glistening Oil](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlistening%5D+%5BOil%5D) 4 [Wall of Blossoms](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBlossoms%5D) 
-
-##### 3 (11)
-
-4 [Chromatic Lantern](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 4 [Hornet Nest](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 3 [Pernicious Deed](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D) 
-
-##### 4 (4)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### 5 (10)
-
-4 [Etched Monstrosity](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BMonstrosity%5D) 3 [Asceticism](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsceticism%5D) 3 [Acidic Slime](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 
-
-36 Cards 
-
-##### Common (24)
-
-4 [Unnatural Predation](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BPredation%5D) 11 [Forest](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Swamp](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (11)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Wall of Blossoms](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBlossoms%5D) 3 [Acidic Slime](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 
-
-##### Rare (22)
-
-4 [Etched Monstrosity](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BMonstrosity%5D) 4 [Chromatic Lantern](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 3 [Asceticism](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsceticism%5D) 3 [Glistening Oil](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlistening%5D+%5BOil%5D) 4 [Hornet Nest](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 4 [Temple of Malady](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 
-
-##### Mythic (3)
-
-3 [Pernicious Deed](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Etched+Monstrosity)
-
-[Deal Another Hand](https://web.archive.org/web/20150505000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Acidic+Slime)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Etched+Monstrosity)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Asceticism)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unnatural+Predation)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Etched+Monstrosity)
+<section class="archive-deck" data-deck id="monsters_by_lantern">
+<h2>Monsters by Lantern</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BMonstrosity%5D">Etched Monstrosity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBlossoms%5D">Wall of Blossoms</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D">Hornet Nest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D">Acidic Slime</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BPredation%5D">Unnatural Predation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D">Chromatic Lantern</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsceticism%5D">Asceticism</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlistening%5D+%5BOil%5D">Glistening Oil</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D">Pernicious Deed</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D">Temple of Malady</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The [Chromatic Lantern](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Lantern) sets up the land to produce all five colors and remove the -1/-1 counters. Since the deck relies heavily on the Lantern and the [Etched Monstrosity](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Monstrosity), you may want to use a [Diabolic Tutor](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Tutor) to get it or the Monstrosity. The [Glistening Oil](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glistening+Oil) gives your Monstrosity infect, while [Unnatural Predation](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unnatural+Predation) is there to make sure it isn't stopped by a single 1/1. [Wall of Blossoms](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms) digs a little deeper into the deck, while [Pernicious Deed](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) and [Acidic Slime](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) are there to handle the problems your opponents send your way. Hopefully you won't need it, but the [Hornet Nest](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Nest) is a further deterrent to others in their attempts to send creatures your way.
 

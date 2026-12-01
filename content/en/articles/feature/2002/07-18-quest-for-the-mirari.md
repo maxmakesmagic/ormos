@@ -114,113 +114,70 @@ Here are some examples of ways you can assign factions in search for the [Mirari
 
 Pretty much every white card in *Odyssey* Block falls under the militaristic organization called The Order. Led by a combination of nomad warriors and aven, The Order sees its job as upholding the law on Otaria. Whereas white has always been the “good guys” in past stories, here they are kind of a pain in the *tuchus*...
 
-#### The Order
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-3 [Mystic Zealot](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BZealot%5D) 3 [Teroh's Faithful](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeroh%5D+%5BFaithful%5D) 2 [Aven Flock](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFlock%5D) 2 [Angel of Retribution](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BRetribution%5D) 1 [Lieutenant Kirtar](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLieutenant%5D+%5BKirtar%5D) 1 [Pianna, Nomad Captain](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPianna,%5D+%5BNomad%5D+%5BCaptain%5D) 1 [Commander Eesha](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommander%5D+%5BEesha%5D) 1 [Major Teroh](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMajor%5D+%5BTeroh%5D) 
-
-##### Sorcery (5)
-
-4 [Battle Screech](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 1 [Kirtar's Wrath](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 
-
-##### Instant (9)
-
-3 [Gallantry](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGallantry%5D) 2 [Lead Astray](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLead%5D+%5BAstray%5D) 2 [Vengeful Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDreams%5D) 2 [Chastise](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChastise%5D) 
-
-##### Artifact (1)
-
-1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-##### Enchantment (4)
-
-4 [Kirtar's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BDesire%5D) 
-
-##### Land (24)
-
-22 [Plains](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Nomad Stadium](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BStadium%5D) 
-
-##### Other (3)
-
-3 Teroh's Chosen 
-
-60 Cards 
-
-##### White (32)
-
-3 [Mystic Zealot](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BZealot%5D) 3 [Teroh's Faithful](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeroh%5D+%5BFaithful%5D) 2 [Aven Flock](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFlock%5D) 2 [Angel of Retribution](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BRetribution%5D) 1 [Lieutenant Kirtar](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLieutenant%5D+%5BKirtar%5D) 1 [Pianna, Nomad Captain](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPianna,%5D+%5BNomad%5D+%5BCaptain%5D) 1 [Commander Eesha](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommander%5D+%5BEesha%5D) 1 [Major Teroh](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMajor%5D+%5BTeroh%5D) 4 [Kirtar's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BDesire%5D) 4 [Battle Screech](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 3 [Gallantry](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGallantry%5D) 2 [Lead Astray](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLead%5D+%5BAstray%5D) 2 [Vengeful Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDreams%5D) 2 [Chastise](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChastise%5D) 1 [Kirtar's Wrath](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 
-
-##### Colorless (28)
-
-22 [Plains](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Nomad Stadium](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BStadium%5D) 3 Teroh's Chosen 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Kirtar's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BDesire%5D) 
-
-##### 2 (7)
-
-3 [Gallantry](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGallantry%5D) 2 [Lead Astray](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLead%5D+%5BAstray%5D) 2 [Vengeful Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDreams%5D) 
-
-##### 3 (2)
-
-1 [Lieutenant Kirtar](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLieutenant%5D+%5BKirtar%5D) 1 [Pianna, Nomad Captain](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPianna,%5D+%5BNomad%5D+%5BCaptain%5D) 
-
-##### 4 (14)
-
-3 [Mystic Zealot](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BZealot%5D) 3 [Teroh's Faithful](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeroh%5D+%5BFaithful%5D) 1 [Commander Eesha](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommander%5D+%5BEesha%5D) 1 [Major Teroh](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMajor%5D+%5BTeroh%5D) 4 [Battle Screech](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 2 [Chastise](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChastise%5D) 
-
-##### 5 (3)
-
-2 [Aven Flock](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFlock%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-##### 6 (1)
-
-1 [Kirtar's Wrath](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 
-
-##### 7 (2)
-
-2 [Angel of Retribution](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BRetribution%5D) 
-
-33 Cards 
-
-##### Common (36)
-
-22 [Plains](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 Teroh's Chosen 3 [Teroh's Faithful](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeroh%5D+%5BFaithful%5D) 2 [Aven Flock](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFlock%5D) 4 [Kirtar's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BDesire%5D) 2 [Lead Astray](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLead%5D+%5BAstray%5D) 
-
-##### Uncommon (17)
-
-2 [Nomad Stadium](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BStadium%5D) 3 [Mystic Zealot](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BZealot%5D) 2 [Angel of Retribution](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BRetribution%5D) 1 [Pianna, Nomad Captain](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPianna,%5D+%5BNomad%5D+%5BCaptain%5D) 4 [Battle Screech](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 3 [Gallantry](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGallantry%5D) 2 [Chastise](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChastise%5D) 
-
-##### Rare (7)
-
-1 [Lieutenant Kirtar](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLieutenant%5D+%5BKirtar%5D) 1 [Commander Eesha](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommander%5D+%5BEesha%5D) 1 [Major Teroh](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMajor%5D+%5BTeroh%5D) 2 [Vengeful Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDreams%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 1 [Kirtar's Wrath](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20020718000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystic+Zealot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battle+Screech)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gallantry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chastise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lead+Astray)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Nomad Stadium";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mystic Zealot";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Teroh's Faithful";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Aven Flock";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Angel of Retribution";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lieutenant Kirtar";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Pianna, Nomad Captain";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Commander Eesha";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Major Teroh";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kirtar's Desire";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Battle Screech";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Gallantry";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lead Astray";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vengeful Dreams";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Chastise";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Mirari";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kirtar's Wrath";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_order">
+<h2>The Order</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BZealot%5D">Mystic Zealot</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeroh%5D+%5BFaithful%5D">Teroh's Faithful</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFlock%5D">Aven Flock</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BRetribution%5D">Angel of Retribution</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLieutenant%5D+%5BKirtar%5D">Lieutenant Kirtar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPianna,%5D+%5BNomad%5D+%5BCaptain%5D">Pianna, Nomad Captain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommander%5D+%5BEesha%5D">Commander Eesha</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMajor%5D+%5BTeroh%5D">Major Teroh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D">Battle Screech</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D">Kirtar's Wrath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGallantry%5D">Gallantry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLead%5D+%5BAstray%5D">Lead Astray</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDreams%5D">Vengeful Dreams</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChastise%5D">Chastise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D">Mirari</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BDesire%5D">Kirtar's Desire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BStadium%5D">Nomad Stadium</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teroh%27s+Chosen">Teroh's Chosen</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **The deck:** This deck seeks to stall the ground while pecking away at an opponent through the air. Because it can slow things down with lifegain and creature control, it has a reasonable shot at digging through its library to find the [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari). I thought [Divine Sacrament](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Sacrament), while fitting thematically, was too powerful a card. In fact you'll see that I avoided using any global enchantments at all, though you may decide to do otherwise.
 
@@ -228,212 +185,127 @@ a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:
 
 Emperor [Aboshan, Cephalid Emperor](https://web.archive.org/web/20020718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aboshan%252C%2BCephalid%2BEmperor) and his wife [Llawan, Cephalid Empress](https://web.archive.org/web/20020718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llawan%252C%2BCephalid%2BEmpress) rule everything beneath the sea. Sadly, they hate each other. In fact, the two spend most of their time plotting against one another and tolerating land-dwellers only when necessary. When the [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) appears, their squabbles take on new energy as they search for the powerful artifact...
 
-#### Mer Empire - Aboshan
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-3 [Cephalid Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 3 [Cephalid Looter](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 3 [Cephalid Inkshrouder](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BInkshrouder%5D) 3 [Cephalid Retainer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BRetainer%5D) 2 [Cephalid Broker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 
-
-##### Sorcery (3)
-
-3 [Turbulent Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurbulent%5D+%5BDreams%5D) 
-
-##### Instant (11)
-
-3 [Keep Watch](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeep%5D+%5BWatch%5D) 3 [Plagiarize](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagiarize%5D) 3 [Fervent Denial](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervent%5D+%5BDenial%5D) 2 [Deluge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 
-
-##### Artifact (1)
-
-1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-##### Enchantment (6)
-
-4 [Aboshan's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan%5D+%5BDesire%5D) 2 [Persuasion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 
-
-##### Land (24)
-
-22 [Island](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Cephalid Coliseum](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D) 
-
-60 Cards 
-
-##### Blue (35)
-
-3 [Cephalid Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 3 [Cephalid Looter](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 3 [Cephalid Inkshrouder](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BInkshrouder%5D) 3 [Cephalid Retainer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BRetainer%5D) 2 [Cephalid Broker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 4 [Aboshan's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan%5D+%5BDesire%5D) 3 [Turbulent Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurbulent%5D+%5BDreams%5D) 3 [Keep Watch](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeep%5D+%5BWatch%5D) 3 [Plagiarize](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagiarize%5D) 3 [Fervent Denial](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervent%5D+%5BDenial%5D) 2 [Deluge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 2 [Persuasion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 
-
-##### Colorless (25)
-
-22 [Island](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Cephalid Coliseum](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Aboshan's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan%5D+%5BDesire%5D) 
-
-##### 2 (6)
-
-3 [Cephalid Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 3 [Turbulent Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurbulent%5D+%5BDreams%5D) 
-
-##### 3 (11)
-
-3 [Cephalid Looter](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 3 [Cephalid Inkshrouder](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BInkshrouder%5D) 3 [Keep Watch](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeep%5D+%5BWatch%5D) 2 [Deluge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 
-
-##### 4 (8)
-
-3 [Cephalid Retainer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BRetainer%5D) 2 [Cephalid Broker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 3 [Plagiarize](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagiarize%5D) 
-
-##### 5 (6)
-
-3 [Fervent Denial](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervent%5D+%5BDenial%5D) 2 [Persuasion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-##### 6 (1)
-
-1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 
-
-36 Cards 
-
-##### Common (35)
-
-22 [Island](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Cephalid Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 3 [Cephalid Looter](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 4 [Aboshan's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan%5D+%5BDesire%5D) 3 [Keep Watch](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeep%5D+%5BWatch%5D) 
-
-##### Uncommon (12)
-
-3 [Cephalid Inkshrouder](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BInkshrouder%5D) 2 [Cephalid Broker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 3 [Fervent Denial](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervent%5D+%5BDenial%5D) 2 [Deluge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 2 [Persuasion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 
-
-##### Rare (11)
-
-3 [Cephalid Retainer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BRetainer%5D) 1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 3 [Turbulent Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurbulent%5D+%5BDreams%5D) 3 [Plagiarize](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagiarize%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-##### Mythic (2)
-
-2 [Cephalid Coliseum](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20020718000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Retainer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Persuasion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cephalid Coliseum";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cephalid Scout";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cephalid Looter";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Cephalid Inkshrouder";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cephalid Retainer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cephalid Broker";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Aboshan, Cephalid Emperor";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aboshan's Desire";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Turbulent Dreams";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Keep Watch";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Plagiarize";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fervent Denial";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Deluge";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Persuasion";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Mirari";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-  
-
-#### Mer Empire - Llawan
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-3 [Cephalid Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 3 [Cephalid Looter](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 2 [Cephalid Inkshrouder](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BInkshrouder%5D) 2 [Cephalid Broker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 2 [Cephalid Sage](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BSage%5D) 2 [Cephalid Retainer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BRetainer%5D) 1 [Llawan, Cephalid Empress](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlawan,%5D+%5BCephalid%5D+%5BEmpress%5D) 
-
-##### Sorcery (7)
-
-4 [Touch of Invisibility](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5BInvisibility%5D) 3 [Churning Eddy](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChurning%5D+%5BEddy%5D) 
-
-##### Instant (3)
-
-3 [Keep Watch](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeep%5D+%5BWatch%5D) 
-
-##### Artifact (1)
-
-1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-##### Enchantment (6)
-
-4 [Immobilizing Ink](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmobilizing%5D+%5BInk%5D) 2 [Persuasion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 
-
-##### Land (24)
-
-22 [Island](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Cephalid Coliseum](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D) 
-
-##### Other (4)
-
-4 Aether Burst 
-
-60 Cards 
-
-##### Blue (31)
-
-3 [Cephalid Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 3 [Cephalid Looter](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 2 [Cephalid Inkshrouder](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BInkshrouder%5D) 2 [Cephalid Broker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 2 [Cephalid Sage](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BSage%5D) 2 [Cephalid Retainer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BRetainer%5D) 1 [Llawan, Cephalid Empress](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlawan,%5D+%5BCephalid%5D+%5BEmpress%5D) 4 [Immobilizing Ink](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmobilizing%5D+%5BInk%5D) 4 [Touch of Invisibility](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5BInvisibility%5D) 3 [Keep Watch](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeep%5D+%5BWatch%5D) 3 [Churning Eddy](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChurning%5D+%5BEddy%5D) 2 [Persuasion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 
-
-##### Colorless (29)
-
-22 [Island](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Cephalid Coliseum](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D) 4 Aether Burst 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-60 Cards 
-
-##### 2 (7)
-
-3 [Cephalid Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 4 [Immobilizing Ink](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmobilizing%5D+%5BInk%5D) 
-
-##### 3 (8)
-
-3 [Cephalid Looter](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 2 [Cephalid Inkshrouder](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BInkshrouder%5D) 3 [Keep Watch](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeep%5D+%5BWatch%5D) 
-
-##### 4 (14)
-
-2 [Cephalid Broker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 2 [Cephalid Sage](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BSage%5D) 2 [Cephalid Retainer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BRetainer%5D) 1 [Llawan, Cephalid Empress](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlawan,%5D+%5BCephalid%5D+%5BEmpress%5D) 4 [Touch of Invisibility](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5BInvisibility%5D) 3 [Churning Eddy](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChurning%5D+%5BEddy%5D) 
-
-##### 5 (3)
-
-2 [Persuasion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-32 Cards 
-
-##### Common (46)
-
-22 [Island](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Cephalid Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 3 [Cephalid Looter](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 4 Aether Burst 4 [Immobilizing Ink](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmobilizing%5D+%5BInk%5D) 4 [Touch of Invisibility](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5BInvisibility%5D) 3 [Keep Watch](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeep%5D+%5BWatch%5D) 3 [Churning Eddy](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChurning%5D+%5BEddy%5D) 
-
-##### Uncommon (8)
-
-2 [Cephalid Inkshrouder](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BInkshrouder%5D) 2 [Cephalid Broker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 2 [Cephalid Sage](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BSage%5D) 2 [Persuasion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 
-
-##### Rare (4)
-
-2 [Cephalid Retainer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BRetainer%5D) 1 [Llawan, Cephalid Empress](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlawan,%5D+%5BCephalid%5D+%5BEmpress%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-##### Mythic (2)
-
-2 [Cephalid Coliseum](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20020718000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Scout)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llawan%2C+Cephalid+Empress)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Inkshrouder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cephalid Coliseum";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cephalid Scout";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cephalid Looter";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Cephalid Inkshrouder";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cephalid Broker";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cephalid Sage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cephalid Retainer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Llawan, Cephalid Empress";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Immobilizing Ink";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Touch of Invisibility";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Keep Watch";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Churning Eddy";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Persuasion";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Mirari";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="mer_empire_-_aboshan">
+<h2>Mer Empire - Aboshan</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D">Cephalid Scout</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D">Cephalid Looter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BInkshrouder%5D">Cephalid Inkshrouder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BRetainer%5D">Cephalid Retainer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D">Cephalid Broker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D">Aboshan, Cephalid Emperor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurbulent%5D+%5BDreams%5D">Turbulent Dreams</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeep%5D+%5BWatch%5D">Keep Watch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagiarize%5D">Plagiarize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervent%5D+%5BDenial%5D">Fervent Denial</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D">Deluge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D">Mirari</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan%5D+%5BDesire%5D">Aboshan's Desire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D">Persuasion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D">Cephalid Coliseum</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+
+<section class="archive-deck" data-deck id="mer_empire_-_llawan">
+<h2>Mer Empire - Llawan</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D">Cephalid Scout</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D">Cephalid Looter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BInkshrouder%5D">Cephalid Inkshrouder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D">Cephalid Broker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BSage%5D">Cephalid Sage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BRetainer%5D">Cephalid Retainer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlawan,%5D+%5BCephalid%5D+%5BEmpress%5D">Llawan, Cephalid Empress</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5BInvisibility%5D">Touch of Invisibility</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChurning%5D+%5BEddy%5D">Churning Eddy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeep%5D+%5BWatch%5D">Keep Watch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D">Mirari</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmobilizing%5D+%5BInk%5D">Immobilizing Ink</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D">Persuasion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D">Cephalid Coliseum</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Burst">Aether Burst</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **The decks:** The decks are functionally pretty similar, since both Aboshan and Llawan employ half the Mer Empire. Llawan's deck is focused a bit more on bounce while Aboshan's focuses more on tapping. Yes, Llawan singlehandedly slaughters other blue decks, but then this fits the novels somewhat. Against a non-blue deck, each deck will need to use its card drawing to find the [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) because their creatures will have a hard time competing.
 
@@ -441,109 +313,70 @@ a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:
 
 The Krosan Forest is the most identifiable geographic feature of Otaria, a seemingly endless stretch of trees that takes up much of the continent. The insectlike Nantuko and forest druids see the [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari)'s danger and rally the creatures of the forest to destroy it, all under the direction of [Thriss, nantuko Primus](https://web.archive.org/web/20020718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thriss%252C%2Bnantuko%2BPrimus)...
 
-#### Krosan Forest
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-3 [Krosan Wayfarer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BWayfarer%5D) 2 [Seton's Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BScout%5D) 2 [Nantuko Disciple](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BDisciple%5D) 2 [Krosan Archer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BArcher%5D) 2 [Springing Tiger](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringing%5D+%5BTiger%5D) 1 [Seton, Krosan Protector](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton,%5D+%5BKrosan%5D+%5BProtector%5D) 1 [Nantuko Cultivator](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 1 [Stone-Tongue Basilisk](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone-Tongue%5D+%5BBasilisk%5D) 1 [Thriss, Nantuko Primus](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriss,%5D+%5BNantuko%5D+%5BPrimus%5D) 
-
-##### Sorcery (11)
-
-3 [Call of the Herd](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 3 [Overrun](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 3 [Roar of the Wurm](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 2 [Grizzly Fate](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 
-
-##### Instant (3)
-
-3 [Sudden Strength](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStrength%5D) 
-
-##### Artifact (1)
-
-1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-##### Enchantment (4)
-
-4 [Seton's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BDesire%5D) 
-
-##### Land (24)
-
-22 [Forest](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Centaur Garden](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BGarden%5D) 
-
-##### Other (2)
-
-2 Centaur Restorer 
-
-60 Cards 
-
-##### Green (33)
-
-3 [Krosan Wayfarer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BWayfarer%5D) 2 [Seton's Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BScout%5D) 2 [Nantuko Disciple](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BDisciple%5D) 2 [Krosan Archer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BArcher%5D) 2 [Springing Tiger](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringing%5D+%5BTiger%5D) 1 [Seton, Krosan Protector](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton,%5D+%5BKrosan%5D+%5BProtector%5D) 1 [Nantuko Cultivator](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 1 [Stone-Tongue Basilisk](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone-Tongue%5D+%5BBasilisk%5D) 1 [Thriss, Nantuko Primus](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriss,%5D+%5BNantuko%5D+%5BPrimus%5D) 4 [Seton's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BDesire%5D) 3 [Call of the Herd](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 3 [Sudden Strength](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStrength%5D) 3 [Overrun](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 3 [Roar of the Wurm](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 2 [Grizzly Fate](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 
-
-##### Colorless (27)
-
-22 [Forest](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Centaur Garden](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BGarden%5D) 2 Centaur Restorer 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Krosan Wayfarer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BWayfarer%5D) 
-
-##### 2 (2)
-
-2 [Seton's Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BScout%5D) 
-
-##### 3 (8)
-
-1 [Seton, Krosan Protector](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton,%5D+%5BKrosan%5D+%5BProtector%5D) 4 [Seton's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BDesire%5D) 3 [Call of the Herd](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 
-
-##### 4 (10)
-
-2 [Nantuko Disciple](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BDisciple%5D) 2 [Krosan Archer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BArcher%5D) 2 [Springing Tiger](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringing%5D+%5BTiger%5D) 1 [Nantuko Cultivator](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 3 [Sudden Strength](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStrength%5D) 
-
-##### 5 (6)
-
-3 [Overrun](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 2 [Grizzly Fate](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-##### 7 (5)
-
-1 [Stone-Tongue Basilisk](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone-Tongue%5D+%5BBasilisk%5D) 1 [Thriss, Nantuko Primus](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriss,%5D+%5BNantuko%5D+%5BPrimus%5D) 3 [Roar of the Wurm](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 
-
-34 Cards 
-
-##### Common (40)
-
-22 [Forest](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Krosan Wayfarer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BWayfarer%5D) 2 [Nantuko Disciple](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BDisciple%5D) 2 Centaur Restorer 2 [Krosan Archer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BArcher%5D) 2 [Springing Tiger](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringing%5D+%5BTiger%5D) 4 [Seton's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BDesire%5D) 3 [Sudden Strength](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStrength%5D) 
-
-##### Uncommon (13)
-
-2 [Centaur Garden](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BGarden%5D) 2 [Seton's Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BScout%5D) 1 [Nantuko Cultivator](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 3 [Overrun](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 3 [Roar of the Wurm](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 2 [Grizzly Fate](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 
-
-##### Rare (7)
-
-1 [Seton, Krosan Protector](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton,%5D+%5BKrosan%5D+%5BProtector%5D) 1 [Stone-Tongue Basilisk](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone-Tongue%5D+%5BBasilisk%5D) 1 [Thriss, Nantuko Primus](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriss,%5D+%5BNantuko%5D+%5BPrimus%5D) 3 [Call of the Herd](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20020718000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seton%27s+Desire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Springing+Tiger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Archer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grizzly+Fate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirari)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Centaur Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Krosan Wayfarer";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Seton's Scout";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nantuko Disciple";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Krosan Archer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Springing Tiger";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Seton, Krosan Protector";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nantuko Cultivator";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Stone-Tongue Basilisk";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Thriss, Nantuko Primus";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Seton's Desire";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Call of the Herd";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sudden Strength";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Overrun";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Roar of the Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Grizzly Fate";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Mirari";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="krosan_forest">
+<h2>Krosan Forest</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BWayfarer%5D">Krosan Wayfarer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BScout%5D">Seton's Scout</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BDisciple%5D">Nantuko Disciple</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BArcher%5D">Krosan Archer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringing%5D+%5BTiger%5D">Springing Tiger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton,%5D+%5BKrosan%5D+%5BProtector%5D">Seton, Krosan Protector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D">Nantuko Cultivator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone-Tongue%5D+%5BBasilisk%5D">Stone-Tongue Basilisk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriss,%5D+%5BNantuko%5D+%5BPrimus%5D">Thriss, Nantuko Primus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D">Call of the Herd</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D">Overrun</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D">Roar of the Wurm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D">Grizzly Fate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStrength%5D">Sudden Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D">Mirari</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BDesire%5D">Seton's Desire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BGarden%5D">Centaur Garden</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Centaur+Restorer">Centaur Restorer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **The deck:** No subtlety here, just lots and lots of creatures--twice the number of some other decks--and mana to cast big, impressive spells. This deck should have no trouble overcoming enchantments and destroying opposing [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari). It has no card-search, however, to find its own [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari)--it just beats things up hoping the artifact will show up.
 
@@ -551,109 +384,65 @@ a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:
 
 The *Odyssey* storyline has [Kamahl, Pit Fighter](https://web.archive.org/web/20020718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kamahl%252C%2BPit%2BFighter) as its protagonist. The barbarian from the Pardic Mountains isn't very complex--he wants to show the world that he is the best pit fighter ever and seeks the [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) to fulfill his own dreams of glory. [Jeska, Warrior Adept](https://web.archive.org/web/20020718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jeska%252C%2BWarrior%2BAdept) is his sister, [Balthor the Stout](https://web.archive.org/web/20020718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Balthor%2Bthe%2BStout) their childhood trainer. After that it's a bunch of barbarians running around breaking stuff...
 
-#### Pardic Tribes
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-3 [Barbarian Bully](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BBully%5D) 3 [Hell-Bent Raider](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHell-Bent%5D+%5BRaider%5D) 2 [Grim Lavamancer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 2 [Barbarian Lunatic](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BLunatic%5D) 2 [Pardic Lancer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BLancer%5D) 1 [Balthor the Stout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 1 [Jeska, Warrior Adept](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeska,%5D+%5BWarrior%5D+%5BAdept%5D) 1 [Kamahl, Pit Fighter](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D) 
-
-##### Sorcery (7)
-
-3 [Browbeat](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 2 [Devastating Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevastating%5D+%5BDreams%5D) 1 [Breaking Point](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 1 [Kamahl's Sledge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl%5D+%5BSledge%5D) 
-
-##### Instant (7)
-
-4 [Fiery Temper](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Blazing Salvo](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BSalvo%5D) 
-
-##### Artifact (1)
-
-1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-##### Enchantment (6)
-
-4 [Kamahl's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl%5D+%5BDesire%5D) 2 [Infectious Rage](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfectious%5D+%5BRage%5D) 
-
-##### Land (24)
-
-22 [Mountain](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Barbarian Ring](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 
-
-60 Cards 
-
-##### Red (35)
-
-3 [Barbarian Bully](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BBully%5D) 3 [Hell-Bent Raider](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHell-Bent%5D+%5BRaider%5D) 2 [Grim Lavamancer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 2 [Barbarian Lunatic](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BLunatic%5D) 2 [Pardic Lancer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BLancer%5D) 1 [Balthor the Stout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 1 [Jeska, Warrior Adept](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeska,%5D+%5BWarrior%5D+%5BAdept%5D) 1 [Kamahl, Pit Fighter](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D) 4 [Kamahl's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl%5D+%5BDesire%5D) 4 [Fiery Temper](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Blazing Salvo](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BSalvo%5D) 3 [Browbeat](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 2 [Devastating Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevastating%5D+%5BDreams%5D) 2 [Infectious Rage](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfectious%5D+%5BRage%5D) 1 [Breaking Point](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 1 [Kamahl's Sledge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl%5D+%5BSledge%5D) 
-
-##### Colorless (25)
-
-22 [Mountain](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Barbarian Ring](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-2 [Grim Lavamancer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 3 [Blazing Salvo](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BSalvo%5D) 
-
-##### 2 (8)
-
-4 [Kamahl's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl%5D+%5BDesire%5D) 2 [Devastating Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevastating%5D+%5BDreams%5D) 2 [Infectious Rage](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfectious%5D+%5BRage%5D) 
-
-##### 3 (17)
-
-3 [Barbarian Bully](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BBully%5D) 3 [Hell-Bent Raider](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHell-Bent%5D+%5BRaider%5D) 2 [Barbarian Lunatic](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BLunatic%5D) 1 [Balthor the Stout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 4 [Fiery Temper](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Browbeat](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 1 [Breaking Point](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 
-
-##### 4 (1)
-
-1 [Jeska, Warrior Adept](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeska,%5D+%5BWarrior%5D+%5BAdept%5D) 
-
-##### 5 (3)
-
-2 [Pardic Lancer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BLancer%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-##### 6 (1)
-
-1 [Kamahl, Pit Fighter](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D) 
-
-##### 7 (1)
-
-1 [Kamahl's Sledge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl%5D+%5BSledge%5D) 
-
-36 Cards 
-
-##### Common (41)
-
-22 [Mountain](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Barbarian Bully](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BBully%5D) 2 [Barbarian Lunatic](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BLunatic%5D) 2 [Pardic Lancer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BLancer%5D) 4 [Kamahl's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl%5D+%5BDesire%5D) 4 [Fiery Temper](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Blazing Salvo](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BSalvo%5D) 1 [Kamahl's Sledge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl%5D+%5BSledge%5D) 
-
-##### Uncommon (7)
-
-2 [Barbarian Ring](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 3 [Browbeat](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 2 [Infectious Rage](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfectious%5D+%5BRage%5D) 
-
-##### Rare (12)
-
-3 [Hell-Bent Raider](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHell-Bent%5D+%5BRaider%5D) 2 [Grim Lavamancer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 1 [Balthor the Stout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 1 [Jeska, Warrior Adept](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeska,%5D+%5BWarrior%5D+%5BAdept%5D) 1 [Kamahl, Pit Fighter](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D) 2 [Devastating Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevastating%5D+%5BDreams%5D) 1 [Breaking Point](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20020718000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirari)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Browbeat)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barbarian+Ring)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pardic+Lancer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Barbarian Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Barbarian Bully";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hell-Bent Raider";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Grim Lavamancer";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Barbarian Lunatic";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Pardic Lancer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Balthor the Stout";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Jeska, Warrior Adept";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kamahl, Pit Fighter";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kamahl's Desire";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiery Temper";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blazing Salvo";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Browbeat";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Devastating Dreams";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Infectious Rage";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Breaking Point";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Mirari";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kamahl's Sledge";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="pardic_tribes">
+<h2>Pardic Tribes</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BBully%5D">Barbarian Bully</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHell-Bent%5D+%5BRaider%5D">Hell-Bent Raider</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D">Grim Lavamancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BLunatic%5D">Barbarian Lunatic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BLancer%5D">Pardic Lancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D">Balthor the Stout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeska,%5D+%5BWarrior%5D+%5BAdept%5D">Jeska, Warrior Adept</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D">Kamahl, Pit Fighter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D">Browbeat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevastating%5D+%5BDreams%5D">Devastating Dreams</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D">Breaking Point</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl%5D+%5BSledge%5D">Kamahl's Sledge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BSalvo%5D">Blazing Salvo</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D">Mirari</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl%5D+%5BDesire%5D">Kamahl's Desire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfectious%5D+%5BRage%5D">Infectious Rage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D">Barbarian Ring</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **The deck:** Like the Krosan Forest deck, this deck has no way to search out the [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari), which is too bad since Kamahl holds the [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) for almost an entire novel. With plenty of creature removal and solid creatures, though, it should have no trouble with opposing [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) and winning a lot of games. I think Kamahl would be proud.
 
@@ -661,216 +450,127 @@ a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:
 
 A foil to The Order, the Cabal is akin to the mafia in Otaria and is led by The First ([Cabal Patriarch](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Patriarch)), whose very touch means death. The Cabal also trains and employs dementia summoners, black mages who can conjure their nightmares into being (often at a cost to their sanity), to fight in the Cabal's tournaments. Although it's possible to combine both factions into one deck, there are two reasons to do otherwise: 1) [Chainer, Dementia Master](https://web.archive.org/web/20020718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chainer%252C%2BDementia%2BMaster), a powerful dementist, battles The First for the [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari), and 2) there are just too darned many cards to include.
 
-#### The Cabal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Nantuko Shade](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 4 [Cabal Torturer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTorturer%5D) 3 [Cabal Inquisitor](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BInquisitor%5D) 3 [Cabal Surgeon](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BSurgeon%5D) 1 [Cabal Patriarch](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPatriarch%5D) 1 [Sutured Ghoul](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSutured%5D+%5BGhoul%5D) 
-
-##### Sorcery (10)
-
-3 [Cabal Therapy](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 2 [Sickening Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BDreams%5D) 2 [Diabolic Tutor](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Morbid Hunger](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorbid%5D+%5BHunger%5D) 1 [Haunting Echoes](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 
-
-##### Instant (5)
-
-3 [Afflict](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAfflict%5D) 2 [Cabal Ritual](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BRitual%5D) 
-
-##### Artifact (1)
-
-1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-##### Enchantment (4)
-
-4 [Patriarch's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BDesire%5D) 
-
-##### Land (24)
-
-21 [Swamp](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Cabal Pit](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPit%5D) 1 [Cabal Coffers](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 
-
-60 Cards 
-
-##### Black (35)
-
-4 [Nantuko Shade](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 4 [Cabal Torturer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTorturer%5D) 3 [Cabal Inquisitor](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BInquisitor%5D) 3 [Cabal Surgeon](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BSurgeon%5D) 1 [Cabal Patriarch](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPatriarch%5D) 1 [Sutured Ghoul](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSutured%5D+%5BGhoul%5D) 4 [Patriarch's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BDesire%5D) 3 [Cabal Therapy](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 3 [Afflict](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAfflict%5D) 2 [Cabal Ritual](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BRitual%5D) 2 [Sickening Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BDreams%5D) 2 [Diabolic Tutor](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Morbid Hunger](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorbid%5D+%5BHunger%5D) 1 [Haunting Echoes](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 
-
-##### Colorless (25)
-
-21 [Swamp](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Cabal Pit](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPit%5D) 1 [Cabal Coffers](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Cabal Therapy](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 
-
-##### 2 (11)
-
-4 [Nantuko Shade](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 3 [Cabal Inquisitor](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BInquisitor%5D) 2 [Cabal Ritual](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BRitual%5D) 2 [Sickening Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BDreams%5D) 
-
-##### 3 (7)
-
-4 [Cabal Torturer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTorturer%5D) 3 [Afflict](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAfflict%5D) 
-
-##### 4 (9)
-
-3 [Cabal Surgeon](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BSurgeon%5D) 4 [Patriarch's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BDesire%5D) 2 [Diabolic Tutor](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### 5 (2)
-
-1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 1 [Haunting Echoes](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 
-
-##### 6 (3)
-
-1 [Cabal Patriarch](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPatriarch%5D) 2 [Morbid Hunger](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorbid%5D+%5BHunger%5D) 
-
-##### 7 (1)
-
-1 [Sutured Ghoul](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSutured%5D+%5BGhoul%5D) 
-
-36 Cards 
-
-##### Common (40)
-
-21 [Swamp](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Cabal Torturer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTorturer%5D) 3 [Cabal Inquisitor](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BInquisitor%5D) 3 [Cabal Surgeon](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BSurgeon%5D) 4 [Patriarch's Desire](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BDesire%5D) 3 [Afflict](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAfflict%5D) 2 [Morbid Hunger](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorbid%5D+%5BHunger%5D) 
-
-##### Uncommon (11)
-
-2 [Cabal Pit](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPit%5D) 3 [Cabal Therapy](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 2 [Cabal Ritual](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BRitual%5D) 2 [Sickening Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BDreams%5D) 2 [Diabolic Tutor](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Rare (8)
-
-4 [Nantuko Shade](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D) 1 [Cabal Patriarch](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPatriarch%5D) 1 [Sutured Ghoul](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSutured%5D+%5BGhoul%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 1 [Haunting Echoes](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 
-
-##### Mythic (1)
-
-1 [Cabal Coffers](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20020718000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Therapy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Therapy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Surgeon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"21";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cabal Pit";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Coffers";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Nantuko Shade";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cabal Torturer";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cabal Inquisitor";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Surgeon";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cabal Patriarch";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sutured Ghoul";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Patriarch's Desire";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Therapy";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Afflict";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cabal Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sickening Dreams";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Morbid Hunger";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Mirari";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Haunting Echoes";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-  
-
-#### Dementists
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-2 [Mesmeric Fiend](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BFiend%5D) 2 [Painbringer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 2 [Childhood Horror](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChildhood%5D+%5BHorror%5D) 2 [Faceless Butcher](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 2 [Soul Scourge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BScourge%5D) 1 [Frightcrawler](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrightcrawler%5D) 1 [Braids, Cabal Minion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraids,%5D+%5BCabal%5D+%5BMinion%5D) 1 [Balthor the Defiled](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BDefiled%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Shambling Swarm](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BSwarm%5D) 1 [Face of Fear](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFace%5D+%5Bof%5D+%5BFear%5D) 1 [Cursed Monstrosity](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BMonstrosity%5D) 1 [Grotesque Hybrid](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrotesque%5D+%5BHybrid%5D) 1 [Masked Gorgon](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasked%5D+%5BGorgon%5D) 1 [Stalking Bloodsucker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BBloodsucker%5D) 1 [Hypnox](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnox%5D) 
-
-##### Sorcery (10)
-
-4 [Chainer's Edict](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Unhinge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnhinge%5D) 2 [Mutilate](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 
-
-##### Instant (4)
-
-3 [Ghastly Demise](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BDemise%5D) 1 [Insidious Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 
-
-##### Artifact (1)
-
-1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-##### Land (24)
-
-22 [Swamp](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Cabal Pit](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPit%5D) 
-
-60 Cards 
-
-##### Black (35)
-
-2 [Mesmeric Fiend](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BFiend%5D) 2 [Painbringer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 2 [Childhood Horror](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChildhood%5D+%5BHorror%5D) 2 [Faceless Butcher](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 2 [Soul Scourge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BScourge%5D) 1 [Frightcrawler](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrightcrawler%5D) 1 [Braids, Cabal Minion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraids,%5D+%5BCabal%5D+%5BMinion%5D) 1 [Balthor the Defiled](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BDefiled%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Shambling Swarm](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BSwarm%5D) 1 [Face of Fear](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFace%5D+%5Bof%5D+%5BFear%5D) 1 [Cursed Monstrosity](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BMonstrosity%5D) 1 [Grotesque Hybrid](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrotesque%5D+%5BHybrid%5D) 1 [Masked Gorgon](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasked%5D+%5BGorgon%5D) 1 [Stalking Bloodsucker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BBloodsucker%5D) 1 [Hypnox](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnox%5D) 4 [Chainer's Edict](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Unhinge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnhinge%5D) 3 [Ghastly Demise](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BDemise%5D) 2 [Mutilate](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 1 [Insidious Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 
-
-##### Colorless (25)
-
-22 [Swamp](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Cabal Pit](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPit%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Ghastly Demise](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BDemise%5D) 
-
-##### 2 (7)
-
-2 [Mesmeric Fiend](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BFiend%5D) 1 [Frightcrawler](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrightcrawler%5D) 4 [Chainer's Edict](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 
-
-##### 3 (4)
-
-4 [Unhinge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnhinge%5D) 
-
-##### 4 (12)
-
-2 [Painbringer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 2 [Childhood Horror](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChildhood%5D+%5BHorror%5D) 2 [Faceless Butcher](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 1 [Braids, Cabal Minion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraids,%5D+%5BCabal%5D+%5BMinion%5D) 1 [Balthor the Defiled](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BDefiled%5D) 1 [Shambling Swarm](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BSwarm%5D) 2 [Mutilate](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 1 [Insidious Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 
-
-##### 5 (7)
-
-2 [Soul Scourge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BScourge%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Cursed Monstrosity](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BMonstrosity%5D) 1 [Grotesque Hybrid](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrotesque%5D+%5BHybrid%5D) 1 [Masked Gorgon](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasked%5D+%5BGorgon%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-##### 6 (2)
-
-1 [Face of Fear](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFace%5D+%5Bof%5D+%5BFear%5D) 1 [Stalking Bloodsucker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BBloodsucker%5D) 
-
-##### 11 (1)
-
-1 [Hypnox](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnox%5D) 
-
-36 Cards 
-
-##### Common (34)
-
-22 [Swamp](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Faceless Butcher](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 2 [Soul Scourge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BScourge%5D) 1 [Frightcrawler](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrightcrawler%5D) 4 [Unhinge](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnhinge%5D) 3 [Ghastly Demise](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BDemise%5D) 
-
-##### Uncommon (14)
-
-2 [Cabal Pit](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPit%5D) 2 [Mesmeric Fiend](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BFiend%5D) 2 [Painbringer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 2 [Childhood Horror](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChildhood%5D+%5BHorror%5D) 1 [Face of Fear](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFace%5D+%5Bof%5D+%5BFear%5D) 1 [Grotesque Hybrid](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrotesque%5D+%5BHybrid%5D) 4 [Chainer's Edict](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 
-
-##### Rare (12)
-
-1 [Braids, Cabal Minion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraids,%5D+%5BCabal%5D+%5BMinion%5D) 1 [Balthor the Defiled](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BDefiled%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Shambling Swarm](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BSwarm%5D) 1 [Cursed Monstrosity](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BMonstrosity%5D) 1 [Masked Gorgon](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasked%5D+%5BGorgon%5D) 1 [Stalking Bloodsucker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BBloodsucker%5D) 1 [Hypnox](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnox%5D) 2 [Mutilate](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 1 [Insidious Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20020718000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chainer%27s+Edict)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Scourge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Masked+Gorgon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Face+of+Fear)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cabal Pit";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mesmeric Fiend";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Painbringer";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Childhood Horror";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Faceless Butcher";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Soul Scourge";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Frightcrawler";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Braids, Cabal Minion";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Balthor the Defiled";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Chainer, Dementia Master";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shambling Swarm";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Face of Fear";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cursed Monstrosity";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Grotesque Hybrid";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Masked Gorgon";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Stalking Bloodsucker";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Hypnox";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chainer's Edict";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Unhinge";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ghastly Demise";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mutilate";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Mirari";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Insidious Dreams";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_cabal">
+<h2>The Cabal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShade%5D">Nantuko Shade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTorturer%5D">Cabal Torturer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BInquisitor%5D">Cabal Inquisitor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BSurgeon%5D">Cabal Surgeon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPatriarch%5D">Cabal Patriarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSutured%5D+%5BGhoul%5D">Sutured Ghoul</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D">Cabal Therapy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BDreams%5D">Sickening Dreams</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorbid%5D+%5BHunger%5D">Morbid Hunger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D">Haunting Echoes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAfflict%5D">Afflict</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BRitual%5D">Cabal Ritual</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D">Mirari</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BDesire%5D">Patriarch's Desire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="21"><span class="archive-deck-quantity">21</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPit%5D">Cabal Pit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+
+<section class="archive-deck" data-deck id="dementists">
+<h2>Dementists</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BFiend%5D">Mesmeric Fiend</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D">Painbringer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChildhood%5D+%5BHorror%5D">Childhood Horror</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D">Faceless Butcher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BScourge%5D">Soul Scourge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrightcrawler%5D">Frightcrawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraids,%5D+%5BCabal%5D+%5BMinion%5D">Braids, Cabal Minion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BDefiled%5D">Balthor the Defiled</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D">Chainer, Dementia Master</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BSwarm%5D">Shambling Swarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFace%5D+%5Bof%5D+%5BFear%5D">Face of Fear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BMonstrosity%5D">Cursed Monstrosity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrotesque%5D+%5BHybrid%5D">Grotesque Hybrid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasked%5D+%5BGorgon%5D">Masked Gorgon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BBloodsucker%5D">Stalking Bloodsucker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnox%5D">Hypnox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D">Chainer's Edict</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnhinge%5D">Unhinge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D">Mutilate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BDemise%5D">Ghastly Demise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D">Insidious Dreams</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D">Mirari</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPit%5D">Cabal Pit</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **The decks:** The Cabal's creatures except [Nantuko Shade](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade) (included because of flavor text) are fairly weak. However, the Cabal deck is chock full of creature removal and has a good ability to tutor for the [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari). Meanwhile, the Dementists are full of creatures and is probably the scariest deck to face despite its inconsistency. It may need toning down a bit although every card is thematically appropriate.
 
@@ -878,109 +578,67 @@ a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:
 
 Finally, there is [Ambassador Laquatus](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ambassador+Laquatus), who schemes and plots and two-times and brainwashes and yearns and backstabs for the [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) every which way imaginable throughout the entire storyline, usually unsuccessfully...
 
-#### Laquatus
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Puppeteer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 3 [Ambassador Laquatus](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbassador%5D+%5BLaquatus%5D) 3 [Balshan Collaborator](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BCollaborator%5D) 2 [Cephalid Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 2 [Cephalid Broker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 1 [Laquatus's Champion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BChampion%5D) 
-
-##### Sorcery (5)
-
-2 [Turbulent Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurbulent%5D+%5BDreams%5D) 2 [Laquatus's Creativity](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BCreativity%5D) 1 [Traumatize](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 
-
-##### Instant (12)
-
-3 [Obsessive Search](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 2 [Envelop](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnvelop%5D) 2 [Syncopate](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyncopate%5D) 2 [Grip of Amnesia](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrip%5D+%5Bof%5D+%5BAmnesia%5D) 2 [Repel](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepel%5D) 1 [Laquatus's Disdain](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BDisdain%5D) 
-
-##### Artifact (1)
-
-1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-##### Enchantment (3)
-
-2 [Persuasion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 1 [Chamber of Manipulation](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChamber%5D+%5Bof%5D+%5BManipulation%5D) 
-
-##### Land (24)
-
-18 [Island](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Darkwater Catacombs](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D) 
-
-60 Cards 
-
-##### Blue (34)
-
-4 [Puppeteer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 3 [Ambassador Laquatus](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbassador%5D+%5BLaquatus%5D) 3 [Balshan Collaborator](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BCollaborator%5D) 2 [Cephalid Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 2 [Cephalid Broker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 3 [Obsessive Search](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 2 [Envelop](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnvelop%5D) 2 [Syncopate](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyncopate%5D) 2 [Grip of Amnesia](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrip%5D+%5Bof%5D+%5BAmnesia%5D) 2 [Turbulent Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurbulent%5D+%5BDreams%5D) 2 [Repel](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepel%5D) 2 [Laquatus's Creativity](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BCreativity%5D) 2 [Persuasion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 1 [Laquatus's Disdain](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BDisdain%5D) 1 [Chamber of Manipulation](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChamber%5D+%5Bof%5D+%5BManipulation%5D) 1 [Traumatize](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 
-
-##### Black (1)
-
-1 [Laquatus's Champion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BChampion%5D) 
-
-##### Colorless (25)
-
-18 [Island](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Darkwater Catacombs](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-3 [Obsessive Search](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 2 [Envelop](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnvelop%5D) 2 [Syncopate](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyncopate%5D) 
-
-##### 2 (7)
-
-2 [Cephalid Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 2 [Grip of Amnesia](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrip%5D+%5Bof%5D+%5BAmnesia%5D) 2 [Turbulent Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurbulent%5D+%5BDreams%5D) 1 [Laquatus's Disdain](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BDisdain%5D) 
-
-##### 3 (7)
-
-4 [Puppeteer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 3 [Ambassador Laquatus](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbassador%5D+%5BLaquatus%5D) 
-
-##### 4 (8)
-
-3 [Balshan Collaborator](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BCollaborator%5D) 2 [Cephalid Broker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 2 [Repel](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepel%5D) 1 [Chamber of Manipulation](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChamber%5D+%5Bof%5D+%5BManipulation%5D) 
-
-##### 5 (6)
-
-2 [Laquatus's Creativity](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BCreativity%5D) 2 [Persuasion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 1 [Traumatize](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 
-
-##### 6 (1)
-
-1 [Laquatus's Champion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BChampion%5D) 
-
-36 Cards 
-
-##### Common (33)
-
-18 [Island](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Cephalid Scout](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 3 [Obsessive Search](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 2 [Envelop](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnvelop%5D) 2 [Syncopate](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyncopate%5D) 2 [Grip of Amnesia](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrip%5D+%5Bof%5D+%5BAmnesia%5D) 2 [Repel](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepel%5D) 
-
-##### Uncommon (15)
-
-4 [Puppeteer](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 3 [Balshan Collaborator](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BCollaborator%5D) 2 [Cephalid Broker](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 2 [Laquatus's Creativity](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BCreativity%5D) 2 [Persuasion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 1 [Laquatus's Disdain](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BDisdain%5D) 1 [Chamber of Manipulation](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChamber%5D+%5Bof%5D+%5BManipulation%5D) 
-
-##### Rare (12)
-
-4 [Darkwater Catacombs](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D) 3 [Ambassador Laquatus](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbassador%5D+%5BLaquatus%5D) 1 [Laquatus's Champion](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BChampion%5D) 2 [Turbulent Dreams](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurbulent%5D+%5BDreams%5D) 1 [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D) 1 [Traumatize](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20020718000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darkwater+Catacombs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Laquatus%27s+Champion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Turbulent+Dreams)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Darkwater Catacombs";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Puppeteer";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ambassador Laquatus";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Balshan Collaborator";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cephalid Scout";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cephalid Broker";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Laquatus's Champion";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Obsessive Search";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Envelop";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Syncopate";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Grip of Amnesia";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Turbulent Dreams";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Repel";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Laquatus's Creativity";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Persuasion";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Laquatus's Disdain";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Mirari";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Chamber of Manipulation";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Traumatize";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="laquatus">
+<h2>Laquatus</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D">Puppeteer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbassador%5D+%5BLaquatus%5D">Ambassador Laquatus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BCollaborator%5D">Balshan Collaborator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D">Cephalid Scout</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D">Cephalid Broker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BChampion%5D">Laquatus's Champion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurbulent%5D+%5BDreams%5D">Turbulent Dreams</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BCreativity%5D">Laquatus's Creativity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D">Traumatize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D">Obsessive Search</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnvelop%5D">Envelop</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyncopate%5D">Syncopate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrip%5D+%5Bof%5D+%5BAmnesia%5D">Grip of Amnesia</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepel%5D">Repel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaquatus%5D+%5BDisdain%5D">Laquatus's Disdain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirari%5D">Mirari</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D">Persuasion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChamber%5D+%5Bof%5D+%5BManipulation%5D">Chamber of Manipulation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D">Darkwater Catacombs</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **The deck:** There are three copies of Laquatus for a reason: The guy shows up everywhere and refuses to die. Beyond that, there aren't many creatures although his [Laquatus's Champion](https://web.archive.org/web/20020718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Laquatus%2527s%2BChampion) (named Burke in the story) will destroy a [Mirari](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) with one attack. The Laquatus deck seeks to win by countering threats and searching for the Mirari while milling an opponent to death. I wished I could include Laquatus' first champion Turg ([Anurid Brushhopper](https://web.archive.org/web/20020718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Brushhopper)), but a 4-color deck was too daunting.
 

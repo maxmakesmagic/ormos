@@ -168,93 +168,56 @@ When you're going adventuring, you should always do your best to be prepared. Wh
 
 You are playing in a *Zendikar / Worldwake* Sealed premier event on **Magic Online**, and you have constructed the following deck:
 
-#### Bonus Exercise Sealed Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Stonework Puma](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 1 [Hedron Rover](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BRover%5D) 1 [Slavering Nulls](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlavering%5D+%5BNulls%5D) 1 [Akoum Battlesinger](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BBattlesinger%5D) 1 [Goblin Shortcutter](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BShortcutter%5D) 2 [Blood Seeker](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSeeker%5D) 2 [Surrakar Marauder](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrakar%5D+%5BMarauder%5D) 1 [Vampire Lacerator](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D) 1 [Vampire Nighthawk](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 1 [Bojuka Brigand](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBrigand%5D) 1 [Quag Vampires](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BVampires%5D) 1 [Ruthless Cullblade](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuthless%5D+%5BCullblade%5D) 
-
-##### Sorcery (1)
-
-1 [Magma Rift](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BRift%5D) 
-
-##### Instant (7)
-
-3 [Searing Blaze](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 1 [Urge to Feed](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D) 1 [Disfigure](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisfigure%5D) 1 [Hideous End](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BEnd%5D) 1 [Nemesis Trap](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemesis%5D+%5BTrap%5D) 
-
-##### Land (18)
-
-9 [Swamp](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Mountain](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### Black (13)
-
-2 [Blood Seeker](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSeeker%5D) 2 [Surrakar Marauder](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrakar%5D+%5BMarauder%5D) 1 [Vampire Lacerator](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D) 1 [Vampire Nighthawk](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 1 [Bojuka Brigand](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBrigand%5D) 1 [Quag Vampires](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BVampires%5D) 1 [Ruthless Cullblade](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuthless%5D+%5BCullblade%5D) 1 [Urge to Feed](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D) 1 [Disfigure](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisfigure%5D) 1 [Hideous End](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BEnd%5D) 1 [Nemesis Trap](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemesis%5D+%5BTrap%5D) 
-
-##### Red (7)
-
-1 [Slavering Nulls](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlavering%5D+%5BNulls%5D) 1 [Akoum Battlesinger](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BBattlesinger%5D) 1 [Goblin Shortcutter](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BShortcutter%5D) 3 [Searing Blaze](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 1 [Magma Rift](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BRift%5D) 
-
-##### Colorless (20)
-
-9 [Swamp](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Mountain](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Stonework Puma](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 1 [Hedron Rover](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BRover%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Vampire Lacerator](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D) 1 [Quag Vampires](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BVampires%5D) 1 [Disfigure](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisfigure%5D) 
-
-##### 2 (13)
-
-1 [Slavering Nulls](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlavering%5D+%5BNulls%5D) 1 [Akoum Battlesinger](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BBattlesinger%5D) 1 [Goblin Shortcutter](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BShortcutter%5D) 2 [Blood Seeker](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSeeker%5D) 2 [Surrakar Marauder](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrakar%5D+%5BMarauder%5D) 1 [Bojuka Brigand](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBrigand%5D) 1 [Ruthless Cullblade](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuthless%5D+%5BCullblade%5D) 3 [Searing Blaze](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 1 [Urge to Feed](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D) 
-
-##### 3 (4)
-
-1 [Stonework Puma](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 1 [Vampire Nighthawk](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 1 [Magma Rift](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BRift%5D) 1 [Hideous End](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BEnd%5D) 
-
-##### 4 (1)
-
-1 [Hedron Rover](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BRover%5D) 
-
-##### 6 (1)
-
-1 [Nemesis Trap](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemesis%5D+%5BTrap%5D) 
-
-22 Cards 
-
-##### Common (36)
-
-9 [Swamp](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Mountain](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Stonework Puma](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 1 [Hedron Rover](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BRover%5D) 1 [Akoum Battlesinger](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BBattlesinger%5D) 1 [Goblin Shortcutter](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BShortcutter%5D) 2 [Blood Seeker](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSeeker%5D) 2 [Surrakar Marauder](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrakar%5D+%5BMarauder%5D) 1 [Vampire Lacerator](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D) 1 [Bojuka Brigand](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBrigand%5D) 1 [Quag Vampires](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BVampires%5D) 1 [Ruthless Cullblade](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuthless%5D+%5BCullblade%5D) 3 [Searing Blaze](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 1 [Magma Rift](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BRift%5D) 1 [Disfigure](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisfigure%5D) 1 [Hideous End](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BEnd%5D) 
-
-##### Uncommon (4)
-
-1 [Slavering Nulls](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlavering%5D+%5BNulls%5D) 1 [Vampire Nighthawk](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 1 [Urge to Feed](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D) 1 [Nemesis Trap](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemesis%5D+%5BTrap%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20100309000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Shortcutter)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Stonework Puma";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Hedron Rover";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Slavering Nulls";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Akoum Battlesinger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Shortcutter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Blood Seeker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Surrakar Marauder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vampire Lacerator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vampire Nighthawk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bojuka Brigand";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Quag Vampires";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ruthless Cullblade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Searing Blaze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Magma Rift";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Urge to Feed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Disfigure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hideous End";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nemesis Trap";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="bonus_exercise_sealed_deck">
+<h2>Bonus Exercise Sealed Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D">Stonework Puma</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BRover%5D">Hedron Rover</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlavering%5D+%5BNulls%5D">Slavering Nulls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BBattlesinger%5D">Akoum Battlesinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BShortcutter%5D">Goblin Shortcutter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSeeker%5D">Blood Seeker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrakar%5D+%5BMarauder%5D">Surrakar Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D">Vampire Lacerator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D">Vampire Nighthawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBrigand%5D">Bojuka Brigand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BVampires%5D">Quag Vampires</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuthless%5D+%5BCullblade%5D">Ruthless Cullblade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BRift%5D">Magma Rift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D">Searing Blaze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D">Urge to Feed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisfigure%5D">Disfigure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BEnd%5D">Hideous End</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemesis%5D+%5BTrap%5D">Nemesis Trap</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

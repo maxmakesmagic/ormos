@@ -67,109 +67,66 @@ While many top players are slowing their Draft decks down to the point where the
 
 "I think that [Forced Worship](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forced+Worship) is borderline unplayable, and [Hexplate Golem](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hexplate+Golem) is a joke. People are playing decks that are filled with terribly inefficient spells and around 18-20 mana sources. Meanwhile, I'm playing the most efficient cards in the format and a reasonable number of mana sources."
 
-#### Michael Jacob - Draft 2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-1 [Glint Hawk](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D) 1 [Sunspear Shikari](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspear%5D+%5BShikari%5D) 1 [Vulshok Replica](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BReplica%5D) 1 [Accorder Paladin](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccorder%5D+%5BPaladin%5D) 1 [Leonin Relic-Warder](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BRelic-Warder%5D) 1 [Hero of Oxid Ridge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BOxid%5D+%5BRidge%5D) 1 [Inquisitor Exarch](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisitor%5D+%5BExarch%5D) 1 [Porcelain Legionnaire](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D) 2 [Suture Priest](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuture%5D+%5BPriest%5D) 1 [Immolating Souleater](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmolating%5D+%5BSouleater%5D) 
-
-##### Sorcery (3)
-
-1 [Concussive Bolt](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcussive%5D+%5BBolt%5D) 1 [Remember the Fallen](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemember%5D+%5Bthe%5D+%5BFallen%5D) 1 [Gitaxian Probe](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 
-
-##### Instant (5)
-
-1 [Master's Call](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BCall%5D) 1 [Apostle's Blessing](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApostle%5D+%5BBlessing%5D) 2 [Volt Charge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolt%5D+%5BCharge%5D) 1 [Mutagenic Growth](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D) 
-
-##### Artifact (6)
-
-1 [Glint Hawk Idol](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D+%5BIdol%5D) 1 [Necrogen Censer](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BCenser%5D) 1 [Panic Spellbomb](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 1 [Copper Carapace](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BCarapace%5D) 1 [Piston Sledge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiston%5D+%5BSledge%5D) 1 [Viridian Claw](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BClaw%5D) 
-
-##### Land (15)
-
-7 [Mountain](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (11)
-
-1 [Glint Hawk](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D) 1 [Sunspear Shikari](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspear%5D+%5BShikari%5D) 1 [Accorder Paladin](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccorder%5D+%5BPaladin%5D) 1 [Leonin Relic-Warder](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BRelic-Warder%5D) 1 [Inquisitor Exarch](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisitor%5D+%5BExarch%5D) 1 [Porcelain Legionnaire](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D) 2 [Suture Priest](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuture%5D+%5BPriest%5D) 1 [Master's Call](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BCall%5D) 1 [Apostle's Blessing](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApostle%5D+%5BBlessing%5D) 1 [Remember the Fallen](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemember%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### Blue (1)
-
-1 [Gitaxian Probe](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 
-
-##### Red (4)
-
-1 [Hero of Oxid Ridge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BOxid%5D+%5BRidge%5D) 1 [Concussive Bolt](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcussive%5D+%5BBolt%5D) 2 [Volt Charge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolt%5D+%5BCharge%5D) 
-
-##### Green (1)
-
-1 [Mutagenic Growth](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D) 
-
-##### Colorless (23)
-
-7 [Mountain](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Vulshok Replica](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BReplica%5D) 1 [Immolating Souleater](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmolating%5D+%5BSouleater%5D) 1 [Glint Hawk Idol](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D+%5BIdol%5D) 1 [Necrogen Censer](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BCenser%5D) 1 [Panic Spellbomb](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 1 [Copper Carapace](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BCarapace%5D) 1 [Piston Sledge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiston%5D+%5BSledge%5D) 1 [Viridian Claw](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BClaw%5D) 
-
-40 Cards 
-
-##### 1 (5)
-
-1 [Glint Hawk](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D) 1 [Panic Spellbomb](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 1 [Copper Carapace](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BCarapace%5D) 1 [Gitaxian Probe](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 1 [Mutagenic Growth](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D) 
-
-##### 2 (10)
-
-1 [Sunspear Shikari](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspear%5D+%5BShikari%5D) 1 [Accorder Paladin](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccorder%5D+%5BPaladin%5D) 1 [Leonin Relic-Warder](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BRelic-Warder%5D) 1 [Inquisitor Exarch](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisitor%5D+%5BExarch%5D) 2 [Suture Priest](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuture%5D+%5BPriest%5D) 1 [Immolating Souleater](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmolating%5D+%5BSouleater%5D) 1 [Glint Hawk Idol](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D+%5BIdol%5D) 1 [Viridian Claw](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BClaw%5D) 1 [Apostle's Blessing](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApostle%5D+%5BBlessing%5D) 
-
-##### 3 (8)
-
-1 [Vulshok Replica](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BReplica%5D) 1 [Porcelain Legionnaire](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D) 1 [Necrogen Censer](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BCenser%5D) 1 [Master's Call](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BCall%5D) 1 [Piston Sledge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiston%5D+%5BSledge%5D) 1 [Remember the Fallen](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemember%5D+%5Bthe%5D+%5BFallen%5D) 2 [Volt Charge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolt%5D+%5BCharge%5D) 
-
-##### 4 (1)
-
-1 [Hero of Oxid Ridge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BOxid%5D+%5BRidge%5D) 
-
-##### 5 (1)
-
-1 [Concussive Bolt](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcussive%5D+%5BBolt%5D) 
-
-25 Cards 
-
-##### Common (33)
-
-7 [Mountain](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Glint Hawk](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D) 1 [Sunspear Shikari](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspear%5D+%5BShikari%5D) 1 [Vulshok Replica](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BReplica%5D) 1 [Porcelain Legionnaire](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D) 2 [Suture Priest](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuture%5D+%5BPriest%5D) 1 [Immolating Souleater](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmolating%5D+%5BSouleater%5D) 1 [Glint Hawk Idol](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D+%5BIdol%5D) 1 [Necrogen Censer](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BCenser%5D) 1 [Panic Spellbomb](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 1 [Master's Call](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BCall%5D) 1 [Concussive Bolt](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcussive%5D+%5BBolt%5D) 1 [Copper Carapace](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BCarapace%5D) 1 [Apostle's Blessing](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApostle%5D+%5BBlessing%5D) 1 [Remember the Fallen](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemember%5D+%5Bthe%5D+%5BFallen%5D) 1 [Gitaxian Probe](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 2 [Volt Charge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolt%5D+%5BCharge%5D) 
-
-##### Uncommon (6)
-
-1 [Accorder Paladin](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccorder%5D+%5BPaladin%5D) 1 [Leonin Relic-Warder](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BRelic-Warder%5D) 1 [Inquisitor Exarch](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisitor%5D+%5BExarch%5D) 1 [Piston Sledge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiston%5D+%5BSledge%5D) 1 [Viridian Claw](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BClaw%5D) 1 [Mutagenic Growth](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D) 
-
-##### Mythic (1)
-
-1 [Hero of Oxid Ridge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BOxid%5D+%5BRidge%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20110611000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necrogen+Censer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Porcelain+Legionnaire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunspear+Shikari)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutagenic+Growth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Glint Hawk";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sunspear Shikari";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vulshok Replica";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Accorder Paladin";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Leonin Relic-Warder";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hero of Oxid Ridge";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Inquisitor Exarch";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Porcelain Legionnaire";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Suture Priest";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Immolating Souleater";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Glint Hawk Idol";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Necrogen Censer";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Panic Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Master's Call";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Concussive Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Copper Carapace";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Piston Sledge";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Viridian Claw";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Apostle's Blessing";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Remember the Fallen";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gitaxian Probe";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Volt Charge";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mutagenic Growth";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="michael_jacob_-_draft_">
+<h2>Michael Jacob - Draft 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D">Glint Hawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspear%5D+%5BShikari%5D">Sunspear Shikari</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BReplica%5D">Vulshok Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccorder%5D+%5BPaladin%5D">Accorder Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BRelic-Warder%5D">Leonin Relic-Warder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BOxid%5D+%5BRidge%5D">Hero of Oxid Ridge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisitor%5D+%5BExarch%5D">Inquisitor Exarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D">Porcelain Legionnaire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuture%5D+%5BPriest%5D">Suture Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmolating%5D+%5BSouleater%5D">Immolating Souleater</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcussive%5D+%5BBolt%5D">Concussive Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemember%5D+%5Bthe%5D+%5BFallen%5D">Remember the Fallen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D">Gitaxian Probe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BCall%5D">Master's Call</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApostle%5D+%5BBlessing%5D">Apostle's Blessing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolt%5D+%5BCharge%5D">Volt Charge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D">Mutagenic Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D+%5BIdol%5D">Glint Hawk Idol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BCenser%5D">Necrogen Censer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D">Panic Spellbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BCarapace%5D">Copper Carapace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiston%5D+%5BSledge%5D">Piston Sledge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BClaw%5D">Viridian Claw</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (15)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 MJ started off the draft by taking a [Volt Charge](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volt+Charge) over [Grim Affliction](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Affliction), then he 2nd-picked an [Inquisitor Exarch](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisitor+Exarch) (yes, really) out of a fairly weak pack. After that, he grabbed a [Porcelain Legionnaire](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Porcelain+Legionnaire) and a couple of [Suture Priest](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suture+Priest)s, a card that MJ values very highly.
 

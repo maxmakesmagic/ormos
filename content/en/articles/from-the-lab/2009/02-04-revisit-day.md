@@ -125,115 +125,61 @@ I took all these suggestions, threw them in a blender, and hit frappe. All of th
 
   
 
-#### Sludgefeast
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Tezzeret the Seeker](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5Bthe%5D+%5BSeeker%5D) 
-
-##### Creature (24)
-
-4 [Master Transmuter](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BTransmuter%5D) 4 [Tidehollow Sculler](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BSculler%5D) 4 [Wall of Junk](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BJunk%5D) 4 [Sludge Strider](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSludge%5D+%5BStrider%5D) 2 [Parasitic Strix](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 2 [Sphinx Summoner](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BSummoner%5D) 3 [Inkwell Leviathan](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkwell%5D+%5BLeviathan%5D) 1 [Metallurgeon](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallurgeon%5D) 
-
-##### Instant (4)
-
-4 [Unsummon](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 
-
-##### Artifact (23)
-
-4 [Ancient Den](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 4 [Seat of the Synod](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Vault of Whispers](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Darksteel Citadel](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 3 [Scepter of Fugue](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScepter%5D+%5Bof%5D+%5BFugue%5D) 3 [Rings of Brighthearth](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRings%5D+%5Bof%5D+%5BBrighthearth%5D) 1 [Sculpting Steel](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 
-
-##### Land (8)
-
-4 [Arcane Sanctum](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BSanctum%5D) 2 [Glimmervoid](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D) 2 [Urza's Factory](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 
-
-60 Cards 
-
-##### White (1)
-
-1 [Metallurgeon](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallurgeon%5D) 
-
-##### Blue (14)
-
-4 [Master Transmuter](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BTransmuter%5D) 2 [Parasitic Strix](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 3 [Inkwell Leviathan](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkwell%5D+%5BLeviathan%5D) 4 [Unsummon](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Tezzeret the Seeker](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5Bthe%5D+%5BSeeker%5D) 
-
-##### Black (3)
-
-3 [Scepter of Fugue](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScepter%5D+%5Bof%5D+%5BFugue%5D) 
-
-##### Multi colored (10)
-
-4 [Tidehollow Sculler](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BSculler%5D) 4 [Sludge Strider](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSludge%5D+%5BStrider%5D) 2 [Sphinx Summoner](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BSummoner%5D) 
-
-##### Colorless (32)
-
-4 [Ancient Den](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 4 [Arcane Sanctum](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BSanctum%5D) 4 [Seat of the Synod](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Vault of Whispers](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Darksteel Citadel](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 2 [Glimmervoid](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D) 2 [Urza's Factory](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 4 [Wall of Junk](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BJunk%5D) 3 [Rings of Brighthearth](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRings%5D+%5Bof%5D+%5BBrighthearth%5D) 1 [Sculpting Steel](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Unsummon](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 
-
-##### 2 (12)
-
-4 [Tidehollow Sculler](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BSculler%5D) 4 [Wall of Junk](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BJunk%5D) 1 [Metallurgeon](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallurgeon%5D) 3 [Scepter of Fugue](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScepter%5D+%5Bof%5D+%5BFugue%5D) 
-
-##### 3 (6)
-
-2 [Parasitic Strix](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 3 [Rings of Brighthearth](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRings%5D+%5Bof%5D+%5BBrighthearth%5D) 1 [Sculpting Steel](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 
-
-##### 4 (8)
-
-4 [Master Transmuter](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BTransmuter%5D) 4 [Sludge Strider](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSludge%5D+%5BStrider%5D) 
-
-##### 5 (3)
-
-2 [Sphinx Summoner](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BSummoner%5D) 1 [Tezzeret the Seeker](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5Bthe%5D+%5BSeeker%5D) 
-
-##### 9 (3)
-
-3 [Inkwell Leviathan](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkwell%5D+%5BLeviathan%5D) 
-
-36 Cards 
-
-##### Common (22)
-
-4 [Ancient Den](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 4 [Seat of the Synod](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Vault of Whispers](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Darksteel Citadel](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 2 [Parasitic Strix](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 4 [Unsummon](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 
-
-##### Uncommon (19)
-
-4 [Arcane Sanctum](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BSanctum%5D) 2 [Urza's Factory](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 4 [Tidehollow Sculler](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BSculler%5D) 4 [Wall of Junk](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BJunk%5D) 4 [Sludge Strider](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSludge%5D+%5BStrider%5D) 1 [Metallurgeon](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallurgeon%5D) 
-
-##### Rare (18)
-
-2 [Glimmervoid](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D) 4 [Master Transmuter](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BTransmuter%5D) 2 [Sphinx Summoner](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BSummoner%5D) 3 [Inkwell Leviathan](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkwell%5D+%5BLeviathan%5D) 3 [Scepter of Fugue](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScepter%5D+%5Bof%5D+%5BFugue%5D) 3 [Rings of Brighthearth](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRings%5D+%5Bof%5D+%5BBrighthearth%5D) 1 [Sculpting Steel](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 
-
-##### Mythic (1)
-
-1 [Tezzeret the Seeker](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5Bthe%5D+%5BSeeker%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Den)
-
-[Deal Another Hand](https://web.archive.org/web/20090204000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sludge+Strider)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vault+of+Whispers)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Parasitic+Strix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unsummon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glimmervoid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inkwell+Leviathan)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sludge+Strider)
+<section class="archive-deck" data-deck id="sludgefeast">
+<h2>Sludgefeast</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5Bthe%5D+%5BSeeker%5D">Tezzeret the Seeker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BTransmuter%5D">Master Transmuter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BSculler%5D">Tidehollow Sculler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BJunk%5D">Wall of Junk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSludge%5D+%5BStrider%5D">Sludge Strider</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D">Parasitic Strix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BSummoner%5D">Sphinx Summoner</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkwell%5D+%5BLeviathan%5D">Inkwell Leviathan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallurgeon%5D">Metallurgeon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D">Unsummon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D">Ancient Den</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D">Seat of the Synod</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D">Vault of Whispers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D">Darksteel Citadel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScepter%5D+%5Bof%5D+%5BFugue%5D">Scepter of Fugue</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRings%5D+%5Bof%5D+%5BBrighthearth%5D">Rings of Brighthearth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D">Sculpting Steel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BSanctum%5D">Arcane Sanctum</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D">Glimmervoid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D">Urza's Factory</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -273,107 +219,56 @@ With the [Charmed Pendant](https://web.archive.org/web/20090204000000/http://gat
 
 How to win from there, using your infinite mana? A bombastic way would be to play and use [Obelisk of Alara](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obelisk+of+Alara) and the Sages untapping to gain infinite life, kill all other creatures on the board, give one of your creatures infinitely large power and toughness, and then burn your opponent for infinite damage. It'd also be flavorful, since you're using [Progenitus](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus) (the supposed Soul of the World) alongside the official [Obelisk of Alara](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obelisk+of+Alara). So yes, I'll throw some Obelisks in there. Keep in mind that many other win conditions are out there, such as [Whetwheel](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whetwheel), [Granite Shard](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granite+Shard), or just a new-fashioned [Banefire](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banefire).
 
-#### Colorful Doom
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Progénitus](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProg%C3%A9nitus%5D) 4 [Filigree Sages](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BSages%5D) 4 [Bonded Fetch](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonded%5D+%5BFetch%5D) 3 [Drift of Phantasms](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 
-
-##### Sorcery (8)
-
-3 [Doomsday](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomsday%5D) 3 [Fabricate](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 2 [Infest](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 
-
-##### Instant (8)
-
-4 [Brainstorm](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Unmake](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D) 
-
-##### Artifact (6)
-
-4 [Charmed Pendant](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmed%5D+%5BPendant%5D) 2 [Obelisk of Alara](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BAlara%5D) 
-
-##### Land (23)
-
-8 [Island](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Sunken Ruins](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D) 4 [Polluted Delta](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 
-
-60 Cards 
-
-##### Blue (18)
-
-4 [Filigree Sages](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BSages%5D) 4 [Bonded Fetch](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonded%5D+%5BFetch%5D) 3 [Drift of Phantasms](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 4 [Brainstorm](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 3 [Fabricate](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 
-
-##### Black (5)
-
-3 [Doomsday](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomsday%5D) 2 [Infest](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 
-
-##### Multi colored (8)
-
-4 [Progénitus](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProg%C3%A9nitus%5D) 4 [Unmake](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D) 
-
-##### Colorless (29)
-
-8 [Island](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Sunken Ruins](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D) 4 [Polluted Delta](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Charmed Pendant](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmed%5D+%5BPendant%5D) 2 [Obelisk of Alara](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BAlara%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Brainstorm](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 
-
-##### 3 (19)
-
-4 [Bonded Fetch](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonded%5D+%5BFetch%5D) 3 [Drift of Phantasms](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 3 [Doomsday](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomsday%5D) 3 [Fabricate](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Unmake](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D) 2 [Infest](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 
-
-##### 4 (8)
-
-4 [Filigree Sages](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BSages%5D) 4 [Charmed Pendant](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmed%5D+%5BPendant%5D) 
-
-##### 6 (2)
-
-2 [Obelisk of Alara](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BAlara%5D) 
-
-##### 10 (4)
-
-4 [Progénitus](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProg%C3%A9nitus%5D) 
-
-37 Cards 
-
-##### Common (26)
-
-8 [Island](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Drift of Phantasms](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 4 [Brainstorm](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Unmake](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D) 
-
-##### Uncommon (13)
-
-4 [Filigree Sages](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BSages%5D) 4 [Bonded Fetch](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonded%5D+%5BFetch%5D) 3 [Fabricate](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 2 [Infest](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 
-
-##### Rare (9)
-
-4 [Charmed Pendant](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmed%5D+%5BPendant%5D) 3 [Doomsday](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomsday%5D) 2 [Obelisk of Alara](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BAlara%5D) 
-
-##### Mythic (12)
-
-4 [Sunken Ruins](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D) 4 [Polluted Delta](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Progénitus](https://web.archive.org/web/20090204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProg%C3%A9nitus%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20090204000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unmake)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Filigree+Sages)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fabricate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bonded+Fetch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prog%C3%A9nitus)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunken+Ruins)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="colorful_doom">
+<h2>Colorful Doom</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProg%C3%A9nitus%5D">Progénitus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BSages%5D">Filigree Sages</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonded%5D+%5BFetch%5D">Bonded Fetch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D">Drift of Phantasms</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomsday%5D">Doomsday</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D">Fabricate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D">Infest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D">Unmake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmed%5D+%5BPendant%5D">Charmed Pendant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BAlara%5D">Obelisk of Alara</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D">Sunken Ruins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

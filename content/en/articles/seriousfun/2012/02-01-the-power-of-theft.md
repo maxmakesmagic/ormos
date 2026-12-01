@@ -164,109 +164,62 @@ As a result, you might want to try going with some low-cost spells to absorb som
 
 The best example I have here is Josh's much-hated Big Stealy deck, which has an extremely good win record at our table:
 
-#### 
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-2 [Duplicant](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 2 [Vesuvan Doppelganger](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BDoppelganger%5D) 3 [Clone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 1 [Memnarch](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 
-
-##### Sorcery (3)
-
-2 [Bribery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 1 [Blatant Thievery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlatant%5D+%5BThievery%5D) 
-
-##### Instant (9)
-
-2 [Reins of Power](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReins%5D+%5Bof%5D+%5BPower%5D) 4 [Counterspell](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Desertion](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesertion%5D) 1 [Spelljack](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 
-
-##### Artifact (7)
-
-4 [Vedalken Shackles](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BShackles%5D) 3 [Oblivion Stone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BStone%5D) 
-
-##### Enchantment (7)
-
-4 [Control Magic](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 3 [Legacy's Allure](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegacy%5D+%5BAllure%5D) 
-
-##### Land (26)
-
-22 [Island](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 
-
-60 Cards 
-
-##### Blue (24)
-
-2 [Vesuvan Doppelganger](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BDoppelganger%5D) 3 [Clone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 2 [Bribery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 4 [Control Magic](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 2 [Reins of Power](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReins%5D+%5Bof%5D+%5BPower%5D) 4 [Counterspell](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Desertion](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesertion%5D) 1 [Blatant Thievery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlatant%5D+%5BThievery%5D) 1 [Spelljack](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 3 [Legacy's Allure](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegacy%5D+%5BAllure%5D) 
-
-##### Colorless (36)
-
-22 [Island](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 2 [Duplicant](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 1 [Memnarch](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 4 [Vedalken Shackles](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BShackles%5D) 3 [Oblivion Stone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BStone%5D) 
-
-60 Cards 
-
-##### 2 (7)
-
-4 [Counterspell](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 3 [Legacy's Allure](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegacy%5D+%5BAllure%5D) 
-
-##### 3 (7)
-
-4 [Vedalken Shackles](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BShackles%5D) 3 [Oblivion Stone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BStone%5D) 
-
-##### 4 (9)
-
-3 [Clone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 4 [Control Magic](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 2 [Reins of Power](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReins%5D+%5Bof%5D+%5BPower%5D) 
-
-##### 5 (6)
-
-2 [Vesuvan Doppelganger](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BDoppelganger%5D) 2 [Bribery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 2 [Desertion](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesertion%5D) 
-
-##### 6 (3)
-
-2 [Duplicant](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 1 [Spelljack](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 
-
-##### 7 (2)
-
-1 [Memnarch](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 1 [Blatant Thievery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlatant%5D+%5BThievery%5D) 
-
-34 Cards 
-
-##### Common (22)
-
-22 [Island](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (8)
-
-4 [Lonely Sandbar](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 4 [Counterspell](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-##### Rare (26)
-
-2 [Duplicant](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 2 [Vesuvan Doppelganger](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BDoppelganger%5D) 3 [Clone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 1 [Memnarch](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 2 [Bribery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 4 [Control Magic](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 2 [Reins of Power](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReins%5D+%5Bof%5D+%5BPower%5D) 2 [Desertion](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesertion%5D) 1 [Blatant Thievery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlatant%5D+%5BThievery%5D) 1 [Spelljack](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 3 [Legacy's Allure](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegacy%5D+%5BAllure%5D) 3 [Oblivion Stone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BStone%5D) 
-
-##### Mythic (4)
-
-4 [Vedalken Shackles](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BShackles%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20120201000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blatant+Thievery)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desertion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Stone)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desertion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lonely+Sandbar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Legacy%27s+Allure)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Duplicant";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Vesuvan Doppelganger";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Clone";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Memnarch";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vedalken Shackles";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Bribery";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Control Magic";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Reins of Power";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Desertion";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blatant Thievery";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Spelljack";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Legacy's Allure";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Oblivion Stone";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D">Duplicant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BDoppelganger%5D">Vesuvan Doppelganger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D">Clone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D">Memnarch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D">Bribery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlatant%5D+%5BThievery%5D">Blatant Thievery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReins%5D+%5Bof%5D+%5BPower%5D">Reins of Power</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesertion%5D">Desertion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D">Spelljack</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BShackles%5D">Vedalken Shackles</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BStone%5D">Oblivion Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D">Control Magic</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegacy%5D+%5BAllure%5D">Legacy's Allure</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 (The Reins of Power? He got that tech from *me*. And, I may add, he has never drawn them in game. I think this is only fitting.)
 
@@ -280,117 +233,77 @@ Let's take a look at my much sloppier deck, which doesn't have four Vedalken Sha
 
 This isn't one of my "tuned" decks, where I've acquired four of everything it needs, but that hasn't handicapped it much.
 
-#### 
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-1 [Vesuvan Doppelganger](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BDoppelganger%5D) 1 [Empress Galina](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpress%5D+%5BGalina%5D) 1 [Kira, Great Glass-Spinner](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKira,%5D+%5BGreat%5D+%5BGlass-Spinner%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Uyo, Silent Prophet](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 1 [Fog Bank](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D+%5BBank%5D) 1 [Palinchron](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalinchron%5D) 1 [Clone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 
-
-##### Sorcery (4)
-
-4 [Bribery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 
-
-##### Instant (12)
-
-3 [Misdirection](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisdirection%5D) 1 [Frantic Search](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BSearch%5D) 1 [Fact or Fiction](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 1 [Mystical Tutor](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 3 [Brainstorm](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Time Stop](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStop%5D) 1 [Intuition](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 1 [Dominate](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDominate%5D) 
-
-##### Artifact (2)
-
-1 [Vedalken Shackles](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BShackles%5D) 1 [Helm of Possession](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BPossession%5D) 
-
-##### Enchantment (9)
-
-1 [Legacy's Allure](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegacy%5D+%5BAllure%5D) 3 [Control Magic](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 1 [Take Possession](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BPossession%5D) 4 [Propaganda](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropaganda%5D) 
-
-##### Land (25)
-
-21 [Island](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 
-
-##### Other (1)
-
-1 Gifts Given 
-
-61 Cards 
-
-##### Blue (33)
-
-1 [Vesuvan Doppelganger](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BDoppelganger%5D) 1 [Empress Galina](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpress%5D+%5BGalina%5D) 1 [Kira, Great Glass-Spinner](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKira,%5D+%5BGreat%5D+%5BGlass-Spinner%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Uyo, Silent Prophet](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 1 [Fog Bank](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D+%5BBank%5D) 1 [Palinchron](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalinchron%5D) 1 [Clone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 4 [Bribery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 3 [Misdirection](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisdirection%5D) 1 [Frantic Search](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BSearch%5D) 1 [Fact or Fiction](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 1 [Mystical Tutor](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 3 [Brainstorm](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Time Stop](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStop%5D) 1 [Intuition](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 1 [Legacy's Allure](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegacy%5D+%5BAllure%5D) 1 [Dominate](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDominate%5D) 3 [Control Magic](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 1 [Take Possession](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BPossession%5D) 4 [Propaganda](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropaganda%5D) 
-
-##### Colorless (28)
-
-21 [Island](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 Gifts Given 1 [Vedalken Shackles](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BShackles%5D) 1 [Helm of Possession](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BPossession%5D) 
-
-61 Cards 
-
-##### 1 (4)
-
-1 [Mystical Tutor](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 3 [Brainstorm](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 
-
-##### 2 (2)
-
-1 [Fog Bank](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D+%5BBank%5D) 1 [Legacy's Allure](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegacy%5D+%5BAllure%5D) 
-
-##### 3 (9)
-
-1 [Kira, Great Glass-Spinner](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKira,%5D+%5BGreat%5D+%5BGlass-Spinner%5D) 1 [Frantic Search](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BSearch%5D) 1 [Intuition](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 1 [Dominate](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDominate%5D) 4 [Propaganda](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropaganda%5D) 1 [Vedalken Shackles](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BShackles%5D) 
-
-##### 4 (6)
-
-1 [Clone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 1 [Fact or Fiction](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 3 [Control Magic](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 1 [Helm of Possession](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BPossession%5D) 
-
-##### 5 (10)
-
-1 [Vesuvan Doppelganger](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BDoppelganger%5D) 1 [Empress Galina](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpress%5D+%5BGalina%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 4 [Bribery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 3 [Misdirection](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisdirection%5D) 
-
-##### 6 (2)
-
-1 [Uyo, Silent Prophet](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 1 [Time Stop](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStop%5D) 
-
-##### 7 (2)
-
-1 [Palinchron](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalinchron%5D) 1 [Take Possession](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BPossession%5D) 
-
-35 Cards 
-
-##### Common (26)
-
-21 [Island](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Frantic Search](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BSearch%5D) 1 Gifts Given 3 [Brainstorm](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 
-
-##### Uncommon (12)
-
-4 [Lonely Sandbar](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 [Fog Bank](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D+%5BBank%5D) 1 [Fact or Fiction](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 1 [Dominate](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDominate%5D) 1 [Take Possession](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BPossession%5D) 4 [Propaganda](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropaganda%5D) 
-
-##### Rare (21)
-
-1 [Vesuvan Doppelganger](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BDoppelganger%5D) 1 [Empress Galina](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpress%5D+%5BGalina%5D) 1 [Kira, Great Glass-Spinner](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKira,%5D+%5BGreat%5D+%5BGlass-Spinner%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Uyo, Silent Prophet](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 1 [Palinchron](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalinchron%5D) 1 [Clone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 4 [Bribery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 3 [Misdirection](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisdirection%5D) 1 [Time Stop](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStop%5D) 1 [Intuition](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 1 [Legacy's Allure](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegacy%5D+%5BAllure%5D) 3 [Control Magic](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 1 [Helm of Possession](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BPossession%5D) 
-
-##### Mythic (2)
-
-1 [Mystical Tutor](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 1 [Vedalken Shackles](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BShackles%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20120201000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frantic+Search)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Propaganda)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystical+Tutor)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"21";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Vesuvan Doppelganger";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Empress Galina";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kira, Great Glass-Spinner";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Meloku the Clouded Mirror";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Uyo, Silent Prophet";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fog Bank";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Palinchron";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Clone";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Bribery";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Misdirection";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Frantic Search";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Fact or Fiction";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mystical Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Time Stop";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Intuition";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Legacy's Allure";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Dominate";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Control Magic";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Take Possession";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Propaganda";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vedalken Shackles";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Helm of Possession";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BDoppelganger%5D">Vesuvan Doppelganger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpress%5D+%5BGalina%5D">Empress Galina</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKira,%5D+%5BGreat%5D+%5BGlass-Spinner%5D">Kira, Great Glass-Spinner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D">Meloku the Clouded Mirror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D">Uyo, Silent Prophet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D+%5BBank%5D">Fog Bank</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalinchron%5D">Palinchron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D">Clone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D">Bribery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisdirection%5D">Misdirection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BSearch%5D">Frantic Search</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D">Fact or Fiction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D">Mystical Tutor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStop%5D">Time Stop</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D">Intuition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDominate%5D">Dominate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BShackles%5D">Vedalken Shackles</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BPossession%5D">Helm of Possession</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegacy%5D+%5BAllure%5D">Legacy's Allure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D">Control Magic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BPossession%5D">Take Possession</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropaganda%5D">Propaganda</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="21"><span class="archive-deck-quantity">21</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gifts+Given">Gifts Given</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Now, honestly, this is just a happy Christmas deck I threw together to celebrate my receiving a Gifts Given from Wizards for Christmas. (Aren't they nice?) And I haven't drawn Gifts Given, so I guess in a sense I'm still waiting to unwrap my gift.
 
@@ -415,109 +328,70 @@ That surfeit of threats is a source of debate among Big Stealy players. In actua
 
 So. Do you go with *no* threats and rely on the world to provide you with dudes? Or do you throw in a handful of threats like Meloku to win on your own? Or do you try something like Adam's deck, which is very distinctly the deck of a new player who's still building his collection, but should still give you an idea of what the "Kill, Steal, and Reanimate" archetype looks like:
 
-#### 
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-2 [Nezumi Graverobber](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 3 [Clone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 1 [Dread](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D) 2 [Drift of Phantasms](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 1 [Kokusho, the Evening Star](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 
-
-##### Sorcery (7)
-
-1 [Cabal Conditioning](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BConditioning%5D) 2 [Persecute](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Hex](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHex%5D) 2 [Bribery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 1 [Do or Die](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDo%5D+%5Bor%5D+%5BDie%5D) 
-
-##### Instant (7)
-
-1 [Ray of Command](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BCommand%5D) 3 [Capsize](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 1 [Pulse of the Grid](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BGrid%5D) 1 [Dash Hopes](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDash%5D+%5BHopes%5D) 1 [Dismiss](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D) 
-
-##### Artifact (2)
-
-2 [Dimir Signet](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-##### Enchantment (13)
-
-4 [Control Magic](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 1 [Enslave](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 4 [Animate Dead](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimate%5D+%5BDead%5D) 3 [Necromancy](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancy%5D) 1 [Abduction](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbduction%5D) 
-
-##### Land (23)
-
-10 [Swamp](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Island](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Dimir Aqueduct](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 
-
-61 Cards 
-
-##### Blue (18)
-
-3 [Clone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 2 [Drift of Phantasms](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 1 [Ray of Command](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BCommand%5D) 3 [Capsize](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 1 [Pulse of the Grid](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BGrid%5D) 4 [Control Magic](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 2 [Bribery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 1 [Dismiss](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D) 1 [Abduction](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbduction%5D) 
-
-##### Black (18)
-
-2 [Nezumi Graverobber](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Dread](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D) 1 [Kokusho, the Evening Star](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 1 [Cabal Conditioning](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BConditioning%5D) 1 [Enslave](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 2 [Persecute](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Hex](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHex%5D) 1 [Dash Hopes](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDash%5D+%5BHopes%5D) 4 [Animate Dead](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimate%5D+%5BDead%5D) 3 [Necromancy](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancy%5D) 1 [Do or Die](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDo%5D+%5Bor%5D+%5BDie%5D) 
-
-##### Colorless (25)
-
-10 [Swamp](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Island](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Dimir Aqueduct](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 2 [Dimir Signet](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-61 Cards 
-
-##### 2 (10)
-
-2 [Nezumi Graverobber](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 2 [Dimir Signet](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Dash Hopes](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDash%5D+%5BHopes%5D) 4 [Animate Dead](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimate%5D+%5BDead%5D) 1 [Do or Die](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDo%5D+%5Bor%5D+%5BDie%5D) 
-
-##### 3 (9)
-
-2 [Drift of Phantasms](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 3 [Capsize](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 1 [Pulse of the Grid](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BGrid%5D) 3 [Necromancy](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancy%5D) 
-
-##### 4 (12)
-
-3 [Clone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 1 [Ray of Command](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BCommand%5D) 4 [Control Magic](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 2 [Persecute](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Dismiss](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D) 1 [Abduction](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbduction%5D) 
-
-##### 5 (2)
-
-2 [Bribery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 
-
-##### 6 (4)
-
-1 [Dread](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D) 1 [Kokusho, the Evening Star](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 1 [Enslave](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 1 [Hex](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHex%5D) 
-
-##### 7 (1)
-
-1 [Cabal Conditioning](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BConditioning%5D) 
-
-38 Cards 
-
-##### Common (29)
-
-10 [Swamp](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Island](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Drift of Phantasms](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 1 [Ray of Command](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BCommand%5D) 3 [Capsize](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 2 [Dimir Signet](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Dash Hopes](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDash%5D+%5BHopes%5D) 
-
-##### Uncommon (15)
-
-3 [Dimir Aqueduct](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 2 [Nezumi Graverobber](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Enslave](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 4 [Animate Dead](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimate%5D+%5BDead%5D) 3 [Necromancy](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancy%5D) 1 [Dismiss](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D) 1 [Abduction](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbduction%5D) 
-
-##### Rare (17)
-
-3 [Clone](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 1 [Dread](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D) 1 [Kokusho, the Evening Star](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 1 [Cabal Conditioning](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BConditioning%5D) 1 [Pulse of the Grid](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BGrid%5D) 4 [Control Magic](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 2 [Persecute](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Hex](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHex%5D) 2 [Bribery](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 1 [Do or Die](https://web.archive.org/web/20120201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDo%5D+%5Bor%5D+%5BDie%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20120201000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drift+of+Phantasms)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bribery)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Aqueduct)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Control+Magic)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dimir Aqueduct";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Clone";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Dread";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Drift of Phantasms";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kokusho, the Evening Star";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cabal Conditioning";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ray of Command";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Capsize";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Pulse of the Grid";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Control Magic";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Enslave";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Persecute";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dimir Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"Hex";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Bribery";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Dash Hopes";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Animate Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Necromancy";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Do or Die";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Dismiss";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Abduction";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D">Clone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D">Dread</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D">Drift of Phantasms</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D">Kokusho, the Evening Star</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BConditioning%5D">Cabal Conditioning</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D">Persecute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHex%5D">Hex</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D">Bribery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDo%5D+%5Bor%5D+%5BDie%5D">Do or Die</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BCommand%5D">Ray of Command</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D">Capsize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BGrid%5D">Pulse of the Grid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDash%5D+%5BHopes%5D">Dash Hopes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D">Dismiss</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D">Dimir Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D">Control Magic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D">Enslave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimate%5D+%5BDead%5D">Animate Dead</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancy%5D">Necromancy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbduction%5D">Abduction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 A lot of one-ofs, and certainly cards we've been trying to argue him out of (come on, dude, *Do or Die? Dash Hopes?*), but the concept here is pretty clear: In return for giving up consistent counterspell support, you instead load your deck with black removal and/or discard, then pluck the best guys out of opponents' graveyards with spells like Necromancy and Animate Dead.
 

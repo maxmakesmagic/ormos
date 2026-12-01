@@ -101,109 +101,67 @@ The name of the deck pretty much sums it up. White weenies are cheap, efficient 
 
 How do you decide whether a creature is efficient? A measure of a creature's efficiency is the ratio between its power and its casting cost. Tom Chanpheng featured what is undoubtedly the most efficient creature ever to show up in a White Weenie deck when he won the 1996 **Magic** World Championship with the following deck. 
 
-#### Tom Chanpheng's White Weenie
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Order of Leitbur](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5BLeitbur%5D) 4 [Order of the White Shield](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BShield%5D) 2 [Phyrexian War Beast](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BWar%5D+%5BBeast%5D) 4 [Savannah Lions](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 2 [Serra Angel](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 4 [White Knight](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 
-
-##### Sorcery (2)
-
-1 [Armageddon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 1 [Balance](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalance%5D) 
-
-##### Instant (11)
-
-4 [Disenchant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Sleight of Mind](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BMind%5D) 1 [Reinforcements](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReinforcements%5D) 1 [Reprisal](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReprisal%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### Artifact (2)
-
-1 [Lodestone Bauble](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BBauble%5D) 1 [Zuran Orb](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 
-
-##### Enchantment (1)
-
-1 [Land Tax](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 
-
-##### Land (24)
-
-4 [Adarkar Wastes](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 1 [Kjeldoran Outpost](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BOutpost%5D) 4 [Mishra's Factory](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D) 11 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Strip Mine](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 
-
-60 Cards 
-
-##### White (31)
-
-4 [Order of Leitbur](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5BLeitbur%5D) 4 [Order of the White Shield](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BShield%5D) 4 [Savannah Lions](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 2 [Serra Angel](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 4 [White Knight](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 1 [Armageddon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 1 [Balance](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalance%5D) 4 [Disenchant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Land Tax](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 1 [Reinforcements](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReinforcements%5D) 1 [Reprisal](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReprisal%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### Blue (1)
-
-1 [Sleight of Mind](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BMind%5D) 
-
-##### Colorless (28)
-
-4 [Adarkar Wastes](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 1 [Kjeldoran Outpost](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BOutpost%5D) 4 [Mishra's Factory](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D) 11 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Strip Mine](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 2 [Phyrexian War Beast](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BWar%5D+%5BBeast%5D) 1 [Lodestone Bauble](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BBauble%5D) 1 [Zuran Orb](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-4 [Savannah Lions](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 1 [Sleight of Mind](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BMind%5D) 1 [Land Tax](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 1 [Reinforcements](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReinforcements%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### 2 (18)
-
-4 [Order of Leitbur](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5BLeitbur%5D) 4 [Order of the White Shield](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BShield%5D) 4 [White Knight](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 1 [Balance](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalance%5D) 4 [Disenchant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Reprisal](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReprisal%5D) 
-
-##### 3 (2)
-
-2 [Phyrexian War Beast](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BWar%5D+%5BBeast%5D) 
-
-##### 4 (1)
-
-1 [Armageddon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 
-
-##### 5 (2)
-
-2 [Serra Angel](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 
-
-34 Cards 
-
-##### Common (24)
-
-11 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Order of Leitbur](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5BLeitbur%5D) 4 [Savannah Lions](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 4 [Disenchant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Reinforcements](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReinforcements%5D) 
-
-##### Uncommon (21)
-
-4 [Mishra's Factory](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D) 4 [Order of the White Shield](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BShield%5D) 2 [Phyrexian War Beast](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BWar%5D+%5BBeast%5D) 2 [Serra Angel](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 4 [White Knight](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 1 [Reprisal](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReprisal%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### Rare (7)
-
-4 [Adarkar Wastes](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 1 [Kjeldoran Outpost](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BOutpost%5D) 1 [Sleight of Mind](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BMind%5D) 1 [Lodestone Bauble](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BBauble%5D) 
-
-##### Mythic (8)
-
-4 [Strip Mine](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 1 [Armageddon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 1 [Balance](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalance%5D) 1 [Land Tax](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 1 [Zuran Orb](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adarkar+Wastes)
-
-[Deal Another Hand](https://web.archive.org/web/20030205000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savannah+Lions)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Order+of+the+White+Shield)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savannah+Lions)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Order+of+the+White+Shield)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=White+Knight)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Adarkar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Kjeldoran Outpost";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mishra's Factory";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Strip Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Order of Leitbur";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Order of the White Shield";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Phyrexian War Beast";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Savannah Lions";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Serra Angel";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"White Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Armageddon";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Balance";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disenchant";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sleight of Mind";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Land Tax";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lodestone Bauble";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Reinforcements";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Reprisal";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Swords to Plowshares";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Zuran Orb";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="tom_chanphengs_white_weenie">
+<h2>Tom Chanpheng's White Weenie</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5BLeitbur%5D">Order of Leitbur</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BShield%5D">Order of the White Shield</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BWar%5D+%5BBeast%5D">Phyrexian War Beast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D">Savannah Lions</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D">Serra Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D">White Knight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D">Armageddon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalance%5D">Balance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BMind%5D">Sleight of Mind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReinforcements%5D">Reinforcements</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReprisal%5D">Reprisal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D">Swords to Plowshares</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BBauble%5D">Lodestone Bauble</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D">Zuran Orb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D">Land Tax</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D">Adarkar Wastes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BOutpost%5D">Kjeldoran Outpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D">Mishra's Factory</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D">Strip Mine</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The efficient card I am referring to is [Savannah Lions](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions). For a single white mana, Tom was able to play a 2/1 creature on the first turn of the game with twelve creatures to back it up on the following turn (fifteen if you count the other three Lions). Two points of power for one mana is virtually unheard of in newer **Magic** expansions and there is a good reason for that. Quite simply, it creates decks that are too fast for slower decks to be viable. Today, the best you are going to do is a 2/1 or a 2/2 for two mana. 
 
@@ -211,97 +169,55 @@ Tom's deck played more mana than you would normally expect to find in a White We
 
 The next time a White Weenie deck made its presence known on the tournament scene was a couple of years later when Matt Linde won the 1998 U.S. Nationals and Brian Hacker made Top 8 at the World Championships with the following deck designed by Kyle Rose (it seems a shame not to give him credit considering that he also created the deck after this). 
 
-#### Matt Linde's White Weenie
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-3 [Nomads en-Kor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomads%5D+%5Ben-Kor%5D) 3 [Paladin en-Vec](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaladin%5D+%5Ben-Vec%5D) 4 [Soltari Monk](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BMonk%5D) 4 [Soltari Priest](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 1 [Soltari Visionary](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BVisionary%5D) 4 [Soul Warden](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Warrior en-Kor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5Ben-Kor%5D) 4 [White Knight](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 
-
-##### Sorcery (4)
-
-4 [Cataclysm](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCataclysm%5D) 
-
-##### Instant (7)
-
-3 [Disenchant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Tithe](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTithe%5D) 
-
-##### Enchantment (5)
-
-1 [Aura of Silence](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 4 [Empyrial Armor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpyrial%5D+%5BArmor%5D) 
-
-##### Land (17)
-
-17 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (43)
-
-3 [Nomads en-Kor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomads%5D+%5Ben-Kor%5D) 3 [Paladin en-Vec](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaladin%5D+%5Ben-Vec%5D) 4 [Soltari Monk](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BMonk%5D) 4 [Soltari Priest](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 1 [Soltari Visionary](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BVisionary%5D) 4 [Soul Warden](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Warrior en-Kor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5Ben-Kor%5D) 4 [White Knight](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 1 [Aura of Silence](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 4 [Cataclysm](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCataclysm%5D) 3 [Disenchant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Empyrial Armor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpyrial%5D+%5BArmor%5D) 4 [Tithe](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTithe%5D) 
-
-##### Colorless (17)
-
-17 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-3 [Nomads en-Kor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomads%5D+%5Ben-Kor%5D) 4 [Soul Warden](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Tithe](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTithe%5D) 
-
-##### 2 (19)
-
-4 [Soltari Monk](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BMonk%5D) 4 [Soltari Priest](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Warrior en-Kor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5Ben-Kor%5D) 4 [White Knight](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 3 [Disenchant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### 3 (9)
-
-3 [Paladin en-Vec](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaladin%5D+%5Ben-Vec%5D) 1 [Soltari Visionary](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BVisionary%5D) 1 [Aura of Silence](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 4 [Empyrial Armor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpyrial%5D+%5BArmor%5D) 
-
-##### 4 (4)
-
-4 [Cataclysm](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCataclysm%5D) 
-
-43 Cards 
-
-##### Common (28)
-
-17 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Nomads en-Kor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomads%5D+%5Ben-Kor%5D) 1 [Soltari Visionary](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BVisionary%5D) 4 [Soul Warden](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 3 [Disenchant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### Uncommon (21)
-
-4 [Soltari Monk](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BMonk%5D) 4 [Soltari Priest](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Warrior en-Kor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5Ben-Kor%5D) 4 [White Knight](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 1 [Aura of Silence](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 4 [Empyrial Armor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpyrial%5D+%5BArmor%5D) 
-
-##### Rare (7)
-
-3 [Paladin en-Vec](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaladin%5D+%5Ben-Vec%5D) 4 [Tithe](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTithe%5D) 
-
-##### Mythic (4)
-
-4 [Cataclysm](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCataclysm%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20030205000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tithe)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Paladin+en-Vec)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=White+Knight)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warrior+en-Kor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soltari+Monk)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Nomads en-Kor";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Paladin en-Vec";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Soltari Monk";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Soltari Priest";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Soltari Visionary";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Soul Warden";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Warrior en-Kor";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"White Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aura of Silence";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cataclysm";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disenchant";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Empyrial Armor";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Tithe";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="matt_lindes_white_weenie">
+<h2>Matt Linde's White Weenie</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomads%5D+%5Ben-Kor%5D">Nomads en-Kor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaladin%5D+%5Ben-Vec%5D">Paladin en-Vec</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BMonk%5D">Soltari Monk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D">Soltari Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BVisionary%5D">Soltari Visionary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D">Soul Warden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5Ben-Kor%5D">Warrior en-Kor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D">White Knight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCataclysm%5D">Cataclysm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTithe%5D">Tithe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D">Aura of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpyrial%5D+%5BArmor%5D">Empyrial Armor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 At the time this deck was played, the most popular decks were aggressive red decks that relied on efficient creatures and burn spells to kill their opponents quickly. This deck was able to gain life with [Soul Warden](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Warden) to give the red player an uphill climb. To make matters worse, the deck had seven creatures with protection from red and eleven with protection from black. The en-Kor creatures allowed you to redirect damage done to them to another creature—effectively giving the en-Kors protection from red and black as well. (The damage prevention rules were different back in 1998, but this trick still works.) 
 
@@ -309,209 +225,137 @@ This deck had creatures to spare and seven fewer lands than the previous deck. W
 
 Interestingly, both decks made use of the recently reprinted [White Knight](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight). Will [White Knight](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight) make it into our version? When Kyle Rose built the following 1999 U.S. Nationals - winning deck he did not have [White Knight](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight) to play with and instead used the [Longbow Archers](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longbow+Archers) that replaced it in the base set. 
 
-#### Kyle Rose's White Weenie
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-2 [Masticore](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 4 [Mother of Runes](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Soltari Foot Soldier](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BFoot%5D+%5BSoldier%5D) 4 [Soltari Priest](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Soul Warden](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Warrior en-Kor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5Ben-Kor%5D) 
-
-##### Instant (8)
-
-4 [Disenchant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Waylay](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaylay%5D) 
-
-##### Enchantment (2)
-
-2 [Glorious Anthem](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 
-
-##### Land (20)
-
-20 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Other (8)
-
-4 Longbow Archers 4 Crusade 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Allay](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllay%5D) 1 [Armageddon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 1 [Erase](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 3 [Field Surgeon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BSurgeon%5D) 3 [Humility](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 2 [Worship](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 2 [Wrath of God](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### White (44)
-
-4 [Mother of Runes](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Soltari Foot Soldier](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BFoot%5D+%5BSoldier%5D) 4 [Soltari Priest](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Soul Warden](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Warrior en-Kor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5Ben-Kor%5D) 2 [Glorious Anthem](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 4 [Disenchant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Waylay](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaylay%5D) 2 [Allay](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllay%5D) 1 [Armageddon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 1 [Erase](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 3 [Field Surgeon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BSurgeon%5D) 3 [Humility](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 2 [Worship](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 2 [Wrath of God](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Colorless (31)
-
-21 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 Longbow Archers 2 [Masticore](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 4 Crusade 
-
-75 Cards 
-
-##### 1 (13)
-
-4 [Mother of Runes](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Soltari Foot Soldier](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BFoot%5D+%5BSoldier%5D) 4 [Soul Warden](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 1 [Erase](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 
-
-##### 2 (17)
-
-4 [Soltari Priest](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Warrior en-Kor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5Ben-Kor%5D) 4 [Disenchant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Allay](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllay%5D) 3 [Field Surgeon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BSurgeon%5D) 
-
-##### 3 (6)
-
-2 [Glorious Anthem](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 4 [Waylay](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaylay%5D) 
-
-##### 4 (10)
-
-2 [Masticore](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 1 [Armageddon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 3 [Humility](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 2 [Worship](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 2 [Wrath of God](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-46 Cards 
-
-##### Common (51)
-
-21 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 Longbow Archers 4 [Soltari Foot Soldier](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BFoot%5D+%5BSoldier%5D) 4 [Soul Warden](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 Crusade 4 [Disenchant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Allay](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllay%5D) 1 [Erase](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 3 [Field Surgeon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BSurgeon%5D) 2 [Worship](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 2 [Wrath of God](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Uncommon (16)
-
-4 [Mother of Runes](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Soltari Priest](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Warrior en-Kor](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5Ben-Kor%5D) 4 [Waylay](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaylay%5D) 
-
-##### Rare (4)
-
-2 [Masticore](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 2 [Glorious Anthem](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 
-
-##### Mythic (4)
-
-1 [Armageddon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 3 [Humility](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20030205000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warrior+en-Kor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Waylay)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Warden)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Masticore";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mother of Runes";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Soltari Foot Soldier";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Soltari Priest";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Soul Warden";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Warrior en-Kor";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Glorious Anthem";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disenchant";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Waylay";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Allay";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Armageddon";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Erase";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Field Surgeon";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Humility";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Worship";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="kyle_roses_white_weenie">
+<h2>Kyle Rose's White Weenie</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D">Masticore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D">Mother of Runes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BFoot%5D+%5BSoldier%5D">Soltari Foot Soldier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D">Soltari Priest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D">Soul Warden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5Ben-Kor%5D">Warrior en-Kor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaylay%5D">Waylay</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D">Glorious Anthem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Longbow+Archers">Longbow Archers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crusade">Crusade</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllay%5D">Allay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D">Armageddon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D">Erase</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BSurgeon%5D">Field Surgeon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D">Humility</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D">Worship</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 This deck relied on six creature enhancers in [Crusade](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusade) and [Glorious Anthem](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem) to make its men larger. It also took advantage of a loophole in the **Magic** rules that made [Waylay](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waylay) into a virtual [Ball Lightning](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning) for a brief period in time. Originally designed as a combat trick to make instant blockers, [Waylay](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waylay) put three 2/2 tokens into play that were destroyed at the end of turn. Under pre-Sixth Edition rules, there was no way for the tokens to survive until the next turn. With Sixth Edition rules in effect, however, that changed. If you played the spell during your opponent's end-of-turn step after end-of-turn effects had triggered, the tokens would stick around until the next end of turn step. This meant you would have three extra creatures to attack with on your turn. [Waylay](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waylay) was soon errated to say that you could play it only during combat. This deck also featured the en-Kors and protection from red creatures, as well as [Mother of Runes](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes). The big guy in this deck was the [Masticore](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore).
 
 The most recent incarnation of White Weenie that achieved success at a high-level tournament was Kai Budde's Rebel deck from the 2000 Pro Tour - Chicago. 
 
-#### Kai Budde's Rebels
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-2 [Defiant Falcon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BFalcon%5D) 2 [Defiant Vanguard](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D) 4 [Lin Sivvi, Defiant Hero](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLin%5D+%5BSivvi,%5D+%5BDefiant%5D+%5BHero%5D) 3 [Longbow Archer](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 4 [Ramosian Sergeant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BSergeant%5D) 2 [Ramosian Sky Marshal](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BSky%5D+%5BMarshal%5D) 1 [Rebel Informer](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebel%5D+%5BInformer%5D) 3 [Steadfast Guard](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteadfast%5D+%5BGuard%5D) 1 [Thermal Glider](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThermal%5D+%5BGlider%5D) 
-
-##### Artifact (4)
-
-4 [Chimeric Idol](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChimeric%5D+%5BIdol%5D) 
-
-##### Enchantment (4)
-
-4 [Parallax Wave](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallax%5D+%5BWave%5D) 
-
-##### Land (26)
-
-4 [Brushland](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 2 [Dust Bowl](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D) 16 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Rishadan Port](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D) 
-
-##### Other (4)
-
-4 Wax/Wane 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Defiant Vanguard](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D) 4 [Armageddon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 1 [Lightbringer](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightbringer%5D) 3 [Mageta the Lion](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMageta%5D+%5Bthe%5D+%5BLion%5D) 3 [Seal of Cleansing](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 3 [Wrath of God](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### White (40)
-
-2 [Defiant Falcon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BFalcon%5D) 3 [Defiant Vanguard](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D) 4 [Lin Sivvi, Defiant Hero](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLin%5D+%5BSivvi,%5D+%5BDefiant%5D+%5BHero%5D) 3 [Longbow Archer](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 4 [Ramosian Sergeant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BSergeant%5D) 2 [Ramosian Sky Marshal](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BSky%5D+%5BMarshal%5D) 3 [Steadfast Guard](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteadfast%5D+%5BGuard%5D) 1 [Thermal Glider](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThermal%5D+%5BGlider%5D) 4 [Parallax Wave](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallax%5D+%5BWave%5D) 4 [Armageddon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 1 [Lightbringer](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightbringer%5D) 3 [Mageta the Lion](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMageta%5D+%5Bthe%5D+%5BLion%5D) 3 [Seal of Cleansing](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 3 [Wrath of God](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Black (1)
-
-1 [Rebel Informer](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebel%5D+%5BInformer%5D) 
-
-##### Colorless (34)
-
-4 [Brushland](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 2 [Dust Bowl](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D) 16 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Rishadan Port](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D) 4 [Chimeric Idol](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChimeric%5D+%5BIdol%5D) 4 Wax/Wane 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Ramosian Sergeant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BSergeant%5D) 
-
-##### 2 (11)
-
-2 [Defiant Falcon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BFalcon%5D) 3 [Longbow Archer](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 3 [Steadfast Guard](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteadfast%5D+%5BGuard%5D) 3 [Seal of Cleansing](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 
-
-##### 3 (14)
-
-3 [Defiant Vanguard](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D) 4 [Lin Sivvi, Defiant Hero](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLin%5D+%5BSivvi,%5D+%5BDefiant%5D+%5BHero%5D) 1 [Rebel Informer](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebel%5D+%5BInformer%5D) 1 [Thermal Glider](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThermal%5D+%5BGlider%5D) 4 [Chimeric Idol](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChimeric%5D+%5BIdol%5D) 1 [Lightbringer](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightbringer%5D) 
-
-##### 4 (11)
-
-4 [Parallax Wave](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallax%5D+%5BWave%5D) 4 [Armageddon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 3 [Wrath of God](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### 5 (5)
-
-2 [Ramosian Sky Marshal](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BSky%5D+%5BMarshal%5D) 3 [Mageta the Lion](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMageta%5D+%5Bthe%5D+%5BLion%5D) 
-
-45 Cards 
-
-##### Common (40)
-
-16 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Defiant Falcon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BFalcon%5D) 3 [Defiant Vanguard](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D) 4 [Ramosian Sergeant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BSergeant%5D) 3 [Steadfast Guard](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteadfast%5D+%5BGuard%5D) 1 [Thermal Glider](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThermal%5D+%5BGlider%5D) 4 Wax/Wane 1 [Lightbringer](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightbringer%5D) 3 [Seal of Cleansing](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 3 [Wrath of God](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Uncommon (7)
-
-3 [Longbow Archer](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 4 [Chimeric Idol](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChimeric%5D+%5BIdol%5D) 
-
-##### Rare (22)
-
-4 [Brushland](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Rishadan Port](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D) 4 [Lin Sivvi, Defiant Hero](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLin%5D+%5BSivvi,%5D+%5BDefiant%5D+%5BHero%5D) 2 [Ramosian Sky Marshal](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BSky%5D+%5BMarshal%5D) 1 [Rebel Informer](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebel%5D+%5BInformer%5D) 4 [Parallax Wave](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallax%5D+%5BWave%5D) 3 [Mageta the Lion](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMageta%5D+%5Bthe%5D+%5BLion%5D) 
-
-##### Mythic (6)
-
-2 [Dust Bowl](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D) 4 [Armageddon](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brushland)
-
-[Deal Another Hand](https://web.archive.org/web/20030205000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steadfast+Guard)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chimeric+Idol)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Defiant+Falcon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Parallax+Wave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steadfast+Guard)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Brushland";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dust Bowl";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rishadan Port";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Defiant Falcon";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Defiant Vanguard";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Lin Sivvi, Defiant Hero";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Longbow Archer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ramosian Sergeant";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Ramosian Sky Marshal";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rebel Informer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Steadfast Guard";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thermal Glider";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Chimeric Idol";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Parallax Wave";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Armageddon";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Lightbringer";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mageta the Lion";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seal of Cleansing";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="kai_buddes_rebels">
+<h2>Kai Budde's Rebels</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BFalcon%5D">Defiant Falcon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D">Defiant Vanguard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLin%5D+%5BSivvi,%5D+%5BDefiant%5D+%5BHero%5D">Lin Sivvi, Defiant Hero</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D">Longbow Archer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BSergeant%5D">Ramosian Sergeant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BSky%5D+%5BMarshal%5D">Ramosian Sky Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebel%5D+%5BInformer%5D">Rebel Informer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteadfast%5D+%5BGuard%5D">Steadfast Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThermal%5D+%5BGlider%5D">Thermal Glider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChimeric%5D+%5BIdol%5D">Chimeric Idol</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallax%5D+%5BWave%5D">Parallax Wave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D">Brushland</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D">Dust Bowl</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D">Rishadan Port</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wax%2FWane">Wax/Wane</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D">Defiant Vanguard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D">Armageddon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightbringer%5D">Lightbringer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMageta%5D+%5Bthe%5D+%5BLion%5D">Mageta the Lion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D">Seal of Cleansing</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 This deck is very different than the previous decks in that it takes full advantage of the Rebel mechanic that was introduced in the *Mercadian Masques* expansion. The seemingly lowly [Ramosian Sergeant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramosian+Sergeant) has been compared to some of the most powerful card-drawing spells in the game, including [Ancestral Recall](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall) and [Necropotence](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence). If [Ramosian Sergeant](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramosian+Sergeant) survived to the third turn of the game, it would set into motion a chain of events that was almost impossible to recover from. Even more frustrating was the presence of [Parallax Wave](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallax+Wave) in the deck. It could be used to either clear the way for your ever-growing Rebel army to attack unhindered or to save the key creatures from removal by tucking them safely under the Wave.
 
@@ -533,89 +377,48 @@ I came up with two decks that both revolve around the "tribal" themes of the *On
 
 The first deck uses [Astral Slide](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) in the same way that Kai's Rebel deck relied on [Parallax Wave](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallax+Wave) as an offensive and defensive tool. 
 
-#### White Slide
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Deftblade Elite](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 4 [Exalted Angel](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 4 [Gempalm Avenger](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 4 [Glory Seeker](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 4 [Stoic Champion](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BChampion%5D) 4 [Whipcorder](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipcorder%5D) 
-
-##### Instant (12)
-
-4 [Akroma's Blessing](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BBlessing%5D) 4 [Piety Charm](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiety%5D+%5BCharm%5D) 4 [Renewed Faith](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 
-
-##### Enchantment (4)
-
-4 [Astral Slide](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAstral%5D+%5BSlide%5D) 
-
-##### Land (20)
-
-16 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Secluded Steppe](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 
-
-60 Cards 
-
-##### White (40)
-
-4 [Deftblade Elite](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 4 [Exalted Angel](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 4 [Gempalm Avenger](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 4 [Glory Seeker](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 4 [Stoic Champion](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BChampion%5D) 4 [Whipcorder](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipcorder%5D) 4 [Akroma's Blessing](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BBlessing%5D) 4 [Astral Slide](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAstral%5D+%5BSlide%5D) 4 [Piety Charm](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiety%5D+%5BCharm%5D) 4 [Renewed Faith](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 
-
-##### Colorless (20)
-
-16 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Secluded Steppe](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Deftblade Elite](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 4 [Piety Charm](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiety%5D+%5BCharm%5D) 
-
-##### 2 (12)
-
-4 [Glory Seeker](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 4 [Stoic Champion](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BChampion%5D) 4 [Whipcorder](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipcorder%5D) 
-
-##### 3 (12)
-
-4 [Akroma's Blessing](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BBlessing%5D) 4 [Astral Slide](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAstral%5D+%5BSlide%5D) 4 [Renewed Faith](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 
-
-##### 6 (8)
-
-4 [Exalted Angel](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 4 [Gempalm Avenger](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 
-
-40 Cards 
-
-##### Common (36)
-
-16 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Deftblade Elite](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 4 [Gempalm Avenger](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 4 [Glory Seeker](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 4 [Piety Charm](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiety%5D+%5BCharm%5D) 4 [Renewed Faith](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 
-
-##### Uncommon (20)
-
-4 [Secluded Steppe](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 4 [Stoic Champion](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BChampion%5D) 4 [Whipcorder](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipcorder%5D) 4 [Akroma's Blessing](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BBlessing%5D) 4 [Astral Slide](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAstral%5D+%5BSlide%5D) 
-
-##### Rare (4)
-
-4 [Exalted Angel](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20030205000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Piety+Charm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Piety+Charm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%27s+Blessing)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whipcorder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secluded+Steppe)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gempalm+Avenger)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Secluded Steppe";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Deftblade Elite";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Exalted Angel";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gempalm Avenger";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Glory Seeker";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Stoic Champion";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Whipcorder";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Akroma's Blessing";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Astral Slide";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Piety Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Renewed Faith";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="white_slide">
+<h2>White Slide</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D">Deftblade Elite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D">Exalted Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D">Gempalm Avenger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D">Glory Seeker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BChampion%5D">Stoic Champion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipcorder%5D">Whipcorder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BBlessing%5D">Akroma's Blessing</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiety%5D+%5BCharm%5D">Piety Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D">Renewed Faith</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAstral%5D+%5BSlide%5D">Astral Slide</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D">Secluded Steppe</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The idea is to quickly amass an army and use the [Whipcorder](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipcorder) and the [Astral Slide](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) to negate your opponent's creatures. With its provoke ability, [Deftblade Elite](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deftblade+Elite) becomes a tiny assassin when powered up by creature enhancers like [Piety Charm](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Piety+Charm) and [Gempalm Avenger](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Avenger)'s cycle trigger. While you're cycling and removing blockers with the [Astral Slide](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide), your [Stoic Champion](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoic+Champion) can swing in for 4 and 6 a turn. You might not want to cycle all of your [Akroma's Blessings](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Blessings), though, as they will save your team from a [Starstorm](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm) or a [Slice and Dice](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slice+and+Dice) or just allow you to give your entire team protection from whatever color your opponent's team is sporting at the time and swing in for the win. 
 
@@ -623,89 +426,47 @@ Kyle Rose's "at end of turn" trick can actually be applied to this deck as well.
 
 The other deck that I came up with exploits [Mobilization](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mobilization) and [Shared Triumph](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shared+Triumph)—sorry, I don't do Lite decks. 
 
-#### Triumphant White
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Deftblade Elite](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 4 [Catapult Squad](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatapult%5D+%5BSquad%5D) 4 [Glory Seeker](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 4 [Whipcorder](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipcorder%5D) 4 [Exalted Angel](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 4 [Gempalm Avenger](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 
-
-##### Instant (4)
-
-4 [Piety Charm](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiety%5D+%5BCharm%5D) 
-
-##### Enchantment (6)
-
-3 [Mobilization](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 3 [Shared Triumph](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShared%5D+%5BTriumph%5D) 
-
-##### Land (26)
-
-22 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Secluded Steppe](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 
-
-60 Cards 
-
-##### White (34)
-
-4 [Deftblade Elite](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 4 [Catapult Squad](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatapult%5D+%5BSquad%5D) 4 [Glory Seeker](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 4 [Whipcorder](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipcorder%5D) 4 [Exalted Angel](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 4 [Gempalm Avenger](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 3 [Mobilization](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 3 [Shared Triumph](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShared%5D+%5BTriumph%5D) 4 [Piety Charm](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiety%5D+%5BCharm%5D) 
-
-##### Colorless (26)
-
-22 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Secluded Steppe](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Deftblade Elite](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 4 [Piety Charm](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiety%5D+%5BCharm%5D) 
-
-##### 2 (15)
-
-4 [Catapult Squad](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatapult%5D+%5BSquad%5D) 4 [Glory Seeker](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 4 [Whipcorder](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipcorder%5D) 3 [Shared Triumph](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShared%5D+%5BTriumph%5D) 
-
-##### 3 (3)
-
-3 [Mobilization](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 
-
-##### 6 (8)
-
-4 [Exalted Angel](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 4 [Gempalm Avenger](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 
-
-34 Cards 
-
-##### Common (38)
-
-22 [Plains](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Deftblade Elite](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 4 [Glory Seeker](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 4 [Gempalm Avenger](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 4 [Piety Charm](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiety%5D+%5BCharm%5D) 
-
-##### Uncommon (12)
-
-4 [Secluded Steppe](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 4 [Catapult Squad](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatapult%5D+%5BSquad%5D) 4 [Whipcorder](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipcorder%5D) 
-
-##### Rare (10)
-
-4 [Exalted Angel](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 3 [Mobilization](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 3 [Shared Triumph](https://web.archive.org/web/20030205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShared%5D+%5BTriumph%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20030205000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Catapult+Squad)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glory+Seeker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mobilization)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Catapult+Squad)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:11:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Secluded Steppe";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Deftblade Elite";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Catapult Squad";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Glory Seeker";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Whipcorder";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Exalted Angel";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gempalm Avenger";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mobilization";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Shared Triumph";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Piety Charm";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="triumphant_white">
+<h2>Triumphant White</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D">Deftblade Elite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatapult%5D+%5BSquad%5D">Catapult Squad</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D">Glory Seeker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipcorder%5D">Whipcorder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D">Exalted Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D">Gempalm Avenger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiety%5D+%5BCharm%5D">Piety Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D">Mobilization</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShared%5D+%5BTriumph%5D">Shared Triumph</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D">Secluded Steppe</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Mobilization](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mobilization)
 

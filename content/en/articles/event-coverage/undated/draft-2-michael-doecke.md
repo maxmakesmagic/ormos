@@ -54,101 +54,58 @@ Packs 9-16 were where he really got rewarded, he opened a Painbringer, and grabb
 
 Anatoli's pack saw another Shadowmage Infiltrator opened and dutifully passed down the line to Michael. He was now the man to beat. In the final pack Andrew Corney had been forced out of his colors by one of the black players who had had to move - so black wasn't going as far as it was before. He still managed to pick up his 3rd & 4th Morbid Hungers. He could win without attacking with those alone.
 
-#### Michael Doecke
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-1 [Dusk Imp](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BImp%5D) 1 [Rotting Giant](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BGiant%5D) 1 [Patchwork Gnomes](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatchwork%5D+%5BGnomes%5D) 1 [Dreamwinder](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamwinder%5D) 1 [Painbringer](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 1 [Gravedigger](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Aven Windreader](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWindreader%5D) 1 [Zombie Assassin](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BAssassin%5D) 
-
-##### Sorcery (5)
-
-4 [Morbid Hunger](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorbid%5D+%5BHunger%5D) 1 [Last Rites](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BRites%5D) 
-
-##### Instant (5)
-
-2 [Afflict](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAfflict%5D) 2 [Syncopate](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyncopate%5D) 1 [Ghastly Demise](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BDemise%5D) 
-
-##### Land (18)
-
-11 [Swamp](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Island](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Other (3)
-
-2 Patriach's Desire 1 Shadowmage Infiltrators 
-
-39 Cards 
-
-##### Blue (4)
-
-2 [Syncopate](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyncopate%5D) 1 [Dreamwinder](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamwinder%5D) 1 [Aven Windreader](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWindreader%5D) 
-
-##### Black (13)
-
-4 [Morbid Hunger](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorbid%5D+%5BHunger%5D) 2 [Afflict](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAfflict%5D) 1 [Last Rites](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BRites%5D) 1 [Ghastly Demise](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BDemise%5D) 1 [Dusk Imp](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BImp%5D) 1 [Rotting Giant](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BGiant%5D) 1 [Painbringer](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 1 [Gravedigger](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Zombie Assassin](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BAssassin%5D) 
-
-##### Colorless (22)
-
-11 [Swamp](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Island](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 Patriach's Desire 1 Shadowmage Infiltrators 1 [Patchwork Gnomes](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatchwork%5D+%5BGnomes%5D) 
-
-39 Cards 
-
-##### 1 (3)
-
-2 [Syncopate](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyncopate%5D) 1 [Ghastly Demise](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BDemise%5D) 
-
-##### 2 (1)
-
-1 [Rotting Giant](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BGiant%5D) 
-
-##### 3 (5)
-
-2 [Afflict](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAfflict%5D) 1 [Last Rites](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BRites%5D) 1 [Dusk Imp](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BImp%5D) 1 [Patchwork Gnomes](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatchwork%5D+%5BGnomes%5D) 
-
-##### 4 (3)
-
-1 [Dreamwinder](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamwinder%5D) 1 [Painbringer](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 1 [Gravedigger](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 
-
-##### 5 (2)
-
-1 [Aven Windreader](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWindreader%5D) 1 [Zombie Assassin](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BAssassin%5D) 
-
-##### 6 (4)
-
-4 [Morbid Hunger](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorbid%5D+%5BHunger%5D) 
-
-18 Cards 
-
-##### Common (35)
-
-11 [Swamp](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Island](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Morbid Hunger](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorbid%5D+%5BHunger%5D) 2 Patriach's Desire 2 [Afflict](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAfflict%5D) 2 [Syncopate](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyncopate%5D) 1 [Last Rites](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BRites%5D) 1 [Ghastly Demise](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BDemise%5D) 1 Shadowmage Infiltrators 1 [Dusk Imp](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BImp%5D) 1 [Dreamwinder](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamwinder%5D) 1 [Aven Windreader](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWindreader%5D) 1 [Zombie Assassin](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BAssassin%5D) 
-
-##### Uncommon (4)
-
-1 [Rotting Giant](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BGiant%5D) 1 [Patchwork Gnomes](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatchwork%5D+%5BGnomes%5D) 1 [Painbringer](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 1 [Gravedigger](https://web.archive.org/web/20220523214500/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 
-
-39 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20220523214500/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morbid+Hunger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morbid+Hunger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dusk+Imp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aven+Windreader)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Afflict)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Morbid Hunger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Afflict";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Syncopate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Last Rites";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ghastly Demise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Dusk Imp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rotting Giant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Patchwork Gnomes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dreamwinder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Painbringer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gravedigger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aven Windreader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Zombie Assassin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="michael_doecke">
+<h2>Michael Doecke</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BImp%5D">Dusk Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BGiant%5D">Rotting Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatchwork%5D+%5BGnomes%5D">Patchwork Gnomes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamwinder%5D">Dreamwinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D">Painbringer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D">Gravedigger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWindreader%5D">Aven Windreader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BAssassin%5D">Zombie Assassin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorbid%5D+%5BHunger%5D">Morbid Hunger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BRites%5D">Last Rites</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAfflict%5D">Afflict</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyncopate%5D">Syncopate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BDemise%5D">Ghastly Demise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Patriach%27s+Desire">Patriach's Desire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shadowmage+Infiltrators">Shadowmage Infiltrators</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBRI01/a920.jpg)
 

@@ -146,102 +146,54 @@ The following deck is certainly worthy of a column about questionable decks and 
 
 I stuck to the Type 1 Banned and Restricted Lists--thus, only one copy of [Mind Over Matter](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Over+Matter) and some other cards. On a related note, [Feldon's Cane](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feldon%27s+Cane) is no longer restricted in Type 1, by happy chance.
 
-#### Infinite Poison
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Cephalid Looter](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 2 [Génesis](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BG%C3%A9nesis%5D) 4 [Marsh Viper](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BViper%5D) 2 [Nullmage Advocate](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 4 [Sabertooth Cobra](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BCobra%5D) 4 [Fog Bank](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D+%5BBank%5D) 
-
-##### Artifact (17)
-
-4 [Feldon's Cane](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 2 [Fire Diamond](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 2 [Moss Diamond](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BDiamond%5D) 4 [Serpent Generator](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BGenerator%5D) 4 [Sky Diamond](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BDiamond%5D) 1 [Voltaic Key](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BKey%5D) 
-
-##### Enchantment (5)
-
-1 [Mind Over Matter](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 4 [Quicksilver Dagger](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BDagger%5D) 
-
-##### Land (18)
-
-6 [Forest](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gaea's Cradle](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 6 [Island](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Shivan Oasis](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BOasis%5D) 1 [Tolarian Academy](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BAcademy%5D) 
-
-60 Cards 
-
-##### Blue (9)
-
-4 [Cephalid Looter](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 4 [Fog Bank](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D+%5BBank%5D) 1 [Mind Over Matter](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 
-
-##### Green (12)
-
-2 [Génesis](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BG%C3%A9nesis%5D) 4 [Marsh Viper](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BViper%5D) 2 [Nullmage Advocate](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 4 [Sabertooth Cobra](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BCobra%5D) 
-
-##### Multi colored (4)
-
-4 [Quicksilver Dagger](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BDagger%5D) 
-
-##### Colorless (35)
-
-6 [Forest](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gaea's Cradle](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 6 [Island](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Shivan Oasis](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BOasis%5D) 1 [Tolarian Academy](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BAcademy%5D) 4 [Feldon's Cane](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 2 [Fire Diamond](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 2 [Moss Diamond](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BDiamond%5D) 4 [Serpent Generator](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BGenerator%5D) 4 [Sky Diamond](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BDiamond%5D) 1 [Voltaic Key](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BKey%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-4 [Feldon's Cane](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 1 [Voltaic Key](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BKey%5D) 
-
-##### 2 (12)
-
-2 [Fire Diamond](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 4 [Fog Bank](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D+%5BBank%5D) 2 [Moss Diamond](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BDiamond%5D) 4 [Sky Diamond](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BDiamond%5D) 
-
-##### 3 (14)
-
-4 [Cephalid Looter](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 2 [Nullmage Advocate](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 4 [Sabertooth Cobra](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BCobra%5D) 4 [Quicksilver Dagger](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BDagger%5D) 
-
-##### 4 (4)
-
-4 [Marsh Viper](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BViper%5D) 
-
-##### 5 (2)
-
-2 [Génesis](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BG%C3%A9nesis%5D) 
-
-##### 6 (5)
-
-1 [Mind Over Matter](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 4 [Serpent Generator](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BGenerator%5D) 
-
-42 Cards 
-
-##### Common (34)
-
-6 [Forest](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Cephalid Looter](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 4 [Marsh Viper](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BViper%5D) 2 [Nullmage Advocate](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 4 [Sabertooth Cobra](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BCobra%5D) 4 [Feldon's Cane](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 4 [Quicksilver Dagger](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BDagger%5D) 
-
-##### Uncommon (17)
-
-4 [Shivan Oasis](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BOasis%5D) 2 [Fire Diamond](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 4 [Fog Bank](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D+%5BBank%5D) 2 [Moss Diamond](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BDiamond%5D) 4 [Sky Diamond](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BDiamond%5D) 1 [Voltaic Key](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BKey%5D) 
-
-##### Rare (9)
-
-1 [Gaea's Cradle](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 1 [Tolarian Academy](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BAcademy%5D) 2 [Génesis](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BG%C3%A9nesis%5D) 1 [Mind Over Matter](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 4 [Serpent Generator](https://web.archive.org/web/20020702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BGenerator%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20020702000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marsh+Viper)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Oasis)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nullmage+Advocate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Feldon%27s+Cane)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Looter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Looter)
+<section class="archive-deck" data-deck id="infinite_poison">
+<h2>Infinite Poison</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D">Cephalid Looter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BG%C3%A9nesis%5D">Génesis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BViper%5D">Marsh Viper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D">Nullmage Advocate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BCobra%5D">Sabertooth Cobra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D+%5BBank%5D">Fog Bank</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D">Feldon's Cane</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D">Fire Diamond</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BDiamond%5D">Moss Diamond</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BGenerator%5D">Serpent Generator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BDiamond%5D">Sky Diamond</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BKey%5D">Voltaic Key</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D">Mind Over Matter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BDagger%5D">Quicksilver Dagger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D">Gaea's Cradle</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BOasis%5D">Shivan Oasis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BAcademy%5D">Tolarian Academy</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 *Anthony may be reached at seriousfun@wizards.com.*

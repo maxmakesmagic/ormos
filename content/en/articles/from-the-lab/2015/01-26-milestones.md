@@ -92,95 +92,56 @@ This article was also my introduction to some of the peculiarities of writing a 
 
 Reading this article again also spawned a rather strange idea in my head. What would my [Illusionist's Bracers](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionist%27s+Bracers) preview article have looked like if it was written in the early days of *Magic*? To explore this idea, I set an arbitrary cutoff for the sets I was allowed to pick from and built a deck around the Bracers using only old-school cards.
 
-#### Vintage Bracers
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150126000000/http://magic.wizards.com/en/decklist/deck-list-5663b1f789a4f3ede205f5ae9bd939c1.txt?n=Vintage%20Bracers)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Elvish Scout](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Scout]) 4 [Fyndhorn Elder](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fyndhorn]+[Elder]) 4 [Prodigal Sorcerer](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prodigal]+[Sorcerer]) 
-
-##### Instant (16)
-
-4 [Impulse](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 4 [Brainstorm](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 4 [Counterspell](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counterspell]) 4 [Swords to Plowshares](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 
-
-##### Artifact (4)
-
-4 [Illusionist's Bracers](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Illusionist]+[Bracers]) 
-
-##### Enchantment (4)
-
-4 [Serra's Blessing](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serra]+[Blessing]) 
-
-##### Land (24)
-
-4 [Tropical Island](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]) 4 [Tundra](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]) 4 [Savannah](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savannah]) 2 [Forest](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 8 [Island](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Serra's Blessing](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serra]+[Blessing]) 4 [Swords to Plowshares](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 
-
-##### Blue (16)
-
-4 [Prodigal Sorcerer](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prodigal]+[Sorcerer]) 4 [Impulse](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 4 [Brainstorm](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 4 [Counterspell](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counterspell]) 
-
-##### Green (8)
-
-4 [Elvish Scout](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Scout]) 4 [Fyndhorn Elder](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fyndhorn]+[Elder]) 
-
-##### Colorless (28)
-
-4 [Illusionist's Bracers](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Illusionist]+[Bracers]) 4 [Tropical Island](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]) 4 [Tundra](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]) 4 [Savannah](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savannah]) 2 [Forest](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 8 [Island](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Elvish Scout](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Scout]) 4 [Brainstorm](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 4 [Swords to Plowshares](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 
-
-##### 2 (16)
-
-4 [Illusionist's Bracers](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Illusionist]+[Bracers]) 4 [Serra's Blessing](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serra]+[Blessing]) 4 [Impulse](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 4 [Counterspell](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counterspell]) 
-
-##### 3 (8)
-
-4 [Fyndhorn Elder](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fyndhorn]+[Elder]) 4 [Prodigal Sorcerer](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prodigal]+[Sorcerer]) 
-
-36 Cards 
-
-##### Common (28)
-
-4 [Elvish Scout](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Scout]) 4 [Impulse](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 4 [Brainstorm](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 4 [Counterspell](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counterspell]) 2 [Forest](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 8 [Island](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-##### Uncommon (16)
-
-4 [Fyndhorn Elder](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fyndhorn]+[Elder]) 4 [Prodigal Sorcerer](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prodigal]+[Sorcerer]) 4 [Serra's Blessing](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serra]+[Blessing]) 4 [Swords to Plowshares](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 
-
-##### Rare (16)
-
-4 [Illusionist's Bracers](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Illusionist]+[Bracers]) 4 [Tropical Island](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]) 4 [Tundra](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]) 4 [Savannah](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savannah]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Scout) 
-
-[Deal Another Hand](https://web.archive.org/web/20150126000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Illusionist%27s+Bracers)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swords+to+Plowshares)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tropical+Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fyndhorn+Elder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savannah)
+<section class="archive-deck" data-deck id="vintage_bracers">
+<h2>Vintage Bracers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Scout]">Elvish Scout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fyndhorn]+[Elder]">Fyndhorn Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prodigal]+[Sorcerer]">Prodigal Sorcerer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]">Impulse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counterspell]">Counterspell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]">Swords to Plowshares</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Illusionist]+[Bracers]">Illusionist's Bracers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serra]+[Blessing]">Serra's Blessing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]">Tropical Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]">Tundra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savannah]">Savannah</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 
@@ -194,103 +155,61 @@ I decided to use the same idea for my article and the result was pretty entertai
 
 Hmm. I can work with that. Now, the fact that it only returns your opponent's creatures makes it a lot harder to create a useful combo loop with it. You could bounce it every turn to create a soft lock, but that's a bit too simple for my tastes. [Conjurer's Closet](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Closet) and a creature with an "enters the battlefield" ability is hardly a combo. How about [Nature's Revolt](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Revolt)? If you use that or [Living Plane](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Plane) to turn your opponent's lands into creatures, [Scourge of Fleets](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Fleets) will return them all to your opponent's hand. Your opponent will be back to square one, while you have an army of lands with which to end the game.
 
-#### Scourge of Lands
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150126000000/http://magic.wizards.com/en/decklist/deck-list-1ebfb062d87f8dd2924954ba269ee557.txt?n=Scourge%20of%20Lands)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Scourge of Fleets](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[of]+[Fleets]) 
-
-##### Sorcery (12)
-
-4 [Farseek](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 4 [Nature's Lore](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Lore]) 4 [Rampant Growth](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampant]+[Growth]) 
-
-##### Instant (8)
-
-4 [Worldly Tutor](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 4 [Cryptic Command](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cryptic]+[Command]) 
-
-##### Artifact (4)
-
-4 [Wayfarer's Bauble](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wayfarer]+[Bauble]) 
-
-##### Enchantment (8)
-
-4 [Nature's Revolt](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Revolt]) 4 [Living Plane](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[Plane]) 
-
-##### Land (24)
-
-1 [Forest](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Breeding Pool](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Tropical Island](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]) 4 [Misty Rainforest](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Polluted Delta](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 7 [Island](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### Blue (8)
-
-4 [Scourge of Fleets](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[of]+[Fleets]) 4 [Cryptic Command](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cryptic]+[Command]) 
-
-##### Green (24)
-
-4 [Nature's Revolt](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Revolt]) 4 [Living Plane](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[Plane]) 4 [Worldly Tutor](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 4 [Farseek](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 4 [Nature's Lore](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Lore]) 4 [Rampant Growth](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampant]+[Growth]) 
-
-##### Colorless (28)
-
-4 [Wayfarer's Bauble](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wayfarer]+[Bauble]) 1 [Forest](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Breeding Pool](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Tropical Island](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]) 4 [Misty Rainforest](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Polluted Delta](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 7 [Island](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Worldly Tutor](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 4 [Wayfarer's Bauble](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wayfarer]+[Bauble]) 
-
-##### 2 (12)
-
-4 [Farseek](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 4 [Nature's Lore](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Lore]) 4 [Rampant Growth](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampant]+[Growth]) 
-
-##### 4 (8)
-
-4 [Living Plane](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[Plane]) 4 [Cryptic Command](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cryptic]+[Command]) 
-
-##### 5 (4)
-
-4 [Nature's Revolt](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Revolt]) 
-
-##### 7 (4)
-
-4 [Scourge of Fleets](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[of]+[Fleets]) 
-
-36 Cards 
-
-##### Common (24)
-
-4 [Farseek](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 4 [Nature's Lore](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Lore]) 4 [Rampant Growth](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampant]+[Growth]) 4 [Wayfarer's Bauble](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wayfarer]+[Bauble]) 1 [Forest](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 7 [Island](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-##### Uncommon (4)
-
-4 [Worldly Tutor](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 
-
-##### Rare (32)
-
-4 [Scourge of Fleets](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[of]+[Fleets]) 4 [Nature's Revolt](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Revolt]) 4 [Living Plane](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[Plane]) 4 [Cryptic Command](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cryptic]+[Command]) 4 [Breeding Pool](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Tropical Island](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]) 4 [Misty Rainforest](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Polluted Delta](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scourge+of+Fleets) 
-
-[Deal Another Hand](https://web.archive.org/web/20150126000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nature%27s+Lore)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misty+Rainforest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wayfarer%27s+Bauble)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scourge+of+Fleets)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nature%27s+Revolt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tropical+Island)
+<section class="archive-deck" data-deck id="scourge_of_lands">
+<h2>Scourge of Lands</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[of]+[Fleets]">Scourge of Fleets</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]">Farseek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Lore]">Nature's Lore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampant]+[Growth]">Rampant Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]">Worldly Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cryptic]+[Command]">Cryptic Command</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wayfarer]+[Bauble]">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Revolt]">Nature's Revolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[Plane]">Living Plane</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]">Tropical Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 

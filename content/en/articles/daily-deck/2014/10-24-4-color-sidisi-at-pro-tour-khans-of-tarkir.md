@@ -72,112 +72,62 @@ But that's not the only gimmick Yukuhiro thought of. What would happen if Sidisi
 
 Do you like decks that turn [Hill Giant](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant)s into [Baneslayer Angel](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel)s?
 
-#### Ken Yukuhiro's 4-Color Sidisi
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141024000000/http://magic.wizards.com/en/decklist/deck-list-3875274c747eba642ac870f265c08942.txt?n=Ken%20Yukuhiro%27s%204-Color%20Sidisi)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-4 [Elvish Mystic](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic) 4 [Satyr Wayfinder](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BWayfinder) 4 [Sylvan Caryatid](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid) 4 [Courser of Kruphix](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix) 4 [Sidisi, Brood Tyrant](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sidisi%252C%2BBrood%2BTyrant) 4 [Siege Rhino](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 2 [Wingmate Roc](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wingmate%2BRoc) 4 [Soul of Theros](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soul%2Bof%2BTheros) 
-
-##### Instant (8)
-
-2 [Bile Blight](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 2 [Abzan Charm](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abzan%2BCharm) 4 [Murderous Cut](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BCut) 
-
-##### Land (22)
-
-4 [Sandsteppe Citadel](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sandsteppe%2BCitadel) 4 [Opulent Palace](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Opulent%2BPalace) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth) 3 [Mana Confluence](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence) 2 [Windswept Heath](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Windswept%2BHeath) 2 [Forest](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 2 [Plains](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 2 [Caves of Koilos](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Caves%2Bof%2BKoilos) 2 [Yavimaya Coast](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Yavimaya%2BCoast) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Bile Blight](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 3 [Kiora, the Crashing Wave](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%252C%2Bthe%2BCrashing%2BWave) 2 [Elspeth, Sun's Champion](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion) 3 [Thoughtseize](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 1 [Sultai Charm](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sultai%2BCharm) 2 [Negate](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate) 3 [Drown in Sorrow](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 
-
-##### White (8)
-
-2 [Wingmate Roc](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wingmate%2BRoc) 4 [Soul of Theros](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soul%2Bof%2BTheros) 2 [Elspeth, Sun's Champion](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion) 
-
-##### Blue (2)
-
-2 [Negate](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate) 
-
-##### Black (13)
-
-3 [Bile Blight](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 4 [Murderous Cut](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BCut) 3 [Thoughtseize](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 3 [Drown in Sorrow](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 
-
-##### Green (16)
-
-4 [Elvish Mystic](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic) 4 [Satyr Wayfinder](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BWayfinder) 4 [Sylvan Caryatid](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid) 4 [Courser of Kruphix](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix) 
-
-##### Multi colored (14)
-
-4 [Sidisi, Brood Tyrant](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sidisi%252C%2BBrood%2BTyrant) 4 [Siege Rhino](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 2 [Abzan Charm](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abzan%2BCharm) 3 [Kiora, the Crashing Wave](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%252C%2Bthe%2BCrashing%2BWave) 1 [Sultai Charm](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sultai%2BCharm) 
-
-##### Colorless (22)
-
-4 [Sandsteppe Citadel](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sandsteppe%2BCitadel) 4 [Opulent Palace](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Opulent%2BPalace) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth) 3 [Mana Confluence](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence) 2 [Windswept Heath](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Windswept%2BHeath) 2 [Forest](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 2 [Plains](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 2 [Caves of Koilos](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Caves%2Bof%2BKoilos) 2 [Yavimaya Coast](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Yavimaya%2BCoast) 
-
-75 Cards 
-
-##### 1 (7)
-
-4 [Elvish Mystic](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic) 3 [Thoughtseize](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 
-
-##### 2 (13)
-
-4 [Satyr Wayfinder](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BWayfinder) 4 [Sylvan Caryatid](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid) 3 [Bile Blight](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 2 [Negate](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate) 
-
-##### 3 (10)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix) 2 [Abzan Charm](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abzan%2BCharm) 1 [Sultai Charm](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sultai%2BCharm) 3 [Drown in Sorrow](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 
-
-##### 4 (11)
-
-4 [Sidisi, Brood Tyrant](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sidisi%252C%2BBrood%2BTyrant) 4 [Siege Rhino](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 3 [Kiora, the Crashing Wave](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%252C%2Bthe%2BCrashing%2BWave) 
-
-##### 5 (6)
-
-2 [Wingmate Roc](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wingmate%2BRoc) 4 [Murderous Cut](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BCut) 
-
-##### 6 (6)
-
-4 [Soul of Theros](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soul%2Bof%2BTheros) 2 [Elspeth, Sun's Champion](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion) 
-
-53 Cards 
-
-##### Common (14)
-
-4 [Elvish Mystic](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic) 4 [Satyr Wayfinder](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BWayfinder) 2 [Forest](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 2 [Plains](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 2 [Negate](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate) 
-
-##### Uncommon (21)
-
-3 [Bile Blight](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 2 [Abzan Charm](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abzan%2BCharm) 4 [Murderous Cut](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BCut) 4 [Sandsteppe Citadel](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sandsteppe%2BCitadel) 4 [Opulent Palace](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Opulent%2BPalace) 1 [Sultai Charm](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sultai%2BCharm) 3 [Drown in Sorrow](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 
-
-##### Rare (25)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid) 4 [Courser of Kruphix](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix) 4 [Siege Rhino](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth) 3 [Mana Confluence](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence) 2 [Windswept Heath](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Windswept%2BHeath) 2 [Caves of Koilos](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Caves%2Bof%2BKoilos) 2 [Yavimaya Coast](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Yavimaya%2BCoast) 3 [Thoughtseize](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 
-
-##### Mythic (15)
-
-4 [Sidisi, Brood Tyrant](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sidisi%252C%2BBrood%2BTyrant) 2 [Wingmate Roc](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wingmate%2BRoc) 4 [Soul of Theros](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soul%2Bof%2BTheros) 3 [Kiora, the Crashing Wave](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiora%252C%2Bthe%2BCrashing%2BWave) 2 [Elspeth, Sun's Champion](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic) 
-
-[Deal Another Hand](https://web.archive.org/web/20141024000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Courser+of+Kruphix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wingmate+Roc)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urborg%2C+Tomb+of+Yawgmoth)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wingmate+Roc)
+<section class="archive-deck" data-deck id="ken_yukuhiros_-color_sidisi">
+<h2>Ken Yukuhiro's 4-Color Sidisi</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elvish%2BMystic">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Satyr%2BWayfinder">Satyr Wayfinder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sylvan%2BCaryatid">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Courser%2Bof%2BKruphix">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sidisi%252C%2BBrood%2BTyrant">Sidisi, Brood Tyrant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Siege%2BRhino">Siege Rhino</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wingmate%2BRoc">Wingmate Roc</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Soul%2Bof%2BTheros">Soul of Theros</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bile%2BBlight">Bile Blight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Abzan%2BCharm">Abzan Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Murderous%2BCut">Murderous Cut</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sandsteppe%2BCitadel">Sandsteppe Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Opulent%2BPalace">Opulent Palace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Urborg%252C%2BTomb%2Bof%2BYawgmoth">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BConfluence">Mana Confluence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Windswept%2BHeath">Windswept Heath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Caves%2Bof%2BKoilos">Caves of Koilos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Yavimaya%2BCoast">Yavimaya Coast</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bile%2BBlight">Bile Blight</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kiora%252C%2Bthe%2BCrashing%2BWave">Kiora, the Crashing Wave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elspeth%252C%2BSun%2527s%2BChampion">Elspeth, Sun's Champion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sultai%2BCharm">Sultai Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Negate">Negate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Drown%2Bin%2BSorrow">Drown in Sorrow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

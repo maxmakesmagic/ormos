@@ -177,101 +177,60 @@ I'd like to take two directions with the sideboard. I think we should include a 
 
 Here's what the final list looks like:
 
-#### Light Weenie
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (34)
-
-4 [Wilt-Leaf Cavaliers](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWilt-Leaf%5D+%5BCavaliers%5D) 4 [Hearthfire Hobgoblin](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearthfire%5D+%5BHobgoblin%5D) 2 [Kitchen Finks](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Knight of the Holy Nimbus](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BHoly%5D+%5BNimbus%5D) 4 [Knight of Meadowgrain](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMeadowgrain%5D) 4 [Soltari Priest](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Goldmeadow Harrier](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BHarrier%5D) 4 [Burrenton Forge-Tender](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurrenton%5D+%5BForge-Tender%5D) 4 [Mosquito Guard](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosquito%5D+%5BGuard%5D) 
-
-##### Instant (4)
-
-4 [Unmake](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D) 
-
-##### Enchantment (4)
-
-4 [Light from Within](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLight%5D+%5Bfrom%5D+%5BWithin%5D) 
-
-##### Land (22)
-
-22 [Plains](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-64 Cards 
-
-##### Sideboard (15)
-
-2 [Kitchen Finks](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 1 [Twilight Shepherd](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BShepherd%5D) 4 [Oblivion Ring](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 4 [Restless Apparition](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestless%5D+%5BApparition%5D) 4 [Runed Halo](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BHalo%5D) 
-
-##### White (37)
-
-4 [Knight of the Holy Nimbus](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BHoly%5D+%5BNimbus%5D) 4 [Knight of Meadowgrain](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMeadowgrain%5D) 4 [Soltari Priest](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Goldmeadow Harrier](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BHarrier%5D) 4 [Burrenton Forge-Tender](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurrenton%5D+%5BForge-Tender%5D) 4 [Mosquito Guard](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosquito%5D+%5BGuard%5D) 4 [Light from Within](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLight%5D+%5Bfrom%5D+%5BWithin%5D) 1 [Twilight Shepherd](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BShepherd%5D) 4 [Oblivion Ring](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 4 [Runed Halo](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BHalo%5D) 
-
-##### Multi colored (20)
-
-4 [Wilt-Leaf Cavaliers](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWilt-Leaf%5D+%5BCavaliers%5D) 4 [Hearthfire Hobgoblin](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearthfire%5D+%5BHobgoblin%5D) 4 [Kitchen Finks](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Unmake](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D) 4 [Restless Apparition](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestless%5D+%5BApparition%5D) 
-
-##### Colorless (22)
-
-22 [Plains](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-79 Cards 
-
-##### 1 (12)
-
-4 [Goldmeadow Harrier](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BHarrier%5D) 4 [Burrenton Forge-Tender](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurrenton%5D+%5BForge-Tender%5D) 4 [Mosquito Guard](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosquito%5D+%5BGuard%5D) 
-
-##### 2 (16)
-
-4 [Knight of the Holy Nimbus](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BHoly%5D+%5BNimbus%5D) 4 [Knight of Meadowgrain](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMeadowgrain%5D) 4 [Soltari Priest](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Runed Halo](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BHalo%5D) 
-
-##### 3 (24)
-
-4 [Wilt-Leaf Cavaliers](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWilt-Leaf%5D+%5BCavaliers%5D) 4 [Hearthfire Hobgoblin](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearthfire%5D+%5BHobgoblin%5D) 4 [Kitchen Finks](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Unmake](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D) 4 [Oblivion Ring](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 4 [Restless Apparition](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestless%5D+%5BApparition%5D) 
-
-##### 4 (4)
-
-4 [Light from Within](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLight%5D+%5Bfrom%5D+%5BWithin%5D) 
-
-##### 6 (1)
-
-1 [Twilight Shepherd](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BShepherd%5D) 
-
-57 Cards 
-
-##### Common (34)
-
-22 [Plains](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Goldmeadow Harrier](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BHarrier%5D) 4 [Mosquito Guard](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosquito%5D+%5BGuard%5D) 4 [Unmake](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D) 
-
-##### Uncommon (36)
-
-4 [Wilt-Leaf Cavaliers](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWilt-Leaf%5D+%5BCavaliers%5D) 4 [Hearthfire Hobgoblin](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearthfire%5D+%5BHobgoblin%5D) 4 [Kitchen Finks](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Knight of the Holy Nimbus](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BHoly%5D+%5BNimbus%5D) 4 [Knight of Meadowgrain](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMeadowgrain%5D) 4 [Soltari Priest](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Burrenton Forge-Tender](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurrenton%5D+%5BForge-Tender%5D) 4 [Oblivion Ring](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 4 [Restless Apparition](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestless%5D+%5BApparition%5D) 
-
-##### Rare (9)
-
-4 [Light from Within](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLight%5D+%5Bfrom%5D+%5BWithin%5D) 1 [Twilight Shepherd](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BShepherd%5D) 4 [Runed Halo](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BHalo%5D) 
-
-79 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20080925000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unmake)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight+of+Meadowgrain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wilt-Leaf+Cavaliers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hearthfire+Hobgoblin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mosquito+Guard)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hearthfire+Hobgoblin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hearthfire+Hobgoblin)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Wilt-Leaf Cavaliers";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Hearthfire Hobgoblin";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kitchen Finks";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Knight of the Holy Nimbus";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Knight of Meadowgrain";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Soltari Priest";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goldmeadow Harrier";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Burrenton Forge-Tender";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mosquito Guard";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Light from Within";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Unmake";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Twilight Shepherd";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Oblivion Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Restless Apparition";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Runed Halo";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="light_weenie">
+<h2>Light Weenie</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (64)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (34)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWilt-Leaf%5D+%5BCavaliers%5D">Wilt-Leaf Cavaliers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearthfire%5D+%5BHobgoblin%5D">Hearthfire Hobgoblin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D">Kitchen Finks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BHoly%5D+%5BNimbus%5D">Knight of the Holy Nimbus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMeadowgrain%5D">Knight of Meadowgrain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D">Soltari Priest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BHarrier%5D">Goldmeadow Harrier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurrenton%5D+%5BForge-Tender%5D">Burrenton Forge-Tender</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosquito%5D+%5BGuard%5D">Mosquito Guard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D">Unmake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLight%5D+%5Bfrom%5D+%5BWithin%5D">Light from Within</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D">Kitchen Finks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BShepherd%5D">Twilight Shepherd</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D">Oblivion Ring</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestless%5D+%5BApparition%5D">Restless Apparition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BHalo%5D">Runed Halo</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

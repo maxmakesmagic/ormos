@@ -92,93 +92,48 @@ The second way to think of the Primoc is as a Beast. Red has access to a lot of 
 
 The final way to think of [Thoughtbound Primoc](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtbound+Primoc) is as a Bird. In blue, this means emphasizing Airborne Aid. In white, this means emphasizing [Soulcatchers' Aerie](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulcatchers%27+Aerie). Personally, I like the white road . . . 
 
-#### Attack of the Bird Beast
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-2 [Cloudchaser Eagle](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 4 [Gustcloak Harrier](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGustcloak%5D+%5BHarrier%5D) 2 [Phantom Flock](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BFlock%5D) 4 [Soulcatcher](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulcatcher%5D) 4 [Suntail Hawk](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuntail%5D+%5BHawk%5D) 4 [Thoughtbound Primoc](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtbound%5D+%5BPrimoc%5D) 
-
-##### Sorcery (12)
-
-4 [Battle Screech](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 4 [Reckless Charge](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Enchantment (4)
-
-4 [Soulcatchers' Aerie](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulcatchers%27%5D+%5BAerie%5D) 
-
-##### Land (24)
-
-9 [Mountain](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 15 [Plains](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (24)
-
-2 [Cloudchaser Eagle](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 4 [Gustcloak Harrier](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGustcloak%5D+%5BHarrier%5D) 2 [Phantom Flock](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BFlock%5D) 4 [Soulcatcher](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulcatcher%5D) 4 [Suntail Hawk](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuntail%5D+%5BHawk%5D) 4 [Battle Screech](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 4 [Soulcatchers' Aerie](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulcatchers%27%5D+%5BAerie%5D) 
-
-##### Red (12)
-
-4 [Thoughtbound Primoc](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtbound%5D+%5BPrimoc%5D) 4 [Reckless Charge](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Colorless (24)
-
-9 [Mountain](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 15 [Plains](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Suntail Hawk](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuntail%5D+%5BHawk%5D) 4 [Reckless Charge](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 
-
-##### 2 (12)
-
-4 [Soulcatcher](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulcatcher%5D) 4 [Soulcatchers' Aerie](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulcatchers%27%5D+%5BAerie%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### 3 (8)
-
-4 [Gustcloak Harrier](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGustcloak%5D+%5BHarrier%5D) 4 [Thoughtbound Primoc](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtbound%5D+%5BPrimoc%5D) 
-
-##### 4 (6)
-
-2 [Cloudchaser Eagle](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 4 [Battle Screech](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 
-
-##### 5 (2)
-
-2 [Phantom Flock](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BFlock%5D) 
-
-36 Cards 
-
-##### Common (42)
-
-9 [Mountain](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 15 [Plains](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Cloudchaser Eagle](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 4 [Gustcloak Harrier](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGustcloak%5D+%5BHarrier%5D) 4 [Suntail Hawk](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuntail%5D+%5BHawk%5D) 4 [Reckless Charge](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Uncommon (18)
-
-2 [Phantom Flock](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BFlock%5D) 4 [Soulcatcher](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulcatcher%5D) 4 [Thoughtbound Primoc](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtbound%5D+%5BPrimoc%5D) 4 [Battle Screech](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 4 [Soulcatchers' Aerie](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulcatchers%27%5D+%5BAerie%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20021114000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtbound+Primoc)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reckless+Charge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gustcloak+Harrier)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cloudchaser Eagle";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gustcloak Harrier";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Phantom Flock";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Soulcatcher";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Suntail Hawk";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thoughtbound Primoc";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Battle Screech";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reckless Charge";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Soulcatchers' Aerie";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Hammer";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="attack_of_the_bird_beast">
+<h2>Attack of the Bird Beast</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D">Cloudchaser Eagle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGustcloak%5D+%5BHarrier%5D">Gustcloak Harrier</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BFlock%5D">Phantom Flock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulcatcher%5D">Soulcatcher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuntail%5D+%5BHawk%5D">Suntail Hawk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtbound%5D+%5BPrimoc%5D">Thoughtbound Primoc</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D">Battle Screech</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D">Reckless Charge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D">Volcanic Hammer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulcatchers%27%5D+%5BAerie%5D">Soulcatchers' Aerie</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Kamahl's Summons](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kamahl%27s+Summons)
 
@@ -190,89 +145,43 @@ If there's a downside to a deck with [Kamahl's Summons](https://web.archive.org/
 
 A relatively obvious use is in a black-green deck that can strip an opponent of creature cards while refilling your own hand with creatures. Because I'm "forced" to use a lot of creature cards, I've packed the deck below with creatures that simulate noncreature effects like graveyard, enchantment, and creature elimination. 
 
-#### The Summoner
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Crypt Creeper](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BCreeper%5D) 2 [Druid Lyrist](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5BLyrist%5D) 2 [Elvish Lyrist](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BLyrist%5D) 4 [Faceless Butcher](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 4 [Gravedigger](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 4 [Krosan Tusker](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 4 [Wall of Mulch](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 4 [Wall of Bone](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBone%5D) 
-
-##### Sorcery (8)
-
-4 [Kamahl's Summons](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl%5D+%5BSummons%5D) 4 [Morgue Theft](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorgue%5D+%5BTheft%5D) 
-
-##### Land (24)
-
-12 [Forest](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Swamp](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (20)
-
-4 [Crypt Creeper](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BCreeper%5D) 4 [Faceless Butcher](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 4 [Gravedigger](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 4 [Wall of Bone](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBone%5D) 4 [Morgue Theft](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorgue%5D+%5BTheft%5D) 
-
-##### Green (16)
-
-2 [Druid Lyrist](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5BLyrist%5D) 2 [Elvish Lyrist](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BLyrist%5D) 4 [Krosan Tusker](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 4 [Wall of Mulch](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 4 [Kamahl's Summons](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl%5D+%5BSummons%5D) 
-
-##### Colorless (24)
-
-12 [Forest](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Swamp](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-2 [Druid Lyrist](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5BLyrist%5D) 2 [Elvish Lyrist](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BLyrist%5D) 
-
-##### 2 (12)
-
-4 [Crypt Creeper](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BCreeper%5D) 4 [Wall of Mulch](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 4 [Morgue Theft](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorgue%5D+%5BTheft%5D) 
-
-##### 3 (4)
-
-4 [Wall of Bone](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBone%5D) 
-
-##### 4 (12)
-
-4 [Faceless Butcher](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 4 [Gravedigger](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 4 [Kamahl's Summons](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl%5D+%5BSummons%5D) 
-
-##### 7 (4)
-
-4 [Krosan Tusker](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 
-
-36 Cards 
-
-##### Common (42)
-
-12 [Forest](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Swamp](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Crypt Creeper](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BCreeper%5D) 2 [Druid Lyrist](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5BLyrist%5D) 4 [Faceless Butcher](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 4 [Krosan Tusker](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 4 [Morgue Theft](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorgue%5D+%5BTheft%5D) 
-
-##### Uncommon (18)
-
-2 [Elvish Lyrist](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BLyrist%5D) 4 [Gravedigger](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 4 [Wall of Mulch](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D) 4 [Wall of Bone](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBone%5D) 4 [Kamahl's Summons](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl%5D+%5BSummons%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20021114000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Mulch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravedigger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kamahl%27s+Summons)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crypt+Creeper)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Crypt Creeper";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Druid Lyrist";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Elvish Lyrist";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Faceless Butcher";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gravedigger";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Krosan Tusker";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Mulch";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wall of Bone";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kamahl's Summons";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Morgue Theft";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_summoner">
+<h2>The Summoner</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BCreeper%5D">Crypt Creeper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5BLyrist%5D">Druid Lyrist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BLyrist%5D">Elvish Lyrist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D">Faceless Butcher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D">Gravedigger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D">Krosan Tusker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMulch%5D">Wall of Mulch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBone%5D">Wall of Bone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl%5D+%5BSummons%5D">Kamahl's Summons</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorgue%5D+%5BTheft%5D">Morgue Theft</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Riptide Shapeshifter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Riptide+Shapeshifter)
 
@@ -282,97 +191,51 @@ I looked at the *Onslaught* set for almost two weeks before I realized that [Rip
 
 Some of the deck ideas that can be used with [Riptide Shapeshifter](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Shapeshifter) have already been outlined in the results of [Deck Challenge 3](https://web.archive.org/web/20021114000000/https://magic.wizards.com/en/articles/archive/onslaught-decks-2002-10-17) and the [add-on look](https://web.archive.org/web/20021114000000/https://magic.wizards.com/en/articles/archive/evolution-calling-2002-10-31) at [Artificial Evolution](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificial+Evolution). I won't reiterate these excellent ideas from readers, but instead I will say that using [Riptide Shapeshifter](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Shapeshifter) and [Astral Slide](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) -- another fun uncommon -- allows you to violate one of the previous rules of "lite" decks. Before *Onslaught,* you usually couldn't build a rareless deck with huge creatures. Thanks to morph, however, you can drop a bunch of Beasts onto the table, flip them over via cycling, and let your Shapeshifter transform into a 7/6 [Towering Baloth](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Towering+Baloth). Wheeee! 
 
-#### Rip-Beast
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Barkhide Mauler](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarkhide%5D+%5BMauler%5D) 2 [Krosan Groundshaker](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGroundshaker%5D) 4 [Krosan Tusker](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 4 [Riptide Shapeshifter](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BShapeshifter%5D) 1 [Snarling Undorak](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnarling%5D+%5BUndorak%5D) 4 [Towering Baloth](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BBaloth%5D) 4 [Venomspout Brackus](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenomspout%5D+%5BBrackus%5D) 
-
-##### Instant (8)
-
-4 [Choking Tethers](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BTethers%5D) 4 [Complicate](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 
-
-##### Enchantment (4)
-
-4 [Astral Slide](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAstral%5D+%5BSlide%5D) 
-
-##### Land (25)
-
-8 [Forest](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 [Plains](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Tranquil Thicket](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 
-
-60 Cards 
-
-##### White (4)
-
-4 [Astral Slide](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAstral%5D+%5BSlide%5D) 
-
-##### Blue (12)
-
-4 [Riptide Shapeshifter](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BShapeshifter%5D) 4 [Choking Tethers](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BTethers%5D) 4 [Complicate](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 
-
-##### Green (19)
-
-4 [Barkhide Mauler](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarkhide%5D+%5BMauler%5D) 2 [Krosan Groundshaker](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGroundshaker%5D) 4 [Krosan Tusker](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 1 [Snarling Undorak](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnarling%5D+%5BUndorak%5D) 4 [Towering Baloth](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BBaloth%5D) 4 [Venomspout Brackus](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenomspout%5D+%5BBrackus%5D) 
-
-##### Colorless (25)
-
-8 [Forest](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 [Plains](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Tranquil Thicket](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 
-
-60 Cards 
-
-##### 3 (8)
-
-4 [Astral Slide](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAstral%5D+%5BSlide%5D) 4 [Complicate](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 
-
-##### 4 (5)
-
-1 [Snarling Undorak](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnarling%5D+%5BUndorak%5D) 4 [Choking Tethers](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BTethers%5D) 
-
-##### 5 (8)
-
-4 [Barkhide Mauler](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarkhide%5D+%5BMauler%5D) 4 [Riptide Shapeshifter](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BShapeshifter%5D) 
-
-##### 7 (10)
-
-2 [Krosan Groundshaker](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGroundshaker%5D) 4 [Krosan Tusker](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 4 [Venomspout Brackus](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenomspout%5D+%5BBrackus%5D) 
-
-##### 8 (4)
-
-4 [Towering Baloth](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BBaloth%5D) 
-
-35 Cards 
-
-##### Common (30)
-
-8 [Forest](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Barkhide Mauler](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarkhide%5D+%5BMauler%5D) 4 [Krosan Tusker](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 1 [Snarling Undorak](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnarling%5D+%5BUndorak%5D) 4 [Choking Tethers](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BTethers%5D) 
-
-##### Uncommon (30)
-
-4 [Lonely Sandbar](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 4 [Tranquil Thicket](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 2 [Krosan Groundshaker](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGroundshaker%5D) 4 [Riptide Shapeshifter](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BShapeshifter%5D) 4 [Towering Baloth](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BBaloth%5D) 4 [Venomspout Brackus](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenomspout%5D+%5BBrackus%5D) 4 [Astral Slide](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAstral%5D+%5BSlide%5D) 4 [Complicate](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20021114000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barkhide+Mauler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snarling+Undorak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tranquil+Thicket)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Astral+Slide)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Venomspout+Brackus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tranquil Thicket";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Barkhide Mauler";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Krosan Groundshaker";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Krosan Tusker";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Riptide Shapeshifter";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Snarling Undorak";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Towering Baloth";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Venomspout Brackus";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Astral Slide";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Choking Tethers";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Complicate";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="rip-beast">
+<h2>Rip-Beast</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarkhide%5D+%5BMauler%5D">Barkhide Mauler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGroundshaker%5D">Krosan Groundshaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D">Krosan Tusker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BShapeshifter%5D">Riptide Shapeshifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnarling%5D+%5BUndorak%5D">Snarling Undorak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BBaloth%5D">Towering Baloth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenomspout%5D+%5BBrackus%5D">Venomspout Brackus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BTethers%5D">Choking Tethers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D">Complicate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAstral%5D+%5BSlide%5D">Astral Slide</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D">Tranquil Thicket</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Prowling Pangolin](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prowling+Pangolin)
 
@@ -384,101 +247,55 @@ The Pangolin is one of those cards that's best used when both options are to you
 
 Here's my try at a monoblack deck, sans rares . . . 
 
-#### Black Prowler
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Prowling Pangolin](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BPangolin%5D) 
-
-##### Sorcery (28)
-
-4 [Chainer's Edict](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Corrupt](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 2 [Diabolic Tutor](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Duress](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Infest](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 3 [Innocent Blood](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 2 [Mind Sludge](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 4 [Rancid Earth](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancid%5D+%5BEarth%5D) 1 [Soul Feast](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFeast%5D) 
-
-##### Instant (1)
-
-1 [Skeletal Scrying](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### Enchantment (1)
-
-1 [Engineered Plague](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 
-
-##### Land (26)
-
-3 [Cabal Coffers](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 23 [Swamp](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (34)
-
-4 [Prowling Pangolin](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BPangolin%5D) 4 [Chainer's Edict](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Corrupt](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 2 [Diabolic Tutor](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Duress](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Engineered Plague](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 4 [Infest](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 3 [Innocent Blood](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 2 [Mind Sludge](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 4 [Rancid Earth](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancid%5D+%5BEarth%5D) 1 [Skeletal Scrying](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 1 [Soul Feast](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFeast%5D) 
-
-##### Colorless (26)
-
-3 [Cabal Coffers](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 23 [Swamp](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Duress](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Innocent Blood](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 1 [Skeletal Scrying](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### 2 (4)
-
-4 [Chainer's Edict](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 
-
-##### 3 (9)
-
-1 [Engineered Plague](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 4 [Infest](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 4 [Rancid Earth](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancid%5D+%5BEarth%5D) 
-
-##### 4 (2)
-
-2 [Diabolic Tutor](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### 5 (7)
-
-4 [Prowling Pangolin](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BPangolin%5D) 2 [Mind Sludge](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 1 [Soul Feast](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFeast%5D) 
-
-##### 6 (4)
-
-4 [Corrupt](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-34 Cards 
-
-##### Common (34)
-
-23 [Swamp](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Duress](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Innocent Blood](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 4 [Rancid Earth](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancid%5D+%5BEarth%5D) 
-
-##### Uncommon (23)
-
-4 [Prowling Pangolin](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BPangolin%5D) 4 [Chainer's Edict](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Corrupt](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 2 [Diabolic Tutor](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 1 [Engineered Plague](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D) 4 [Infest](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 2 [Mind Sludge](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 1 [Skeletal Scrying](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 1 [Soul Feast](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFeast%5D) 
-
-##### Mythic (3)
-
-3 [Cabal Coffers](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Coffers)
-
-[Deal Another Hand](https://web.archive.org/web/20021114000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diabolic+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chainer%27s+Edict)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Infest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Coffers";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"23";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Prowling Pangolin";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chainer's Edict";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Corrupt";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Engineered Plague";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Infest";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Innocent Blood";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mind Sludge";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Rancid Earth";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skeletal Scrying";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Soul Feast";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="black_prowler">
+<h2>Black Prowler</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BPangolin%5D">Prowling Pangolin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D">Chainer's Edict</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D">Infest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D">Innocent Blood</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D">Mind Sludge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancid%5D+%5BEarth%5D">Rancid Earth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFeast%5D">Soul Feast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D">Skeletal Scrying</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BPlague%5D">Engineered Plague</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Did you notice something about all of today's decks? They're all either monocolor or enemy-color decks. The reason for this is that in today's Standard, these color combinations rely mostly on basic lands while avoiding rare lands like [Karplusan Forest](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karplusan+Forest), [Windswept Heath](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath), and [Skycloud Expanse](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skycloud+Expanse). You can certainly create a blue-black deck without [Polluted Delta](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta) and [Underground River](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underground+River), but the absence will be notable. In my opinion, the best "lite" decks are those that don't have to apologize for their card choices. 
 

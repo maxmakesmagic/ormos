@@ -113,43 +113,40 @@ Additionally, I added in some counters to help protect the combo. No, not counte
 
 When the deck all comes together, it ends up looking something like this:
 
-#### Gavin Verhey's Reddit Deck Wins
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140331000000/http://magic.wizards.com/en/decklist/deck-list-216372c86323f9b6eeed6c2661269b82.txt?n=Gavin%20Verhey%27s%20Reddit%20Deck%20Wins)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Other (60)
-
-4   Breeding Pool4   Forest1   Island1   Plains4   Seaside Citadel4   Temple Garden1   Temple of Enlightenment4   Temple of Plenty4   Eternal Witness4   Cloudshift2   Counterspell4   Earthcraft4   Heartbeat of Spring2   Helix Pinnacle2   Idyllic Tutor4   Mana Leak3   Sphinx's Revelation4   Squirrel Nest4   Wild Growth
-
-60 Cards
-
-##### Colorless (60)
-
-4   Breeding Pool4   Forest1   Island1   Plains4   Seaside Citadel4   Temple Garden1   Temple of Enlightenment4   Temple of Plenty4   Eternal Witness4   Cloudshift2   Counterspell4   Earthcraft4   Heartbeat of Spring2   Helix Pinnacle2   Idyllic Tutor4   Mana Leak3   Sphinx's Revelation4   Squirrel Nest4   Wild Growth
-
-60 Cards
-
-##### (60)
-
-4   Breeding Pool4   Forest1   Island1   Plains4   Seaside Citadel4   Temple Garden1   Temple of Enlightenment4   Temple of Plenty4   Eternal Witness4   Cloudshift2   Counterspell4   Earthcraft4   Heartbeat of Spring2   Helix Pinnacle2   Idyllic Tutor4   Mana Leak3   Sphinx's Revelation4   Squirrel Nest4   Wild Growth
-
-60 Cards
-
-##### Common (60)
-
-4   Breeding Pool4   Forest1   Island1   Plains4   Seaside Citadel4   Temple Garden1   Temple of Enlightenment4   Temple of Plenty4   Eternal Witness4   Cloudshift2   Counterspell4   Earthcraft4   Heartbeat of Spring2   Helix Pinnacle2   Idyllic Tutor4   Mana Leak3   Sphinx's Revelation4   Squirrel Nest4   Wild Growth
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C2%A0+Breeding+Pool)
-
-[Deal Another Hand](https://web.archive.org/web/20140331000000/http://magic.wizards.com/en)
+<section class="archive-deck" data-deck id="gavin_verheys_reddit_deck_wins">
+<h2>Gavin Verhey's Reddit Deck Wins</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (60)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breeding+Pool">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seaside+Citadel">Seaside Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Enlightenment">Temple of Enlightenment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Plenty">Temple of Plenty</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eternal+Witness">Eternal Witness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudshift">Cloudshift</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterspell">Counterspell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Earthcraft">Earthcraft</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heartbeat+of+Spring">Heartbeat of Spring</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Helix+Pinnacle">Helix Pinnacle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Idyllic+Tutor">Idyllic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sphinx%27s+Revelation">Sphinx's Revelation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squirrel+Nest">Squirrel Nest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Growth">Wild Growth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Okay, we did it! We officially got upvoted. What do we do now? Tell me, trusty Wuv Muffin!
 
@@ -167,43 +164,41 @@ Sometimes trolls work together... but not always. What would a Troll deck be wit
 
 ![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk13_293_alone.jpg)
 
-#### Forever Alone
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140331000000/http://magic.wizards.com/en/decklist/deck-list-583ad88e5ff9216958423b59ccdcc56c.txt?n=Forever%20Alone)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Other (60)
-
-4   Blood Crypt4   Evolving Wilds5   Forest2   Mountain4   Overgrown Tomb4   Savage Lands1   Sorrow's Path1   Swamp4   Adaptive Automaton4   Albino Troll4   Lotleth Troll2   Taurean Mauler3   Thrun, the Last Troll4   Troll Ascetic1   Varolz, the Scar-Striped2   Descendants' Path4   Flame Slash4   Homicidal Seclusion2   Pillar of Flame1   Sarkhan the Mad
-
-60 Cards
-
-##### Colorless (60)
-
-4   Blood Crypt4   Evolving Wilds5   Forest2   Mountain4   Overgrown Tomb4   Savage Lands1   Sorrow's Path1   Swamp4   Adaptive Automaton4   Albino Troll4   Lotleth Troll2   Taurean Mauler3   Thrun, the Last Troll4   Troll Ascetic1   Varolz, the Scar-Striped2   Descendants' Path4   Flame Slash4   Homicidal Seclusion2   Pillar of Flame1   Sarkhan the Mad
-
-60 Cards
-
-##### (60)
-
-4   Blood Crypt4   Evolving Wilds5   Forest2   Mountain4   Overgrown Tomb4   Savage Lands1   Sorrow's Path1   Swamp4   Adaptive Automaton4   Albino Troll4   Lotleth Troll2   Taurean Mauler3   Thrun, the Last Troll4   Troll Ascetic1   Varolz, the Scar-Striped2   Descendants' Path4   Flame Slash4   Homicidal Seclusion2   Pillar of Flame1   Sarkhan the Mad
-
-60 Cards
-
-##### Common (60)
-
-4   Blood Crypt4   Evolving Wilds5   Forest2   Mountain4   Overgrown Tomb4   Savage Lands1   Sorrow's Path1   Swamp4   Adaptive Automaton4   Albino Troll4   Lotleth Troll2   Taurean Mauler3   Thrun, the Last Troll4   Troll Ascetic1   Varolz, the Scar-Striped2   Descendants' Path4   Flame Slash4   Homicidal Seclusion2   Pillar of Flame1   Sarkhan the Mad
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C2%A0+Blood+Crypt)
-
-[Deal Another Hand](https://web.archive.org/web/20140331000000/http://magic.wizards.com/en)
+<section class="archive-deck" data-deck id="forever_alone">
+<h2>Forever Alone</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (60)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Crypt">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evolving+Wilds">Evolving Wilds</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savage+Lands">Savage Lands</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sorrow%27s+Path">Sorrow's Path</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adaptive+Automaton">Adaptive Automaton</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Albino+Troll">Albino Troll</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lotleth+Troll">Lotleth Troll</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Taurean+Mauler">Taurean Mauler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thrun%2C+the+Last+Troll">Thrun, the Last Troll</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Troll+Ascetic">Troll Ascetic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Varolz%2C+the+Scar-Striped">Varolz, the Scar-Striped</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Descendants%27+Path">Descendants' Path</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Slash">Flame Slash</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Homicidal+Seclusion">Homicidal Seclusion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pillar+of+Flame">Pillar of Flame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sarkhan+the+Mad">Sarkhan the Mad</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Wait a second! I get that it's a Jund deck, but still... Sarkhan, how did *you* get in here?
 

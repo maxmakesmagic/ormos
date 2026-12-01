@@ -123,101 +123,60 @@ One of the amazing things about this card is just how incredibly different vario
 
 Here's *my* take on a Mirror Gallery deck that not only uses Mark Gottlieb's cool idea of a [Krark's Thumb](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark%27s+Thumb)/Gallery combo and turns it into a Goblin Theme deck.
 
-#### 61-card Standard Goblin/Mirror Theme deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-3 [Goblin Archaeologist](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BArchaeologist%5D) 3 [Slobad, Goblin Tinkerer](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlobad,%5D+%5BGoblin%5D+%5BTinkerer%5D) 2 [Ishi-Ishi, Akki Crackshot](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshi-Ishi,%5D+%5BAkki%5D+%5BCrackshot%5D) 
-
-##### Sorcery (8)
-
-4 [Fiery Gambit](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BGambit%5D) 4 [Mana Clash](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BClash%5D) 
-
-##### Instant (4)
-
-4 [Magma Jet](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Artifact (13)
-
-4 [Krark's Thumb](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark%5D+%5BThumb%5D) 2 [Sensei's Divining Top](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 3 [Pyrite Spellbomb](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 4 [Mirror Gallery](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BGallery%5D) 
-
-##### Enchantment (4)
-
-4 [Honden of Infinite Rage](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BInfinite%5D+%5BRage%5D) 
-
-##### Land (24)
-
-4 [Blinkmoth Nexus](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 19 [Mountain](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-61 Cards 
-
-##### Red (24)
-
-3 [Goblin Archaeologist](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BArchaeologist%5D) 3 [Slobad, Goblin Tinkerer](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlobad,%5D+%5BGoblin%5D+%5BTinkerer%5D) 2 [Ishi-Ishi, Akki Crackshot](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshi-Ishi,%5D+%5BAkki%5D+%5BCrackshot%5D) 4 [Fiery Gambit](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BGambit%5D) 4 [Mana Clash](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BClash%5D) 4 [Magma Jet](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 4 [Honden of Infinite Rage](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BInfinite%5D+%5BRage%5D) 
-
-##### Colorless (37)
-
-4 [Blinkmoth Nexus](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 19 [Mountain](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Krark's Thumb](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark%5D+%5BThumb%5D) 2 [Sensei's Divining Top](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 3 [Pyrite Spellbomb](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 4 [Mirror Gallery](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BGallery%5D) 
-
-61 Cards 
-
-##### 1 (9)
-
-2 [Sensei's Divining Top](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 3 [Pyrite Spellbomb](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 4 [Mana Clash](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BClash%5D) 
-
-##### 2 (16)
-
-3 [Goblin Archaeologist](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BArchaeologist%5D) 3 [Slobad, Goblin Tinkerer](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlobad,%5D+%5BGoblin%5D+%5BTinkerer%5D) 2 [Ishi-Ishi, Akki Crackshot](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshi-Ishi,%5D+%5BAkki%5D+%5BCrackshot%5D) 4 [Krark's Thumb](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark%5D+%5BThumb%5D) 4 [Magma Jet](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### 3 (8)
-
-4 [Fiery Gambit](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BGambit%5D) 4 [Honden of Infinite Rage](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BInfinite%5D+%5BRage%5D) 
-
-##### 5 (4)
-
-4 [Mirror Gallery](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BGallery%5D) 
-
-37 Cards 
-
-##### Common (22)
-
-19 [Mountain](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Pyrite Spellbomb](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 
-
-##### Uncommon (11)
-
-3 [Goblin Archaeologist](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BArchaeologist%5D) 4 [Magma Jet](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 4 [Honden of Infinite Rage](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BInfinite%5D+%5BRage%5D) 
-
-##### Rare (26)
-
-4 [Blinkmoth Nexus](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 3 [Slobad, Goblin Tinkerer](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlobad,%5D+%5BGoblin%5D+%5BTinkerer%5D) 2 [Ishi-Ishi, Akki Crackshot](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshi-Ishi,%5D+%5BAkki%5D+%5BCrackshot%5D) 4 [Krark's Thumb](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark%5D+%5BThumb%5D) 4 [Fiery Gambit](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BGambit%5D) 4 [Mana Clash](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BClash%5D) 4 [Mirror Gallery](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BGallery%5D) 
-
-##### Mythic (2)
-
-2 [Sensei's Divining Top](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinkmoth+Nexus)
-
-[Deal Another Hand](https://web.archive.org/web/20050323000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honden+of+Infinite+Rage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honden+of+Infinite+Rage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Slobad%2C+Goblin+Tinkerer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirror+Gallery)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Shinka, the Bloodsoaked Keep";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Goblin Archaeologist";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Slobad, Goblin Tinkerer";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Ishi-Ishi, Akki Crackshot";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Krark's Thumb";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Pyrite Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiery Gambit";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Clash";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Magma Jet";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Honden of Infinite Rage";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mirror Gallery";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="-card_standard_goblinmirror_theme_deck">
+<h2>61-card Standard Goblin/Mirror Theme deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BArchaeologist%5D">Goblin Archaeologist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlobad,%5D+%5BGoblin%5D+%5BTinkerer%5D">Slobad, Goblin Tinkerer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshi-Ishi,%5D+%5BAkki%5D+%5BCrackshot%5D">Ishi-Ishi, Akki Crackshot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BGambit%5D">Fiery Gambit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BClash%5D">Mana Clash</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D">Magma Jet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark%5D+%5BThumb%5D">Krark's Thumb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D">Pyrite Spellbomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BGallery%5D">Mirror Gallery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BInfinite%5D+%5BRage%5D">Honden of Infinite Rage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D">Blinkmoth Nexus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D">Shinka, the Bloodsoaked Keep</a></li>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There are a lot of fun things going on. The Mirror and the Thumb make all of the coin flipping cards fairly ridiculous. I'll let the mathemagicians among you figure out how much damage you can make a [Mana Clash](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Clash) do to someone on average when you have multiple [Krark's Thumb](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark%27s+Thumb)s out, but it's a lot. I would say with double [Krark's Thumb](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark%27s+Thumb) out, I wouldn't be surprised if a single [Mana Clash](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Clash) killed your opponent. With even one Thumb, a [Fiery Gambit](https://web.archive.org/web/20050323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Gambit) is over 40% likely to get you the jackpot of three “won” flips. With two, you're a bit over 80%. I'm willing to bet you'll do pretty well in the games where that happens.
 

@@ -77,120 +77,88 @@ This 3rd-place deck of Kikuchi's could be called "Abzan Good Stuff." It has some
 
 The [Spirit of the Labyrinth](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Labyrinth) casually sitting in the main deck is a great foil to the strategy currently popular in Legacy of using cheap draw spells to build up to [Treasure Cruise](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise). The single [Enlightened Tutor](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) in the sideboard is also quite clever, as it essentially acts as a third copy of [Pithing Needle](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle), [Grafdigger's Cage](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafdigger%27s+Cage), and [Engineered Plague](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Plague), saving space for additional cards.
 
-#### Keita Kikuchi's Abzan—3rd Place, Eternal Festival
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141112000000/http://magic.wizards.com/en/decklist/deck-list-091bc6cbb93c08244d4111065bd97f9b.txt?n=Keita%20Kikuchi%27s%20Abzan%E2%80%943rd%20Place%2C%20Eternal%20Festival)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Liliana of the Veil](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### Creature (17)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 4 [Dark Confidant](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 3 [Spirit of the Labyrinth](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[of]+[the]+[Labyrinth]) 3 [Stoneforge Mystic](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 3 [Tarmogoyf](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tarmogoyf]) 
-
-##### Sorcery (6)
-
-3 [Thoughtseize](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 3 [Lingering Souls](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 
-
-##### Instant (8)
-
-4 [Swords to Plowshares](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 4 [Abrupt Decay](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 
-
-##### Artifact (2)
-
-1 [Umezawa's Jitte](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 1 [Batterskull](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Batterskull]) 
-
-##### Enchantment (2)
-
-2 [Mirri's Guile](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirri]+[Guile]) 
-
-##### Land (23)
-
-1 [Swamp](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Plains](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Forest](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Wasteland](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 4 [Marsh Flats](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 3 [Verdant Catacombs](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Windswept Heath](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 2 [Scrubland](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scrubland]) 2 [Bayou](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]) 1 [Savannah](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savannah]) 2 [Karakas](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karakas]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Enlightened Tutor](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 1 [Sword of Fire and Ice](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Fire]+[and]+[Ice]) 1 [Elspeth, Knight-Errant](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Knight-Errant]) 1 [Krosan Grip](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Grip]) 2 [Pithing Needle](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Surgical Extraction](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 2 [Grafdigger's Cage](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 2 [Engineered Plague](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Plague]) 3 [Duress](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### White (15)
-
-3 [Spirit of the Labyrinth](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[of]+[the]+[Labyrinth]) 3 [Stoneforge Mystic](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 4 [Swords to Plowshares](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 3 [Lingering Souls](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 1 [Enlightened Tutor](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 1 [Elspeth, Knight-Errant](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Knight-Errant]) 
-
-##### Black (16)
-
-4 [Dark Confidant](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 3 [Thoughtseize](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Liliana of the Veil](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 2 [Surgical Extraction](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 2 [Engineered Plague](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Plague]) 3 [Duress](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### Green (6)
-
-3 [Tarmogoyf](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tarmogoyf]) 2 [Mirri's Guile](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirri]+[Guile]) 1 [Krosan Grip](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Grip]) 
-
-##### Multi colored (8)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 4 [Abrupt Decay](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 
-
-##### Colorless (30)
-
-1 [Umezawa's Jitte](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 1 [Batterskull](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Batterskull]) 1 [Swamp](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Plains](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Forest](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Wasteland](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 4 [Marsh Flats](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 3 [Verdant Catacombs](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Windswept Heath](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 2 [Scrubland](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scrubland]) 2 [Bayou](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]) 1 [Savannah](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savannah]) 2 [Karakas](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karakas]) 1 [Sword of Fire and Ice](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Fire]+[and]+[Ice]) 2 [Pithing Needle](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Grafdigger's Cage](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 
-
-75 Cards 
-
-##### 1 (23)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 4 [Swords to Plowshares](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 3 [Thoughtseize](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Mirri's Guile](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirri]+[Guile]) 1 [Enlightened Tutor](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 2 [Pithing Needle](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Surgical Extraction](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 2 [Grafdigger's Cage](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 3 [Duress](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### 2 (18)
-
-4 [Dark Confidant](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 3 [Spirit of the Labyrinth](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[of]+[the]+[Labyrinth]) 3 [Stoneforge Mystic](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 3 [Tarmogoyf](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tarmogoyf]) 4 [Abrupt Decay](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 1 [Umezawa's Jitte](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 
-
-##### 3 (9)
-
-3 [Lingering Souls](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 2 [Liliana of the Veil](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 1 [Sword of Fire and Ice](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Fire]+[and]+[Ice]) 1 [Krosan Grip](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Grip]) 2 [Engineered Plague](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Plague]) 
-
-##### 4 (1)
-
-1 [Elspeth, Knight-Errant](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Knight-Errant]) 
-
-##### 5 (1)
-
-1 [Batterskull](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Batterskull]) 
-
-52 Cards 
-
-##### Common (6)
-
-1 [Swamp](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Plains](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Forest](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Duress](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### Uncommon (15)
-
-4 [Swords to Plowshares](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 3 [Lingering Souls](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 4 [Wasteland](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 1 [Enlightened Tutor](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 1 [Krosan Grip](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Grip]) 2 [Engineered Plague](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Plague]) 
-
-##### Rare (42)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 3 [Spirit of the Labyrinth](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[of]+[the]+[Labyrinth]) 3 [Stoneforge Mystic](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 4 [Abrupt Decay](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 3 [Thoughtseize](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Umezawa's Jitte](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 2 [Mirri's Guile](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirri]+[Guile]) 4 [Marsh Flats](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 3 [Verdant Catacombs](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Windswept Heath](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 2 [Scrubland](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scrubland]) 2 [Bayou](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]) 1 [Savannah](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savannah]) 2 [Karakas](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karakas]) 2 [Pithing Needle](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Surgical Extraction](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 2 [Grafdigger's Cage](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 
-
-##### Mythic (12)
-
-4 [Dark Confidant](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 3 [Tarmogoyf](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tarmogoyf]) 1 [Batterskull](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Batterskull]) 2 [Liliana of the Veil](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 1 [Sword of Fire and Ice](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Fire]+[and]+[Ice]) 1 [Elspeth, Knight-Errant](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Knight-Errant]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deathrite+Shaman) 
-
-[Deal Another Hand](https://web.archive.org/web/20141112000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scrubland)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abrupt+Decay)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Batterskull)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swords+to+Plowshares)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirri%27s+Guile)
+<section class="archive-deck" data-deck id="keita_kikuchis_abzanrd_place_eternal_festival">
+<h2>Keita Kikuchi's Abzan—3rd Place, Eternal Festival</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]">Liliana of the Veil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]">Deathrite Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]">Dark Confidant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[of]+[the]+[Labyrinth]">Spirit of the Labyrinth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]">Stoneforge Mystic</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tarmogoyf]">Tarmogoyf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]">Lingering Souls</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]">Swords to Plowshares</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]">Abrupt Decay</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]">Umezawa's Jitte</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Batterskull]">Batterskull</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirri]+[Guile]">Mirri's Guile</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]">Wasteland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]">Marsh Flats</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scrubland]">Scrubland</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]">Bayou</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savannah]">Savannah</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karakas]">Karakas</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]">Enlightened Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Fire]+[and]+[Ice]">Sword of Fire and Ice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Knight-Errant]">Elspeth, Knight-Errant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Grip]">Krosan Grip</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]">Surgical Extraction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]">Grafdigger's Cage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Plague]">Engineered Plague</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

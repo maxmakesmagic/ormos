@@ -77,109 +77,62 @@ render_recovery:
 
 「武士道」もクリーチャー戦闘がゲームの主役となるリミテッドでは十分な活躍を見せてくれるはずで、オールドファンならば、3 ターン目に召喚される《浪人の犬師/[Ronin Houndmaster](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Houndmaster)》に《スークアタの槍騎兵/[Suq'Ata Lancer](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suq%27Ata+Lancer)》の面影を見出すかもしれない。
 
-#### Olivier Ruel
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Sire of the Storm](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSire%5D+%5Bof%5D+%5Bthe%5D+%5BStorm%5D) 2 [Soratami Mirror-Guard](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BMirror-Guard%5D) 1 [Burr Grafter](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurr%5D+%5BGrafter%5D) 1 [Dripping-Tongue Zubera](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 2 [Humble Budoka](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BBudoka%5D) 1 [Kami of the Hunt](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Kodama of the South Tree](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BSouth%5D+%5BTree%5D) 2 [Orochi Leafcaller](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BLeafcaller%5D) 1 [Orochi Sustainer](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Seshiro the Anointed](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 1 [Sosuke, Son of Seshiro](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 
-
-##### Sorcery (2)
-
-2 [Kodama's Reach](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Instant (3)
-
-1 [Thoughtbind](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtbind%5D) 1 [Blind with Anger](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 1 [Hanabi Blast](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanabi%5D+%5BBlast%5D) 
-
-##### Enchantment (2)
-
-1 [Blood Rites](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BRites%5D) 1 [Serpent Skin](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BSkin%5D) 
-
-##### Land (17)
-
-9 [Forest](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Island](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-39 Cards 
-
-##### Blue (4)
-
-1 [Sire of the Storm](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSire%5D+%5Bof%5D+%5Bthe%5D+%5BStorm%5D) 2 [Soratami Mirror-Guard](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BMirror-Guard%5D) 1 [Thoughtbind](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtbind%5D) 
-
-##### Red (3)
-
-1 [Blind with Anger](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 1 [Blood Rites](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BRites%5D) 1 [Hanabi Blast](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanabi%5D+%5BBlast%5D) 
-
-##### Green (15)
-
-1 [Burr Grafter](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurr%5D+%5BGrafter%5D) 1 [Dripping-Tongue Zubera](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 2 [Humble Budoka](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BBudoka%5D) 1 [Kami of the Hunt](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Kodama of the South Tree](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BSouth%5D+%5BTree%5D) 2 [Orochi Leafcaller](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BLeafcaller%5D) 1 [Orochi Sustainer](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Seshiro the Anointed](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 1 [Sosuke, Son of Seshiro](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 2 [Kodama's Reach](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Serpent Skin](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BSkin%5D) 
-
-##### Colorless (17)
-
-9 [Forest](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Island](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-39 Cards 
-
-##### 1 (2)
-
-2 [Orochi Leafcaller](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BLeafcaller%5D) 
-
-##### 2 (5)
-
-1 [Dripping-Tongue Zubera](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 2 [Humble Budoka](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BBudoka%5D) 1 [Orochi Sustainer](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### 3 (6)
-
-1 [Kami of the Hunt](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Thoughtbind](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtbind%5D) 1 [Hanabi Blast](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanabi%5D+%5BBlast%5D) 2 [Kodama's Reach](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Serpent Skin](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BSkin%5D) 
-
-##### 4 (6)
-
-2 [Soratami Mirror-Guard](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BMirror-Guard%5D) 1 [Burr Grafter](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurr%5D+%5BGrafter%5D) 1 [Kodama of the South Tree](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BSouth%5D+%5BTree%5D) 1 [Sosuke, Son of Seshiro](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 1 [Blind with Anger](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 
-
-##### 5 (1)
-
-1 [Blood Rites](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BRites%5D) 
-
-##### 6 (2)
-
-1 [Sire of the Storm](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSire%5D+%5Bof%5D+%5Bthe%5D+%5BStorm%5D) 1 [Seshiro the Anointed](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 
-
-22 Cards 
-
-##### Common (32)
-
-9 [Forest](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Island](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Soratami Mirror-Guard](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BMirror-Guard%5D) 1 [Burr Grafter](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurr%5D+%5BGrafter%5D) 1 [Dripping-Tongue Zubera](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 2 [Humble Budoka](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BBudoka%5D) 1 [Kami of the Hunt](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 2 [Orochi Leafcaller](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BLeafcaller%5D) 1 [Orochi Sustainer](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Thoughtbind](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtbind%5D) 2 [Kodama's Reach](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Serpent Skin](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BSkin%5D) 
-
-##### Uncommon (5)
-
-1 [Sire of the Storm](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSire%5D+%5Bof%5D+%5Bthe%5D+%5BStorm%5D) 1 [Sosuke, Son of Seshiro](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 1 [Blind with Anger](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 1 [Blood Rites](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BRites%5D) 1 [Hanabi Blast](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanabi%5D+%5BBlast%5D) 
-
-##### Rare (2)
-
-1 [Kodama of the South Tree](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BSouth%5D+%5BTree%5D) 1 [Seshiro the Anointed](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 
-
-39 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20041117000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blind+with+Anger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sire of the Storm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Soratami Mirror-Guard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Burr Grafter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Dripping-Tongue Zubera";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Humble Budoka";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kami of the Hunt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kodama of the South Tree";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Orochi Leafcaller";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Orochi Sustainer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Seshiro the Anointed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Sosuke, Son of Seshiro";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Thoughtbind";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blind with Anger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Rites";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Hanabi Blast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Serpent Skin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="olivier_ruel">
+<h2>Olivier Ruel</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSire%5D+%5Bof%5D+%5Bthe%5D+%5BStorm%5D">Sire of the Storm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BMirror-Guard%5D">Soratami Mirror-Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurr%5D+%5BGrafter%5D">Burr Grafter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D">Dripping-Tongue Zubera</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BBudoka%5D">Humble Budoka</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D">Kami of the Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BSouth%5D+%5BTree%5D">Kodama of the South Tree</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BLeafcaller%5D">Orochi Leafcaller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D">Orochi Sustainer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D">Seshiro the Anointed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D">Sosuke, Son of Seshiro</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtbind%5D">Thoughtbind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D">Blind with Anger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanabi%5D+%5BBlast%5D">Hanabi Blast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BRites%5D">Blood Rites</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BSkin%5D">Serpent Skin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ところで、現在の***神河***のリミテッドで特筆すべきは、ドラフトにおける「緑系多色」デッキの（意外なほどの）強さだろう。私個人がイベント取材の先々でプロプレイヤーたちから神河についての雑感を聞いてまわったところでは、「緑はあまりやりたくない」という意見が支配的であったのだが、実際のトーナメントシーンで結果を残してしまっているのがその「緑系」デッキなのだ。
 
@@ -191,113 +144,65 @@ a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"
 
 ところで、ここでご紹介したデッキリストが完全でない（ともにメインボードが 39 枚）のは、引用元のリストの段階で不完全なデータだったためである。大変申し訳ないが、概要としてどのようなデッキが栄冠を勝ち取ったのかを掴んでいただけたら幸いだ。
 
-#### Will Copeman
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Jushi Apprentice](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJushi%5D+%5BApprentice%5D) 1 [Jugan, the Rising Star](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJugan,%5D+%5Bthe%5D+%5BRising%5D+%5BStar%5D) 2 [Kami of the Hunt](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 2 [Matsu-Tribe Decoy](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D) 1 [Moss Kami](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 4 [Order of the Sacred Bell](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BSacred%5D+%5BBell%5D) 1 [Orochi Ranger](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 1 [Orochi Sustainer](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [Rootrunner](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootrunner%5D) 
-
-##### Sorcery (3)
-
-1 [Gale Force](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGale%5D+%5BForce%5D) 2 [Kodama's Reach](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Instant (2)
-
-1 [Yamabushi's Flame](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYamabushi%5D+%5BFlame%5D) 1 [Kodama's Might](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BMight%5D) 
-
-##### Artifact (1)
-
-1 [No-Dachi](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo-Dachi%5D) 
-
-##### Enchantment (2)
-
-1 [Lure](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLure%5D) 1 [Serpent Skin](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BSkin%5D) 
-
-##### Land (17)
-
-13 [Forest](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-39 Cards 
-
-##### Blue (1)
-
-1 [Jushi Apprentice](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJushi%5D+%5BApprentice%5D) 
-
-##### Red (1)
-
-1 [Yamabushi's Flame](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYamabushi%5D+%5BFlame%5D) 
-
-##### Green (19)
-
-1 [Jugan, the Rising Star](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJugan,%5D+%5Bthe%5D+%5BRising%5D+%5BStar%5D) 2 [Kami of the Hunt](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 2 [Matsu-Tribe Decoy](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D) 1 [Moss Kami](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 4 [Order of the Sacred Bell](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BSacred%5D+%5BBell%5D) 1 [Orochi Ranger](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 1 [Orochi Sustainer](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [Rootrunner](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootrunner%5D) 1 [Gale Force](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGale%5D+%5BForce%5D) 1 [Kodama's Might](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BMight%5D) 2 [Kodama's Reach](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Lure](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLure%5D) 1 [Serpent Skin](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BSkin%5D) 
-
-##### Colorless (18)
-
-13 [Forest](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [No-Dachi](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo-Dachi%5D) 
-
-39 Cards 
-
-##### 1 (1)
-
-1 [Kodama's Might](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BMight%5D) 
-
-##### 2 (4)
-
-1 [Jushi Apprentice](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJushi%5D+%5BApprentice%5D) 1 [Orochi Ranger](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 1 [Orochi Sustainer](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [No-Dachi](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo-Dachi%5D) 
-
-##### 3 (9)
-
-2 [Kami of the Hunt](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 2 [Matsu-Tribe Decoy](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D) 1 [Yamabushi's Flame](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYamabushi%5D+%5BFlame%5D) 2 [Kodama's Reach](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Lure](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLure%5D) 1 [Serpent Skin](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BSkin%5D) 
-
-##### 4 (5)
-
-4 [Order of the Sacred Bell](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BSacred%5D+%5BBell%5D) 1 [Rootrunner](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootrunner%5D) 
-
-##### 5 (1)
-
-1 [Gale Force](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGale%5D+%5BForce%5D) 
-
-##### 6 (2)
-
-1 [Jugan, the Rising Star](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJugan,%5D+%5Bthe%5D+%5BRising%5D+%5BStar%5D) 1 [Moss Kami](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 
-
-22 Cards 
-
-##### Common (33)
-
-13 [Forest](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Kami of the Hunt](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 2 [Matsu-Tribe Decoy](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D) 1 [Moss Kami](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 4 [Order of the Sacred Bell](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BSacred%5D+%5BBell%5D) 1 [Orochi Ranger](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 1 [Orochi Sustainer](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [Yamabushi's Flame](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYamabushi%5D+%5BFlame%5D) 1 [Kodama's Might](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BMight%5D) 2 [Kodama's Reach](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Serpent Skin](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BSkin%5D) 
-
-##### Uncommon (4)
-
-1 [Rootrunner](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootrunner%5D) 1 [No-Dachi](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo-Dachi%5D) 1 [Gale Force](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGale%5D+%5BForce%5D) 1 [Lure](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLure%5D) 
-
-##### Rare (2)
-
-1 [Jushi Apprentice](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJushi%5D+%5BApprentice%5D) 1 [Jugan, the Rising Star](https://web.archive.org/web/20041117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJugan,%5D+%5Bthe%5D+%5BRising%5D+%5BStar%5D) 
-
-39 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20041117000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Order+of+the+Sacred+Bell)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orochi+Ranger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Jushi Apprentice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Jugan, the Rising Star";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kami of the Hunt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Matsu-Tribe Decoy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Moss Kami";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Order of the Sacred Bell";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orochi Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Orochi Sustainer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rootrunner";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"No-Dachi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Yamabushi's Flame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Gale Force";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Might";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Lure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Serpent Skin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="will_copeman">
+<h2>Will Copeman</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJushi%5D+%5BApprentice%5D">Jushi Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJugan,%5D+%5Bthe%5D+%5BRising%5D+%5BStar%5D">Jugan, the Rising Star</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D">Kami of the Hunt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D">Matsu-Tribe Decoy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D">Moss Kami</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BSacred%5D+%5BBell%5D">Order of the Sacred Bell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D">Orochi Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D">Orochi Sustainer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootrunner%5D">Rootrunner</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGale%5D+%5BForce%5D">Gale Force</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYamabushi%5D+%5BFlame%5D">Yamabushi's Flame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BMight%5D">Kodama's Might</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo-Dachi%5D">No-Dachi</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLure%5D">Lure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BSkin%5D">Serpent Skin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### 注目のプレイヤー
 

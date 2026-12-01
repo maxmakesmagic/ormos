@@ -87,101 +87,56 @@ Sergey wrote in to suggest a Zubera-Death Cloud deck that I thought was pretty k
 
 I changed a few cards from the deck Sergey suggested. I added [Long-Forgotten Gohei](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Long-Forgotten+Gohei) because [Glorious Anthem](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem) is often a good thing in weenie decks. The Gohei nearly doubles the size of each Zubera! I also added [Soulless Revival](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival)s because they make a neat little loop with [Hana Kami](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami). If [Hana Kami](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) is in your graveyard, you can fish it back out with [Soulless Revival](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival). Replay [Hana Kami](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami), then, when it's about to die, sacrifice it to regrow [Soulless Revival](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival), which can refetch the [Hana Kami](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami). If you've got a [Thief of Hope](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope) in play, that's a fun loop to continue. And when you start splicing one [Soulless Revival](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival) onto another, your hand starts to get fatter from the undead creatures clawing their way out of your graveyard.
 
-#### Zu TV Tour
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Ashen-Skin Zubera](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 4 [Dripping-Tongue Zubera](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 4 [Floating-Dream Zubera](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloating-Dream%5D+%5BZubera%5D) 3 [Hana Kami](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 2 [Thief of Hope](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 
-
-##### Sorcery (12)
-
-4 [Death Cloud](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BCloud%5D) 4 [Devouring Greed](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BGreed%5D) 4 [Kodama's Reach](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Instant (3)
-
-3 [Soulless Revival](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 
-
-##### Artifact (4)
-
-4 [Long-Forgotten Gohei](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 
-
-##### Land (24)
-
-2 [Island](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Forest](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [City of Brass](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 1 [Salt Marsh](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 
-
-60 Cards 
-
-##### Blue (4)
-
-4 [Floating-Dream Zubera](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloating-Dream%5D+%5BZubera%5D) 
-
-##### Black (17)
-
-4 [Ashen-Skin Zubera](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 2 [Thief of Hope](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 4 [Death Cloud](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BCloud%5D) 4 [Devouring Greed](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BGreed%5D) 3 [Soulless Revival](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 
-
-##### Green (11)
-
-4 [Dripping-Tongue Zubera](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 3 [Hana Kami](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Kodama's Reach](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Colorless (28)
-
-2 [Island](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Forest](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [City of Brass](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 1 [Salt Marsh](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 4 [Long-Forgotten Gohei](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Hana Kami](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 
-
-##### 2 (15)
-
-4 [Ashen-Skin Zubera](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 4 [Dripping-Tongue Zubera](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 4 [Floating-Dream Zubera](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloating-Dream%5D+%5BZubera%5D) 3 [Soulless Revival](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 
-
-##### 3 (14)
-
-2 [Thief of Hope](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 4 [Death Cloud](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BCloud%5D) 4 [Kodama's Reach](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Long-Forgotten Gohei](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 
-
-##### 4 (4)
-
-4 [Devouring Greed](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BGreed%5D) 
-
-36 Cards 
-
-##### Common (46)
-
-2 [Island](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Forest](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Ashen-Skin Zubera](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D) 4 [Dripping-Tongue Zubera](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 4 [Floating-Dream Zubera](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloating-Dream%5D+%5BZubera%5D) 3 [Hana Kami](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 2 [Thief of Hope](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 4 [Kodama's Reach](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Soulless Revival](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 
-
-##### Uncommon (5)
-
-1 [Salt Marsh](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 4 [Devouring Greed](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BGreed%5D) 
-
-##### Rare (9)
-
-1 [City of Brass](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Death Cloud](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BCloud%5D) 4 [Long-Forgotten Gohei](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20041014000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devouring+Greed)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Long-Forgotten+Gohei)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Death+Cloud)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devouring+Greed)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Salt Marsh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ashen-Skin Zubera";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Dripping-Tongue Zubera";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Floating-Dream Zubera";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hana Kami";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thief of Hope";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Death Cloud";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Devouring Greed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Long-Forgotten Gohei";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="zu_tv_tour">
+<h2>Zu TV Tour</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen-Skin%5D+%5BZubera%5D">Ashen-Skin Zubera</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D">Dripping-Tongue Zubera</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloating-Dream%5D+%5BZubera%5D">Floating-Dream Zubera</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D">Hana Kami</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D">Thief of Hope</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BCloud%5D">Death Cloud</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BGreed%5D">Devouring Greed</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D">Soulless Revival</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D">Long-Forgotten Gohei</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D">Salt Marsh</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Introducing the The Unspeakable
 
@@ -201,109 +156,56 @@ Imprint Petals and [Channel the Suns](https://web.archive.org/web/20041014000000
 
 I could use both of the above plans in my deck. Instead, since my public demands it, I'm going to stick with the Helix plan and dedicate some room to a few blue Arcane instants that will help me search through my deck looking for (and maybe even discarding, to help set up the Helix) my combo pieces. And if they bring their big blue friend (voiced by Robin Williams, I believe) with them, so much the better.
 
-#### Petals to the Mettle
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (5)
-
-1 [The Unspeakable](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D) 4 [Thief of Hope](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 
-
-##### Sorcery (8)
-
-4 [Channel the Suns](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D+%5Bthe%5D+%5BSuns%5D) 4 [Petals of Insight](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetals%5D+%5Bof%5D+%5BInsight%5D) 
-
-##### Instant (16)
-
-4 [Consuming Vortex](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 4 [Peer Through Depths](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 4 [Reach Through Mists](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 4 [Sift Through Sands](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 
-
-##### Artifact (7)
-
-3 [Long-Forgotten Gohei](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 4 [Spellweaver Helix](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BHelix%5D) 
-
-##### Land (24)
-
-15 [Island](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Forest](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [City of Brass](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 2 [Salt Marsh](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 
-
-60 Cards 
-
-##### Blue (21)
-
-1 [The Unspeakable](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D) 4 [Consuming Vortex](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 4 [Peer Through Depths](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 4 [Petals of Insight](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetals%5D+%5Bof%5D+%5BInsight%5D) 4 [Reach Through Mists](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 4 [Sift Through Sands](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 
-
-##### Black (4)
-
-4 [Thief of Hope](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 
-
-##### Green (4)
-
-4 [Channel the Suns](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D+%5Bthe%5D+%5BSuns%5D) 
-
-##### Colorless (31)
-
-15 [Island](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Forest](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [City of Brass](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 2 [Salt Marsh](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 3 [Long-Forgotten Gohei](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 4 [Spellweaver Helix](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BHelix%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Reach Through Mists](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 
-
-##### 2 (8)
-
-4 [Consuming Vortex](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 4 [Peer Through Depths](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 
-
-##### 3 (15)
-
-4 [Thief of Hope](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 3 [Long-Forgotten Gohei](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 4 [Sift Through Sands](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 4 [Spellweaver Helix](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BHelix%5D) 
-
-##### 4 (4)
-
-4 [Channel the Suns](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D+%5Bthe%5D+%5BSuns%5D) 
-
-##### 5 (4)
-
-4 [Petals of Insight](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetals%5D+%5Bof%5D+%5BInsight%5D) 
-
-##### 9 (1)
-
-1 [The Unspeakable](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D) 
-
-36 Cards 
-
-##### Common (40)
-
-15 [Island](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Forest](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Thief of Hope](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 4 [Consuming Vortex](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 4 [Peer Through Depths](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 4 [Petals of Insight](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetals%5D+%5Bof%5D+%5BInsight%5D) 4 [Reach Through Mists](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 4 [Sift Through Sands](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 
-
-##### Uncommon (9)
-
-3 [Mirrodin's Core](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 2 [Salt Marsh](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 4 [Channel the Suns](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D+%5Bthe%5D+%5BSuns%5D) 
-
-##### Rare (11)
-
-3 [City of Brass](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 1 [The Unspeakable](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D) 3 [Long-Forgotten Gohei](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 4 [Spellweaver Helix](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BHelix%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20041014000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Peer+Through+Depths)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Peer+Through+Depths)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Long-Forgotten+Gohei)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Channel+the+Suns)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellweaver+Helix)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sift+Through+Sands)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Salt Marsh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"The Unspeakable";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thief of Hope";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Channel the Suns";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Consuming Vortex";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Long-Forgotten Gohei";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Peer Through Depths";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Petals of Insight";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Reach Through Mists";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sift Through Sands";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Spellweaver Helix";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="petals_to_the_mettle">
+<h2>Petals to the Mettle</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D">The Unspeakable</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D">Thief of Hope</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D+%5Bthe%5D+%5BSuns%5D">Channel the Suns</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetals%5D+%5Bof%5D+%5BInsight%5D">Petals of Insight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D">Consuming Vortex</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D">Peer Through Depths</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D">Reach Through Mists</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D">Sift Through Sands</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D">Long-Forgotten Gohei</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BHelix%5D">Spellweaver Helix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D">Salt Marsh</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Snakes Aren't the Only Sibilant Creatures
 
@@ -317,117 +219,67 @@ A less direct way is for me to benefit from the full grip across the table. Assu
 
 That still leaves two questions: How do I empty my hand, and how do I keep my opponent's hand full? Two of the best methods for ditching cards are [Psychatog](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) and [Zombie Infestation](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Infestation). Those can flush out my entire hand at once like Drano on a clogged bowel. As for forcing cards into my opponent's hands (which becomes subversively fun, in a bizarro twist on how most **Magic** games play out, as soon as your opponent realizes he doesn't want them), [Howling Mine](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) is the classic standby. [Seizan, Perverter of Truth](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seizan%2C+Perverter+of+Truth) is a Spirit (ring the theme bell!) that'll do it, as will [Malignant Growth](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malignant+Growth) and [Nullmage Advocate](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Advocate). As an added bonus, two of those are painful as well as brainful. [Soldevi Sentry](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldevi+Sentry) offers your opponent the same dare as [Sibilant Spirit](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sibilant+Spirit). [Standstill](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill) is interesting in this deck—early on, you want your opponent to break it so you get the cards; later on, you'll break it yourself to give your Specters +3/+3 and ramp up the [Dark Suspicions](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Suspicions). And [Arcane Laboratory](https://web.archive.org/web/20041014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arcane%2BLaboratory) can create a bottleneck on the card outflow line even as the card inflow line is turned up to full blast. Ever seen a brain explode? 
 
-#### It's a Draw
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Entropic Specter](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntropic%5D+%5BSpecter%5D) 1 [Multani, Maro-Sorcerer](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani,%5D+%5BMaro-Sorcerer%5D) 1 [Nullmage Advocate](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 2 [Psychatog](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychatog%5D) 1 [Seizan, Perverter of Truth](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 3 [Sibilant Spirit](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSibilant%5D+%5BSpirit%5D) 2 [Soldevi Sentry](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldevi%5D+%5BSentry%5D) 3 [Viseling](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViseling%5D) 
-
-##### Instant (2)
-
-1 [Pulse of the Grid](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BGrid%5D) 1 [Storm Seeker](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BSeeker%5D) 
-
-##### Artifact (4)
-
-4 [Howling Mine](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 
-
-##### Enchantment (14)
-
-2 [Arcane Laboratory](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BLaboratory%5D) 3 [Dark Suspicions](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BSuspicions%5D) 1 [Malignant Growth](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMalignant%5D+%5BGrowth%5D) 2 [Oath of Scholars](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BScholars%5D) 3 [Standstill](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandstill%5D) 1 [Underworld Dreams](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D) 2 [Zombie Infestation](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### Land (23)
-
-4 [Island](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Grand Coliseum](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 3 [Llanowar Wastes](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 2 [Polluted Delta](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Tainted Isle](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D) 1 [Tainted Wood](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D) 3 [Underground River](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 
-
-60 Cards 
-
-##### Blue (11)
-
-3 [Sibilant Spirit](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSibilant%5D+%5BSpirit%5D) 2 [Arcane Laboratory](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BLaboratory%5D) 2 [Oath of Scholars](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BScholars%5D) 1 [Pulse of the Grid](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BGrid%5D) 3 [Standstill](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandstill%5D) 
-
-##### Black (11)
-
-4 [Entropic Specter](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntropic%5D+%5BSpecter%5D) 1 [Seizan, Perverter of Truth](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 3 [Dark Suspicions](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BSuspicions%5D) 1 [Underworld Dreams](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D) 2 [Zombie Infestation](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### Green (3)
-
-1 [Multani, Maro-Sorcerer](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani,%5D+%5BMaro-Sorcerer%5D) 1 [Nullmage Advocate](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 1 [Storm Seeker](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BSeeker%5D) 
-
-##### Multi colored (3)
-
-2 [Psychatog](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychatog%5D) 1 [Malignant Growth](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMalignant%5D+%5BGrowth%5D) 
-
-##### Colorless (32)
-
-4 [Island](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Grand Coliseum](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 3 [Llanowar Wastes](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 2 [Polluted Delta](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Tainted Isle](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D) 1 [Tainted Wood](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D) 3 [Underground River](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Soldevi Sentry](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldevi%5D+%5BSentry%5D) 3 [Viseling](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViseling%5D) 4 [Howling Mine](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Soldevi Sentry](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldevi%5D+%5BSentry%5D) 
-
-##### 2 (9)
-
-4 [Howling Mine](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 3 [Standstill](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandstill%5D) 2 [Zombie Infestation](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### 3 (7)
-
-1 [Nullmage Advocate](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 2 [Psychatog](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychatog%5D) 2 [Arcane Laboratory](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BLaboratory%5D) 1 [Pulse of the Grid](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BGrid%5D) 1 [Underworld Dreams](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D) 
-
-##### 4 (9)
-
-3 [Viseling](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViseling%5D) 3 [Dark Suspicions](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BSuspicions%5D) 2 [Oath of Scholars](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BScholars%5D) 1 [Storm Seeker](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BSeeker%5D) 
-
-##### 5 (6)
-
-4 [Entropic Specter](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntropic%5D+%5BSpecter%5D) 1 [Seizan, Perverter of Truth](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 1 [Malignant Growth](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMalignant%5D+%5BGrowth%5D) 
-
-##### 6 (4)
-
-1 [Multani, Maro-Sorcerer](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani,%5D+%5BMaro-Sorcerer%5D) 3 [Sibilant Spirit](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSibilant%5D+%5BSpirit%5D) 
-
-37 Cards 
-
-##### Common (15)
-
-4 [Island](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Nullmage Advocate](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 2 [Soldevi Sentry](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldevi%5D+%5BSentry%5D) 
-
-##### Uncommon (16)
-
-1 [Tainted Isle](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D) 1 [Tainted Wood](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D) 2 [Psychatog](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychatog%5D) 3 [Viseling](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViseling%5D) 2 [Arcane Laboratory](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BLaboratory%5D) 3 [Standstill](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandstill%5D) 1 [Storm Seeker](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BSeeker%5D) 1 [Underworld Dreams](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D) 2 [Zombie Infestation](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### Rare (27)
-
-1 [Grand Coliseum](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 3 [Llanowar Wastes](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 3 [Underground River](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 4 [Entropic Specter](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntropic%5D+%5BSpecter%5D) 1 [Multani, Maro-Sorcerer](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani,%5D+%5BMaro-Sorcerer%5D) 1 [Seizan, Perverter of Truth](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 3 [Sibilant Spirit](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSibilant%5D+%5BSpirit%5D) 3 [Dark Suspicions](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BSuspicions%5D) 4 [Howling Mine](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 1 [Malignant Growth](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMalignant%5D+%5BGrowth%5D) 2 [Oath of Scholars](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BScholars%5D) 1 [Pulse of the Grid](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BGrid%5D) 
-
-##### Mythic (2)
-
-2 [Polluted Delta](https://web.archive.org/web/20041014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20041014000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Malignant+Growth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Howling+Mine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sibilant+Spirit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sibilant+Spirit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:26:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grand Coliseum";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tainted Isle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tainted Wood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underground River";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Entropic Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Multani, Maro-Sorcerer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Nullmage Advocate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Psychatog";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Seizan, Perverter of Truth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sibilant Spirit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Soldevi Sentry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Viseling";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Arcane Laboratory";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dark Suspicions";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Howling Mine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Malignant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Oath of Scholars";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Pulse of the Grid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Standstill";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Storm Seeker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underworld Dreams";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Zombie Infestation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="its_a_draw">
+<h2>It's a Draw</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntropic%5D+%5BSpecter%5D">Entropic Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani,%5D+%5BMaro-Sorcerer%5D">Multani, Maro-Sorcerer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D">Nullmage Advocate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychatog%5D">Psychatog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D">Seizan, Perverter of Truth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSibilant%5D+%5BSpirit%5D">Sibilant Spirit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldevi%5D+%5BSentry%5D">Soldevi Sentry</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViseling%5D">Viseling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BGrid%5D">Pulse of the Grid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BSeeker%5D">Storm Seeker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D">Howling Mine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (14)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BLaboratory%5D">Arcane Laboratory</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BSuspicions%5D">Dark Suspicions</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMalignant%5D+%5BGrowth%5D">Malignant Growth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BScholars%5D">Oath of Scholars</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandstill%5D">Standstill</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BDreams%5D">Underworld Dreams</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D">Zombie Infestation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D">Grand Coliseum</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D">Tainted Isle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D">Tainted Wood</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 That deck is, obviously, a hodge-podge. It should be streamlined—more 4-ofs, less 1-ofs—but for now it serves as an idea cache. I don't know which cards in which combinations work out the best, so they're all in there for you to adapt however you see fit.
 

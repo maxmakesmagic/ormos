@@ -95,85 +95,42 @@ I've spent the last week running through all the tissues in tissueville. Serious
 
 Well, a deal's a deal, and so here is my [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Swallower) deck.
 
-#### Sky Swallower
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 
-
-##### Sorcery (8)
-
-4 [Brainspoil](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Enchantment (4)
-
-4 [Battle of Wits](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5Bof%5D+%5BWits%5D) 
-
-##### Land (216)
-
-116 [Island](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 100 [Swamp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-232 Cards 
-
-##### Blue (8)
-
-4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 4 [Battle of Wits](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5Bof%5D+%5BWits%5D) 
-
-##### Black (8)
-
-4 [Brainspoil](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Colorless (216)
-
-116 [Island](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 100 [Swamp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-232 Cards 
-
-##### 4 (4)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### 5 (12)
-
-4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 4 [Battle of Wits](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5Bof%5D+%5BWits%5D) 4 [Brainspoil](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-16 Cards 
-
-##### Common (220)
-
-116 [Island](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 100 [Swamp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Brainspoil](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Uncommon (4)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Rare (8)
-
-4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 4 [Battle of Wits](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5Bof%5D+%5BWits%5D) 
-
-232 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20060508000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:6:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:3:"116";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:3:"100";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sky Swallower";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Battle of Wits";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainspoil";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sky_swallower">
+<h2>Sky Swallower</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (232)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D">Sky Swallower</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D">Brainspoil</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5Bof%5D+%5BWits%5D">Battle of Wits</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (216)</h4>
+<ul>
+<li data-quantity="116"><span class="archive-deck-quantity">116</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="100"><span class="archive-deck-quantity">100</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 My oh my, what a mighty fine [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Swallower) deck. You see, here's how it plays….
 
@@ -193,109 +150,61 @@ All right, so there's this great new card in *Dissension*, [Simic Sky Swallower]
 
 All right, all right – here's my [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Swallower) deck. Please don't be too harsh.
 
-#### Sky Swallower 1.0
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-3 [Dimir House Guard](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Vedalken Dismisser](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 
-
-##### Sorcery (10)
-
-3 [Brainspoil](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 3 [Eradicate](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 4 [Time Ebb](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BEbb%5D) 
-
-##### Instant (6)
-
-3 [Last Gasp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Mana Leak](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Artifact (3)
-
-3 [Voyager Staff](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyager%5D+%5BStaff%5D) 
-
-##### Enchantment (5)
-
-1 [Night of Souls' Betrayal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 4 [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 
-
-##### Land (23)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 9 [Island](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Blue (18)
-
-4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 3 [Vedalken Dismisser](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 3 [Mana Leak](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Time Ebb](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BEbb%5D) 4 [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 
-
-##### Black (16)
-
-3 [Dimir House Guard](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Brainspoil](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 3 [Eradicate](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 3 [Last Gasp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Night of Souls' Betrayal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 
-
-##### Colorless (26)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 9 [Island](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Voyager Staff](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyager%5D+%5BStaff%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Voyager Staff](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyager%5D+%5BStaff%5D) 
-
-##### 2 (6)
-
-3 [Last Gasp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Mana Leak](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### 3 (7)
-
-3 [Stinkweed Imp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 4 [Time Ebb](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BEbb%5D) 
-
-##### 4 (11)
-
-3 [Dimir House Guard](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 3 [Eradicate](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 1 [Night of Souls' Betrayal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 4 [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 
-
-##### 5 (7)
-
-4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 3 [Brainspoil](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### 6 (3)
-
-3 [Vedalken Dismisser](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 
-
-37 Cards 
-
-##### Common (41)
-
-9 [Island](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Dimir House Guard](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Vedalken Dismisser](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 3 [Brainspoil](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 3 [Last Gasp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Mana Leak](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Time Ebb](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BEbb%5D) 
-
-##### Uncommon (10)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 3 [Eradicate](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 3 [Voyager Staff](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyager%5D+%5BStaff%5D) 
-
-##### Rare (9)
-
-4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 1 [Night of Souls' Betrayal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 4 [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Aqueduct)
-
-[Deal Another Hand](https://web.archive.org/web/20060508000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainspoil)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Dismisser)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Night+of+Souls%27+Betrayal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eradicate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voyager+Staff)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dimir Aqueduct";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dimir House Guard";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sky Swallower";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stinkweed Imp";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vedalken Dismisser";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainspoil";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Eradicate";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Night of Souls' Betrayal";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Time Ebb";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Voyager Staff";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Zur's Weirding";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sky_swallower_">
+<h2>Sky Swallower 1.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D">Dimir House Guard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D">Sky Swallower</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D">Vedalken Dismisser</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D">Brainspoil</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D">Eradicate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BEbb%5D">Time Ebb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyager%5D+%5BStaff%5D">Voyager Staff</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D">Night of Souls' Betrayal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D">Zur's Weirding</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -393,105 +302,61 @@ With eight ways to transmute my four-cost spells, I can drop a couple of the Era
 
 I add in a few silver bullets, including a [Gravedigger](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) (which works well under [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding), and gives me the potential play of transmute House Guard, get [Gravedigger](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger), bring back House Guard), a [Nekrataal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal) (as removal and a kill condition), a [Seize the Soul](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seize+the+Soul) (to act as great creature kill against Red, Green and Blue decks), a [Ninja of the Deep Hours](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours) (which works well with [Dimir House Guard](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+House+Guard), [Nekrataal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal), [Gravedigger](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger), and [Vedalken Dismisser](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Dismisser)), and a [Hideous Laughter](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter) (as mass-removal).
 
-#### Sky Swallower 2.0
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Dimir House Guard](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Gravedigger](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Nekrataal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNekrataal%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Vedalken Dismisser](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 
-
-##### Sorcery (5)
-
-1 [Brainspoil](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 1 [Eradicate](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 3 [Time Ebb](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BEbb%5D) 
-
-##### Instant (12)
-
-4 [Clutch of the Undercity](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 1 [Hideous Laughter](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 3 [Last Gasp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Mana Leak](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 1 [Seize the Soul](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeize%5D+%5Bthe%5D+%5BSoul%5D) 
-
-##### Enchantment (3)
-
-1 [Night of Souls' Betrayal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 2 [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 
-
-##### Land (23)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 9 [Island](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Blue (16)
-
-1 [Ninja of the Deep Hours](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 3 [Vedalken Dismisser](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 3 [Mana Leak](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 3 [Time Ebb](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BEbb%5D) 2 [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 
-
-##### Black (17)
-
-4 [Dimir House Guard](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Gravedigger](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Nekrataal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNekrataal%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Brainspoil](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 1 [Eradicate](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 1 [Hideous Laughter](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 3 [Last Gasp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Night of Souls' Betrayal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 1 [Seize the Soul](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeize%5D+%5Bthe%5D+%5BSoul%5D) 
-
-##### Multi colored (4)
-
-4 [Clutch of the Undercity](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 
-
-##### Colorless (23)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 9 [Island](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 2 (6)
-
-3 [Last Gasp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Mana Leak](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### 3 (6)
-
-3 [Stinkweed Imp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Time Ebb](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BEbb%5D) 
-
-##### 4 (17)
-
-4 [Dimir House Guard](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Gravedigger](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Nekrataal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNekrataal%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Clutch of the Undercity](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 1 [Eradicate](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 1 [Hideous Laughter](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 1 [Night of Souls' Betrayal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 1 [Seize the Soul](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeize%5D+%5Bthe%5D+%5BSoul%5D) 2 [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 
-
-##### 5 (5)
-
-4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 1 [Brainspoil](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### 6 (3)
-
-3 [Vedalken Dismisser](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 
-
-37 Cards 
-
-##### Common (40)
-
-9 [Island](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Dimir House Guard](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Vedalken Dismisser](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 1 [Brainspoil](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 3 [Last Gasp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Mana Leak](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 3 [Time Ebb](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BEbb%5D) 
-
-##### Uncommon (12)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 1 [Gravedigger](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Nekrataal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNekrataal%5D) 4 [Clutch of the Undercity](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 1 [Eradicate](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 1 [Hideous Laughter](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### Rare (8)
-
-4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 1 [Night of Souls' Betrayal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 1 [Seize the Soul](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeize%5D+%5Bthe%5D+%5BSoul%5D) 2 [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Aqueduct)
-
-[Deal Another Hand](https://web.archive.org/web/20060508000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Ebb)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Aqueduct)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Dismisser)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dimir Aqueduct";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dimir House Guard";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gravedigger";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nekrataal";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Ninja of the Deep Hours";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sky Swallower";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stinkweed Imp";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vedalken Dismisser";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainspoil";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Clutch of the Undercity";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Eradicate";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Night of Souls' Betrayal";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Seize the Soul";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Time Ebb";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Zur's Weirding";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sky_swallower_">
+<h2>Sky Swallower 2.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D">Dimir House Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D">Gravedigger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNekrataal%5D">Nekrataal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D">Ninja of the Deep Hours</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D">Sky Swallower</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D">Vedalken Dismisser</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D">Brainspoil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D">Eradicate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BEbb%5D">Time Ebb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D">Clutch of the Undercity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D">Hideous Laughter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeize%5D+%5Bthe%5D+%5BSoul%5D">Seize the Soul</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D">Night of Souls' Betrayal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D">Zur's Weirding</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Out**: -3 [Voyager Staff](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyager+Staff), -2 [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding), -2 [Brainspoil](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainspoil), -2 [Eradicate](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eradicate), -1 [Time Ebb](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Ebb)  
 **In**: +4 [Clutch of the Undercity](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clutch+of+the+Undercity), +1 [Dimir House Guard](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+House+Guard), +1 [Gravedigger](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger), +1 [Nekrataal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal), +1 [Seize the Soul](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seize+the+Soul), +1 [Ninja of the Deep Hours](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours), +1 [Hideous Laughter](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter)
@@ -538,109 +403,66 @@ I decide it's time for a couple of more changes. I never really need to transmut
 
 In return, I add in two more silver bullets ([Bottled Cloister](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottled+Cloister), to help me break a stalled game, and [Nightmare Void](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare+Void), to help me strip an opponent's hand under [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding)), plus [Distress](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress). [Distress](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress) serves two purposes – it's a proactive spell to cast early in the game, and it also lets me see my opponent's hand before I drop a Weirding.
 
-#### Sky Swallower 3.0
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Dimir House Guard](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Gravedigger](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Nekrataal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNekrataal%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Vedalken Dismisser](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 
-
-##### Sorcery (8)
-
-3 [Distress](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 1 [Eradicate](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 1 [Nightmare Void](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 3 [Time Ebb](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BEbb%5D) 
-
-##### Instant (8)
-
-3 [Clutch of the Undercity](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 1 [Hideous Laughter](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 4 [Last Gasp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 
-
-##### Artifact (1)
-
-1 [Bottled Cloister](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 
-
-##### Enchantment (3)
-
-1 [Night of Souls' Betrayal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 2 [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 
-
-##### Land (23)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 9 [Island](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Blue (13)
-
-1 [Ninja of the Deep Hours](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 3 [Vedalken Dismisser](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 3 [Time Ebb](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BEbb%5D) 2 [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 
-
-##### Black (20)
-
-4 [Dimir House Guard](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Gravedigger](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Nekrataal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNekrataal%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Distress](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 1 [Eradicate](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 1 [Hideous Laughter](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 4 [Last Gasp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Nightmare Void](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 1 [Night of Souls' Betrayal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 
-
-##### Multi colored (3)
-
-3 [Clutch of the Undercity](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 
-
-##### Colorless (24)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 9 [Island](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Bottled Cloister](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 
-
-60 Cards 
-
-##### 2 (7)
-
-3 [Distress](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 4 [Last Gasp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 
-
-##### 3 (6)
-
-3 [Stinkweed Imp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Time Ebb](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BEbb%5D) 
-
-##### 4 (17)
-
-4 [Dimir House Guard](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Gravedigger](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Nekrataal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNekrataal%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 1 [Bottled Cloister](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 3 [Clutch of the Undercity](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 1 [Eradicate](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 1 [Hideous Laughter](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 1 [Nightmare Void](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 1 [Night of Souls' Betrayal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 2 [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 
-
-##### 5 (4)
-
-4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 
-
-##### 6 (3)
-
-3 [Vedalken Dismisser](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 
-
-37 Cards 
-
-##### Common (40)
-
-9 [Island](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Dimir House Guard](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Vedalken Dismisser](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 3 [Distress](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 4 [Last Gasp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Time Ebb](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BEbb%5D) 
-
-##### Uncommon (12)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 1 [Gravedigger](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Nekrataal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNekrataal%5D) 3 [Clutch of the Undercity](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 1 [Eradicate](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 1 [Hideous Laughter](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 1 [Nightmare Void](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Rare (8)
-
-4 [Sky Swallower](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D) 1 [Bottled Cloister](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 1 [Night of Souls' Betrayal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 2 [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Aqueduct)
-
-[Deal Another Hand](https://web.archive.org/web/20060508000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bottled+Cloister)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zur%27s+Weirding)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nightmare+Void)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Night+of+Souls%27+Betrayal)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dimir Aqueduct";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dimir House Guard";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gravedigger";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nekrataal";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Ninja of the Deep Hours";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sky Swallower";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stinkweed Imp";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vedalken Dismisser";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bottled Cloister";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Clutch of the Undercity";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Distress";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Eradicate";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nightmare Void";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Night of Souls' Betrayal";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Time Ebb";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Zur's Weirding";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sky_swallower_">
+<h2>Sky Swallower 3.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D">Dimir House Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D">Gravedigger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNekrataal%5D">Nekrataal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D">Ninja of the Deep Hours</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BSwallower%5D">Sky Swallower</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D">Vedalken Dismisser</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D">Distress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D">Eradicate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D">Nightmare Void</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BEbb%5D">Time Ebb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D">Clutch of the Undercity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D">Hideous Laughter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D">Bottled Cloister</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D">Night of Souls' Betrayal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5BWeirding%5D">Zur's Weirding</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Out**: 1 [Seize the Soul](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seize+the+Soul), 3 [Mana Leak](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), 1 [Brainspoil](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainspoil), 1 [Clutch of the Undercity](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clutch+of+the+Undercity)  
 **In**: 1 [Last Gasp](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp), 1 [Nightmare Void](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare+Void), 1 [Bottled Cloister](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottled+Cloister), 3 [Distress](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress)

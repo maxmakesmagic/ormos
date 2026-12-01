@@ -96,97 +96,53 @@ Okay, so your fiendish plan worked, and you have control of your opponent's best
 
 I'll end this column with the one card that seems to be a perfect complement to [Custody Battle](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Custody+Battle): [Orcish Squatters](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Squatters). Steal your opponent's blocker with the Battle and then swing in with the Squatters to steal his or her land to feed the [Custody Battle](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Custody+Battle). Red never felt so blue! I just have to design a deck around it.
 
-#### Orcish Custody
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-4 [Orcish Settlers](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BSettlers%5D) 4 [Orcish Squatters](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BSquatters%5D) 2 [Primordial Ooze](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimordial%5D+%5BOoze%5D) 
-
-##### Instant (16)
-
-4 [Boomerang](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Force Spike](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5BSpike%5D) 4 [Hoodwink](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoodwink%5D) 4 [Memory Lapse](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D) 
-
-##### Artifact (2)
-
-2 [Crown of the Ages](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5Bthe%5D+%5BAges%5D) 
-
-##### Enchantment (8)
-
-4 [Custody Battle](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCustody%5D+%5BBattle%5D) 4 [Propaganda](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropaganda%5D) 
-
-##### Land (24)
-
-14 [Island](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Blue (20)
-
-4 [Boomerang](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Force Spike](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5BSpike%5D) 4 [Hoodwink](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoodwink%5D) 4 [Memory Lapse](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D) 4 [Propaganda](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropaganda%5D) 
-
-##### Red (14)
-
-4 [Orcish Settlers](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BSettlers%5D) 4 [Orcish Squatters](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BSquatters%5D) 2 [Primordial Ooze](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimordial%5D+%5BOoze%5D) 4 [Custody Battle](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCustody%5D+%5BBattle%5D) 
-
-##### Colorless (26)
-
-14 [Island](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Crown of the Ages](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5Bthe%5D+%5BAges%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-2 [Primordial Ooze](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimordial%5D+%5BOoze%5D) 4 [Force Spike](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5BSpike%5D) 
-
-##### 2 (22)
-
-4 [Orcish Settlers](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BSettlers%5D) 4 [Boomerang](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 2 [Crown of the Ages](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5Bthe%5D+%5BAges%5D) 4 [Custody Battle](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCustody%5D+%5BBattle%5D) 4 [Hoodwink](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoodwink%5D) 4 [Memory Lapse](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D) 
-
-##### 3 (4)
-
-4 [Propaganda](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropaganda%5D) 
-
-##### 5 (4)
-
-4 [Orcish Squatters](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BSquatters%5D) 
-
-36 Cards 
-
-##### Common (40)
-
-14 [Island](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Boomerang](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Force Spike](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5BSpike%5D) 4 [Hoodwink](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoodwink%5D) 4 [Memory Lapse](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D) 
-
-##### Uncommon (14)
-
-4 [Orcish Settlers](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BSettlers%5D) 2 [Primordial Ooze](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimordial%5D+%5BOoze%5D) 4 [Custody Battle](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCustody%5D+%5BBattle%5D) 4 [Propaganda](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropaganda%5D) 
-
-##### Rare (6)
-
-4 [Orcish Squatters](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BSquatters%5D) 2 [Crown of the Ages](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5Bthe%5D+%5BAges%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20021209000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orcish+Settlers)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+Spike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orcish+Settlers)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Primordial+Ooze)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memory+Lapse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orcish+Squatters)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orcish Settlers";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Orcish Squatters";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Primordial Ooze";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Boomerang";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Crown of the Ages";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Custody Battle";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Force Spike";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Hoodwink";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Memory Lapse";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Propaganda";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="orcish_custody">
+<h2>Orcish Custody</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BSettlers%5D">Orcish Settlers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BSquatters%5D">Orcish Squatters</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimordial%5D+%5BOoze%5D">Primordial Ooze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D">Boomerang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5BSpike%5D">Force Spike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoodwink%5D">Hoodwink</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D">Memory Lapse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5Bthe%5D+%5BAges%5D">Crown of the Ages</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCustody%5D+%5BBattle%5D">Custody Battle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropaganda%5D">Propaganda</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The only rares are the Squatters and the Crowns, neither of which are very expensive or hard to find. Obviously, [Shivan Reef](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Reef)s or [Tropical Island](https://web.archive.org/web/20021209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tropical+Island)s would help smooth your mana if you had any to add to the deck. Have fun!
 

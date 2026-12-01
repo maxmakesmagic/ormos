@@ -89,222 +89,127 @@ You can view the *Throne of Eldraine* cards in the [Card Image Gallery](/en/arti
 
 ![Rowan's Battleguard](https://media.wizards.com/2019/eld/en_sUiYcikiKv.png)![Rowan's Stalwarts](https://media.wizards.com/2019/eld/en_wFXfYg69py.png)![Wind-Scarred Crag](https://media.wizards.com/2019/eld/en_BEJFRTsaqa.png)
 
-#### Rowan, Fearless Sparkmage
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Rowan, Fearless Sparkmage](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRowan,%5D+%5BFearless%5D+%5BSparkmage%5D) 
-
-##### Creature (27)
-
-2 [Youthful Knight](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYouthful%5D+%5BKnight%5D) 1 [Acclaimed Contender](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcclaimed%5D+%5BContender%5D) 1 [Giant Killer](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BKiller%5D) 2 [Rowan's Stalwarts](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRowan%5D+%5BStalwarts%5D) 2 [Ardenvale Tactician](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdenvale%5D+%5BTactician%5D) 2 [Knight of the Keep](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BKeep%5D) 2 [Prized Griffin](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BGriffin%5D) 2 [Venerable Knight](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerable%5D+%5BKnight%5D) 3 [Rimrock Knight](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimrock%5D+%5BKnight%5D) 1 [Weaselback Redcap](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaselback%5D+%5BRedcap%5D) 2 [Inspiring Veteran](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVeteran%5D) 4 [Garrison Griffin](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarrison%5D+%5BGriffin%5D) 3 [Rowan's Battleguard](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRowan%5D+%5BBattleguard%5D) 
-
-##### Sorcery (2)
-
-2 [Joust](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoust%5D) 
-
-##### Instant (3)
-
-3 [Scorching Dragonfire](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorching%5D+%5BDragonfire%5D) 
-
-##### Artifact (2)
-
-2 [Weapon Rack](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeapon%5D+%5BRack%5D) 
-
-##### Land (25)
-
-4 [Wind-Scarred Crag](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind-Scarred%5D+%5BCrag%5D) 11 [Plains](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Mountain](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### White (16)
-
-2 [Youthful Knight](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYouthful%5D+%5BKnight%5D) 1 [Acclaimed Contender](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcclaimed%5D+%5BContender%5D) 1 [Giant Killer](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BKiller%5D) 2 [Ardenvale Tactician](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdenvale%5D+%5BTactician%5D) 2 [Knight of the Keep](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BKeep%5D) 2 [Prized Griffin](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BGriffin%5D) 2 [Venerable Knight](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerable%5D+%5BKnight%5D) 4 [Garrison Griffin](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarrison%5D+%5BGriffin%5D) 
-
-##### Red (15)
-
-1 [Rowan, Fearless Sparkmage](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRowan,%5D+%5BFearless%5D+%5BSparkmage%5D) 2 [Rowan's Stalwarts](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRowan%5D+%5BStalwarts%5D) 3 [Rimrock Knight](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimrock%5D+%5BKnight%5D) 1 [Weaselback Redcap](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaselback%5D+%5BRedcap%5D) 3 [Rowan's Battleguard](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRowan%5D+%5BBattleguard%5D) 2 [Joust](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoust%5D) 3 [Scorching Dragonfire](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorching%5D+%5BDragonfire%5D) 
-
-##### Multi colored (2)
-
-2 [Inspiring Veteran](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVeteran%5D) 
-
-##### Colorless (27)
-
-4 [Wind-Scarred Crag](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind-Scarred%5D+%5BCrag%5D) 11 [Plains](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Mountain](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Weapon Rack](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeapon%5D+%5BRack%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-1 [Giant Killer](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BKiller%5D) 2 [Venerable Knight](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerable%5D+%5BKnight%5D) 1 [Weaselback Redcap](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaselback%5D+%5BRedcap%5D) 
-
-##### 2 (12)
-
-2 [Youthful Knight](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYouthful%5D+%5BKnight%5D) 3 [Rimrock Knight](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimrock%5D+%5BKnight%5D) 2 [Inspiring Veteran](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVeteran%5D) 2 [Joust](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoust%5D) 3 [Scorching Dragonfire](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorching%5D+%5BDragonfire%5D) 
-
-##### 3 (9)
-
-1 [Acclaimed Contender](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcclaimed%5D+%5BContender%5D) 2 [Ardenvale Tactician](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdenvale%5D+%5BTactician%5D) 2 [Knight of the Keep](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BKeep%5D) 4 [Garrison Griffin](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarrison%5D+%5BGriffin%5D) 
-
-##### 4 (5)
-
-3 [Rowan's Battleguard](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRowan%5D+%5BBattleguard%5D) 2 [Weapon Rack](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeapon%5D+%5BRack%5D) 
-
-##### 5 (5)
-
-1 [Rowan, Fearless Sparkmage](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRowan,%5D+%5BFearless%5D+%5BSparkmage%5D) 2 [Rowan's Stalwarts](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRowan%5D+%5BStalwarts%5D) 2 [Prized Griffin](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BGriffin%5D) 
-
-35 Cards 
-
-##### Common (46)
-
-2 [Youthful Knight](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYouthful%5D+%5BKnight%5D) 2 [Ardenvale Tactician](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdenvale%5D+%5BTactician%5D) 2 [Knight of the Keep](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BKeep%5D) 2 [Prized Griffin](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BGriffin%5D) 3 [Rimrock Knight](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimrock%5D+%5BKnight%5D) 1 [Weaselback Redcap](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaselback%5D+%5BRedcap%5D) 4 [Garrison Griffin](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarrison%5D+%5BGriffin%5D) 4 [Wind-Scarred Crag](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind-Scarred%5D+%5BCrag%5D) 11 [Plains](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Mountain](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Scorching Dragonfire](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorching%5D+%5BDragonfire%5D) 2 [Weapon Rack](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeapon%5D+%5BRack%5D) 
-
-##### Uncommon (9)
-
-2 [Venerable Knight](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerable%5D+%5BKnight%5D) 2 [Inspiring Veteran](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVeteran%5D) 3 [Rowan's Battleguard](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRowan%5D+%5BBattleguard%5D) 2 [Joust](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoust%5D) 
-
-##### Rare (4)
-
-1 [Acclaimed Contender](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcclaimed%5D+%5BContender%5D) 1 [Giant Killer](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BKiller%5D) 2 [Rowan's Stalwarts](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRowan%5D+%5BStalwarts%5D) 
-
-##### Mythic (1)
-
-1 [Rowan, Fearless Sparkmage](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRowan,%5D+%5BFearless%5D+%5BSparkmage%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Youthful+Knight)
-
-[Deal Another Hand](https://web.archive.org/web/20190918000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garrison+Griffin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Joust)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wind-Scarred+Crag)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Venerable+Knight)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Youthful Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Rowan, Fearless Sparkmage";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Acclaimed Contender";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Killer";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rowan's Stalwarts";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ardenvale Tactician";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Knight of the Keep";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Prized Griffin";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Venerable Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rimrock Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Weaselback Redcap";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Inspiring Veteran";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Garrison Griffin";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rowan's Battleguard";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wind-Scarred Crag";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Joust";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Scorching Dragonfire";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Weapon Rack";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="rowan_fearless_sparkmage">
+<h2>Rowan, Fearless Sparkmage</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRowan,%5D+%5BFearless%5D+%5BSparkmage%5D">Rowan, Fearless Sparkmage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYouthful%5D+%5BKnight%5D">Youthful Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcclaimed%5D+%5BContender%5D">Acclaimed Contender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BKiller%5D">Giant Killer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRowan%5D+%5BStalwarts%5D">Rowan's Stalwarts</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdenvale%5D+%5BTactician%5D">Ardenvale Tactician</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BKeep%5D">Knight of the Keep</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BGriffin%5D">Prized Griffin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerable%5D+%5BKnight%5D">Venerable Knight</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimrock%5D+%5BKnight%5D">Rimrock Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaselback%5D+%5BRedcap%5D">Weaselback Redcap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVeteran%5D">Inspiring Veteran</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarrison%5D+%5BGriffin%5D">Garrison Griffin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRowan%5D+%5BBattleguard%5D">Rowan's Battleguard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoust%5D">Joust</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorching%5D+%5BDragonfire%5D">Scorching Dragonfire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeapon%5D+%5BRack%5D">Weapon Rack</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind-Scarred%5D+%5BCrag%5D">Wind-Scarred Crag</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Oko, the Trickster](https://media.wizards.com/2019/eld/en_Odkaq1Caek.png)![Oko's Accomplices](https://media.wizards.com/2019/eld/en_Yqx1ZbbChf.png)
 
 ![Bramblefort Fink](https://media.wizards.com/2019/eld/en_WDeflWVsA8.png)![Oko's Hospitality](https://media.wizards.com/2019/eld/en_tPcS3sHTCC.png)![Thornwood Falls](https://media.wizards.com/2019/eld/en_PGGRJvUwbN.png)
 
-#### Oko, the Trickster
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Oko, the Trickster](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko,%5D+%5Bthe%5D+%5BTrickster%5D) 
-
-##### Creature (24)
-
-1 [Wildborn Preserver](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildborn%5D+%5BPreserver%5D) 2 [Faerie Vandal](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BVandal%5D) 2 [Mistford River Turtle](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistford%5D+%5BRiver%5D+%5BTurtle%5D) 3 [Tome Raider](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTome%5D+%5BRaider%5D) 3 [Garenbrig Carver](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarenbrig%5D+%5BCarver%5D) 2 [Keeper of Fables](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeeper%5D+%5Bof%5D+%5BFables%5D) 1 [Tuinvale Treefolk](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTuinvale%5D+%5BTreefolk%5D) 3 [Maraleaf Pixie](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaraleaf%5D+%5BPixie%5D) 4 [Oko's Accomplices](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko%5D+%5BAccomplices%5D) 3 [Bramblefort Fink](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblefort%5D+%5BFink%5D) 
-
-##### Sorcery (1)
-
-1 [Beanstalk Giant](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeanstalk%5D+%5BGiant%5D) 
-
-##### Instant (3)
-
-2 [Oko's Hospitality](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko%5D+%5BHospitality%5D) 1 [Return of the Wildspeaker](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bof%5D+%5Bthe%5D+%5BWildspeaker%5D) 
-
-##### Enchantment (6)
-
-3 [Charmed Sleep](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmed%5D+%5BSleep%5D) 3 [Frogify](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogify%5D) 
-
-##### Land (25)
-
-4 [Thornwood Falls](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwood%5D+%5BFalls%5D) 10 [Island](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Forest](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Blue (17)
-
-2 [Faerie Vandal](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BVandal%5D) 2 [Mistford River Turtle](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistford%5D+%5BRiver%5D+%5BTurtle%5D) 3 [Tome Raider](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTome%5D+%5BRaider%5D) 4 [Oko's Accomplices](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko%5D+%5BAccomplices%5D) 3 [Charmed Sleep](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmed%5D+%5BSleep%5D) 3 [Frogify](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogify%5D) 
-
-##### Green (12)
-
-1 [Wildborn Preserver](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildborn%5D+%5BPreserver%5D) 1 [Return of the Wildspeaker](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bof%5D+%5Bthe%5D+%5BWildspeaker%5D) 1 [Beanstalk Giant](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeanstalk%5D+%5BGiant%5D) 3 [Garenbrig Carver](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarenbrig%5D+%5BCarver%5D) 2 [Keeper of Fables](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeeper%5D+%5Bof%5D+%5BFables%5D) 1 [Tuinvale Treefolk](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTuinvale%5D+%5BTreefolk%5D) 3 [Bramblefort Fink](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblefort%5D+%5BFink%5D) 
-
-##### Multi colored (6)
-
-1 [Oko, the Trickster](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko,%5D+%5Bthe%5D+%5BTrickster%5D) 2 [Oko's Hospitality](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko%5D+%5BHospitality%5D) 3 [Maraleaf Pixie](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaraleaf%5D+%5BPixie%5D) 
-
-##### Colorless (25)
-
-4 [Thornwood Falls](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwood%5D+%5BFalls%5D) 10 [Island](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Forest](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 2 (12)
-
-1 [Wildborn Preserver](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildborn%5D+%5BPreserver%5D) 2 [Faerie Vandal](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BVandal%5D) 3 [Maraleaf Pixie](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaraleaf%5D+%5BPixie%5D) 3 [Bramblefort Fink](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblefort%5D+%5BFink%5D) 3 [Frogify](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogify%5D) 
-
-##### 3 (11)
-
-3 [Tome Raider](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTome%5D+%5BRaider%5D) 1 [Beanstalk Giant](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeanstalk%5D+%5BGiant%5D) 4 [Oko's Accomplices](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko%5D+%5BAccomplices%5D) 3 [Charmed Sleep](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmed%5D+%5BSleep%5D) 
-
-##### 4 (5)
-
-2 [Mistford River Turtle](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistford%5D+%5BRiver%5D+%5BTurtle%5D) 3 [Garenbrig Carver](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarenbrig%5D+%5BCarver%5D) 
-
-##### 5 (5)
-
-2 [Oko's Hospitality](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko%5D+%5BHospitality%5D) 1 [Return of the Wildspeaker](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bof%5D+%5Bthe%5D+%5BWildspeaker%5D) 2 [Keeper of Fables](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeeper%5D+%5Bof%5D+%5BFables%5D) 
-
-##### 6 (2)
-
-1 [Oko, the Trickster](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko,%5D+%5Bthe%5D+%5BTrickster%5D) 1 [Tuinvale Treefolk](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTuinvale%5D+%5BTreefolk%5D) 
-
-35 Cards 
-
-##### Common (41)
-
-4 [Thornwood Falls](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwood%5D+%5BFalls%5D) 2 [Mistford River Turtle](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistford%5D+%5BRiver%5D+%5BTurtle%5D) 3 [Tome Raider](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTome%5D+%5BRaider%5D) 3 [Garenbrig Carver](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarenbrig%5D+%5BCarver%5D) 1 [Tuinvale Treefolk](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTuinvale%5D+%5BTreefolk%5D) 4 [Oko's Accomplices](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko%5D+%5BAccomplices%5D) 10 [Island](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Forest](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Charmed Sleep](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmed%5D+%5BSleep%5D) 
-
-##### Uncommon (14)
-
-2 [Faerie Vandal](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BVandal%5D) 1 [Beanstalk Giant](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeanstalk%5D+%5BGiant%5D) 2 [Keeper of Fables](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeeper%5D+%5Bof%5D+%5BFables%5D) 3 [Maraleaf Pixie](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaraleaf%5D+%5BPixie%5D) 3 [Bramblefort Fink](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblefort%5D+%5BFink%5D) 3 [Frogify](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogify%5D) 
-
-##### Rare (4)
-
-2 [Oko's Hospitality](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko%5D+%5BHospitality%5D) 1 [Wildborn Preserver](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildborn%5D+%5BPreserver%5D) 1 [Return of the Wildspeaker](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bof%5D+%5Bthe%5D+%5BWildspeaker%5D) 
-
-##### Mythic (1)
-
-1 [Oko, the Trickster](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko,%5D+%5Bthe%5D+%5BTrickster%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thornwood+Falls)
-
-[Deal Another Hand](https://web.archive.org/web/20190918000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistford+River+Turtle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frogify)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oko%27s+Hospitality)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maraleaf+Pixie)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Thornwood Falls";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Oko, the Trickster";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oko's Hospitality";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Wildborn Preserver";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Return of the Wildspeaker";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Faerie Vandal";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Mistford River Turtle";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tome Raider";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Beanstalk Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Garenbrig Carver";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Keeper of Fables";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tuinvale Treefolk";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Maraleaf Pixie";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oko's Accomplices";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bramblefort Fink";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Charmed Sleep";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Frogify";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="oko_the_trickster">
+<h2>Oko, the Trickster</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko,%5D+%5Bthe%5D+%5BTrickster%5D">Oko, the Trickster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildborn%5D+%5BPreserver%5D">Wildborn Preserver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BVandal%5D">Faerie Vandal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistford%5D+%5BRiver%5D+%5BTurtle%5D">Mistford River Turtle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTome%5D+%5BRaider%5D">Tome Raider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarenbrig%5D+%5BCarver%5D">Garenbrig Carver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeeper%5D+%5Bof%5D+%5BFables%5D">Keeper of Fables</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTuinvale%5D+%5BTreefolk%5D">Tuinvale Treefolk</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaraleaf%5D+%5BPixie%5D">Maraleaf Pixie</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko%5D+%5BAccomplices%5D">Oko's Accomplices</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblefort%5D+%5BFink%5D">Bramblefort Fink</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeanstalk%5D+%5BGiant%5D">Beanstalk Giant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko%5D+%5BHospitality%5D">Oko's Hospitality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bof%5D+%5Bthe%5D+%5BWildspeaker%5D">Return of the Wildspeaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmed%5D+%5BSleep%5D">Charmed Sleep</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogify%5D">Frogify</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwood%5D+%5BFalls%5D">Thornwood Falls</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

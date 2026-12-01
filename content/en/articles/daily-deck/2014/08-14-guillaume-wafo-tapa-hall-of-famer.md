@@ -64,116 +64,86 @@ If you enjoy playing games that last until turn thirty, you would do well to stu
 
 At the 2010 World Championships in Chiba, Japan, Guillaume's strategy was in full force. Based on the power of [Jace, the Mind Sculptor](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) and [Grave Titan](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan), Blue-Black Control was one of the strongest decks and nearly every player built their decks to combat the powerful control deck. Guillaume knew this, and adjusted his deck to have answers to any possible situation. [Spreading Seas](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) and [Tectonic Edge](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge) helped keep opposing mana bases, including powerful lands such as [Creeping Tar Pit](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Tar+Pit), in check. [Duress](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) allowed Guillaume to preempt opposing Jaces, while [Memoricide](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memoricide) took the Titans out of opposing decks. Guillaume made the finals of the World Championships, only losing to his friend Guillaume Matignon playing a nearly identical decklist as Guillaume Wafo-Tapa's.
 
-#### Guillaume Wafo-Tapa's Blue-Black Control
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140814000000/http://magic.wizards.com/en/decklist/deck-list-c94dc8f511a7a469e37428e846d5b22e.txt?n=Guillaume%20Wafo-Tapa%27s%20Blue-Black%20Control)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Planeswalker (6)
-
-2 [Jace Beleren](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%2BBeleren)4 [Jace, the Mind Sculptor](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2Bthe%2BMind%2BSculptor)
-
-##### Creature (5)
-
-2 [Sea Gate Oracle](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sea%2BGate%2BOracle)3 [Grave Titan](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grave%2BTitan)
-
-##### Sorcery (8)
-
-4 [Preordain](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain)2 [Duress](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duress)2 [Inquisition of Kozilek](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek)
-
-##### Instant (9)
-
-4 [Mana Leak](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BLeak)1 [Stoic Rebuttal](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stoic%2BRebuttal)2 [Doom Blade](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade)2 [Consume the Meek](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Consume%2Bthe%2BMeek)
-
-##### Artifact (2)
-
-2 [Ratchet Bomb](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ratchet%2BBomb)
-
-##### Enchantment (4)
-
-4 [Spreading Seas](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spreading%2BSeas)
-
-##### Land (26)
-
-4 [Creeping Tar Pit](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Creeping%2BTar%2BPit)4 [Drowned Catacomb](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drowned%2BCatacomb)4 [Darkslick Shores](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Darkslick%2BShores)4 [Tectonic Edge](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tectonic%2BEdge)5 [Island](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)1 [Misty Rainforest](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest)3 [Swamp](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)1 [Verdant Catacombs](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Stoic Rebuttal](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stoic%2BRebuttal)1 [Jace Beleren](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%2BBeleren)1 [Duress](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duress)1 [Inquisition of Kozilek](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek)1 [Ratchet Bomb](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ratchet%2BBomb)1 [Doom Blade](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade)3 [Memoricide](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Memoricide)1 [Sorin Markov](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sorin%2BMarkov)3 [Disfigure](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disfigure)2 [Flashfreeze](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flashfreeze)
-
-##### Blue (25)
-
-2 [Sea Gate Oracle](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sea%2BGate%2BOracle)4 [Preordain](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain)4 [Spreading Seas](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spreading%2BSeas)4 [Mana Leak](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BLeak)2 [Stoic Rebuttal](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stoic%2BRebuttal)3 [Jace Beleren](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%2BBeleren)4 [Jace, the Mind Sculptor](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2Bthe%2BMind%2BSculptor)2 [Flashfreeze](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flashfreeze)
-
-##### Black (21)
-
-3 [Grave Titan](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grave%2BTitan)3 [Duress](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duress)3 [Inquisition of Kozilek](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek)3 [Doom Blade](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade)2 [Consume the Meek](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Consume%2Bthe%2BMeek)3 [Memoricide](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Memoricide)1 [Sorin Markov](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sorin%2BMarkov)3 [Disfigure](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disfigure)
-
-##### Colorless (29)
-
-4 [Creeping Tar Pit](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Creeping%2BTar%2BPit)4 [Drowned Catacomb](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drowned%2BCatacomb)4 [Darkslick Shores](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Darkslick%2BShores)4 [Tectonic Edge](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tectonic%2BEdge)5 [Island](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)1 [Misty Rainforest](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest)3 [Swamp](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)1 [Verdant Catacombs](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)3 [Ratchet Bomb](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ratchet%2BBomb)
-
-75 Cards
-
-##### 1 (13)
-
-4 [Preordain](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain)3 [Duress](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duress)3 [Inquisition of Kozilek](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek)3 [Disfigure](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disfigure)
-
-##### 2 (16)
-
-4 [Spreading Seas](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spreading%2BSeas)4 [Mana Leak](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BLeak)3 [Ratchet Bomb](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ratchet%2BBomb)3 [Doom Blade](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade)2 [Flashfreeze](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flashfreeze)
-
-##### 3 (7)
-
-2 [Sea Gate Oracle](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sea%2BGate%2BOracle)2 [Stoic Rebuttal](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stoic%2BRebuttal)3 [Jace Beleren](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%2BBeleren)
-
-##### 4 (7)
-
-4 [Jace, the Mind Sculptor](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2Bthe%2BMind%2BSculptor)3 [Memoricide](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Memoricide)
-
-##### 5 (2)
-
-2 [Consume the Meek](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Consume%2Bthe%2BMeek)
-
-##### 6 (4)
-
-3 [Grave Titan](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grave%2BTitan)1 [Sorin Markov](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sorin%2BMarkov)
-
-49 Cards
-
-##### Common (30)
-
-5 [Island](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)3 [Swamp](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)2 [Sea Gate Oracle](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sea%2BGate%2BOracle)4 [Preordain](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain)4 [Spreading Seas](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spreading%2BSeas)4 [Mana Leak](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BLeak)2 [Stoic Rebuttal](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stoic%2BRebuttal)3 [Duress](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duress)3 [Disfigure](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disfigure)
-
-##### Uncommon (12)
-
-4 [Tectonic Edge](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tectonic%2BEdge)3 [Inquisition of Kozilek](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek)3 [Doom Blade](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade)2 [Flashfreeze](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flashfreeze)
-
-##### Rare (22)
-
-4 [Creeping Tar Pit](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Creeping%2BTar%2BPit)4 [Drowned Catacomb](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drowned%2BCatacomb)4 [Darkslick Shores](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Darkslick%2BShores)1 [Misty Rainforest](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest)1 [Verdant Catacombs](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)3 [Ratchet Bomb](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ratchet%2BBomb)2 [Consume the Meek](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Consume%2Bthe%2BMeek)3 [Memoricide](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Memoricide)
-
-##### Mythic (11)
-
-3 [Grave Titan](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grave%2BTitan)3 [Jace Beleren](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%2BBeleren)4 [Jace, the Mind Sculptor](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2Bthe%2BMind%2BSculptor)1 [Sorin Markov](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sorin%2BMarkov)
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Creeping+Tar+Pit)
-
-[Deal Another Hand](https://web.archive.org/web/20140814000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace+Beleren)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tectonic+Edge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consume+the+Meek)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
+<section class="archive-deck" data-deck id="guillaume_wafo-tapas_blue-black_control">
+<h2>Guillaume Wafo-Tapa's Blue-Black Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Jace%2BBeleren">Jace Beleren</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Jace%252C%2Bthe%2BMind%2BSculptor">Jace, the Mind Sculptor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sea%2BGate%2BOracle">Sea Gate Oracle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Grave%2BTitan">Grave Titan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Preordain">Preordain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Duress">Duress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Inquisition%2Bof%2BKozilek">Inquisition of Kozilek</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BLeak">Mana Leak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stoic%2BRebuttal">Stoic Rebuttal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Doom%2BBlade">Doom Blade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Consume%2Bthe%2BMeek">Consume the Meek</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ratchet%2BBomb">Ratchet Bomb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spreading%2BSeas">Spreading Seas</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Creeping%2BTar%2BPit">Creeping Tar Pit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Drowned%2BCatacomb">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Darkslick%2BShores">Darkslick Shores</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tectonic%2BEdge">Tectonic Edge</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Misty%2BRainforest">Misty Rainforest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Verdant%2BCatacombs">Verdant Catacombs</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stoic%2BRebuttal">Stoic Rebuttal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Jace%2BBeleren">Jace Beleren</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Duress">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Inquisition%2Bof%2BKozilek">Inquisition of Kozilek</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ratchet%2BBomb">Ratchet Bomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Doom%2BBlade">Doom Blade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Memoricide">Memoricide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sorin%2BMarkov">Sorin Markov</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Disfigure">Disfigure</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Flashfreeze">Flashfreeze</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

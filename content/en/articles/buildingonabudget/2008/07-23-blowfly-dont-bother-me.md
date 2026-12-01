@@ -99,113 +99,66 @@ My hope was that in a deck with lots of -1/-1 effects I’d be able to keep crea
 
 I went through all the options available and ended up settling on a theme of using cards that create or start with -1/-1 counters, plus some tries at ways to take advantage of that theme. Even after trying to narrow the focus down I still had a lot of options so I threw the following first-draft together to see what worked and what didn’t. 
 
-#### Blowfly, Don't Bother Me, Version 1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Dusk Urchins](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BUrchins%5D) 4 [Wall of Roots](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 1 [Kulrath Knight](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKulrath%5D+%5BKnight%5D) 2 [Chainbreaker](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainbreaker%5D) 1 [Grim Poppet](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 1 [Grief Tyrant](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrief%5D+%5BTyrant%5D) 2 [Murderous Redcap](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 1 [Witherscale Wurm](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitherscale%5D+%5BWurm%5D) 
-
-##### Sorcery (9)
-
-3 [Incremental Blight](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncremental%5D+%5BBlight%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 2 [Scarscale Ritual](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarscale%5D+%5BRitual%5D) 
-
-##### Instant (3)
-
-3 [Fate Transfer](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFate%5D+%5BTransfer%5D) 
-
-##### Artifact (3)
-
-3 [Serrated Arrows](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### Enchantment (7)
-
-3 [Flourishing Defenses](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 4 [Blowfly Infestation](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 
-
-##### Land (22)
-
-5 [Swamp](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Treetop Village](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 8 [Forest](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Pendelhaven](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### Black (11)
-
-4 [Dusk Urchins](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BUrchins%5D) 3 [Incremental Blight](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncremental%5D+%5BBlight%5D) 4 [Blowfly Infestation](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 
-
-##### Green (12)
-
-4 [Wall of Roots](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 1 [Witherscale Wurm](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitherscale%5D+%5BWurm%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 3 [Flourishing Defenses](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 
-
-##### Multi colored (9)
-
-1 [Kulrath Knight](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKulrath%5D+%5BKnight%5D) 1 [Grief Tyrant](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrief%5D+%5BTyrant%5D) 2 [Murderous Redcap](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 3 [Fate Transfer](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFate%5D+%5BTransfer%5D) 2 [Scarscale Ritual](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarscale%5D+%5BRitual%5D) 
-
-##### Colorless (28)
-
-5 [Swamp](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Treetop Village](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 8 [Forest](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Pendelhaven](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 2 [Chainbreaker](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainbreaker%5D) 1 [Grim Poppet](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 3 [Serrated Arrows](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-60 Cards 
-
-##### 2 (11)
-
-4 [Wall of Roots](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 2 [Chainbreaker](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainbreaker%5D) 3 [Fate Transfer](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFate%5D+%5BTransfer%5D) 2 [Scarscale Ritual](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarscale%5D+%5BRitual%5D) 
-
-##### 3 (12)
-
-4 [Dusk Urchins](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BUrchins%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 4 [Blowfly Infestation](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 
-
-##### 4 (5)
-
-2 [Murderous Redcap](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 3 [Serrated Arrows](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### 5 (7)
-
-1 [Kulrath Knight](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKulrath%5D+%5BKnight%5D) 3 [Incremental Blight](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncremental%5D+%5BBlight%5D) 3 [Flourishing Defenses](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 
-
-##### 6 (2)
-
-1 [Grief Tyrant](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrief%5D+%5BTyrant%5D) 1 [Witherscale Wurm](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitherscale%5D+%5BWurm%5D) 
-
-##### 7 (1)
-
-1 [Grim Poppet](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 
-
-38 Cards 
-
-##### Common (35)
-
-5 [Swamp](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Forest](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Wall of Roots](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 2 [Chainbreaker](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainbreaker%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 3 [Serrated Arrows](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 3 [Fate Transfer](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFate%5D+%5BTransfer%5D) 2 [Scarscale Ritual](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarscale%5D+%5BRitual%5D) 
-
-##### Uncommon (18)
-
-4 [Treetop Village](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 1 [Kulrath Knight](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKulrath%5D+%5BKnight%5D) 1 [Grief Tyrant](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrief%5D+%5BTyrant%5D) 2 [Murderous Redcap](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 3 [Incremental Blight](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncremental%5D+%5BBlight%5D) 3 [Flourishing Defenses](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 4 [Blowfly Infestation](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 
-
-##### Rare (7)
-
-1 [Pendelhaven](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Dusk Urchins](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BUrchins%5D) 1 [Grim Poppet](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 1 [Witherscale Wurm](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitherscale%5D+%5BWurm%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20080723000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flourishing+Defenses)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chainbreaker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scarscale+Ritual)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Roots)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Treetop Village";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dusk Urchins";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Roots";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kulrath Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Chainbreaker";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Grim Poppet";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Grief Tyrant";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Murderous Redcap";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Witherscale Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Incremental Blight";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Search for Tomorrow";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serrated Arrows";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Fate Transfer";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Flourishing Defenses";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Blowfly Infestation";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Scarscale Ritual";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="blowfly_dont_bother_me_version_">
+<h2>Blowfly, Don't Bother Me, Version 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BUrchins%5D">Dusk Urchins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D">Wall of Roots</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKulrath%5D+%5BKnight%5D">Kulrath Knight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainbreaker%5D">Chainbreaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D">Grim Poppet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrief%5D+%5BTyrant%5D">Grief Tyrant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D">Murderous Redcap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitherscale%5D+%5BWurm%5D">Witherscale Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncremental%5D+%5BBlight%5D">Incremental Blight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D">Search for Tomorrow</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarscale%5D+%5BRitual%5D">Scarscale Ritual</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFate%5D+%5BTransfer%5D">Fate Transfer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D">Serrated Arrows</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D">Flourishing Defenses</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D">Blowfly Infestation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D">Treetop Village</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 With so many five-drops (and higher), I knew I’d want plenty of mana. In the end I decided to go with 22 land plus 8 cheap accelerators for a total of 30 mana sources. [Fate Transfer](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fate+Transfer) was a card I’d always been interested in but never found a home for, and it looked like lots of fun in this deck. After checking to make sure [Dusk Urchins](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dusk+Urchins) were relatively easy to acquire, I added those as well in order to give the deck some card drawing while also pushing the -1/-1 theme. Finally, because I was worried the [Infest](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest)ations might just lead to the whole world getting blown up repeatedly, I decided to add a couple [Treetop Village](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)s to give some staying power if the board got too hostile for regular creatures. With four Expanses I didn’t want to go too crazy on “comes into play tapped” lands, though, particularly since the Villages aren’t as easy to get as some of the other cards in the deck. 
 
@@ -289,113 +242,61 @@ Other cards I was initially wrong on: with one dramatic exception, [Incremental 
 
 Lastly, the deck’s curve means I need even more mana than I originally thought (even with all that acceleration), and the [Treetop Village](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)s aren’t working out well enough to make up for coming into play tapped in a deck that already has four [Terramorphic Expanse](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse). Time to focus the engine and trust in that to get the job done. 
 
-#### Blowfly, Don't Bother Me, Version 2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Witherscale Wurm](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitherscale%5D+%5BWurm%5D) 2 [Grim Poppet](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 4 [Wall of Roots](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 4 [Dusk Urchins](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BUrchins%5D) 3 [Kulrath Knight](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKulrath%5D+%5BKnight%5D) 3 [Chainbreaker](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainbreaker%5D) 
-
-##### Sorcery (4)
-
-4 [Search for Tomorrow](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 
-
-##### Instant (4)
-
-4 [Fate Transfer](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFate%5D+%5BTransfer%5D) 
-
-##### Artifact (4)
-
-4 [Serrated Arrows](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### Enchantment (7)
-
-3 [Flourishing Defenses](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 4 [Blowfly Infestation](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 
-
-##### Land (24)
-
-7 [Swamp](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 12 [Forest](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Pendelhaven](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### Black (8)
-
-4 [Dusk Urchins](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BUrchins%5D) 4 [Blowfly Infestation](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 
-
-##### Green (12)
-
-1 [Witherscale Wurm](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitherscale%5D+%5BWurm%5D) 4 [Wall of Roots](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 3 [Flourishing Defenses](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 
-
-##### Multi colored (7)
-
-3 [Kulrath Knight](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKulrath%5D+%5BKnight%5D) 4 [Fate Transfer](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFate%5D+%5BTransfer%5D) 
-
-##### Colorless (33)
-
-7 [Swamp](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 12 [Forest](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Pendelhaven](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 2 [Grim Poppet](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 3 [Chainbreaker](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainbreaker%5D) 4 [Serrated Arrows](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-60 Cards 
-
-##### 2 (11)
-
-4 [Wall of Roots](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 3 [Chainbreaker](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainbreaker%5D) 4 [Fate Transfer](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFate%5D+%5BTransfer%5D) 
-
-##### 3 (12)
-
-4 [Dusk Urchins](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BUrchins%5D) 4 [Blowfly Infestation](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 
-
-##### 4 (4)
-
-4 [Serrated Arrows](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### 5 (6)
-
-3 [Kulrath Knight](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKulrath%5D+%5BKnight%5D) 3 [Flourishing Defenses](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 
-
-##### 6 (1)
-
-1 [Witherscale Wurm](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitherscale%5D+%5BWurm%5D) 
-
-##### 7 (2)
-
-2 [Grim Poppet](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 
-
-36 Cards 
-
-##### Common (42)
-
-7 [Swamp](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 12 [Forest](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Wall of Roots](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 3 [Chainbreaker](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainbreaker%5D) 4 [Fate Transfer](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFate%5D+%5BTransfer%5D) 4 [Serrated Arrows](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 
-
-##### Uncommon (10)
-
-3 [Kulrath Knight](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKulrath%5D+%5BKnight%5D) 3 [Flourishing Defenses](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 4 [Blowfly Infestation](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 
-
-##### Rare (8)
-
-1 [Pendelhaven](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 1 [Witherscale Wurm](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitherscale%5D+%5BWurm%5D) 2 [Grim Poppet](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 4 [Dusk Urchins](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BUrchins%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20080723000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serrated+Arrows)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chainbreaker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blowfly+Infestation)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Witherscale Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Grim Poppet";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Roots";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dusk Urchins";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kulrath Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Chainbreaker";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Fate Transfer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serrated Arrows";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Flourishing Defenses";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Blowfly Infestation";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Search for Tomorrow";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="blowfly_dont_bother_me_version_">
+<h2>Blowfly, Don't Bother Me, Version 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitherscale%5D+%5BWurm%5D">Witherscale Wurm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D">Grim Poppet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D">Wall of Roots</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BUrchins%5D">Dusk Urchins</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKulrath%5D+%5BKnight%5D">Kulrath Knight</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainbreaker%5D">Chainbreaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D">Search for Tomorrow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFate%5D+%5BTransfer%5D">Fate Transfer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D">Serrated Arrows</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D">Flourishing Defenses</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D">Blowfly Infestation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Other things to watch: the Blowfly engine often leads to situations where the board can just [Wrath of God](https://web.archive.org/web/20080723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wrath%2Bof%2BGod) itself, sometimes at bad times if my opponent has the right answer at the right time. Related but more positive, there are often opportunities for arbitrarily large loops with this version, particularly once Blowfly and [Flourishing Defenses](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flourishing+Defenses) are in play together or once multiples start firing. Currently I have some ways to go nuts with this, but nothing that benefits specifically from being able to create an arbitrarily large number of creatures that immediately die. So, either for this deck down the road or a different version, it’s worth keeping in mind things like [Essence Warden](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Warden) so I can go huge on life, or perhaps a combo based on graveyard triggers. 
 
@@ -465,105 +366,57 @@ Starting with a wacky theme like this it’s easy to go way overboard with the f
 
 At this point I’m happy with the deck. I’m sure there’s more tuning that can be done but for the casual room this one’s plenty good enough for me, and I go on to play lots more games with this configuration. Along the way, though, I keep thinking about other temptations. What if I threw caution to the wind and added in a bunch of infinite combos? After some quick looks through Gatherer I settle on the following wackier list that abandons the [Fate Transfer](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fate+Transfer) tricks in favor of various ways to go arbitrarily large. Time for one last go-round before packing it in:
 
-#### Blowfly Combo
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Essence Warden](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BWarden%5D) 2 [Chainbreaker](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainbreaker%5D) 4 [Dusk Urchins](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BUrchins%5D) 4 [Farhaven Elf](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarhaven%5D+%5BElf%5D) 1 [Herd Gnarr](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerd%5D+%5BGnarr%5D) 3 [Grim Poppet](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 4 [Devoted Druid](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 
-
-##### Sorcery (1)
-
-1 [Bitter Ordeal](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBitter%5D+%5BOrdeal%5D) 
-
-##### Artifact (4)
-
-4 [Serrated Arrows](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### Enchantment (9)
-
-1 [Fallen Ideal](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BIdeal%5D) 4 [Blowfly Infestation](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 4 [Flourishing Defenses](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 
-
-##### Land (24)
-
-7 [Swamp](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Pendelhaven](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 12 [Forest](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Black (10)
-
-4 [Dusk Urchins](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BUrchins%5D) 1 [Bitter Ordeal](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBitter%5D+%5BOrdeal%5D) 1 [Fallen Ideal](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BIdeal%5D) 4 [Blowfly Infestation](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 
-
-##### Green (17)
-
-4 [Essence Warden](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BWarden%5D) 4 [Farhaven Elf](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarhaven%5D+%5BElf%5D) 1 [Herd Gnarr](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerd%5D+%5BGnarr%5D) 4 [Devoted Druid](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Flourishing Defenses](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 
-
-##### Colorless (33)
-
-7 [Swamp](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Pendelhaven](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 12 [Forest](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Chainbreaker](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainbreaker%5D) 3 [Grim Poppet](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 4 [Serrated Arrows](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Essence Warden](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BWarden%5D) 
-
-##### 2 (6)
-
-2 [Chainbreaker](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainbreaker%5D) 4 [Devoted Druid](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 
-
-##### 3 (14)
-
-4 [Dusk Urchins](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BUrchins%5D) 4 [Farhaven Elf](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarhaven%5D+%5BElf%5D) 1 [Bitter Ordeal](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBitter%5D+%5BOrdeal%5D) 1 [Fallen Ideal](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BIdeal%5D) 4 [Blowfly Infestation](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 
-
-##### 4 (5)
-
-1 [Herd Gnarr](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerd%5D+%5BGnarr%5D) 4 [Serrated Arrows](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### 5 (4)
-
-4 [Flourishing Defenses](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 
-
-##### 7 (3)
-
-3 [Grim Poppet](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 
-
-36 Cards 
-
-##### Common (42)
-
-7 [Swamp](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 12 [Forest](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Essence Warden](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BWarden%5D) 2 [Chainbreaker](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainbreaker%5D) 4 [Farhaven Elf](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarhaven%5D+%5BElf%5D) 1 [Herd Gnarr](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerd%5D+%5BGnarr%5D) 4 [Devoted Druid](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Serrated Arrows](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### Uncommon (9)
-
-1 [Fallen Ideal](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BIdeal%5D) 4 [Blowfly Infestation](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 4 [Flourishing Defenses](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D) 
-
-##### Rare (9)
-
-1 [Pendelhaven](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Dusk Urchins](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BUrchins%5D) 3 [Grim Poppet](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D) 1 [Bitter Ordeal](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBitter%5D+%5BOrdeal%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20080723000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chainbreaker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flourishing+Defenses)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Essence Warden";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Chainbreaker";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dusk Urchins";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Farhaven Elf";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Herd Gnarr";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Grim Poppet";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Devoted Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Bitter Ordeal";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fallen Ideal";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Blowfly Infestation";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serrated Arrows";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Flourishing Defenses";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="blowfly_combo">
+<h2>Blowfly Combo</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BWarden%5D">Essence Warden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainbreaker%5D">Chainbreaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BUrchins%5D">Dusk Urchins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarhaven%5D+%5BElf%5D">Farhaven Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerd%5D+%5BGnarr%5D">Herd Gnarr</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BPoppet%5D">Grim Poppet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D">Devoted Druid</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBitter%5D+%5BOrdeal%5D">Bitter Ordeal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D">Serrated Arrows</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BIdeal%5D">Fallen Ideal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D">Blowfly Infestation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlourishing%5D+%5BDefenses%5D">Flourishing Defenses</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 For my final final game, I find myself against a blue-black deck with a lot of the [Fate Transfer](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fate+Transfer) stuff from my earlier deck! The game goes into a huge battle of exhaustion, and suddenly it’s *me* that’s locked under [Kulrath Knight](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kulrath+Knight), and that thing’s even better when everything *already* comes into play with counters! Thanks to the combo engine I know I’m still in it though, if only barely. [Essence Warden](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Warden) is doing a great job keeping me afloat as I continue to take damage only slightly faster than I’m gaining life. With [Essence Warden](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Warden), [Dusk Urchins](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dusk+Urchins), and the [Blowfly Infestation](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blowfly+Infestation) / [Flourishing Defenses](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flourishing+Defenses) combo, I’m ready to go off, but the [Kulrath Knight](https://web.archive.org/web/20080723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kulrath+Knight) is keeping my Urchins from attacking since it has a counter on it already. 
 

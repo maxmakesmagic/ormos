@@ -169,211 +169,137 @@ Si hay que destacar a alguien por su actuación en el draft, no cabe duda de que
 
  
 
-#### Julio Martín
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-2 [Roc Egg](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Wild Griffin](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGriffin%5D) 1 [Cloud Crusader](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BCrusader%5D) 2 [Assault Griffin](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BGriffin%5D) 1 [Blinding Mage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 3 [Stormfront Pegasus](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 1 [Wall of Frost](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 1 [Harbor Serpent](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarbor%5D+%5BSerpent%5D) 1 [Water Servant](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWater%5D+%5BServant%5D) 
-
-##### Sorcery (5)
-
-1 [Day of Judgment](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 3 [Foresee](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 1 [Sleep](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 
-
-##### Instant (3)
-
-1 [Safe Passage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 1 [Diminish](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiminish%5D) 1 [Negate](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Enchantment (2)
-
-1 [Pacifism](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Ice Cage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 
-
-##### Land (17)
-
-9 [Island](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Plains](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### Sideboard (4)
-
-1 [Inspired Charge](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspired%5D+%5BCharge%5D) 1 [Flashfreeze](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfreeze%5D) 1 [Azure Drake](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzure%5D+%5BDrake%5D) 1 [Merfolk Sovereign](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BSovereign%5D) 
-
-##### White (14)
-
-2 [Roc Egg](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Wild Griffin](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGriffin%5D) 1 [Cloud Crusader](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BCrusader%5D) 2 [Assault Griffin](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BGriffin%5D) 1 [Blinding Mage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 3 [Stormfront Pegasus](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 1 [Day of Judgment](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 1 [Pacifism](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Safe Passage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 1 [Inspired Charge](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspired%5D+%5BCharge%5D) 
-
-##### Blue (13)
-
-1 [Wall of Frost](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 1 [Harbor Serpent](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarbor%5D+%5BSerpent%5D) 1 [Water Servant](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWater%5D+%5BServant%5D) 3 [Foresee](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 1 [Diminish](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiminish%5D) 1 [Sleep](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 1 [Ice Cage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 1 [Negate](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Flashfreeze](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfreeze%5D) 1 [Azure Drake](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzure%5D+%5BDrake%5D) 1 [Merfolk Sovereign](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BSovereign%5D) 
-
-##### Colorless (17)
-
-9 [Island](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Plains](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-44 Cards 
-
-##### 1 (1)
-
-1 [Diminish](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiminish%5D) 
-
-##### 2 (8)
-
-1 [Blinding Mage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 3 [Stormfront Pegasus](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 1 [Pacifism](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Ice Cage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 1 [Negate](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Flashfreeze](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfreeze%5D) 
-
-##### 3 (6)
-
-2 [Roc Egg](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Wild Griffin](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGriffin%5D) 1 [Wall of Frost](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 1 [Safe Passage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 1 [Merfolk Sovereign](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BSovereign%5D) 
-
-##### 4 (11)
-
-1 [Cloud Crusader](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BCrusader%5D) 2 [Assault Griffin](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BGriffin%5D) 1 [Water Servant](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWater%5D+%5BServant%5D) 1 [Day of Judgment](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 3 [Foresee](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 1 [Sleep](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 1 [Inspired Charge](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspired%5D+%5BCharge%5D) 1 [Azure Drake](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzure%5D+%5BDrake%5D) 
-
-##### 6 (1)
-
-1 [Harbor Serpent](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarbor%5D+%5BSerpent%5D) 
-
-27 Cards 
-
-##### Common (35)
-
-9 [Island](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Plains](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Wild Griffin](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGriffin%5D) 1 [Cloud Crusader](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BCrusader%5D) 2 [Assault Griffin](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BGriffin%5D) 1 [Blinding Mage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 3 [Stormfront Pegasus](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 1 [Harbor Serpent](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarbor%5D+%5BSerpent%5D) 1 [Pacifism](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Safe Passage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 3 [Foresee](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 1 [Diminish](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiminish%5D) 1 [Ice Cage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D) 1 [Inspired Charge](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspired%5D+%5BCharge%5D) 1 [Azure Drake](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzure%5D+%5BDrake%5D) 
-
-##### Uncommon (7)
-
-2 [Roc Egg](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Wall of Frost](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 1 [Water Servant](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWater%5D+%5BServant%5D) 1 [Sleep](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 1 [Negate](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Flashfreeze](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfreeze%5D) 
-
-##### Rare (1)
-
-1 [Merfolk Sovereign](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BSovereign%5D) 
-
-##### Mythic (1)
-
-1 [Day of Judgment](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 
-
-44 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20100808000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Assault+Griffin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Foresee)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinding+Mage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Assault+Griffin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Foresee)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Roc Egg";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wild Griffin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cloud Crusader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Assault Griffin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blinding Mage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Stormfront Pegasus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Frost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Harbor Serpent";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Water Servant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Day of Judgment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pacifism";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Safe Passage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Foresee";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Diminish";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Sleep";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Ice Cage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Negate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Inspired Charge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Flashfreeze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Azure Drake";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Merfolk Sovereign";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="julio_martn">
+<h2>Julio Martín</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D">Roc Egg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGriffin%5D">Wild Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BCrusader%5D">Cloud Crusader</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BGriffin%5D">Assault Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D">Blinding Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D">Stormfront Pegasus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D">Wall of Frost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarbor%5D+%5BSerpent%5D">Harbor Serpent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWater%5D+%5BServant%5D">Water Servant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D">Day of Judgment</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D">Foresee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D">Sleep</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D">Safe Passage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiminish%5D">Diminish</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D">Pacifism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BCage%5D">Ice Cage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (4)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspired%5D+%5BCharge%5D">Inspired Charge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfreeze%5D">Flashfreeze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzure%5D+%5BDrake%5D">Azure Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BSovereign%5D">Merfolk Sovereign</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Julio Martín
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-2 [Cloud Crusader](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BCrusader%5D) 2 [Wild Griffin](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGriffin%5D) 1 [Roc Egg](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Silvercoat Lion](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvercoat%5D+%5BLion%5D) 1 [Blinding Mage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 1 [Siege Mastodon](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BMastodon%5D) 1 [Stormfront Pegasus](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 
-
-##### Sorcery (5)
-
-1 [Sleep](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 3 [Foresee](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 1 [Preordain](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 
-
-##### Instant (7)
-
-1 [Condemn](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 1 [Unsummon](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 3 [Diminish](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiminish%5D) 1 [Mana Leak](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 1 [Redirect](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRedirect%5D) 
-
-##### Enchantment (2)
-
-1 [Honor of the Pure](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor%5D+%5Bof%5D+%5Bthe%5D+%5BPure%5D) 1 [Pacifism](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 
-
-##### Land (17)
-
-8 [Island](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### Sideboard (2)
-
-1 [Mighty Leap](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 1 [Merfolk Spy](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BSpy%5D) 
-
-##### White (13)
-
-2 [Cloud Crusader](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BCrusader%5D) 2 [Wild Griffin](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGriffin%5D) 1 [Roc Egg](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Silvercoat Lion](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvercoat%5D+%5BLion%5D) 1 [Blinding Mage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 1 [Siege Mastodon](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BMastodon%5D) 1 [Stormfront Pegasus](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 1 [Condemn](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 1 [Honor of the Pure](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor%5D+%5Bof%5D+%5Bthe%5D+%5BPure%5D) 1 [Pacifism](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Mighty Leap](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 
-
-##### Blue (12)
-
-1 [Sleep](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 3 [Foresee](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 1 [Unsummon](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 3 [Diminish](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiminish%5D) 1 [Mana Leak](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 1 [Preordain](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 1 [Redirect](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRedirect%5D) 1 [Merfolk Spy](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BSpy%5D) 
-
-##### Colorless (17)
-
-8 [Island](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-42 Cards 
-
-##### 1 (7)
-
-1 [Condemn](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 1 [Unsummon](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 3 [Diminish](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiminish%5D) 1 [Preordain](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 1 [Merfolk Spy](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BSpy%5D) 
-
-##### 2 (8)
-
-1 [Silvercoat Lion](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvercoat%5D+%5BLion%5D) 1 [Blinding Mage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 1 [Stormfront Pegasus](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 1 [Honor of the Pure](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor%5D+%5Bof%5D+%5Bthe%5D+%5BPure%5D) 1 [Pacifism](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Mana Leak](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 1 [Redirect](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRedirect%5D) 1 [Mighty Leap](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 
-
-##### 3 (3)
-
-2 [Wild Griffin](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGriffin%5D) 1 [Roc Egg](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 
-
-##### 4 (6)
-
-2 [Cloud Crusader](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BCrusader%5D) 1 [Sleep](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 3 [Foresee](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 
-
-##### 5 (1)
-
-1 [Siege Mastodon](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BMastodon%5D) 
-
-25 Cards 
-
-##### Common (37)
-
-8 [Island](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Cloud Crusader](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BCrusader%5D) 2 [Wild Griffin](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGriffin%5D) 1 [Silvercoat Lion](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvercoat%5D+%5BLion%5D) 1 [Blinding Mage](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D) 1 [Siege Mastodon](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BMastodon%5D) 1 [Stormfront Pegasus](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D) 1 [Pacifism](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 3 [Foresee](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 1 [Unsummon](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 3 [Diminish](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiminish%5D) 1 [Mana Leak](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 1 [Preordain](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 1 [Mighty Leap](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 1 [Merfolk Spy](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BSpy%5D) 
-
-##### Uncommon (3)
-
-1 [Roc Egg](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Condemn](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 1 [Sleep](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 
-
-##### Rare (2)
-
-1 [Honor of the Pure](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor%5D+%5Bof%5D+%5Bthe%5D+%5BPure%5D) 1 [Redirect](https://web.archive.org/web/20100808000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRedirect%5D) 
-
-42 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20100808000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Siege+Mastodon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stormfront+Pegasus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Condemn)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cloud Crusader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wild Griffin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Roc Egg";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Silvercoat Lion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blinding Mage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Siege Mastodon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Stormfront Pegasus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Condemn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Honor of the Pure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pacifism";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Sleep";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Foresee";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Unsummon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Diminish";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Preordain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Redirect";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mighty Leap";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Merfolk Spy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="julio_martn">
+<h2>Julio Martín</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BCrusader%5D">Cloud Crusader</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGriffin%5D">Wild Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D">Roc Egg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvercoat%5D+%5BLion%5D">Silvercoat Lion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BMage%5D">Blinding Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BMastodon%5D">Siege Mastodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormfront%5D+%5BPegasus%5D">Stormfront Pegasus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D">Sleep</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D">Foresee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D">Preordain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D">Condemn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D">Unsummon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiminish%5D">Diminish</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRedirect%5D">Redirect</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor%5D+%5Bof%5D+%5Bthe%5D+%5BPure%5D">Honor of the Pure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D">Pacifism</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (2)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D">Mighty Leap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BSpy%5D">Merfolk Spy</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

@@ -135,101 +135,48 @@ I particularly like the idea of landfall triggers, since they won't require all 
 
 However, I think [Avenger of Zendikar](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar) is the big winner here.
 
-#### The Avengers 3: Plants Awaken
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Avenger of Zendikar](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenger%5D+%5Bof%5D+%5BZendikar%5D) 4 [Lotus Cobra](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BCobra%5D) 4 [Kamahl, Fist of Krosa](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 4 [Grazing Gladehart](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrazing%5D+%5BGladehart%5D) 4 [Omnath, Locus of Mana](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmnath,%5D+%5BLocus%5D+%5Bof%5D+%5BMana%5D) 
-
-##### Sorcery (12)
-
-4 [Animist's Awakening](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimist%5D+%5BAwakening%5D) 4 [Scouting Trek](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScouting%5D+%5BTrek%5D) 4 [Kodama's Reach](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Instant (4)
-
-4 [Artisan's Sorrow](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtisan%5D+%5BSorrow%5D) 
-
-##### Land (24)
-
-4 [Khalni Garden](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 4 [Oran-Rief, the Vastwood](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief,%5D+%5Bthe%5D+%5BVastwood%5D) 16 [Forest](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (36)
-
-4 [Avenger of Zendikar](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenger%5D+%5Bof%5D+%5BZendikar%5D) 4 [Animist's Awakening](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimist%5D+%5BAwakening%5D) 4 [Scouting Trek](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScouting%5D+%5BTrek%5D) 4 [Kodama's Reach](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Lotus Cobra](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BCobra%5D) 4 [Kamahl, Fist of Krosa](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 4 [Grazing Gladehart](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrazing%5D+%5BGladehart%5D) 4 [Omnath, Locus of Mana](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmnath,%5D+%5BLocus%5D+%5Bof%5D+%5BMana%5D) 4 [Artisan's Sorrow](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtisan%5D+%5BSorrow%5D) 
-
-##### Colorless (24)
-
-4 [Khalni Garden](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 4 [Oran-Rief, the Vastwood](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief,%5D+%5Bthe%5D+%5BVastwood%5D) 16 [Forest](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Animist's Awakening](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimist%5D+%5BAwakening%5D) 
-
-##### 2 (8)
-
-4 [Scouting Trek](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScouting%5D+%5BTrek%5D) 4 [Lotus Cobra](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BCobra%5D) 
-
-##### 3 (12)
-
-4 [Kodama's Reach](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Grazing Gladehart](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrazing%5D+%5BGladehart%5D) 4 [Omnath, Locus of Mana](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmnath,%5D+%5BLocus%5D+%5Bof%5D+%5BMana%5D) 
-
-##### 4 (4)
-
-4 [Artisan's Sorrow](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtisan%5D+%5BSorrow%5D) 
-
-##### 6 (4)
-
-4 [Kamahl, Fist of Krosa](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 
-
-##### 7 (4)
-
-4 [Avenger of Zendikar](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenger%5D+%5Bof%5D+%5BZendikar%5D) 
-
-36 Cards 
-
-##### Common (28)
-
-4 [Kodama's Reach](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Grazing Gladehart](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrazing%5D+%5BGladehart%5D) 4 [Khalni Garden](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 16 [Forest](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Uncommon (8)
-
-4 [Scouting Trek](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScouting%5D+%5BTrek%5D) 4 [Artisan's Sorrow](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtisan%5D+%5BSorrow%5D) 
-
-##### Rare (12)
-
-4 [Animist's Awakening](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimist%5D+%5BAwakening%5D) 4 [Kamahl, Fist of Krosa](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 4 [Oran-Rief, the Vastwood](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief,%5D+%5Bthe%5D+%5BVastwood%5D) 
-
-##### Mythic (12)
-
-4 [Avenger of Zendikar](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenger%5D+%5Bof%5D+%5BZendikar%5D) 4 [Lotus Cobra](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BCobra%5D) 4 [Omnath, Locus of Mana](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmnath,%5D+%5BLocus%5D+%5Bof%5D+%5BMana%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avenger+of+Zendikar)
-
-[Deal Another Hand](https://web.archive.org/web/20150630000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Cobra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Cobra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Artisan%27s+Sorrow)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Omnath%2C+Locus+of+Mana)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Avenger of Zendikar";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Animist's Awakening";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scouting Trek";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lotus Cobra";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Kamahl, Fist of Krosa";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Grazing Gladehart";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Omnath, Locus of Mana";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Artisan's Sorrow";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Khalni Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Oran-Rief, the Vastwood";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_avengers__plants_awaken">
+<h2>The Avengers 3: Plants Awaken</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenger%5D+%5Bof%5D+%5BZendikar%5D">Avenger of Zendikar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BCobra%5D">Lotus Cobra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D">Kamahl, Fist of Krosa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrazing%5D+%5BGladehart%5D">Grazing Gladehart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmnath,%5D+%5BLocus%5D+%5Bof%5D+%5BMana%5D">Omnath, Locus of Mana</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimist%5D+%5BAwakening%5D">Animist's Awakening</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScouting%5D+%5BTrek%5D">Scouting Trek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtisan%5D+%5BSorrow%5D">Artisan's Sorrow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D">Khalni Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief,%5D+%5Bthe%5D+%5BVastwood%5D">Oran-Rief, the Vastwood</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Whether you are using Animist's Awakening to get the Avenger onto the battlefield, or using it to provide several landfall triggers to make the Plants huge, the [Avenger of Zendikar](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar) shines even brighter. [Lotus Cobra](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) pads the mana total and goes crazy on an Awakening turn. [Grazing Gladehart](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grazing+Gladehart) helps with your life totals, something that will be necessary when facing decks that comd blazing out of the gates. [Omnath, Locus of Mana](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omnath%2C+Locus+of+Mana) is there as a failsafe. Assuming you reach the land mass where you have all the mana you need, Omnath can act as a dumping ground, storing the mana for that turn when no amount of mana would be enough. When you can't win with numerous Plant tokens, going wide with a multitude of creatures, Omnath gives you the option of one ridiculously large creature to try and go over the top.
 

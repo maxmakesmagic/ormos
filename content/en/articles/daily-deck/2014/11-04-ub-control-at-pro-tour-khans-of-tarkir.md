@@ -68,112 +68,71 @@ Of course, there's more to winning than just having a strong deck—all of the P
 
 "But if this deck is paper to Green Devotion's rock," you may be asking yourself, "what's the scissors to this deck?" The answer to that question can be read in the sideboard.
 
-#### Owen Turtenwald's UB Control—Pro Tour Khans of Tarkir
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en/decklist/deck-list-ac49181815c53e6115809af5c54ccbd4.txt?n=Owen%20Turtenwald%27s%20UB%20Control%E2%80%94Pro%20Tour%20Khans%20of%20Tarkir)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (2)
-
-2 [Pearl Lake Ancient](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pearl%2BLake%2BAncient) 
-
-##### Sorcery (3)
-
-3 [Thoughtseize](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 
-
-##### Instant (24)
-
-4 [Bile Blight](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 2 [Disdainful Stroke](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disdainful%2BStroke) 4 [Dissolve](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 4 [Hero's Downfall](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2527s%2BDownfall) 2 [Murderous Cut](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BCut) 3 [Jace's Ingenuity](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%2527s%2BIngenuity) 1 [Ætherspouts](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=%25C3%2586therspouts) 4 [Dig Through Time](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dig%2BThrough%2BTime) 
-
-##### Artifact (4)
-
-4 [Perilous Vault](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Perilous%2BVault) 
-
-##### Land (27)
-
-1 [Radiant Fountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Radiant%2BFountain) 1 [Evolving Wilds](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Evolving%2BWilds) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth) 1 [Bloodstained Mire](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodstained%2BMire) 4 [Polluted Delta](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 4 [Dismal Backwater](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismal%2BBackwater) 4 [Temple of Deceit](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BDeceit) 6 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 5 [Swamp](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Thoughtseize](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 1 [Disdainful Stroke](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disdainful%2BStroke) 4 [Drown in Sorrow](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 4 [Jorubai Murk Lurker](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jorubai%2BMurk%2BLurker) 3 [Negate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate) 2 [Pharika's Cure](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pharika%2527s%2BCure) 
-
-##### Blue (24)
-
-3 [Disdainful Stroke](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disdainful%2BStroke) 4 [Dissolve](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 3 [Jace's Ingenuity](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%2527s%2BIngenuity) 1 [Ætherspouts](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=%25C3%2586therspouts) 2 [Pearl Lake Ancient](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pearl%2BLake%2BAncient) 4 [Dig Through Time](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dig%2BThrough%2BTime) 4 [Jorubai Murk Lurker](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jorubai%2BMurk%2BLurker) 3 [Negate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate) 
-
-##### Black (20)
-
-4 [Thoughtseize](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 4 [Bile Blight](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 4 [Hero's Downfall](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2527s%2BDownfall) 2 [Murderous Cut](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BCut) 4 [Drown in Sorrow](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 2 [Pharika's Cure](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pharika%2527s%2BCure) 
-
-##### Colorless (31)
-
-4 [Perilous Vault](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Perilous%2BVault) 1 [Radiant Fountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Radiant%2BFountain) 1 [Evolving Wilds](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Evolving%2BWilds) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth) 1 [Bloodstained Mire](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodstained%2BMire) 4 [Polluted Delta](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 4 [Dismal Backwater](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismal%2BBackwater) 4 [Temple of Deceit](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BDeceit) 6 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 5 [Swamp](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 
-
-##### 2 (12)
-
-4 [Bile Blight](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 3 [Disdainful Stroke](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disdainful%2BStroke) 3 [Negate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate) 2 [Pharika's Cure](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pharika%2527s%2BCure) 
-
-##### 3 (16)
-
-4 [Dissolve](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 4 [Hero's Downfall](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2527s%2BDownfall) 4 [Drown in Sorrow](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 4 [Jorubai Murk Lurker](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jorubai%2BMurk%2BLurker) 
-
-##### 4 (4)
-
-4 [Perilous Vault](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Perilous%2BVault) 
-
-##### 5 (6)
-
-2 [Murderous Cut](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BCut) 3 [Jace's Ingenuity](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%2527s%2BIngenuity) 1 [Ætherspouts](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=%25C3%2586therspouts) 
-
-##### 7 (2)
-
-2 [Pearl Lake Ancient](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pearl%2BLake%2BAncient) 
-
-##### 8 (4)
-
-4 [Dig Through Time](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dig%2BThrough%2BTime) 
-
-48 Cards 
-
-##### Common (25)
-
-3 [Disdainful Stroke](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disdainful%2BStroke) 1 [Radiant Fountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Radiant%2BFountain) 1 [Evolving Wilds](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Evolving%2BWilds) 4 [Dismal Backwater](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismal%2BBackwater) 6 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 5 [Swamp](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 3 [Negate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate) 2 [Pharika's Cure](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pharika%2527s%2BCure) 
-
-##### Uncommon (21)
-
-4 [Bile Blight](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 4 [Dissolve](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 2 [Murderous Cut](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BCut) 3 [Jace's Ingenuity](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%2527s%2BIngenuity) 4 [Drown in Sorrow](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 4 [Jorubai Murk Lurker](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jorubai%2BMurk%2BLurker) 
-
-##### Rare (23)
-
-4 [Thoughtseize](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 4 [Hero's Downfall](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2527s%2BDownfall) 1 [Ætherspouts](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=%25C3%2586therspouts) 4 [Dig Through Time](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dig%2BThrough%2BTime) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth) 1 [Bloodstained Mire](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodstained%2BMire) 4 [Polluted Delta](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 4 [Temple of Deceit](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BDeceit) 
-
-##### Mythic (6)
-
-4 [Perilous Vault](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Perilous%2BVault) 2 [Pearl Lake Ancient](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pearl%2BLake%2BAncient) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize) 
-
-[Deal Another Hand](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disdainful+Stroke)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dig+Through+Time)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dismal+Backwater)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero%27s+Downfall)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
+<section class="archive-deck" data-deck id="owen_turtenwalds_ub_controlpro_tour_khans_of_tarkir">
+<h2>Owen Turtenwald's UB Control—Pro Tour Khans of Tarkir</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pearl%2BLake%2BAncient">Pearl Lake Ancient</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bile%2BBlight">Bile Blight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Disdainful%2BStroke">Disdainful Stroke</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dissolve">Dissolve</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hero%2527s%2BDownfall">Hero's Downfall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Murderous%2BCut">Murderous Cut</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Jace%2527s%2BIngenuity">Jace's Ingenuity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=%25C3%2586therspouts">Ætherspouts</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dig%2BThrough%2BTime">Dig Through Time</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Perilous%2BVault">Perilous Vault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (27)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Radiant%2BFountain">Radiant Fountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Evolving%2BWilds">Evolving Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Urborg%252C%2BTomb%2Bof%2BYawgmoth">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bloodstained%2BMire">Bloodstained Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Polluted%2BDelta">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dismal%2BBackwater">Dismal Backwater</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BDeceit">Temple of Deceit</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Disdainful%2BStroke">Disdainful Stroke</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Drown%2Bin%2BSorrow">Drown in Sorrow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Jorubai%2BMurk%2BLurker">Jorubai Murk Lurker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Negate">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pharika%2527s%2BCure">Pharika's Cure</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -168,113 +168,64 @@ The deck I suggest below has a few copies of cards you haven't heard of yet. It 
 
 If Minefields seem too tricky, you can either discard them to [Dirty Wererat](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirty+Wererat)s, which should be able to handle most early-game morphs, or play more white anti-attack removal - the bane of all morphs.
 
-#### FogOfWar.DEQ
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-4 [Exalted Angel](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 3 [Snapping Thragg](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BThragg%5D) 3 [Daru Lancer](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BLancer%5D) 3 [Skirk Commando](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BCommando%5D) 2 [Souldrinker](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSouldrinker%5D) 2 [Dirty Wererat](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirty%5D+%5BWererat%5D) 4 [Goblin Legionnaire](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BLegionnaire%5D) 
-
-##### Instant (6)
-
-4 [Chastise](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChastise%5D) 2 [Second Thoughts](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BThoughts%5D) 
-
-##### Artifact (4)
-
-2 [Fire Diamond](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 2 [Charcoal Diamond](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharcoal%5D+%5BDiamond%5D) 
-
-##### Enchantment (5)
-
-4 [Fervent Charge](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervent%5D+%5BCharge%5D) 1 [Powerstone Minefield](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowerstone%5D+%5BMinefield%5D) 
-
-##### Land (16)
-
-4 [Urborg Volcano](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D) 4 [Battlefield Forge](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 8 [Plains](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Other (8)
-
-2 Pearl Diamond 6 Mountains 
-
-60 Cards 
-
-##### White (13)
-
-4 [Exalted Angel](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 3 [Daru Lancer](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BLancer%5D) 4 [Chastise](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChastise%5D) 2 [Second Thoughts](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BThoughts%5D) 
-
-##### Black (4)
-
-2 [Souldrinker](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSouldrinker%5D) 2 [Dirty Wererat](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirty%5D+%5BWererat%5D) 
-
-##### Red (6)
-
-3 [Snapping Thragg](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BThragg%5D) 3 [Skirk Commando](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BCommando%5D) 
-
-##### Multi colored (9)
-
-4 [Goblin Legionnaire](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BLegionnaire%5D) 4 [Fervent Charge](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervent%5D+%5BCharge%5D) 1 [Powerstone Minefield](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowerstone%5D+%5BMinefield%5D) 
-
-##### Colorless (28)
-
-2 Pearl Diamond 2 [Fire Diamond](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 2 [Charcoal Diamond](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharcoal%5D+%5BDiamond%5D) 4 [Urborg Volcano](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D) 4 [Battlefield Forge](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 6 Mountains 8 [Plains](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 2 (8)
-
-4 [Goblin Legionnaire](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BLegionnaire%5D) 2 [Fire Diamond](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 2 [Charcoal Diamond](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharcoal%5D+%5BDiamond%5D) 
-
-##### 3 (3)
-
-3 [Skirk Commando](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BCommando%5D) 
-
-##### 4 (13)
-
-2 [Souldrinker](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSouldrinker%5D) 2 [Dirty Wererat](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirty%5D+%5BWererat%5D) 4 [Fervent Charge](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervent%5D+%5BCharge%5D) 1 [Powerstone Minefield](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowerstone%5D+%5BMinefield%5D) 4 [Chastise](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChastise%5D) 
-
-##### 5 (5)
-
-3 [Snapping Thragg](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BThragg%5D) 2 [Second Thoughts](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BThoughts%5D) 
-
-##### 6 (7)
-
-4 [Exalted Angel](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 3 [Daru Lancer](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BLancer%5D) 
-
-36 Cards 
-
-##### Common (34)
-
-3 [Daru Lancer](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BLancer%5D) 3 [Skirk Commando](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BCommando%5D) 2 [Dirty Wererat](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirty%5D+%5BWererat%5D) 4 [Goblin Legionnaire](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BLegionnaire%5D) 2 [Second Thoughts](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BThoughts%5D) 2 Pearl Diamond 2 [Fire Diamond](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 2 [Charcoal Diamond](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharcoal%5D+%5BDiamond%5D) 6 Mountains 8 [Plains](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (13)
-
-3 [Snapping Thragg](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BThragg%5D) 2 [Souldrinker](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSouldrinker%5D) 4 [Chastise](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChastise%5D) 4 [Urborg Volcano](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D) 
-
-##### Rare (13)
-
-4 [Exalted Angel](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 4 [Fervent Charge](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervent%5D+%5BCharge%5D) 1 [Powerstone Minefield](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowerstone%5D+%5BMinefield%5D) 4 [Battlefield Forge](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exalted+Angel)
-
-[Deal Another Hand](https://web.archive.org/web/20020910000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fervent+Charge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exalted+Angel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skirk+Commando)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Legionnaire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daru+Lancer)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Exalted Angel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Snapping Thragg";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Daru Lancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Skirk Commando";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Souldrinker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dirty Wererat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Legionnaire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fervent Charge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Powerstone Minefield";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Chastise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Second Thoughts";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fire Diamond";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Charcoal Diamond";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Urborg Volcano";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Battlefield Forge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"6";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}} 
+<section class="archive-deck" data-deck id="fogofwardeq">
+<h2>FogOfWar.DEQ</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D">Exalted Angel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BThragg%5D">Snapping Thragg</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BLancer%5D">Daru Lancer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BCommando%5D">Skirk Commando</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSouldrinker%5D">Souldrinker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirty%5D+%5BWererat%5D">Dirty Wererat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BLegionnaire%5D">Goblin Legionnaire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChastise%5D">Chastise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BThoughts%5D">Second Thoughts</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D">Fire Diamond</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharcoal%5D+%5BDiamond%5D">Charcoal Diamond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervent%5D+%5BCharge%5D">Fervent Charge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowerstone%5D+%5BMinefield%5D">Powerstone Minefield</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D">Urborg Volcano</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pearl+Diamond">Pearl Diamond</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountains">Mountains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Morphing = The Next Superman?
 

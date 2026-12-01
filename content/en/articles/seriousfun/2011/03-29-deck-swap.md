@@ -110,129 +110,69 @@ So that's exactly what I did.
 
 Since I'm a little overly fond of it, I brought an updated [Quest for Ula's Temple](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+Ula%27s+Temple) deck, the one we put together [last year for US Nationals](https://web.archive.org/web/20110329000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/usnat10/welcome). It's still a scream for me to throw down powerful undersea denizens at the end of turns. But, oddly enough, I've never actually faced my own fate.
 
-#### A Super-Soaker 3.1 Adventure
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-2 [Wrexial, the Risen Deep](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrexial,%5D+%5Bthe%5D+%5BRisen%5D+%5BDeep%5D) 4 [Stormtide Leviathan](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D) 4 [Inkwell Leviathan](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkwell%5D+%5BLeviathan%5D) 2 [Clone Shell](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D+%5BShell%5D) 4 [Mulldrifter](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 2 [Deep-Sea Kraken](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D) 
-
-##### Sorcery (3)
-
-3 [Preordain](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 
-
-##### Instant (4)
-
-4 [Brainstorm](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 
-
-##### Artifact (4)
-
-2 [Culling Dais](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDais%5D) 1 [Mimic Vat](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 1 [Crystal Ball](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D) 
-
-##### Enchantment (6)
-
-4 [Quest for Ula's Temple](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuest%5D+%5Bfor%5D+%5BUla%5D+%5BTemple%5D) 2 [Oversold Cemetery](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D) 
-
-##### Land (23)
-
-2 [Swamp](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 13 [Island](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Drowned Catacomb](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D) 4 [Halimar Depths](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 
-
-##### Other (2)
-
-2 Aethersnipe 
-
-60 Cards 
-
-##### Blue (25)
-
-4 [Stormtide Leviathan](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D) 4 [Inkwell Leviathan](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkwell%5D+%5BLeviathan%5D) 4 [Mulldrifter](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 2 [Deep-Sea Kraken](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D) 4 [Brainstorm](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Quest for Ula's Temple](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuest%5D+%5Bfor%5D+%5BUla%5D+%5BTemple%5D) 3 [Preordain](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 
-
-##### Black (2)
-
-2 [Oversold Cemetery](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D) 
-
-##### Multi colored (2)
-
-2 [Wrexial, the Risen Deep](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrexial,%5D+%5Bthe%5D+%5BRisen%5D+%5BDeep%5D) 
-
-##### Colorless (31)
-
-2 [Swamp](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 13 [Island](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Drowned Catacomb](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D) 4 [Halimar Depths](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 2 Aethersnipe 2 [Clone Shell](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D+%5BShell%5D) 2 [Culling Dais](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDais%5D) 1 [Mimic Vat](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 1 [Crystal Ball](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-4 [Brainstorm](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Quest for Ula's Temple](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuest%5D+%5Bfor%5D+%5BUla%5D+%5BTemple%5D) 3 [Preordain](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 
-
-##### 2 (4)
-
-2 [Culling Dais](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDais%5D) 2 [Oversold Cemetery](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D) 
-
-##### 3 (2)
-
-1 [Mimic Vat](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 1 [Crystal Ball](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D) 
-
-##### 5 (6)
-
-2 [Clone Shell](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D+%5BShell%5D) 4 [Mulldrifter](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 
-
-##### 6 (2)
-
-2 [Wrexial, the Risen Deep](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrexial,%5D+%5Bthe%5D+%5BRisen%5D+%5BDeep%5D) 
-
-##### 8 (4)
-
-4 [Stormtide Leviathan](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D) 
-
-##### 9 (4)
-
-4 [Inkwell Leviathan](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkwell%5D+%5BLeviathan%5D) 
-
-##### 10 (2)
-
-2 [Deep-Sea Kraken](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D) 
-
-35 Cards 
-
-##### Common (28)
-
-2 [Swamp](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 13 [Island](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Halimar Depths](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 2 Aethersnipe 4 [Brainstorm](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 3 [Preordain](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 
-
-##### Uncommon (9)
-
-2 [Clone Shell](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D+%5BShell%5D) 4 [Mulldrifter](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 2 [Culling Dais](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDais%5D) 1 [Crystal Ball](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D) 
-
-##### Rare (21)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D) 4 [Stormtide Leviathan](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D) 4 [Inkwell Leviathan](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkwell%5D+%5BLeviathan%5D) 2 [Deep-Sea Kraken](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D) 4 [Quest for Ula's Temple](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuest%5D+%5Bfor%5D+%5BUla%5D+%5BTemple%5D) 2 [Oversold Cemetery](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D) 1 [Mimic Vat](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 
-
-##### Mythic (2)
-
-2 [Wrexial, the Risen Deep](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrexial,%5D+%5Bthe%5D+%5BRisen%5D+%5BDeep%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20110329000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Halimar+Depths)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Halimar+Depths)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oversold+Cemetery)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deep-Sea+Kraken)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Drowned Catacomb";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Halimar Depths";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Wrexial, the Risen Deep";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stormtide Leviathan";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Inkwell Leviathan";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Clone Shell";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mulldrifter";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Deep-Sea Kraken";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Quest for Ula's Temple";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Culling Dais";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oversold Cemetery";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Preordain";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mimic Vat";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Crystal Ball";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="a_super-soaker__adventure">
+<h2>A Super-Soaker 3.1 Adventure</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrexial,%5D+%5Bthe%5D+%5BRisen%5D+%5BDeep%5D">Wrexial, the Risen Deep</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D">Stormtide Leviathan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkwell%5D+%5BLeviathan%5D">Inkwell Leviathan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D+%5BShell%5D">Clone Shell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D">Mulldrifter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D">Deep-Sea Kraken</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D">Preordain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDais%5D">Culling Dais</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D">Mimic Vat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D">Crystal Ball</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuest%5D+%5Bfor%5D+%5BUla%5D+%5BTemple%5D">Quest for Ula's Temple</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D">Oversold Cemetery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D">Halimar Depths</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethersnipe">Aethersnipe</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

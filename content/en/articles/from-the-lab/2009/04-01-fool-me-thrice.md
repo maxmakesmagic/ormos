@@ -115,117 +115,61 @@ Now here's where your pre-game Leviathan-hinting matters. If you played your par
 
 I should note that [Telemin Performance](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telemin+Performance), a recent spell from *Conflux*, performs a similar function to [Thought Dissector](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Dissector). However, as there isn't really a feasible way to get your opponent to cast a spell they might not even have in their deck (barring [Panoptic Mirror](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panoptic+Mirror) + [Mindslaver](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver), or [Mind Theft](https://web.archive.org/web/20090401000000/https://magic.wizards.com/en/articles/archive/peeking-black-box-2004-04-01)....), I went with the original master of subterfuge in [Thought Dissector](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Dissector). [Puca's Mischief](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puca%27s+Mischief) allows you to trade your early Walls (which solidly keep you alive from quicker decks) for your opponent's stuff to mess with him or her. [Counterspell](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)s are probably the meanest April Fool's ever ("I cast a [Rakka Mar](https://web.archive.org/web/20090401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rakka%2BMar)-" "APRIL FOOL!") but they're technically on theme. [Long-Term Plans](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Long-Term+Plans) is sort of clumsy, and is nowhere near as efficient as [Enlightened Tutor](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) was in the older list, but it can find any card in the deck and is generally underused, so I'll happily run it.
 
-#### Inkwell Shminkwell
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-3 [Leveler](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeveler%5D) 4 [Plumeveil](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlumeveil%5D) 4 [Soulsworn Jury](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulsworn%5D+%5BJury%5D) 
-
-##### Sorcery (7)
-
-4 [Ponder](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 3 [Fabricate](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 
-
-##### Instant (11)
-
-4 [Rune Snag](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 3 [Dream Fracture](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BFracture%5D) 4 [Long-Term Plans](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Term%5D+%5BPlans%5D) 
-
-##### Artifact (5)
-
-4 [Thought Dissector](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BDissector%5D) 1 [Mindslaver](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 
-
-##### Enchantment (4)
-
-4 [Puca's Mischief](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuca%5D+%5BMischief%5D) 
-
-##### Land (22)
-
-4 [Calciform Pools](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D) 4 [Hallowed Fountain](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 9 [Island](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (4)
-
-4 [Soulsworn Jury](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulsworn%5D+%5BJury%5D) 
-
-##### Blue (22)
-
-4 [Ponder](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Puca's Mischief](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuca%5D+%5BMischief%5D) 3 [Fabricate](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Rune Snag](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 3 [Dream Fracture](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BFracture%5D) 4 [Long-Term Plans](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Term%5D+%5BPlans%5D) 
-
-##### Multi colored (4)
-
-4 [Plumeveil](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlumeveil%5D) 
-
-##### Colorless (30)
-
-4 [Calciform Pools](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D) 4 [Hallowed Fountain](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 9 [Island](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Leveler](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeveler%5D) 4 [Thought Dissector](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BDissector%5D) 1 [Mindslaver](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Ponder](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### 2 (4)
-
-4 [Rune Snag](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 
-
-##### 3 (18)
-
-4 [Plumeveil](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlumeveil%5D) 4 [Soulsworn Jury](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulsworn%5D+%5BJury%5D) 3 [Fabricate](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 3 [Dream Fracture](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BFracture%5D) 4 [Long-Term Plans](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Term%5D+%5BPlans%5D) 
-
-##### 4 (8)
-
-4 [Thought Dissector](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BDissector%5D) 4 [Puca's Mischief](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuca%5D+%5BMischief%5D) 
-
-##### 5 (3)
-
-3 [Leveler](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeveler%5D) 
-
-##### 6 (1)
-
-1 [Mindslaver](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 
-
-38 Cards 
-
-##### Common (32)
-
-9 [Island](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Leveler](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeveler%5D) 4 [Soulsworn Jury](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulsworn%5D+%5BJury%5D) 4 [Ponder](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Rune Snag](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 3 [Dream Fracture](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BFracture%5D) 
-
-##### Uncommon (15)
-
-4 [Calciform Pools](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D) 4 [Plumeveil](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlumeveil%5D) 3 [Fabricate](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Long-Term Plans](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Term%5D+%5BPlans%5D) 
-
-##### Rare (12)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 4 [Thought Dissector](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BDissector%5D) 4 [Puca's Mischief](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuca%5D+%5BMischief%5D) 
-
-##### Mythic (1)
-
-1 [Mindslaver](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Calciform+Pools)
-
-[Deal Another Hand](https://web.archive.org/web/20090401000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought+Dissector)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Calciform+Pools)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rune+Snag)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Puca%27s+Mischief)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Calciform Pools";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hallowed Fountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Leveler";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Plumeveil";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Soulsworn Jury";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thought Dissector";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Puca's Mischief";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Fabricate";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rune Snag";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dream Fracture";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Long-Term Plans";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mindslaver";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="inkwell_shminkwell">
+<h2>Inkwell Shminkwell</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeveler%5D">Leveler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlumeveil%5D">Plumeveil</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulsworn%5D+%5BJury%5D">Soulsworn Jury</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D">Fabricate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D">Rune Snag</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BFracture%5D">Dream Fracture</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Term%5D+%5BPlans%5D">Long-Term Plans</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BDissector%5D">Thought Dissector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D">Mindslaver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuca%5D+%5BMischief%5D">Puca's Mischief</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D">Calciform Pools</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D">Hallowed Fountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -245,105 +189,56 @@ Your game plan is to get [Rhox War Monk](https://web.archive.org/web/20090401000
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Uktabi Orangutan" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Uktabi+Orangutan"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Snake Basket" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Snake+Basket"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
-#### Fool's Gold
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Rhox War Monk](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BWar%5D+%5BMonk%5D) 2 [Uktabi Orangutan](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BOrangutan%5D) 4 [Shu Elite Infantry](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShu%5D+%5BElite%5D+%5BInfantry%5D) 3 [Crystal Seer](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BSeer%5D) 3 [Jhovall Rider](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhovall%5D+%5BRider%5D) 1 [Lady Zhurong, Warrior Queen](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLady%5D+%5BZhurong,%5D+%5BWarrior%5D+%5BQueen%5D) 
-
-##### Instant (8)
-
-4 [Cancel](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 4 [Foxfire](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoxfire%5D) 
-
-##### Artifact (10)
-
-4 [Mishra's Bauble](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BBauble%5D) 4 [Snake Basket](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BBasket%5D) 2 [Fool's Tome](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFool%5D+%5BTome%5D) 
-
-##### Enchantment (1)
-
-1 [Thought Reflection](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BReflection%5D) 
-
-##### Land (24)
-
-12 [Island](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Forest](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (7)
-
-4 [Shu Elite Infantry](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShu%5D+%5BElite%5D+%5BInfantry%5D) 3 [Jhovall Rider](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhovall%5D+%5BRider%5D) 
-
-##### Blue (8)
-
-3 [Crystal Seer](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BSeer%5D) 4 [Cancel](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Thought Reflection](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BReflection%5D) 
-
-##### Green (7)
-
-2 [Uktabi Orangutan](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BOrangutan%5D) 1 [Lady Zhurong, Warrior Queen](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLady%5D+%5BZhurong,%5D+%5BWarrior%5D+%5BQueen%5D) 4 [Foxfire](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoxfire%5D) 
-
-##### Multi colored (4)
-
-4 [Rhox War Monk](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BWar%5D+%5BMonk%5D) 
-
-##### Colorless (34)
-
-12 [Island](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Forest](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mishra's Bauble](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BBauble%5D) 4 [Snake Basket](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BBasket%5D) 2 [Fool's Tome](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFool%5D+%5BTome%5D) 
-
-60 Cards 
-
-##### 3 (14)
-
-4 [Rhox War Monk](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BWar%5D+%5BMonk%5D) 2 [Uktabi Orangutan](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BOrangutan%5D) 4 [Cancel](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 4 [Foxfire](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoxfire%5D) 
-
-##### 4 (10)
-
-4 [Shu Elite Infantry](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShu%5D+%5BElite%5D+%5BInfantry%5D) 4 [Snake Basket](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BBasket%5D) 2 [Fool's Tome](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFool%5D+%5BTome%5D) 
-
-##### 5 (7)
-
-3 [Crystal Seer](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BSeer%5D) 3 [Jhovall Rider](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhovall%5D+%5BRider%5D) 1 [Lady Zhurong, Warrior Queen](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLady%5D+%5BZhurong,%5D+%5BWarrior%5D+%5BQueen%5D) 
-
-##### 7 (1)
-
-1 [Thought Reflection](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BReflection%5D) 
-
-32 Cards 
-
-##### Common (39)
-
-12 [Island](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Forest](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Shu Elite Infantry](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShu%5D+%5BElite%5D+%5BInfantry%5D) 3 [Crystal Seer](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BSeer%5D) 4 [Cancel](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 4 [Foxfire](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoxfire%5D) 
-
-##### Uncommon (13)
-
-4 [Rhox War Monk](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BWar%5D+%5BMonk%5D) 2 [Uktabi Orangutan](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BOrangutan%5D) 3 [Jhovall Rider](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhovall%5D+%5BRider%5D) 4 [Mishra's Bauble](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BBauble%5D) 
-
-##### Rare (8)
-
-1 [Lady Zhurong, Warrior Queen](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLady%5D+%5BZhurong,%5D+%5BWarrior%5D+%5BQueen%5D) 4 [Snake Basket](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BBasket%5D) 2 [Fool's Tome](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFool%5D+%5BTome%5D) 1 [Thought Reflection](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BReflection%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20090401000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uktabi+Orangutan)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shu+Elite+Infantry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rhox+War+Monk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%27s+Bauble)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rhox War Monk";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Uktabi Orangutan";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Shu Elite Infantry";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Crystal Seer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jhovall Rider";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Lady Zhurong, Warrior Queen";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Cancel";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Foxfire";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mishra's Bauble";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Snake Basket";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fool's Tome";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Thought Reflection";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="fools_gold">
+<h2>Fool's Gold</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BWar%5D+%5BMonk%5D">Rhox War Monk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BOrangutan%5D">Uktabi Orangutan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShu%5D+%5BElite%5D+%5BInfantry%5D">Shu Elite Infantry</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BSeer%5D">Crystal Seer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhovall%5D+%5BRider%5D">Jhovall Rider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLady%5D+%5BZhurong,%5D+%5BWarrior%5D+%5BQueen%5D">Lady Zhurong, Warrior Queen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D">Cancel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoxfire%5D">Foxfire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BBauble%5D">Mishra's Bauble</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BBasket%5D">Snake Basket</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFool%5D+%5BTome%5D">Fool's Tome</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BReflection%5D">Thought Reflection</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

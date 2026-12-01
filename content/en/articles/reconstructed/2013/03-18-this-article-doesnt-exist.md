@@ -86,103 +86,57 @@ I'll let it slide, Agent—this time. I have some new information to slip to you
 
 This intelligence document has been procured by operative Ghostwave, real name “Diego Lacalamita.” Let me run you through it.
 
-#### Diego Lacalamita's The Unperfect Di-Mill
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en/decklist/deck-list-57ae16c9c57bb3670990aa8ac77367b4.txt?n=Diego%20Lacalamita%27s%20The%20Unperfect%20Di-Mill)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-##### Creature (20)
-
-3 [Consuming Aberration](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Consuming]+[Aberration]) 4 [Wight of Precinct Six](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wight]+[of]+[Precinct]+[Six]) 4 [Jace's Phantasm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Phantasm]) 2 [Undercity Informer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undercity]+[Informer]) 3 [Duskmantle Guildmage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Guildmage]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 
-
-##### Sorcery (8)
-
-4 [Mind Grind](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Grind]) 4 [Mind Sculpt](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Sculpt]) 
-
-##### Instant (7)
-
-4 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 3 [Dream Twist](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dream]+[Twist]) 
-
-##### Land (23)
-
-4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 6 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 5 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### Blue (17)
-
-4 [Jace's Phantasm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Phantasm]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Mind Sculpt](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Sculpt]) 3 [Dream Twist](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dream]+[Twist]) 2 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-##### Black (6)
-
-4 [Wight of Precinct Six](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wight]+[of]+[Precinct]+[Six]) 2 [Undercity Informer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undercity]+[Informer]) 
-
-##### Multi colored (14)
-
-3 [Consuming Aberration](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Consuming]+[Aberration]) 3 [Duskmantle Guildmage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Guildmage]) 4 [Mind Grind](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Grind]) 4 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 
-
-##### Colorless (23)
-
-4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 6 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 5 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Jace's Phantasm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Phantasm]) 3 [Dream Twist](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dream]+[Twist]) 
-
-##### 2 (23)
-
-4 [Wight of Precinct Six](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wight]+[of]+[Precinct]+[Six]) 3 [Duskmantle Guildmage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Guildmage]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Mind Grind](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Grind]) 4 [Mind Sculpt](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Sculpt]) 4 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 
-
-##### 3 (2)
-
-2 [Undercity Informer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undercity]+[Informer]) 
-
-##### 5 (5)
-
-3 [Consuming Aberration](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Consuming]+[Aberration]) 2 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-37 Cards 
-
-##### Common (18)
-
-6 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 5 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mind Sculpt](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Sculpt]) 3 [Dream Twist](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dream]+[Twist]) 
-
-##### Uncommon (17)
-
-4 [Wight of Precinct Six](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wight]+[of]+[Precinct]+[Six]) 4 [Jace's Phantasm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Phantasm]) 2 [Undercity Informer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undercity]+[Informer]) 3 [Duskmantle Guildmage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Guildmage]) 4 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 
-
-##### Rare (23)
-
-4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 3 [Consuming Aberration](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Consuming]+[Aberration]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Mind Grind](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Grind]) 
-
-##### Mythic (2)
-
-2 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave) 
-
-[Deal Another Hand](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Sculpt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snapcaster+Mage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%27s+Phantasm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nephalia+Drownyard)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wight+of+Precinct+Six)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%27s+Phantasm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="diego_lacalamitas_the_unperfect_di-mill">
+<h2>Diego Lacalamita's The Unperfect Di-Mill</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]">Jace, Memory Adept</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Consuming]+[Aberration]">Consuming Aberration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wight]+[of]+[Precinct]+[Six]">Wight of Precinct Six</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Phantasm]">Jace's Phantasm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undercity]+[Informer]">Undercity Informer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Guildmage]">Duskmantle Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]">Snapcaster Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Grind]">Mind Grind</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Sculpt]">Mind Sculpt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]">Dimir Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dream]+[Twist]">Dream Twist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]">Nephalia Drownyard</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -296,103 +250,58 @@ While originally I considered [Liliana of the Veil](https://web.archive.org/web/
 
 With all of those changes, that brings the decklist to:
 
-#### Gavin Verhey's Den of Secrets
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en/decklist/deck-list-73f26b24968a9bdf3bbc845a7b76b6f4.txt?n=Gavin%20Verhey%27s%20Den%20of%20Secrets)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-##### Creature (14)
-
-4 [Wight of Precinct Six](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wight]+[of]+[Precinct]+[Six]) 4 [Jace's Phantasm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Phantasm]) 2 [Duskmantle Guildmage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Guildmage]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 
-
-##### Sorcery (7)
-
-4 [Mind Sculpt](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Sculpt]) 3 [Paranoid Delusions](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Paranoid]+[Delusions]) 
-
-##### Instant (11)
-
-3 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 4 [Thought Scour](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]) 2 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 1 [Murder](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murder]) 1 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 
-
-##### Land (24)
-
-4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 5 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 7 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### Blue (20)
-
-4 [Jace's Phantasm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Phantasm]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Mind Sculpt](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Sculpt]) 4 [Thought Scour](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]) 4 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-##### Black (8)
-
-4 [Wight of Precinct Six](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wight]+[of]+[Precinct]+[Six]) 2 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 1 [Murder](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murder]) 1 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 
-
-##### Multi colored (8)
-
-2 [Duskmantle Guildmage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Guildmage]) 3 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 3 [Paranoid Delusions](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Paranoid]+[Delusions]) 
-
-##### Colorless (24)
-
-4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 5 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 7 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Jace's Phantasm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Phantasm]) 4 [Thought Scour](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]) 
-
-##### 2 (23)
-
-4 [Wight of Precinct Six](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wight]+[of]+[Precinct]+[Six]) 2 [Duskmantle Guildmage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Guildmage]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Mind Sculpt](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Sculpt]) 3 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 2 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 1 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 3 [Paranoid Delusions](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Paranoid]+[Delusions]) 
-
-##### 3 (1)
-
-1 [Murder](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murder]) 
-
-##### 5 (4)
-
-4 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-36 Cards 
-
-##### Common (26)
-
-5 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 7 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mind Sculpt](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Sculpt]) 4 [Thought Scour](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]) 2 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 1 [Murder](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murder]) 3 [Paranoid Delusions](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Paranoid]+[Delusions]) 
-
-##### Uncommon (14)
-
-4 [Wight of Precinct Six](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wight]+[of]+[Precinct]+[Six]) 4 [Jace's Phantasm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Phantasm]) 2 [Duskmantle Guildmage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Guildmage]) 3 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 1 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 
-
-##### Rare (16)
-
-4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 
-
-##### Mythic (4)
-
-4 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave) 
-
-[Deal Another Hand](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Paranoid+Delusions)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Paranoid+Delusions)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nephalia+Drownyard)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Sculpt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wight+of+Precinct+Six)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duskmantle+Guildmage)
+<section class="archive-deck" data-deck id="gavin_verheys_den_of_secrets">
+<h2>Gavin Verhey's Den of Secrets</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]">Jace, Memory Adept</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wight]+[of]+[Precinct]+[Six]">Wight of Precinct Six</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Phantasm]">Jace's Phantasm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Guildmage]">Duskmantle Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]">Snapcaster Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Sculpt]">Mind Sculpt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Paranoid]+[Delusions]">Paranoid Delusions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]">Dimir Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]">Thought Scour</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]">Victim of Night</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murder]">Murder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]">Ultimate Price</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]">Nephalia Drownyard</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -404,1215 +313,721 @@ A lot of people have been asking for milling decks recently, and so I'm glad Dim
 
 There were plenty of great Dimir submissions that weren't featured above—if you're looking for a take on the Dimir guild, take a glance at these!
 
-#### Shota Sugawara's Cipher Grower
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en/decklist/deck-list-879a673fc6288c2a354b3e7cafa327b6.txt?n=Shota%20Sugawara%27s%20Cipher%20Grower)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Nivmagus Elemental](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nivmagus]+[Elemental]) 4 [Augur of Bolas](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Augur]+[of]+[Bolas]) 4 [Invisible Stalker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Invisible]+[Stalker]) 2 [Talrand, Sky Summoner](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Talrand,]+[Sky]+[Summoner]) 2 [Duskmantle Seer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Seer]) 
-
-##### Sorcery (12)
-
-4 [Artful Dodge](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artful]+[Dodge]) 4 [Hands of Binding](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hands]+[of]+[Binding]) 4 [Call of the Nightwing](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Call]+[of]+[the]+[Nightwing]) 
-
-##### Instant (8)
-
-2 [Unsummon](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unsummon]) 4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 2 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Land (24)
-
-12 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-60 Cards 
-
-##### Blue (26)
-
-4 [Augur of Bolas](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Augur]+[of]+[Bolas]) 4 [Invisible Stalker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Invisible]+[Stalker]) 2 [Talrand, Sky Summoner](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Talrand,]+[Sky]+[Summoner]) 2 [Unsummon](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unsummon]) 4 [Artful Dodge](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artful]+[Dodge]) 4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 2 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 4 [Hands of Binding](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hands]+[of]+[Binding]) 
-
-##### Multi colored (10)
-
-4 [Nivmagus Elemental](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nivmagus]+[Elemental]) 2 [Duskmantle Seer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Seer]) 4 [Call of the Nightwing](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Call]+[of]+[the]+[Nightwing]) 
-
-##### Colorless (24)
-
-12 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-60 Cards 
-
-##### 1 (10)
-
-4 [Nivmagus Elemental](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nivmagus]+[Elemental]) 2 [Unsummon](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unsummon]) 4 [Artful Dodge](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artful]+[Dodge]) 
-
-##### 2 (18)
-
-4 [Augur of Bolas](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Augur]+[of]+[Bolas]) 4 [Invisible Stalker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Invisible]+[Stalker]) 4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 2 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 4 [Hands of Binding](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hands]+[of]+[Binding]) 
-
-##### 4 (8)
-
-2 [Talrand, Sky Summoner](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Talrand,]+[Sky]+[Summoner]) 2 [Duskmantle Seer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Seer]) 4 [Call of the Nightwing](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Call]+[of]+[the]+[Nightwing]) 
-
-36 Cards 
-
-##### Common (32)
-
-12 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Unsummon](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unsummon]) 4 [Artful Dodge](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artful]+[Dodge]) 4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 2 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 4 [Hands of Binding](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hands]+[of]+[Binding]) 
-
-##### Uncommon (12)
-
-4 [Augur of Bolas](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Augur]+[of]+[Bolas]) 4 [Invisible Stalker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Invisible]+[Stalker]) 4 [Call of the Nightwing](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Call]+[of]+[the]+[Nightwing]) 
-
-##### Rare (14)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Nivmagus Elemental](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nivmagus]+[Elemental]) 2 [Talrand, Sky Summoner](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Talrand,]+[Sky]+[Summoner]) 
-
-##### Mythic (2)
-
-2 [Duskmantle Seer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Seer]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island) 
-
-[Deal Another Hand](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unsummon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Artful+Dodge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Think+Twice)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Augur+of+Bolas)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duskmantle+Seer)
-
-  
-
-#### Tony Camper's Crypt Ghast Blast
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en/decklist/deck-list-56291c3932134707f22f831e6978dfd1.txt?n=Tony%20Camper%27s%20Crypt%20Ghast%20Blast)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Liliana of the Dark Realms](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Dark]+[Realms]) 
-
-##### Creature (12)
-
-4 [Crypt Ghast](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crypt]+[Ghast]) 4 [Nightveil Specter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Realmwright](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Realmwright]) 
-
-##### Sorcery (7)
-
-4 [Mind Grind](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Grind]) 3 [Temporal Mastery](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temporal]+[Mastery]) 
-
-##### Instant (15)
-
-4 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 3 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 4 [Griptide](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griptide]) 4 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 
-
-##### Enchantment (4)
-
-4 [Soul Ransom](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Ransom]) 
-
-##### Land (20)
-
-1 [Blood Crypt](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 1 [Godless Shrine](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 5 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Overgrown Tomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-61 Cards 
-
-##### Blue (14)
-
-4 [Realmwright](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Realmwright]) 3 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 4 [Griptide](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griptide]) 3 [Temporal Mastery](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temporal]+[Mastery]) 
-
-##### Black (7)
-
-4 [Crypt Ghast](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crypt]+[Ghast]) 3 [Liliana of the Dark Realms](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Dark]+[Realms]) 
-
-##### Multi colored (20)
-
-4 [Nightveil Specter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Soul Ransom](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Ransom]) 4 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 4 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 4 [Mind Grind](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Grind]) 
-
-##### Colorless (20)
-
-1 [Blood Crypt](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 1 [Godless Shrine](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 5 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Overgrown Tomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-61 Cards 
-
-##### 1 (4)
-
-4 [Realmwright](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Realmwright]) 
-
-##### 2 (8)
-
-4 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 4 [Mind Grind](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Grind]) 
-
-##### 3 (11)
-
-4 [Nightveil Specter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 3 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 4 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 
-
-##### 4 (15)
-
-4 [Crypt Ghast](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crypt]+[Ghast]) 4 [Soul Ransom](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Ransom]) 4 [Griptide](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griptide]) 3 [Liliana of the Dark Realms](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Dark]+[Realms]) 
-
-##### 7 (3)
-
-3 [Temporal Mastery](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temporal]+[Mastery]) 
-
-41 Cards 
-
-##### Common (17)
-
-5 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Griptide](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griptide]) 4 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 
-
-##### Uncommon (7)
-
-4 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 3 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 
-
-##### Rare (31)
-
-1 [Blood Crypt](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 1 [Godless Shrine](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 1 [Overgrown Tomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Crypt Ghast](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crypt]+[Ghast]) 4 [Nightveil Specter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Realmwright](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Realmwright]) 4 [Soul Ransom](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Ransom]) 4 [Mind Grind](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Grind]) 
-
-##### Mythic (6)
-
-3 [Temporal Mastery](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temporal]+[Mastery]) 3 [Liliana of the Dark Realms](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Dark]+[Realms]) 
-
-61 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt) 
-
-[Deal Another Hand](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liliana+of+the+Dark+Realms)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Griptide)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Ransom)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Realmwright)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liliana+of+the+Dark+Realms)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temporal+Mastery)
-
-  
-
-#### Robert Doane-Solomon's Cipher Slicer
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en/decklist/deck-list-f36d07766924c0a1f3f07f6a6dc46f69.txt?n=Robert%20Doane-Solomon%27s%20Cipher%20Slicer)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-2 [Jace, Architect of Thought](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 1 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-##### Creature (14)
-
-4 [Invisible Stalker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Invisible]+[Stalker]) 4 [Deathcult Rogue](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathcult]+[Rogue]) 4 [Latch Seeker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Latch]+[Seeker]) 2 [Lazav, Dimir Mastermind](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lazav,]+[Dimir]+[Mastermind]) 
-
-##### Sorcery (18)
-
-4 [Hands of Binding](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hands]+[of]+[Binding]) 4 [Shadow Slice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shadow]+[Slice]) 4 [Paranoid Delusions](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Paranoid]+[Delusions]) 4 [Last Thoughts](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Thoughts]) 2 [Call of the Nightwing](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Call]+[of]+[the]+[Nightwing]) 
-
-##### Artifact (1)
-
-1 [Ring of Evos Isle](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ring]+[of]+[Evos]+[Isle]) 
-
-##### Land (24)
-
-6 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Dimir Guildgate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Guildgate]) 1 [Rogue's Passage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rogue]+[Passage]) 
-
-60 Cards 
-
-##### Blue (19)
-
-4 [Invisible Stalker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Invisible]+[Stalker]) 4 [Latch Seeker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Latch]+[Seeker]) 4 [Hands of Binding](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hands]+[of]+[Binding]) 4 [Last Thoughts](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Thoughts]) 2 [Jace, Architect of Thought](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 1 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-##### Black (4)
-
-4 [Shadow Slice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shadow]+[Slice]) 
-
-##### Multi colored (12)
-
-4 [Deathcult Rogue](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathcult]+[Rogue]) 2 [Lazav, Dimir Mastermind](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lazav,]+[Dimir]+[Mastermind]) 4 [Paranoid Delusions](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Paranoid]+[Delusions]) 2 [Call of the Nightwing](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Call]+[of]+[the]+[Nightwing]) 
-
-##### Colorless (25)
-
-6 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Dimir Guildgate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Guildgate]) 1 [Rogue's Passage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rogue]+[Passage]) 1 [Ring of Evos Isle](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ring]+[of]+[Evos]+[Isle]) 
-
-60 Cards 
-
-##### 2 (13)
-
-4 [Invisible Stalker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Invisible]+[Stalker]) 4 [Hands of Binding](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hands]+[of]+[Binding]) 4 [Paranoid Delusions](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Paranoid]+[Delusions]) 1 [Ring of Evos Isle](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ring]+[of]+[Evos]+[Isle]) 
-
-##### 3 (8)
-
-4 [Deathcult Rogue](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathcult]+[Rogue]) 4 [Latch Seeker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Latch]+[Seeker]) 
-
-##### 4 (10)
-
-2 [Lazav, Dimir Mastermind](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lazav,]+[Dimir]+[Mastermind]) 4 [Last Thoughts](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Thoughts]) 2 [Call of the Nightwing](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Call]+[of]+[the]+[Nightwing]) 2 [Jace, Architect of Thought](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-##### 5 (5)
-
-4 [Shadow Slice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shadow]+[Slice]) 1 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-36 Cards 
-
-##### Common (35)
-
-6 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Dimir Guildgate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Guildgate]) 4 [Deathcult Rogue](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathcult]+[Rogue]) 4 [Hands of Binding](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hands]+[of]+[Binding]) 4 [Shadow Slice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shadow]+[Slice]) 4 [Paranoid Delusions](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Paranoid]+[Delusions]) 4 [Last Thoughts](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Thoughts]) 
-
-##### Uncommon (12)
-
-1 [Rogue's Passage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rogue]+[Passage]) 4 [Invisible Stalker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Invisible]+[Stalker]) 4 [Latch Seeker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Latch]+[Seeker]) 2 [Call of the Nightwing](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Call]+[of]+[the]+[Nightwing]) 1 [Ring of Evos Isle](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ring]+[of]+[Evos]+[Isle]) 
-
-##### Rare (8)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-##### Mythic (5)
-
-2 [Lazav, Dimir Mastermind](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lazav,]+[Dimir]+[Mastermind]) 2 [Jace, Architect of Thought](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 1 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island) 
-
-[Deal Another Hand](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Last+Thoughts)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadow+Slice)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Paranoid+Delusions)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-  
-
-#### Kent Mayson's Mill Yourself Zombie
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en/decklist/deck-list-a1d1fedcfdf4660c4d0b0ff16df84895.txt?n=Kent%20Mayson%27s%20Mill%20Yourself%20Zombie)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-##### Creature (29)
-
-4 [Gravecrawler](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 4 [Havengul Lich](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Havengul]+[Lich]) 2 [Havengul Runebinder](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Havengul]+[Runebinder]) 2 [Laboratory Maniac](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Laboratory]+[Maniac]) 3 [Mindshrieker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindshrieker]) 3 [Mirror-Mad Phantasm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror-Mad]+[Phantasm]) 4 [Misthollow Griffin](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misthollow]+[Griffin]) 4 [Skaab Ruinator](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[Ruinator]) 3 [Undercity Informer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undercity]+[Informer]) 
-
-##### Sorcery (6)
-
-2 [Army of the Damned](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Army]+[of]+[the]+[Damned]) 4 [Increasing Confusion](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Increasing]+[Confusion]) 
-
-##### Land (23)
-
-2 [Cavern of Souls](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[of]+[Souls]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 6 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 5 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-60 Cards 
-
-##### Blue (24)
-
-2 [Havengul Runebinder](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Havengul]+[Runebinder]) 2 [Laboratory Maniac](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Laboratory]+[Maniac]) 3 [Mindshrieker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindshrieker]) 3 [Mirror-Mad Phantasm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror-Mad]+[Phantasm]) 4 [Misthollow Griffin](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misthollow]+[Griffin]) 4 [Skaab Ruinator](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[Ruinator]) 4 [Increasing Confusion](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Increasing]+[Confusion]) 2 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-##### Black (9)
-
-4 [Gravecrawler](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 3 [Undercity Informer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undercity]+[Informer]) 2 [Army of the Damned](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Army]+[of]+[the]+[Damned]) 
-
-##### Multi colored (4)
-
-4 [Havengul Lich](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Havengul]+[Lich]) 
-
-##### Colorless (23)
-
-2 [Cavern of Souls](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[of]+[Souls]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 6 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 5 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Gravecrawler](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 4 [Increasing Confusion](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Increasing]+[Confusion]) 
-
-##### 2 (3)
-
-3 [Mindshrieker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindshrieker]) 
-
-##### 3 (9)
-
-2 [Laboratory Maniac](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Laboratory]+[Maniac]) 4 [Skaab Ruinator](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[Ruinator]) 3 [Undercity Informer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undercity]+[Informer]) 
-
-##### 4 (6)
-
-2 [Havengul Runebinder](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Havengul]+[Runebinder]) 4 [Misthollow Griffin](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misthollow]+[Griffin]) 
-
-##### 5 (9)
-
-4 [Havengul Lich](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Havengul]+[Lich]) 3 [Mirror-Mad Phantasm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror-Mad]+[Phantasm]) 2 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-##### 8 (2)
-
-2 [Army of the Damned](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Army]+[of]+[the]+[Damned]) 
-
-37 Cards 
-
-##### Common (11)
-
-6 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (3)
-
-3 [Undercity Informer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undercity]+[Informer]) 
-
-##### Rare (27)
-
-2 [Cavern of Souls](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[of]+[Souls]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 2 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Gravecrawler](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 2 [Havengul Runebinder](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Havengul]+[Runebinder]) 2 [Laboratory Maniac](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Laboratory]+[Maniac]) 3 [Mindshrieker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindshrieker]) 4 [Increasing Confusion](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Increasing]+[Confusion]) 
-
-##### Mythic (19)
-
-4 [Havengul Lich](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Havengul]+[Lich]) 3 [Mirror-Mad Phantasm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror-Mad]+[Phantasm]) 4 [Misthollow Griffin](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misthollow]+[Griffin]) 4 [Skaab Ruinator](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[Ruinator]) 2 [Army of the Damned](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Army]+[of]+[the]+[Damned]) 2 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cavern+of+Souls) 
-
-[Deal Another Hand](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravecrawler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nephalia+Drownyard)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-  
-
-#### Devin Carter's Delves into Duskmantle
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en/decklist/deck-list-ec83587a7e50664c283bfd731644438d.txt?n=Devin%20Carter%27s%20Delves%20into%20Duskmantle)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### Creature (12)
-
-4 [Duskmantle Seer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Seer]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Delver of Secrets](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Delver]+[of]+[Secrets]) 
-
-##### Instant (25)
-
-4 [Thought Scour](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]) 4 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 4 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 4 [Tragic Slip](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 3 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 2 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 
-
-##### Land (21)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 3 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 6 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Nightveil Specter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 2 [Essence Scatter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Essence]+[Scatter]) 2 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Dispel](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 2 [Duress](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 2 [Appetite for Brains](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Appetite]+[for]+[Brains]) 1 [Psychic Spiral](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Spiral]) 
-
-##### Blue (27)
-
-4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Delver of Secrets](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Delver]+[of]+[Secrets]) 4 [Thought Scour](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]) 4 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 2 [Essence Scatter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Essence]+[Scatter]) 2 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Dispel](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 1 [Psychic Spiral](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Spiral]) 
-
-##### Black (17)
-
-4 [Tragic Slip](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 3 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 2 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 2 [Duress](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 2 [Appetite for Brains](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Appetite]+[for]+[Brains]) 
-
-##### Multi colored (10)
-
-4 [Duskmantle Seer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Seer]) 4 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 2 [Nightveil Specter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 
-
-##### Colorless (21)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 3 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 6 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-75 Cards 
-
-##### 1 (18)
-
-4 [Delver of Secrets](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Delver]+[of]+[Secrets]) 4 [Thought Scour](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]) 4 [Tragic Slip](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 2 [Dispel](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 2 [Duress](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Appetite for Brains](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Appetite]+[for]+[Brains]) 
-
-##### 2 (23)
-
-4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 3 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 2 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Essence Scatter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Essence]+[Scatter]) 2 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 
-
-##### 3 (8)
-
-4 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 2 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 2 [Nightveil Specter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 
-
-##### 4 (4)
-
-4 [Duskmantle Seer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Seer]) 
-
-##### 5 (1)
-
-1 [Psychic Spiral](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Spiral]) 
-
-54 Cards 
-
-##### Common (38)
-
-6 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Delver of Secrets](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Delver]+[of]+[Secrets]) 4 [Thought Scour](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]) 4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 4 [Tragic Slip](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 2 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Essence Scatter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Essence]+[Scatter]) 2 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Dispel](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 2 [Duress](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 
-
-##### Uncommon (14)
-
-4 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 4 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 3 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 2 [Appetite for Brains](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Appetite]+[for]+[Brains]) 1 [Psychic Spiral](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Spiral]) 
-
-##### Rare (17)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 3 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 2 [Nightveil Specter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 
-
-##### Mythic (6)
-
-4 [Duskmantle Seer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Seer]) 2 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb) 
-
-[Deal Another Hand](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Charm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snapcaster+Mage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Think+Twice)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snapcaster+Mage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ultimate+Price)
-
-  
-
-#### Joseph Kuzmanovski's Zombitude
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en/decklist/deck-list-f955e336149df0b08a548e96f7bed151.txt?n=Joseph%20Kuzmanovski%27s%20Zombitude)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-4 [Diregraf Captain](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diregraf]+[Captain]) 4 [Geralf's Messenger](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geralf]+[Messenger]) 3 [Armored Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Skaab]) 4 [Screeching Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 4 [Blood Artist](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 4 [Bloodthrone Vampire](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodthrone]+[Vampire]) 4 [Gravecrawler](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 3 [Archaeomancer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archaeomancer]) 
-
-##### Sorcery (10)
-
-3 [Immortal Servitude](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Immortal]+[Servitude]) 3 [Sign in Blood](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sign]+[in]+[Blood]) 4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 
-
-##### Land (20)
-
-10 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Cavern of Souls](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[of]+[Souls]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Cyclonic Rift](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 3 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 4 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 4 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 
-
-##### Blue (25)
-
-3 [Armored Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Skaab]) 4 [Screeching Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 3 [Archaeomancer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archaeomancer]) 4 [Cyclonic Rift](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 3 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 4 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 4 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 
-
-##### Black (23)
-
-4 [Geralf's Messenger](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geralf]+[Messenger]) 4 [Blood Artist](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 4 [Bloodthrone Vampire](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodthrone]+[Vampire]) 4 [Gravecrawler](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 3 [Sign in Blood](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sign]+[in]+[Blood]) 4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 
-
-##### Multi colored (7)
-
-4 [Diregraf Captain](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diregraf]+[Captain]) 3 [Immortal Servitude](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Immortal]+[Servitude]) 
-
-##### Colorless (20)
-
-10 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Cavern of Souls](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[of]+[Souls]) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Gravecrawler](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 4 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 
-
-##### 2 (23)
-
-4 [Screeching Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 4 [Blood Artist](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 4 [Bloodthrone Vampire](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodthrone]+[Vampire]) 3 [Sign in Blood](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sign]+[in]+[Blood]) 4 [Cyclonic Rift](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 4 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### 3 (17)
-
-4 [Diregraf Captain](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diregraf]+[Captain]) 4 [Geralf's Messenger](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geralf]+[Messenger]) 3 [Armored Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Skaab]) 3 [Immortal Servitude](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Immortal]+[Servitude]) 3 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 
-
-##### 4 (7)
-
-3 [Archaeomancer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archaeomancer]) 4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 
-
-55 Cards 
-
-##### Common (35)
-
-10 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Armored Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Skaab]) 4 [Screeching Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 4 [Bloodthrone Vampire](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodthrone]+[Vampire]) 3 [Archaeomancer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archaeomancer]) 3 [Sign in Blood](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sign]+[in]+[Blood]) 4 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 4 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 
-
-##### Uncommon (11)
-
-4 [Diregraf Captain](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diregraf]+[Captain]) 4 [Blood Artist](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 3 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 
-
-##### Rare (29)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Cavern of Souls](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[of]+[Souls]) 4 [Geralf's Messenger](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geralf]+[Messenger]) 4 [Gravecrawler](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 3 [Immortal Servitude](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Immortal]+[Servitude]) 4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 4 [Cyclonic Rift](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Geralf%27s+Messenger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodthrone+Vampire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravecrawler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sign+in+Blood)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armored+Skaab)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Archaeomancer)
-
-  
-
-#### Kazuaki Yamamoto's Immortal Sacritude
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en/decklist/deck-list-7d1483b8eba8c3e96aabc39c6c501987.txt?n=Kazuaki%20Yamamoto%27s%20Immortal%20Sacritude)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Alchemist's Apprentice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alchemist]+[Apprentice]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 3 [Screeching Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 4 [Blood Artist](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 4 [Ravenous Rats](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Bloodthrone Vampire](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodthrone]+[Vampire]) 2 [Disciple of Griselbrand](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Griselbrand]) 
-
-##### Sorcery (4)
-
-4 [Immortal Servitude](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Immortal]+[Servitude]) 
-
-##### Instant (7)
-
-3 [Thought Scour](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]) 4 [Forbidden Alchemy](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Alchemy]) 
-
-##### Land (24)
-
-7 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 9 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Pack Rat](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 3 [Fog Bank](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fog]+[Bank]) 3 [Dead Weight](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dead]+[Weight]) 3 [Dispel](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 2 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 
-
-##### Blue (26)
-
-4 [Alchemist's Apprentice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alchemist]+[Apprentice]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 3 [Screeching Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 3 [Thought Scour](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]) 4 [Forbidden Alchemy](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Alchemy]) 3 [Fog Bank](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fog]+[Bank]) 3 [Dispel](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 2 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 
-
-##### Black (21)
-
-4 [Blood Artist](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 4 [Ravenous Rats](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Bloodthrone Vampire](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodthrone]+[Vampire]) 2 [Disciple of Griselbrand](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Griselbrand]) 4 [Pack Rat](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 3 [Dead Weight](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dead]+[Weight]) 
-
-##### Multi colored (4)
-
-4 [Immortal Servitude](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Immortal]+[Servitude]) 
-
-##### Colorless (24)
-
-7 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 9 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-75 Cards 
-
-##### 1 (11)
-
-3 [Thought Scour](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]) 3 [Dead Weight](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dead]+[Weight]) 3 [Dispel](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 2 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 
-
-##### 2 (32)
-
-4 [Alchemist's Apprentice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alchemist]+[Apprentice]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 3 [Screeching Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 4 [Blood Artist](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 4 [Ravenous Rats](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Bloodthrone Vampire](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodthrone]+[Vampire]) 2 [Disciple of Griselbrand](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Griselbrand]) 4 [Pack Rat](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 3 [Fog Bank](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fog]+[Bank]) 
-
-##### 3 (8)
-
-4 [Forbidden Alchemy](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Alchemy]) 4 [Immortal Servitude](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Immortal]+[Servitude]) 
-
-51 Cards 
-
-##### Common (46)
-
-7 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 9 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Alchemist's Apprentice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alchemist]+[Apprentice]) 3 [Screeching Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 4 [Ravenous Rats](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Bloodthrone Vampire](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodthrone]+[Vampire]) 3 [Thought Scour](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]) 4 [Forbidden Alchemy](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Alchemy]) 3 [Dead Weight](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dead]+[Weight]) 3 [Dispel](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 2 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 
-
-##### Uncommon (9)
-
-4 [Blood Artist](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 2 [Disciple of Griselbrand](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Griselbrand]) 3 [Fog Bank](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fog]+[Bank]) 
-
-##### Rare (20)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Immortal Servitude](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Immortal]+[Servitude]) 4 [Pack Rat](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island) 
-
-[Deal Another Hand](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Immortal+Servitude)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Screeching+Skaab)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alchemist%27s+Apprentice)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Rats)
-
-  
-
-#### Richard Lawrence's Draw-Go
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en/decklist/deck-list-70a098be4ff77e7631b9e33cb632a46f.txt?n=Richard%20Lawrence%27s%20Draw-Go)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-2 [Jace, Architect of Thought](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 2 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### Creature (2)
-
-2 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 
-
-##### Sorcery (4)
-
-4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 
-
-##### Instant (20)
-
-4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 3 [Forbidden Alchemy](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Alchemy]) 2 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 3 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 1 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 3 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 2 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 
-
-##### Artifact (1)
-
-1 [Elixir of Immortality](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elixir]+[of]+[Immortality]) 
-
-##### Enchantment (2)
-
-2 [Curse of Death's Hold](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[Death]+[Hold]) 
-
-##### Land (27)
-
-7 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Evolving Wilds](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 3 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 3 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 2 [Ghost Quarter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]) 
-
-60 Cards 
-
-##### Blue (14)
-
-2 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 3 [Forbidden Alchemy](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Alchemy]) 3 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 2 [Jace, Architect of Thought](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-##### Black (14)
-
-2 [Curse of Death's Hold](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[Death]+[Hold]) 4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 3 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 1 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 2 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### Multi colored (4)
-
-2 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 2 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 
-
-##### Colorless (28)
-
-7 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Evolving Wilds](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 3 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 3 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 2 [Ghost Quarter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]) 1 [Elixir of Immortality](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elixir]+[of]+[Immortality]) 
-
-60 Cards 
-
-##### 1 (4)
-
-1 [Elixir of Immortality](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elixir]+[of]+[Immortality]) 3 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 
-
-##### 2 (14)
-
-2 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 2 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 3 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 1 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 
-
-##### 3 (7)
-
-3 [Forbidden Alchemy](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Alchemy]) 2 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 2 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### 4 (6)
-
-4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 2 [Jace, Architect of Thought](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-##### 5 (2)
-
-2 [Curse of Death's Hold](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[Death]+[Hold]) 
-
-33 Cards 
-
-##### Common (31)
-
-7 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Evolving Wilds](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 3 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 3 [Forbidden Alchemy](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Alchemy]) 3 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 3 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 2 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 
-
-##### Uncommon (6)
-
-2 [Ghost Quarter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]) 1 [Elixir of Immortality](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elixir]+[of]+[Immortality]) 2 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 1 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 
-
-##### Rare (19)
-
-4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 3 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 2 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 2 [Curse of Death's Hold](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[Death]+[Hold]) 4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 
-
-##### Mythic (4)
-
-2 [Jace, Architect of Thought](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 2 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Architect+of+Thought)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devour+Flesh)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Charm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Think+Twice)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-  
-
-#### Anonymous's Take a BoW
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en/decklist/deck-list-e1037f4db91a4bf4ca9713523a8ae327.txt?n=Anonymous%27s%20Take%20a%20BoW)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (8)
-
-4 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 4 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### Creature (32)
-
-4 [Augur of Bolas](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Augur]+[of]+[Bolas]) 4 [Bane Alley Broker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bane]+[Alley]+[Broker]) 4 [Civilized Scholar](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Civilized]+[Scholar]) 4 [Dungeon Geists](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dungeon]+[Geists]) 4 [Fog Bank](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fog]+[Bank]) 4 [Pack Rat](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Vampire Nighthawk](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 
-
-##### Sorcery (28)
-
-4 [Diabolic Revelation](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Revelation]) 4 [Increasing Ambition](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Increasing]+[Ambition]) 4 [Amass the Components](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Amass]+[the]+[Components]) 4 [Barter in Blood](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barter]+[in]+[Blood]) 4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 4 [Sever the Bloodline](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sever]+[the]+[Bloodline]) 4 [Sign in Blood](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sign]+[in]+[Blood]) 
-
-##### Instant (40)
-
-4 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 4 [Cyclonic Rift](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 4 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 4 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 4 [Forbidden Alchemy](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Alchemy]) 4 [Murder](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murder]) 4 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 4 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 4 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 
-
-##### Artifact (12)
-
-4 [Gilded Lotus](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gilded]+[Lotus]) 4 [Dimir Keyrune](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Keyrune]) 4 [Warden of the Wall](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Wall]) 
-
-##### Enchantment (12)
-
-4 [Battle of Wits](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battle]+[of]+[Wits]) 4 [Curse of Death's Hold](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[Death]+[Hold]) 4 [Soul Ransom](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Ransom]) 
-
-##### Land (90)
-
-4 [Dimir Guildgate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Guildgate]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Evolving Wilds](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 4 [Ghost Quarter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]) 4 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 4 [Thespian's Stage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thespian]+[Stage]) 27 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 35 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-222 Cards 
-
-##### Sideboard (15)
-
-4 [Dispel](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 4 [Witchbane Orb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witchbane]+[Orb]) 4 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 3 [Elixir of Immortality](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elixir]+[of]+[Immortality]) 
-
-##### Blue (60)
-
-4 [Augur of Bolas](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Augur]+[of]+[Bolas]) 4 [Civilized Scholar](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Civilized]+[Scholar]) 4 [Dungeon Geists](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dungeon]+[Geists]) 4 [Fog Bank](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fog]+[Bank]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Battle of Wits](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battle]+[of]+[Wits]) 4 [Amass the Components](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Amass]+[the]+[Components]) 4 [Cyclonic Rift](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 4 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 4 [Forbidden Alchemy](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Alchemy]) 4 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 4 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 4 [Dispel](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 4 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Black (56)
-
-4 [Pack Rat](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Vampire Nighthawk](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 4 [Diabolic Revelation](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Revelation]) 4 [Increasing Ambition](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Increasing]+[Ambition]) 4 [Barter in Blood](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barter]+[in]+[Blood]) 4 [Curse of Death's Hold](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[Death]+[Hold]) 4 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 4 [Murder](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murder]) 4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 4 [Sever the Bloodline](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sever]+[the]+[Bloodline]) 4 [Sign in Blood](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sign]+[in]+[Blood]) 4 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 4 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 4 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### Multi colored (12)
-
-4 [Bane Alley Broker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bane]+[Alley]+[Broker]) 4 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 4 [Soul Ransom](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Ransom]) 
-
-##### Colorless (109)
-
-4 [Dimir Guildgate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Guildgate]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Evolving Wilds](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 4 [Ghost Quarter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]) 4 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 4 [Thespian's Stage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thespian]+[Stage]) 27 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 35 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Gilded Lotus](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gilded]+[Lotus]) 4 [Dimir Keyrune](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Keyrune]) 4 [Warden of the Wall](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Wall]) 4 [Witchbane Orb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witchbane]+[Orb]) 3 [Elixir of Immortality](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elixir]+[of]+[Immortality]) 
-
-237 Cards 
-
-##### 1 (11)
-
-4 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 4 [Dispel](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 3 [Elixir of Immortality](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elixir]+[of]+[Immortality]) 
-
-##### 2 (44)
-
-4 [Augur of Bolas](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Augur]+[of]+[Bolas]) 4 [Fog Bank](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fog]+[Bank]) 4 [Pack Rat](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Cyclonic Rift](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 4 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 4 [Sign in Blood](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sign]+[in]+[Blood]) 4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 4 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 4 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 4 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### 3 (40)
-
-4 [Bane Alley Broker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bane]+[Alley]+[Broker]) 4 [Civilized Scholar](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Civilized]+[Scholar]) 4 [Vampire Nighthawk](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 4 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 4 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 4 [Forbidden Alchemy](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Alchemy]) 4 [Murder](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murder]) 4 [Dimir Keyrune](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Keyrune]) 4 [Warden of the Wall](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Wall]) 4 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### 4 (28)
-
-4 [Dungeon Geists](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dungeon]+[Geists]) 4 [Amass the Components](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Amass]+[the]+[Components]) 4 [Barter in Blood](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barter]+[in]+[Blood]) 4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 4 [Sever the Bloodline](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sever]+[the]+[Bloodline]) 4 [Soul Ransom](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Ransom]) 4 [Witchbane Orb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witchbane]+[Orb]) 
-
-##### 5 (24)
-
-4 [Battle of Wits](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battle]+[of]+[Wits]) 4 [Diabolic Revelation](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Revelation]) 4 [Increasing Ambition](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Increasing]+[Ambition]) 4 [Curse of Death's Hold](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[Death]+[Hold]) 4 [Gilded Lotus](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gilded]+[Lotus]) 4 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-147 Cards 
-
-##### Common (114)
-
-4 [Dimir Guildgate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Guildgate]) 4 [Evolving Wilds](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 27 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 35 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Amass the Components](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Amass]+[the]+[Components]) 4 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 4 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 4 [Forbidden Alchemy](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Alchemy]) 4 [Murder](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murder]) 4 [Sign in Blood](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sign]+[in]+[Blood]) 4 [Syncopate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 4 [Think Twice](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 4 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 4 [Dispel](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 4 [Negate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Uncommon (47)
-
-4 [Ghost Quarter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]) 4 [Augur of Bolas](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Augur]+[of]+[Bolas]) 4 [Bane Alley Broker](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bane]+[Alley]+[Broker]) 4 [Civilized Scholar](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Civilized]+[Scholar]) 4 [Fog Bank](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fog]+[Bank]) 4 [Vampire Nighthawk](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 4 [Barter in Blood](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barter]+[in]+[Blood]) 4 [Dissipate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 4 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 4 [Dimir Keyrune](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Keyrune]) 4 [Warden of the Wall](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Wall]) 3 [Elixir of Immortality](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elixir]+[of]+[Immortality]) 
-
-##### Rare (64)
-
-4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 4 [Thespian's Stage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thespian]+[Stage]) 4 [Dungeon Geists](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dungeon]+[Geists]) 4 [Pack Rat](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Battle of Wits](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battle]+[of]+[Wits]) 4 [Diabolic Revelation](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Revelation]) 4 [Increasing Ambition](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Increasing]+[Ambition]) 4 [Curse of Death's Hold](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[Death]+[Hold]) 4 [Cyclonic Rift](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 4 [Sever the Bloodline](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sever]+[the]+[Bloodline]) 4 [Soul Ransom](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Ransom]) 4 [Witchbane Orb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witchbane]+[Orb]) 
-
-##### Mythic (12)
-
-4 [Gilded Lotus](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gilded]+[Lotus]) 4 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 4 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-237 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Guildgate) 
-
-[Deal Another Hand](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warden+of+the+Wall)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bane+Alley+Broker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cyclonic+Rift)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Memory+Adept)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Curse+of+Death%27s+Hold)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-  
-
-#### Takahashi Kazuyasu'S Thief
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en/decklist/deck-list-452fffda481dfa3b7184c42ba38d7705.txt?n=Takahashi%20Kazuyasu%27S%20Thief)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-1 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 3 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### Creature (8)
-
-2 [Nightveil Specter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 3 [Havengul Lich](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Havengul]+[Lich]) 3 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 
-
-##### Sorcery (4)
-
-4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 
-
-##### Instant (8)
-
-1 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 2 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 3 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 2 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 
-
-##### Artifact (12)
-
-4 [Chromatic Lantern](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chromatic]+[Lantern]) 2 [Dimir Keyrune](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Keyrune]) 4 [Prophetic Prism](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prophetic]+[Prism]) 2 [Trading Post](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trading]+[Post]) 
-
-##### Land (24)
-
-4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 2 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 13 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shimmering Grotto](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shimmering]+[Grotto]) 
-
-60 Cards 
-
-##### Blue (4)
-
-3 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 1 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-##### Black (13)
-
-1 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 3 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 2 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 3 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### Multi colored (7)
-
-2 [Nightveil Specter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 3 [Havengul Lich](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Havengul]+[Lich]) 2 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 
-
-##### Colorless (36)
-
-4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 2 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 13 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shimmering Grotto](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shimmering]+[Grotto]) 4 [Chromatic Lantern](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chromatic]+[Lantern]) 2 [Dimir Keyrune](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Keyrune]) 4 [Prophetic Prism](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prophetic]+[Prism]) 2 [Trading Post](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trading]+[Post]) 
-
-60 Cards 
-
-##### 2 (13)
-
-3 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Prophetic Prism](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prophetic]+[Prism]) 1 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 3 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 2 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 
-
-##### 3 (13)
-
-2 [Nightveil Specter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Chromatic Lantern](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chromatic]+[Lantern]) 2 [Dimir Keyrune](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Keyrune]) 2 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 3 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### 4 (6)
-
-2 [Trading Post](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trading]+[Post]) 4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 
-
-##### 5 (4)
-
-3 [Havengul Lich](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Havengul]+[Lich]) 1 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-36 Cards 
-
-##### Common (25)
-
-13 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shimmering Grotto](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shimmering]+[Grotto]) 4 [Prophetic Prism](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prophetic]+[Prism]) 2 [Psychic Strike](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]) 3 [Victim of Night](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 2 [Devour Flesh](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 
-
-##### Uncommon (3)
-
-2 [Dimir Keyrune](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Keyrune]) 1 [Ultimate Price](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 
-
-##### Rare (25)
-
-4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 2 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 2 [Nightveil Specter](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 3 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Chromatic Lantern](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chromatic]+[Lantern]) 2 [Trading Post](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trading]+[Post]) 4 [Mutilate](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 
-
-##### Mythic (7)
-
-3 [Havengul Lich](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Havengul]+[Lich]) 1 [Jace, Memory Adept](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 3 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave) 
-
-[Deal Another Hand](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Victim+of+Night)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Havengul+Lich)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Keyrune)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Victim+of+Night)
-
-  
-
-#### Adam Cotner's Skaabs!
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en/decklist/deck-list-2299dee8aefd3ec8ad74399879dcfd9d.txt?n=Adam%20Cotner%27s%20Skaabs%21)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (36)
-
-4 [Armored Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Skaab]) 4 [Deranged Assistant](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deranged]+[Assistant]) 4 [Gravecrawler](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 3 [Misthollow Griffin](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misthollow]+[Griffin]) 3 [Relentless Skaabs](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Relentless]+[Skaabs]) 4 [Sage's Row Denizen](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sage]+[Row]+[Denizen]) 4 [Screeching Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 1 [Skaab goliath](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[goliath]) 4 [Skaab Ruinator](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[Ruinator]) 1 [Stitched Drake](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stitched]+[Drake]) 4 [Undercity Informer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undercity]+[Informer]) 
-
-##### Land (24)
-
-8 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 
-
-60 Cards 
-
-##### Blue (28)
-
-4 [Armored Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Skaab]) 4 [Deranged Assistant](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deranged]+[Assistant]) 3 [Misthollow Griffin](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misthollow]+[Griffin]) 3 [Relentless Skaabs](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Relentless]+[Skaabs]) 4 [Sage's Row Denizen](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sage]+[Row]+[Denizen]) 4 [Screeching Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 1 [Skaab goliath](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[goliath]) 4 [Skaab Ruinator](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[Ruinator]) 1 [Stitched Drake](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stitched]+[Drake]) 
-
-##### Black (8)
-
-4 [Gravecrawler](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 4 [Undercity Informer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undercity]+[Informer]) 
-
-##### Colorless (24)
-
-8 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Gravecrawler](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 
-
-##### 2 (8)
-
-4 [Deranged Assistant](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deranged]+[Assistant]) 4 [Screeching Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 
-
-##### 3 (17)
-
-4 [Armored Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Skaab]) 4 [Sage's Row Denizen](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sage]+[Row]+[Denizen]) 4 [Skaab Ruinator](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[Ruinator]) 1 [Stitched Drake](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stitched]+[Drake]) 4 [Undercity Informer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undercity]+[Informer]) 
-
-##### 4 (3)
-
-3 [Misthollow Griffin](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misthollow]+[Griffin]) 
-
-##### 5 (3)
-
-3 [Relentless Skaabs](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Relentless]+[Skaabs]) 
-
-##### 6 (1)
-
-1 [Skaab goliath](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[goliath]) 
-
-36 Cards 
-
-##### Common (29)
-
-8 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Armored Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Skaab]) 4 [Deranged Assistant](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deranged]+[Assistant]) 4 [Sage's Row Denizen](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sage]+[Row]+[Denizen]) 4 [Screeching Skaab](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 1 [Stitched Drake](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stitched]+[Drake]) 
-
-##### Uncommon (8)
-
-3 [Relentless Skaabs](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Relentless]+[Skaabs]) 1 [Skaab goliath](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[goliath]) 4 [Undercity Informer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undercity]+[Informer]) 
-
-##### Rare (16)
-
-4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Nephalia Drownyard](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]) 4 [Gravecrawler](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 
-
-##### Mythic (7)
-
-3 [Misthollow Griffin](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misthollow]+[Griffin]) 4 [Skaab Ruinator](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[Ruinator]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island) 
-
-[Deal Another Hand](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skaab+Ruinator)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Undercity+Informer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Screeching+Skaab)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-
-  
-
-#### Masashi Uemura's Trespass on Nivmagus
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en/decklist/deck-list-69c7a4394f99a845881f572bbe03f337.txt?n=Masashi%20Uemura%27s%20Trespass%20on%20Nivmagus)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### Creature (12)
-
-4 [Duskmantle Seer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Seer]) 4 [Nivmagus Elemental](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nivmagus]+[Elemental]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 
-
-##### Sorcery (13)
-
-2 [Appetite for Brains](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Appetite]+[for]+[Brains]) 3 [Artful Dodge](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artful]+[Dodge]) 4 [Duress](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 4 [Hands of Binding](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hands]+[of]+[Binding]) 
-
-##### Instant (11)
-
-2 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 2 [Mizzium Skin](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Skin]) 3 [Tragic Slip](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 4 [Unsummon](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unsummon]) 
-
-##### Land (21)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 7 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-60 Cards 
-
-##### Blue (17)
-
-4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 3 [Artful Dodge](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artful]+[Dodge]) 4 [Hands of Binding](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hands]+[of]+[Binding]) 2 [Mizzium Skin](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Skin]) 4 [Unsummon](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unsummon]) 
-
-##### Black (12)
-
-2 [Appetite for Brains](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Appetite]+[for]+[Brains]) 4 [Duress](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Tragic Slip](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 3 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### Multi colored (10)
-
-4 [Duskmantle Seer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Seer]) 4 [Nivmagus Elemental](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nivmagus]+[Elemental]) 2 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 
-
-##### Colorless (21)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 7 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-60 Cards 
-
-##### 1 (22)
-
-4 [Nivmagus Elemental](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nivmagus]+[Elemental]) 2 [Appetite for Brains](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Appetite]+[for]+[Brains]) 3 [Artful Dodge](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artful]+[Dodge]) 4 [Duress](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Mizzium Skin](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Skin]) 3 [Tragic Slip](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 4 [Unsummon](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unsummon]) 
-
-##### 2 (10)
-
-4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 2 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 4 [Hands of Binding](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hands]+[of]+[Binding]) 
-
-##### 3 (3)
-
-3 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### 4 (4)
-
-4 [Duskmantle Seer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Seer]) 
-
-39 Cards 
-
-##### Common (33)
-
-7 [Island](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Swamp](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Artful Dodge](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artful]+[Dodge]) 4 [Duress](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 4 [Hands of Binding](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hands]+[of]+[Binding]) 2 [Mizzium Skin](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Skin]) 3 [Tragic Slip](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 4 [Unsummon](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unsummon]) 
-
-##### Uncommon (4)
-
-2 [Appetite for Brains](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Appetite]+[for]+[Brains]) 2 [Dimir Charm](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]) 
-
-##### Rare (16)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Nivmagus Elemental](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nivmagus]+[Elemental]) 4 [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 
-
-##### Mythic (7)
-
-4 [Duskmantle Seer](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Seer]) 3 [Liliana of the Veil](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb) 
-
-[Deal Another Hand](https://web.archive.org/web/20130318000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Artful+Dodge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nivmagus+Elemental)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snapcaster+Mage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nivmagus+Elemental)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="shota_sugawaras_cipher_grower">
+<h2>Shota Sugawara's Cipher Grower</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nivmagus]+[Elemental]">Nivmagus Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Augur]+[of]+[Bolas]">Augur of Bolas</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Invisible]+[Stalker]">Invisible Stalker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Talrand,]+[Sky]+[Summoner]">Talrand, Sky Summoner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Seer]">Duskmantle Seer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artful]+[Dodge]">Artful Dodge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hands]+[of]+[Binding]">Hands of Binding</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Call]+[of]+[the]+[Nightwing]">Call of the Nightwing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unsummon]">Unsummon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]">Think Twice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="tony_campers_crypt_ghast_blast">
+<h2>Tony Camper's Crypt Ghast Blast</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Dark]+[Realms]">Liliana of the Dark Realms</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crypt]+[Ghast]">Crypt Ghast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]">Nightveil Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Realmwright]">Realmwright</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Grind]">Mind Grind</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temporal]+[Mastery]">Temporal Mastery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]">Dimir Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]">Dissipate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griptide]">Griptide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]">Psychic Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Ransom]">Soul Ransom</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="robert_doane-solomons_cipher_slicer">
+<h2>Robert Doane-Solomon's Cipher Slicer</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]">Jace, Architect of Thought</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]">Jace, Memory Adept</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Invisible]+[Stalker]">Invisible Stalker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathcult]+[Rogue]">Deathcult Rogue</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Latch]+[Seeker]">Latch Seeker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lazav,]+[Dimir]+[Mastermind]">Lazav, Dimir Mastermind</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hands]+[of]+[Binding]">Hands of Binding</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shadow]+[Slice]">Shadow Slice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Paranoid]+[Delusions]">Paranoid Delusions</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Thoughts]">Last Thoughts</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Call]+[of]+[the]+[Nightwing]">Call of the Nightwing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ring]+[of]+[Evos]+[Isle]">Ring of Evos Isle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Guildgate]">Dimir Guildgate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rogue]+[Passage]">Rogue's Passage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="kent_maysons_mill_yourself_zombie">
+<h2>Kent Mayson's Mill Yourself Zombie</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]">Jace, Memory Adept</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]">Gravecrawler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Havengul]+[Lich]">Havengul Lich</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Havengul]+[Runebinder]">Havengul Runebinder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Laboratory]+[Maniac]">Laboratory Maniac</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindshrieker]">Mindshrieker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror-Mad]+[Phantasm]">Mirror-Mad Phantasm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misthollow]+[Griffin]">Misthollow Griffin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[Ruinator]">Skaab Ruinator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undercity]+[Informer]">Undercity Informer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Army]+[of]+[the]+[Damned]">Army of the Damned</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Increasing]+[Confusion]">Increasing Confusion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[of]+[Souls]">Cavern of Souls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]">Nephalia Drownyard</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="devin_carters_delves_into_duskmantle">
+<h2>Devin Carter's Delves into Duskmantle</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]">Liliana of the Veil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Seer]">Duskmantle Seer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]">Snapcaster Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Delver]+[of]+[Secrets]">Delver of Secrets</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]">Thought Scour</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]">Dissipate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]">Dimir Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]">Think Twice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]">Tragic Slip</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]">Ultimate Price</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]">Devour Flesh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]">Nephalia Drownyard</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]">Nightveil Specter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Essence]+[Scatter]">Essence Scatter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]">Victim of Night</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Appetite]+[for]+[Brains]">Appetite for Brains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Spiral]">Psychic Spiral</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="joseph_kuzmanovskis_zombitude">
+<h2>Joseph Kuzmanovski's Zombitude</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diregraf]+[Captain]">Diregraf Captain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geralf]+[Messenger]">Geralf's Messenger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Skaab]">Armored Skaab</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]">Screeching Skaab</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]">Blood Artist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodthrone]+[Vampire]">Bloodthrone Vampire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]">Gravecrawler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archaeomancer]">Archaeomancer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Immortal]+[Servitude]">Immortal Servitude</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sign]+[in]+[Blood]">Sign in Blood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]">Mutilate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[of]+[Souls]">Cavern of Souls</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]">Cyclonic Rift</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]">Dissipate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]">Syncopate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="kazuaki_yamamotos_immortal_sacritude">
+<h2>Kazuaki Yamamoto's Immortal Sacritude</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alchemist]+[Apprentice]">Alchemist's Apprentice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]">Snapcaster Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]">Screeching Skaab</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]">Blood Artist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]">Ravenous Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodthrone]+[Vampire]">Bloodthrone Vampire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Griselbrand]">Disciple of Griselbrand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Immortal]+[Servitude]">Immortal Servitude</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]">Thought Scour</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Alchemy]">Forbidden Alchemy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]">Pack Rat</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fog]+[Bank]">Fog Bank</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dead]+[Weight]">Dead Weight</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]">Syncopate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="richard_lawrences_draw-go">
+<h2>Richard Lawrence's Draw-Go</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]">Jace, Architect of Thought</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]">Liliana of the Veil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]">Snapcaster Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]">Mutilate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]">Think Twice</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Alchemy]">Forbidden Alchemy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]">Dimir Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]">Devour Flesh</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]">Victim of Night</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]">Ultimate Price</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]">Syncopate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]">Psychic Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elixir]+[of]+[Immortality]">Elixir of Immortality</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[Death]+[Hold]">Curse of Death's Hold</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (27)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]">Evolving Wilds</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]">Nephalia Drownyard</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]">Ghost Quarter</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="anonymouss_take_a_bow">
+<h2>Anonymous's Take a BoW</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (222)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]">Jace, Memory Adept</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]">Liliana of the Veil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Augur]+[of]+[Bolas]">Augur of Bolas</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bane]+[Alley]+[Broker]">Bane Alley Broker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Civilized]+[Scholar]">Civilized Scholar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dungeon]+[Geists]">Dungeon Geists</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fog]+[Bank]">Fog Bank</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]">Pack Rat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]">Vampire Nighthawk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]">Snapcaster Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Revelation]">Diabolic Revelation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Increasing]+[Ambition]">Increasing Ambition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Amass]+[the]+[Components]">Amass the Components</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barter]+[in]+[Blood]">Barter in Blood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]">Mutilate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sever]+[the]+[Bloodline]">Sever the Bloodline</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sign]+[in]+[Blood]">Sign in Blood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (40)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]">Psychic Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]">Cyclonic Rift</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]">Devour Flesh</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]">Dissipate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Alchemy]">Forbidden Alchemy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murder]">Murder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]">Syncopate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]">Think Twice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]">Ultimate Price</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]">Victim of Night</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gilded]+[Lotus]">Gilded Lotus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Keyrune]">Dimir Keyrune</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Wall]">Warden of the Wall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battle]+[of]+[Wits]">Battle of Wits</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[Death]+[Hold]">Curse of Death's Hold</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Ransom]">Soul Ransom</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (90)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Guildgate]">Dimir Guildgate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]">Evolving Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]">Ghost Quarter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]">Nephalia Drownyard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thespian]+[Stage]">Thespian's Stage</a></li>
+<li data-quantity="27"><span class="archive-deck-quantity">27</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="35"><span class="archive-deck-quantity">35</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]">Dispel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witchbane]+[Orb]">Witchbane Orb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elixir]+[of]+[Immortality]">Elixir of Immortality</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="takahashi_kazuyasus_thief">
+<h2>Takahashi Kazuyasu'S Thief</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]">Jace, Memory Adept</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]">Liliana of the Veil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]">Nightveil Specter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Havengul]+[Lich]">Havengul Lich</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]">Snapcaster Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]">Mutilate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]">Ultimate Price</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Strike]">Psychic Strike</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]">Victim of Night</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]">Devour Flesh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chromatic]+[Lantern]">Chromatic Lantern</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Keyrune]">Dimir Keyrune</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prophetic]+[Prism]">Prophetic Prism</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trading]+[Post]">Trading Post</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]">Nephalia Drownyard</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shimmering]+[Grotto]">Shimmering Grotto</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="adam_cotners_skaabs">
+<h2>Adam Cotner's Skaabs!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (36)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Skaab]">Armored Skaab</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deranged]+[Assistant]">Deranged Assistant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]">Gravecrawler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misthollow]+[Griffin]">Misthollow Griffin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Relentless]+[Skaabs]">Relentless Skaabs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sage]+[Row]+[Denizen]">Sage's Row Denizen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]">Screeching Skaab</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[goliath]">Skaab goliath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[Ruinator]">Skaab Ruinator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stitched]+[Drake]">Stitched Drake</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undercity]+[Informer]">Undercity Informer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nephalia]+[Drownyard]">Nephalia Drownyard</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="masashi_uemuras_trespass_on_nivmagus">
+<h2>Masashi Uemura's Trespass on Nivmagus</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]">Liliana of the Veil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duskmantle]+[Seer]">Duskmantle Seer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nivmagus]+[Elemental]">Nivmagus Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]">Snapcaster Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Appetite]+[for]+[Brains]">Appetite for Brains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artful]+[Dodge]">Artful Dodge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hands]+[of]+[Binding]">Hands of Binding</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dimir]+[Charm]">Dimir Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Skin]">Mizzium Skin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]">Tragic Slip</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unsummon]">Unsummon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

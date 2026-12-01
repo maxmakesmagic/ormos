@@ -140,109 +140,65 @@ Think you and your friends could survive something like a zombie apocalypse? Wel
 
 You can read a lot more about [the creator's thoughts in his article](http://www.quietspeculation.com/2011/09/horde-magic-a-new-way-to-play-magic-and-survive-zombie-invasions/), but the main point is that it should feel like a mindless horde out to savage you. Speaking of the horde, grab your cricket bats as this is what was proposed as a Zombie-based horde deck:
 
-#### Zombies!
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-1 [Yixlid Jailer](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYixlid%5D+%5BJailer%5D) 2 [Nested Ghoul](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNested%5D+%5BGhoul%5D) 2 [Infectious Host](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfectious%5D+%5BHost%5D) 1 [Blind Creeper](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BCreeper%5D) 2 [Soulless One](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BOne%5D) 2 [Vengeful Dead](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDead%5D) 1 [Fleshbag Marauder](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 1 [Carrion Wurm](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BWurm%5D) 3 [Maggot Carrier](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaggot%5D+%5BCarrier%5D) 4 [Cackling Fiend](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BFiend%5D) 1 [Death Baron](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BBaron%5D) 1 [Grave Titan](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BTitan%5D) 2 [Severed Legion](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevered%5D+%5BLegion%5D) 1 [Skulking Knight](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulking%5D+%5BKnight%5D) 1 [Undead Warchief](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BWarchief%5D) 2 [Rotting Fensnake](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BFensnake%5D) 1 [Unbreathing Horde](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnbreathing%5D+%5BHorde%5D) 1 [Walking Corpse](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BCorpse%5D) 
-
-##### Sorcery (6)
-
-1 [Twilight's Call](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BCall%5D) 2 [Delirium Skeins](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 1 [Army of the Damned](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmy%5D+%5Bof%5D+%5Bthe%5D+%5BDamned%5D) 1 [Plague Wind](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BWind%5D) 1 [Damnation](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-##### Enchantment (5)
-
-1 [Endless Ranks of the Dead](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BRanks%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 2 [Bad Moon](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 1 [Call to the Grave](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5Bthe%5D+%5BGrave%5D) 1 [Forsaken Wastes](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForsaken%5D+%5BWastes%5D) 
-
-##### Other (60)
-
-55 Zombie Tokens 5 Zombie Giant Tokens 
-
-100 Cards 
-
-##### Black (40)
-
-1 [Yixlid Jailer](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYixlid%5D+%5BJailer%5D) 2 [Nested Ghoul](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNested%5D+%5BGhoul%5D) 2 [Infectious Host](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfectious%5D+%5BHost%5D) 1 [Blind Creeper](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BCreeper%5D) 2 [Soulless One](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BOne%5D) 2 [Vengeful Dead](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDead%5D) 1 [Fleshbag Marauder](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 1 [Carrion Wurm](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BWurm%5D) 3 [Maggot Carrier](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaggot%5D+%5BCarrier%5D) 4 [Cackling Fiend](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BFiend%5D) 1 [Death Baron](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BBaron%5D) 1 [Grave Titan](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BTitan%5D) 2 [Severed Legion](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevered%5D+%5BLegion%5D) 1 [Skulking Knight](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulking%5D+%5BKnight%5D) 1 [Undead Warchief](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BWarchief%5D) 2 [Rotting Fensnake](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BFensnake%5D) 1 [Unbreathing Horde](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnbreathing%5D+%5BHorde%5D) 1 [Walking Corpse](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BCorpse%5D) 1 [Twilight's Call](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BCall%5D) 2 [Delirium Skeins](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 1 [Endless Ranks of the Dead](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BRanks%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 1 [Army of the Damned](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmy%5D+%5Bof%5D+%5Bthe%5D+%5BDamned%5D) 2 [Bad Moon](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 1 [Call to the Grave](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5Bthe%5D+%5BGrave%5D) 1 [Plague Wind](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BWind%5D) 1 [Damnation](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 1 [Forsaken Wastes](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForsaken%5D+%5BWastes%5D) 
-
-##### Colorless (60)
-
-55 Zombie Tokens 5 Zombie Giant Tokens 
-
-100 Cards 
-
-##### 1 (3)
-
-3 [Maggot Carrier](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaggot%5D+%5BCarrier%5D) 
-
-##### 2 (5)
-
-1 [Yixlid Jailer](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYixlid%5D+%5BJailer%5D) 1 [Blind Creeper](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BCreeper%5D) 1 [Walking Corpse](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BCorpse%5D) 2 [Bad Moon](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 
-
-##### 3 (11)
-
-2 [Infectious Host](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfectious%5D+%5BHost%5D) 1 [Fleshbag Marauder](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 1 [Death Baron](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BBaron%5D) 2 [Severed Legion](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevered%5D+%5BLegion%5D) 1 [Skulking Knight](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulking%5D+%5BKnight%5D) 1 [Unbreathing Horde](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnbreathing%5D+%5BHorde%5D) 2 [Delirium Skeins](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 1 [Forsaken Wastes](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForsaken%5D+%5BWastes%5D) 
-
-##### 4 (13)
-
-2 [Soulless One](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BOne%5D) 2 [Vengeful Dead](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDead%5D) 4 [Cackling Fiend](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BFiend%5D) 1 [Undead Warchief](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BWarchief%5D) 2 [Rotting Fensnake](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BFensnake%5D) 1 [Endless Ranks of the Dead](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BRanks%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 1 [Damnation](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-##### 5 (4)
-
-2 [Nested Ghoul](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNested%5D+%5BGhoul%5D) 1 [Carrion Wurm](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BWurm%5D) 1 [Call to the Grave](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5Bthe%5D+%5BGrave%5D) 
-
-##### 6 (2)
-
-1 [Grave Titan](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BTitan%5D) 1 [Twilight's Call](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BCall%5D) 
-
-##### 8 (1)
-
-1 [Army of the Damned](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmy%5D+%5Bof%5D+%5Bthe%5D+%5BDamned%5D) 
-
-##### 9 (1)
-
-1 [Plague Wind](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BWind%5D) 
-
-40 Cards 
-
-##### Common (81)
-
-55 Zombie Tokens 5 Zombie Giant Tokens 2 [Infectious Host](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfectious%5D+%5BHost%5D) 1 [Blind Creeper](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BCreeper%5D) 2 [Vengeful Dead](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDead%5D) 1 [Fleshbag Marauder](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 3 [Maggot Carrier](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaggot%5D+%5BCarrier%5D) 4 [Cackling Fiend](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BFiend%5D) 2 [Severed Legion](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevered%5D+%5BLegion%5D) 1 [Skulking Knight](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulking%5D+%5BKnight%5D) 2 [Rotting Fensnake](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BFensnake%5D) 1 [Walking Corpse](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BCorpse%5D) 2 [Delirium Skeins](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 
-
-##### Uncommon (7)
-
-1 [Yixlid Jailer](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYixlid%5D+%5BJailer%5D) 2 [Nested Ghoul](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNested%5D+%5BGhoul%5D) 2 [Soulless One](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BOne%5D) 1 [Carrion Wurm](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BWurm%5D) 1 [Undead Warchief](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BWarchief%5D) 
-
-##### Rare (9)
-
-1 [Death Baron](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BBaron%5D) 1 [Unbreathing Horde](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnbreathing%5D+%5BHorde%5D) 1 [Twilight's Call](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BCall%5D) 1 [Endless Ranks of the Dead](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BRanks%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 2 [Bad Moon](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 1 [Call to the Grave](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5Bthe%5D+%5BGrave%5D) 1 [Plague Wind](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BWind%5D) 1 [Forsaken Wastes](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForsaken%5D+%5BWastes%5D) 
-
-##### Mythic (3)
-
-1 [Grave Titan](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BTitan%5D) 1 [Army of the Damned](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmy%5D+%5Bof%5D+%5Bthe%5D+%5BDamned%5D) 1 [Damnation](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-100 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zombie+Tokens)
-
-[Deal Another Hand](https://web.archive.org/web/20111018000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bad+Moon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cackling+Fiend)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delirium+Skeins)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vengeful+Dead)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yixlid+Jailer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rotting+Fensnake)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nested+Ghoul)
-
-a:29:{i:0;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:2:"55";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:1;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Yixlid Jailer";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nested Ghoul";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Infectious Host";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blind Creeper";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Soulless One";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Vengeful Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fleshbag Marauder";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Carrion Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Maggot Carrier";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cackling Fiend";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Death Baron";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Grave Titan";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Severed Legion";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Skulking Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Undead Warchief";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rotting Fensnake";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Unbreathing Horde";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Walking Corpse";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Twilight's Call";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Delirium Skeins";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Endless Ranks of the Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Army of the Damned";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Bad Moon";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Call to the Grave";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Plague Wind";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Damnation";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Forsaken Wastes";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="zombies">
+<h2>Zombies!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (100)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYixlid%5D+%5BJailer%5D">Yixlid Jailer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNested%5D+%5BGhoul%5D">Nested Ghoul</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfectious%5D+%5BHost%5D">Infectious Host</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BCreeper%5D">Blind Creeper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BOne%5D">Soulless One</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDead%5D">Vengeful Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D">Fleshbag Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BWurm%5D">Carrion Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaggot%5D+%5BCarrier%5D">Maggot Carrier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BFiend%5D">Cackling Fiend</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BBaron%5D">Death Baron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BTitan%5D">Grave Titan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevered%5D+%5BLegion%5D">Severed Legion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulking%5D+%5BKnight%5D">Skulking Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BWarchief%5D">Undead Warchief</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BFensnake%5D">Rotting Fensnake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnbreathing%5D+%5BHorde%5D">Unbreathing Horde</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BCorpse%5D">Walking Corpse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BCall%5D">Twilight's Call</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D">Delirium Skeins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmy%5D+%5Bof%5D+%5Bthe%5D+%5BDamned%5D">Army of the Damned</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BWind%5D">Plague Wind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D">Damnation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BRanks%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D">Endless Ranks of the Dead</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D">Bad Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5Bthe%5D+%5BGrave%5D">Call to the Grave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForsaken%5D+%5BWastes%5D">Forsaken Wastes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (60)</h4>
+<ul>
+<li data-quantity="55"><span class="archive-deck-quantity">55</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zombie+Tokens">Zombie Tokens</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zombie+Giant+Tokens">Zombie Giant Tokens</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

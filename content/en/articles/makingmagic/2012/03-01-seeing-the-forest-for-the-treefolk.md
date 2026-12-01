@@ -108,101 +108,60 @@ Before I continue, let me explain what exactly "Free-For-All" means. In a Multip
 
 It was with this understanding of the format that I chose the Treefolk deck. Let's take a look at it:
 
-#### 
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Chameleon Colossus](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 4 [Battlewand Oak](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewand%5D+%5BOak%5D) 4 [Dauntless Dourbark](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BDourbark%5D) 2 [Deadwood Treefolk](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadwood%5D+%5BTreefolk%5D) 4 [Heartwood Storyteller](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartwood%5D+%5BStoryteller%5D) 4 [Sheltering Ancient](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltering%5D+%5BAncient%5D) 4 [Timber Protector](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BProtector%5D) 
-
-##### Sorcery (4)
-
-4 [Into the North](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BNorth%5D) 
-
-##### Artifact (2)
-
-2 [Loxodon Warhammer](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### Land (24)
-
-2 [Highland Weald](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BWeald%5D) 2 [Scrying Sheets](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D) 20 [Snow-Covered Forest](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 
-
-##### Other (2)
-
-2 Boom/Bust 
-
-##### Tribal instant (2)
-
-2 [Rootgrapple](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootgrapple%5D) 
-
-60 Cards 
-
-##### Green (32)
-
-4 [Chameleon Colossus](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 4 [Battlewand Oak](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewand%5D+%5BOak%5D) 4 [Dauntless Dourbark](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BDourbark%5D) 2 [Deadwood Treefolk](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadwood%5D+%5BTreefolk%5D) 4 [Heartwood Storyteller](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartwood%5D+%5BStoryteller%5D) 4 [Sheltering Ancient](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltering%5D+%5BAncient%5D) 4 [Timber Protector](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BProtector%5D) 4 [Into the North](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BNorth%5D) 2 [Rootgrapple](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootgrapple%5D) 
-
-##### Colorless (28)
-
-2 [Highland Weald](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BWeald%5D) 2 [Scrying Sheets](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D) 20 [Snow-Covered Forest](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 2 Boom/Bust 2 [Loxodon Warhammer](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-60 Cards 
-
-##### 2 (8)
-
-4 [Sheltering Ancient](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltering%5D+%5BAncient%5D) 4 [Into the North](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BNorth%5D) 
-
-##### 3 (10)
-
-4 [Battlewand Oak](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewand%5D+%5BOak%5D) 4 [Heartwood Storyteller](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartwood%5D+%5BStoryteller%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### 4 (8)
-
-4 [Chameleon Colossus](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 4 [Dauntless Dourbark](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BDourbark%5D) 
-
-##### 5 (6)
-
-4 [Timber Protector](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BProtector%5D) 2 [Rootgrapple](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootgrapple%5D) 
-
-##### 6 (2)
-
-2 [Deadwood Treefolk](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadwood%5D+%5BTreefolk%5D) 
-
-34 Cards 
-
-##### Common (32)
-
-20 [Snow-Covered Forest](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 4 [Battlewand Oak](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewand%5D+%5BOak%5D) 2 Boom/Bust 4 [Into the North](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BNorth%5D) 2 [Rootgrapple](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootgrapple%5D) 
-
-##### Uncommon (8)
-
-2 [Highland Weald](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BWeald%5D) 2 [Deadwood Treefolk](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadwood%5D+%5BTreefolk%5D) 4 [Sheltering Ancient](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltering%5D+%5BAncient%5D) 
-
-##### Rare (20)
-
-2 [Scrying Sheets](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D) 4 [Chameleon Colossus](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 4 [Dauntless Dourbark](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BDourbark%5D) 4 [Heartwood Storyteller](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartwood%5D+%5BStoryteller%5D) 4 [Timber Protector](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BProtector%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Highland+Weald)
-
-[Deal Another Hand](https://web.archive.org/web/20120301000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dauntless+Dourbark)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Into+the+North)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chameleon+Colossus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chameleon+Colossus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rootgrapple)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Highland Weald";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Scrying Sheets";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Chameleon Colossus";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Battlewand Oak";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dauntless Dourbark";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Deadwood Treefolk";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Heartwood Storyteller";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sheltering Ancient";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Timber Protector";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Into the North";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Loxodon Warhammer";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Rootgrapple";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D">Chameleon Colossus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewand%5D+%5BOak%5D">Battlewand Oak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BDourbark%5D">Dauntless Dourbark</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadwood%5D+%5BTreefolk%5D">Deadwood Treefolk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartwood%5D+%5BStoryteller%5D">Heartwood Storyteller</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltering%5D+%5BAncient%5D">Sheltering Ancient</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BProtector%5D">Timber Protector</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BNorth%5D">Into the North</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D">Loxodon Warhammer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BWeald%5D">Highland Weald</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D">Scrying Sheets</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D">Snow-Covered Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boom%2FBust">Boom/Bust</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootgrapple%5D">Rootgrapple</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The Treefolk deck, I felt, had a few things going for it in the format I was about to play. First it had Heartwood Storyteller and Sheltering Ancient.
 

@@ -66,116 +66,77 @@ The creatures in this deck are chosen to be effective at all parts of the game. 
 
 [Ephara, God of the Polis](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ephara%2C+God+of+the+Polis) is part of the glue that holds this deck together. When you can consistently play creatures, Ephara will help you draw cards so you can get to higher-mana cards such as [Elspeth, Sun's Champion](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) and [Dictate of Heliod](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dictate+of+Heliod) without running out of creatures in play. This deck is also extremely capable of turning Ephara into a creature, with many cards that provide two mana symbols toward devotion to Ephara.
 
-#### trunks132's White-Blue Devotion
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140730000000/http://magic.wizards.com/en/decklist/deck-list-494413a6d8dac29acaba092ada4774d6.txt?n=trunks132%27s%20White-Blue%20Devotion)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Elspeth, Sun's Champion](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion)
-
-##### Creature (24)
-
-4 [Brimaz, King of Oreskos](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos)1 [Deputy of Acquittals](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deputy%2Bof%2BAcquittals)3 [Ephara, God of the Polis](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ephara%252C%2BGod%2Bof%2Bthe%2BPolis)4 [Keening Apparition](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Keening%2BApparition)4 [Lyev Skyknight](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lyev%2BSkyknight)4 [Precinct Captain](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Precinct%2BCaptain)4 [Soldier of the Pantheon](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soldier%2Bof%2Bthe%2BPantheon)
-
-##### Instant (2)
-
-2 [Brave the Elements](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brave%2Bthe%2BElements)
-
-##### Artifact (1)
-
-1 [Spear of Heliod](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spear%2Bof%2BHeliod)
-
-##### Enchantment (6)
-
-4 [Detention Sphere](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Detention%2BSphere)2 [Dictate of Heliod](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BHeliod)
-
-##### Land (25)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hallowed%2BFountain)2 [Mana Confluence](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Mutavault](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)9 [Plains](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)4 [Temple of Enlightenment](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BEnlightenment)2 [Temple of Silence](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Brave the Elements](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brave%2Bthe%2BElements)1 [Banishing Light](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)2 [Celestial Flare](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Celestial%2BFlare)1 [Deicide](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deicide)1 [Dispel](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dispel)3 [Fiendslayer Paladin](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fiendslayer%2BPaladin)1 [Glare of Heresy](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glare%2Bof%2BHeresy)2 [Negate](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate)3 [Supreme Verdict](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Supreme%2BVerdict)
-
-##### White (32)
-
-4 [Brimaz, King of Oreskos](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos)4 [Keening Apparition](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Keening%2BApparition)4 [Precinct Captain](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Precinct%2BCaptain)4 [Soldier of the Pantheon](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soldier%2Bof%2Bthe%2BPantheon)3 [Brave the Elements](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brave%2Bthe%2BElements)2 [Dictate of Heliod](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BHeliod)2 [Elspeth, Sun's Champion](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion)1 [Spear of Heliod](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spear%2Bof%2BHeliod)1 [Banishing Light](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)2 [Celestial Flare](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Celestial%2BFlare)1 [Deicide](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deicide)3 [Fiendslayer Paladin](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fiendslayer%2BPaladin)1 [Glare of Heresy](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glare%2Bof%2BHeresy)
-
-##### Blue (3)
-
-1 [Dispel](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dispel)2 [Negate](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate)
-
-##### Multi colored (15)
-
-1 [Deputy of Acquittals](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deputy%2Bof%2BAcquittals)3 [Ephara, God of the Polis](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ephara%252C%2BGod%2Bof%2Bthe%2BPolis)4 [Lyev Skyknight](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lyev%2BSkyknight)4 [Detention Sphere](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Detention%2BSphere)3 [Supreme Verdict](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Supreme%2BVerdict)
-
-##### Colorless (25)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hallowed%2BFountain)2 [Mana Confluence](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Mutavault](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)9 [Plains](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)4 [Temple of Enlightenment](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BEnlightenment)2 [Temple of Silence](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)
-
-75 Cards
-
-##### 1 (8)
-
-4 [Soldier of the Pantheon](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soldier%2Bof%2Bthe%2BPantheon)3 [Brave the Elements](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brave%2Bthe%2BElements)1 [Dispel](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dispel)
-
-##### 2 (15)
-
-1 [Deputy of Acquittals](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deputy%2Bof%2BAcquittals)4 [Keening Apparition](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Keening%2BApparition)4 [Precinct Captain](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Precinct%2BCaptain)2 [Celestial Flare](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Celestial%2BFlare)1 [Deicide](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deicide)1 [Glare of Heresy](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glare%2Bof%2BHeresy)2 [Negate](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate)
-
-##### 3 (17)
-
-4 [Brimaz, King of Oreskos](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos)4 [Lyev Skyknight](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lyev%2BSkyknight)4 [Detention Sphere](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Detention%2BSphere)1 [Spear of Heliod](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spear%2Bof%2BHeliod)1 [Banishing Light](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)3 [Fiendslayer Paladin](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fiendslayer%2BPaladin)
-
-##### 4 (6)
-
-3 [Ephara, God of the Polis](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ephara%252C%2BGod%2Bof%2Bthe%2BPolis)3 [Supreme Verdict](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Supreme%2BVerdict)
-
-##### 5 (2)
-
-2 [Dictate of Heliod](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BHeliod)
-
-##### 6 (2)
-
-2 [Elspeth, Sun's Champion](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion)
-
-50 Cards
-
-##### Common (19)
-
-9 [Plains](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)1 [Deputy of Acquittals](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deputy%2Bof%2BAcquittals)4 [Keening Apparition](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Keening%2BApparition)2 [Celestial Flare](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Celestial%2BFlare)1 [Dispel](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dispel)2 [Negate](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate)
-
-##### Uncommon (9)
-
-4 [Lyev Skyknight](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lyev%2BSkyknight)3 [Brave the Elements](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brave%2Bthe%2BElements)1 [Banishing Light](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)1 [Glare of Heresy](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glare%2Bof%2BHeresy)
-
-##### Rare (38)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hallowed%2BFountain)2 [Mana Confluence](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Mutavault](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)4 [Temple of Enlightenment](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BEnlightenment)2 [Temple of Silence](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)4 [Precinct Captain](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Precinct%2BCaptain)4 [Soldier of the Pantheon](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soldier%2Bof%2Bthe%2BPantheon)4 [Detention Sphere](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Detention%2BSphere)2 [Dictate of Heliod](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BHeliod)1 [Spear of Heliod](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spear%2Bof%2BHeliod)1 [Deicide](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deicide)3 [Fiendslayer Paladin](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fiendslayer%2BPaladin)3 [Supreme Verdict](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Supreme%2BVerdict)
-
-##### Mythic (9)
-
-4 [Brimaz, King of Oreskos](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos)3 [Ephara, God of the Polis](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ephara%252C%2BGod%2Bof%2Bthe%2BPolis)2 [Elspeth, Sun's Champion](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion)
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-
-[Deal Another Hand](https://web.archive.org/web/20140730000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Detention+Sphere)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Enlightenment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elspeth%2C+Sun%27s+Champion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ephara%2C+God+of+the+Polis)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deputy+of+Acquittals)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Precinct+Captain)
+<section class="archive-deck" data-deck id="trunkss_white-blue_devotion">
+<h2>trunks132's White-Blue Devotion</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elspeth%252C%2BSun%2527s%2BChampion">Elspeth, Sun's Champion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brimaz%252C%2BKing%2Bof%2BOreskos">Brimaz, King of Oreskos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Deputy%2Bof%2BAcquittals">Deputy of Acquittals</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ephara%252C%2BGod%2Bof%2Bthe%2BPolis">Ephara, God of the Polis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Keening%2BApparition">Keening Apparition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lyev%2BSkyknight">Lyev Skyknight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Precinct%2BCaptain">Precinct Captain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Soldier%2Bof%2Bthe%2BPantheon">Soldier of the Pantheon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brave%2Bthe%2BElements">Brave the Elements</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spear%2Bof%2BHeliod">Spear of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Detention%2BSphere">Detention Sphere</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dictate%2Bof%2BHeliod">Dictate of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hallowed%2BFountain">Hallowed Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BConfluence">Mana Confluence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mutavault">Mutavault</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BEnlightenment">Temple of Enlightenment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BSilence">Temple of Silence</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brave%2Bthe%2BElements">Brave the Elements</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Banishing%2BLight">Banishing Light</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Celestial%2BFlare">Celestial Flare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Deicide">Deicide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dispel">Dispel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Fiendslayer%2BPaladin">Fiendslayer Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Glare%2Bof%2BHeresy">Glare of Heresy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Negate">Negate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Supreme%2BVerdict">Supreme Verdict</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

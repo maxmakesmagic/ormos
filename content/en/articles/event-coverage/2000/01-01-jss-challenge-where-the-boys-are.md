@@ -99,304 +99,152 @@ The most interesting deck of the tournament is most certainly Jacob Kory's Ponza
 *   Final
     *   [Nathan beats Naveen 2-0](https://web.archive.org/web/20000101000000/http://archive.wizards.com/article.asp?x=PTLA01%5C836jss2)
 
-#### Jacob Kory
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (4)
-
-4 Primal Clay 4 Chimeric Idol 4 Veteran Brawler 4 Seal of Fire 4 Urza's Rage 3 Hammer of Bogardan 2 Cave-In 3 Tectonic Break 4 Stone Rain 4 Pillage 2 Dustbowl 4 Rishadan Port 1 Rath's Edge 17 Mountain \*4 Lightning Dart \*3 Ankh of Mishra \*3 Flashfires \*3 Flowstone Wall \*2 Cave-In 
-
-4 Cards 
-
-##### Colorless (4)
-
-4 Primal Clay 4 Chimeric Idol 4 Veteran Brawler 4 Seal of Fire 4 Urza's Rage 3 Hammer of Bogardan 2 Cave-In 3 Tectonic Break 4 Stone Rain 4 Pillage 2 Dustbowl 4 Rishadan Port 1 Rath's Edge 17 Mountain \*4 Lightning Dart \*3 Ankh of Mishra \*3 Flashfires \*3 Flowstone Wall \*2 Cave-In 
-
-4 Cards 
-
-0 Cards 
-
-##### Common (4)
-
-4 Primal Clay 4 Chimeric Idol 4 Veteran Brawler 4 Seal of Fire 4 Urza's Rage 3 Hammer of Bogardan 2 Cave-In 3 Tectonic Break 4 Stone Rain 4 Pillage 2 Dustbowl 4 Rishadan Port 1 Rath's Edge 17 Mountain \*4 Lightning Dart \*3 Ankh of Mishra \*3 Flashfires \*3 Flowstone Wall \*2 Cave-In 
-
-4 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Primal+Clay+4+Chimeric+Idol+4+Veteran+Brawler+4+Seal+of+Fire+4+Urza%27s+Rage+3+Hammer+of+Bogardan+2+Cave-In+3+Tectonic+Break+4+Stone+Rain+4+Pillage+2+Dustbowl+4+Rishadan+Port+1+Rath%27s+Edge+17+Mountain+%2A4+Lightning+Dart+%2A3+Ankh+of+Mishra+%2A3+Flashfires+%2A3+Flowstone+Wall+%2A2+Cave-In)
-
-[Deal Another Hand](https://web.archive.org/web/20000101000000/https://magic.wizards.com/en)
-
-a:1:{i:0;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}} 
+<section class="archive-deck" data-deck id="jacob_kory">
+<h2>Jacob Kory</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (4)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Primal+Clay+4+Chimeric+Idol+4+Veteran+Brawler+4+Seal+of+Fire+4+Urza%27s+Rage+3+Hammer+of+Bogardan+2+Cave-In+3+Tectonic+Break+4+Stone+Rain+4+Pillage+2+Dustbowl+4+Rishadan+Port+1+Rath%27s+Edge+17+Mountain+*4+Lightning+Dart+*3+Ankh+of+Mishra+*3+Flashfires+*3+Flowstone+Wall+*2+Cave-In">Primal Clay 4 Chimeric Idol 4 Veteran Brawler 4 Seal of Fire 4 Urza's Rage 3 Hammer of Bogardan 2 Cave-In 3 Tectonic Break 4 Stone Rain 4 Pillage 2 Dustbowl 4 Rishadan Port 1 Rath's Edge 17 Mountain *4 Lightning Dart *3 Ankh of Mishra *3 Flashfires *3 Flowstone Wall *2 Cave-In</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Scott Freeman
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (3)
-
-3 Prodigal Sorcerer 4 Spiketail Hatchling 4 Rishadan Airship 4 Chimeric Idol 4 Troublesome Spirit 4 Washout 4 Foil 3 Thwart 3 Daze 3 Gush 4 Rishadan Port 20 Island \*4 Submerge \*4 Withdraw \*3 Waterfront Bouncer \*2 Misdirection \*1 Thwart \*1 Prodigal Sorcerer 
-
-3 Cards 
-
-##### Colorless (3)
-
-3 Prodigal Sorcerer 4 Spiketail Hatchling 4 Rishadan Airship 4 Chimeric Idol 4 Troublesome Spirit 4 Washout 4 Foil 3 Thwart 3 Daze 3 Gush 4 Rishadan Port 20 Island \*4 Submerge \*4 Withdraw \*3 Waterfront Bouncer \*2 Misdirection \*1 Thwart \*1 Prodigal Sorcerer 
-
-3 Cards 
-
-0 Cards 
-
-##### Common (3)
-
-3 Prodigal Sorcerer 4 Spiketail Hatchling 4 Rishadan Airship 4 Chimeric Idol 4 Troublesome Spirit 4 Washout 4 Foil 3 Thwart 3 Daze 3 Gush 4 Rishadan Port 20 Island \*4 Submerge \*4 Withdraw \*3 Waterfront Bouncer \*2 Misdirection \*1 Thwart \*1 Prodigal Sorcerer 
-
-3 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prodigal+Sorcerer+4+Spiketail+Hatchling+4+Rishadan+Airship+4+Chimeric+Idol+4+Troublesome+Spirit+4+Washout+4+Foil+3+Thwart+3+Daze+3+Gush+4+Rishadan+Port+20+Island+%2A4+Submerge+%2A4+Withdraw+%2A3+Waterfront+Bouncer+%2A2+Misdirection+%2A1+Thwart+%2A1+Prodigal+Sorcerer)
-
-[Deal Another Hand](https://web.archive.org/web/20000101000000/https://magic.wizards.com/en)
-
-a:1:{i:0;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}} 
+<section class="archive-deck" data-deck id="scott_freeman">
+<h2>Scott Freeman</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (3)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prodigal+Sorcerer+4+Spiketail+Hatchling+4+Rishadan+Airship+4+Chimeric+Idol+4+Troublesome+Spirit+4+Washout+4+Foil+3+Thwart+3+Daze+3+Gush+4+Rishadan+Port+20+Island+*4+Submerge+*4+Withdraw+*3+Waterfront+Bouncer+*2+Misdirection+*1+Thwart+*1+Prodigal+Sorcerer">Prodigal Sorcerer 4 Spiketail Hatchling 4 Rishadan Airship 4 Chimeric Idol 4 Troublesome Spirit 4 Washout 4 Foil 3 Thwart 3 Daze 3 Gush 4 Rishadan Port 20 Island *4 Submerge *4 Withdraw *3 Waterfront Bouncer *2 Misdirection *1 Thwart *1 Prodigal Sorcerer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Naveen Gowda
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (4)
-
-4 Plague Spitter 4 Chilling Apparition 4 Abyssal Specter 4 Chimeric Idol 2 Thrashing Wumpus 3 Stupor 3 Snuff Out 2 Vendetta 2 Vampiric Tutor 1 Meekstone 1 Tsabo's Decree 3 Charcoal Diamond 4 Dark Ritual 3 Peat Bog 4 Rishadan Port 2 Dustbowl 14 Swamp \*3 Marauding Knight \*4 Perish \*2 Tsabo's Decree \*3 Cremate \*2 Meekstone \*1 Unmask 
-
-4 Cards 
-
-##### Colorless (4)
-
-4 Plague Spitter 4 Chilling Apparition 4 Abyssal Specter 4 Chimeric Idol 2 Thrashing Wumpus 3 Stupor 3 Snuff Out 2 Vendetta 2 Vampiric Tutor 1 Meekstone 1 Tsabo's Decree 3 Charcoal Diamond 4 Dark Ritual 3 Peat Bog 4 Rishadan Port 2 Dustbowl 14 Swamp \*3 Marauding Knight \*4 Perish \*2 Tsabo's Decree \*3 Cremate \*2 Meekstone \*1 Unmask 
-
-4 Cards 
-
-0 Cards 
-
-##### Common (4)
-
-4 Plague Spitter 4 Chilling Apparition 4 Abyssal Specter 4 Chimeric Idol 2 Thrashing Wumpus 3 Stupor 3 Snuff Out 2 Vendetta 2 Vampiric Tutor 1 Meekstone 1 Tsabo's Decree 3 Charcoal Diamond 4 Dark Ritual 3 Peat Bog 4 Rishadan Port 2 Dustbowl 14 Swamp \*3 Marauding Knight \*4 Perish \*2 Tsabo's Decree \*3 Cremate \*2 Meekstone \*1 Unmask 
-
-4 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plague+Spitter+4+Chilling+Apparition+4+Abyssal+Specter+4+Chimeric+Idol+2+Thrashing+Wumpus+3+Stupor+3+Snuff+Out+2+Vendetta+2+Vampiric+Tutor+1+Meekstone+1+Tsabo%27s+Decree+3+Charcoal+Diamond+4+Dark+Ritual+3+Peat+Bog+4+Rishadan+Port+2+Dustbowl+14+Swamp+%2A3+Marauding+Knight+%2A4+Perish+%2A2+Tsabo%27s+Decree+%2A3+Cremate+%2A2+Meekstone+%2A1+Unmask)
-
-[Deal Another Hand](https://web.archive.org/web/20000101000000/https://magic.wizards.com/en)
-
-a:1:{i:0;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}} 
+<section class="archive-deck" data-deck id="naveen_gowda">
+<h2>Naveen Gowda</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (4)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plague+Spitter+4+Chilling+Apparition+4+Abyssal+Specter+4+Chimeric+Idol+2+Thrashing+Wumpus+3+Stupor+3+Snuff+Out+2+Vendetta+2+Vampiric+Tutor+1+Meekstone+1+Tsabo%27s+Decree+3+Charcoal+Diamond+4+Dark+Ritual+3+Peat+Bog+4+Rishadan+Port+2+Dustbowl+14+Swamp+*3+Marauding+Knight+*4+Perish+*2+Tsabo%27s+Decree+*3+Cremate+*2+Meekstone+*1+Unmask">Plague Spitter 4 Chilling Apparition 4 Abyssal Specter 4 Chimeric Idol 2 Thrashing Wumpus 3 Stupor 3 Snuff Out 2 Vendetta 2 Vampiric Tutor 1 Meekstone 1 Tsabo's Decree 3 Charcoal Diamond 4 Dark Ritual 3 Peat Bog 4 Rishadan Port 2 Dustbowl 14 Swamp *3 Marauding Knight *4 Perish *2 Tsabo's Decree *3 Cremate *2 Meekstone *1 Unmask</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Rory Draxler
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (3)
-
-3 Prodigal Sorcerer 4 Spiketail Hatchling 4 Rishadan Airship 4 Chimeric Idol 4 Troublesome Spirit 4 Wash Out 3 Daze 4 Foil 3 Thwart 3 Gush 1 Rath's Edge 23 Island \*4 Withdraw \*4 Submerge \*3 Waterfront Bouncer \*3 Chill \*1 Prodigal Sorcerer 
-
-3 Cards 
-
-##### Colorless (3)
-
-3 Prodigal Sorcerer 4 Spiketail Hatchling 4 Rishadan Airship 4 Chimeric Idol 4 Troublesome Spirit 4 Wash Out 3 Daze 4 Foil 3 Thwart 3 Gush 1 Rath's Edge 23 Island \*4 Withdraw \*4 Submerge \*3 Waterfront Bouncer \*3 Chill \*1 Prodigal Sorcerer 
-
-3 Cards 
-
-0 Cards 
-
-##### Common (3)
-
-3 Prodigal Sorcerer 4 Spiketail Hatchling 4 Rishadan Airship 4 Chimeric Idol 4 Troublesome Spirit 4 Wash Out 3 Daze 4 Foil 3 Thwart 3 Gush 1 Rath's Edge 23 Island \*4 Withdraw \*4 Submerge \*3 Waterfront Bouncer \*3 Chill \*1 Prodigal Sorcerer 
-
-3 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prodigal+Sorcerer+4+Spiketail+Hatchling+4+Rishadan+Airship+4+Chimeric+Idol+4+Troublesome+Spirit+4+Wash+Out+3+Daze+4+Foil+3+Thwart+3+Gush+1+Rath%27s+Edge+23+Island+%2A4+Withdraw+%2A4+Submerge+%2A3+Waterfront+Bouncer+%2A3+Chill+%2A1+Prodigal+Sorcerer)
-
-[Deal Another Hand](https://web.archive.org/web/20000101000000/https://magic.wizards.com/en)
-
-a:1:{i:0;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}} 
+<section class="archive-deck" data-deck id="rory_draxler">
+<h2>Rory Draxler</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (3)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prodigal+Sorcerer+4+Spiketail+Hatchling+4+Rishadan+Airship+4+Chimeric+Idol+4+Troublesome+Spirit+4+Wash+Out+3+Daze+4+Foil+3+Thwart+3+Gush+1+Rath%27s+Edge+23+Island+*4+Withdraw+*4+Submerge+*3+Waterfront+Bouncer+*3+Chill+*1+Prodigal+Sorcerer">Prodigal Sorcerer 4 Spiketail Hatchling 4 Rishadan Airship 4 Chimeric Idol 4 Troublesome Spirit 4 Wash Out 3 Daze 4 Foil 3 Thwart 3 Gush 1 Rath's Edge 23 Island *4 Withdraw *4 Submerge *3 Waterfront Bouncer *3 Chill *1 Prodigal Sorcerer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Nathan Gapasin
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (4)
-
-4 Llanowar Elf 4 Birds of Paradise 3 River Boa 4 Chimeric Idol 4 Blastoderm 2 Jade Leech 2 Ancient Hydra 2 Kavu Chameleon 4 Saproling Burst 4 Fires of Yavimaya 4 Rhystic Lightning 1 Rath's Edge 4 Rishadan Port 4 Karplusan Forest 4 Mountains 10 Forests \*2 Tangle \*2 Canopy Surge \*2 Reverent Silence \*2 Simoon \*2 Earthquake \*2 Flashfires \*1 Obliterate 
-
-4 Cards 
-
-##### Colorless (4)
-
-4 Llanowar Elf 4 Birds of Paradise 3 River Boa 4 Chimeric Idol 4 Blastoderm 2 Jade Leech 2 Ancient Hydra 2 Kavu Chameleon 4 Saproling Burst 4 Fires of Yavimaya 4 Rhystic Lightning 1 Rath's Edge 4 Rishadan Port 4 Karplusan Forest 4 Mountains 10 Forests \*2 Tangle \*2 Canopy Surge \*2 Reverent Silence \*2 Simoon \*2 Earthquake \*2 Flashfires \*1 Obliterate 
-
-4 Cards 
-
-0 Cards 
-
-##### Common (4)
-
-4 Llanowar Elf 4 Birds of Paradise 3 River Boa 4 Chimeric Idol 4 Blastoderm 2 Jade Leech 2 Ancient Hydra 2 Kavu Chameleon 4 Saproling Burst 4 Fires of Yavimaya 4 Rhystic Lightning 1 Rath's Edge 4 Rishadan Port 4 Karplusan Forest 4 Mountains 10 Forests \*2 Tangle \*2 Canopy Surge \*2 Reverent Silence \*2 Simoon \*2 Earthquake \*2 Flashfires \*1 Obliterate 
-
-4 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elf+4+Birds+of+Paradise+3+River+Boa+4+Chimeric+Idol+4+Blastoderm+2+Jade+Leech+2+Ancient+Hydra+2+Kavu+Chameleon+4+Saproling+Burst+4+Fires+of+Yavimaya+4+Rhystic+Lightning+1+Rath%27s+Edge+4+Rishadan+Port+4+Karplusan+Forest+4+Mountains+10+Forests+%2A2+Tangle+%2A2+Canopy+Surge+%2A2+Reverent+Silence+%2A2+Simoon+%2A2+Earthquake+%2A2+Flashfires+%2A1+Obliterate)
-
-[Deal Another Hand](https://web.archive.org/web/20000101000000/https://magic.wizards.com/en)
-
-a:1:{i:0;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}} 
+<section class="archive-deck" data-deck id="nathan_gapasin">
+<h2>Nathan Gapasin</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (4)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elf+4+Birds+of+Paradise+3+River+Boa+4+Chimeric+Idol+4+Blastoderm+2+Jade+Leech+2+Ancient+Hydra+2+Kavu+Chameleon+4+Saproling+Burst+4+Fires+of+Yavimaya+4+Rhystic+Lightning+1+Rath%27s+Edge+4+Rishadan+Port+4+Karplusan+Forest+4+Mountains+10+Forests+*2+Tangle+*2+Canopy+Surge+*2+Reverent+Silence+*2+Simoon+*2+Earthquake+*2+Flashfires+*1+Obliterate">Llanowar Elf 4 Birds of Paradise 3 River Boa 4 Chimeric Idol 4 Blastoderm 2 Jade Leech 2 Ancient Hydra 2 Kavu Chameleon 4 Saproling Burst 4 Fires of Yavimaya 4 Rhystic Lightning 1 Rath's Edge 4 Rishadan Port 4 Karplusan Forest 4 Mountains 10 Forests *2 Tangle *2 Canopy Surge *2 Reverent Silence *2 Simoon *2 Earthquake *2 Flashfires *1 Obliterate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Sang Tu
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (4)
-
-4 Llanowar Elves 4 Birds of Paradise 4 Chimeric Idol 4 Blastoderm 2 Jade Leech 2 Kavu Chameleon 4 Saproling Burst 2 Rith, the Awakener 4 Fires of Yavimaya 2 Earthquake 2 Wax/Wane 3 Urza's Rage 4 Brushland 4 City of Brass 4 Karplusan Forest 4 Rishadan Port 1 Mountain 6 Forest \*1 Kavu Chameleon \*2 Flashfires \*3 Simoon \*2 Tsabo's Decree \*2 Hurricane \*2 Aura Mutation \*2 Tangle \*1 Obliterate 
-
-4 Cards 
-
-##### Colorless (4)
-
-4 Llanowar Elves 4 Birds of Paradise 4 Chimeric Idol 4 Blastoderm 2 Jade Leech 2 Kavu Chameleon 4 Saproling Burst 2 Rith, the Awakener 4 Fires of Yavimaya 2 Earthquake 2 Wax/Wane 3 Urza's Rage 4 Brushland 4 City of Brass 4 Karplusan Forest 4 Rishadan Port 1 Mountain 6 Forest \*1 Kavu Chameleon \*2 Flashfires \*3 Simoon \*2 Tsabo's Decree \*2 Hurricane \*2 Aura Mutation \*2 Tangle \*1 Obliterate 
-
-4 Cards 
-
-0 Cards 
-
-##### Common (4)
-
-4 Llanowar Elves 4 Birds of Paradise 4 Chimeric Idol 4 Blastoderm 2 Jade Leech 2 Kavu Chameleon 4 Saproling Burst 2 Rith, the Awakener 4 Fires of Yavimaya 2 Earthquake 2 Wax/Wane 3 Urza's Rage 4 Brushland 4 City of Brass 4 Karplusan Forest 4 Rishadan Port 1 Mountain 6 Forest \*1 Kavu Chameleon \*2 Flashfires \*3 Simoon \*2 Tsabo's Decree \*2 Hurricane \*2 Aura Mutation \*2 Tangle \*1 Obliterate 
-
-4 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves+4+Birds+of+Paradise+4+Chimeric+Idol+4+Blastoderm+2+Jade+Leech+2+Kavu+Chameleon+4+Saproling+Burst+2+Rith%2C+the+Awakener+4+Fires+of+Yavimaya+2+Earthquake+2+Wax%2FWane+3+Urza%27s+Rage+4+Brushland+4+City+of+Brass+4+Karplusan+Forest+4+Rishadan+Port+1+Mountain+6+Forest+%2A1+Kavu+Chameleon+%2A2+Flashfires+%2A3+Simoon+%2A2+Tsabo%27s+Decree+%2A2+Hurricane+%2A2+Aura+Mutation+%2A2+Tangle+%2A1+Obliterate)
-
-[Deal Another Hand](https://web.archive.org/web/20000101000000/https://magic.wizards.com/en)
-
-a:1:{i:0;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}} 
+<section class="archive-deck" data-deck id="sang_tu">
+<h2>Sang Tu</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (4)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves+4+Birds+of+Paradise+4+Chimeric+Idol+4+Blastoderm+2+Jade+Leech+2+Kavu+Chameleon+4+Saproling+Burst+2+Rith%2C+the+Awakener+4+Fires+of+Yavimaya+2+Earthquake+2+Wax%2FWane+3+Urza%27s+Rage+4+Brushland+4+City+of+Brass+4+Karplusan+Forest+4+Rishadan+Port+1+Mountain+6+Forest+*1+Kavu+Chameleon+*2+Flashfires+*3+Simoon+*2+Tsabo%27s+Decree+*2+Hurricane+*2+Aura+Mutation+*2+Tangle+*1+Obliterate">Llanowar Elves 4 Birds of Paradise 4 Chimeric Idol 4 Blastoderm 2 Jade Leech 2 Kavu Chameleon 4 Saproling Burst 2 Rith, the Awakener 4 Fires of Yavimaya 2 Earthquake 2 Wax/Wane 3 Urza's Rage 4 Brushland 4 City of Brass 4 Karplusan Forest 4 Rishadan Port 1 Mountain 6 Forest *1 Kavu Chameleon *2 Flashfires *3 Simoon *2 Tsabo's Decree *2 Hurricane *2 Aura Mutation *2 Tangle *1 Obliterate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Jordan Cristos
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (4)
-
-4 Opt 4 Accumulated Knowledge 4 Fact or Fiction 4 Counterspell 4 Undermine 3 Foil 2 Power Sink 1 Vampiric Tutor 1 Massacre 3 Recoil 1 Tsabo's Decree 1 Dominate 1 Tsabo's Web 1 Probe 1 Air Elemental 3 Nether Spirit 12 Island 4 Underground River 4 Salt Marsh 2 Swamp \*3 Millstone \*3 Perish \*2 Massacre \*2 Misdirection \*2 Cremate \*2 Tsabo's Decree \*1 Rebel Informer 
-
-4 Cards 
-
-##### Colorless (4)
-
-4 Opt 4 Accumulated Knowledge 4 Fact or Fiction 4 Counterspell 4 Undermine 3 Foil 2 Power Sink 1 Vampiric Tutor 1 Massacre 3 Recoil 1 Tsabo's Decree 1 Dominate 1 Tsabo's Web 1 Probe 1 Air Elemental 3 Nether Spirit 12 Island 4 Underground River 4 Salt Marsh 2 Swamp \*3 Millstone \*3 Perish \*2 Massacre \*2 Misdirection \*2 Cremate \*2 Tsabo's Decree \*1 Rebel Informer 
-
-4 Cards 
-
-0 Cards 
-
-##### Common (4)
-
-4 Opt 4 Accumulated Knowledge 4 Fact or Fiction 4 Counterspell 4 Undermine 3 Foil 2 Power Sink 1 Vampiric Tutor 1 Massacre 3 Recoil 1 Tsabo's Decree 1 Dominate 1 Tsabo's Web 1 Probe 1 Air Elemental 3 Nether Spirit 12 Island 4 Underground River 4 Salt Marsh 2 Swamp \*3 Millstone \*3 Perish \*2 Massacre \*2 Misdirection \*2 Cremate \*2 Tsabo's Decree \*1 Rebel Informer 
-
-4 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opt+4+Accumulated+Knowledge+4+Fact+or+Fiction+4+Counterspell+4+Undermine+3+Foil+2+Power+Sink+1+Vampiric+Tutor+1+Massacre+3+Recoil+1+Tsabo%27s+Decree+1+Dominate+1+Tsabo%27s+Web+1+Probe+1+Air+Elemental+3+Nether+Spirit+12+Island+4+Underground+River+4+Salt+Marsh+2+Swamp+%2A3+Millstone+%2A3+Perish+%2A2+Massacre+%2A2+Misdirection+%2A2+Cremate+%2A2+Tsabo%27s+Decree+%2A1+Rebel+Informer)
-
-[Deal Another Hand](https://web.archive.org/web/20000101000000/https://magic.wizards.com/en)
-
-a:1:{i:0;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}} 
+<section class="archive-deck" data-deck id="jordan_cristos">
+<h2>Jordan Cristos</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (4)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Opt+4+Accumulated+Knowledge+4+Fact+or+Fiction+4+Counterspell+4+Undermine+3+Foil+2+Power+Sink+1+Vampiric+Tutor+1+Massacre+3+Recoil+1+Tsabo%27s+Decree+1+Dominate+1+Tsabo%27s+Web+1+Probe+1+Air+Elemental+3+Nether+Spirit+12+Island+4+Underground+River+4+Salt+Marsh+2+Swamp+*3+Millstone+*3+Perish+*2+Massacre+*2+Misdirection+*2+Cremate+*2+Tsabo%27s+Decree+*1+Rebel+Informer">Opt 4 Accumulated Knowledge 4 Fact or Fiction 4 Counterspell 4 Undermine 3 Foil 2 Power Sink 1 Vampiric Tutor 1 Massacre 3 Recoil 1 Tsabo's Decree 1 Dominate 1 Tsabo's Web 1 Probe 1 Air Elemental 3 Nether Spirit 12 Island 4 Underground River 4 Salt Marsh 2 Swamp *3 Millstone *3 Perish *2 Massacre *2 Misdirection *2 Cremate *2 Tsabo's Decree *1 Rebel Informer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Carlos Zambrano
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (4)
-
-4 Accumulated Knowledge 3 Fact or Fiction 4 Thwart 4 Undermine 4 Counterspell 1 Misdirection 3 Recoil 2 Lobotomy 2 Tsabo's Decree 1 Vampiric Tutor 1 Perish 2 Bribery 3 Dominate 4 Underground River 14 Island 6 Swamp \*3 Cremate \*4 Dread of Night \*2 Perish \*1 Tsabo's Decree \*3 Misdirection \*2 Millstone 
-
-4 Cards 
-
-##### Colorless (4)
-
-4 Accumulated Knowledge 3 Fact or Fiction 4 Thwart 4 Undermine 4 Counterspell 1 Misdirection 3 Recoil 2 Lobotomy 2 Tsabo's Decree 1 Vampiric Tutor 1 Perish 2 Bribery 3 Dominate 4 Underground River 14 Island 6 Swamp \*3 Cremate \*4 Dread of Night \*2 Perish \*1 Tsabo's Decree \*3 Misdirection \*2 Millstone 
-
-4 Cards 
-
-0 Cards 
-
-##### Common (4)
-
-4 Accumulated Knowledge 3 Fact or Fiction 4 Thwart 4 Undermine 4 Counterspell 1 Misdirection 3 Recoil 2 Lobotomy 2 Tsabo's Decree 1 Vampiric Tutor 1 Perish 2 Bribery 3 Dominate 4 Underground River 14 Island 6 Swamp \*3 Cremate \*4 Dread of Night \*2 Perish \*1 Tsabo's Decree \*3 Misdirection \*2 Millstone 
-
-4 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Accumulated+Knowledge+3+Fact+or+Fiction+4+Thwart+4+Undermine+4+Counterspell+1+Misdirection+3+Recoil+2+Lobotomy+2+Tsabo%27s+Decree+1+Vampiric+Tutor+1+Perish+2+Bribery+3+Dominate+4+Underground+River+14+Island+6+Swamp+%2A3+Cremate+%2A4+Dread+of+Night+%2A2+Perish+%2A1+Tsabo%27s+Decree+%2A3+Misdirection+%2A2+Millstone)
-
-[Deal Another Hand](https://web.archive.org/web/20000101000000/https://magic.wizards.com/en)
-
-a:1:{i:0;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}}
+<section class="archive-deck" data-deck id="carlos_zambrano">
+<h2>Carlos Zambrano</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (4)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Accumulated+Knowledge+3+Fact+or+Fiction+4+Thwart+4+Undermine+4+Counterspell+1+Misdirection+3+Recoil+2+Lobotomy+2+Tsabo%27s+Decree+1+Vampiric+Tutor+1+Perish+2+Bribery+3+Dominate+4+Underground+River+14+Island+6+Swamp+*3+Cremate+*4+Dread+of+Night+*2+Perish+*1+Tsabo%27s+Decree+*3+Misdirection+*2+Millstone">Accumulated Knowledge 3 Fact or Fiction 4 Thwart 4 Undermine 4 Counterspell 1 Misdirection 3 Recoil 2 Lobotomy 2 Tsabo's Decree 1 Vampiric Tutor 1 Perish 2 Bribery 3 Dominate 4 Underground River 14 Island 6 Swamp *3 Cremate *4 Dread of Night *2 Perish *1 Tsabo's Decree *3 Misdirection *2 Millstone</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

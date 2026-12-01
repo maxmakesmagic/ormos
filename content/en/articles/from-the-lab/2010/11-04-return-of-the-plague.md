@@ -121,97 +121,49 @@ Here's how it works. Have a [Semblence Anvil](https://web.archive.org/web/201011
 
 The deck doesn't have to rely on the combo, though. Just try and poison your opponent to death. I was trying to find a poison related outlet for possible colorless mana from [Ashnod's Altar](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashnod%27s+Altar), and I came up with [Serpent Generator](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpent+Generator) (another old school card that was played in my poison days of yore) and [Sigil of Distinction](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+Distinction) (which can be very surprising in a poison deck ... suddenly that [Plague Stinger](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger) isn't so mediocre.)
 
-#### Poison was the Cur
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Plague Stinger](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BStinger%5D) 4 [Necropede](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichor Rats](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchor%5D+%5BRats%5D) 4 [Corpse Cur](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 4 [Hand of the Praetors](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5Bthe%5D+%5BPraetors%5D) 3 [Shriekmaw](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 2 [Skithiryx, the Blight Dragon](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkithiryx,%5D+%5Bthe%5D+%5BBlight%5D+%5BDragon%5D) 
-
-##### Sorcery (3)
-
-3 [Sign in Blood](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 
-
-##### Artifact (8)
-
-1 [Serpent Generator](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BGenerator%5D) 1 [Sigil of Distinction](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5BDistinction%5D) 3 [Ashnod's Altar](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 3 [Semblance Anvil](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSemblance%5D+%5BAnvil%5D) 
-
-##### Land (24)
-
-24 [Swamp](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (20)
-
-4 [Plague Stinger](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BStinger%5D) 4 [Ichor Rats](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchor%5D+%5BRats%5D) 4 [Hand of the Praetors](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5Bthe%5D+%5BPraetors%5D) 3 [Shriekmaw](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 2 [Skithiryx, the Blight Dragon](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkithiryx,%5D+%5Bthe%5D+%5BBlight%5D+%5BDragon%5D) 3 [Sign in Blood](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 
-
-##### Colorless (40)
-
-24 [Swamp](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Necropede](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Corpse Cur](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 1 [Serpent Generator](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BGenerator%5D) 1 [Sigil of Distinction](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5BDistinction%5D) 3 [Ashnod's Altar](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 3 [Semblance Anvil](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSemblance%5D+%5BAnvil%5D) 
-
-60 Cards 
-
-##### 2 (11)
-
-4 [Plague Stinger](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BStinger%5D) 4 [Necropede](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 3 [Sign in Blood](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 
-
-##### 3 (10)
-
-4 [Ichor Rats](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchor%5D+%5BRats%5D) 3 [Ashnod's Altar](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 3 [Semblance Anvil](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSemblance%5D+%5BAnvil%5D) 
-
-##### 4 (8)
-
-4 [Corpse Cur](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 4 [Hand of the Praetors](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5Bthe%5D+%5BPraetors%5D) 
-
-##### 5 (5)
-
-3 [Shriekmaw](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 2 [Skithiryx, the Blight Dragon](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkithiryx,%5D+%5Bthe%5D+%5BBlight%5D+%5BDragon%5D) 
-
-##### 6 (1)
-
-1 [Serpent Generator](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BGenerator%5D) 
-
-35 Cards 
-
-##### Common (32)
-
-24 [Swamp](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Plague Stinger](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BStinger%5D) 4 [Corpse Cur](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 
-
-##### Uncommon (11)
-
-4 [Necropede](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 4 [Ichor Rats](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchor%5D+%5BRats%5D) 3 [Shriekmaw](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 
-
-##### Rare (15)
-
-4 [Hand of the Praetors](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5Bthe%5D+%5BPraetors%5D) 1 [Serpent Generator](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BGenerator%5D) 1 [Sigil of Distinction](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5BDistinction%5D) 3 [Ashnod's Altar](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 3 [Semblance Anvil](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSemblance%5D+%5BAnvil%5D) 3 [Sign in Blood](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 
-
-##### Mythic (2)
-
-2 [Skithiryx, the Blight Dragon](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkithiryx,%5D+%5Bthe%5D+%5BBlight%5D+%5BDragon%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20101104000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plague+Stinger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sign+in+Blood)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Corpse+Cur)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serpent+Generator)
-
-a:13:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Plague Stinger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Necropede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ichor Rats";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Corpse Cur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Hand of the Praetors";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Shriekmaw";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Skithiryx, the Blight Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Serpent Generator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Sigil of Distinction";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ashnod's Altar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Semblance Anvil";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sign in Blood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="poison_was_the_cur">
+<h2>Poison was the Cur</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BStinger%5D">Plague Stinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D">Necropede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchor%5D+%5BRats%5D">Ichor Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D">Corpse Cur</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5Bthe%5D+%5BPraetors%5D">Hand of the Praetors</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D">Shriekmaw</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkithiryx,%5D+%5Bthe%5D+%5BBlight%5D+%5BDragon%5D">Skithiryx, the Blight Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D">Sign in Blood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BGenerator%5D">Serpent Generator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5BDistinction%5D">Sigil of Distinction</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D">Ashnod's Altar</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSemblance%5D+%5BAnvil%5D">Semblance Anvil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -243,113 +195,47 @@ Then I had a revelation. While a 9 power creature would certainly work, so too w
 
 I love it when cards just fit perfectly in a deck. I'm already sacrificing a bunch of creatures to all sorts of effects, so [Cairn Wanderer](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cairn+Wanderer) will get their attributes! Not only can the Changeling acquire double strike, but it can also learn haste and all sorts of evasion abilities. Of course, the last thing to do is round the deck out with a bunch of little black creatures with these abilities. And of course, what's the lone black creature with double strike? [Crypt Champion](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Champion). I love synergy. What's a small black creature with haste? [Frogtosser Banneret](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogtosser+Banneret). And yeah, [Cairn Wanderer](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cairn+Wanderer) is a Goblin. I love synergy, again, if that's wasn't clear.
 
-#### Tainted Rogues
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-4 [Festering Goblin](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 3 [Squeaking Pie Sneak](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSqueaking%5D+%5BPie%5D+%5BSneak%5D) 1 [Auntie's Snitch](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BSnitch%5D) 4 [Frogtosser Banneret](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogtosser%5D+%5BBanneret%5D) 4 [Murderous Redcap](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 3 [Crypt Champion](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BChampion%5D) 1 [Wort, Boggart Auntie](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5BBoggart%5D+%5BAuntie%5D) 4 [Cairn Wanderer](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 1 [Rockshard Elemental](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockshard%5D+%5BElemental%5D) 2 [Greater Gargadon](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGargadon%5D) 2 [Demon of Death's Gate](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5Bof%5D+%5BDeath%5D+%5BGate%5D) 
-
-##### Instant (7)
-
-4 [Tainted Strike](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BStrike%5D) 3 [Waste Away](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaste%5D+%5BAway%5D) 
-
-##### Land (24)
-
-4 [Auntie's Hovel](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D) 4 [Tainted Peak](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 16 [Swamp](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (28)
-
-4 [Festering Goblin](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 3 [Squeaking Pie Sneak](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSqueaking%5D+%5BPie%5D+%5BSneak%5D) 1 [Auntie's Snitch](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BSnitch%5D) 4 [Frogtosser Banneret](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogtosser%5D+%5BBanneret%5D) 3 [Crypt Champion](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BChampion%5D) 4 [Cairn Wanderer](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 2 [Demon of Death's Gate](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5Bof%5D+%5BDeath%5D+%5BGate%5D) 4 [Tainted Strike](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BStrike%5D) 3 [Waste Away](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaste%5D+%5BAway%5D) 
-
-##### Red (3)
-
-1 [Rockshard Elemental](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockshard%5D+%5BElemental%5D) 2 [Greater Gargadon](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGargadon%5D) 
-
-##### Multi colored (5)
-
-4 [Murderous Redcap](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 1 [Wort, Boggart Auntie](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5BBoggart%5D+%5BAuntie%5D) 
-
-##### Colorless (24)
-
-4 [Auntie's Hovel](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D) 4 [Tainted Peak](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 16 [Swamp](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Festering Goblin](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 4 [Tainted Strike](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BStrike%5D) 
-
-##### 2 (7)
-
-3 [Squeaking Pie Sneak](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSqueaking%5D+%5BPie%5D+%5BSneak%5D) 4 [Frogtosser Banneret](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogtosser%5D+%5BBanneret%5D) 
-
-##### 3 (1)
-
-1 [Auntie's Snitch](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BSnitch%5D) 
-
-##### 4 (8)
-
-4 [Murderous Redcap](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 3 [Crypt Champion](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BChampion%5D) 1 [Wort, Boggart Auntie](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5BBoggart%5D+%5BAuntie%5D) 
-
-##### 5 (7)
-
-4 [Cairn Wanderer](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 3 [Waste Away](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaste%5D+%5BAway%5D) 
-
-##### 7 (1)
-
-1 [Rockshard Elemental](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockshard%5D+%5BElemental%5D) 
-
-##### 9 (2)
-
-2 [Demon of Death's Gate](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5Bof%5D+%5BDeath%5D+%5BGate%5D) 
-
-##### 10 (2)
-
-2 [Greater Gargadon](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGargadon%5D) 
-
-36 Cards 
-
-##### Common (31)
-
-16 [Swamp](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Festering Goblin](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 4 [Frogtosser Banneret](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogtosser%5D+%5BBanneret%5D) 4 [Tainted Strike](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BStrike%5D) 3 [Waste Away](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaste%5D+%5BAway%5D) 
-
-##### Uncommon (15)
-
-4 [Tainted Peak](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 3 [Squeaking Pie Sneak](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSqueaking%5D+%5BPie%5D+%5BSneak%5D) 1 [Auntie's Snitch](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BSnitch%5D) 4 [Murderous Redcap](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 3 [Crypt Champion](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BChampion%5D) 
-
-##### Rare (12)
-
-4 [Auntie's Hovel](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D) 1 [Wort, Boggart Auntie](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5BBoggart%5D+%5BAuntie%5D) 4 [Cairn Wanderer](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 1 [Rockshard Elemental](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockshard%5D+%5BElemental%5D) 2 [Greater Gargadon](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGargadon%5D) 
-
-##### Mythic (2)
-
-2 [Demon of Death's Gate](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5Bof%5D+%5BDeath%5D+%5BGate%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Auntie%27s+Hovel)
-
-[Deal Another Hand](https://web.archive.org/web/20101104000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frogtosser+Banneret)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murderous+Redcap)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crypt+Champion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crypt+Champion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Festering+Goblin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Festering+Goblin)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Auntie's Hovel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tainted Peak";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Festering Goblin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Squeaking Pie Sneak";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Auntie's Snitch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Frogtosser Banneret";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Murderous Redcap";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Crypt Champion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Wort, Boggart Auntie";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cairn Wanderer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rockshard Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Greater Gargadon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Demon of Death's Gate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tainted Strike";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Waste Away";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="tainted_rogues">
+<h2>Tainted Rogues</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D">Festering Goblin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSqueaking%5D+%5BPie%5D+%5BSneak%5D">Squeaking Pie Sneak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BSnitch%5D">Auntie's Snitch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogtosser%5D+%5BBanneret%5D">Frogtosser Banneret</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D">Murderous Redcap</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BChampion%5D">Crypt Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5BBoggart%5D+%5BAuntie%5D">Wort, Boggart Auntie</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D">Cairn Wanderer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockshard%5D+%5BElemental%5D">Rockshard Elemental</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGargadon%5D">Greater Gargadon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5Bof%5D+%5BDeath%5D+%5BGate%5D">Demon of Death's Gate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BStrike%5D">Tainted Strike</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaste%5D+%5BAway%5D">Waste Away</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D">Auntie's Hovel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D">Tainted Peak</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -387,105 +273,53 @@ Speaking of [Indebted Samurai](https://web.archive.org/web/20101104000000/https:
 
 It's a bit cheesy, but [Mirror Entity](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity) seems amazing here, as you can pump excess mana into it, and it's a Samurai. Here's the deck.
 
-#### Bushido's Blight
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Bushi Tenderfoot](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 4 [Araba Mothrider](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAraba%5D+%5BMothrider%5D) 2 [Godo, Bandit Warlord](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D) 2 [Iizuka the Ruthless](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIizuka%5D+%5Bthe%5D+%5BRuthless%5D) 2 [Indebted Samurai](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndebted%5D+%5BSamurai%5D) 2 [Fumiko the Lowblood](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumiko%5D+%5Bthe%5D+%5BLowblood%5D) 4 [Konda's Hatamoto](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 4 [Kitsune Blademaster](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 2 [Mirror Entity](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 
-
-##### Instant (4)
-
-4 [Lightning Helix](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 
-
-##### Artifact (8)
-
-2 [Oathkeeper, Takeno's Daisho](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathkeeper,%5D+%5BTakeno%5D+%5BDaisho%5D) 4 [Grafted Exoskeleton](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafted%5D+%5BExoskeleton%5D) 2 [Ashnod's Altar](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 
-
-##### Land (22)
-
-4 [Battlefield Forge](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Rugged Prairie](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 10 [Plains](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### White (20)
-
-4 [Bushi Tenderfoot](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 4 [Araba Mothrider](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAraba%5D+%5BMothrider%5D) 2 [Indebted Samurai](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndebted%5D+%5BSamurai%5D) 4 [Konda's Hatamoto](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 4 [Kitsune Blademaster](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 2 [Mirror Entity](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 
-
-##### Red (6)
-
-2 [Godo, Bandit Warlord](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D) 2 [Iizuka the Ruthless](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIizuka%5D+%5Bthe%5D+%5BRuthless%5D) 2 [Fumiko the Lowblood](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumiko%5D+%5Bthe%5D+%5BLowblood%5D) 
-
-##### Multi colored (4)
-
-4 [Lightning Helix](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 
-
-##### Colorless (30)
-
-4 [Battlefield Forge](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Rugged Prairie](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 10 [Plains](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Oathkeeper, Takeno's Daisho](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathkeeper,%5D+%5BTakeno%5D+%5BDaisho%5D) 4 [Grafted Exoskeleton](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafted%5D+%5BExoskeleton%5D) 2 [Ashnod's Altar](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Bushi Tenderfoot](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 
-
-##### 2 (12)
-
-4 [Araba Mothrider](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAraba%5D+%5BMothrider%5D) 4 [Konda's Hatamoto](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 4 [Lightning Helix](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 
-
-##### 3 (10)
-
-4 [Kitsune Blademaster](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 2 [Mirror Entity](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 2 [Oathkeeper, Takeno's Daisho](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathkeeper,%5D+%5BTakeno%5D+%5BDaisho%5D) 2 [Ashnod's Altar](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 
-
-##### 4 (8)
-
-2 [Indebted Samurai](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndebted%5D+%5BSamurai%5D) 2 [Fumiko the Lowblood](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumiko%5D+%5Bthe%5D+%5BLowblood%5D) 4 [Grafted Exoskeleton](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafted%5D+%5BExoskeleton%5D) 
-
-##### 5 (2)
-
-2 [Iizuka the Ruthless](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIizuka%5D+%5Bthe%5D+%5BRuthless%5D) 
-
-##### 6 (2)
-
-2 [Godo, Bandit Warlord](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D) 
-
-38 Cards 
-
-##### Common (22)
-
-10 [Plains](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Araba Mothrider](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAraba%5D+%5BMothrider%5D) 4 [Kitsune Blademaster](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 
-
-##### Uncommon (18)
-
-4 [Bushi Tenderfoot](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 2 [Indebted Samurai](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndebted%5D+%5BSamurai%5D) 4 [Konda's Hatamoto](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D) 4 [Grafted Exoskeleton](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafted%5D+%5BExoskeleton%5D) 4 [Lightning Helix](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 
-
-##### Rare (20)
-
-4 [Battlefield Forge](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Rugged Prairie](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 2 [Godo, Bandit Warlord](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D) 2 [Iizuka the Ruthless](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIizuka%5D+%5Bthe%5D+%5BRuthless%5D) 2 [Fumiko the Lowblood](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumiko%5D+%5Bthe%5D+%5BLowblood%5D) 2 [Mirror Entity](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 2 [Oathkeeper, Takeno's Daisho](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathkeeper,%5D+%5BTakeno%5D+%5BDaisho%5D) 2 [Ashnod's Altar](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-
-[Deal Another Hand](https://web.archive.org/web/20101104000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fumiko+the+Lowblood)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godo%2C+Bandit+Warlord)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grafted+Exoskeleton)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Araba+Mothrider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oathkeeper%2C+Takeno%27s+Daisho)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Helix)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Battlefield Forge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rugged Prairie";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bushi Tenderfoot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Araba Mothrider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Godo, Bandit Warlord";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Iizuka the Ruthless";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Indebted Samurai";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Fumiko the Lowblood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Konda's Hatamoto";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kitsune Blademaster";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mirror Entity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Oathkeeper, Takeno's Daisho";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Grafted Exoskeleton";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lightning Helix";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ashnod's Altar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="bushidos_blight">
+<h2>Bushido's Blight</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D">Bushi Tenderfoot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAraba%5D+%5BMothrider%5D">Araba Mothrider</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D">Godo, Bandit Warlord</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIizuka%5D+%5Bthe%5D+%5BRuthless%5D">Iizuka the Ruthless</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndebted%5D+%5BSamurai%5D">Indebted Samurai</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumiko%5D+%5Bthe%5D+%5BLowblood%5D">Fumiko the Lowblood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BHatamoto%5D">Konda's Hatamoto</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D">Kitsune Blademaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D">Mirror Entity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D">Lightning Helix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathkeeper,%5D+%5BTakeno%5D+%5BDaisho%5D">Oathkeeper, Takeno's Daisho</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafted%5D+%5BExoskeleton%5D">Grafted Exoskeleton</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D">Ashnod's Altar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D">Rugged Prairie</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

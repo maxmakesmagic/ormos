@@ -80,101 +80,52 @@ So we'll reduce our mission to two objectives: (1) use blue, and (2) use green.
 
 When turning to blue, as folks who remember the "Palm Tree Tag" article know, we can start with [Dream Fighter](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Fighter). After that, the "No Bird" restriction above can haunt us a little. We have to dig pretty deep and not be ashamed to splash a little red to help:
 
-#### ShadowOps.deq
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-1 [Aerial Caravan](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAerial%5D+%5BCaravan%5D) 4 [Branded Brawlers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranded%5D+%5BBrawlers%5D) 4 [Dream Fighter](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BFighter%5D) 4 [Metathran Elite](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetathran%5D+%5BElite%5D) 4 [Metathran Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetathran%5D+%5BSoldier%5D) 2 [Opportunist](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpportunist%5D) 2 [Renegade Warlord](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BWarlord%5D) 2 [Saprazzan Legate](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaprazzan%5D+%5BLegate%5D) 3 [Veteran Brawlers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BBrawlers%5D) 
-
-##### Instant (6)
-
-3 [Confound](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfound%5D) 3 [Turnabout](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurnabout%5D) 
-
-##### Enchantment (4)
-
-2 [Arcane Teachings](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 2 [Pemmin's Aura](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 
-
-##### Land (24)
-
-11 [Island](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Shivan Reef](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 
-
-60 Cards 
-
-##### Blue (23)
-
-1 [Aerial Caravan](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAerial%5D+%5BCaravan%5D) 4 [Dream Fighter](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BFighter%5D) 4 [Metathran Elite](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetathran%5D+%5BElite%5D) 4 [Metathran Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetathran%5D+%5BSoldier%5D) 2 [Saprazzan Legate](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaprazzan%5D+%5BLegate%5D) 3 [Confound](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfound%5D) 2 [Pemmin's Aura](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 3 [Turnabout](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurnabout%5D) 
-
-##### Red (13)
-
-4 [Branded Brawlers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranded%5D+%5BBrawlers%5D) 2 [Opportunist](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpportunist%5D) 2 [Renegade Warlord](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BWarlord%5D) 3 [Veteran Brawlers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BBrawlers%5D) 2 [Arcane Teachings](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 
-
-##### Colorless (24)
-
-11 [Island](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Shivan Reef](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Branded Brawlers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranded%5D+%5BBrawlers%5D) 
-
-##### 2 (10)
-
-4 [Metathran Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetathran%5D+%5BSoldier%5D) 3 [Veteran Brawlers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BBrawlers%5D) 3 [Confound](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfound%5D) 
-
-##### 3 (14)
-
-4 [Dream Fighter](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BFighter%5D) 4 [Metathran Elite](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetathran%5D+%5BElite%5D) 2 [Opportunist](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpportunist%5D) 2 [Arcane Teachings](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 2 [Pemmin's Aura](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 
-
-##### 4 (5)
-
-2 [Saprazzan Legate](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaprazzan%5D+%5BLegate%5D) 3 [Turnabout](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurnabout%5D) 
-
-##### 5 (2)
-
-2 [Renegade Warlord](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BWarlord%5D) 
-
-##### 6 (1)
-
-1 [Aerial Caravan](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAerial%5D+%5BCaravan%5D) 
-
-36 Cards 
-
-##### Common (35)
-
-11 [Island](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Branded Brawlers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranded%5D+%5BBrawlers%5D) 4 [Dream Fighter](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BFighter%5D) 4 [Metathran Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetathran%5D+%5BSoldier%5D) 3 [Confound](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfound%5D) 
-
-##### Uncommon (17)
-
-4 [Metathran Elite](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetathran%5D+%5BElite%5D) 2 [Opportunist](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpportunist%5D) 2 [Renegade Warlord](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BWarlord%5D) 2 [Saprazzan Legate](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaprazzan%5D+%5BLegate%5D) 2 [Arcane Teachings](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 2 [Pemmin's Aura](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 3 [Turnabout](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurnabout%5D) 
-
-##### Rare (8)
-
-4 [Shivan Reef](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 1 [Aerial Caravan](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAerial%5D+%5BCaravan%5D) 3 [Veteran Brawlers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BBrawlers%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20030527000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Reef)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pemmin%27s+Aura)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Confound)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Veteran+Brawlers)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Reef";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Aerial Caravan";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Branded Brawlers";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dream Fighter";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Metathran Elite";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Metathran Soldier";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Opportunist";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Renegade Warlord";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Saprazzan Legate";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Veteran Brawlers";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Arcane Teachings";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Confound";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Pemmin's Aura";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Turnabout";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="shadowopsdeq">
+<h2>ShadowOps.deq</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAerial%5D+%5BCaravan%5D">Aerial Caravan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranded%5D+%5BBrawlers%5D">Branded Brawlers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BFighter%5D">Dream Fighter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetathran%5D+%5BElite%5D">Metathran Elite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetathran%5D+%5BSoldier%5D">Metathran Soldier</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpportunist%5D">Opportunist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BWarlord%5D">Renegade Warlord</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaprazzan%5D+%5BLegate%5D">Saprazzan Legate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BBrawlers%5D">Veteran Brawlers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfound%5D">Confound</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurnabout%5D">Turnabout</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D">Arcane Teachings</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D">Pemmin's Aura</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -190,101 +141,59 @@ Putting restrictions on ourselves like this comes at a price. The deck is underp
 
 ### SECOND OBJECTIVE: USE GREEN
 
-#### BattleTactics.deq
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-2 [Fault Riders](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFault%5D+%5BRiders%5D) 4 [Femeref Archers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BArchers%5D) 4 [Firebrand Ranger](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebrand%5D+%5BRanger%5D) 2 [Jungle Patrol](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BPatrol%5D) 3 [Keldon Firebombers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BFirebombers%5D) 4 [Shock Troops](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D+%5BTroops%5D) 3 [Terravore](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerravore%5D) 4 [Veteran Explorer](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BExplorer%5D) 2 [Whip Sergeant](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5BSergeant%5D) 
-
-##### Sorcery (4)
-
-3 [Hurricane](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 1 [Regrowth](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegrowth%5D) 
-
-##### Instant (2)
-
-2 [Whiteout](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhiteout%5D) 
-
-##### Enchantment (2)
-
-2 [Steely Resolve](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteely%5D+%5BResolve%5D) 
-
-##### Land (24)
-
-1 [Forgotten Cave](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 4 [Ghitu Encampment](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D) 8 [Snow-Covered Forest](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 8 [Snow-Covered Mountain](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 3 [Tranquil Thicket](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 
-
-60 Cards 
-
-##### Red (15)
-
-2 [Fault Riders](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFault%5D+%5BRiders%5D) 4 [Firebrand Ranger](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebrand%5D+%5BRanger%5D) 3 [Keldon Firebombers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BFirebombers%5D) 4 [Shock Troops](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D+%5BTroops%5D) 2 [Whip Sergeant](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5BSergeant%5D) 
-
-##### Green (21)
-
-4 [Femeref Archers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BArchers%5D) 2 [Jungle Patrol](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BPatrol%5D) 3 [Terravore](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerravore%5D) 4 [Veteran Explorer](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BExplorer%5D) 3 [Hurricane](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 1 [Regrowth](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegrowth%5D) 2 [Steely Resolve](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteely%5D+%5BResolve%5D) 2 [Whiteout](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhiteout%5D) 
-
-##### Colorless (24)
-
-1 [Forgotten Cave](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 4 [Ghitu Encampment](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D) 8 [Snow-Covered Forest](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 8 [Snow-Covered Mountain](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 3 [Tranquil Thicket](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Veteran Explorer](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BExplorer%5D) 3 [Hurricane](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 
-
-##### 2 (9)
-
-4 [Firebrand Ranger](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebrand%5D+%5BRanger%5D) 1 [Regrowth](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegrowth%5D) 2 [Steely Resolve](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteely%5D+%5BResolve%5D) 2 [Whiteout](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhiteout%5D) 
-
-##### 3 (11)
-
-2 [Fault Riders](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFault%5D+%5BRiders%5D) 4 [Femeref Archers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BArchers%5D) 3 [Terravore](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerravore%5D) 2 [Whip Sergeant](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5BSergeant%5D) 
-
-##### 4 (6)
-
-2 [Jungle Patrol](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BPatrol%5D) 4 [Shock Troops](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D+%5BTroops%5D) 
-
-##### 5 (3)
-
-3 [Keldon Firebombers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BFirebombers%5D) 
-
-36 Cards 
-
-##### Common (28)
-
-1 [Forgotten Cave](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 8 [Snow-Covered Forest](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 8 [Snow-Covered Mountain](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 3 [Tranquil Thicket](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 2 [Fault Riders](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFault%5D+%5BRiders%5D) 4 [Shock Troops](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D+%5BTroops%5D) 2 [Whiteout](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhiteout%5D) 
-
-##### Uncommon (18)
-
-4 [Ghitu Encampment](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D) 4 [Femeref Archers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BArchers%5D) 4 [Firebrand Ranger](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebrand%5D+%5BRanger%5D) 4 [Veteran Explorer](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BExplorer%5D) 2 [Whip Sergeant](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5BSergeant%5D) 
-
-##### Rare (14)
-
-2 [Jungle Patrol](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BPatrol%5D) 3 [Keldon Firebombers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BFirebombers%5D) 3 [Terravore](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerravore%5D) 3 [Hurricane](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 1 [Regrowth](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegrowth%5D) 2 [Steely Resolve](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteely%5D+%5BResolve%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forgotten+Cave)
-
-[Deal Another Hand](https://web.archive.org/web/20030527000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fault+Riders)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Regrowth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tranquil+Thicket)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whip+Sergeant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firebrand+Ranger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghitu+Encampment)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Forgotten Cave";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ghitu Encampment";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Snow-Covered Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tranquil Thicket";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fault Riders";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Femeref Archers";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Firebrand Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jungle Patrol";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Keldon Firebombers";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Shock Troops";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Terravore";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Veteran Explorer";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Whip Sergeant";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hurricane";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Regrowth";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Steely Resolve";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Whiteout";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="battletacticsdeq">
+<h2>BattleTactics.deq</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFault%5D+%5BRiders%5D">Fault Riders</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFemeref%5D+%5BArchers%5D">Femeref Archers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebrand%5D+%5BRanger%5D">Firebrand Ranger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BPatrol%5D">Jungle Patrol</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BFirebombers%5D">Keldon Firebombers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D+%5BTroops%5D">Shock Troops</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerravore%5D">Terravore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BExplorer%5D">Veteran Explorer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5BSergeant%5D">Whip Sergeant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D">Hurricane</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegrowth%5D">Regrowth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhiteout%5D">Whiteout</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteely%5D+%5BResolve%5D">Steely Resolve</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D">Forgotten Cave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BEncampment%5D">Ghitu Encampment</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D">Snow-Covered Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D">Snow-Covered Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D">Tranquil Thicket</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -322,105 +231,51 @@ And of course, pepper in [Hull Breach](https://web.archive.org/web/2003052700000
 
 Wait, we already did that. Okay, how about this: We put together a Soldier deck that doesn't use a single Soldier.
 
-#### SoldierlessSoldiers.deq
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Dwarven Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BSoldier%5D) 4 [Soldier of Fortune](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5Bof%5D+%5BFortune%5D) 4 [Spike Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BSoldier%5D) 4 [Vodalian Soldiers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVodalian%5D+%5BSoldiers%5D) 4 [Yotian Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYotian%5D+%5BSoldier%5D) 
-
-##### Artifact (16)
-
-4 [Thran Foundry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BFoundry%5D) 4 [Legacy Weapon](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegacy%5D+%5BWeapon%5D) 4 [Tawnos's Weaponry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTawnos%5D+%5BWeaponry%5D) 4 [Thran Weaponry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BWeaponry%5D) 
-
-##### Enchantment (4)
-
-4 [Scavenged Weaponry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenged%5D+%5BWeaponry%5D) 
-
-##### Land (20)
-
-4 [Forest](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Gemstone Mine](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 4 [Island](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Swamp](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Blue (4)
-
-4 [Vodalian Soldiers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVodalian%5D+%5BSoldiers%5D) 
-
-##### Black (4)
-
-4 [Scavenged Weaponry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenged%5D+%5BWeaponry%5D) 
-
-##### Red (8)
-
-4 [Dwarven Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BSoldier%5D) 4 [Soldier of Fortune](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5Bof%5D+%5BFortune%5D) 
-
-##### Green (4)
-
-4 [Spike Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BSoldier%5D) 
-
-##### Colorless (40)
-
-4 [Forest](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Gemstone Mine](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 4 [Island](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Swamp](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Thran Foundry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BFoundry%5D) 4 [Yotian Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYotian%5D+%5BSoldier%5D) 4 [Legacy Weapon](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegacy%5D+%5BWeapon%5D) 4 [Tawnos's Weaponry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTawnos%5D+%5BWeaponry%5D) 4 [Thran Weaponry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BWeaponry%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Thran Foundry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BFoundry%5D) 4 [Soldier of Fortune](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5Bof%5D+%5BFortune%5D) 
-
-##### 2 (12)
-
-4 [Dwarven Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BSoldier%5D) 4 [Vodalian Soldiers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVodalian%5D+%5BSoldiers%5D) 4 [Tawnos's Weaponry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTawnos%5D+%5BWeaponry%5D) 
-
-##### 3 (8)
-
-4 [Yotian Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYotian%5D+%5BSoldier%5D) 4 [Scavenged Weaponry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenged%5D+%5BWeaponry%5D) 
-
-##### 4 (8)
-
-4 [Spike Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BSoldier%5D) 4 [Thran Weaponry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BWeaponry%5D) 
-
-##### 7 (4)
-
-4 [Legacy Weapon](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegacy%5D+%5BWeapon%5D) 
-
-40 Cards 
-
-##### Common (36)
-
-4 [Forest](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Gemstone Mine](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 4 [Island](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Swamp](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Dwarven Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BSoldier%5D) 4 [Vodalian Soldiers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVodalian%5D+%5BSoldiers%5D) 4 [Yotian Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYotian%5D+%5BSoldier%5D) 4 [Scavenged Weaponry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenged%5D+%5BWeaponry%5D) 
-
-##### Uncommon (16)
-
-4 [Thran Foundry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BFoundry%5D) 4 [Soldier of Fortune](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5Bof%5D+%5BFortune%5D) 4 [Spike Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BSoldier%5D) 4 [Tawnos's Weaponry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTawnos%5D+%5BWeaponry%5D) 
-
-##### Rare (8)
-
-4 [Legacy Weapon](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegacy%5D+%5BWeapon%5D) 4 [Thran Weaponry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BWeaponry%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20030527000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thran+Foundry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thran+Weaponry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soldier+of+Fortune)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yotian+Soldier)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gemstone Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thran Foundry";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dwarven Soldier";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Soldier of Fortune";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Spike Soldier";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vodalian Soldiers";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yotian Soldier";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Legacy Weapon";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Scavenged Weaponry";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tawnos's Weaponry";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thran Weaponry";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="soldierlesssoldiersdeq">
+<h2>SoldierlessSoldiers.deq</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BSoldier%5D">Dwarven Soldier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5Bof%5D+%5BFortune%5D">Soldier of Fortune</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BSoldier%5D">Spike Soldier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVodalian%5D+%5BSoldiers%5D">Vodalian Soldiers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYotian%5D+%5BSoldier%5D">Yotian Soldier</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BFoundry%5D">Thran Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegacy%5D+%5BWeapon%5D">Legacy Weapon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTawnos%5D+%5BWeaponry%5D">Tawnos's Weaponry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BWeaponry%5D">Thran Weaponry</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenged%5D+%5BWeaponry%5D">Scavenged Weaponry</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D">Gemstone Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I think my favorite part of this deck is the way you can keep the [Spike Soldier](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Soldier) alive with [Scavenged Weaponry](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenged+Weaponry) (or another weapon), so that you can move those Spike counters over to help [Vodalian Soldiers](https://web.archive.org/web/20030527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vodalian+Soldiers)*not* suck so much.
 

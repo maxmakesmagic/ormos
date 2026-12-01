@@ -121,91 +121,57 @@ The red in my deck was a little anemic; I was passing to Alexis Janson, who ende
 
 Here's what I ended up with:
 
-#### Scars of Mirrodin Draft Deck
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20100923000000/http://magic.wizards.com/en/decklist/deck-list-b83411f4d00d7075feb337b987d3d916.txt?n=Scars%20of%20Mirrodin%20Draft%20Deck)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Fume Spitter](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fume%2BSpitter)1 [Ichorclaw Myr](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ichorclaw%2BMyr)1 [Plague Stinger](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plague%2BStinger)1 [Painsmith](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Painsmith)1 [Necropede](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Necropede)1 [Necrogen Scudder](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Necrogen%2BScudder)1 [Vulshok Heartstoker](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vulshok%2BHeartstoker)1 [Ichor Rats](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ichor%2BRats)1 [Moriok Reaver](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Moriok%2BReaver)2 [Blackcleave Goblin](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blackcleave%2BGoblin)2 [Skinrender](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skinrender)2 [Corpse Cur](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Corpse%2BCur)1 [Oxidda Scrapmelter](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oxidda%2BScrapmelter)1 [Saberclaw Golem](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Saberclaw%2BGolem)1 [Iron Myr](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Iron%2BMyr)
-
-##### Instant (1)
-
-1 [Shatter](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shatter)
-
-##### Artifact (4)
-
-1 [Darksteel Axe](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Darksteel%2BAxe)2 [Sylvok Lifestaff](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvok%2BLifestaff)1 [Heavy Arbalest](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heavy%2BArbalest)
-
-##### Land (17)
-
-10 [Swamp](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)7 [Mountain](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)
-
-40 Cards
-
-##### Black (10)
-
-1 [Fume Spitter](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fume%2BSpitter)1 [Plague Stinger](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plague%2BStinger)1 [Painsmith](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Painsmith)1 [Necrogen Scudder](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Necrogen%2BScudder)1 [Ichor Rats](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ichor%2BRats)1 [Moriok Reaver](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Moriok%2BReaver)2 [Blackcleave Goblin](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blackcleave%2BGoblin)2 [Skinrender](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skinrender)
-
-##### Red (3)
-
-1 [Vulshok Heartstoker](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vulshok%2BHeartstoker)1 [Oxidda Scrapmelter](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oxidda%2BScrapmelter)1 [Shatter](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shatter)
-
-##### Colorless (27)
-
-10 [Swamp](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)7 [Mountain](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)1 [Ichorclaw Myr](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ichorclaw%2BMyr)1 [Necropede](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Necropede)2 [Corpse Cur](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Corpse%2BCur)1 [Saberclaw Golem](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Saberclaw%2BGolem)1 [Iron Myr](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Iron%2BMyr)1 [Darksteel Axe](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Darksteel%2BAxe)2 [Sylvok Lifestaff](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvok%2BLifestaff)1 [Heavy Arbalest](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heavy%2BArbalest)
-
-40 Cards
-
-##### 1 (4)
-
-1 [Fume Spitter](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fume%2BSpitter)1 [Darksteel Axe](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Darksteel%2BAxe)2 [Sylvok Lifestaff](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvok%2BLifestaff)
-
-##### 2 (6)
-
-1 [Ichorclaw Myr](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ichorclaw%2BMyr)1 [Plague Stinger](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plague%2BStinger)1 [Painsmith](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Painsmith)1 [Necropede](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Necropede)1 [Iron Myr](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Iron%2BMyr)1 [Shatter](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shatter)
-
-##### 3 (5)
-
-1 [Necrogen Scudder](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Necrogen%2BScudder)1 [Vulshok Heartstoker](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vulshok%2BHeartstoker)1 [Ichor Rats](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ichor%2BRats)1 [Moriok Reaver](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Moriok%2BReaver)1 [Heavy Arbalest](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heavy%2BArbalest)
-
-##### 4 (7)
-
-2 [Blackcleave Goblin](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blackcleave%2BGoblin)2 [Skinrender](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skinrender)2 [Corpse Cur](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Corpse%2BCur)1 [Oxidda Scrapmelter](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oxidda%2BScrapmelter)
-
-##### 5 (1)
-
-1 [Saberclaw Golem](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Saberclaw%2BGolem)
-
-23 Cards
-
-##### Common (31)
-
-10 [Swamp](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)7 [Mountain](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)1 [Fume Spitter](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fume%2BSpitter)1 [Ichorclaw Myr](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ichorclaw%2BMyr)1 [Plague Stinger](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plague%2BStinger)1 [Vulshok Heartstoker](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vulshok%2BHeartstoker)1 [Moriok Reaver](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Moriok%2BReaver)2 [Blackcleave Goblin](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blackcleave%2BGoblin)2 [Corpse Cur](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Corpse%2BCur)1 [Saberclaw Golem](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Saberclaw%2BGolem)1 [Iron Myr](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Iron%2BMyr)1 [Shatter](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shatter)2 [Sylvok Lifestaff](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvok%2BLifestaff)
-
-##### Uncommon (9)
-
-1 [Painsmith](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Painsmith)1 [Necropede](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Necropede)1 [Necrogen Scudder](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Necrogen%2BScudder)1 [Ichor Rats](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ichor%2BRats)2 [Skinrender](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skinrender)1 [Oxidda Scrapmelter](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oxidda%2BScrapmelter)1 [Darksteel Axe](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Darksteel%2BAxe)1 [Heavy Arbalest](https://web.archive.org/web/20100923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heavy%2BArbalest)
-
-40 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20100923000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blackcleave+Goblin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skinrender)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Iron+Myr)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="scars_of_mirrodin_draft_deck">
+<h2>Scars of Mirrodin Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Fume%2BSpitter">Fume Spitter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ichorclaw%2BMyr">Ichorclaw Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plague%2BStinger">Plague Stinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Painsmith">Painsmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Necropede">Necropede</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Necrogen%2BScudder">Necrogen Scudder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Vulshok%2BHeartstoker">Vulshok Heartstoker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ichor%2BRats">Ichor Rats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Moriok%2BReaver">Moriok Reaver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Blackcleave%2BGoblin">Blackcleave Goblin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Skinrender">Skinrender</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Corpse%2BCur">Corpse Cur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Oxidda%2BScrapmelter">Oxidda Scrapmelter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Saberclaw%2BGolem">Saberclaw Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Iron%2BMyr">Iron Myr</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Shatter">Shatter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Darksteel%2BAxe">Darksteel Axe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sylvok%2BLifestaff">Sylvok Lifestaff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Heavy%2BArbalest">Heavy Arbalest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

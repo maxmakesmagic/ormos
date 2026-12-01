@@ -81,103 +81,71 @@ The mix of burn spells and large quantity of instants will always keep your oppo
 
 You can customize the sideboard in many ways, as long as you keep the number of spells roughly the same. For that reason, cards like [Spell Pierce](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce), [Dismember](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember), [Negate](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), and [Magma Spray](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray) are very valuable, as they insure that you will be able to flip your [Delver](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver)s and have targets for your Snapcasters. The [Threads of Disloyalty](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threads+of+Disloyalty) shore up the [Tarmogoyf](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) matchups, and [Blood Moon](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) plus [Spreading Seas](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) is the anti-Urza lands package (although I could see using [Sowing Salt](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sowing+Salt) instead). 
 
-#### Jeff Hoogland's UR Faeries
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130711000000/http://magic.wizards.com/en/decklist/deck-list-56c141d7025b9524ed52fbd8c57bd2f6.txt?n=Jeff%20Hoogland%27s%20UR%20Faeries)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Delver of Secrets](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Delver]+[of]+[Secrets]) 4 [Snapcaster Mage](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Spellstutter Sprite](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellstutter]+[Sprite]) 3 [Vendilion Clique](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vendilion]+[Clique]) 
-
-##### Sorcery (2)
-
-2 [Pillar of Flame](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]) 
-
-##### Instant (21)
-
-2 [Burst Lightning](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burst]+[Lightning]) 3 [Spell Snare](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spell]+[Snare]) 4 [Lightning Bolt](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 2 [Telling Time](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Telling]+[Time]) 4 [Mana Leak](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Remand](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Remand]) 2 [Electrolyze](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Electrolyze]) 
-
-##### Land (22)
-
-1 [Faerie Conclave](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faerie]+[Conclave]) 1 [Mountain](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Sulfur Falls](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sulfur]+[Falls]) 3 [Steam Vents](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 3 [Misty Rainforest](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Scalding Tarn](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]) 4 [Mutavault](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 5 [Island](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Spell Pierce](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spell]+[Pierce]) 3 [Magma Spray](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Spray]) 1 [Negate](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Spellskite](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 2 [Threads of Disloyalty](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Threads]+[of]+[Disloyalty]) 2 [Dismember](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]) 2 [Spreading Seas](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spreading]+[Seas]) 3 [Blood Moon](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 
-
-##### Blue (34)
-
-4 [Delver of Secrets](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Delver]+[of]+[Secrets]) 4 [Snapcaster Mage](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Spellstutter Sprite](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellstutter]+[Sprite]) 3 [Vendilion Clique](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vendilion]+[Clique]) 3 [Spell Snare](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spell]+[Snare]) 2 [Telling Time](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Telling]+[Time]) 4 [Mana Leak](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Remand](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Remand]) 1 [Spell Pierce](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spell]+[Pierce]) 1 [Negate](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Threads of Disloyalty](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Threads]+[of]+[Disloyalty]) 2 [Spreading Seas](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spreading]+[Seas]) 
-
-##### Black (2)
-
-2 [Dismember](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]) 
-
-##### Red (14)
-
-2 [Burst Lightning](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burst]+[Lightning]) 2 [Pillar of Flame](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]) 4 [Lightning Bolt](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 3 [Magma Spray](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Spray]) 3 [Blood Moon](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 
-
-##### Multi colored (2)
-
-2 [Electrolyze](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Electrolyze]) 
-
-##### Colorless (23)
-
-1 [Faerie Conclave](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faerie]+[Conclave]) 1 [Mountain](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Sulfur Falls](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sulfur]+[Falls]) 3 [Steam Vents](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 3 [Misty Rainforest](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Scalding Tarn](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]) 4 [Mutavault](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 5 [Island](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Spellskite](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 
-
-75 Cards 
-
-##### 1 (19)
-
-4 [Delver of Secrets](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Delver]+[of]+[Secrets]) 2 [Burst Lightning](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burst]+[Lightning]) 2 [Pillar of Flame](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]) 3 [Spell Snare](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spell]+[Snare]) 4 [Lightning Bolt](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 1 [Spell Pierce](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spell]+[Pierce]) 3 [Magma Spray](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Spray]) 
-
-##### 2 (22)
-
-4 [Snapcaster Mage](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 4 [Spellstutter Sprite](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellstutter]+[Sprite]) 2 [Telling Time](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Telling]+[Time]) 4 [Mana Leak](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Remand](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Remand]) 1 [Negate](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Spellskite](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 2 [Spreading Seas](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spreading]+[Seas]) 
-
-##### 3 (12)
-
-3 [Vendilion Clique](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vendilion]+[Clique]) 2 [Electrolyze](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Electrolyze]) 2 [Threads of Disloyalty](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Threads]+[of]+[Disloyalty]) 2 [Dismember](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]) 3 [Blood Moon](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 
-
-53 Cards 
-
-##### Common (33)
-
-1 [Mountain](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 5 [Island](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Delver of Secrets](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Delver]+[of]+[Secrets]) 4 [Spellstutter Sprite](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellstutter]+[Sprite]) 2 [Burst Lightning](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burst]+[Lightning]) 2 [Pillar of Flame](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]) 4 [Lightning Bolt](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 4 [Mana Leak](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 1 [Spell Pierce](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spell]+[Pierce]) 3 [Magma Spray](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Spray]) 1 [Negate](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Spreading Seas](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spreading]+[Seas]) 
-
-##### Uncommon (14)
-
-1 [Faerie Conclave](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faerie]+[Conclave]) 3 [Spell Snare](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spell]+[Snare]) 2 [Telling Time](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Telling]+[Time]) 4 [Remand](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Remand]) 2 [Electrolyze](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Electrolyze]) 2 [Dismember](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]) 
-
-##### Rare (25)
-
-1 [Sulfur Falls](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sulfur]+[Falls]) 3 [Steam Vents](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 3 [Misty Rainforest](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Scalding Tarn](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]) 4 [Mutavault](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 4 [Snapcaster Mage](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]) 1 [Spellskite](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 2 [Threads of Disloyalty](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Threads]+[of]+[Disloyalty]) 3 [Blood Moon](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 
-
-##### Mythic (3)
-
-3 [Vendilion Clique](https://web.archive.org/web/20130711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vendilion]+[Clique]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faerie+Conclave) 
-
-[Deal Another Hand](https://web.archive.org/web/20130711000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snapcaster+Mage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snapcaster+Mage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misty+Rainforest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steam+Vents)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellstutter+Sprite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spell+Snare)
+<section class="archive-deck" data-deck id="jeff_hooglands_ur_faeries">
+<h2>Jeff Hoogland's UR Faeries</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Delver]+[of]+[Secrets]">Delver of Secrets</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snapcaster]+[Mage]">Snapcaster Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellstutter]+[Sprite]">Spellstutter Sprite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vendilion]+[Clique]">Vendilion Clique</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]">Pillar of Flame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (21)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burst]+[Lightning]">Burst Lightning</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spell]+[Snare]">Spell Snare</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]">Lightning Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Telling]+[Time]">Telling Time</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Remand]">Remand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Electrolyze]">Electrolyze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faerie]+[Conclave]">Faerie Conclave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sulfur]+[Falls]">Sulfur Falls</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]">Steam Vents</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]">Scalding Tarn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]">Mutavault</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spell]+[Pierce]">Spell Pierce</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Spray]">Magma Spray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]">Spellskite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Threads]+[of]+[Disloyalty]">Threads of Disloyalty</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]">Dismember</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spreading]+[Seas]">Spreading Seas</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]">Blood Moon</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

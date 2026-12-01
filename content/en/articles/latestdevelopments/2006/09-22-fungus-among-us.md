@@ -146,97 +146,59 @@ Did I miss an alternate answer? Let me know on the forums!
 
 Yes, all kinds of crazy new Thallids return in *Time Spiral*! The puzzle shows the deceptively high power of the multiplying little Fungus monsters. Who would have thought they would beat [Savannah Lions](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions)! [Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid)s have been a huge fan favorite since their release in *Fallen Empires*. These creepy living molds embody Green's philosophy of growth by building up Spore counters every upkeep, then using them to create Saproling tokens or spell effects. *Fallen Empires*' [Thallid Devourer](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid+Devourer) makes Saprolings like his little [Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid) buddy, then eats Saprolings to get bigger. Beefy 6/3 [Feral Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Thallid) uses Spore counters to regenerate himself. [Thorn Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thorn+Thallid) can fire off his Spore counters as bursts of direct damage (Green direct damage? Hey, it's *Fallen Empires*!) [Spore Flower](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spore+Flower) spent counters to cast [Fog](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog). And Fungus-impersonator [Elvish Farmer](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Farmer) accumulated Spore counters, made Saprolings, then “farmed” them for 2 life a pop. Every play group back then seemed to have a “Thallid guy” or two, gleefully putting pennies all over his cards every upkeep, then popping them off as 1/1 creatures, steadily growing a Fungal Force of Doom. And yup, in my group a friend and I were each “The Thallid Guy.” Let's take a look at the way the mold rolled back in ye olden tymes:
 
-#### Thallids
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D) 2 [Elvish Farmer](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BFarmer%5D) 4 [Spore Flower](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BFlower%5D) 3 [Thallid Devourer](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BDevourer%5D) 4 [Thorn Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThorn%5D+%5BThallid%5D) 3 [Feral Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BThallid%5D) 1 [Gaea's Liege](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BLiege%5D) 2 [Kaysa](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaysa%5D) 
-
-##### Instant (8)
-
-2 [Giant Growth](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 2 [Stampede](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampede%5D) 4 [Spore Cloud](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BCloud%5D) 
-
-##### Artifact (2)
-
-1 [Mox Emerald](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BEmerald%5D) 1 [Sol Ring](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 
-
-##### Enchantment (7)
-
-3 [Fungal Bloom](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BBloom%5D) 2 [Night Soil](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BSoil%5D) 2 [Lure](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLure%5D) 
-
-##### Land (20)
-
-19 [Forest](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Pendelhaven](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### Green (38)
-
-4 [Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D) 2 [Elvish Farmer](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BFarmer%5D) 4 [Spore Flower](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BFlower%5D) 3 [Thallid Devourer](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BDevourer%5D) 4 [Thorn Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThorn%5D+%5BThallid%5D) 3 [Feral Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BThallid%5D) 1 [Gaea's Liege](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BLiege%5D) 2 [Kaysa](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaysa%5D) 2 [Giant Growth](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 3 [Fungal Bloom](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BBloom%5D) 2 [Night Soil](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BSoil%5D) 2 [Stampede](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampede%5D) 2 [Lure](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLure%5D) 4 [Spore Cloud](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BCloud%5D) 
-
-##### Colorless (22)
-
-19 [Forest](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Pendelhaven](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 1 [Mox Emerald](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BEmerald%5D) 1 [Sol Ring](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D) 1 [Sol Ring](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 2 [Giant Growth](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 
-
-##### 2 (11)
-
-2 [Elvish Farmer](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BFarmer%5D) 4 [Spore Flower](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BFlower%5D) 3 [Fungal Bloom](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BBloom%5D) 2 [Night Soil](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BSoil%5D) 
-
-##### 3 (15)
-
-3 [Thallid Devourer](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BDevourer%5D) 4 [Thorn Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThorn%5D+%5BThallid%5D) 2 [Stampede](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampede%5D) 2 [Lure](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLure%5D) 4 [Spore Cloud](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BCloud%5D) 
-
-##### 5 (2)
-
-2 [Kaysa](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaysa%5D) 
-
-##### 6 (4)
-
-3 [Feral Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BThallid%5D) 1 [Gaea's Liege](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BLiege%5D) 
-
-39 Cards 
-
-##### Common (39)
-
-19 [Forest](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D) 3 [Thallid Devourer](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BDevourer%5D) 4 [Thorn Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThorn%5D+%5BThallid%5D) 3 [Feral Thallid](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BThallid%5D) 1 [Gaea's Liege](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BLiege%5D) 1 [Mox Emerald](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BEmerald%5D) 2 [Giant Growth](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 2 [Night Soil](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BSoil%5D) 
-
-##### Uncommon (13)
-
-4 [Spore Flower](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BFlower%5D) 1 [Sol Ring](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 2 [Stampede](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampede%5D) 2 [Lure](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLure%5D) 4 [Spore Cloud](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BCloud%5D) 
-
-##### Rare (8)
-
-1 [Pendelhaven](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 2 [Elvish Farmer](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BFarmer%5D) 2 [Kaysa](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaysa%5D) 3 [Fungal Bloom](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BBloom%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060922000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spore+Cloud)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mox+Emerald)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fungal+Bloom)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thallid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Liege)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Thallid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Elvish Farmer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spore Flower";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thallid Devourer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thorn Thallid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Feral Thallid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gaea's Liege";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Kaysa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mox Emerald";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sol Ring";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fungal Bloom";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Night Soil";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Stampede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Lure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Spore Cloud";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="thallids">
+<h2>Thallids</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D">Thallid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BFarmer%5D">Elvish Farmer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BFlower%5D">Spore Flower</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BDevourer%5D">Thallid Devourer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThorn%5D+%5BThallid%5D">Thorn Thallid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BThallid%5D">Feral Thallid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BLiege%5D">Gaea's Liege</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaysa%5D">Kaysa</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D">Giant Growth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampede%5D">Stampede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BCloud%5D">Spore Cloud</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BEmerald%5D">Mox Emerald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D">Sol Ring</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BBloom%5D">Fungal Bloom</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BSoil%5D">Night Soil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLure%5D">Lure</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 You can see a lot of hot 1996 **Magic** technology here. (I build better decks than this now, I swear!) Start with 20 lands, 20 creatures, and 20 spells and go from there. Why is [Mox Emerald](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Emerald) in there but not [Mox Pearl](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Pearl)? Because this was a *green* deck, and my Pearl belonged only in my *white* deck. Back then the strategy was to play a ton of thallids, then defend with [Spore Flower](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spore+Flower) and [Spore Cloud](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spore+Cloud) until I got enough Saprolings out that I could cast [Stampede](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampede) or [Lure](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lure) and win the game. [Fungal Bloom](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungal+Bloom), four Forests and [Spore Flower](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spore+Flower) created an eternal [Fog](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) lock that bought you tons of time to make all the Saprolings you wanted. And sometimes I waited for the opponent to attack with everything, then cast [Spore Cloud](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spore+Cloud) to lock them down for two turns, which was long enough for Team Thallid to go the distance. It was a blast to play and won its share of games. I liked the feeling of inevitability, as your growing army of Thallids grew creatures faster than anyone else without having to pay any costs. And in multiplayer **Magic**, nobody ever wanted to attack the guy with [Spore Cloud](https://web.archive.org/web/20060922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spore+Cloud) in his deck!
 

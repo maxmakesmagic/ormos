@@ -85,117 +85,76 @@ Now, I have to admit that this is my first 999 draft and I have no idea what I'm
 
 My first pack is uninspiring so I take [Shock](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock). I get passed some more quality red and end up mono-red, trying for an aggressive early assault backed up by two [Lava Axe](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe)s as finishers along with [Thundermare](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermare), which I'm counting as [Lava Axe](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe) #3. This is what I build:
 
-#### Don't Try This At Home
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Anaba Shaman](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnaba%5D+%5BShaman%5D) 1 [Goblin Balloon Brigade](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBalloon%5D+%5BBrigade%5D) 2 [Goblin Chariot](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChariot%5D) 1 [Hill Giant](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHill%5D+%5BGiant%5D) 1 [Raging Goblin](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BGoblin%5D) 1 [Thundermare](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundermare%5D) 1 [Goblin Mountaineer](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMountaineer%5D) 2 [Goblin Piker](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPiker%5D) 2 [Goblin Brigand](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBrigand%5D) 
-
-##### Sorcery (7)
-
-1 [Volcanic Hammer](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 2 [Lava Axe](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 2 [Panic Attack](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BAttack%5D) 2 [Stone Rain](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BRain%5D) 
-
-##### Instant (4)
-
-2 [Shock](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Seething Song](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 
-
-##### Land (17)
-
-17 [Mountain](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### Sideboard (22)
-
-1 [Forest](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Lord of the Undead](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 1 [Scathe Zombies](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScathe%5D+%5BZombies%5D) 2 [Balduvian Barbarians](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBarbarians%5D) 1 [Coercion](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoercion%5D) 1 [Dream Prowler](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BProwler%5D) 1 [Firebreathing](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebreathing%5D) 2 [Lightning Elemental](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BElemental%5D) 1 [Natural Spring](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BSpring%5D) 1 [Ravenous Rats](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 2 [Serpent Warrior](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BWarrior%5D) 1 [Spineless Thug](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpineless%5D+%5BThug%5D) 1 [Annex](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnex%5D) 2 [Goblin Sky Raider](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSky%5D+%5BRaider%5D) 1 [Sea's Claim](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BClaim%5D) 1 [Mending Hands](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMending%5D+%5BHands%5D) 
-
-##### White (1)
-
-1 [Mending Hands](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMending%5D+%5BHands%5D) 
-
-##### Blue (3)
-
-1 [Dream Prowler](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BProwler%5D) 1 [Annex](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnex%5D) 1 [Sea's Claim](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BClaim%5D) 
-
-##### Black (7)
-
-1 [Lord of the Undead](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 1 [Scathe Zombies](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScathe%5D+%5BZombies%5D) 1 [Coercion](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoercion%5D) 1 [Ravenous Rats](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 2 [Serpent Warrior](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BWarrior%5D) 1 [Spineless Thug](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpineless%5D+%5BThug%5D) 
-
-##### Red (30)
-
-1 [Anaba Shaman](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnaba%5D+%5BShaman%5D) 1 [Goblin Balloon Brigade](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBalloon%5D+%5BBrigade%5D) 2 [Goblin Chariot](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChariot%5D) 1 [Hill Giant](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHill%5D+%5BGiant%5D) 1 [Raging Goblin](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BGoblin%5D) 1 [Thundermare](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundermare%5D) 1 [Goblin Mountaineer](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMountaineer%5D) 2 [Goblin Piker](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPiker%5D) 2 [Goblin Brigand](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBrigand%5D) 1 [Volcanic Hammer](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 2 [Lava Axe](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 2 [Panic Attack](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BAttack%5D) 2 [Shock](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Stone Rain](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BRain%5D) 2 [Seething Song](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 2 [Balduvian Barbarians](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBarbarians%5D) 1 [Firebreathing](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebreathing%5D) 2 [Lightning Elemental](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BElemental%5D) 2 [Goblin Sky Raider](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSky%5D+%5BRaider%5D) 
-
-##### Green (1)
-
-1 [Natural Spring](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BSpring%5D) 
-
-##### Colorless (20)
-
-17 [Mountain](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Forest](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-62 Cards 
-
-##### 1 (8)
-
-1 [Goblin Balloon Brigade](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBalloon%5D+%5BBrigade%5D) 1 [Raging Goblin](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BGoblin%5D) 1 [Goblin Mountaineer](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMountaineer%5D) 2 [Shock](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 1 [Firebreathing](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebreathing%5D) 1 [Sea's Claim](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BClaim%5D) 1 [Mending Hands](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMending%5D+%5BHands%5D) 
-
-##### 2 (7)
-
-2 [Goblin Piker](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPiker%5D) 2 [Goblin Brigand](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBrigand%5D) 1 [Volcanic Hammer](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 1 [Ravenous Rats](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 1 [Spineless Thug](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpineless%5D+%5BThug%5D) 
-
-##### 3 (17)
-
-2 [Goblin Chariot](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChariot%5D) 2 [Panic Attack](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BAttack%5D) 2 [Stone Rain](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BRain%5D) 2 [Seething Song](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 1 [Lord of the Undead](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 1 [Scathe Zombies](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScathe%5D+%5BZombies%5D) 2 [Balduvian Barbarians](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBarbarians%5D) 1 [Coercion](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoercion%5D) 2 [Serpent Warrior](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BWarrior%5D) 2 [Goblin Sky Raider](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSky%5D+%5BRaider%5D) 
-
-##### 4 (6)
-
-1 [Anaba Shaman](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnaba%5D+%5BShaman%5D) 1 [Hill Giant](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHill%5D+%5BGiant%5D) 1 [Dream Prowler](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BProwler%5D) 2 [Lightning Elemental](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BElemental%5D) 1 [Annex](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnex%5D) 
-
-##### 5 (3)
-
-2 [Lava Axe](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 1 [Natural Spring](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BSpring%5D) 
-
-##### 6 (1)
-
-1 [Thundermare](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundermare%5D) 
-
-42 Cards 
-
-##### Common (56)
-
-17 [Mountain](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Anaba Shaman](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnaba%5D+%5BShaman%5D) 1 [Goblin Balloon Brigade](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBalloon%5D+%5BBrigade%5D) 2 [Goblin Chariot](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChariot%5D) 1 [Hill Giant](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHill%5D+%5BGiant%5D) 1 [Raging Goblin](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BGoblin%5D) 1 [Goblin Mountaineer](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMountaineer%5D) 2 [Goblin Piker](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPiker%5D) 2 [Goblin Brigand](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBrigand%5D) 1 [Volcanic Hammer](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 2 [Lava Axe](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 2 [Panic Attack](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BAttack%5D) 2 [Shock](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Seething Song](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 1 [Forest](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Scathe Zombies](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScathe%5D+%5BZombies%5D) 2 [Balduvian Barbarians](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBarbarians%5D) 1 [Coercion](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoercion%5D) 1 [Firebreathing](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebreathing%5D) 2 [Lightning Elemental](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BElemental%5D) 1 [Natural Spring](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BSpring%5D) 1 [Ravenous Rats](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 2 [Serpent Warrior](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BWarrior%5D) 1 [Spineless Thug](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpineless%5D+%5BThug%5D) 2 [Goblin Sky Raider](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSky%5D+%5BRaider%5D) 1 [Sea's Claim](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BClaim%5D) 1 [Mending Hands](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMending%5D+%5BHands%5D) 
-
-##### Uncommon (2)
-
-1 [Dream Prowler](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BProwler%5D) 1 [Annex](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnex%5D) 
-
-##### Rare (4)
-
-1 [Thundermare](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundermare%5D) 2 [Stone Rain](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BRain%5D) 1 [Lord of the Undead](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 
-
-62 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20051006000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Piker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Brigand)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seething+Song)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Hammer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:33:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Anaba Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Goblin Balloon Brigade";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Chariot";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Hill Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Raging Goblin";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Thundermare";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Mountaineer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Goblin Piker";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Brigand";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Hammer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Lava Axe";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Panic Attack";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Stone Rain";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Seething Song";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Lord of the Undead";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Scathe Zombies";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Balduvian Barbarians";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Coercion";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dream Prowler";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Firebreathing";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Lightning Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Natural Spring";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serpent Warrior";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spineless Thug";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Annex";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Sky Raider";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sea's Claim";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mending Hands";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dont_try_this_at_home">
+<h2>Don't Try This At Home</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnaba%5D+%5BShaman%5D">Anaba Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBalloon%5D+%5BBrigade%5D">Goblin Balloon Brigade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChariot%5D">Goblin Chariot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHill%5D+%5BGiant%5D">Hill Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BGoblin%5D">Raging Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundermare%5D">Thundermare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMountaineer%5D">Goblin Mountaineer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPiker%5D">Goblin Piker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBrigand%5D">Goblin Brigand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D">Volcanic Hammer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D">Lava Axe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BAttack%5D">Panic Attack</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BRain%5D">Stone Rain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D">Seething Song</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (22)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D">Lord of the Undead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScathe%5D+%5BZombies%5D">Scathe Zombies</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBarbarians%5D">Balduvian Barbarians</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoercion%5D">Coercion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BProwler%5D">Dream Prowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebreathing%5D">Firebreathing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BElemental%5D">Lightning Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BSpring%5D">Natural Spring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BWarrior%5D">Serpent Warrior</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpineless%5D+%5BThug%5D">Spineless Thug</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnex%5D">Annex</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSky%5D+%5BRaider%5D">Goblin Sky Raider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BClaim%5D">Sea's Claim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMending%5D+%5BHands%5D">Mending Hands</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 I think at the time that the build is okay, with a reasonable curve and some removal/creature control. 
 
@@ -278,101 +237,49 @@ Taking a break from the constant testing and tweaking of my Bringer deck for the
  My game plan is simple: ramp up mana until I get enough mana sources (8 being the ideal number), plop down a [Blasting Station](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasting+Station) or [Spawning Pit](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawning+Pit), then fire off the token generators. From there, you can either stack the Station's abilities and deal 2 damage to the dome while netting you 1 life per creature, or go the [Spawning Pit](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawning+Pit) way, sacrificing tokens again and again to achieve the game-ending effects of the avatar.  
  About [Endless Swarm](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Swarm): the effect is huge, it's overcosted, and I know that being unable to cast anything else for the entire game bites, but I built this deck for casual gaming, so it made my deck over [Orochi Hatchery](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Hatchery), which easily gets destroyed by artifact hate. Thanks to the avatar's ability, they also function as disposable bile urchins when destroyed or sacrificed. Also, the sheer fun of seeing an aggro player struggling to survive an assault from a horde of 1/1's that keep on multiplying every time you start your turn is just so entertaining. Perhaps the weirdest card in the deck has to be [Rude Awakening](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rude+Awakening). I once used [Death Pit Offering](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Pit+Offering) in these slots to go the beatdown route, but Rude has its advantages as a surprise finisher. Plus, with [Spawning Pit](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawning+Pit), it allows you to get in extra damage by either sacrificing your lands, or floating more mana for a really big Pit drain-loop, or even both with entwine.
 
-#### Lord fAtbOy
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Eternal Witness](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Llanowar Elves](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Viridian Zealot](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 
-
-##### Sorcery (12)
-
-4 [Beacon of Creation](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 2 [Endless Swarm](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BSwarm%5D) 4 [Kodama's Reach](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 2 [Rude Awakening](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 
-
-##### Artifact (10)
-
-3 [Blasting Station](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 [Spawning Pit](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-##### Land (22)
-
-20 [Forest](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mikokoro, Center of the Sea](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 
-
-60 Cards 
-
-##### Green (28)
-
-4 [Eternal Witness](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Llanowar Elves](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Viridian Zealot](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 4 [Beacon of Creation](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 2 [Endless Swarm](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BSwarm%5D) 4 [Kodama's Reach](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 2 [Rude Awakening](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 
-
-##### Colorless (32)
-
-20 [Forest](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mikokoro, Center of the Sea](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 3 [Blasting Station](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 [Spawning Pit](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Llanowar Elves](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (12)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Viridian Zealot](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 4 [Spawning Pit](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-##### 3 (11)
-
-4 [Eternal Witness](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 3 [Blasting Station](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 4 [Kodama's Reach](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### 4 (4)
-
-4 [Beacon of Creation](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 
-
-##### 5 (2)
-
-2 [Rude Awakening](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 
-
-##### 8 (2)
-
-2 [Endless Swarm](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BSwarm%5D) 
-
-38 Cards 
-
-##### Common (32)
-
-20 [Forest](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Kodama's Reach](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Uncommon (11)
-
-4 [Eternal Witness](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 3 [Blasting Station](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 4 [Spawning Pit](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-##### Rare (14)
-
-2 [Mikokoro, Center of the Sea](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 4 [Viridian Zealot](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 4 [Beacon of Creation](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 2 [Endless Swarm](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BSwarm%5D) 2 [Rude Awakening](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 
-
-##### Mythic (3)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20051006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20051006000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Endless+Swarm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Viridian+Zealot)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Mikokoro, Center of the Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eternal Witness";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Zealot";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Beacon of Creation";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blasting Station";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Endless Swarm";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rude Awakening";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spawning Pit";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="lord_fatboy">
+<h2>Lord fAtbOy</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D">Viridian Zealot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D">Beacon of Creation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BSwarm%5D">Endless Swarm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D">Rude Awakening</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D">Blasting Station</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D">Spawning Pit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D">Mikokoro, Center of the Sea</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### We Interrupt This Column...
 

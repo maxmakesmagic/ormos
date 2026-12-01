@@ -105,111 +105,57 @@ I generally like to include either tutors or redundancy to increase the consiste
 
 I've said that this deck would be slotted into a control shell, but I haven't really expounded upon that aspect yet. [Mana Leak](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) is an obvious choice for an early-game counterspell, and I've also included its lesser-known cousin, [Rune Snag](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune+Snag). To deal with threats already on the battlefield, [Path to Exile](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) is an extremely effective option. [Swords to Plowshares](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) would be even better since the deck plans on winning with poison, but since the rest of the deck happens to be legal in Modern, I decided to stick with that.
 
-#### Polymorphism
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140730000000/http://magic.wizards.com/en/decklist/deck-list-3aaa001e618cd7a7ded811189e55bcab?n=Polymorphism)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-4 [Jalira, Master Polymorphist](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jalira,]+[Master]+[Polymorphist]) 2 [Blightsteel Colossus](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blightsteel]+[Colossus]) 3 [Gwafa Hazid, Profiteer](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gwafa]+[Hazid,]+[Profiteer]) 4 [Kira, Great Glass-Spinner](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kira,]+[Great]+[Glass-Spinner]) 
-
-##### Sorcery (7)
-
-3 [Shape Anew](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shape]+[Anew]) 2 [Phyrexian Rebirth](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Rebirth]) 2 [Gild](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gild]) 
-
-##### Instant (16)
-
-4 [Master's Call](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[Call]) 4 [Mana Leak](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Path to Exile](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 4 [Rune Snag](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rune]+[Snag]) 
-
-##### Land (24)
-
-1 [Watery Grave](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 1 [Godless Shrine](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Hallowed Fountain](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 2 [Mystic Gate](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]) 4 [Glacial Fortress](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]) 4 [Marsh Flats](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 2 [Island](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Swamp](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Plains](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Misty Rainforest](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 
-
-60 Cards 
-
-##### White (10)
-
-4 [Master's Call](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[Call]) 2 [Phyrexian Rebirth](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Rebirth]) 4 [Path to Exile](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### Blue (19)
-
-4 [Jalira, Master Polymorphist](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jalira,]+[Master]+[Polymorphist]) 3 [Shape Anew](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shape]+[Anew]) 4 [Mana Leak](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Kira, Great Glass-Spinner](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kira,]+[Great]+[Glass-Spinner]) 4 [Rune Snag](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rune]+[Snag]) 
-
-##### Black (2)
-
-2 [Gild](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gild]) 
-
-##### Multi colored (3)
-
-3 [Gwafa Hazid, Profiteer](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gwafa]+[Hazid,]+[Profiteer]) 
-
-##### Colorless (26)
-
-2 [Blightsteel Colossus](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blightsteel]+[Colossus]) 1 [Watery Grave](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 1 [Godless Shrine](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Hallowed Fountain](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 2 [Mystic Gate](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]) 4 [Glacial Fortress](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]) 4 [Marsh Flats](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 2 [Island](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Swamp](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Plains](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Misty Rainforest](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Path to Exile](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### 2 (8)
-
-4 [Mana Leak](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Rune Snag](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rune]+[Snag]) 
-
-##### 3 (11)
-
-4 [Master's Call](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[Call]) 3 [Gwafa Hazid, Profiteer](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gwafa]+[Hazid,]+[Profiteer]) 4 [Kira, Great Glass-Spinner](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kira,]+[Great]+[Glass-Spinner]) 
-
-##### 4 (9)
-
-4 [Jalira, Master Polymorphist](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jalira,]+[Master]+[Polymorphist]) 3 [Shape Anew](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shape]+[Anew]) 2 [Gild](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gild]) 
-
-##### 6 (2)
-
-2 [Phyrexian Rebirth](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Rebirth]) 
-
-##### 12 (2)
-
-2 [Blightsteel Colossus](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blightsteel]+[Colossus]) 
-
-36 Cards 
-
-##### Common (16)
-
-4 [Master's Call](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[Call]) 4 [Mana Leak](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Rune Snag](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rune]+[Snag]) 2 [Island](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Swamp](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Plains](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-##### Uncommon (4)
-
-4 [Path to Exile](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### Rare (38)
-
-4 [Jalira, Master Polymorphist](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jalira,]+[Master]+[Polymorphist]) 3 [Shape Anew](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shape]+[Anew]) 2 [Phyrexian Rebirth](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Rebirth]) 2 [Gild](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gild]) 3 [Gwafa Hazid, Profiteer](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gwafa]+[Hazid,]+[Profiteer]) 4 [Kira, Great Glass-Spinner](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kira,]+[Great]+[Glass-Spinner]) 1 [Watery Grave](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 1 [Godless Shrine](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Hallowed Fountain](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 2 [Mystic Gate](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]) 4 [Glacial Fortress](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]) 4 [Marsh Flats](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 4 [Misty Rainforest](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 
-
-##### Mythic (2)
-
-2 [Blightsteel Colossus](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blightsteel]+[Colossus]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jalira%2C+Master+Polymorphist) 
-
-[Deal Another Hand](https://web.archive.org/web/20140730000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gwafa+Hazid%2C+Profiteer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marsh+Flats)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gwafa+Hazid%2C+Profiteer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Path+to+Exile)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master%27s+Call)
+<section class="archive-deck" data-deck id="polymorphism">
+<h2>Polymorphism</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jalira,]+[Master]+[Polymorphist]">Jalira, Master Polymorphist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blightsteel]+[Colossus]">Blightsteel Colossus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gwafa]+[Hazid,]+[Profiteer]">Gwafa Hazid, Profiteer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kira,]+[Great]+[Glass-Spinner]">Kira, Great Glass-Spinner</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shape]+[Anew]">Shape Anew</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Rebirth]">Phyrexian Rebirth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gild]">Gild</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[Call]">Master's Call</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]">Path to Exile</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rune]+[Snag]">Rune Snag</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]">Hallowed Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]">Mystic Gate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]">Glacial Fortress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]">Marsh Flats</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]">Misty Rainforest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Searching for the Win
 
@@ -231,95 +177,56 @@ Pursuing similar cards, I found out that [Fertilid](https://web.archive.org/web/
 
 [Time of Need](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) is an easy way to find Ob Nixilis that fits within the deck's colors, and it can grab Maralen as well for the other half of the combo. To help you build up the six mana you need to cast the Demon more quickly, I've also included a number of mana-accelerating enchantments. [Wild Growth](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Growth) and [Utopia Sprawl](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utopia+Sprawl) can go to work as soon as turn two, and [Fertile Ground](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertile+Ground) doesn't fall far behind, effectively costing just one mana when cast on an untapped land. Finally, [Hero's Downfall](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) can be used to get rid of any problematic creatures or Planeswalkers your opponent tries to kill you with.
 
-#### Shackled
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140730000000/http://magic.wizards.com/en/decklist/deck-list-69334dc4e2c09b213130b265b5d086f3?n=Shackled)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Ob Nixilis, Unshackled](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ob]+[Nixilis,]+[Unshackled]) 4 [Fertilid](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertilid]) 4 [Maralen of the Mornsong](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maralen]+[of]+[the]+[Mornsong]) 
-
-##### Sorcery (8)
-
-4 [Collective Voyage](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collective]+[Voyage]) 4 [Time of Need](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[of]+[Need]) 
-
-##### Instant (4)
-
-4 [Hero's Downfall](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### Enchantment (12)
-
-4 [Wild Growth](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Growth]) 4 [Utopia Sprawl](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Utopia]+[Sprawl]) 4 [Fertile Ground](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertile]+[Ground]) 
-
-##### Land (24)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Verdant Catacombs](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Woodland Cemetery](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 2 [Llanowar Wastes](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 7 [Forest](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Swamp](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### Black (12)
-
-4 [Ob Nixilis, Unshackled](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ob]+[Nixilis,]+[Unshackled]) 4 [Maralen of the Mornsong](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maralen]+[of]+[the]+[Mornsong]) 4 [Hero's Downfall](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### Green (24)
-
-4 [Collective Voyage](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collective]+[Voyage]) 4 [Fertilid](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertilid]) 4 [Time of Need](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[of]+[Need]) 4 [Wild Growth](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Growth]) 4 [Utopia Sprawl](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Utopia]+[Sprawl]) 4 [Fertile Ground](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertile]+[Ground]) 
-
-##### Colorless (24)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Verdant Catacombs](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Woodland Cemetery](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 2 [Llanowar Wastes](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 7 [Forest](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Swamp](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Collective Voyage](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collective]+[Voyage]) 4 [Wild Growth](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Growth]) 4 [Utopia Sprawl](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Utopia]+[Sprawl]) 
-
-##### 2 (8)
-
-4 [Time of Need](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[of]+[Need]) 4 [Fertile Ground](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertile]+[Ground]) 
-
-##### 3 (12)
-
-4 [Fertilid](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertilid]) 4 [Maralen of the Mornsong](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maralen]+[of]+[the]+[Mornsong]) 4 [Hero's Downfall](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### 6 (4)
-
-4 [Ob Nixilis, Unshackled](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ob]+[Nixilis,]+[Unshackled]) 
-
-36 Cards 
-
-##### Common (26)
-
-4 [Fertilid](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertilid]) 4 [Wild Growth](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Growth]) 4 [Utopia Sprawl](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Utopia]+[Sprawl]) 4 [Fertile Ground](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertile]+[Ground]) 7 [Forest](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Swamp](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (4)
-
-4 [Time of Need](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[of]+[Need]) 
-
-##### Rare (30)
-
-4 [Ob Nixilis, Unshackled](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ob]+[Nixilis,]+[Unshackled]) 4 [Collective Voyage](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collective]+[Voyage]) 4 [Maralen of the Mornsong](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maralen]+[of]+[the]+[Mornsong]) 4 [Hero's Downfall](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Overgrown Tomb](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Verdant Catacombs](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Woodland Cemetery](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 2 [Llanowar Wastes](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ob+Nixilis%2C+Unshackled) 
-
-[Deal Another Hand](https://web.archive.org/web/20140730000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Collective+Voyage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maralen+of+the+Mornsong)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero%27s+Downfall)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Utopia+Sprawl)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fertilid)
+<section class="archive-deck" data-deck id="shackled">
+<h2>Shackled</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ob]+[Nixilis,]+[Unshackled]">Ob Nixilis, Unshackled</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertilid]">Fertilid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maralen]+[of]+[the]+[Mornsong]">Maralen of the Mornsong</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Collective]+[Voyage]">Collective Voyage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[of]+[Need]">Time of Need</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Growth]">Wild Growth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Utopia]+[Sprawl]">Utopia Sprawl</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertile]+[Ground]">Fertile Ground</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]">Woodland Cemetery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]">Llanowar Wastes</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 You Wouldn't Like Me When I'm Angry
 
@@ -345,99 +252,58 @@ Since all the combo pieces cost five and six mana, a number of acceleration spel
 
 [Go for the Throat](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Go+for+the+Throat) can cheaply kill nearly any creature, and [Damnation](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) can kill all of them, clearing the board the turn before you can cast the five-mana [Cinderhaze Wretch](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cinderhaze+Wretch). That should buy you plenty of time to cast the other combo pieces. Speaking of combo pieces, [Diabolic Tutor](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Tutor) will make sure you actually have them in your hand. Since this is a three-part combo, getting everything to come together without a way to search your library can be tricky.
 
-#### Burning Vigor
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140730000000/http://magic.wizards.com/en/decklist/deck-list-6f42c17c51ec6273877da7a6f89b2452?n=Burning%20Vigor)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Cinderhaze Wretch](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cinderhaze]+[Wretch]) 4 [Vigor](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vigor]) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 
-
-##### Sorcery (16)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Tutor]) 4 [Farseek](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 4 [Nature's Lore](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Lore]) 4 [Damnation](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Damnation]) 
-
-##### Instant (4)
-
-4 [Go for the Throat](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 
-
-##### Enchantment (4)
-
-4 [Burning Anger](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Anger]) 
-
-##### Land (24)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Blood Crypt](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 4 [Stomping Ground](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Verdant Catacombs](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 3 [Wooded Foothills](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 3 [Forest](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Mountain](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Swamp](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### Black (16)
-
-4 [Cinderhaze Wretch](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cinderhaze]+[Wretch]) 4 [Diabolic Tutor](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Tutor]) 4 [Go for the Throat](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 4 [Damnation](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Damnation]) 
-
-##### Red (4)
-
-4 [Burning Anger](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Anger]) 
-
-##### Green (16)
-
-4 [Vigor](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vigor]) 4 [Farseek](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 4 [Nature's Lore](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Lore]) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 
-
-##### Colorless (24)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Blood Crypt](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 4 [Stomping Ground](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Verdant Catacombs](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 3 [Wooded Foothills](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 3 [Forest](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Mountain](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Swamp](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### 2 (16)
-
-4 [Farseek](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 4 [Go for the Throat](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 4 [Nature's Lore](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Lore]) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 
-
-##### 4 (8)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Tutor]) 4 [Damnation](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Damnation]) 
-
-##### 5 (8)
-
-4 [Cinderhaze Wretch](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cinderhaze]+[Wretch]) 4 [Burning Anger](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Anger]) 
-
-##### 6 (4)
-
-4 [Vigor](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vigor]) 
-
-36 Cards 
-
-##### Common (23)
-
-4 [Cinderhaze Wretch](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cinderhaze]+[Wretch]) 4 [Farseek](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 4 [Nature's Lore](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Lore]) 3 [Forest](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Mountain](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Swamp](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 
-
-##### Uncommon (8)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Tutor]) 4 [Go for the Throat](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 
-
-##### Rare (29)
-
-4 [Burning Anger](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Anger]) 4 [Vigor](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vigor]) 4 [Damnation](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Damnation]) 4 [Overgrown Tomb](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Blood Crypt](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 4 [Stomping Ground](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Verdant Catacombs](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 3 [Wooded Foothills](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cinderhaze+Wretch) 
-
-[Deal Another Hand](https://web.archive.org/web/20140730000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diabolic+Tutor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burning+Anger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Go+for+the+Throat)
+<section class="archive-deck" data-deck id="burning_vigor">
+<h2>Burning Vigor</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cinderhaze]+[Wretch]">Cinderhaze Wretch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vigor]">Vigor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]">Sakura-Tribe Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Tutor]">Diabolic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]">Farseek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Lore]">Nature's Lore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Damnation]">Damnation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]">Go for the Throat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Anger]">Burning Anger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Blazing a Dangerous Trail
 

@@ -101,103 +101,53 @@ That's where [Laboratory Maniac](https://web.archive.org/web/20140305000000/http
 
 [Merfolk Looter](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) provides some card draw to ensure you have what you need, and also allows you to discard creatures in order to power up [Eater of the Dead](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eater+of+the+Dead) later. [Fog Bank](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog+Bank) and [Vortex Elemental](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vortex+Elemental) buy you time while increasing the deck's creature count. [Vortex Elemental](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vortex+Elemental) even shuffles itself back into your library, ready to be put into the graveyard and exiled by [Eater of the Dead](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eater+of+the+Dead).
 
-#### Deck Eater
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140305000000/http://magic.wizards.com/en/decklist/deck-list-d67a7add7f990dfbab2c8487f5358999?n=Deck%20Eater)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Eater of the Dead](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eater]+[of]+[the]+[Dead]) 4 [Fog Bank](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fog]+[Bank]) 2 [Laboratory Maniac](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Laboratory]+[Maniac]) 4 [Merfolk Looter](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merfolk]+[Looter]) 4 [Narcomoeba](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Narcomoeba]) 4 [Phenax, God of Deception](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phenax,]+[God]+[of]+[Deception]) 2 [Vortex Elemental](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vortex]+[Elemental]) 
-
-##### Sorcery (3)
-
-1 [Dread Return](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dread]+[Return]) 1 [Exhume](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Exhume]) 1 [Reanimate](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reanimate]) 
-
-##### Instant (9)
-
-4 [Gifts Ungiven](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gifts]+[Ungiven]) 1 [Think Twice](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 4 [Triton Tactics](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triton]+[Tactics]) 
-
-##### Land (24)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 12 [Island](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Watery Grave](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-60 Cards 
-
-##### Blue (25)
-
-4 [Fog Bank](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fog]+[Bank]) 2 [Laboratory Maniac](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Laboratory]+[Maniac]) 4 [Merfolk Looter](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merfolk]+[Looter]) 4 [Narcomoeba](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Narcomoeba]) 2 [Vortex Elemental](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vortex]+[Elemental]) 4 [Gifts Ungiven](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gifts]+[Ungiven]) 1 [Think Twice](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 4 [Triton Tactics](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triton]+[Tactics]) 
-
-##### Black (7)
-
-4 [Eater of the Dead](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eater]+[of]+[the]+[Dead]) 1 [Dread Return](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dread]+[Return]) 1 [Exhume](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Exhume]) 1 [Reanimate](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reanimate]) 
-
-##### Multi colored (4)
-
-4 [Phenax, God of Deception](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phenax,]+[God]+[of]+[Deception]) 
-
-##### Colorless (24)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 12 [Island](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Watery Grave](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-60 Cards 
-
-##### 1 (7)
-
-2 [Vortex Elemental](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vortex]+[Elemental]) 1 [Reanimate](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reanimate]) 4 [Triton Tactics](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triton]+[Tactics]) 
-
-##### 2 (14)
-
-4 [Fog Bank](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fog]+[Bank]) 4 [Merfolk Looter](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merfolk]+[Looter]) 4 [Narcomoeba](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Narcomoeba]) 1 [Exhume](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Exhume]) 1 [Think Twice](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 
-
-##### 3 (2)
-
-2 [Laboratory Maniac](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Laboratory]+[Maniac]) 
-
-##### 4 (5)
-
-1 [Dread Return](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dread]+[Return]) 4 [Gifts Ungiven](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gifts]+[Ungiven]) 
-
-##### 5 (8)
-
-4 [Eater of the Dead](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eater]+[of]+[the]+[Dead]) 4 [Phenax, God of Deception](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phenax,]+[God]+[of]+[Deception]) 
-
-36 Cards 
-
-##### Common (22)
-
-12 [Island](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Merfolk Looter](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merfolk]+[Looter]) 1 [Exhume](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Exhume]) 1 [Think Twice](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]) 
-
-##### Uncommon (20)
-
-4 [Eater of the Dead](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eater]+[of]+[the]+[Dead]) 4 [Fog Bank](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fog]+[Bank]) 4 [Narcomoeba](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Narcomoeba]) 2 [Vortex Elemental](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vortex]+[Elemental]) 1 [Dread Return](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dread]+[Return]) 1 [Reanimate](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reanimate]) 4 [Triton Tactics](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triton]+[Tactics]) 
-
-##### Rare (14)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 4 [Watery Grave](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Laboratory Maniac](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Laboratory]+[Maniac]) 4 [Gifts Ungiven](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gifts]+[Ungiven]) 
-
-##### Mythic (4)
-
-4 [Phenax, God of Deception](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phenax,]+[God]+[of]+[Deception]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb) 
-
-[Deal Another Hand](https://web.archive.org/web/20140305000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eater+of+the+Dead)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Triton+Tactics)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fog+Bank)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="deck_eater">
+<h2>Deck Eater</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eater]+[of]+[the]+[Dead]">Eater of the Dead</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fog]+[Bank]">Fog Bank</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Laboratory]+[Maniac]">Laboratory Maniac</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merfolk]+[Looter]">Merfolk Looter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Narcomoeba]">Narcomoeba</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phenax,]+[God]+[of]+[Deception]">Phenax, God of Deception</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vortex]+[Elemental]">Vortex Elemental</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dread]+[Return]">Dread Return</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Exhume]">Exhume</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reanimate]">Reanimate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gifts]+[Ungiven]">Gifts Ungiven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Think]+[Twice]">Think Twice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triton]+[Tactics]">Triton Tactics</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Landfalling for You
 
@@ -219,87 +169,50 @@ With a second [Courser of Kruphix](https://web.archive.org/web/20140305000000/ht
 
 [Oracle of Mul Daya](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Mul+Daya) and [Exploration](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploration) help you power through your deck, putting lands onto the battlefield quickly and helping you find your combo pieces. In fact, with the high land count in the deck these cards can allow you to win even without the infinite combo, simply by churning out three or four Snakes a turn with [Seed the Land](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seed+the+Land).
 
-#### Crash Courser
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140305000000/http://magic.wizards.com/en/decklist/deck-list-74f5417f314a80dc3d1a1415e7397090?n=Crash%20Courser)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 4 [Grazing Gladehart](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grazing]+[Gladehart]) 4 [Oracle of Mul Daya](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oracle]+[of]+[Mul]+[Daya]) 
-
-##### Artifact (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 
-
-##### Enchantment (14)
-
-2 [Concordant Crossroads](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Concordant]+[Crossroads]) 4 [Exploration](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Exploration]) 4 [Fastbond](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fastbond]) 4 [Seed the Land](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seed]+[the]+[Land]) 
-
-##### Land (30)
-
-12 [Forest](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Gruul Turf](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gruul]+[Turf]) 2 [Selesnya Sanctuary](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Selesnya]+[Sanctuary]) 4 [Verdant Catacombs](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Windswept Heath](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Wooded Foothills](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-60 Cards 
-
-##### Green (26)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 4 [Grazing Gladehart](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grazing]+[Gladehart]) 4 [Oracle of Mul Daya](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oracle]+[of]+[Mul]+[Daya]) 2 [Concordant Crossroads](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Concordant]+[Crossroads]) 4 [Exploration](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Exploration]) 4 [Fastbond](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fastbond]) 4 [Seed the Land](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seed]+[the]+[Land]) 
-
-##### Colorless (34)
-
-12 [Forest](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Gruul Turf](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gruul]+[Turf]) 2 [Selesnya Sanctuary](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Selesnya]+[Sanctuary]) 4 [Verdant Catacombs](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Windswept Heath](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Wooded Foothills](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Sensei's Divining Top](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 
-
-60 Cards 
-
-##### 1 (14)
-
-2 [Concordant Crossroads](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Concordant]+[Crossroads]) 4 [Exploration](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Exploration]) 4 [Fastbond](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fastbond]) 4 [Sensei's Divining Top](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 
-
-##### 3 (8)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 4 [Grazing Gladehart](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grazing]+[Gladehart]) 
-
-##### 4 (8)
-
-4 [Oracle of Mul Daya](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oracle]+[of]+[Mul]+[Daya]) 4 [Seed the Land](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seed]+[the]+[Land]) 
-
-30 Cards 
-
-##### Common (16)
-
-12 [Forest](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Grazing Gladehart](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grazing]+[Gladehart]) 
-
-##### Uncommon (6)
-
-4 [Gruul Turf](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gruul]+[Turf]) 2 [Selesnya Sanctuary](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Selesnya]+[Sanctuary]) 
-
-##### Rare (30)
-
-4 [Verdant Catacombs](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Windswept Heath](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Wooded Foothills](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Courser of Kruphix](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 4 [Oracle of Mul Daya](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oracle]+[of]+[Mul]+[Daya]) 2 [Concordant Crossroads](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Concordant]+[Crossroads]) 4 [Exploration](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Exploration]) 4 [Seed the Land](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seed]+[the]+[Land]) 
-
-##### Mythic (8)
-
-4 [Fastbond](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fastbond]) 4 [Sensei's Divining Top](https://web.archive.org/web/20140305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest) 
-
-[Deal Another Hand](https://web.archive.org/web/20140305000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oracle+of+Mul+Daya)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Courser+of+Kruphix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
+<section class="archive-deck" data-deck id="crash_courser">
+<h2>Crash Courser</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grazing]+[Gladehart]">Grazing Gladehart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oracle]+[of]+[Mul]+[Daya]">Oracle of Mul Daya</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (14)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Concordant]+[Crossroads]">Concordant Crossroads</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Exploration]">Exploration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fastbond]">Fastbond</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seed]+[the]+[Land]">Seed the Land</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (30)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gruul]+[Turf]">Gruul Turf</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Selesnya]+[Sanctuary]">Selesnya Sanctuary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Battle in the Library
 

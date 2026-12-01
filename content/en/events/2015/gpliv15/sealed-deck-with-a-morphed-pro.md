@@ -156,103 +156,66 @@ Other options are determined by what color fixers a pool has access to. Sometime
 
 In the end our morphed pro went for the consistency of two colors:
 
-#### GRAND PRIX LIVERPOOL 2015 - Sealed Deck with a Morphed Pro
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150307000000/http://magic.wizards.com/ru/decklist/deck-list-bfdfdbbc7f992398de1af84f9e579da8?n=GRAND%20PRIX%20LIVERPOOL%202015%20-%20Sealed%20Deck%20with%20a%20Morphed%20Pro)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-1 [Jeskai Sage](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Sage]) 1 [Bloodfire Enforcers](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfire]+[Enforcers]) 1 [Goblin Heelcutter](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Heelcutter]) 1 [Jeskai Windscout](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Windscout]) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[of]+[the]+[Hidden]+[Way]) 1 [Wetland Sambar](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wetland]+[Sambar]) 1 [Canyon Lurkers](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Canyon]+[Lurkers]) 1 [Leaping Master](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leaping]+[Master]) 2 [Summit Prowler](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Summit]+[Prowler]) 1 [Icefeather Aven](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefeather]+[Aven]) 
-
-##### Sorcery (6)
-
-2 [Bathe in Dragonfire](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bathe]+[in]+[Dragonfire]) 1 [Fierce Invocation](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fierce]+[Invocation]) 1 [Pyrotechnics](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyrotechnics]) 1 [Arrow Storm](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arrow]+[Storm]) 1 [Hordeling Outburst](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 
-
-##### Instant (5)
-
-1 [Cunning Strike](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cunning]+[Strike]) 1 [Supplant Form](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supplant]+[Form]) 1 [Arcbond](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbond]) 1 [Weave Fate](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Weave]+[Fate]) 1 [Burn Away](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burn]+[Away]) 
-
-##### Enchantment (1)
-
-1 [Singing Bell Strike](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Singing]+[Bell]+[Strike]) 
-
-##### Land (17)
-
-1 [Thornwood Falls](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornwood]+[Falls]) 1 [Swiftwater Cliffs](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftwater]+[Cliffs]) 7 [Island](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 8 [Mountain](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-40 Cards 
-
-##### Blue (7)
-
-1 [Jeskai Sage](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Sage]) 1 [Supplant Form](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supplant]+[Form]) 1 [Jeskai Windscout](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Windscout]) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[of]+[the]+[Hidden]+[Way]) 1 [Singing Bell Strike](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Singing]+[Bell]+[Strike]) 1 [Weave Fate](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Weave]+[Fate]) 1 [Wetland Sambar](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wetland]+[Sambar]) 
-
-##### Red (14)
-
-1 [Arcbond](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbond]) 2 [Bathe in Dragonfire](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bathe]+[in]+[Dragonfire]) 1 [Bloodfire Enforcers](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfire]+[Enforcers]) 1 [Fierce Invocation](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fierce]+[Invocation]) 1 [Goblin Heelcutter](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Heelcutter]) 1 [Pyrotechnics](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyrotechnics]) 1 [Arrow Storm](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arrow]+[Storm]) 1 [Burn Away](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burn]+[Away]) 1 [Canyon Lurkers](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Canyon]+[Lurkers]) 1 [Hordeling Outburst](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 1 [Leaping Master](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leaping]+[Master]) 2 [Summit Prowler](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Summit]+[Prowler]) 
-
-##### Multi colored (2)
-
-1 [Cunning Strike](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cunning]+[Strike]) 1 [Icefeather Aven](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefeather]+[Aven]) 
-
-##### Colorless (17)
-
-1 [Thornwood Falls](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornwood]+[Falls]) 1 [Swiftwater Cliffs](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftwater]+[Cliffs]) 7 [Island](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 8 [Mountain](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-40 Cards 
-
-##### 2 (5)
-
-1 [Jeskai Sage](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Sage]) 1 [Singing Bell Strike](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Singing]+[Bell]+[Strike]) 1 [Wetland Sambar](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wetland]+[Sambar]) 1 [Leaping Master](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leaping]+[Master]) 1 [Icefeather Aven](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefeather]+[Aven]) 
-
-##### 3 (5)
-
-1 [Arcbond](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbond]) 2 [Bathe in Dragonfire](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bathe]+[in]+[Dragonfire]) 1 [Jeskai Windscout](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Windscout]) 1 [Hordeling Outburst](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 
-
-##### 4 (5)
-
-1 [Bloodfire Enforcers](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfire]+[Enforcers]) 1 [Goblin Heelcutter](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Heelcutter]) 1 [Weave Fate](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Weave]+[Fate]) 2 [Summit Prowler](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Summit]+[Prowler]) 
-
-##### 5 (7)
-
-1 [Cunning Strike](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cunning]+[Strike]) 1 [Fierce Invocation](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fierce]+[Invocation]) 1 [Pyrotechnics](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyrotechnics]) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[of]+[the]+[Hidden]+[Way]) 1 [Arrow Storm](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arrow]+[Storm]) 1 [Burn Away](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burn]+[Away]) 1 [Canyon Lurkers](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Canyon]+[Lurkers]) 
-
-##### 6 (1)
-
-1 [Supplant Form](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supplant]+[Form]) 
-
-23 Cards 
-
-##### Common (33)
-
-1 [Cunning Strike](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cunning]+[Strike]) 1 [Jeskai Sage](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Sage]) 2 [Bathe in Dragonfire](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bathe]+[in]+[Dragonfire]) 1 [Fierce Invocation](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fierce]+[Invocation]) 1 [Goblin Heelcutter](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Heelcutter]) 1 [Jeskai Windscout](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Windscout]) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[of]+[the]+[Hidden]+[Way]) 1 [Singing Bell Strike](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Singing]+[Bell]+[Strike]) 1 [Weave Fate](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Weave]+[Fate]) 1 [Wetland Sambar](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wetland]+[Sambar]) 1 [Arrow Storm](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arrow]+[Storm]) 1 [Canyon Lurkers](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Canyon]+[Lurkers]) 1 [Leaping Master](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leaping]+[Master]) 2 [Summit Prowler](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Summit]+[Prowler]) 1 [Thornwood Falls](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornwood]+[Falls]) 1 [Swiftwater Cliffs](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftwater]+[Cliffs]) 7 [Island](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 8 [Mountain](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-##### Uncommon (5)
-
-1 [Bloodfire Enforcers](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfire]+[Enforcers]) 1 [Pyrotechnics](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyrotechnics]) 1 [Burn Away](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burn]+[Away]) 1 [Hordeling Outburst](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 1 [Icefeather Aven](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefeather]+[Aven]) 
-
-##### Rare (2)
-
-1 [Supplant Form](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supplant]+[Form]) 1 [Arcbond](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbond]) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cunning+Strike) 
-
-[Deal Another Hand](https://web.archive.org/web/20150307000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Summit+Prowler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fierce+Invocation)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Icefeather+Aven)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Canyon+Lurkers)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodfire+Enforcers)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="grand_prix_liverpool__-_sealed_deck_with_a_morphed_pro">
+<h2>GRAND PRIX LIVERPOOL 2015 - Sealed Deck with a Morphed Pro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Sage]">Jeskai Sage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfire]+[Enforcers]">Bloodfire Enforcers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Heelcutter]">Goblin Heelcutter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Windscout]">Jeskai Windscout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[of]+[the]+[Hidden]+[Way]">Mystic of the Hidden Way</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wetland]+[Sambar]">Wetland Sambar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Canyon]+[Lurkers]">Canyon Lurkers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leaping]+[Master]">Leaping Master</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Summit]+[Prowler]">Summit Prowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefeather]+[Aven]">Icefeather Aven</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bathe]+[in]+[Dragonfire]">Bathe in Dragonfire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fierce]+[Invocation]">Fierce Invocation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyrotechnics]">Pyrotechnics</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arrow]+[Storm]">Arrow Storm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]">Hordeling Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cunning]+[Strike]">Cunning Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supplant]+[Form]">Supplant Form</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbond]">Arcbond</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Weave]+[Fate]">Weave Fate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burn]+[Away]">Burn Away</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Singing]+[Bell]+[Strike]">Singing Bell Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornwood]+[Falls]">Thornwood Falls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftwater]+[Cliffs]">Swiftwater Cliffs</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 They did consider going with black over blue to get access to a bit more beef in the shape of [Gurmag Angler](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gurmag+Angler). Overall they though the blue was better. It has access to card drawing, creatures with evasion and [Supplant Form](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supplant+Form), the highlight of the pool. The lack of right-colored lands limited opportunities to splash (Icefeather Aven is going to be a [Gray Ogre](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Ogre) most of the time). A glut of spells at five mana also meant no room for trying to pack in the two [Ethereal Ambush](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Ambush).
 

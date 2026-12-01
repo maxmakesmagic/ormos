@@ -133,102 +133,47 @@ I love these obsolescence charts. I never really think of the older cards that w
 
 No, not [Gifts Ungiven](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven), though that would also greatly excite me. Instead, Frank Karsten has brewed up a [God-Pharaoh's Gift](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift) list that his math says is pretty consistently able to get out a copy of the namesake artifact on turn four or five thanks to [Gate to the Afterlife](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gate+to+the+Afterlife). And if you're going to pay homage to Bolas, there's no better way than putting his gift on display early and often.
 
-#### Blue-Red Gift
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-4 [Insolent Neonate](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 4 [Minister of Inquiries](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BInquiries%5D) 4 [Glint-Nest Crane](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Nest%5D+%5BCrane%5D) 4 [Wharf Infiltrator](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWharf%5D+%5BInfiltrator%5D) 2 [Combat Celebrant](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombat%5D+%5BCelebrant%5D) 2 [Trophy Mage](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BMage%5D) 4 [Curator of Mysteries](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurator%5D+%5Bof%5D+%5BMysteries%5D) 2 [Striped Riverwinder](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BRiverwinder%5D) 4 [Hollow One](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D) 2 [Desert Cerodon](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BCerodon%5D) 
-
-##### Artifact (6)
-
-2 [God-Pharaoh's Gift](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Pharaoh%5D+%5BGift%5D) 4 [Gate to the Afterlife](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5BAfterlife%5D) 
-
-##### Land (22)
-
-3 [Ipnu Rivulet](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIpnu%5D+%5BRivulet%5D) 2 [Island](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Sequestered Stash](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSequestered%5D+%5BStash%5D) 4 [Spirebluff Canal](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D) 4 [Wandering Fumarole](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D) 3 [Aether Hub](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 
-
-60 Cards 
-
-##### Blue (20)
-
-4 [Minister of Inquiries](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BInquiries%5D) 4 [Glint-Nest Crane](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Nest%5D+%5BCrane%5D) 4 [Wharf Infiltrator](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWharf%5D+%5BInfiltrator%5D) 2 [Trophy Mage](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BMage%5D) 4 [Curator of Mysteries](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurator%5D+%5Bof%5D+%5BMysteries%5D) 2 [Striped Riverwinder](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BRiverwinder%5D) 
-
-##### Red (8)
-
-4 [Insolent Neonate](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 2 [Combat Celebrant](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombat%5D+%5BCelebrant%5D) 2 [Desert Cerodon](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BCerodon%5D) 
-
-##### Colorless (32)
-
-2 [God-Pharaoh's Gift](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Pharaoh%5D+%5BGift%5D) 3 [Ipnu Rivulet](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIpnu%5D+%5BRivulet%5D) 2 [Island](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Sequestered Stash](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSequestered%5D+%5BStash%5D) 4 [Spirebluff Canal](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D) 4 [Wandering Fumarole](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D) 3 [Aether Hub](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Hollow One](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D) 4 [Gate to the Afterlife](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5BAfterlife%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Insolent Neonate](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 4 [Minister of Inquiries](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BInquiries%5D) 
-
-##### 2 (8)
-
-4 [Glint-Nest Crane](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Nest%5D+%5BCrane%5D) 4 [Wharf Infiltrator](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWharf%5D+%5BInfiltrator%5D) 
-
-##### 3 (8)
-
-2 [Combat Celebrant](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombat%5D+%5BCelebrant%5D) 2 [Trophy Mage](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BMage%5D) 4 [Gate to the Afterlife](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5BAfterlife%5D) 
-
-##### 4 (4)
-
-4 [Curator of Mysteries](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurator%5D+%5Bof%5D+%5BMysteries%5D) 
-
-##### 5 (4)
-
-4 [Hollow One](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D) 
-
-##### 6 (2)
-
-2 [Desert Cerodon](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BCerodon%5D) 
-
-##### 7 (4)
-
-2 [God-Pharaoh's Gift](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Pharaoh%5D+%5BGift%5D) 2 [Striped Riverwinder](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BRiverwinder%5D) 
-
-38 Cards 
-
-##### Common (14)
-
-2 [Island](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Insolent Neonate](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 2 [Striped Riverwinder](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BRiverwinder%5D) 2 [Desert Cerodon](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BCerodon%5D) 
-
-##### Uncommon (22)
-
-3 [Ipnu Rivulet](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIpnu%5D+%5BRivulet%5D) 2 [Sequestered Stash](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSequestered%5D+%5BStash%5D) 3 [Aether Hub](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Minister of Inquiries](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BInquiries%5D) 4 [Glint-Nest Crane](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Nest%5D+%5BCrane%5D) 2 [Trophy Mage](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BMage%5D) 4 [Gate to the Afterlife](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5BAfterlife%5D) 
-
-##### Rare (22)
-
-2 [God-Pharaoh's Gift](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Pharaoh%5D+%5BGift%5D) 4 [Spirebluff Canal](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D) 4 [Wandering Fumarole](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D) 4 [Wharf Infiltrator](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWharf%5D+%5BInfiltrator%5D) 4 [Curator of Mysteries](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurator%5D+%5Bof%5D+%5BMysteries%5D) 4 [Hollow One](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D) 
-
-##### Mythic (2)
-
-2 [Combat Celebrant](https://web.archive.org/web/20170713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombat%5D+%5BCelebrant%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=God-Pharaoh%27s+Gift)
-
-[Deal Another Hand](https://web.archive.org/web/20170713000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Minister+of+Inquiries)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wharf+Infiltrator)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wharf+Infiltrator)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hollow+One)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ipnu+Rivulet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sequestered+Stash)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wharf+Infiltrator)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"God-Pharaoh's Gift";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ipnu Rivulet";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sequestered Stash";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spirebluff Canal";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Wandering Fumarole";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Aether Hub";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Insolent Neonate";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Minister of Inquiries";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Glint-Nest Crane";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wharf Infiltrator";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Combat Celebrant";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Trophy Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Curator of Mysteries";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Striped Riverwinder";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Hollow One";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Desert Cerodon";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Gate to the Afterlife";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="blue-red_gift">
+<h2>Blue-Red Gift</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D">Insolent Neonate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BInquiries%5D">Minister of Inquiries</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Nest%5D+%5BCrane%5D">Glint-Nest Crane</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWharf%5D+%5BInfiltrator%5D">Wharf Infiltrator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombat%5D+%5BCelebrant%5D">Combat Celebrant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BMage%5D">Trophy Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurator%5D+%5Bof%5D+%5BMysteries%5D">Curator of Mysteries</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BRiverwinder%5D">Striped Riverwinder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D">Hollow One</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BCerodon%5D">Desert Cerodon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGod-Pharaoh%5D+%5BGift%5D">God-Pharaoh's Gift</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5BAfterlife%5D">Gate to the Afterlife</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIpnu%5D+%5BRivulet%5D">Ipnu Rivulet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSequestered%5D+%5BStash%5D">Sequestered Stash</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D">Spirebluff Canal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D">Wandering Fumarole</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D">Aether Hub</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

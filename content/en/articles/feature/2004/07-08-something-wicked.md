@@ -81,121 +81,65 @@ A one-shot Demon is pretty sad. That's way too much oomph to use and toss. Bring
 
 If you're a regular reader of my column, you should know that's not enough. No, I've got to cheat death. Umm, actually, I've got to cheat undeath by using extra death. When a Demon is brought back via [Dawn of the Dead](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+of+the+Dead), it's slated for oblivion at the end of the turn. If I can sacrifice it before then, it settles back into my graveyard, ready for the next turn's Dawn. [Diabolic Intent](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Intent) exchanges one of my Demons for a tutor effect. Fling sacs a Demon for massive damage, and [Burnt Offering](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burnt+Offering) sacs a Demon for massive mana.
 
-#### Dawn of the Demons
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-3 [Grinning Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 4 [Havoc Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 3 [Lord of the Pit](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 2 [Yawgmoth Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BDemon%5D) 
-
-##### Sorcery (5)
-
-2 [Buried Alive](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 1 [Demonic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 2 [Diabolic Intent](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 
-
-##### Instant (6)
-
-2 [Burnt Offering](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurnt%5D+%5BOffering%5D) 2 [Cauldron Dance](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCauldron%5D+%5BDance%5D) 2 [Fling](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D) 
-
-##### Artifact (6)
-
-2 [Howling Mine](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### Enchantment (9)
-
-3 [Dawn of the Dead](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 2 [Phyrexian Arena](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 4 [Sneak Attack](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSneak%5D+%5BAttack%5D) 
-
-##### Land (22)
-
-12 [Swamp](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 2 [Tainted Peak](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 4 [Urborg Volcano](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D) 
-
-60 Cards 
-
-##### Black (24)
-
-3 [Grinning Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 4 [Havoc Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 3 [Lord of the Pit](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 2 [Yawgmoth Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BDemon%5D) 2 [Buried Alive](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 2 [Burnt Offering](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurnt%5D+%5BOffering%5D) 3 [Dawn of the Dead](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 1 [Demonic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 2 [Diabolic Intent](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 2 [Phyrexian Arena](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 
-
-##### Red (6)
-
-2 [Fling](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D) 4 [Sneak Attack](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSneak%5D+%5BAttack%5D) 
-
-##### Multi colored (2)
-
-2 [Cauldron Dance](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCauldron%5D+%5BDance%5D) 
-
-##### Colorless (28)
-
-12 [Swamp](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 2 [Tainted Peak](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 4 [Urborg Volcano](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D) 2 [Howling Mine](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Burnt Offering](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurnt%5D+%5BOffering%5D) 
-
-##### 2 (11)
-
-1 [Demonic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 2 [Diabolic Intent](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 2 [Fling](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D) 2 [Howling Mine](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### 3 (4)
-
-2 [Buried Alive](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 2 [Phyrexian Arena](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 
-
-##### 4 (7)
-
-3 [Grinning Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 4 [Sneak Attack](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSneak%5D+%5BAttack%5D) 
-
-##### 5 (3)
-
-3 [Dawn of the Dead](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 
-
-##### 6 (4)
-
-2 [Yawgmoth Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BDemon%5D) 2 [Cauldron Dance](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCauldron%5D+%5BDance%5D) 
-
-##### 7 (7)
-
-4 [Havoc Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 3 [Lord of the Pit](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 
-
-38 Cards 
-
-##### Common (16)
-
-12 [Swamp](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Burnt Offering](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurnt%5D+%5BOffering%5D) 2 [Fling](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D) 
-
-##### Uncommon (14)
-
-2 [Tainted Peak](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 4 [Urborg Volcano](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D) 2 [Buried Alive](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 2 [Cauldron Dance](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCauldron%5D+%5BDance%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### Rare (29)
-
-4 [Sulfurous Springs](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 3 [Grinning Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 4 [Havoc Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 3 [Lord of the Pit](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 2 [Yawgmoth Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BDemon%5D) 3 [Dawn of the Dead](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 2 [Diabolic Intent](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 2 [Howling Mine](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 2 [Phyrexian Arena](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 4 [Sneak Attack](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSneak%5D+%5BAttack%5D) 
-
-##### Mythic (1)
-
-1 [Demonic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040708000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tainted+Peak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urborg+Volcano)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sneak+Attack)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cauldron+Dance)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sneak+Attack)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tainted Peak";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Urborg Volcano";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grinning Demon";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Havoc Demon";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lord of the Pit";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yawgmoth Demon";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Buried Alive";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Burnt Offering";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cauldron Dance";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Dawn of the Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Diabolic Intent";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Fling";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Howling Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Arena";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sneak Attack";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Talisman of Indulgence";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dawn_of_the_demons">
+<h2>Dawn of the Demons</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D">Grinning Demon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D">Havoc Demon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D">Lord of the Pit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BDemon%5D">Yawgmoth Demon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D">Buried Alive</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D">Demonic Tutor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D">Diabolic Intent</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurnt%5D+%5BOffering%5D">Burnt Offering</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCauldron%5D+%5BDance%5D">Cauldron Dance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D">Fling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D">Howling Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D">Talisman of Indulgence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D">Dawn of the Dead</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D">Phyrexian Arena</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSneak%5D+%5BAttack%5D">Sneak Attack</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D">Tainted Peak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D">Urborg Volcano</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Leshrac in Charge
 
@@ -211,113 +155,65 @@ But that's not enough, is it? You've wiped out your opponent's creatures, but he
 
 The Serfs and Pests are there to be fodder, fodder, and more fodder. You need to feed [Minion of Leshrac](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minion+of+Leshrac) at the beginning of your upkeep. You want to sacrifice creatures to untap the big guy. And you can use [Culling the Weak](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+the+Weak) (and really, what's weaker than a 0/1 creature token?) to convert one of them into ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif) to bring [Minion of Leshrac](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minion+of+Leshrac) out as fast as you can.
 
-#### Leshrac's Right
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Minion of Leshrac](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinion%5D+%5Bof%5D+%5BLeshrac%5D) 4 [Sengir Autocrat](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 
-
-##### Sorcery (4)
-
-1 [Demonic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 3 [Diabolic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Instant (7)
-
-3 [Culling the Weak](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5Bthe%5D+%5BWeak%5D) 4 [Standardize](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandardize%5D) 
-
-##### Artifact (9)
-
-2 [Nuisance Engine](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 3 [Spawning Pit](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 4 [Talisman of Dominance](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-##### Enchantment (8)
-
-1 [Conspiracy](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 4 [Faces of the Past](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaces%5D+%5Bof%5D+%5Bthe%5D+%5BPast%5D) 2 [Pemmin's Aura](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 1 [Unnatural Selection](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BSelection%5D) 
-
-##### Land (24)
-
-5 [Island](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Polluted Delta](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Salt Marsh](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 4 [Underground River](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 1 [Phyrexian Tower](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D) 
-
-60 Cards 
-
-##### Blue (11)
-
-4 [Faces of the Past](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaces%5D+%5Bof%5D+%5Bthe%5D+%5BPast%5D) 2 [Pemmin's Aura](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 4 [Standardize](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandardize%5D) 1 [Unnatural Selection](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BSelection%5D) 
-
-##### Black (16)
-
-4 [Minion of Leshrac](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinion%5D+%5Bof%5D+%5BLeshrac%5D) 4 [Sengir Autocrat](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 1 [Conspiracy](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 3 [Culling the Weak](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5Bthe%5D+%5BWeak%5D) 1 [Demonic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 3 [Diabolic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Colorless (33)
-
-5 [Island](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Polluted Delta](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Salt Marsh](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 4 [Underground River](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 1 [Phyrexian Tower](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D) 2 [Nuisance Engine](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 3 [Spawning Pit](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 4 [Talisman of Dominance](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Culling the Weak](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5Bthe%5D+%5BWeak%5D) 
-
-##### 2 (13)
-
-1 [Demonic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 3 [Spawning Pit](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 4 [Standardize](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandardize%5D) 4 [Talisman of Dominance](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 1 [Unnatural Selection](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BSelection%5D) 
-
-##### 3 (8)
-
-4 [Faces of the Past](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaces%5D+%5Bof%5D+%5Bthe%5D+%5BPast%5D) 2 [Nuisance Engine](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 2 [Pemmin's Aura](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 
-
-##### 4 (7)
-
-4 [Sengir Autocrat](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 3 [Diabolic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### 5 (1)
-
-1 [Conspiracy](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 
-
-##### 7 (4)
-
-4 [Minion of Leshrac](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinion%5D+%5Bof%5D+%5BLeshrac%5D) 
-
-36 Cards 
-
-##### Common (21)
-
-5 [Island](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Sengir Autocrat](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 1 [Conspiracy](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 3 [Culling the Weak](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5Bthe%5D+%5BWeak%5D) 
-
-##### Uncommon (18)
-
-4 [Salt Marsh](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 3 [Diabolic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Nuisance Engine](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 2 [Pemmin's Aura](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 3 [Spawning Pit](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 4 [Talisman of Dominance](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 
-
-##### Rare (18)
-
-4 [Underground River](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 1 [Phyrexian Tower](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D) 4 [Minion of Leshrac](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinion%5D+%5Bof%5D+%5BLeshrac%5D) 4 [Faces of the Past](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaces%5D+%5Bof%5D+%5Bthe%5D+%5BPast%5D) 4 [Standardize](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandardize%5D) 1 [Unnatural Selection](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BSelection%5D) 
-
-##### Mythic (3)
-
-2 [Polluted Delta](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Demonic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040708000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talisman+of+Dominance)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Minion+of+Leshrac)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Culling+the+Weak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sengir+Autocrat)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Salt Marsh";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underground River";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Minion of Leshrac";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sengir Autocrat";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Conspiracy";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Culling the Weak";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Faces of the Past";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nuisance Engine";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Pemmin's Aura";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spawning Pit";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Standardize";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talisman of Dominance";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Unnatural Selection";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="leshracs_right">
+<h2>Leshrac's Right</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinion%5D+%5Bof%5D+%5BLeshrac%5D">Minion of Leshrac</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D">Sengir Autocrat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D">Demonic Tutor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5Bthe%5D+%5BWeak%5D">Culling the Weak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandardize%5D">Standardize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D">Nuisance Engine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D">Spawning Pit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D">Talisman of Dominance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D">Conspiracy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaces%5D+%5Bof%5D+%5Bthe%5D+%5BPast%5D">Faces of the Past</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D">Pemmin's Aura</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnnatural%5D+%5BSelection%5D">Unnatural Selection</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D">Salt Marsh</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D">Phyrexian Tower</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Tempting Whispers
 
@@ -335,121 +231,63 @@ This isn't as large a combo as it first appears, and there is versatility built 
 
 This is a fine way to answer one of the riddles of **Magic**: How do I negate [Tempting Wurm](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempting+Wurm)'s drawback? In this case, just win on the same turn you play it! Don't play the Wurm unless [Endless Whispers](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Whispers) is in play and you're holding the rest of the combo. That shouldn't slow you down; since the Wurm and [Diabolic Intent](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Intent) each cost just 2 mana, you can easily win on turn 5.
 
-#### panDEMONium
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-3 [Havoc Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 4 [Lord of the Pit](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 3 [Reiver Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 4 [Tempting Wurm](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempting%5D+%5BWurm%5D) 2 [Yawgmoth Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BDemon%5D) 
-
-##### Sorcery (5)
-
-1 [Demonic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 4 [Diabolic Intent](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 
-
-##### Instant (1)
-
-1 [Demonic Consultation](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 
-
-##### Artifact (4)
-
-4 [Howling Mine](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 
-
-##### Enchantment (12)
-
-4 [Endless Whispers](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 4 [Pandemonium](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 
-
-##### Land (22)
-
-9 [Swamp](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Forest](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [City of Brass](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 1 [Phyrexian Tower](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D) 
-
-60 Cards 
-
-##### Black (26)
-
-3 [Havoc Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 4 [Lord of the Pit](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 3 [Reiver Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 2 [Yawgmoth Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BDemon%5D) 1 [Demonic Consultation](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 1 [Demonic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 4 [Diabolic Intent](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 4 [Endless Whispers](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 
-
-##### Red (4)
-
-4 [Pandemonium](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-##### Green (4)
-
-4 [Tempting Wurm](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempting%5D+%5BWurm%5D) 
-
-##### Colorless (26)
-
-9 [Swamp](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Forest](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [City of Brass](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 1 [Phyrexian Tower](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D) 4 [Howling Mine](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 
-
-60 Cards 
-
-##### 1 (1)
-
-1 [Demonic Consultation](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 
-
-##### 2 (13)
-
-4 [Tempting Wurm](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempting%5D+%5BWurm%5D) 1 [Demonic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 4 [Diabolic Intent](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 4 [Howling Mine](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 
-
-##### 3 (4)
-
-4 [Phyrexian Arena](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 
-
-##### 4 (8)
-
-4 [Endless Whispers](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 4 [Pandemonium](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-##### 6 (2)
-
-2 [Yawgmoth Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BDemon%5D) 
-
-##### 7 (7)
-
-3 [Havoc Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 4 [Lord of the Pit](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 
-
-##### 8 (3)
-
-3 [Reiver Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 
-
-38 Cards 
-
-##### Common (13)
-
-9 [Swamp](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Forest](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Uncommon (1)
-
-1 [Demonic Consultation](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 
-
-##### Rare (45)
-
-4 [City of Brass](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 1 [Phyrexian Tower](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D) 3 [Havoc Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 4 [Lord of the Pit](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 3 [Reiver Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 4 [Tempting Wurm](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempting%5D+%5BWurm%5D) 2 [Yawgmoth Demon](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BDemon%5D) 4 [Diabolic Intent](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 4 [Endless Whispers](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 4 [Howling Mine](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Pandemonium](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 
-
-##### Mythic (1)
-
-1 [Demonic Tutor](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040708000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pandemonium)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Arena)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Endless+Whispers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Howling+Mine)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Havoc Demon";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lord of the Pit";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Reiver Demon";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tempting Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yawgmoth Demon";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Demonic Consultation";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Diabolic Intent";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Endless Whispers";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Howling Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pandemonium";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Arena";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="pandemonium">
+<h2>panDEMONium</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D">Havoc Demon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D">Lord of the Pit</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D">Reiver Demon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempting%5D+%5BWurm%5D">Tempting Wurm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BDemon%5D">Yawgmoth Demon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D">Demonic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D">Diabolic Intent</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D">Demonic Consultation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D">Howling Mine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D">Endless Whispers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D">Pandemonium</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D">Phyrexian Arena</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D">Phyrexian Tower</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Of course, you can make the combo even easier by abandoning the Demon theme. Demons only go up to 7/7, so you need at least three of them to total 20 damage. Swap them out for [Krosan Cloudscraper](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Cloudscraper), [Polar Kraken](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polar+Kraken), [Denizen of the Deep](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Denizen+of+the+Deep), [Leviathan](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leviathan), [Skyshroud Behemoth](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyshroud+Behemoth), and/or [Lord of Tresserhorn](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Tresserhorn), and you've got a 5-card combo: Whispers, Wurm, Intent, and any two of \[[Pandemonium](https://web.archive.org/web/20040708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pandemonium), 10+ power creature #1, and 10+ power creature #2\]. (The Intent fetches the missing bracketed piece.) But stripping Demons out of my Demon Week deck wouldn't be right. Why, that would be downright… evil…
 

@@ -97,101 +97,55 @@ Honorable Mention: O Say Kannushi (retardedgoblin)
 
 I really do like Tubthumping (“I get knocked down, but I get up again”), but there was one name that surpassed even Chumbawumba references. The winner comes from none other than DoubleNegative, who also received credit for Club Ninja's deckname. Nicely done DoubleNegative! Two for three!
 
-#### Soul Train
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Promised Kannushi](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromised%5D+%5BKannushi%5D) 4 [Hearth Kami](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Shinen of Life's Roar](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 4 [Ghost-Lit Raider](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BRaider%5D) 3 [Burr Grafter](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurr%5D+%5BGrafter%5D) 3 [Forked-Branch Garami](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked-Branch%5D+%5BGarami%5D) 1 [Jiwari, the Earth Aflame](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJiwari,%5D+%5Bthe%5D+%5BEarth%5D+%5BAflame%5D) 1 [Arashi, the Sky Asunder](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 
-
-##### Sorcery (1)
-
-1 [Time of Need](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Instant (4)
-
-4 [Unchecked Growth](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnchecked%5D+%5BGrowth%5D) 
-
-##### Artifact (4)
-
-4 [Manriki-Gusari](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 
-
-##### Land (23)
-
-14 [Forest](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Mountain](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (9)
-
-4 [Hearth Kami](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 4 [Ghost-Lit Raider](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BRaider%5D) 1 [Jiwari, the Earth Aflame](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJiwari,%5D+%5Bthe%5D+%5BEarth%5D+%5BAflame%5D) 
-
-##### Green (24)
-
-4 [Promised Kannushi](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromised%5D+%5BKannushi%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Shinen of Life's Roar](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 3 [Burr Grafter](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurr%5D+%5BGrafter%5D) 3 [Forked-Branch Garami](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked-Branch%5D+%5BGarami%5D) 1 [Arashi, the Sky Asunder](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 4 [Unchecked Growth](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnchecked%5D+%5BGrowth%5D) 1 [Time of Need](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Colorless (27)
-
-14 [Forest](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Mountain](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Manriki-Gusari](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Promised Kannushi](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromised%5D+%5BKannushi%5D) 
-
-##### 2 (17)
-
-4 [Hearth Kami](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Shinen of Life's Roar](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 4 [Manriki-Gusari](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 1 [Time of Need](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### 3 (8)
-
-4 [Ghost-Lit Raider](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BRaider%5D) 4 [Unchecked Growth](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnchecked%5D+%5BGrowth%5D) 
-
-##### 4 (3)
-
-3 [Burr Grafter](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurr%5D+%5BGrafter%5D) 
-
-##### 5 (5)
-
-3 [Forked-Branch Garami](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked-Branch%5D+%5BGarami%5D) 1 [Jiwari, the Earth Aflame](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJiwari,%5D+%5Bthe%5D+%5BEarth%5D+%5BAflame%5D) 1 [Arashi, the Sky Asunder](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 
-
-37 Cards 
-
-##### Common (43)
-
-14 [Forest](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Mountain](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Promised Kannushi](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromised%5D+%5BKannushi%5D) 4 [Hearth Kami](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Shinen of Life's Roar](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 3 [Burr Grafter](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurr%5D+%5BGrafter%5D) 1 [Time of Need](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Uncommon (15)
-
-4 [Ghost-Lit Raider](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BRaider%5D) 3 [Forked-Branch Garami](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked-Branch%5D+%5BGarami%5D) 4 [Manriki-Gusari](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 4 [Unchecked Growth](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnchecked%5D+%5BGrowth%5D) 
-
-##### Rare (2)
-
-1 [Jiwari, the Earth Aflame](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJiwari,%5D+%5Bthe%5D+%5BEarth%5D+%5BAflame%5D) 1 [Arashi, the Sky Asunder](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20050801000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Manriki-Gusari)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forked-Branch+Garami)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forked-Branch+Garami)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burr+Grafter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Promised Kannushi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hearth Kami";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Shinen of Life's Roar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ghost-Lit Raider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Burr Grafter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Forked-Branch Garami";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Jiwari, the Earth Aflame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Arashi, the Sky Asunder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Manriki-Gusari";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Unchecked Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time of Need";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="soul_train">
+<h2>Soul Train</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromised%5D+%5BKannushi%5D">Promised Kannushi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D">Hearth Kami</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D">Shinen of Life's Roar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BRaider%5D">Ghost-Lit Raider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurr%5D+%5BGrafter%5D">Burr Grafter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked-Branch%5D+%5BGarami%5D">Forked-Branch Garami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJiwari,%5D+%5Bthe%5D+%5BEarth%5D+%5BAflame%5D">Jiwari, the Earth Aflame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D">Arashi, the Sky Asunder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D">Time of Need</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnchecked%5D+%5BGrowth%5D">Unchecked Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D">Manriki-Gusari</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Honestly, the idea of howling “Soooooouuuuuuuuuul Train!” after winning a game makes me smile.
 

@@ -113,43 +113,50 @@ The main problem with [Wrath of God](https://web.archive.org/web/20140324000000/
 
 I tend to run this in my Allies deck. I play out a bunch of Allies, then play [Phyrexian Rebirth](https://web.archive.org/web/20140324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rebirth) with [Cauldron of Souls](https://web.archive.org/web/20140324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cauldron+of+Souls) out. I'll destroy five of my own creatures, all of my opponents' creatures, then get mine back. All the Allies enter the battlefield at the same time and give each other bonuses. On top of that, I also get a large artifact creature for my troubles!
 
-#### Allies
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (60)
-
-1   Cavern of Souls 2   Coastal Tower 2   Hallowed Fountain 2   Island 1   Kabira Crossroads 4   Mountain 7   Plains 1   Rupture Spire 2   Sejiri Steppe 2   Soaring Seacliff 2   Avian Changeling 1   Kabira Evangel 2   Kazandu Blademaster 4   Kazuul Warlord 1   Murasa Pyromancer 1   Numot, the Devastator 2   Ondu Cleric 1   Sea Gate Loremaster 1   Seascape Aerialist 4   Umara Raptor 1   Altar's Light 1   Aura of Silence 4   Cauldron of Souls 2   Crystallization 2   Oblivion Ring 1   Orim's Thunder 1   Path to Exile 3   Phyrexian Rebirth 2   Swords to Plowshares 
-
-60 Cards 
-
-##### Colorless (60)
-
-1   Cavern of Souls 2   Coastal Tower 2   Hallowed Fountain 2   Island 1   Kabira Crossroads 4   Mountain 7   Plains 1   Rupture Spire 2   Sejiri Steppe 2   Soaring Seacliff 2   Avian Changeling 1   Kabira Evangel 2   Kazandu Blademaster 4   Kazuul Warlord 1   Murasa Pyromancer 1   Numot, the Devastator 2   Ondu Cleric 1   Sea Gate Loremaster 1   Seascape Aerialist 4   Umara Raptor 1   Altar's Light 1   Aura of Silence 4   Cauldron of Souls 2   Crystallization 2   Oblivion Ring 1   Orim's Thunder 1   Path to Exile 3   Phyrexian Rebirth 2   Swords to Plowshares 
-
-60 Cards 
-
-##### (60)
-
-1   Cavern of Souls 2   Coastal Tower 2   Hallowed Fountain 2   Island 1   Kabira Crossroads 4   Mountain 7   Plains 1   Rupture Spire 2   Sejiri Steppe 2   Soaring Seacliff 2   Avian Changeling 1   Kabira Evangel 2   Kazandu Blademaster 4   Kazuul Warlord 1   Murasa Pyromancer 1   Numot, the Devastator 2   Ondu Cleric 1   Sea Gate Loremaster 1   Seascape Aerialist 4   Umara Raptor 1   Altar's Light 1   Aura of Silence 4   Cauldron of Souls 2   Crystallization 2   Oblivion Ring 1   Orim's Thunder 1   Path to Exile 3   Phyrexian Rebirth 2   Swords to Plowshares 
-
-60 Cards 
-
-##### Common (60)
-
-1   Cavern of Souls 2   Coastal Tower 2   Hallowed Fountain 2   Island 1   Kabira Crossroads 4   Mountain 7   Plains 1   Rupture Spire 2   Sejiri Steppe 2   Soaring Seacliff 2   Avian Changeling 1   Kabira Evangel 2   Kazandu Blademaster 4   Kazuul Warlord 1   Murasa Pyromancer 1   Numot, the Devastator 2   Ondu Cleric 1   Sea Gate Loremaster 1   Seascape Aerialist 4   Umara Raptor 1   Altar's Light 1   Aura of Silence 4   Cauldron of Souls 2   Crystallization 2   Oblivion Ring 1   Orim's Thunder 1   Path to Exile 3   Phyrexian Rebirth 2   Swords to Plowshares 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C2%A0+Cavern+of+Souls)
-
-[Deal Another Hand](https://web.archive.org/web/20140324000000/http://magic.wizards.com/en)
+<section class="archive-deck" data-deck id="allies">
+<h2>Allies</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (60)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cavern+of+Souls">Cavern of Souls</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coastal+Tower">Coastal Tower</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kabira+Crossroads">Kabira Crossroads</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rupture+Spire">Rupture Spire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sejiri+Steppe">Sejiri Steppe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soaring+Seacliff">Soaring Seacliff</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avian+Changeling">Avian Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kabira+Evangel">Kabira Evangel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kazandu+Blademaster">Kazandu Blademaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kazuul+Warlord">Kazuul Warlord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murasa+Pyromancer">Murasa Pyromancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Numot%2C+the+Devastator">Numot, the Devastator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ondu+Cleric">Ondu Cleric</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sea+Gate+Loremaster">Sea Gate Loremaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seascape+Aerialist">Seascape Aerialist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umara+Raptor">Umara Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Altar%27s+Light">Altar's Light</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aura+of+Silence">Aura of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cauldron+of+Souls">Cauldron of Souls</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crystallization">Crystallization</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oblivion+Ring">Oblivion Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orim%27s+Thunder">Orim's Thunder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Path+to+Exile">Path to Exile</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phyrexian+Rebirth">Phyrexian Rebirth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swords+to+Plowshares">Swords to Plowshares</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I particularly like how this card gets better in multiplayer formats. If I'm going to pay two more for a Wrath, I want to get something. In a duel, I might only get a 4/4 creature, but in multiplayer, the numbers are bound to be higher. Six mana is always worth it with [Phyrexian Rebirth](https://web.archive.org/web/20140324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rebirth).
 

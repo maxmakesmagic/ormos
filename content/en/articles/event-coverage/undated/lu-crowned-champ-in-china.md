@@ -541,921 +541,604 @@ Standings
 
   
 
-#### Jia Bin （贾斌）
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [召兽使贾路](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%AC%E5%85%BD%E4%BD%BF%E8%B4%BE%E8%B7%AF]) 
-
-##### Creature (18)
-
-4 [血辫地精](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE]) 1 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 4 [腐臭蛭](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%85%90%E8%87%AD%E8%9B%AD]) 3 [攻城指挥官](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%94%BB%E5%9F%8E%E6%8C%87%E6%8C%A5%E5%AE%98]) 4 [芽生叉齿蜥](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8A%BD%E7%94%9F%E5%8F%89%E9%BD%BF%E8%9C%A5]) 2 [森林巡守](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A3%AE%E6%9E%97%E5%B7%A1%E5%AE%88]) 
-
-##### Sorcery (4)
-
-4 [脑电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%84%91%E7%94%B5%E5%87%BB]) 
-
-##### Instant (8)
-
-2 [沥青冲击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%A5%E9%9D%92%E5%86%B2%E5%87%BB]) 3 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 3 [终结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%BB%88%E7%BB%93]) 
-
-##### Land (25)
-
-1 [龙颅山峰](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%BE%99%E9%A2%85%E5%B1%B1%E5%B3%B0]) 3 [树林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]) 3 [岩浆爪流域](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B2%A9%E6%B5%86%E7%88%AA%E6%B5%81%E5%9F%9F]) 3 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 4 [奔腾深谷](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A5%94%E8%85%BE%E6%B7%B1%E8%B0%B7]) 1 [盘根峭壁](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%9B%98%E6%A0%B9%E5%B3%AD%E5%A3%81]) 3 [沼泽](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E6%B3%BD]) 4 [新绿陵墓](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%96%B0%E7%BB%BF%E9%99%B5%E5%A2%93]) 3 [蛮野大地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9B%AE%E9%87%8E%E5%A4%A7%E5%9C%B0]) 
-
-##### Other (3)
-
-3 窝心鼓动 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 1 窝心鼓动 2 [送终刀锋](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%80%81%E7%BB%88%E5%88%80%E9%94%8B]) 3 [逼从](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%80%BC%E4%BB%8E]) 3 精灵离乡客 2 [勇得护符](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8B%87%E5%BE%97%E6%8A%A4%E7%AC%A6]) 1 [马拉奇血祭师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A9%AC%E6%8B%89%E5%A5%87%E8%A1%80%E7%A5%AD%E5%B8%88]) 
-
-##### Black (6)
-
-2 [送终刀锋](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%80%81%E7%BB%88%E5%88%80%E9%94%8B]) 3 [逼从](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%80%BC%E4%BB%8E]) 1 [马拉奇血祭师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A9%AC%E6%8B%89%E5%A5%87%E8%A1%80%E7%A5%AD%E5%B8%88]) 
-
-##### Red (6)
-
-3 [攻城指挥官](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%94%BB%E5%9F%8E%E6%8C%87%E6%8C%A5%E5%AE%98]) 3 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 
-
-##### Green (8)
-
-4 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 2 [森林巡守](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A3%AE%E6%9E%97%E5%B7%A1%E5%AE%88]) 2 [召兽使贾路](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%AC%E5%85%BD%E4%BD%BF%E8%B4%BE%E8%B7%AF]) 
-
-##### Multi colored (23)
-
-4 [血辫地精](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE]) 4 [腐臭蛭](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%85%90%E8%87%AD%E8%9B%AD]) 4 [芽生叉齿蜥](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8A%BD%E7%94%9F%E5%8F%89%E9%BD%BF%E8%9C%A5]) 2 [沥青冲击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%A5%E9%9D%92%E5%86%B2%E5%87%BB]) 4 [脑电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%84%91%E7%94%B5%E5%87%BB]) 3 [终结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%BB%88%E7%BB%93]) 2 [勇得护符](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8B%87%E5%BE%97%E6%8A%A4%E7%AC%A6]) 
-
-##### Colorless (32)
-
-1 [龙颅山峰](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%BE%99%E9%A2%85%E5%B1%B1%E5%B3%B0]) 3 [树林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]) 3 [岩浆爪流域](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B2%A9%E6%B5%86%E7%88%AA%E6%B5%81%E5%9F%9F]) 3 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 4 [奔腾深谷](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A5%94%E8%85%BE%E6%B7%B1%E8%B0%B7]) 1 [盘根峭壁](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%9B%98%E6%A0%B9%E5%B3%AD%E5%A3%81]) 3 [沼泽](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E6%B3%BD]) 4 [新绿陵墓](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%96%B0%E7%BB%BF%E9%99%B5%E5%A2%93]) 4 窝心鼓动 3 [蛮野大地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9B%AE%E9%87%8E%E5%A4%A7%E5%9C%B0]) 3 精灵离乡客 
-
-75 Cards 
-
-##### 1 (6)
-
-3 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 3 [逼从](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%80%BC%E4%BB%8E]) 
-
-##### 2 (11)
-
-4 [腐臭蛭](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%85%90%E8%87%AD%E8%9B%AD]) 2 [森林巡守](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A3%AE%E6%9E%97%E5%B7%A1%E5%AE%88]) 3 [终结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%BB%88%E7%BB%93]) 2 [送终刀锋](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%80%81%E7%BB%88%E5%88%80%E9%94%8B]) 
-
-##### 3 (10)
-
-4 [芽生叉齿蜥](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8A%BD%E7%94%9F%E5%8F%89%E9%BD%BF%E8%9C%A5]) 4 [脑电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%84%91%E7%94%B5%E5%87%BB]) 2 [勇得护符](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8B%87%E5%BE%97%E6%8A%A4%E7%AC%A6]) 
-
-##### 4 (10)
-
-4 [血辫地精](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE]) 4 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 2 [召兽使贾路](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%AC%E5%85%BD%E4%BD%BF%E8%B4%BE%E8%B7%AF]) 
-
-##### 5 (6)
-
-3 [攻城指挥官](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%94%BB%E5%9F%8E%E6%8C%87%E6%8C%A5%E5%AE%98]) 2 [沥青冲击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%A5%E9%9D%92%E5%86%B2%E5%87%BB]) 1 [马拉奇血祭师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A9%AC%E6%8B%89%E5%A5%87%E8%A1%80%E7%A5%AD%E5%B8%88]) 
-
-43 Cards 
-
-##### Common (32)
-
-3 [树林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]) 3 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 3 [沼泽](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E6%B3%BD]) 4 [腐臭蛭](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%85%90%E8%87%AD%E8%9B%AD]) 2 [森林巡守](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A3%AE%E6%9E%97%E5%B7%A1%E5%AE%88]) 4 [脑电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%84%91%E7%94%B5%E5%87%BB]) 4 窝心鼓动 3 [终结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%BB%88%E7%BB%93]) 3 [逼从](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%80%BC%E4%BB%8E]) 3 精灵离乡客 
-
-##### Uncommon (20)
-
-4 [血辫地精](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE]) 4 [芽生叉齿蜥](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8A%BD%E7%94%9F%E5%8F%89%E9%BD%BF%E8%9C%A5]) 2 [沥青冲击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%A5%E9%9D%92%E5%86%B2%E5%87%BB]) 3 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 3 [蛮野大地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9B%AE%E9%87%8E%E5%A4%A7%E5%9C%B0]) 2 [送终刀锋](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%80%81%E7%BB%88%E5%88%80%E9%94%8B]) 2 [勇得护符](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8B%87%E5%BE%97%E6%8A%A4%E7%AC%A6]) 
-
-##### Rare (21)
-
-1 [龙颅山峰](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%BE%99%E9%A2%85%E5%B1%B1%E5%B3%B0]) 3 [岩浆爪流域](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B2%A9%E6%B5%86%E7%88%AA%E6%B5%81%E5%9F%9F]) 4 [奔腾深谷](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A5%94%E8%85%BE%E6%B7%B1%E8%B0%B7]) 1 [盘根峭壁](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%9B%98%E6%A0%B9%E5%B3%AD%E5%A3%81]) 4 [新绿陵墓](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%96%B0%E7%BB%BF%E9%99%B5%E5%A2%93]) 4 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 3 [攻城指挥官](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%94%BB%E5%9F%8E%E6%8C%87%E6%8C%A5%E5%AE%98]) 1 [马拉奇血祭师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A9%AC%E6%8B%89%E5%A5%87%E8%A1%80%E7%A5%AD%E5%B8%88]) 
-
-##### Mythic (2)
-
-2 [召兽使贾路](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%AC%E5%85%BD%E4%BD%BF%E8%B4%BE%E8%B7%AF]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E9%BE%99%E9%A2%85%E5%B1%B1%E5%B3%B0) 
-
-[Deal Another Hand](https://web.archive.org/web/20170721043326/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E8%8A%BD%E7%94%9F%E5%8F%89%E9%BD%BF%E8%9C%A5)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E8%85%90%E8%87%AD%E8%9B%AD)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%A0%91%E6%9E%97)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%B2%BC%E6%B3%BD)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E8%9B%AE%E9%87%8E%E5%A4%A7%E5%9C%B0)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%B2%A5%E9%9D%92%E5%86%B2%E5%87%BB)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"龙颅山峰";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"树林";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"岩浆爪流域";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"山脉";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"奔腾深谷";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"盘根峭壁";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"沼泽";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"新绿陵墓";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"血辫地精";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"顽强巴洛西";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"腐臭蛭";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"攻城指挥官";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"芽生叉齿蜥";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"森林巡守";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"沥青冲击";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"脑电击";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"召兽使贾路";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"闪电击";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"终结";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"蛮野大地";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"送终刀锋";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"逼从";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"勇得护符";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"马拉奇血祭师";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="jia_bin_">
+<h2>Jia Bin （贾斌）</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%AC%E5%85%BD%E4%BD%BF%E8%B4%BE%E8%B7%AF]">召兽使贾路</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE]">血辫地精</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]">顽强巴洛西</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%85%90%E8%87%AD%E8%9B%AD]">腐臭蛭</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%94%BB%E5%9F%8E%E6%8C%87%E6%8C%A5%E5%AE%98]">攻城指挥官</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8A%BD%E7%94%9F%E5%8F%89%E9%BD%BF%E8%9C%A5]">芽生叉齿蜥</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A3%AE%E6%9E%97%E5%B7%A1%E5%AE%88]">森林巡守</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%84%91%E7%94%B5%E5%87%BB]">脑电击</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%A5%E9%9D%92%E5%86%B2%E5%87%BB]">沥青冲击</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]">闪电击</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%BB%88%E7%BB%93]">终结</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%BE%99%E9%A2%85%E5%B1%B1%E5%B3%B0]">龙颅山峰</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]">树林</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B2%A9%E6%B5%86%E7%88%AA%E6%B5%81%E5%9F%9F]">岩浆爪流域</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]">山脉</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A5%94%E8%85%BE%E6%B7%B1%E8%B0%B7]">奔腾深谷</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%9B%98%E6%A0%B9%E5%B3%AD%E5%A3%81]">盘根峭壁</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E6%B3%BD]">沼泽</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%96%B0%E7%BB%BF%E9%99%B5%E5%A2%93]">新绿陵墓</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9B%AE%E9%87%8E%E5%A4%A7%E5%9C%B0]">蛮野大地</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E7%AA%9D%E5%BF%83%E9%BC%93%E5%8A%A8">窝心鼓动</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]">顽强巴洛西</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E7%AA%9D%E5%BF%83%E9%BC%93%E5%8A%A8">窝心鼓动</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%80%81%E7%BB%88%E5%88%80%E9%94%8B]">送终刀锋</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%80%BC%E4%BB%8E]">逼从</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E7%B2%BE%E7%81%B5%E7%A6%BB%E4%B9%A1%E5%AE%A2">精灵离乡客</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8B%87%E5%BE%97%E6%8A%A4%E7%AC%A6]">勇得护符</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A9%AC%E6%8B%89%E5%A5%87%E8%A1%80%E7%A5%AD%E5%B8%88]">马拉奇血祭师</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
   
 
-#### Lu Chao （陆超）
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (5)
-
-2 [复仇阿耶尼](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%8D%E4%BB%87%E9%98%BF%E8%80%B6%E5%B0%BC]) 3 [游侠艾紫培](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9]) 
-
-##### Creature (19)
-
-1 [开路鬼怪](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BC%80%E8%B7%AF%E9%AC%BC%E6%80%AA]) 4 [鬼怪向导](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AC%BC%E6%80%AA%E5%90%91%E5%AF%BC]) 2 [寇族空渔人](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AF%87%E6%97%8F%E7%A9%BA%E6%B8%94%E4%BA%BA]) 4 [板甲地蜈蚣](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%BF%E7%94%B2%E5%9C%B0%E8%9C%88%E8%9A%A3]) 2 [亿欧护林兵](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%BA%BF%E6%AC%A7%E6%8A%A4%E6%9E%97%E5%85%B5]) 4 [草原山猫](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8D%89%E5%8E%9F%E5%B1%B1%E7%8C%AB]) 2 [锻石秘教徒](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%94%BB%E7%9F%B3%E7%A7%98%E6%95%99%E5%BE%92]) 
-
-##### Instant (10)
-
-2 [闪电迸发](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E8%BF%B8%E5%8F%91]) 4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 4 [流放之径](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%81%E6%94%BE%E4%B9%8B%E5%BE%84]) 
-
-##### Artifact (2)
-
-1 [历险配备](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8E%86%E9%99%A9%E9%85%8D%E5%A4%87]) 1 [蜥怪颈环](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9C%A5%E6%80%AA%E9%A2%88%E7%8E%AF]) 
-
-##### Land (24)
-
-4 [不毛高地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0]) 4 [沼地平野](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E5%9C%B0%E5%B9%B3%E9%87%8E]) 5 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 6 [平原](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]) 4 [沸腾山湖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]) 1 [地塑旷野](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A1%91%E6%97%B7%E9%87%8E]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [狡诈火花法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]) 4 [火行寇族](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%81%AB%E8%A1%8C%E5%AF%87%E6%97%8F]) 3 [辉侯腾扬](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%BE%89%E4%BE%AF%E8%85%BE%E6%89%AC]) 3 [法术力倒钩](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B3%95%E6%9C%AF%E5%8A%9B%E5%80%92%E9%92%A9]) 2 [遗忘轮](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]) 
-
-##### White (26)
-
-2 [寇族空渔人](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AF%87%E6%97%8F%E7%A9%BA%E6%B8%94%E4%BA%BA]) 2 [亿欧护林兵](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%BA%BF%E6%AC%A7%E6%8A%A4%E6%9E%97%E5%85%B5]) 4 [草原山猫](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8D%89%E5%8E%9F%E5%B1%B1%E7%8C%AB]) 2 [锻石秘教徒](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%94%BB%E7%9F%B3%E7%A7%98%E6%95%99%E5%BE%92]) 3 [游侠艾紫培](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9]) 4 [流放之径](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%81%E6%94%BE%E4%B9%8B%E5%BE%84]) 4 [火行寇族](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%81%AB%E8%A1%8C%E5%AF%87%E6%97%8F]) 3 [辉侯腾扬](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%BE%89%E4%BE%AF%E8%85%BE%E6%89%AC]) 2 [遗忘轮](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]) 
-
-##### Red (21)
-
-1 [开路鬼怪](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BC%80%E8%B7%AF%E9%AC%BC%E6%80%AA]) 4 [鬼怪向导](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AC%BC%E6%80%AA%E5%90%91%E5%AF%BC]) 4 [板甲地蜈蚣](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%BF%E7%94%B2%E5%9C%B0%E8%9C%88%E8%9A%A3]) 2 [闪电迸发](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E8%BF%B8%E5%8F%91]) 4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 3 [狡诈火花法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]) 3 [法术力倒钩](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B3%95%E6%9C%AF%E5%8A%9B%E5%80%92%E9%92%A9]) 
-
-##### Multi colored (2)
-
-2 [复仇阿耶尼](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%8D%E4%BB%87%E9%98%BF%E8%80%B6%E5%B0%BC]) 
-
-##### Colorless (26)
-
-4 [不毛高地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0]) 4 [沼地平野](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E5%9C%B0%E5%B9%B3%E9%87%8E]) 5 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 6 [平原](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]) 4 [沸腾山湖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]) 1 [地塑旷野](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A1%91%E6%97%B7%E9%87%8E]) 1 [历险配备](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8E%86%E9%99%A9%E9%85%8D%E5%A4%87]) 1 [蜥怪颈环](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9C%A5%E6%80%AA%E9%A2%88%E7%8E%AF]) 
-
-75 Cards 
-
-##### 1 (21)
-
-1 [开路鬼怪](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BC%80%E8%B7%AF%E9%AC%BC%E6%80%AA]) 4 [鬼怪向导](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AC%BC%E6%80%AA%E5%90%91%E5%AF%BC]) 4 [草原山猫](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8D%89%E5%8E%9F%E5%B1%B1%E7%8C%AB]) 1 [历险配备](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8E%86%E9%99%A9%E9%85%8D%E5%A4%87]) 1 [蜥怪颈环](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9C%A5%E6%80%AA%E9%A2%88%E7%8E%AF]) 2 [闪电迸发](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E8%BF%B8%E5%8F%91]) 4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 4 [流放之径](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%81%E6%94%BE%E4%B9%8B%E5%BE%84]) 
-
-##### 2 (15)
-
-2 [寇族空渔人](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AF%87%E6%97%8F%E7%A9%BA%E6%B8%94%E4%BA%BA]) 4 [板甲地蜈蚣](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%BF%E7%94%B2%E5%9C%B0%E8%9C%88%E8%9A%A3]) 2 [锻石秘教徒](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%94%BB%E7%9F%B3%E7%A7%98%E6%95%99%E5%BE%92]) 4 [火行寇族](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%81%AB%E8%A1%8C%E5%AF%87%E6%97%8F]) 3 [辉侯腾扬](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%BE%89%E4%BE%AF%E8%85%BE%E6%89%AC]) 
-
-##### 3 (5)
-
-3 [狡诈火花法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]) 2 [遗忘轮](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]) 
-
-##### 4 (10)
-
-2 [亿欧护林兵](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%BA%BF%E6%AC%A7%E6%8A%A4%E6%9E%97%E5%85%B5]) 2 [复仇阿耶尼](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%8D%E4%BB%87%E9%98%BF%E8%80%B6%E5%B0%BC]) 3 [游侠艾紫培](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9]) 3 [法术力倒钩](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B3%95%E6%9C%AF%E5%8A%9B%E5%80%92%E9%92%A9]) 
-
-51 Cards 
-
-##### Common (26)
-
-5 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 6 [平原](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]) 1 [地塑旷野](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A1%91%E6%97%B7%E9%87%8E]) 1 [开路鬼怪](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BC%80%E8%B7%AF%E9%AC%BC%E6%80%AA]) 2 [寇族空渔人](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AF%87%E6%97%8F%E7%A9%BA%E6%B8%94%E4%BA%BA]) 4 [板甲地蜈蚣](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%BF%E7%94%B2%E5%9C%B0%E8%9C%88%E8%9A%A3]) 4 [草原山猫](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8D%89%E5%8E%9F%E5%B1%B1%E7%8C%AB]) 1 [历险配备](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8E%86%E9%99%A9%E9%85%8D%E5%A4%87]) 2 [闪电迸发](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E8%BF%B8%E5%8F%91]) 
-
-##### Uncommon (17)
-
-4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 4 [流放之径](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%81%E6%94%BE%E4%B9%8B%E5%BE%84]) 3 [狡诈火花法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]) 4 [火行寇族](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%81%AB%E8%A1%8C%E5%AF%87%E6%97%8F]) 2 [遗忘轮](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]) 
-
-##### Rare (27)
-
-4 [不毛高地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0]) 4 [沼地平野](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E5%9C%B0%E5%B9%B3%E9%87%8E]) 4 [沸腾山湖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]) 4 [鬼怪向导](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AC%BC%E6%80%AA%E5%90%91%E5%AF%BC]) 2 [亿欧护林兵](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%BA%BF%E6%AC%A7%E6%8A%A4%E6%9E%97%E5%85%B5]) 2 [锻石秘教徒](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%94%BB%E7%9F%B3%E7%A7%98%E6%95%99%E5%BE%92]) 1 [蜥怪颈环](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9C%A5%E6%80%AA%E9%A2%88%E7%8E%AF]) 3 [辉侯腾扬](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%BE%89%E4%BE%AF%E8%85%BE%E6%89%AC]) 3 [法术力倒钩](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B3%95%E6%9C%AF%E5%8A%9B%E5%80%92%E9%92%A9]) 
-
-##### Mythic (5)
-
-2 [复仇阿耶尼](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%8D%E4%BB%87%E9%98%BF%E8%80%B6%E5%B0%BC]) 3 [游侠艾紫培](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0) 
-
-[Deal Another Hand](https://web.archive.org/web/20170721043326/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%B1%B1%E8%84%89)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%9C%B0%E5%A1%91%E6%97%B7%E9%87%8E)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E9%97%AA%E7%94%B5%E8%BF%B8%E5%8F%91)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E9%97%AA%E7%94%B5%E5%87%BB)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%B9%B3%E5%8E%9F)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"不毛高地";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"沼地平野";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"山脉";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"平原";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"沸腾山湖";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"地塑旷野";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"开路鬼怪";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"鬼怪向导";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"寇族空渔人";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"板甲地蜈蚣";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"亿欧护林兵";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"草原山猫";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"锻石秘教徒";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"历险配备";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"复仇阿耶尼";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"蜥怪颈环";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"闪电迸发";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"游侠艾紫培";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"闪电击";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"流放之径";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"狡诈火花法师";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"火行寇族";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"辉侯腾扬";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"法术力倒钩";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"遗忘轮";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="lu_chao_">
+<h2>Lu Chao （陆超）</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%8D%E4%BB%87%E9%98%BF%E8%80%B6%E5%B0%BC]">复仇阿耶尼</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9]">游侠艾紫培</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BC%80%E8%B7%AF%E9%AC%BC%E6%80%AA]">开路鬼怪</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AC%BC%E6%80%AA%E5%90%91%E5%AF%BC]">鬼怪向导</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AF%87%E6%97%8F%E7%A9%BA%E6%B8%94%E4%BA%BA]">寇族空渔人</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%BF%E7%94%B2%E5%9C%B0%E8%9C%88%E8%9A%A3]">板甲地蜈蚣</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%BA%BF%E6%AC%A7%E6%8A%A4%E6%9E%97%E5%85%B5]">亿欧护林兵</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8D%89%E5%8E%9F%E5%B1%B1%E7%8C%AB]">草原山猫</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%94%BB%E7%9F%B3%E7%A7%98%E6%95%99%E5%BE%92]">锻石秘教徒</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E8%BF%B8%E5%8F%91]">闪电迸发</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]">闪电击</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%81%E6%94%BE%E4%B9%8B%E5%BE%84]">流放之径</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8E%86%E9%99%A9%E9%85%8D%E5%A4%87]">历险配备</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9C%A5%E6%80%AA%E9%A2%88%E7%8E%AF]">蜥怪颈环</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0]">不毛高地</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E5%9C%B0%E5%B9%B3%E9%87%8E]">沼地平野</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]">山脉</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]">平原</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]">沸腾山湖</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A1%91%E6%97%B7%E9%87%8E]">地塑旷野</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]">狡诈火花法师</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%81%AB%E8%A1%8C%E5%AF%87%E6%97%8F]">火行寇族</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%BE%89%E4%BE%AF%E8%85%BE%E6%89%AC]">辉侯腾扬</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B3%95%E6%9C%AF%E5%8A%9B%E5%80%92%E9%92%A9]">法术力倒钩</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]">遗忘轮</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
   
 
-#### Liu Zhuo Ran（刘卓然）
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [游侠艾紫培](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9]) 
-
-##### Creature (21)
-
-1 [开路鬼怪](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BC%80%E8%B7%AF%E9%AC%BC%E6%80%AA]) 4 [鬼怪向导](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AC%BC%E6%80%AA%E5%90%91%E5%AF%BC]) 4 [狱雷妖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%B1%E9%9B%B7%E5%A6%96]) 4 [板甲地蜈蚣](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%BF%E7%94%B2%E5%9C%B0%E8%9C%88%E8%9A%A3]) 4 [亿欧护林兵](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%BA%BF%E6%AC%A7%E6%8A%A4%E6%9E%97%E5%85%B5]) 4 [草原山猫](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8D%89%E5%8E%9F%E5%B1%B1%E7%8C%AB]) 
-
-##### Sorcery (3)
-
-3 [地震](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E9%9C%87]) 
-
-##### Instant (7)
-
-4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 3 [撼动击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%92%BC%E5%8A%A8%E5%87%BB]) 
-
-##### Enchantment (3)
-
-3 [遗忘轮](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]) 
-
-##### Land (24)
-
-4 [不毛高地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0]) 4 [沼地平野](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E5%9C%B0%E5%B9%B3%E9%87%8E]) 7 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 5 [平原](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]) 4 [沸腾山湖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [地震](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E9%9C%87]) 1 [遗忘轮](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]) 3 [天界涤净](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%B6%A4%E5%87%80]) 4 [火行寇族](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%81%AB%E8%A1%8C%E5%AF%87%E6%97%8F]) 3 [寂静守卫琳法拉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AF%82%E9%9D%99%E5%AE%88%E5%8D%AB%E7%90%B3%E6%B3%95%E6%8B%89]) 3 [法术力倒钩](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B3%95%E6%9C%AF%E5%8A%9B%E5%80%92%E9%92%A9]) 
-
-##### White (24)
-
-4 [亿欧护林兵](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%BA%BF%E6%AC%A7%E6%8A%A4%E6%9E%97%E5%85%B5]) 4 [草原山猫](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8D%89%E5%8E%9F%E5%B1%B1%E7%8C%AB]) 2 [游侠艾紫培](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9]) 4 [遗忘轮](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]) 3 [天界涤净](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%B6%A4%E5%87%80]) 4 [火行寇族](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%81%AB%E8%A1%8C%E5%AF%87%E6%97%8F]) 3 [寂静守卫琳法拉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AF%82%E9%9D%99%E5%AE%88%E5%8D%AB%E7%90%B3%E6%B3%95%E6%8B%89]) 
-
-##### Red (27)
-
-1 [开路鬼怪](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BC%80%E8%B7%AF%E9%AC%BC%E6%80%AA]) 4 [鬼怪向导](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AC%BC%E6%80%AA%E5%90%91%E5%AF%BC]) 4 [狱雷妖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%B1%E9%9B%B7%E5%A6%96]) 4 [板甲地蜈蚣](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%BF%E7%94%B2%E5%9C%B0%E8%9C%88%E8%9A%A3]) 4 [地震](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E9%9C%87]) 4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 3 [撼动击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%92%BC%E5%8A%A8%E5%87%BB]) 3 [法术力倒钩](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B3%95%E6%9C%AF%E5%8A%9B%E5%80%92%E9%92%A9]) 
-
-##### Colorless (24)
-
-4 [不毛高地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0]) 4 [沼地平野](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E5%9C%B0%E5%B9%B3%E9%87%8E]) 7 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 5 [平原](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]) 4 [沸腾山湖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]) 
-
-75 Cards 
-
-##### 1 (17)
-
-1 [开路鬼怪](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BC%80%E8%B7%AF%E9%AC%BC%E6%80%AA]) 4 [鬼怪向导](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AC%BC%E6%80%AA%E5%90%91%E5%AF%BC]) 4 [草原山猫](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8D%89%E5%8E%9F%E5%B1%B1%E7%8C%AB]) 4 [地震](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E9%9C%87]) 4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 
-
-##### 2 (11)
-
-4 [板甲地蜈蚣](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%BF%E7%94%B2%E5%9C%B0%E8%9C%88%E8%9A%A3]) 3 [天界涤净](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%B6%A4%E5%87%80]) 4 [火行寇族](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%81%AB%E8%A1%8C%E5%AF%87%E6%97%8F]) 
-
-##### 3 (11)
-
-4 [狱雷妖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%B1%E9%9B%B7%E5%A6%96]) 4 [遗忘轮](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]) 3 [撼动击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%92%BC%E5%8A%A8%E5%87%BB]) 
-
-##### 4 (12)
-
-4 [亿欧护林兵](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%BA%BF%E6%AC%A7%E6%8A%A4%E6%9E%97%E5%85%B5]) 2 [游侠艾紫培](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9]) 3 [寂静守卫琳法拉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AF%82%E9%9D%99%E5%AE%88%E5%8D%AB%E7%90%B3%E6%B3%95%E6%8B%89]) 3 [法术力倒钩](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B3%95%E6%9C%AF%E5%8A%9B%E5%80%92%E9%92%A9]) 
-
-51 Cards 
-
-##### Common (24)
-
-7 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 5 [平原](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]) 1 [开路鬼怪](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BC%80%E8%B7%AF%E9%AC%BC%E6%80%AA]) 4 [板甲地蜈蚣](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%BF%E7%94%B2%E5%9C%B0%E8%9C%88%E8%9A%A3]) 4 [草原山猫](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8D%89%E5%8E%9F%E5%B1%B1%E7%8C%AB]) 3 [撼动击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%92%BC%E5%8A%A8%E5%87%BB]) 
-
-##### Uncommon (15)
-
-4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 4 [遗忘轮](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]) 3 [天界涤净](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%B6%A4%E5%87%80]) 4 [火行寇族](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%81%AB%E8%A1%8C%E5%AF%87%E6%97%8F]) 
-
-##### Rare (31)
-
-4 [不毛高地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0]) 4 [沼地平野](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E5%9C%B0%E5%B9%B3%E9%87%8E]) 4 [沸腾山湖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]) 4 [鬼怪向导](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AC%BC%E6%80%AA%E5%90%91%E5%AF%BC]) 4 [狱雷妖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%B1%E9%9B%B7%E5%A6%96]) 4 [亿欧护林兵](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%BA%BF%E6%AC%A7%E6%8A%A4%E6%9E%97%E5%85%B5]) 4 [地震](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E9%9C%87]) 3 [法术力倒钩](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B3%95%E6%9C%AF%E5%8A%9B%E5%80%92%E9%92%A9]) 
-
-##### Mythic (5)
-
-2 [游侠艾紫培](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9]) 3 [寂静守卫琳法拉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AF%82%E9%9D%99%E5%AE%88%E5%8D%AB%E7%90%B3%E6%B3%95%E6%8B%89]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0) 
-
-[Deal Another Hand](https://web.archive.org/web/20170721043326/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%9D%BF%E7%94%B2%E5%9C%B0%E8%9C%88%E8%9A%A3)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%B2%BC%E5%9C%B0%E5%B9%B3%E9%87%8E)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%92%BC%E5%8A%A8%E5%87%BB)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%B9%B3%E5%8E%9F)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E9%97%AA%E7%94%B5%E5%87%BB)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"不毛高地";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"沼地平野";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"山脉";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"平原";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"沸腾山湖";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"开路鬼怪";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"鬼怪向导";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"狱雷妖";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"板甲地蜈蚣";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"亿欧护林兵";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"草原山猫";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"地震";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"游侠艾紫培";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"闪电击";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"遗忘轮";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"撼动击";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"天界涤净";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"火行寇族";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"寂静守卫琳法拉";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"法术力倒钩";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="liu_zhuo_ran">
+<h2>Liu Zhuo Ran（刘卓然）</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9]">游侠艾紫培</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BC%80%E8%B7%AF%E9%AC%BC%E6%80%AA]">开路鬼怪</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AC%BC%E6%80%AA%E5%90%91%E5%AF%BC]">鬼怪向导</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%B1%E9%9B%B7%E5%A6%96]">狱雷妖</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%BF%E7%94%B2%E5%9C%B0%E8%9C%88%E8%9A%A3]">板甲地蜈蚣</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%BA%BF%E6%AC%A7%E6%8A%A4%E6%9E%97%E5%85%B5]">亿欧护林兵</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8D%89%E5%8E%9F%E5%B1%B1%E7%8C%AB]">草原山猫</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E9%9C%87]">地震</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]">闪电击</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%92%BC%E5%8A%A8%E5%87%BB]">撼动击</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]">遗忘轮</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0]">不毛高地</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E5%9C%B0%E5%B9%B3%E9%87%8E]">沼地平野</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]">山脉</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]">平原</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]">沸腾山湖</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E9%9C%87]">地震</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]">遗忘轮</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%B6%A4%E5%87%80]">天界涤净</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%81%AB%E8%A1%8C%E5%AF%87%E6%97%8F]">火行寇族</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AF%82%E9%9D%99%E5%AE%88%E5%8D%AB%E7%90%B3%E6%B3%95%E6%8B%89]">寂静守卫琳法拉</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B3%95%E6%9C%AF%E5%8A%9B%E5%80%92%E9%92%A9]">法术力倒钩</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
   
 
-#### Zhang Zhiyang（张之洋）
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [杰斯贝连](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%B0%E6%96%AF%E8%B4%9D%E8%BF%9E]) 
-
-##### Sorcery (4)
-
-4 [时间弯曲](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%B6%E9%97%B4%E5%BC%AF%E6%9B%B2]) 
-
-##### Instant (21)
-
-4 [没入狂搅](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%A1%E5%85%A5%E7%8B%82%E6%90%85]) 4 [魔力流失](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AD%94%E5%8A%9B%E6%B5%81%E5%A4%B1]) 4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 4 [符焰陷阱](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%AC%A6%E7%84%B0%E9%99%B7%E9%98%B1]) 3 [双咒击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%8C%E5%92%92%E5%87%BB]) 2 [反召唤](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%8D%E5%8F%AC%E5%94%A4]) 
-
-##### Artifact (10)
-
-2 [神赐洗礼盘](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%A5%9E%E8%B5%90%E6%B4%97%E7%A4%BC%E7%9B%98]) 4 [嚎叫的矿井](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9A%8E%E5%8F%AB%E7%9A%84%E7%9F%BF%E4%BA%95]) 4 [庙宇响钟](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BA%99%E5%AE%87%E5%93%8D%E9%92%9F]) 
-
-##### Land (24)
-
-4 [沸腾山湖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]) 8 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 12 [海岛](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%B2%9B]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [闪电迸发](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E8%BF%B8%E5%8F%91]) 3 [快速冻结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%AB%E9%80%9F%E5%86%BB%E7%BB%93]) 2 [永冻陷阱](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B0%B8%E5%86%BB%E9%99%B7%E9%98%B1]) 3 [祖神兽遗宝](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%A5%96%E7%A5%9E%E5%85%BD%E9%81%97%E5%AE%9D]) 2 [跳弹陷阱](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%B7%B3%E5%BC%B9%E9%99%B7%E9%98%B1]) 3 [点破咒语](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%82%B9%E7%A0%B4%E5%92%92%E8%AF%AD]) 
-
-##### Blue (26)
-
-4 [没入狂搅](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%A1%E5%85%A5%E7%8B%82%E6%90%85]) 1 [杰斯贝连](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%B0%E6%96%AF%E8%B4%9D%E8%BF%9E]) 4 [魔力流失](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AD%94%E5%8A%9B%E6%B5%81%E5%A4%B1]) 4 [时间弯曲](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%B6%E9%97%B4%E5%BC%AF%E6%9B%B2]) 3 [双咒击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%8C%E5%92%92%E5%87%BB]) 2 [反召唤](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%8D%E5%8F%AC%E5%94%A4]) 3 [快速冻结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%AB%E9%80%9F%E5%86%BB%E7%BB%93]) 2 [永冻陷阱](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B0%B8%E5%86%BB%E9%99%B7%E9%98%B1]) 3 [点破咒语](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%82%B9%E7%A0%B4%E5%92%92%E8%AF%AD]) 
-
-##### Red (12)
-
-4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 4 [符焰陷阱](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%AC%A6%E7%84%B0%E9%99%B7%E9%98%B1]) 2 [闪电迸发](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E8%BF%B8%E5%8F%91]) 2 [跳弹陷阱](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%B7%B3%E5%BC%B9%E9%99%B7%E9%98%B1]) 
-
-##### Colorless (37)
-
-4 [沸腾山湖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]) 8 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 12 [海岛](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%B2%9B]) 2 [神赐洗礼盘](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%A5%9E%E8%B5%90%E6%B4%97%E7%A4%BC%E7%9B%98]) 4 [嚎叫的矿井](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9A%8E%E5%8F%AB%E7%9A%84%E7%9F%BF%E4%BA%95]) 4 [庙宇响钟](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BA%99%E5%AE%87%E5%93%8D%E9%92%9F]) 3 [祖神兽遗宝](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%A5%96%E7%A5%9E%E5%85%BD%E9%81%97%E5%AE%9D]) 
-
-75 Cards 
-
-##### 1 (14)
-
-4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 2 [反召唤](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%8D%E5%8F%AC%E5%94%A4]) 2 [闪电迸发](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E8%BF%B8%E5%8F%91]) 3 [祖神兽遗宝](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%A5%96%E7%A5%9E%E5%85%BD%E9%81%97%E5%AE%9D]) 3 [点破咒语](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%82%B9%E7%A0%B4%E5%92%92%E8%AF%AD]) 
-
-##### 2 (18)
-
-4 [嚎叫的矿井](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9A%8E%E5%8F%AB%E7%9A%84%E7%9F%BF%E4%BA%95]) 4 [没入狂搅](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%A1%E5%85%A5%E7%8B%82%E6%90%85]) 4 [魔力流失](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AD%94%E5%8A%9B%E6%B5%81%E5%A4%B1]) 3 [双咒击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%8C%E5%92%92%E5%87%BB]) 3 [快速冻结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%AB%E9%80%9F%E5%86%BB%E7%BB%93]) 
-
-##### 3 (5)
-
-1 [杰斯贝连](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%B0%E6%96%AF%E8%B4%9D%E8%BF%9E]) 4 [庙宇响钟](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BA%99%E5%AE%87%E5%93%8D%E9%92%9F]) 
-
-##### 4 (6)
-
-2 [神赐洗礼盘](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%A5%9E%E8%B5%90%E6%B4%97%E7%A4%BC%E7%9B%98]) 2 [永冻陷阱](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B0%B8%E5%86%BB%E9%99%B7%E9%98%B1]) 2 [跳弹陷阱](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%B7%B3%E5%BC%B9%E9%99%B7%E9%98%B1]) 
-
-##### 5 (4)
-
-4 [时间弯曲](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%B6%E9%97%B4%E5%BC%AF%E6%9B%B2]) 
-
-##### 6 (4)
-
-4 [符焰陷阱](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%AC%A6%E7%84%B0%E9%99%B7%E9%98%B1]) 
-
-51 Cards 
-
-##### Common (38)
-
-8 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 12 [海岛](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%B2%9B]) 4 [没入狂搅](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%A1%E5%85%A5%E7%8B%82%E6%90%85]) 4 [魔力流失](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AD%94%E5%8A%9B%E6%B5%81%E5%A4%B1]) 2 [反召唤](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%8D%E5%8F%AC%E5%94%A4]) 2 [闪电迸发](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E8%BF%B8%E5%8F%91]) 3 [祖神兽遗宝](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%A5%96%E7%A5%9E%E5%85%BD%E9%81%97%E5%AE%9D]) 3 [点破咒语](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%82%B9%E7%A0%B4%E5%92%92%E8%AF%AD]) 
-
-##### Uncommon (15)
-
-4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 4 [符焰陷阱](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%AC%A6%E7%84%B0%E9%99%B7%E9%98%B1]) 3 [快速冻结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%AB%E9%80%9F%E5%86%BB%E7%BB%93]) 2 [永冻陷阱](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B0%B8%E5%86%BB%E9%99%B7%E9%98%B1]) 2 [跳弹陷阱](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%B7%B3%E5%BC%B9%E9%99%B7%E9%98%B1]) 
-
-##### Rare (17)
-
-4 [沸腾山湖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]) 2 [神赐洗礼盘](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%A5%9E%E8%B5%90%E6%B4%97%E7%A4%BC%E7%9B%98]) 4 [嚎叫的矿井](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9A%8E%E5%8F%AB%E7%9A%84%E7%9F%BF%E4%BA%95]) 4 [庙宇响钟](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BA%99%E5%AE%87%E5%93%8D%E9%92%9F]) 3 [双咒击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%8C%E5%92%92%E5%87%BB]) 
-
-##### Mythic (5)
-
-1 [杰斯贝连](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%B0%E6%96%AF%E8%B4%9D%E8%BF%9E]) 4 [时间弯曲](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%B6%E9%97%B4%E5%BC%AF%E6%9B%B2]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96) 
-
-[Deal Another Hand](https://web.archive.org/web/20170721043326/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%97%B6%E9%97%B4%E5%BC%AF%E6%9B%B2)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%97%B6%E9%97%B4%E5%BC%AF%E6%9B%B2)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E9%AD%94%E5%8A%9B%E6%B5%81%E5%A4%B1)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%8F%8C%E5%92%92%E5%87%BB)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%9A%8E%E5%8F%AB%E7%9A%84%E7%9F%BF%E4%BA%95)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%BA%99%E5%AE%87%E5%93%8D%E9%92%9F)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"沸腾山湖";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"山脉";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"海岛";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"神赐洗礼盘";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"嚎叫的矿井";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"没入狂搅";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"杰斯贝连";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"魔力流失";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"闪电击";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"符焰陷阱";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"庙宇响钟";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"时间弯曲";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"双咒击";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"反召唤";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"闪电迸发";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"快速冻结";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"永冻陷阱";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"祖神兽遗宝";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"跳弹陷阱";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"点破咒语";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="zhang_zhiyang">
+<h2>Zhang Zhiyang（张之洋）</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%B0%E6%96%AF%E8%B4%9D%E8%BF%9E]">杰斯贝连</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%B6%E9%97%B4%E5%BC%AF%E6%9B%B2]">时间弯曲</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%A1%E5%85%A5%E7%8B%82%E6%90%85]">没入狂搅</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AD%94%E5%8A%9B%E6%B5%81%E5%A4%B1]">魔力流失</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]">闪电击</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%AC%A6%E7%84%B0%E9%99%B7%E9%98%B1]">符焰陷阱</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%8C%E5%92%92%E5%87%BB]">双咒击</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%8D%E5%8F%AC%E5%94%A4]">反召唤</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%A5%9E%E8%B5%90%E6%B4%97%E7%A4%BC%E7%9B%98]">神赐洗礼盘</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9A%8E%E5%8F%AB%E7%9A%84%E7%9F%BF%E4%BA%95]">嚎叫的矿井</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BA%99%E5%AE%87%E5%93%8D%E9%92%9F]">庙宇响钟</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]">沸腾山湖</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]">山脉</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%B2%9B]">海岛</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E8%BF%B8%E5%8F%91]">闪电迸发</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%AB%E9%80%9F%E5%86%BB%E7%BB%93]">快速冻结</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B0%B8%E5%86%BB%E9%99%B7%E9%98%B1]">永冻陷阱</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%A5%96%E7%A5%9E%E5%85%BD%E9%81%97%E5%AE%9D]">祖神兽遗宝</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%B7%B3%E5%BC%B9%E9%99%B7%E9%98%B1]">跳弹陷阱</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%82%B9%E7%A0%B4%E5%92%92%E8%AF%AD]">点破咒语</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
   
 
-#### Xu Liang（徐亮）
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [复仇阿耶尼](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%8D%E4%BB%87%E9%98%BF%E8%80%B6%E5%B0%BC]) 
-
-##### Creature (31)
-
-1 [破邪天使](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%A0%B4%E9%82%AA%E5%A4%A9%E4%BD%BF]) 3 [天堂鸟](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E5%A0%82%E9%B8%9F]) 4 [血辫地精](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE]) 3 [狡诈火花法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]) 4 [动物群祭师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8A%A8%E7%89%A9%E7%BE%A4%E7%A5%AD%E5%B8%88]) 4 [圣物骑士](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%A3%E7%89%A9%E9%AA%91%E5%A3%AB]) 4 [贵族大主教](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%B4%B5%E6%97%8F%E5%A4%A7%E4%B8%BB%E6%95%99]) 1 [夸萨群法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B8%E8%90%A8%E7%BE%A4%E6%B3%95%E5%B8%88]) 1 [夷壤](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B7%E5%A3%A4]) 1 [锻石秘教徒](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%94%BB%E7%9F%B3%E7%A7%98%E6%95%99%E5%BE%92]) 1 [旭日泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%AD%E6%97%A5%E6%B3%B0%E5%9D%A6]) 4 [复仇藤蔓](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%8D%E4%BB%87%E8%97%A4%E8%94%93]) 
-
-##### Artifact (1)
-
-1 [蜥怪颈环](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9C%A5%E6%80%AA%E9%A2%88%E7%8E%AF]) 
-
-##### Land (25)
-
-4 [不毛高地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0]) 5 [树林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]) 3 [雾漫雨林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%9B%BE%E6%BC%AB%E9%9B%A8%E6%9E%97]) 2 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 2 [平原](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]) 2 [奔腾深谷](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A5%94%E8%85%BE%E6%B7%B1%E8%B0%B7]) 2 [塞基黎草原](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A1%9E%E5%9F%BA%E9%BB%8E%E8%8D%89%E5%8E%9F]) 1 [摇曳丛林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%91%87%E6%9B%B3%E4%B8%9B%E6%9E%97]) 2 [日瓣树丛](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%A5%E7%93%A3%E6%A0%91%E4%B8%9B]) 1 [成形野地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%88%90%E5%BD%A2%E9%87%8E%E5%9C%B0]) 1 [地壳边境](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A3%B3%E8%BE%B9%E5%A2%83]) 
-
-##### Other (1)
-
-1 顽强巴罗西 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [狡诈火花法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]) 2 [夸萨群法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B8%E8%90%A8%E7%BE%A4%E6%B3%95%E5%B8%88]) 1 [夷壤](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B7%E5%A3%A4]) 3 [天界涤净](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%B6%A4%E5%87%80]) 3 [不屈卫士](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E5%B1%88%E5%8D%AB%E5%A3%AB]) 1 [寂静守卫琳法拉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AF%82%E9%9D%99%E5%AE%88%E5%8D%AB%E7%90%B3%E6%B3%95%E6%8B%89]) 2 娜雅护符 2 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 
-
-##### White (7)
-
-1 [破邪天使](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%A0%B4%E9%82%AA%E5%A4%A9%E4%BD%BF]) 1 [锻石秘教徒](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%94%BB%E7%9F%B3%E7%A7%98%E6%95%99%E5%BE%92]) 1 [旭日泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%AD%E6%97%A5%E6%B3%B0%E5%9D%A6]) 3 [天界涤净](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%B6%A4%E5%87%80]) 1 [寂静守卫琳法拉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AF%82%E9%9D%99%E5%AE%88%E5%8D%AB%E7%90%B3%E6%B3%95%E6%8B%89]) 
-
-##### Red (4)
-
-4 [狡诈火花法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]) 
-
-##### Green (17)
-
-3 [天堂鸟](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E5%A0%82%E9%B8%9F]) 4 [动物群祭师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8A%A8%E7%89%A9%E7%BE%A4%E7%A5%AD%E5%B8%88]) 4 [贵族大主教](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%B4%B5%E6%97%8F%E5%A4%A7%E4%B8%BB%E6%95%99]) 4 [复仇藤蔓](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%8D%E4%BB%87%E8%97%A4%E8%94%93]) 2 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 
-
-##### Multi colored (18)
-
-4 [血辫地精](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE]) 4 [圣物骑士](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%A3%E7%89%A9%E9%AA%91%E5%A3%AB]) 3 [夸萨群法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B8%E8%90%A8%E7%BE%A4%E6%B3%95%E5%B8%88]) 2 [夷壤](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B7%E5%A3%A4]) 2 [复仇阿耶尼](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%8D%E4%BB%87%E9%98%BF%E8%80%B6%E5%B0%BC]) 3 [不屈卫士](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E5%B1%88%E5%8D%AB%E5%A3%AB]) 
-
-##### Colorless (29)
-
-4 [不毛高地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0]) 5 [树林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]) 3 [雾漫雨林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%9B%BE%E6%BC%AB%E9%9B%A8%E6%9E%97]) 2 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 2 [平原](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]) 2 [奔腾深谷](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A5%94%E8%85%BE%E6%B7%B1%E8%B0%B7]) 2 [塞基黎草原](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A1%9E%E5%9F%BA%E9%BB%8E%E8%8D%89%E5%8E%9F]) 1 [摇曳丛林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%91%87%E6%9B%B3%E4%B8%9B%E6%9E%97]) 2 [日瓣树丛](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%A5%E7%93%A3%E6%A0%91%E4%B8%9B]) 1 [成形野地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%88%90%E5%BD%A2%E9%87%8E%E5%9C%B0]) 1 [地壳边境](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A3%B3%E8%BE%B9%E5%A2%83]) 1 顽强巴罗西 1 [蜥怪颈环](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9C%A5%E6%80%AA%E9%A2%88%E7%8E%AF]) 2 娜雅护符 
-
-75 Cards 
-
-##### 1 (8)
-
-3 [天堂鸟](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E5%A0%82%E9%B8%9F]) 4 [贵族大主教](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%B4%B5%E6%97%8F%E5%A4%A7%E4%B8%BB%E6%95%99]) 1 [蜥怪颈环](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9C%A5%E6%80%AA%E9%A2%88%E7%8E%AF]) 
-
-##### 2 (11)
-
-4 [动物群祭师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8A%A8%E7%89%A9%E7%BE%A4%E7%A5%AD%E5%B8%88]) 3 [夸萨群法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B8%E8%90%A8%E7%BE%A4%E6%B3%95%E5%B8%88]) 1 [锻石秘教徒](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%94%BB%E7%9F%B3%E7%A7%98%E6%95%99%E5%BE%92]) 3 [天界涤净](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%B6%A4%E5%87%80]) 
-
-##### 3 (11)
-
-4 [狡诈火花法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]) 4 [圣物骑士](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%A3%E7%89%A9%E9%AA%91%E5%A3%AB]) 3 [不屈卫士](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E5%B1%88%E5%8D%AB%E5%A3%AB]) 
-
-##### 4 (13)
-
-4 [血辫地精](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE]) 4 [复仇藤蔓](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%8D%E4%BB%87%E8%97%A4%E8%94%93]) 2 [复仇阿耶尼](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%8D%E4%BB%87%E9%98%BF%E8%80%B6%E5%B0%BC]) 1 [寂静守卫琳法拉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AF%82%E9%9D%99%E5%AE%88%E5%8D%AB%E7%90%B3%E6%B3%95%E6%8B%89]) 2 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 
-
-##### 5 (1)
-
-1 [破邪天使](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%A0%B4%E9%82%AA%E5%A4%A9%E4%BD%BF]) 
-
-##### 6 (3)
-
-2 [夷壤](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B7%E5%A3%A4]) 1 [旭日泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%AD%E6%97%A5%E6%B3%B0%E5%9D%A6]) 
-
-47 Cards 
-
-##### Common (18)
-
-5 [树林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]) 2 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 2 [平原](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]) 2 [塞基黎草原](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A1%9E%E5%9F%BA%E9%BB%8E%E8%8D%89%E5%8E%9F]) 1 [成形野地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%88%90%E5%BD%A2%E9%87%8E%E5%9C%B0]) 1 顽强巴罗西 3 [夸萨群法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B8%E8%90%A8%E7%BE%A4%E6%B3%95%E5%B8%88]) 2 娜雅护符 
-
-##### Uncommon (12)
-
-1 [地壳边境](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A3%B3%E8%BE%B9%E5%A2%83]) 4 [血辫地精](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE]) 4 [狡诈火花法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]) 3 [天界涤净](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%B6%A4%E5%87%80]) 
-
-##### Rare (36)
-
-4 [不毛高地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0]) 3 [雾漫雨林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%9B%BE%E6%BC%AB%E9%9B%A8%E6%9E%97]) 2 [奔腾深谷](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A5%94%E8%85%BE%E6%B7%B1%E8%B0%B7]) 1 [摇曳丛林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%91%87%E6%9B%B3%E4%B8%9B%E6%9E%97]) 2 [日瓣树丛](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%A5%E7%93%A3%E6%A0%91%E4%B8%9B]) 3 [天堂鸟](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E5%A0%82%E9%B8%9F]) 4 [动物群祭师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8A%A8%E7%89%A9%E7%BE%A4%E7%A5%AD%E5%B8%88]) 4 [圣物骑士](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%A3%E7%89%A9%E9%AA%91%E5%A3%AB]) 4 [贵族大主教](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%B4%B5%E6%97%8F%E5%A4%A7%E4%B8%BB%E6%95%99]) 2 [夷壤](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B7%E5%A3%A4]) 1 [锻石秘教徒](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%94%BB%E7%9F%B3%E7%A7%98%E6%95%99%E5%BE%92]) 1 [蜥怪颈环](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9C%A5%E6%80%AA%E9%A2%88%E7%8E%AF]) 3 [不屈卫士](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E5%B1%88%E5%8D%AB%E5%A3%AB]) 2 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 
-
-##### Mythic (9)
-
-1 [破邪天使](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%A0%B4%E9%82%AA%E5%A4%A9%E4%BD%BF]) 1 [旭日泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%AD%E6%97%A5%E6%B3%B0%E5%9D%A6]) 4 [复仇藤蔓](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%8D%E4%BB%87%E8%97%A4%E8%94%93]) 2 [复仇阿耶尼](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%8D%E4%BB%87%E9%98%BF%E8%80%B6%E5%B0%BC]) 1 [寂静守卫琳法拉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AF%82%E9%9D%99%E5%AE%88%E5%8D%AB%E7%90%B3%E6%B3%95%E6%8B%89]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0) 
-
-[Deal Another Hand](https://web.archive.org/web/20170721043326/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%8A%A8%E7%89%A9%E7%BE%A4%E7%A5%AD%E5%B8%88)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%A0%91%E6%9E%97)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%A4%8D%E4%BB%87%E9%98%BF%E8%80%B6%E5%B0%BC)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%A1%9E%E5%9F%BA%E9%BB%8E%E8%8D%89%E5%8E%9F)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%A4%8D%E4%BB%87%E8%97%A4%E8%94%93)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%97%A5%E7%93%A3%E6%A0%91%E4%B8%9B)
-
-a:31:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"不毛高地";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"树林";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"雾漫雨林";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"山脉";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"平原";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"奔腾深谷";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"塞基黎草原";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"摇曳丛林";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"日瓣树丛";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"成形野地";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"地壳边境";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"破邪天使";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"天堂鸟";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"血辫地精";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"狡诈火花法师";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"动物群祭师";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"圣物骑士";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"贵族大主教";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"夸萨群法师";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"夷壤";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"锻石秘教徒";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"旭日泰坦";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"复仇藤蔓";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"复仇阿耶尼";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"蜥怪颈环";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"天界涤净";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"不屈卫士";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"寂静守卫琳法拉";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"顽强巴洛西";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="xu_liang">
+<h2>Xu Liang（徐亮）</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%8D%E4%BB%87%E9%98%BF%E8%80%B6%E5%B0%BC]">复仇阿耶尼</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%A0%B4%E9%82%AA%E5%A4%A9%E4%BD%BF]">破邪天使</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E5%A0%82%E9%B8%9F]">天堂鸟</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE]">血辫地精</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]">狡诈火花法师</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8A%A8%E7%89%A9%E7%BE%A4%E7%A5%AD%E5%B8%88]">动物群祭师</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%A3%E7%89%A9%E9%AA%91%E5%A3%AB]">圣物骑士</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%B4%B5%E6%97%8F%E5%A4%A7%E4%B8%BB%E6%95%99]">贵族大主教</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B8%E8%90%A8%E7%BE%A4%E6%B3%95%E5%B8%88]">夸萨群法师</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B7%E5%A3%A4]">夷壤</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%94%BB%E7%9F%B3%E7%A7%98%E6%95%99%E5%BE%92]">锻石秘教徒</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%AD%E6%97%A5%E6%B3%B0%E5%9D%A6]">旭日泰坦</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%8D%E4%BB%87%E8%97%A4%E8%94%93]">复仇藤蔓</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9C%A5%E6%80%AA%E9%A2%88%E7%8E%AF]">蜥怪颈环</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E6%AF%9B%E9%AB%98%E5%9C%B0]">不毛高地</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]">树林</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%9B%BE%E6%BC%AB%E9%9B%A8%E6%9E%97]">雾漫雨林</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]">山脉</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]">平原</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A5%94%E8%85%BE%E6%B7%B1%E8%B0%B7]">奔腾深谷</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A1%9E%E5%9F%BA%E9%BB%8E%E8%8D%89%E5%8E%9F]">塞基黎草原</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%91%87%E6%9B%B3%E4%B8%9B%E6%9E%97]">摇曳丛林</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%A5%E7%93%A3%E6%A0%91%E4%B8%9B]">日瓣树丛</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%88%90%E5%BD%A2%E9%87%8E%E5%9C%B0]">成形野地</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A3%B3%E8%BE%B9%E5%A2%83]">地壳边境</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E9%A1%BD%E5%BC%BA%E5%B7%B4%E7%BD%97%E8%A5%BF">顽强巴罗西</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]">狡诈火花法师</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B8%E8%90%A8%E7%BE%A4%E6%B3%95%E5%B8%88]">夸萨群法师</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B7%E5%A3%A4]">夷壤</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%B6%A4%E5%87%80]">天界涤净</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%8D%E5%B1%88%E5%8D%AB%E5%A3%AB]">不屈卫士</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AF%82%E9%9D%99%E5%AE%88%E5%8D%AB%E7%90%B3%E6%B3%95%E6%8B%89]">寂静守卫琳法拉</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E5%A8%9C%E9%9B%85%E6%8A%A4%E7%AC%A6">娜雅护符</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]">顽强巴洛西</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
   
 
-#### Lei Qiang （雷强）
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [心灵塑师杰斯](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%83%E7%81%B5%E5%A1%91%E5%B8%88%E6%9D%B0%E6%96%AF]) 
-
-##### Creature (12)
-
-3 [赞迪卡复仇者](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%B5%9E%E8%BF%AA%E5%8D%A1%E5%A4%8D%E4%BB%87%E8%80%85]) 4 [莲花眼镜蛇](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8E%B2%E8%8A%B1%E7%9C%BC%E9%95%9C%E8%9B%87]) 3 [慕达雅先知](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%85%95%E8%BE%BE%E9%9B%85%E5%85%88%E7%9F%A5]) 2 [太古泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%AA%E5%8F%A4%E6%B3%B0%E5%9D%A6]) 
-
-##### Sorcery (17)
-
-4 [探索大地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%8E%A2%E7%B4%A2%E5%A4%A7%E5%9C%B0]) 3 [心灵甘泉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%83%E7%81%B5%E7%94%98%E6%B3%89]) 2 [沉思](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%89%E6%80%9D]) 3 [徒长](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BE%92%E9%95%BF]) 1 [时间逆转](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%B6%E9%97%B4%E9%80%86%E8%BD%AC]) 4 [时间弯曲](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%B6%E9%97%B4%E5%BC%AF%E6%9B%B2]) 
-
-##### Land (27)
-
-6 [树林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]) 4 [哈利玛奥流](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%93%88%E5%88%A9%E7%8E%9B%E5%A5%A5%E6%B5%81]) 6 [海岛](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%B2%9B]) 3 [坎尼花园](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9D%8E%E5%B0%BC%E8%8A%B1%E5%9B%AD]) 4 [雾漫雨林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%9B%BE%E6%BC%AB%E9%9B%A8%E6%9E%97]) 2 [地壳边境](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A3%B3%E8%BE%B9%E5%A2%83]) 1 [沸腾山湖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]) 1 [新绿陵墓](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%96%B0%E7%BB%BF%E9%99%B5%E5%A2%93]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [尽归尘土](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B0%BD%E5%BD%92%E5%B0%98%E5%9C%9F]) 3 [归返自然](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BD%92%E8%BF%94%E8%87%AA%E7%84%B6]) 1 [万世创伤伊莫库](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%87%E4%B8%96%E5%88%9B%E4%BC%A4%E4%BC%8A%E8%8E%AB%E5%BA%93]) 2 [冰霜泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%86%B0%E9%9C%9C%E6%B3%B0%E5%9D%A6]) 1 [重大阵亡](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%87%8D%E5%A4%A7%E9%98%B5%E4%BA%A1]) 3 [失效](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B1%E6%95%88]) 3 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 
-
-##### Blue (19)
-
-4 [心灵塑师杰斯](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%83%E7%81%B5%E5%A1%91%E5%B8%88%E6%9D%B0%E6%96%AF]) 3 [心灵甘泉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%83%E7%81%B5%E7%94%98%E6%B3%89]) 2 [沉思](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%89%E6%80%9D]) 1 [时间逆转](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%B6%E9%97%B4%E9%80%86%E8%BD%AC]) 4 [时间弯曲](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%B6%E9%97%B4%E5%BC%AF%E6%9B%B2]) 2 [冰霜泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%86%B0%E9%9C%9C%E6%B3%B0%E5%9D%A6]) 3 [失效](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B1%E6%95%88]) 
-
-##### Green (26)
-
-3 [赞迪卡复仇者](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%B5%9E%E8%BF%AA%E5%8D%A1%E5%A4%8D%E4%BB%87%E8%80%85]) 4 [莲花眼镜蛇](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8E%B2%E8%8A%B1%E7%9C%BC%E9%95%9C%E8%9B%87]) 3 [慕达雅先知](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%85%95%E8%BE%BE%E9%9B%85%E5%85%88%E7%9F%A5]) 2 [太古泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%AA%E5%8F%A4%E6%B3%B0%E5%9D%A6]) 4 [探索大地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%8E%A2%E7%B4%A2%E5%A4%A7%E5%9C%B0]) 3 [徒长](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BE%92%E9%95%BF]) 3 [归返自然](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BD%92%E8%BF%94%E8%87%AA%E7%84%B6]) 1 [重大阵亡](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%87%8D%E5%A4%A7%E9%98%B5%E4%BA%A1]) 3 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 
-
-##### Colorless (30)
-
-6 [树林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]) 4 [哈利玛奥流](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%93%88%E5%88%A9%E7%8E%9B%E5%A5%A5%E6%B5%81]) 6 [海岛](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%B2%9B]) 3 [坎尼花园](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9D%8E%E5%B0%BC%E8%8A%B1%E5%9B%AD]) 4 [雾漫雨林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%9B%BE%E6%BC%AB%E9%9B%A8%E6%9E%97]) 2 [地壳边境](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A3%B3%E8%BE%B9%E5%A2%83]) 1 [沸腾山湖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]) 1 [新绿陵墓](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%96%B0%E7%BB%BF%E9%99%B5%E5%A2%93]) 2 [尽归尘土](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B0%BD%E5%BD%92%E5%B0%98%E5%9C%9F]) 1 [万世创伤伊莫库](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%87%E4%B8%96%E5%88%9B%E4%BC%A4%E4%BC%8A%E8%8E%AB%E5%BA%93]) 
-
-75 Cards 
-
-##### 1 (2)
-
-2 [沉思](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%89%E6%80%9D]) 
-
-##### 2 (20)
-
-4 [莲花眼镜蛇](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8E%B2%E8%8A%B1%E7%9C%BC%E9%95%9C%E8%9B%87]) 4 [探索大地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%8E%A2%E7%B4%A2%E5%A4%A7%E5%9C%B0]) 3 [心灵甘泉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%83%E7%81%B5%E7%94%98%E6%B3%89]) 3 [徒长](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BE%92%E9%95%BF]) 3 [归返自然](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BD%92%E8%BF%94%E8%87%AA%E7%84%B6]) 3 [失效](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B1%E6%95%88]) 
-
-##### 4 (11)
-
-3 [慕达雅先知](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%85%95%E8%BE%BE%E9%9B%85%E5%85%88%E7%9F%A5]) 4 [心灵塑师杰斯](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%83%E7%81%B5%E5%A1%91%E5%B8%88%E6%9D%B0%E6%96%AF]) 1 [重大阵亡](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%87%8D%E5%A4%A7%E9%98%B5%E4%BA%A1]) 3 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 
-
-##### 5 (5)
-
-1 [时间逆转](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%B6%E9%97%B4%E9%80%86%E8%BD%AC]) 4 [时间弯曲](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%B6%E9%97%B4%E5%BC%AF%E6%9B%B2]) 
-
-##### 6 (4)
-
-2 [太古泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%AA%E5%8F%A4%E6%B3%B0%E5%9D%A6]) 2 [冰霜泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%86%B0%E9%9C%9C%E6%B3%B0%E5%9D%A6]) 
-
-##### 7 (5)
-
-3 [赞迪卡复仇者](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%B5%9E%E8%BF%AA%E5%8D%A1%E5%A4%8D%E4%BB%87%E8%80%85]) 2 [尽归尘土](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B0%BD%E5%BD%92%E5%B0%98%E5%9C%9F]) 
-
-##### 15 (1)
-
-1 [万世创伤伊莫库](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%87%E4%B8%96%E5%88%9B%E4%BC%A4%E4%BC%8A%E8%8E%AB%E5%BA%93]) 
-
-48 Cards 
-
-##### Common (31)
-
-6 [树林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]) 4 [哈利玛奥流](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%93%88%E5%88%A9%E7%8E%9B%E5%A5%A5%E6%B5%81]) 6 [海岛](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%B2%9B]) 3 [坎尼花园](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9D%8E%E5%B0%BC%E8%8A%B1%E5%9B%AD]) 4 [探索大地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%8E%A2%E7%B4%A2%E5%A4%A7%E5%9C%B0]) 2 [沉思](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%89%E6%80%9D]) 3 [徒长](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BE%92%E9%95%BF]) 3 [失效](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B1%E6%95%88]) 
-
-##### Uncommon (5)
-
-2 [地壳边境](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A3%B3%E8%BE%B9%E5%A2%83]) 3 [归返自然](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BD%92%E8%BF%94%E8%87%AA%E7%84%B6]) 
-
-##### Rare (18)
-
-4 [雾漫雨林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%9B%BE%E6%BC%AB%E9%9B%A8%E6%9E%97]) 1 [沸腾山湖](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]) 1 [新绿陵墓](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%96%B0%E7%BB%BF%E9%99%B5%E5%A2%93]) 3 [慕达雅先知](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%85%95%E8%BE%BE%E9%9B%85%E5%85%88%E7%9F%A5]) 3 [心灵甘泉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%83%E7%81%B5%E7%94%98%E6%B3%89]) 2 [尽归尘土](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B0%BD%E5%BD%92%E5%B0%98%E5%9C%9F]) 1 [重大阵亡](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%87%8D%E5%A4%A7%E9%98%B5%E4%BA%A1]) 3 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 
-
-##### Mythic (21)
-
-3 [赞迪卡复仇者](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%B5%9E%E8%BF%AA%E5%8D%A1%E5%A4%8D%E4%BB%87%E8%80%85]) 4 [莲花眼镜蛇](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8E%B2%E8%8A%B1%E7%9C%BC%E9%95%9C%E8%9B%87]) 2 [太古泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%AA%E5%8F%A4%E6%B3%B0%E5%9D%A6]) 4 [心灵塑师杰斯](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%83%E7%81%B5%E5%A1%91%E5%B8%88%E6%9D%B0%E6%96%AF]) 1 [时间逆转](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%B6%E9%97%B4%E9%80%86%E8%BD%AC]) 4 [时间弯曲](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%B6%E9%97%B4%E5%BC%AF%E6%9B%B2]) 1 [万世创伤伊莫库](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%87%E4%B8%96%E5%88%9B%E4%BC%A4%E4%BC%8A%E8%8E%AB%E5%BA%93]) 2 [冰霜泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%86%B0%E9%9C%9C%E6%B3%B0%E5%9D%A6]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%A0%91%E6%9E%97) 
-
-[Deal Another Hand](https://web.archive.org/web/20170721043326/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%A0%91%E6%9E%97)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%BE%92%E9%95%BF)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%B5%B7%E5%B2%9B)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%97%B6%E9%97%B4%E5%BC%AF%E6%9B%B2)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%A0%91%E6%9E%97)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%B2%89%E6%80%9D)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%9D%8E%E5%B0%BC%E8%8A%B1%E5%9B%AD)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"树林";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"哈利玛奥流";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"海岛";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"坎尼花园";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"雾漫雨林";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"地壳边境";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"沸腾山湖";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"新绿陵墓";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"赞迪卡复仇者";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"莲花眼镜蛇";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"慕达雅先知";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"太古泰坦";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"探索大地";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"心灵塑师杰斯";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"心灵甘泉";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"沉思";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"徒长";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"时间逆转";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"时间弯曲";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"尽归尘土";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"归返自然";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"万世创伤伊莫库";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"冰霜泰坦";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"重大阵亡";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"失效";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"顽强巴洛西";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="lei_qiang_">
+<h2>Lei Qiang （雷强）</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%83%E7%81%B5%E5%A1%91%E5%B8%88%E6%9D%B0%E6%96%AF]">心灵塑师杰斯</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%B5%9E%E8%BF%AA%E5%8D%A1%E5%A4%8D%E4%BB%87%E8%80%85]">赞迪卡复仇者</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8E%B2%E8%8A%B1%E7%9C%BC%E9%95%9C%E8%9B%87]">莲花眼镜蛇</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%85%95%E8%BE%BE%E9%9B%85%E5%85%88%E7%9F%A5]">慕达雅先知</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%AA%E5%8F%A4%E6%B3%B0%E5%9D%A6]">太古泰坦</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%8E%A2%E7%B4%A2%E5%A4%A7%E5%9C%B0]">探索大地</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%83%E7%81%B5%E7%94%98%E6%B3%89]">心灵甘泉</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%89%E6%80%9D]">沉思</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BE%92%E9%95%BF]">徒长</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%B6%E9%97%B4%E9%80%86%E8%BD%AC]">时间逆转</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%B6%E9%97%B4%E5%BC%AF%E6%9B%B2]">时间弯曲</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (27)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]">树林</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%93%88%E5%88%A9%E7%8E%9B%E5%A5%A5%E6%B5%81]">哈利玛奥流</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%B2%9B]">海岛</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9D%8E%E5%B0%BC%E8%8A%B1%E5%9B%AD]">坎尼花园</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%9B%BE%E6%BC%AB%E9%9B%A8%E6%9E%97]">雾漫雨林</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A3%B3%E8%BE%B9%E5%A2%83]">地壳边境</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%B8%E8%85%BE%E5%B1%B1%E6%B9%96]">沸腾山湖</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%96%B0%E7%BB%BF%E9%99%B5%E5%A2%93]">新绿陵墓</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B0%BD%E5%BD%92%E5%B0%98%E5%9C%9F]">尽归尘土</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BD%92%E8%BF%94%E8%87%AA%E7%84%B6]">归返自然</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E4%B8%87%E4%B8%96%E5%88%9B%E4%BC%A4%E4%BC%8A%E8%8E%AB%E5%BA%93]">万世创伤伊莫库</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%86%B0%E9%9C%9C%E6%B3%B0%E5%9D%A6]">冰霜泰坦</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%87%8D%E5%A4%A7%E9%98%B5%E4%BA%A1]">重大阵亡</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B1%E6%95%88]">失效</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]">顽强巴洛西</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
   
 
-#### Yu Chao（于超）
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [召兽使贾路](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%AC%E5%85%BD%E4%BD%BF%E8%B4%BE%E8%B7%AF]) 
-
-##### Creature (18)
-
-4 [血辫地精](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE]) 2 [狡诈火花法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]) 3 [腐臭蛭](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%85%90%E8%87%AD%E8%9B%AD]) 3 [攻城指挥官](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%94%BB%E5%9F%8E%E6%8C%87%E6%8C%A5%E5%AE%98]) 4 [芽生叉齿蜥](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8A%BD%E7%94%9F%E5%8F%89%E9%BD%BF%E8%9C%A5]) 2 [森林巡守](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A3%AE%E6%9E%97%E5%B7%A1%E5%AE%88]) 
-
-##### Sorcery (7)
-
-4 [脑电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%84%91%E7%94%B5%E5%87%BB]) 3 [涡心鼓动](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B6%A1%E5%BF%83%E9%BC%93%E5%8A%A8]) 
-
-##### Instant (8)
-
-2 [沥青冲击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%A5%E9%9D%92%E5%86%B2%E5%87%BB]) 4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 2 [终结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%BB%88%E7%BB%93]) 
-
-##### Land (25)
-
-3 [蛮野大地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9B%AE%E9%87%8E%E5%A4%A7%E5%9C%B0]) 2 [龙颅山峰](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%BE%99%E9%A2%85%E5%B1%B1%E5%B3%B0]) 3 [树林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]) 2 [岩浆爪流域](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B2%A9%E6%B5%86%E7%88%AA%E6%B5%81%E5%9F%9F]) 3 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 4 [奔腾深谷](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A5%94%E8%85%BE%E6%B7%B1%E8%B0%B7]) 1 [盘根峭壁](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%9B%98%E6%A0%B9%E5%B3%AD%E5%A3%81]) 3 [沼泽](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E6%B3%BD]) 4 [新绿陵墓](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%96%B0%E7%BB%BF%E9%99%B5%E5%A2%93]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [涡心鼓动](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B6%A1%E5%BF%83%E9%BC%93%E5%8A%A8]) 2 [逼从](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%80%BC%E4%BB%8E]) 3 [毁迹鬼怪](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%AF%81%E8%BF%B9%E9%AC%BC%E6%80%AA]) 2 [勇得护符](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8B%87%E5%BE%97%E6%8A%A4%E7%AC%A6]) 2 [马拉奇血祭师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A9%AC%E6%8B%89%E5%A5%87%E8%A1%80%E7%A5%AD%E5%B8%88]) 3 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 2 [思想溢血](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%80%9D%E6%83%B3%E6%BA%A2%E8%A1%80]) 
-
-##### Black (4)
-
-2 [逼从](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%80%BC%E4%BB%8E]) 2 [马拉奇血祭师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A9%AC%E6%8B%89%E5%A5%87%E8%A1%80%E7%A5%AD%E5%B8%88]) 
-
-##### Red (12)
-
-2 [狡诈火花法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]) 3 [攻城指挥官](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%94%BB%E5%9F%8E%E6%8C%87%E6%8C%A5%E5%AE%98]) 4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 3 [毁迹鬼怪](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%AF%81%E8%BF%B9%E9%AC%BC%E6%80%AA]) 
-
-##### Green (7)
-
-2 [森林巡守](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A3%AE%E6%9E%97%E5%B7%A1%E5%AE%88]) 2 [召兽使贾路](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%AC%E5%85%BD%E4%BD%BF%E8%B4%BE%E8%B7%AF]) 3 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 
-
-##### Multi colored (27)
-
-4 [血辫地精](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE]) 3 [腐臭蛭](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%85%90%E8%87%AD%E8%9B%AD]) 4 [芽生叉齿蜥](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8A%BD%E7%94%9F%E5%8F%89%E9%BD%BF%E8%9C%A5]) 2 [沥青冲击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%A5%E9%9D%92%E5%86%B2%E5%87%BB]) 4 [脑电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%84%91%E7%94%B5%E5%87%BB]) 4 [涡心鼓动](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B6%A1%E5%BF%83%E9%BC%93%E5%8A%A8]) 2 [终结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%BB%88%E7%BB%93]) 2 [勇得护符](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8B%87%E5%BE%97%E6%8A%A4%E7%AC%A6]) 2 [思想溢血](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%80%9D%E6%83%B3%E6%BA%A2%E8%A1%80]) 
-
-##### Colorless (25)
-
-3 [蛮野大地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9B%AE%E9%87%8E%E5%A4%A7%E5%9C%B0]) 2 [龙颅山峰](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%BE%99%E9%A2%85%E5%B1%B1%E5%B3%B0]) 3 [树林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]) 2 [岩浆爪流域](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B2%A9%E6%B5%86%E7%88%AA%E6%B5%81%E5%9F%9F]) 3 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 4 [奔腾深谷](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A5%94%E8%85%BE%E6%B7%B1%E8%B0%B7]) 1 [盘根峭壁](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%9B%98%E6%A0%B9%E5%B3%AD%E5%A3%81]) 3 [沼泽](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E6%B3%BD]) 4 [新绿陵墓](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%96%B0%E7%BB%BF%E9%99%B5%E5%A2%93]) 
-
-75 Cards 
-
-##### 1 (6)
-
-4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 2 [逼从](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%80%BC%E4%BB%8E]) 
-
-##### 2 (7)
-
-3 [腐臭蛭](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%85%90%E8%87%AD%E8%9B%AD]) 2 [森林巡守](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A3%AE%E6%9E%97%E5%B7%A1%E5%AE%88]) 2 [终结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%BB%88%E7%BB%93]) 
-
-##### 3 (19)
-
-2 [狡诈火花法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]) 4 [芽生叉齿蜥](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8A%BD%E7%94%9F%E5%8F%89%E9%BD%BF%E8%9C%A5]) 4 [脑电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%84%91%E7%94%B5%E5%87%BB]) 4 [涡心鼓动](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B6%A1%E5%BF%83%E9%BC%93%E5%8A%A8]) 3 [毁迹鬼怪](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%AF%81%E8%BF%B9%E9%AC%BC%E6%80%AA]) 2 [勇得护符](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8B%87%E5%BE%97%E6%8A%A4%E7%AC%A6]) 
-
-##### 4 (11)
-
-4 [血辫地精](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE]) 2 [召兽使贾路](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%AC%E5%85%BD%E4%BD%BF%E8%B4%BE%E8%B7%AF]) 3 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 2 [思想溢血](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%80%9D%E6%83%B3%E6%BA%A2%E8%A1%80]) 
-
-##### 5 (7)
-
-3 [攻城指挥官](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%94%BB%E5%9F%8E%E6%8C%87%E6%8C%A5%E5%AE%98]) 2 [沥青冲击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%A5%E9%9D%92%E5%86%B2%E5%87%BB]) 2 [马拉奇血祭师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A9%AC%E6%8B%89%E5%A5%87%E8%A1%80%E7%A5%AD%E5%B8%88]) 
-
-50 Cards 
-
-##### Common (22)
-
-3 [树林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]) 3 [山脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]) 3 [沼泽](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E6%B3%BD]) 3 [腐臭蛭](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%85%90%E8%87%AD%E8%9B%AD]) 2 [森林巡守](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A3%AE%E6%9E%97%E5%B7%A1%E5%AE%88]) 4 [脑电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%84%91%E7%94%B5%E5%87%BB]) 2 [终结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%BB%88%E7%BB%93]) 2 [逼从](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%80%BC%E4%BB%8E]) 
-
-##### Uncommon (24)
-
-3 [蛮野大地](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9B%AE%E9%87%8E%E5%A4%A7%E5%9C%B0]) 4 [血辫地精](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE]) 2 [狡诈火花法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]) 4 [芽生叉齿蜥](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8A%BD%E7%94%9F%E5%8F%89%E9%BD%BF%E8%9C%A5]) 2 [沥青冲击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%A5%E9%9D%92%E5%86%B2%E5%87%BB]) 4 [闪电击](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]) 3 [毁迹鬼怪](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%AF%81%E8%BF%B9%E9%AC%BC%E6%80%AA]) 2 [勇得护符](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8B%87%E5%BE%97%E6%8A%A4%E7%AC%A6]) 
-
-##### Rare (27)
-
-2 [龙颅山峰](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%BE%99%E9%A2%85%E5%B1%B1%E5%B3%B0]) 2 [岩浆爪流域](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B2%A9%E6%B5%86%E7%88%AA%E6%B5%81%E5%9F%9F]) 4 [奔腾深谷](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A5%94%E8%85%BE%E6%B7%B1%E8%B0%B7]) 1 [盘根峭壁](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%9B%98%E6%A0%B9%E5%B3%AD%E5%A3%81]) 4 [新绿陵墓](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%96%B0%E7%BB%BF%E9%99%B5%E5%A2%93]) 3 [攻城指挥官](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%94%BB%E5%9F%8E%E6%8C%87%E6%8C%A5%E5%AE%98]) 4 [涡心鼓动](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B6%A1%E5%BF%83%E9%BC%93%E5%8A%A8]) 2 [马拉奇血祭师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A9%AC%E6%8B%89%E5%A5%87%E8%A1%80%E7%A5%AD%E5%B8%88]) 3 [顽强巴洛西](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]) 2 [思想溢血](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%80%9D%E6%83%B3%E6%BA%A2%E8%A1%80]) 
-
-##### Mythic (2)
-
-2 [召兽使贾路](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%AC%E5%85%BD%E4%BD%BF%E8%B4%BE%E8%B7%AF]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E8%9B%AE%E9%87%8E%E5%A4%A7%E5%9C%B0) 
-
-[Deal Another Hand](https://web.archive.org/web/20170721043326/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E8%8A%BD%E7%94%9F%E5%8F%89%E9%BD%BF%E8%9C%A5)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E8%8A%BD%E7%94%9F%E5%8F%89%E9%BD%BF%E8%9C%A5)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E8%9B%AE%E9%87%8E%E5%A4%A7%E5%9C%B0)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%8F%AC%E5%85%BD%E4%BD%BF%E8%B4%BE%E8%B7%AF)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%B1%B1%E8%84%89)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%A5%94%E8%85%BE%E6%B7%B1%E8%B0%B7)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E9%97%AA%E7%94%B5%E5%87%BB)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"蛮野大地";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"龙颅山峰";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"树林";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"岩浆爪流域";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"山脉";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"奔腾深谷";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"盘根峭壁";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"沼泽";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"新绿陵墓";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"血辫地精";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"狡诈火花法师";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"腐臭蛭";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"攻城指挥官";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"芽生叉齿蜥";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"森林巡守";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"沥青冲击";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"脑电击";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"召兽使贾路";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"闪电击";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"涡心鼓动";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"终结";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"逼从";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"毁迹鬼怪";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"勇得护符";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"马拉奇血祭师";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"顽强巴洛西";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"思想溢血";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="yu_chao">
+<h2>Yu Chao（于超）</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8F%AC%E5%85%BD%E4%BD%BF%E8%B4%BE%E8%B7%AF]">召兽使贾路</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%A1%80%E8%BE%AB%E5%9C%B0%E7%B2%BE]">血辫地精</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%8B%A1%E8%AF%88%E7%81%AB%E8%8A%B1%E6%B3%95%E5%B8%88]">狡诈火花法师</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%85%90%E8%87%AD%E8%9B%AD]">腐臭蛭</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%94%BB%E5%9F%8E%E6%8C%87%E6%8C%A5%E5%AE%98]">攻城指挥官</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%8A%BD%E7%94%9F%E5%8F%89%E9%BD%BF%E8%9C%A5]">芽生叉齿蜥</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A3%AE%E6%9E%97%E5%B7%A1%E5%AE%88]">森林巡守</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%84%91%E7%94%B5%E5%87%BB]">脑电击</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B6%A1%E5%BF%83%E9%BC%93%E5%8A%A8]">涡心鼓动</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%A5%E9%9D%92%E5%86%B2%E5%87%BB]">沥青冲击</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%97%AA%E7%94%B5%E5%87%BB]">闪电击</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%BB%88%E7%BB%93]">终结</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E8%9B%AE%E9%87%8E%E5%A4%A7%E5%9C%B0]">蛮野大地</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%BE%99%E9%A2%85%E5%B1%B1%E5%B3%B0]">龙颅山峰</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%A0%91%E6%9E%97]">树林</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B2%A9%E6%B5%86%E7%88%AA%E6%B5%81%E5%9F%9F]">岩浆爪流域</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B1%B1%E8%84%89]">山脉</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A5%94%E8%85%BE%E6%B7%B1%E8%B0%B7]">奔腾深谷</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%9B%98%E6%A0%B9%E5%B3%AD%E5%A3%81]">盘根峭壁</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E6%B3%BD]">沼泽</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%96%B0%E7%BB%BF%E9%99%B5%E5%A2%93]">新绿陵墓</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B6%A1%E5%BF%83%E9%BC%93%E5%8A%A8]">涡心鼓动</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%80%BC%E4%BB%8E]">逼从</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%AF%81%E8%BF%B9%E9%AC%BC%E6%80%AA]">毁迹鬼怪</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%8B%87%E5%BE%97%E6%8A%A4%E7%AC%A6]">勇得护符</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A9%AC%E6%8B%89%E5%A5%87%E8%A1%80%E7%A5%AD%E5%B8%88]">马拉奇血祭师</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A1%BD%E5%BC%BA%E5%B7%B4%E6%B4%9B%E8%A5%BF]">顽强巴洛西</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%80%9D%E6%83%B3%E6%BA%A2%E8%A1%80]">思想溢血</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
   
 
-#### Lu Jia Chong（吕佳翀）
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (8)
-
-2 [游侠艾紫培](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9]) 1 [基定尤拉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9F%BA%E5%AE%9A%E5%B0%A4%E6%8B%89]) 2 [杰斯贝连](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%B0%E6%96%AF%E8%B4%9D%E8%BF%9E]) 3 [心灵塑师杰斯](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%83%E7%81%B5%E5%A1%91%E5%B8%88%E6%9D%B0%E6%96%AF]) 
-
-##### Creature (10)
-
-3 [预兆墙](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A2%84%E5%85%86%E5%A2%99]) 4 [白兰骑士](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%99%BD%E5%85%B0%E9%AA%91%E5%A3%AB]) 3 [旭日泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%AD%E6%97%A5%E6%B3%B0%E5%9D%A6]) 
-
-##### Sorcery (4)
-
-3 [审判末日](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AE%A1%E5%88%A4%E6%9C%AB%E6%97%A5]) 1 [军事壮举](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%86%9B%E4%BA%8B%E5%A3%AE%E4%B8%BE]) 
-
-##### Instant (8)
-
-1 [剥夺](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%89%A5%E5%A4%BA]) 4 [魔力流失](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AD%94%E5%8A%9B%E6%B5%81%E5%A4%B1]) 3 [流放之径](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%81%E6%94%BE%E4%B9%8B%E5%BE%84]) 
-
-##### Enchantment (6)
-
-2 [遗忘轮](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]) 4 [海域蔓延](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%9F%9F%E8%94%93%E5%BB%B6]) 
-
-##### Land (21)
-
-4 [天界柱廊](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%9F%B1%E5%BB%8A]) 4 [冰河要塞](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%86%B0%E6%B2%B3%E8%A6%81%E5%A1%9E]) 4 [海岛](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%B2%9B]) 5 [平原](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]) 1 [沼地平野](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E5%9C%B0%E5%B9%B3%E9%87%8E]) 1 [雾漫雨林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%9B%BE%E6%BC%AB%E9%9B%A8%E6%9E%97]) 2 [地壳边境](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A3%B3%E8%BE%B9%E5%A2%83]) 
-
-##### Other (3)
-
-3 矿雾界碑 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [天界涤净](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%B6%A4%E5%87%80]) 2 [快速冻结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%AB%E9%80%9F%E5%86%BB%E7%BB%93]) 2 [火行寇族](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%81%AB%E8%A1%8C%E5%AF%87%E6%97%8F]) 3 [圣洁地脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%A3%E6%B4%81%E5%9C%B0%E8%84%89]) 3 [扰咒法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%89%B0%E5%92%92%E6%B3%95%E5%B8%88]) 2 [失效](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B1%E6%95%88]) 2 [图恩战僧](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9B%BE%E6%81%A9%E6%88%98%E5%83%A7]) 
-
-##### White (30)
-
-3 [预兆墙](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A2%84%E5%85%86%E5%A2%99]) 4 [白兰骑士](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%99%BD%E5%85%B0%E9%AA%91%E5%A3%AB]) 3 [旭日泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%AD%E6%97%A5%E6%B3%B0%E5%9D%A6]) 3 [审判末日](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AE%A1%E5%88%A4%E6%9C%AB%E6%97%A5]) 2 [游侠艾紫培](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9]) 1 [基定尤拉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9F%BA%E5%AE%9A%E5%B0%A4%E6%8B%89]) 1 [军事壮举](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%86%9B%E4%BA%8B%E5%A3%AE%E4%B8%BE]) 2 [遗忘轮](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]) 3 [流放之径](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%81%E6%94%BE%E4%B9%8B%E5%BE%84]) 1 [天界涤净](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%B6%A4%E5%87%80]) 2 [火行寇族](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%81%AB%E8%A1%8C%E5%AF%87%E6%97%8F]) 3 [圣洁地脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%A3%E6%B4%81%E5%9C%B0%E8%84%89]) 2 [图恩战僧](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9B%BE%E6%81%A9%E6%88%98%E5%83%A7]) 
-
-##### Blue (18)
-
-1 [剥夺](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%89%A5%E5%A4%BA]) 2 [杰斯贝连](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%B0%E6%96%AF%E8%B4%9D%E8%BF%9E]) 3 [心灵塑师杰斯](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%83%E7%81%B5%E5%A1%91%E5%B8%88%E6%9D%B0%E6%96%AF]) 4 [魔力流失](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AD%94%E5%8A%9B%E6%B5%81%E5%A4%B1]) 4 [海域蔓延](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%9F%9F%E8%94%93%E5%BB%B6]) 2 [快速冻结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%AB%E9%80%9F%E5%86%BB%E7%BB%93]) 2 [失效](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B1%E6%95%88]) 
-
-##### Multi colored (3)
-
-3 [扰咒法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%89%B0%E5%92%92%E6%B3%95%E5%B8%88]) 
-
-##### Colorless (24)
-
-4 [天界柱廊](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%9F%B1%E5%BB%8A]) 4 [冰河要塞](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%86%B0%E6%B2%B3%E8%A6%81%E5%A1%9E]) 4 [海岛](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%B2%9B]) 5 [平原](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]) 1 [沼地平野](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E5%9C%B0%E5%B9%B3%E9%87%8E]) 1 [雾漫雨林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%9B%BE%E6%BC%AB%E9%9B%A8%E6%9E%97]) 2 [地壳边境](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A3%B3%E8%BE%B9%E5%A2%83]) 3 矿雾界碑 
-
-75 Cards 
-
-##### 1 (3)
-
-3 [流放之径](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%81%E6%94%BE%E4%B9%8B%E5%BE%84]) 
-
-##### 2 (29)
-
-3 [预兆墙](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A2%84%E5%85%86%E5%A2%99]) 4 [白兰骑士](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%99%BD%E5%85%B0%E9%AA%91%E5%A3%AB]) 1 [剥夺](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%89%A5%E5%A4%BA]) 4 [魔力流失](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AD%94%E5%8A%9B%E6%B5%81%E5%A4%B1]) 1 [军事壮举](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%86%9B%E4%BA%8B%E5%A3%AE%E4%B8%BE]) 4 [海域蔓延](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%9F%9F%E8%94%93%E5%BB%B6]) 1 [天界涤净](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%B6%A4%E5%87%80]) 2 [快速冻结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%AB%E9%80%9F%E5%86%BB%E7%BB%93]) 2 [火行寇族](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%81%AB%E8%A1%8C%E5%AF%87%E6%97%8F]) 3 [扰咒法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%89%B0%E5%92%92%E6%B3%95%E5%B8%88]) 2 [失效](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B1%E6%95%88]) 2 [图恩战僧](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9B%BE%E6%81%A9%E6%88%98%E5%83%A7]) 
-
-##### 3 (4)
-
-2 [杰斯贝连](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%B0%E6%96%AF%E8%B4%9D%E8%BF%9E]) 2 [遗忘轮](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]) 
-
-##### 4 (11)
-
-3 [审判末日](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AE%A1%E5%88%A4%E6%9C%AB%E6%97%A5]) 2 [游侠艾紫培](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9]) 3 [心灵塑师杰斯](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%83%E7%81%B5%E5%A1%91%E5%B8%88%E6%9D%B0%E6%96%AF]) 3 [圣洁地脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%A3%E6%B4%81%E5%9C%B0%E8%84%89]) 
-
-##### 5 (1)
-
-1 [基定尤拉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9F%BA%E5%AE%9A%E5%B0%A4%E6%8B%89]) 
-
-##### 6 (3)
-
-3 [旭日泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%AD%E6%97%A5%E6%B3%B0%E5%9D%A6]) 
-
-51 Cards 
-
-##### Common (23)
-
-4 [海岛](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%B2%9B]) 5 [平原](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]) 1 [剥夺](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%89%A5%E5%A4%BA]) 3 矿雾界碑 4 [魔力流失](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AD%94%E5%8A%9B%E6%B5%81%E5%A4%B1]) 4 [海域蔓延](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%9F%9F%E8%94%93%E5%BB%B6]) 2 [失效](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B1%E6%95%88]) 
-
-##### Uncommon (17)
-
-2 [地壳边境](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A3%B3%E8%BE%B9%E5%A2%83]) 3 [预兆墙](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A2%84%E5%85%86%E5%A2%99]) 2 [遗忘轮](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]) 3 [流放之径](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%81%E6%94%BE%E4%B9%8B%E5%BE%84]) 1 [天界涤净](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%B6%A4%E5%87%80]) 2 [快速冻结](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%AB%E9%80%9F%E5%86%BB%E7%BB%93]) 2 [火行寇族](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%81%AB%E8%A1%8C%E5%AF%87%E6%97%8F]) 2 [图恩战僧](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9B%BE%E6%81%A9%E6%88%98%E5%83%A7]) 
-
-##### Rare (24)
-
-4 [天界柱廊](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%9F%B1%E5%BB%8A]) 4 [冰河要塞](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%86%B0%E6%B2%B3%E8%A6%81%E5%A1%9E]) 1 [沼地平野](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E5%9C%B0%E5%B9%B3%E9%87%8E]) 1 [雾漫雨林](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%9B%BE%E6%BC%AB%E9%9B%A8%E6%9E%97]) 4 [白兰骑士](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%99%BD%E5%85%B0%E9%AA%91%E5%A3%AB]) 3 [审判末日](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AE%A1%E5%88%A4%E6%9C%AB%E6%97%A5]) 1 [军事壮举](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%86%9B%E4%BA%8B%E5%A3%AE%E4%B8%BE]) 3 [圣洁地脉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%A3%E6%B4%81%E5%9C%B0%E8%84%89]) 3 [扰咒法师](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%89%B0%E5%92%92%E6%B3%95%E5%B8%88]) 
-
-##### Mythic (11)
-
-3 [旭日泰坦](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%AD%E6%97%A5%E6%B3%B0%E5%9D%A6]) 2 [游侠艾紫培](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9]) 1 [基定尤拉](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9F%BA%E5%AE%9A%E5%B0%A4%E6%8B%89]) 2 [杰斯贝连](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%B0%E6%96%AF%E8%B4%9D%E8%BF%9E]) 3 [心灵塑师杰斯](https://web.archive.org/web/20170721043326/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%83%E7%81%B5%E5%A1%91%E5%B8%88%E6%9D%B0%E6%96%AF]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%A4%A9%E7%95%8C%E6%9F%B1%E5%BB%8A) 
-
-[Deal Another Hand](https://web.archive.org/web/20170721043326/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E9%AD%94%E5%8A%9B%E6%B5%81%E5%A4%B1)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%B5%B7%E5%9F%9F%E8%94%93%E5%BB%B6)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%B2%BC%E5%9C%B0%E5%B9%B3%E9%87%8E)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%A4%A9%E7%95%8C%E6%9F%B1%E5%BB%8A)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%AE%A1%E5%88%A4%E6%9C%AB%E6%97%A5)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%9D%B0%E6%96%AF%E8%B4%9D%E8%BF%9E)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%86%B0%E6%B2%B3%E8%A6%81%E5%A1%9E)
-
-a:29:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"天界柱廊";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"冰河要塞";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"海岛";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"平原";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"沼地平野";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"雾漫雨林";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"地壳边境";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"预兆墙";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"白兰骑士";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"旭日泰坦";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"审判末日";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"剥夺";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"游侠艾紫培";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:14;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"基定尤拉";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"杰斯贝连";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"心灵塑师杰斯";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"魔力流失";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"军事壮举";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"遗忘轮";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"流放之径";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"海域蔓延";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"天界涤净";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"快速冻结";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"火行寇族";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"圣洁地脉";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"扰咒法师";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"失效";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"图恩战僧";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="lu_jia_chong">
+<h2>Lu Jia Chong（吕佳翀）</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B8%B8%E4%BE%A0%E8%89%BE%E7%B4%AB%E5%9F%B9]">游侠艾紫培</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9F%BA%E5%AE%9A%E5%B0%A4%E6%8B%89]">基定尤拉</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%9D%B0%E6%96%AF%E8%B4%9D%E8%BF%9E]">杰斯贝连</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%83%E7%81%B5%E5%A1%91%E5%B8%88%E6%9D%B0%E6%96%AF]">心灵塑师杰斯</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%A2%84%E5%85%86%E5%A2%99]">预兆墙</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%99%BD%E5%85%B0%E9%AA%91%E5%A3%AB]">白兰骑士</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%97%AD%E6%97%A5%E6%B3%B0%E5%9D%A6]">旭日泰坦</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%AE%A1%E5%88%A4%E6%9C%AB%E6%97%A5]">审判末日</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%86%9B%E4%BA%8B%E5%A3%AE%E4%B8%BE]">军事壮举</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%89%A5%E5%A4%BA]">剥夺</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%AD%94%E5%8A%9B%E6%B5%81%E5%A4%B1]">魔力流失</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%81%E6%94%BE%E4%B9%8B%E5%BE%84]">流放之径</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%81%97%E5%BF%98%E8%BD%AE]">遗忘轮</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%9F%9F%E8%94%93%E5%BB%B6]">海域蔓延</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%9F%B1%E5%BB%8A]">天界柱廊</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%86%B0%E6%B2%B3%E8%A6%81%E5%A1%9E]">冰河要塞</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B5%B7%E5%B2%9B]">海岛</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%B9%B3%E5%8E%9F]">平原</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%B2%BC%E5%9C%B0%E5%B9%B3%E9%87%8E]">沼地平野</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E9%9B%BE%E6%BC%AB%E9%9B%A8%E6%9E%97]">雾漫雨林</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%B0%E5%A3%B3%E8%BE%B9%E5%A2%83]">地壳边境</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E7%9F%BF%E9%9B%BE%E7%95%8C%E7%A2%91">矿雾界碑</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%A9%E7%95%8C%E6%B6%A4%E5%87%80]">天界涤净</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%BF%AB%E9%80%9F%E5%86%BB%E7%BB%93]">快速冻结</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E7%81%AB%E8%A1%8C%E5%AF%87%E6%97%8F]">火行寇族</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9C%A3%E6%B4%81%E5%9C%B0%E8%84%89]">圣洁地脉</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E6%89%B0%E5%92%92%E6%B3%95%E5%B8%88]">扰咒法师</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%A4%B1%E6%95%88]">失效</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%E5%9B%BE%E6%81%A9%E6%88%98%E5%83%A7]">图恩战僧</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 

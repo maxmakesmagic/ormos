@@ -161,107 +161,74 @@ The first one we talked about involved the card [Stasis](https://web.archive.org
 
 While we talked about [Stasis](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) in the context of [Kismet](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kismet) and [Time Elemental](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Elemental), the [Stasis](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) deck's big weekend was fueled by [Howling Mine](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine). It was less a three-card combination and more a metagame call.
 
-#### Turbo-Stasis
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (2)
-
-2 [Recall](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecall%5D) 
-
-##### Instant (16)
-
-4 [Arcane Denial](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BDenial%5D) 4 [Boomerang](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Force of Will](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Lim-Dûl's Vault](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLim-D%C3%BBl%5D+%5BVault%5D) 
-
-##### Artifact (10)
-
-3 [Despotic Scepter](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespotic%5D+%5BScepter%5D) 1 [Feldon's Cane](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 4 [Howling Mine](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 1 [Ivory Tower](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 1 [Zuran Orb](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 
-
-##### Enchantment (7)
-
-2 [Kismet](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKismet%5D) 1 [Land Tax](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 4 [Stasis](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D) 
-
-##### Land (25)
-
-4 [Adarkar Wastes](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 4 [City of Brass](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 13 [Island](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Underground River](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Kismet](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKismet%5D) 1 [Black Vise](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BVise%5D) 2 [Blue Elemental Blast](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BElemental%5D+%5BBlast%5D) 2 [Disenchant](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Hydroblast](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 1 [Lodestone Bauble](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BBauble%5D) 3 [Mana Short](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BShort%5D) 1 [Swords to Plowshares](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 2 [Wall of Air](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BAir%5D) 
-
-##### White (7)
-
-3 [Kismet](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKismet%5D) 1 [Land Tax](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 2 [Disenchant](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Swords to Plowshares](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### Blue (27)
-
-4 [Arcane Denial](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BDenial%5D) 4 [Boomerang](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Force of Will](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 2 [Recall](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecall%5D) 4 [Stasis](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D) 2 [Blue Elemental Blast](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BElemental%5D+%5BBlast%5D) 2 [Hydroblast](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 3 [Mana Short](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BShort%5D) 2 [Wall of Air](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BAir%5D) 
-
-##### Multi colored (4)
-
-4 [Lim-Dûl's Vault](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLim-D%C3%BBl%5D+%5BVault%5D) 
-
-##### Colorless (37)
-
-4 [Adarkar Wastes](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 4 [City of Brass](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 13 [Island](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Underground River](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 3 [Despotic Scepter](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespotic%5D+%5BScepter%5D) 1 [Feldon's Cane](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 4 [Howling Mine](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 1 [Ivory Tower](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 1 [Zuran Orb](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 1 [Black Vise](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BVise%5D) 1 [Lodestone Bauble](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BBauble%5D) 
-
-75 Cards 
-
-##### 1 (14)
-
-3 [Despotic Scepter](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespotic%5D+%5BScepter%5D) 1 [Feldon's Cane](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 1 [Ivory Tower](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 1 [Land Tax](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 2 [Recall](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecall%5D) 1 [Black Vise](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BVise%5D) 2 [Blue Elemental Blast](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BElemental%5D+%5BBlast%5D) 2 [Hydroblast](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 1 [Swords to Plowshares](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### 2 (22)
-
-4 [Arcane Denial](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BDenial%5D) 4 [Boomerang](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Howling Mine](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Lim-Dûl's Vault](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLim-D%C3%BBl%5D+%5BVault%5D) 4 [Stasis](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D) 2 [Disenchant](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### 3 (5)
-
-3 [Mana Short](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BShort%5D) 2 [Wall of Air](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BAir%5D) 
-
-##### 4 (3)
-
-3 [Kismet](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKismet%5D) 
-
-##### 5 (4)
-
-4 [Force of Will](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 
-
-48 Cards 
-
-##### Common (26)
-
-13 [Island](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Arcane Denial](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BDenial%5D) 4 [Boomerang](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 1 [Feldon's Cane](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 2 [Disenchant](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Hydroblast](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 
-
-##### Uncommon (17)
-
-1 [Ivory Tower](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 3 [Kismet](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKismet%5D) 4 [Lim-Dûl's Vault](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLim-D%C3%BBl%5D+%5BVault%5D) 2 [Recall](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecall%5D) 1 [Zuran Orb](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 1 [Black Vise](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BVise%5D) 2 [Blue Elemental Blast](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BElemental%5D+%5BBlast%5D) 1 [Swords to Plowshares](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 2 [Wall of Air](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BAir%5D) 
-
-##### Rare (32)
-
-4 [Adarkar Wastes](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 4 [City of Brass](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Underground River](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 3 [Despotic Scepter](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespotic%5D+%5BScepter%5D) 4 [Force of Will](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Howling Mine](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 1 [Land Tax](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 4 [Stasis](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D) 1 [Lodestone Bauble](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BBauble%5D) 3 [Mana Short](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BShort%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adarkar+Wastes)
-
-[Deal Another Hand](https://web.archive.org/web/20140714000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lim-D%C3%BBl%27s+Vault)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Howling+Mine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Feldon%27s+Cane)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adarkar+Wastes)
+<section class="archive-deck" data-deck id="turbo-stasis">
+<h2>Turbo-Stasis</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecall%5D">Recall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BDenial%5D">Arcane Denial</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D">Boomerang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLim-D%C3%BBl%5D+%5BVault%5D">Lim-Dûl's Vault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespotic%5D+%5BScepter%5D">Despotic Scepter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D">Feldon's Cane</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D">Howling Mine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D">Ivory Tower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D">Zuran Orb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKismet%5D">Kismet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D">Land Tax</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D">Stasis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D">Adarkar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKismet%5D">Kismet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BVise%5D">Black Vise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BElemental%5D+%5BBlast%5D">Blue Elemental Blast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D">Hydroblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BBauble%5D">Lodestone Bauble</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BShort%5D">Mana Short</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D">Swords to Plowshares</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BAir%5D">Wall of Air</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 This deck had an interesting and novel forward strategy.
 

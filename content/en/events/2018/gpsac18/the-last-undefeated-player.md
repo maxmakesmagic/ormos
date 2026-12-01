@@ -73,104 +73,56 @@ I asked Liu what he was thinking going into the next draft:
 
 Liu ended up losing the last match of his draft to Max Mick, to fall to 11-1, but he'll remain atop the leaderboards. In such a great spot to make the top 8 at Grand Prix Sacramento, we'll be following his progress through the next draft and see if he can clinch one of those spots to have a shot at the trophy.
 
-#### Richard Liu – Draft 1 Grand Prix Sacramento
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Skyscanner](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyscanner%5D) 1 [Leonin Vanguard](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BVanguard%5D) 2 [Shield Mare](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5BMare%5D) 1 [Child of Night](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 1 [Gravedigger](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Hired Blade](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BBlade%5D) 1 [Skeleton Archer](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BArcher%5D) 1 [Skymarch Bloodletter](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkymarch%5D+%5BBloodletter%5D) 2 [Two-Headed Zombie](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BZombie%5D) 3 [Regal Bloodlord](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegal%5D+%5BBloodlord%5D) 
-
-##### Sorcery (2)
-
-1 [Cleansing Nova](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleansing%5D+%5BNova%5D) 1 [Macabre Waltz](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMacabre%5D+%5BWaltz%5D) 
-
-##### Instant (4)
-
-2 [Abnormal Endurance](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbnormal%5D+%5BEndurance%5D) 2 [Murder](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D) 
-
-##### Artifact (2)
-
-2 [Fountain of Renewal](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFountain%5D+%5Bof%5D+%5BRenewal%5D) 
-
-##### Enchantment (1)
-
-1 [Liliana's Contract](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BContract%5D) 
-
-23 Cards 
-
-##### White (4)
-
-1 [Cleansing Nova](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleansing%5D+%5BNova%5D) 1 [Leonin Vanguard](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BVanguard%5D) 2 [Shield Mare](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5BMare%5D) 
-
-##### Black (13)
-
-2 [Abnormal Endurance](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbnormal%5D+%5BEndurance%5D) 1 [Child of Night](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 1 [Gravedigger](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Hired Blade](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BBlade%5D) 1 [Liliana's Contract](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BContract%5D) 1 [Macabre Waltz](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMacabre%5D+%5BWaltz%5D) 2 [Murder](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D) 1 [Skeleton Archer](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BArcher%5D) 1 [Skymarch Bloodletter](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkymarch%5D+%5BBloodletter%5D) 2 [Two-Headed Zombie](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BZombie%5D) 
-
-##### Multi colored (3)
-
-3 [Regal Bloodlord](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegal%5D+%5BBloodlord%5D) 
-
-##### Colorless (3)
-
-2 [Fountain of Renewal](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFountain%5D+%5Bof%5D+%5BRenewal%5D) 1 [Skyscanner](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyscanner%5D) 
-
-23 Cards 
-
-##### 1 (3)
-
-2 [Fountain of Renewal](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFountain%5D+%5Bof%5D+%5BRenewal%5D) 1 [Leonin Vanguard](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BVanguard%5D) 
-
-##### 2 (4)
-
-2 [Abnormal Endurance](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbnormal%5D+%5BEndurance%5D) 1 [Child of Night](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 1 [Macabre Waltz](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMacabre%5D+%5BWaltz%5D) 
-
-##### 3 (7)
-
-1 [Skyscanner](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyscanner%5D) 2 [Shield Mare](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5BMare%5D) 1 [Hired Blade](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BBlade%5D) 2 [Murder](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D) 1 [Skymarch Bloodletter](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkymarch%5D+%5BBloodletter%5D) 
-
-##### 4 (4)
-
-1 [Gravedigger](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Skeleton Archer](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BArcher%5D) 2 [Two-Headed Zombie](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BZombie%5D) 
-
-##### 5 (5)
-
-1 [Cleansing Nova](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleansing%5D+%5BNova%5D) 1 [Liliana's Contract](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BContract%5D) 3 [Regal Bloodlord](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegal%5D+%5BBloodlord%5D) 
-
-23 Cards 
-
-##### Common (10)
-
-1 [Skyscanner](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyscanner%5D) 2 [Abnormal Endurance](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbnormal%5D+%5BEndurance%5D) 1 [Child of Night](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 1 [Hired Blade](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BBlade%5D) 1 [Macabre Waltz](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMacabre%5D+%5BWaltz%5D) 1 [Skeleton Archer](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BArcher%5D) 1 [Skymarch Bloodletter](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkymarch%5D+%5BBloodletter%5D) 2 [Two-Headed Zombie](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BZombie%5D) 
-
-##### Uncommon (11)
-
-2 [Fountain of Renewal](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFountain%5D+%5Bof%5D+%5BRenewal%5D) 1 [Leonin Vanguard](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BVanguard%5D) 2 [Shield Mare](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5BMare%5D) 1 [Gravedigger](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 2 [Murder](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D) 3 [Regal Bloodlord](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegal%5D+%5BBloodlord%5D) 
-
-##### Rare (2)
-
-1 [Cleansing Nova](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleansing%5D+%5BNova%5D) 1 [Liliana's Contract](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BContract%5D) 
-
-23 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fountain+of+Renewal)
-
-[Deal Another Hand](https://web.archive.org/web/20180722000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fountain+of+Renewal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Regal+Bloodlord)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Regal+Bloodlord)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skymarch+Bloodletter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Two-Headed+Zombie)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield+Mare)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyscanner)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Fountain of Renewal";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Skyscanner";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cleansing Nova";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Leonin Vanguard";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shield Mare";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Abnormal Endurance";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Child of Night";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gravedigger";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hired Blade";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Liliana's Contract";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Macabre Waltz";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Murder";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Skeleton Archer";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Skymarch Bloodletter";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Two-Headed Zombie";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Regal Bloodlord";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="richard_liu__draft__grand_prix_sacramento">
+<h2>Richard Liu – Draft 1 Grand Prix Sacramento</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (23)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyscanner%5D">Skyscanner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BVanguard%5D">Leonin Vanguard</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5BMare%5D">Shield Mare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D">Child of Night</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D">Gravedigger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BBlade%5D">Hired Blade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BArcher%5D">Skeleton Archer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkymarch%5D+%5BBloodletter%5D">Skymarch Bloodletter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BZombie%5D">Two-Headed Zombie</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegal%5D+%5BBloodlord%5D">Regal Bloodlord</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleansing%5D+%5BNova%5D">Cleansing Nova</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMacabre%5D+%5BWaltz%5D">Macabre Waltz</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbnormal%5D+%5BEndurance%5D">Abnormal Endurance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D">Murder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFountain%5D+%5Bof%5D+%5BRenewal%5D">Fountain of Renewal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BContract%5D">Liliana's Contract</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC_LastUndefeated.JPG)

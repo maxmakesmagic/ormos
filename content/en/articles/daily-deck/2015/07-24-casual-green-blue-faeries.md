@@ -89,88 +89,52 @@ Jackie's most memorable deck was a Green-Blue Faerie deck that utilized the most
 > 
 > And so, my Faerie Deck was the first deck I built and continued to iterate on, enthralled by the gameplay of looking for cards that I could assemble into something far greater. This curiosity would continue for years, as I drafted and built decks with many moving parts. At some point, my mind still glued to the puzzle of the current game, I'd realize I'd achieved one of my childhood goals: to qualify for the Pro Tour.
 
-#### Jackie Lee's Green-Blue Faeries
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-2 [Faerie Squadron](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BSquadron%5D) 1 [Cloud Sprite](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BSprite%5D) 2 [Scryb Sprites](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BSprites%5D) 1 [Sea Sprite](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BSprite%5D) 1 [Thornwind Faeries](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwind%5D+%5BFaeries%5D) 1 [Uktabi Faerie](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BFaerie%5D) 1 [Argothian Pixies](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BPixies%5D) 2 [Cloud of Faeries](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5Bof%5D+%5BFaeries%5D) 2 [Argothian Enchantress](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BEnchantress%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 1 [Thran Golem](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BGolem%5D) 
-
-##### Enchantment (22)
-
-4 [Hermetic Study](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermetic%5D+%5BStudy%5D) 1 [Cloak of Mists](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloak%5D+%5Bof%5D+%5BMists%5D) 1 [Charisma](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharisma%5D) 1 [Curiosity](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 1 [Instill Energy](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInstill%5D+%5BEnergy%5D) 3 [Fertile Ground](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 4 [Venomous Fangs](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenomous%5D+%5BFangs%5D) 4 [Ancestral Mask](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BMask%5D) 2 [Zephid's Embrace](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephid%5D+%5BEmbrace%5D) 1 [Gaea's Embrace](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BEmbrace%5D) 
-
-##### Land (23)
-
-8 [Island](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Faerie Conclave](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BConclave%5D) 12 [Forest](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Blue (16)
-
-4 [Hermetic Study](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermetic%5D+%5BStudy%5D) 2 [Faerie Squadron](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BSquadron%5D) 1 [Cloud Sprite](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BSprite%5D) 1 [Sea Sprite](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BSprite%5D) 1 [Thornwind Faeries](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwind%5D+%5BFaeries%5D) 2 [Cloud of Faeries](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5Bof%5D+%5BFaeries%5D) 1 [Cloak of Mists](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloak%5D+%5Bof%5D+%5BMists%5D) 1 [Charisma](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharisma%5D) 1 [Curiosity](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 2 [Zephid's Embrace](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephid%5D+%5BEmbrace%5D) 
-
-##### Green (20)
-
-2 [Scryb Sprites](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BSprites%5D) 1 [Uktabi Faerie](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BFaerie%5D) 1 [Argothian Pixies](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BPixies%5D) 2 [Argothian Enchantress](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BEnchantress%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 1 [Instill Energy](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInstill%5D+%5BEnergy%5D) 3 [Fertile Ground](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 4 [Venomous Fangs](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenomous%5D+%5BFangs%5D) 4 [Ancestral Mask](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BMask%5D) 1 [Gaea's Embrace](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BEmbrace%5D) 
-
-##### Colorless (24)
-
-8 [Island](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Faerie Conclave](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BConclave%5D) 12 [Forest](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Thran Golem](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BGolem%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-2 [Faerie Squadron](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BSquadron%5D) 1 [Cloud Sprite](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BSprite%5D) 2 [Scryb Sprites](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BSprites%5D) 1 [Curiosity](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 1 [Instill Energy](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInstill%5D+%5BEnergy%5D) 
-
-##### 2 (15)
-
-4 [Hermetic Study](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermetic%5D+%5BStudy%5D) 1 [Sea Sprite](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BSprite%5D) 1 [Uktabi Faerie](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BFaerie%5D) 1 [Argothian Pixies](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BPixies%5D) 2 [Cloud of Faeries](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5Bof%5D+%5BFaeries%5D) 2 [Argothian Enchantress](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BEnchantress%5D) 1 [Cloak of Mists](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloak%5D+%5Bof%5D+%5BMists%5D) 3 [Fertile Ground](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 
-
-##### 3 (11)
-
-1 [Thornwind Faeries](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwind%5D+%5BFaeries%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 1 [Charisma](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharisma%5D) 4 [Venomous Fangs](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenomous%5D+%5BFangs%5D) 4 [Ancestral Mask](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BMask%5D) 
-
-##### 4 (3)
-
-2 [Zephid's Embrace](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephid%5D+%5BEmbrace%5D) 1 [Gaea's Embrace](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BEmbrace%5D) 
-
-##### 5 (1)
-
-1 [Thran Golem](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BGolem%5D) 
-
-37 Cards 
-
-##### Common (47)
-
-4 [Hermetic Study](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermetic%5D+%5BStudy%5D) 2 [Faerie Squadron](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BSquadron%5D) 8 [Island](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Forest](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Cloud Sprite](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BSprite%5D) 2 [Scryb Sprites](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BSprites%5D) 1 [Sea Sprite](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BSprite%5D) 1 [Thornwind Faeries](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwind%5D+%5BFaeries%5D) 1 [Uktabi Faerie](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BFaerie%5D) 1 [Argothian Pixies](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BPixies%5D) 2 [Cloud of Faeries](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5Bof%5D+%5BFaeries%5D) 1 [Cloak of Mists](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloak%5D+%5Bof%5D+%5BMists%5D) 3 [Fertile Ground](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 4 [Venomous Fangs](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenomous%5D+%5BFangs%5D) 4 [Ancestral Mask](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BMask%5D) 
-
-##### Uncommon (10)
-
-3 [Faerie Conclave](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BConclave%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 1 [Thran Golem](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BGolem%5D) 1 [Curiosity](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 1 [Instill Energy](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInstill%5D+%5BEnergy%5D) 2 [Zephid's Embrace](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephid%5D+%5BEmbrace%5D) 1 [Gaea's Embrace](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BEmbrace%5D) 
-
-##### Rare (3)
-
-2 [Argothian Enchantress](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BEnchantress%5D) 1 [Charisma](https://web.archive.org/web/20150724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharisma%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hermetic+Study)
-
-[Deal Another Hand](https://web.archive.org/web/20150724000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestral+Mask)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faerie+Squadron)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestral+Mask)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestral+Mask)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestral+Mask)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
+<section class="archive-deck" data-deck id="jackie_lees_green-blue_faeries">
+<h2>Jackie Lee's Green-Blue Faeries</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BSquadron%5D">Faerie Squadron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BSprite%5D">Cloud Sprite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BSprites%5D">Scryb Sprites</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BSprite%5D">Sea Sprite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwind%5D+%5BFaeries%5D">Thornwind Faeries</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BFaerie%5D">Uktabi Faerie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BPixies%5D">Argothian Pixies</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5Bof%5D+%5BFaeries%5D">Cloud of Faeries</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BEnchantress%5D">Argothian Enchantress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D">Yavimaya Enchantress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BGolem%5D">Thran Golem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermetic%5D+%5BStudy%5D">Hermetic Study</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloak%5D+%5Bof%5D+%5BMists%5D">Cloak of Mists</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharisma%5D">Charisma</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D">Curiosity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInstill%5D+%5BEnergy%5D">Instill Energy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D">Fertile Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenomous%5D+%5BFangs%5D">Venomous Fangs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BMask%5D">Ancestral Mask</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephid%5D+%5BEmbrace%5D">Zephid's Embrace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BEmbrace%5D">Gaea's Embrace</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BConclave%5D">Faerie Conclave</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

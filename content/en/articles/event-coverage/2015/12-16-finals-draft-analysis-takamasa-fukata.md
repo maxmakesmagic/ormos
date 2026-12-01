@@ -55,101 +55,63 @@ render_recovery:
 
 Takamasa placed 7th at the end of the two days of limited play. He was seeded for the finals draft in 8th place, and lost to Satoshi Nakamura in the finals. 
 
-#### Takamasa Fukata
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Erithizon](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErithizon%5D) 1 [Giant Caterpillar](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BCaterpillar%5D) 1 [Rushwood Dryad](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushwood%5D+%5BDryad%5D) 1 [Snorting Gahr](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnorting%5D+%5BGahr%5D) 1 [Venomous Dragonfly](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenomous%5D+%5BDragonfly%5D) 1 [Vine Trellis](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BTrellis%5D) 1 [Stampede Driver](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampede%5D+%5BDriver%5D) 2 [Pygmy Razorback](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPygmy%5D+%5BRazorback%5D) 1 [Spore Frog](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BFrog%5D) 2 [Thresher Beast](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThresher%5D+%5BBeast%5D) 1 [Belbe's Percher](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelbe%5D+%5BPercher%5D) 2 [Agent of Shauku](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5BShauku%5D) 
-
-##### Sorcery (4)
-
-1 [Skyshroud Claim](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 1 [Thrive](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrive%5D) 1 [Sever Soul](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5BSoul%5D) 1 [Vicious Hunger](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BHunger%5D) 
-
-##### Instant (1)
-
-1 [Vendetta](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendetta%5D) 
-
-##### Enchantment (4)
-
-2 [Seal of Strength](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BStrength%5D) 1 [Treetop Bracers](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BBracers%5D) 1 [Jolrael's Favor](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael%5D+%5BFavor%5D) 
-
-##### Land (17)
-
-10 [Forest](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-41 Cards 
-
-##### Black (6)
-
-1 [Sever Soul](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5BSoul%5D) 1 [Vendetta](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendetta%5D) 1 [Belbe's Percher](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelbe%5D+%5BPercher%5D) 1 [Vicious Hunger](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BHunger%5D) 2 [Agent of Shauku](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5BShauku%5D) 
-
-##### Green (18)
-
-1 [Erithizon](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErithizon%5D) 1 [Giant Caterpillar](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BCaterpillar%5D) 1 [Rushwood Dryad](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushwood%5D+%5BDryad%5D) 1 [Snorting Gahr](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnorting%5D+%5BGahr%5D) 1 [Venomous Dragonfly](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenomous%5D+%5BDragonfly%5D) 1 [Vine Trellis](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BTrellis%5D) 2 [Seal of Strength](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BStrength%5D) 1 [Skyshroud Claim](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 1 [Stampede Driver](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampede%5D+%5BDriver%5D) 1 [Treetop Bracers](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BBracers%5D) 1 [Jolrael's Favor](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael%5D+%5BFavor%5D) 2 [Pygmy Razorback](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPygmy%5D+%5BRazorback%5D) 1 [Spore Frog](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BFrog%5D) 2 [Thresher Beast](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThresher%5D+%5BBeast%5D) 1 [Thrive](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrive%5D) 
-
-##### Colorless (17)
-
-10 [Forest](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-41 Cards 
-
-##### 1 (6)
-
-2 [Seal of Strength](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BStrength%5D) 1 [Stampede Driver](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampede%5D+%5BDriver%5D) 1 [Spore Frog](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BFrog%5D) 1 [Thrive](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrive%5D) 1 [Vendetta](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendetta%5D) 
-
-##### 2 (9)
-
-1 [Rushwood Dryad](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushwood%5D+%5BDryad%5D) 1 [Vine Trellis](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BTrellis%5D) 1 [Treetop Bracers](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BBracers%5D) 1 [Jolrael's Favor](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael%5D+%5BFavor%5D) 2 [Pygmy Razorback](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPygmy%5D+%5BRazorback%5D) 1 [Vicious Hunger](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BHunger%5D) 2 [Agent of Shauku](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5BShauku%5D) 
-
-##### 3 (1)
-
-1 [Belbe's Percher](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelbe%5D+%5BPercher%5D) 
-
-##### 4 (5)
-
-1 [Erithizon](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErithizon%5D) 1 [Giant Caterpillar](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BCaterpillar%5D) 1 [Snorting Gahr](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnorting%5D+%5BGahr%5D) 1 [Venomous Dragonfly](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenomous%5D+%5BDragonfly%5D) 1 [Skyshroud Claim](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 
-
-##### 5 (3)
-
-2 [Thresher Beast](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThresher%5D+%5BBeast%5D) 1 [Sever Soul](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5BSoul%5D) 
-
-24 Cards 
-
-##### Common (38)
-
-10 [Forest](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Giant Caterpillar](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BCaterpillar%5D) 1 [Rushwood Dryad](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushwood%5D+%5BDryad%5D) 1 [Snorting Gahr](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnorting%5D+%5BGahr%5D) 1 [Venomous Dragonfly](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenomous%5D+%5BDragonfly%5D) 1 [Vine Trellis](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BTrellis%5D) 2 [Seal of Strength](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BStrength%5D) 1 [Skyshroud Claim](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 1 [Treetop Bracers](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BBracers%5D) 1 [Jolrael's Favor](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael%5D+%5BFavor%5D) 2 [Pygmy Razorback](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPygmy%5D+%5BRazorback%5D) 1 [Spore Frog](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BFrog%5D) 2 [Thresher Beast](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThresher%5D+%5BBeast%5D) 1 [Thrive](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrive%5D) 1 [Vendetta](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendetta%5D) 1 [Belbe's Percher](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelbe%5D+%5BPercher%5D) 1 [Vicious Hunger](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BHunger%5D) 2 [Agent of Shauku](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5BShauku%5D) 
-
-##### Uncommon (2)
-
-1 [Stampede Driver](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampede%5D+%5BDriver%5D) 1 [Sever Soul](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5BSoul%5D) 
-
-##### Rare (1)
-
-1 [Erithizon](https://web.archive.org/web/20151216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErithizon%5D) 
-
-41 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20151216000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snorting+Gahr)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seal+of+Strength)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thresher+Beast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Agent+of+Shauku)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Agent+of+Shauku)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Belbe%27s+Percher)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Erithizon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Giant Caterpillar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rushwood Dryad";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Snorting Gahr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Venomous Dragonfly";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vine Trellis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Seal of Strength";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Skyshroud Claim";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stampede Driver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Treetop Bracers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Jolrael's Favor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pygmy Razorback";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Spore Frog";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thresher Beast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Thrive";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Sever Soul";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Vendetta";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Belbe's Percher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vicious Hunger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Agent of Shauku";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="takamasa_fukata">
+<h2>Takamasa Fukata</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (41)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErithizon%5D">Erithizon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BCaterpillar%5D">Giant Caterpillar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushwood%5D+%5BDryad%5D">Rushwood Dryad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnorting%5D+%5BGahr%5D">Snorting Gahr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenomous%5D+%5BDragonfly%5D">Venomous Dragonfly</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BTrellis%5D">Vine Trellis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampede%5D+%5BDriver%5D">Stampede Driver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPygmy%5D+%5BRazorback%5D">Pygmy Razorback</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BFrog%5D">Spore Frog</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThresher%5D+%5BBeast%5D">Thresher Beast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelbe%5D+%5BPercher%5D">Belbe's Percher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5BShauku%5D">Agent of Shauku</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D">Skyshroud Claim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrive%5D">Thrive</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5BSoul%5D">Sever Soul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BHunger%5D">Vicious Hunger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendetta%5D">Vendetta</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BStrength%5D">Seal of Strength</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BBracers%5D">Treetop Bracers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJolrael%5D+%5BFavor%5D">Jolrael's Favor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSAP00/Images/PriestDraft2.jpg)
 

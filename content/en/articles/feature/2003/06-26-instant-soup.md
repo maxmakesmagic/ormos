@@ -85,109 +85,53 @@ Another fantastic way to bend [Grand Melee](https://web.archive.org/web/20030626
 
 But enough about creatures. This is Instant Week! This deck has a full complement of [Shock](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s and [Lava Dart](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Dart)s, which serve a couple of purposes. See, your opponent can avoid attacking with utility creatures by tapping them for their effect before combat. If they’re tapped, they can’t run headfirst into [Ageless Sentinels](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ageless+Sentinels). [Shock](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) and [Lava Dart](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Dart) take care of a wide range of these pesky creatures, such as [Merfolk Looter](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter), [Llanowar Elves](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), and [Sparksmith](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith). The other thing these cheap red instants do is power up your [Wing Shards](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wing+Shards). [Lava Dart](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Dart) is especially great, because for the cost of ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif) and a mountain, you can potentially pick off *five* creatures: two 1/1 guys and three attackers. If any creatures are left after that, your defense can easily handle it.
 
-#### Spicy Wings
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Ageless Sentinels](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgeless%5D+%5BSentinels%5D) 1 [Akroma, Angel of Wrath](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BWrath%5D) 2 [Lieutenant Kirtar](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLieutenant%5D+%5BKirtar%5D) 4 [Noble Templar](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BTemplar%5D) 2 [Serra Angel](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 2 [Standing Troops](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStanding%5D+%5BTroops%5D) 
-
-##### Instant (17)
-
-2 [Disenchant](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Lava Dart](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BDart%5D) 2 [Reprisal](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReprisal%5D) 4 [Shock](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 1 [Starstorm](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 4 [Wing Shards](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D) 
-
-##### Enchantment (4)
-
-4 [Grand Melee](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BMelee%5D) 
-
-##### Land (24)
-
-10 [Plains](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Mountain](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Forgotten Cave](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 2 [Secluded Steppe](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 
-
-60 Cards 
-
-##### White (23)
-
-4 [Ageless Sentinels](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgeless%5D+%5BSentinels%5D) 1 [Akroma, Angel of Wrath](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BWrath%5D) 2 [Lieutenant Kirtar](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLieutenant%5D+%5BKirtar%5D) 4 [Noble Templar](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BTemplar%5D) 2 [Serra Angel](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 2 [Standing Troops](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStanding%5D+%5BTroops%5D) 2 [Disenchant](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Reprisal](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReprisal%5D) 4 [Wing Shards](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D) 
-
-##### Red (13)
-
-4 [Grand Melee](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BMelee%5D) 4 [Lava Dart](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BDart%5D) 4 [Shock](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 1 [Starstorm](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 
-
-##### Colorless (24)
-
-10 [Plains](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Mountain](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Forgotten Cave](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 2 [Secluded Steppe](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Lava Dart](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BDart%5D) 4 [Shock](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### 2 (5)
-
-2 [Disenchant](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Reprisal](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReprisal%5D) 1 [Starstorm](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 
-
-##### 3 (8)
-
-2 [Lieutenant Kirtar](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLieutenant%5D+%5BKirtar%5D) 2 [Standing Troops](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStanding%5D+%5BTroops%5D) 4 [Wing Shards](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D) 
-
-##### 4 (8)
-
-4 [Ageless Sentinels](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgeless%5D+%5BSentinels%5D) 4 [Grand Melee](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BMelee%5D) 
-
-##### 5 (2)
-
-2 [Serra Angel](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 
-
-##### 6 (4)
-
-4 [Noble Templar](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BTemplar%5D) 
-
-##### 8 (1)
-
-1 [Akroma, Angel of Wrath](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BWrath%5D) 
-
-36 Cards 
-
-##### Common (35)
-
-10 [Plains](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Mountain](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Noble Templar](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BTemplar%5D) 2 [Standing Troops](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStanding%5D+%5BTroops%5D) 2 [Disenchant](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Lava Dart](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BDart%5D) 4 [Shock](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Uncommon (13)
-
-3 [Forgotten Cave](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 2 [Secluded Steppe](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 2 [Serra Angel](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 2 [Reprisal](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReprisal%5D) 4 [Wing Shards](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D) 
-
-##### Rare (11)
-
-4 [Ageless Sentinels](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgeless%5D+%5BSentinels%5D) 2 [Lieutenant Kirtar](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLieutenant%5D+%5BKirtar%5D) 4 [Grand Melee](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BMelee%5D) 1 [Starstorm](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 
-
-##### Mythic (1)
-
-1 [Akroma, Angel of Wrath](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BWrath%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20030626000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noble+Templar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Starstorm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secluded+Steppe)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grand+Melee)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Forgotten Cave";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Secluded Steppe";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ageless Sentinels";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Akroma, Angel of Wrath";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lieutenant Kirtar";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Noble Templar";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Serra Angel";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Standing Troops";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Grand Melee";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disenchant";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Lava Dart";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Reprisal";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Starstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Wing Shards";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="spicy_wings">
+<h2>Spicy Wings</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgeless%5D+%5BSentinels%5D">Ageless Sentinels</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BWrath%5D">Akroma, Angel of Wrath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLieutenant%5D+%5BKirtar%5D">Lieutenant Kirtar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BTemplar%5D">Noble Templar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D">Serra Angel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStanding%5D+%5BTroops%5D">Standing Troops</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BDart%5D">Lava Dart</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReprisal%5D">Reprisal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D">Starstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D">Wing Shards</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BMelee%5D">Grand Melee</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D">Forgotten Cave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D">Secluded Steppe</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### ![Hunting Pack](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunting+Pack)
 
@@ -203,101 +147,52 @@ But back to mana generation. [Sprouting Vines](https://web.archive.org/web/20030
 
 Now that you have eight million green mana, what do you do with it? This is where [Hunting Pack](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunting+Pack) comes in, of course, and it goes well with any of the sixteen 1-mana and 2-mana spells in the deck (ten of which are instants). [Uktabi Wildcats](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uktabi+Wildcats) threatens to be colossal, and [Ambush Commander](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ambush+Commander) turns your forests into an army. (Just watch out for deforestation techniques like [Earthquake](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthquake) or [Nausea](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nausea).) [Blanchwood Armor](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blanchwood+Armor) is a great way to suit up [Wood Elves](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves), and [Vitality Charm](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitality+Charm) (when not pumping [Hunting Pack](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunting+Pack)) can provide a breakthrough trample effect.
 
-#### Forestry Service
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Ambush Commander](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbush%5D+%5BCommander%5D) 4 [Elvish Aberration](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BAberration%5D) 4 [Llanowar Elves](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Uktabi Wildcats](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BWildcats%5D) 2 [Wirewood Symbiote](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 3 [Wood Elves](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 
-
-##### Instant (17)
-
-3 [Giant Growth](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 3 [Hunting Pack](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BPack%5D) 3 [Moment's Peace](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 2 [Naturalize](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 4 [Sprouting Vines](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprouting%5D+%5BVines%5D) 2 [Vitality Charm](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitality%5D+%5BCharm%5D) 
-
-##### Enchantment (4)
-
-2 [Blanchwood Armor](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 2 [Vernal Bloom](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVernal%5D+%5BBloom%5D) 
-
-##### Land (23)
-
-19 [Forest](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Tranquil Thicket](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 
-
-60 Cards 
-
-##### Green (37)
-
-1 [Ambush Commander](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbush%5D+%5BCommander%5D) 4 [Elvish Aberration](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BAberration%5D) 4 [Llanowar Elves](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Uktabi Wildcats](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BWildcats%5D) 2 [Wirewood Symbiote](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 3 [Wood Elves](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 2 [Blanchwood Armor](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 3 [Giant Growth](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 3 [Hunting Pack](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BPack%5D) 3 [Moment's Peace](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 2 [Naturalize](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 4 [Sprouting Vines](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprouting%5D+%5BVines%5D) 2 [Vernal Bloom](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVernal%5D+%5BBloom%5D) 2 [Vitality Charm](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitality%5D+%5BCharm%5D) 
-
-##### Colorless (23)
-
-19 [Forest](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Tranquil Thicket](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-4 [Llanowar Elves](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Wirewood Symbiote](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 3 [Giant Growth](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 2 [Vitality Charm](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitality%5D+%5BCharm%5D) 
-
-##### 2 (5)
-
-3 [Moment's Peace](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 2 [Naturalize](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### 3 (9)
-
-3 [Wood Elves](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 2 [Blanchwood Armor](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 4 [Sprouting Vines](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprouting%5D+%5BVines%5D) 
-
-##### 4 (2)
-
-2 [Vernal Bloom](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVernal%5D+%5BBloom%5D) 
-
-##### 5 (3)
-
-1 [Ambush Commander](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbush%5D+%5BCommander%5D) 2 [Uktabi Wildcats](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BWildcats%5D) 
-
-##### 6 (4)
-
-4 [Elvish Aberration](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BAberration%5D) 
-
-##### 7 (3)
-
-3 [Hunting Pack](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BPack%5D) 
-
-37 Cards 
-
-##### Common (44)
-
-19 [Forest](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Elvish Aberration](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BAberration%5D) 4 [Llanowar Elves](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Wood Elves](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 3 [Giant Growth](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 3 [Moment's Peace](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 2 [Naturalize](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 4 [Sprouting Vines](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprouting%5D+%5BVines%5D) 2 [Vitality Charm](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitality%5D+%5BCharm%5D) 
-
-##### Uncommon (11)
-
-4 [Tranquil Thicket](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 2 [Wirewood Symbiote](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 2 [Blanchwood Armor](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 3 [Hunting Pack](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BPack%5D) 
-
-##### Rare (5)
-
-1 [Ambush Commander](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbush%5D+%5BCommander%5D) 2 [Uktabi Wildcats](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BWildcats%5D) 2 [Vernal Bloom](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVernal%5D+%5BBloom%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20030626000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Growth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Aberration)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wood+Elves)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunting+Pack)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tranquil Thicket";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ambush Commander";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Elvish Aberration";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Uktabi Wildcats";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wirewood Symbiote";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Wood Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blanchwood Armor";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Hunting Pack";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Moment's Peace";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sprouting Vines";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vernal Bloom";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vitality Charm";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="forestry_service">
+<h2>Forestry Service</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbush%5D+%5BCommander%5D">Ambush Commander</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BAberration%5D">Elvish Aberration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BWildcats%5D">Uktabi Wildcats</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D">Wirewood Symbiote</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D">Wood Elves</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (17)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D">Giant Growth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BPack%5D">Hunting Pack</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D">Moment's Peace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprouting%5D+%5BVines%5D">Sprouting Vines</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitality%5D+%5BCharm%5D">Vitality Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D">Blanchwood Armor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVernal%5D+%5BBloom%5D">Vernal Bloom</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D">Tranquil Thicket</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### ![Long-Term Plans](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Long-Term+Plans)
 
@@ -309,97 +204,54 @@ The natural engine for busting out blue instants is [Future Sight](https://web.a
 
 The rest of the deck is full of bounce. These spells are instants, protect your [Cognivore](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cognivore)s, and keep the board clear of threats. [Chain of Vapor](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+of+Vapor) is included because it only costs ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) and your entire deck has only seven non-land permanents. It’s especially good, of course, before you have any of them in play.
 
-#### Sight Unseen
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (3)
-
-3 [Cognivore](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCognivore%5D) 
-
-##### Instant (25)
-
-4 [Boomerang](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Brain Freeze](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 2 [Chain of Vapor](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 2 [Cunning Wish](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BWish%5D) 3 [Long-Term Plans](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Term%5D+%5BPlans%5D) 4 [Mental Note](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BNote%5D) 2 [Metamorphose](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphose%5D) 4 [Peek](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 
-
-##### Enchantment (4)
-
-4 [Future Sight](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuture%5D+%5BSight%5D) 
-
-##### Land (24)
-
-20 [Island](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 
-
-##### Other (4)
-
-4 Aether Burst 
-
-60 Cards 
-
-##### Blue (32)
-
-3 [Cognivore](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCognivore%5D) 4 [Boomerang](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Brain Freeze](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 2 [Chain of Vapor](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 2 [Cunning Wish](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BWish%5D) 4 [Future Sight](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuture%5D+%5BSight%5D) 3 [Long-Term Plans](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Term%5D+%5BPlans%5D) 4 [Mental Note](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BNote%5D) 2 [Metamorphose](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphose%5D) 4 [Peek](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 
-
-##### Colorless (28)
-
-20 [Island](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 4 Aether Burst 
-
-60 Cards 
-
-##### 1 (10)
-
-2 [Chain of Vapor](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 4 [Mental Note](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BNote%5D) 4 [Peek](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 
-
-##### 2 (10)
-
-4 [Boomerang](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Brain Freeze](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 2 [Metamorphose](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphose%5D) 
-
-##### 3 (5)
-
-2 [Cunning Wish](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BWish%5D) 3 [Long-Term Plans](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Term%5D+%5BPlans%5D) 
-
-##### 5 (4)
-
-4 [Future Sight](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuture%5D+%5BSight%5D) 
-
-##### 8 (3)
-
-3 [Cognivore](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCognivore%5D) 
-
-32 Cards 
-
-##### Common (36)
-
-20 [Island](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 Aether Burst 4 [Boomerang](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Mental Note](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BNote%5D) 4 [Peek](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 
-
-##### Uncommon (15)
-
-4 [Lonely Sandbar](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 4 [Brain Freeze](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 2 [Chain of Vapor](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 3 [Long-Term Plans](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Term%5D+%5BPlans%5D) 2 [Metamorphose](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphose%5D) 
-
-##### Rare (9)
-
-3 [Cognivore](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCognivore%5D) 2 [Cunning Wish](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BWish%5D) 4 [Future Sight](https://web.archive.org/web/20030626000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuture%5D+%5BSight%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20030626000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lonely+Sandbar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mental+Note)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Peek)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cognivore";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Boomerang";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Brain Freeze";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chain of Vapor";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cunning Wish";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Future Sight";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Long-Term Plans";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mental Note";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Metamorphose";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Peek";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sight_unseen">
+<h2>Sight Unseen</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCognivore%5D">Cognivore</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D">Boomerang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D">Brain Freeze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D">Chain of Vapor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BWish%5D">Cunning Wish</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Term%5D+%5BPlans%5D">Long-Term Plans</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BNote%5D">Mental Note</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphose%5D">Metamorphose</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D">Peek</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuture%5D+%5BSight%5D">Future Sight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Burst">Aether Burst</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until next week, bust ou 
 

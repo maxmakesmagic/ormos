@@ -82,105 +82,76 @@ A typical blue-white control deck has answers for every situation. You play [Arm
 
 We're going to take a look at a deck that relied on [Kjeldoran Outpost](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Outpost)--or "The Dude Ranch" as it was known at the time--as its win condition (although its primary win condition may have been the man who played it--Jon Finkel). In 1997, Finkel went to Nationals unqualified to compete, hoping to win that opportunity through a grueling Open tournament prior to the main event. He won that tournament with the following deck and then went on to pilot it to a Top 8 finish at Nationals.
 
-#### "Finkel-Post" Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (6)
-
-1 [Gerrard's Wisdom](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BWisdom%5D) 1 [Political Trickery](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolitical%5D+%5BTrickery%5D) 4 [Wrath of God](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Instant (27)
-
-4 [Abeyance](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbeyance%5D) 4 [Brainstorm](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Counterspell](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 3 [Disenchant](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Dissipate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 2 [Force of Will](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Impulse](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### Artifact (1)
-
-1 [Soldevi Digger](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldevi%5D+%5BDigger%5D) 
-
-##### Enchantment (4)
-
-3 [Browse](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowse%5D) 1 [Circle of Protection: Black](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BBlack%5D) 
-
-##### Land (22)
-
-4 [Adarkar Wastes](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 8 [Island](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Kjeldoran Outpost](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BOutpost%5D) 4 [Plains](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Thawing Glaciers](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThawing%5D+%5BGlaciers%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Circle of Protection: Black](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BBlack%5D) 1 [Disenchant](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Gerrard's Wisdom](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BWisdom%5D) 2 [Political Trickery](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolitical%5D+%5BTrickery%5D) 2 [Disrupting Scepter](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupting%5D+%5BScepter%5D) 2 [Dust to Dust](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5Bto%5D+%5BDust%5D) 2 [Karma](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarma%5D) 2 [Serrated Arrows](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 2 [Sleight of Mind](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BMind%5D) 
-
-##### White (24)
-
-4 [Abeyance](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbeyance%5D) 2 [Circle of Protection: Black](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BBlack%5D) 4 [Disenchant](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Gerrard's Wisdom](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BWisdom%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 4 [Wrath of God](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Dust to Dust](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5Bto%5D+%5BDust%5D) 2 [Karma](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarma%5D) 
-
-##### Blue (24)
-
-4 [Brainstorm](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 3 [Browse](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowse%5D) 4 [Counterspell](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Dissipate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 2 [Force of Will](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Impulse](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 3 [Political Trickery](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolitical%5D+%5BTrickery%5D) 2 [Sleight of Mind](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BMind%5D) 
-
-##### Colorless (27)
-
-1 [Soldevi Digger](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldevi%5D+%5BDigger%5D) 4 [Adarkar Wastes](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 8 [Island](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Kjeldoran Outpost](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BOutpost%5D) 4 [Plains](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Thawing Glaciers](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThawing%5D+%5BGlaciers%5D) 2 [Disrupting Scepter](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupting%5D+%5BScepter%5D) 2 [Serrated Arrows](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-75 Cards 
-
-##### 1 (10)
-
-4 [Brainstorm](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 2 [Sleight of Mind](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BMind%5D) 
-
-##### 2 (19)
-
-4 [Abeyance](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbeyance%5D) 2 [Circle of Protection: Black](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BBlack%5D) 4 [Counterspell](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Disenchant](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Impulse](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 1 [Soldevi Digger](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldevi%5D+%5BDigger%5D) 
-
-##### 3 (9)
-
-2 [Dissipate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 3 [Political Trickery](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolitical%5D+%5BTrickery%5D) 2 [Disrupting Scepter](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupting%5D+%5BScepter%5D) 2 [Dust to Dust](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5Bto%5D+%5BDust%5D) 
-
-##### 4 (13)
-
-3 [Browse](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowse%5D) 2 [Gerrard's Wisdom](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BWisdom%5D) 4 [Wrath of God](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Karma](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarma%5D) 2 [Serrated Arrows](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### 5 (2)
-
-2 [Force of Will](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 
-
-53 Cards 
-
-##### Common (32)
-
-4 [Counterspell](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Disenchant](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Force of Will](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Impulse](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 4 [Wrath of God](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 8 [Island](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Plains](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Serrated Arrows](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### Uncommon (20)
-
-4 [Brainstorm](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 3 [Browse](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowse%5D) 2 [Circle of Protection: Black](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BBlack%5D) 2 [Dissipate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 1 [Soldevi Digger](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldevi%5D+%5BDigger%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 2 [Dust to Dust](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5Bto%5D+%5BDust%5D) 2 [Karma](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarma%5D) 
-
-##### Rare (23)
-
-4 [Abeyance](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbeyance%5D) 2 [Gerrard's Wisdom](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BWisdom%5D) 3 [Political Trickery](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolitical%5D+%5BTrickery%5D) 4 [Adarkar Wastes](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 2 [Kjeldoran Outpost](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BOutpost%5D) 4 [Thawing Glaciers](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThawing%5D+%5BGlaciers%5D) 2 [Disrupting Scepter](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupting%5D+%5BScepter%5D) 2 [Sleight of Mind](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BMind%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abeyance)
-
-[Deal Another Hand](https://web.archive.org/web/20020902000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impulse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swords+to+Plowshares)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swords+to+Plowshares)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impulse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Circle+of+Protection%3A+Black)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thawing+Glaciers)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Abeyance";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Browse";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Circle of Protection: Black";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disenchant";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dissipate";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gerrard's Wisdom";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Impulse";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Political Trickery";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Soldevi Digger";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Swords to Plowshares";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Adarkar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Kjeldoran Outpost";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thawing Glaciers";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Disrupting Scepter";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dust to Dust";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Karma";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serrated Arrows";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sleight of Mind";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="finkel-post_deck">
+<h2>&quot;Finkel-Post&quot; Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BWisdom%5D">Gerrard's Wisdom</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolitical%5D+%5BTrickery%5D">Political Trickery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbeyance%5D">Abeyance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D">Dissipate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D">Impulse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D">Swords to Plowshares</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldevi%5D+%5BDigger%5D">Soldevi Digger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowse%5D">Browse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BBlack%5D">Circle of Protection: Black</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D">Adarkar Wastes</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BOutpost%5D">Kjeldoran Outpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThawing%5D+%5BGlaciers%5D">Thawing Glaciers</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BBlack%5D">Circle of Protection: Black</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BWisdom%5D">Gerrard's Wisdom</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolitical%5D+%5BTrickery%5D">Political Trickery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupting%5D+%5BScepter%5D">Disrupting Scepter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5Bto%5D+%5BDust%5D">Dust to Dust</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarma%5D">Karma</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D">Serrated Arrows</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BMind%5D">Sleight of Mind</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Looking back on the deck, it's surprising to see a control deck running only twenty-two lands--four that don't even make mana and two that require that you sacrifice a plains when each comes into play.
 
@@ -204,125 +175,78 @@ If--like me--you like to play with your food, there's a protracted and agonizing
 
 While working on this article, I was also working on an *Odyssey* Block Constructed [Solitary Confinement](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solitary+Confinement) deck for the ongoing Pro Tour Qualifier season. Although a version had won a Qualifier in Harrisburg, and Matt Linde had reasonable success with his at Worlds, I was unhappy with both decks and looked to Finkel's creation from 1997 for inspiration.
 
-#### Confinement-Post
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (1)
-
-1 [Genesis](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 
-
-##### Sorcery (9)
-
-4 [Concentrate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcentrate%5D) 2 [Kirtar's Wrath](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 3 [Living Wish](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BWish%5D) 
-
-##### Instant (12)
-
-4 [Circular Logic](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 2 [Envelop](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnvelop%5D) 2 [Flash of Insight](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5Bof%5D+%5BInsight%5D) 4 [Obsessive Search](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 
-
-##### Enchantment (10)
-
-4 [Compulsion](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 4 [Solitary Confinement](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolitary%5D+%5BConfinement%5D) 2 [Spirit Cairn](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BCairn%5D) 
-
-##### Land (24)
-
-16 [Island](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Riftstone Portal](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftstone%5D+%5BPortal%5D) 4 [Sungrass Prairie](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrass%5D+%5BPrairie%5D) 
-
-##### Other (4)
-
-4 Aether Burst 
-
-60 Cards 
-
-##### Sideboard (10)
-
-1 [Genesis](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 1 [Ambassador Laquatus](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbassador%5D+%5BLaquatus%5D) 1 [Auramancer](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuramancer%5D) 1 [Battlefield Scrounger](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BScrounger%5D) 1 [Cephalid Looter](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 1 [Dogged Hunter](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDogged%5D+%5BHunter%5D) 1 [Mystic Enforcer](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BEnforcer%5D) 1 [Nullmage Advocate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 1 [Silver Seraph](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BSeraph%5D) 1 [Spurnmage Advocate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpurnmage%5D+%5BAdvocate%5D) 
-
-##### White (12)
-
-2 [Kirtar's Wrath](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 4 [Solitary Confinement](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolitary%5D+%5BConfinement%5D) 2 [Spirit Cairn](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BCairn%5D) 1 [Auramancer](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuramancer%5D) 1 [Dogged Hunter](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDogged%5D+%5BHunter%5D) 1 [Silver Seraph](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BSeraph%5D) 1 [Spurnmage Advocate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpurnmage%5D+%5BAdvocate%5D) 
-
-##### Blue (22)
-
-4 [Circular Logic](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 4 [Compulsion](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 4 [Concentrate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcentrate%5D) 2 [Envelop](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnvelop%5D) 2 [Flash of Insight](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5Bof%5D+%5BInsight%5D) 4 [Obsessive Search](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 1 [Ambassador Laquatus](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbassador%5D+%5BLaquatus%5D) 1 [Cephalid Looter](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 
-
-##### Green (7)
-
-2 [Genesis](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 3 [Living Wish](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BWish%5D) 1 [Battlefield Scrounger](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BScrounger%5D) 1 [Nullmage Advocate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 
-
-##### Multi colored (1)
-
-1 [Mystic Enforcer](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BEnforcer%5D) 
-
-##### Colorless (28)
-
-4 Aether Burst 16 [Island](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Riftstone Portal](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftstone%5D+%5BPortal%5D) 4 [Sungrass Prairie](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrass%5D+%5BPrairie%5D) 
-
-70 Cards 
-
-##### 1 (7)
-
-2 [Envelop](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnvelop%5D) 4 [Obsessive Search](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 1 [Spurnmage Advocate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpurnmage%5D+%5BAdvocate%5D) 
-
-##### 2 (9)
-
-4 [Compulsion](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 2 [Flash of Insight](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5Bof%5D+%5BInsight%5D) 3 [Living Wish](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BWish%5D) 
-
-##### 3 (15)
-
-4 [Circular Logic](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 4 [Solitary Confinement](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolitary%5D+%5BConfinement%5D) 2 [Spirit Cairn](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BCairn%5D) 1 [Ambassador Laquatus](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbassador%5D+%5BLaquatus%5D) 1 [Auramancer](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuramancer%5D) 1 [Cephalid Looter](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 1 [Dogged Hunter](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDogged%5D+%5BHunter%5D) 1 [Nullmage Advocate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 
-
-##### 4 (5)
-
-4 [Concentrate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcentrate%5D) 1 [Mystic Enforcer](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BEnforcer%5D) 
-
-##### 5 (3)
-
-2 [Genesis](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 1 [Battlefield Scrounger](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BScrounger%5D) 
-
-##### 6 (2)
-
-2 [Kirtar's Wrath](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 
-
-##### 8 (1)
-
-1 [Silver Seraph](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BSeraph%5D) 
-
-42 Cards 
-
-##### Common (35)
-
-4 Aether Burst 4 [Circular Logic](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 2 [Envelop](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnvelop%5D) 4 [Obsessive Search](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 16 [Island](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Auramancer](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuramancer%5D) 1 [Battlefield Scrounger](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BScrounger%5D) 1 [Cephalid Looter](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 1 [Mystic Enforcer](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BEnforcer%5D) 1 [Nullmage Advocate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 
-
-##### Uncommon (17)
-
-4 [Compulsion](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 4 [Concentrate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcentrate%5D) 2 [Flash of Insight](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5Bof%5D+%5BInsight%5D) 2 [Spirit Cairn](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BCairn%5D) 4 [Riftstone Portal](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftstone%5D+%5BPortal%5D) 1 [Spurnmage Advocate](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpurnmage%5D+%5BAdvocate%5D) 
-
-##### Rare (18)
-
-2 [Genesis](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 2 [Kirtar's Wrath](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 3 [Living Wish](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BWish%5D) 4 [Solitary Confinement](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolitary%5D+%5BConfinement%5D) 4 [Sungrass Prairie](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrass%5D+%5BPrairie%5D) 1 [Ambassador Laquatus](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbassador%5D+%5BLaquatus%5D) 1 [Dogged Hunter](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDogged%5D+%5BHunter%5D) 1 [Silver Seraph](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BSeraph%5D) 
-
-70 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis)
-
-[Deal Another Hand](https://web.archive.org/web/20020902000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Concentrate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Riftstone+Portal)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spirit+Cairn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Living+Wish)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sungrass+Prairie)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Compulsion)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Genesis";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Circular Logic";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Compulsion";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Concentrate";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Envelop";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Flash of Insight";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kirtar's Wrath";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Living Wish";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Obsessive Search";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Solitary Confinement";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spirit Cairn";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Riftstone Portal";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sungrass Prairie";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ambassador Laquatus";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Auramancer";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Battlefield Scrounger";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cephalid Looter";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dogged Hunter";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mystic Enforcer";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Nullmage Advocate";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Silver Seraph";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Spurnmage Advocate";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="confinement-post">
+<h2>Confinement-Post</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D">Genesis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcentrate%5D">Concentrate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D">Kirtar's Wrath</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BWish%5D">Living Wish</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D">Circular Logic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnvelop%5D">Envelop</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5Bof%5D+%5BInsight%5D">Flash of Insight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D">Obsessive Search</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D">Compulsion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolitary%5D+%5BConfinement%5D">Solitary Confinement</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BCairn%5D">Spirit Cairn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftstone%5D+%5BPortal%5D">Riftstone Portal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrass%5D+%5BPrairie%5D">Sungrass Prairie</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Burst">Aether Burst</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (10)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D">Genesis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbassador%5D+%5BLaquatus%5D">Ambassador Laquatus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuramancer%5D">Auramancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BScrounger%5D">Battlefield Scrounger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D">Cephalid Looter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDogged%5D+%5BHunter%5D">Dogged Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BEnforcer%5D">Mystic Enforcer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D">Nullmage Advocate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BSeraph%5D">Silver Seraph</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpurnmage%5D+%5BAdvocate%5D">Spurnmage Advocate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 [Solitary Confinement](https://web.archive.org/web/20020902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solitary+Confinement) says you may not be the target of spells or abilities and all damage done to you is prevented. You also skip your draw step and must discard a card during your upkeep or sacrifice the enchantment.
 

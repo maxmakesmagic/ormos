@@ -89,107 +89,52 @@ The downside here is that [Sandsteppe Mastodon](https://web.archive.org/web/2015
 
 [Brainstorm](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) is the classic way to make sure the cards you have in hand are the ones you want. It gets massively more powerful if you have a way to shuffle away the cards you just put on top, and this deck will be playing [Misty Rainforest](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest) anyway. Stepping up to two mana gives you [Impulse](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse), which can dig deep into your library and give you whichever card you need most. Finally, [Fact or Fiction](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) is another classic control tool that can get you a nice bit of card advantage. Your opponent gets to have some say in what you get, but the final decision it yours.
 
-#### Sandsteppe Sage
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150119000000/http://magic.wizards.com/en/decklist/deck-list-a7c9a69295e43530f9f1cf99eb00e867?n=Sandsteppe%20Sage)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Sandsteppe Mastodon](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Mastodon]) 4 [Sage of Hours](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sage]+[of]+[Hours]) 4 [Progenitor Mimic](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 
-
-##### Sorcery (4)
-
-4 [Temporal Spring](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temporal]+[Spring]) 
-
-##### Instant (20)
-
-4 [Brainstorm](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 4 [Impulse](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 4 [Mana Leak](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Dissolve](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 2 [Fact or Fiction](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 2 [Condescend](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 
-
-##### Land (24)
-
-4 [Breeding Pool](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Misty Rainforest](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Hinterland Harbor](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 2 [Flooded Grove](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]) 4 [Forest](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Island](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### Blue (24)
-
-4 [Sage of Hours](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sage]+[of]+[Hours]) 4 [Brainstorm](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 4 [Impulse](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 4 [Mana Leak](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Dissolve](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 2 [Fact or Fiction](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 2 [Condescend](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 
-
-##### Green (4)
-
-4 [Sandsteppe Mastodon](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Mastodon]) 
-
-##### Multi colored (8)
-
-4 [Progenitor Mimic](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 4 [Temporal Spring](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temporal]+[Spring]) 
-
-##### Colorless (24)
-
-4 [Breeding Pool](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Misty Rainforest](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Hinterland Harbor](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 2 [Flooded Grove](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]) 4 [Forest](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Island](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Brainstorm](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 2 [Condescend](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 
-
-##### 2 (12)
-
-4 [Sage of Hours](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sage]+[of]+[Hours]) 4 [Impulse](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 4 [Mana Leak](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 
-
-##### 3 (8)
-
-4 [Dissolve](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 4 [Temporal Spring](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temporal]+[Spring]) 
-
-##### 4 (2)
-
-2 [Fact or Fiction](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 
-
-##### 6 (4)
-
-4 [Progenitor Mimic](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 
-
-##### 7 (4)
-
-4 [Sandsteppe Mastodon](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Mastodon]) 
-
-36 Cards 
-
-##### Common (28)
-
-4 [Brainstorm](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 4 [Impulse](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 4 [Mana Leak](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Forest](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Island](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Temporal Spring](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temporal]+[Spring]) 2 [Condescend](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 
-
-##### Uncommon (6)
-
-4 [Dissolve](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 2 [Fact or Fiction](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 
-
-##### Rare (18)
-
-4 [Sandsteppe Mastodon](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Mastodon]) 4 [Breeding Pool](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Misty Rainforest](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Hinterland Harbor](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 2 [Flooded Grove](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]) 
-
-##### Mythic (8)
-
-4 [Sage of Hours](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sage]+[of]+[Hours]) 4 [Progenitor Mimic](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sandsteppe+Mastodon) 
-
-[Deal Another Hand](https://web.archive.org/web/20150119000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sage+of+Hours)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissolve)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impulse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sandsteppe+Mastodon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impulse)
+<section class="archive-deck" data-deck id="sandsteppe_sage">
+<h2>Sandsteppe Sage</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Mastodon]">Sandsteppe Mastodon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sage]+[of]+[Hours]">Sage of Hours</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]">Progenitor Mimic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temporal]+[Spring]">Temporal Spring</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]">Impulse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]">Dissolve</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]">Fact or Fiction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]">Condescend</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]">Hinterland Harbor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]">Flooded Grove</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Saprolings in General
 
@@ -209,103 +154,53 @@ Now we have a way to turn counters into creatures, but they're still untapped. [
 
 [Eladamri's Call](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eladamri%27s+Call) can search for whichever creature you don't have and put it right into your hand. If you don't have either, [Congregation at Dawn](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregation+at+Dawn) can get both for you. [Enlightened Tutor](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) makes sure you have access to [Earthcraft](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthcraft), and I've included two copies of [Banishing Light](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) that you can search for if you need them.
 
-#### Dragonscale Guru
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150119000000/http://magic.wizards.com/en/decklist/deck-list-e0b035c8cc1088473cc6886771515a95?n=Dragonscale%20Guru)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Dragonscale General](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonscale]+[General]) 4 [Birds of Paradise](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Arbor Elf](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 4 [Sylvan Caryatid](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Ghave, Guru of Spores](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghave,]+[Guru]+[of]+[Spores]) 
-
-##### Instant (10)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 4 [Eladamri's Call](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eladamri]+[Call]) 2 [Congregation at Dawn](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregation]+[at]+[Dawn]) 
-
-##### Enchantment (6)
-
-4 [Earthcraft](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthcraft]) 2 [Banishing Light](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 
-
-##### Land (24)
-
-4 [Temple Garden](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Windswept Heath](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 1 [Plains](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 6 [Forest](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Overgrown Tomb](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 1 [Swamp](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Verdant Catacombs](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 
-
-60 Cards 
-
-##### White (10)
-
-4 [Dragonscale General](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonscale]+[General]) 4 [Enlightened Tutor](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 2 [Banishing Light](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 
-
-##### Green (16)
-
-4 [Birds of Paradise](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Arbor Elf](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 4 [Sylvan Caryatid](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Earthcraft](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthcraft]) 
-
-##### Multi colored (10)
-
-4 [Eladamri's Call](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eladamri]+[Call]) 2 [Congregation at Dawn](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregation]+[at]+[Dawn]) 4 [Ghave, Guru of Spores](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghave,]+[Guru]+[of]+[Spores]) 
-
-##### Colorless (24)
-
-4 [Temple Garden](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Windswept Heath](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 1 [Plains](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 6 [Forest](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Overgrown Tomb](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 1 [Swamp](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Verdant Catacombs](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 4 [Birds of Paradise](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Arbor Elf](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 
-
-##### 2 (12)
-
-4 [Eladamri's Call](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eladamri]+[Call]) 4 [Sylvan Caryatid](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Earthcraft](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthcraft]) 
-
-##### 3 (4)
-
-2 [Congregation at Dawn](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregation]+[at]+[Dawn]) 2 [Banishing Light](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 
-
-##### 4 (4)
-
-4 [Dragonscale General](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonscale]+[General]) 
-
-##### 5 (4)
-
-4 [Ghave, Guru of Spores](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghave,]+[Guru]+[of]+[Spores]) 
-
-36 Cards 
-
-##### Common (12)
-
-1 [Plains](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 6 [Forest](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Arbor Elf](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 1 [Swamp](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (8)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 2 [Congregation at Dawn](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregation]+[at]+[Dawn]) 2 [Banishing Light](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 
-
-##### Rare (36)
-
-4 [Dragonscale General](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonscale]+[General]) 4 [Eladamri's Call](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eladamri]+[Call]) 4 [Temple Garden](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Windswept Heath](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Birds of Paradise](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Sylvan Caryatid](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Earthcraft](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthcraft]) 4 [Overgrown Tomb](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Verdant Catacombs](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 
-
-##### Mythic (4)
-
-4 [Ghave, Guru of Spores](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghave,]+[Guru]+[of]+[Spores]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragonscale+General) 
-
-[Deal Another Hand](https://web.archive.org/web/20150119000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arbor+Elf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)
+<section class="archive-deck" data-deck id="dragonscale_guru">
+<h2>Dragonscale Guru</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonscale]+[General]">Dragonscale General</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]">Arbor Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghave,]+[Guru]+[of]+[Spores]">Ghave, Guru of Spores</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]">Enlightened Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eladamri]+[Call]">Eladamri's Call</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregation]+[at]+[Dawn]">Congregation at Dawn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthcraft]">Earthcraft</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]">Banishing Light</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Stormy Season
 
@@ -333,107 +228,58 @@ Since Sekki is the only card without a substitute, I included [Worldly Tutor](ht
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)
 
-#### Sekki the Invincible
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150119000000/http://magic.wizards.com/en/decklist/deck-list-1ad01ff5d1923f415a4d3ca47816ee63?n=Sekki%20the%20Invincible)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Sekki, Seasons' Guide](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sekki,]+[Seasons%27]+[Guide]) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 
-
-##### Sorcery (8)
-
-4 [Rampant Growth](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampant]+[Growth]) 4 [Nature's Lore](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Lore]) 
-
-##### Instant (4)
-
-4 [Worldly Tutor](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 
-
-##### Artifact (8)
-
-4 [Gauntlet of Power](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gauntlet]+[of]+[Power]) 4 [Caged Sun](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Caged]+[Sun]) 
-
-##### Enchantment (8)
-
-4 [Warstorm Surge](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warstorm]+[Surge]) 4 [Pandemonium](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pandemonium]) 
-
-##### Land (24)
-
-1 [Stomping Ground](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 1 [Mountain](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 22 [Forest](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-60 Cards 
-
-##### Red (8)
-
-4 [Warstorm Surge](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warstorm]+[Surge]) 4 [Pandemonium](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pandemonium]) 
-
-##### Green (20)
-
-4 [Sekki, Seasons' Guide](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sekki,]+[Seasons%27]+[Guide]) 4 [Worldly Tutor](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 4 [Rampant Growth](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampant]+[Growth]) 4 [Nature's Lore](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Lore]) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 
-
-##### Colorless (32)
-
-4 [Gauntlet of Power](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gauntlet]+[of]+[Power]) 4 [Caged Sun](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Caged]+[Sun]) 1 [Stomping Ground](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 1 [Mountain](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 22 [Forest](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Worldly Tutor](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 
-
-##### 2 (12)
-
-4 [Rampant Growth](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampant]+[Growth]) 4 [Nature's Lore](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Lore]) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 
-
-##### 4 (4)
-
-4 [Pandemonium](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pandemonium]) 
-
-##### 5 (4)
-
-4 [Gauntlet of Power](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gauntlet]+[of]+[Power]) 
-
-##### 6 (8)
-
-4 [Warstorm Surge](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warstorm]+[Surge]) 4 [Caged Sun](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Caged]+[Sun]) 
-
-##### 8 (4)
-
-4 [Sekki, Seasons' Guide](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sekki,]+[Seasons%27]+[Guide]) 
-
-36 Cards 
-
-##### Common (35)
-
-4 [Rampant Growth](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampant]+[Growth]) 4 [Nature's Lore](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Lore]) 1 [Mountain](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 22 [Forest](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 
-
-##### Uncommon (4)
-
-4 [Worldly Tutor](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 
-
-##### Rare (21)
-
-4 [Sekki, Seasons' Guide](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sekki,]+[Seasons%27]+[Guide]) 4 [Warstorm Surge](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warstorm]+[Surge]) 4 [Pandemonium](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pandemonium]) 4 [Gauntlet of Power](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gauntlet]+[of]+[Power]) 4 [Caged Sun](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Caged]+[Sun]) 1 [Stomping Ground](https://web.archive.org/web/20150119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sekki%2C+Seasons%27+Guide) 
-
-[Deal Another Hand](https://web.archive.org/web/20150119000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Worldly+Tutor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rampant+Growth)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caged+Sun)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nature%27s+Lore)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
+<section class="archive-deck" data-deck id="sekki_the_invincible">
+<h2>Sekki the Invincible</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sekki,]+[Seasons%27]+[Guide]">Sekki, Seasons' Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]">Sakura-Tribe Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampant]+[Growth]">Rampant Growth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Lore]">Nature's Lore</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]">Worldly Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gauntlet]+[of]+[Power]">Gauntlet of Power</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Caged]+[Sun]">Caged Sun</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warstorm]+[Surge]">Warstorm Surge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pandemonium]">Pandemonium</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Set Your Time Machine to January 26
 

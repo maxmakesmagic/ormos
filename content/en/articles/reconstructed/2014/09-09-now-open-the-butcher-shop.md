@@ -109,95 +109,56 @@ Let's take a look at two different decks you might use the Butcher in.
 
 Who needs frills when you can have kills? The Demon certainly fits well at the top of the curve of an aggressive deck, being the piece that strikes in and finishes off your opponent. Let's take a glance at what that might look like:
 
-#### Gavin Verhey's Demon's Run
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140909000000/http://magic.wizards.com/en/decklist/deck-list-b577012456d89f37ad1ffdcb1de61e45.txt?n=Gavin%20Verhey%27s%20Demon%27s%20Run)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firedrinker%2BSatyr)3 [Gnarled Scarhide](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gnarled%2BScarhide)3 [Herald of Torment](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BTorment)4 [Frenzied Goblin](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Frenzied%2BGoblin)1 [Tymaret, the Murder King](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tymaret%252C%2Bthe%2BMurder%2BKing)4 [Goblin Rabblemaster](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Goblin%2BRabblemaster)
-
-##### Instant (4)
-
-4 [Lightning Strike](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike)
-
-##### Land (22)
-
-1 [Temple of Triumph](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BTriumph)1 [Temple of Silence](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)4 [Bloodstained Mire](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodstained%2BMire)3 [Mana Confluence](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Battlefield Forge](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Battlefield%2BForge)4 [Caves of Koilos](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Caves%2Bof%2BKoilos)2 [Mountain](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)3 [Swamp](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)
-
-##### Other (15)
-
-4 War-Name Aspirant4 Mardu Skullhunter4 Butcher of the Horde2 Mardu Charm1 Crackling Doom
-
-60 Cards
-
-##### Black (6)
-
-3 [Gnarled Scarhide](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gnarled%2BScarhide)3 [Herald of Torment](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BTorment)
-
-##### Red (16)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firedrinker%2BSatyr)4 [Frenzied Goblin](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Frenzied%2BGoblin)4 [Goblin Rabblemaster](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Goblin%2BRabblemaster)4 [Lightning Strike](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike)
-
-##### Multi colored (1)
-
-1 [Tymaret, the Murder King](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tymaret%252C%2Bthe%2BMurder%2BKing)
-
-##### Colorless (37)
-
-1 [Temple of Triumph](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BTriumph)1 [Temple of Silence](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)4 [Bloodstained Mire](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodstained%2BMire)3 [Mana Confluence](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Battlefield Forge](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Battlefield%2BForge)4 [Caves of Koilos](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Caves%2Bof%2BKoilos)2 [Mountain](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)3 [Swamp](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)4 War-Name Aspirant4 Mardu Skullhunter4 Butcher of the Horde2 Mardu Charm1 Crackling Doom
-
-60 Cards
-
-##### (15)
-
-4 War-Name Aspirant4 Mardu Skullhunter4 Butcher of the Horde2 Mardu Charm1 Crackling Doom
-
-##### 1 (11)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firedrinker%2BSatyr)3 [Gnarled Scarhide](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gnarled%2BScarhide)4 [Frenzied Goblin](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Frenzied%2BGoblin)
-
-##### 2 (5)
-
-1 [Tymaret, the Murder King](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tymaret%252C%2Bthe%2BMurder%2BKing)4 [Lightning Strike](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike)
-
-##### 3 (7)
-
-3 [Herald of Torment](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BTorment)4 [Goblin Rabblemaster](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Goblin%2BRabblemaster)
-
-38 Cards
-
-##### Common (24)
-
-2 [Mountain](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)3 [Swamp](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)4 War-Name Aspirant4 Mardu Skullhunter4 Butcher of the Horde4 [Lightning Strike](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike)2 Mardu Charm1 Crackling Doom
-
-##### Uncommon (7)
-
-3 [Gnarled Scarhide](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gnarled%2BScarhide)4 [Frenzied Goblin](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Frenzied%2BGoblin)
-
-##### Rare (29)
-
-1 [Temple of Triumph](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BTriumph)1 [Temple of Silence](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)4 [Bloodstained Mire](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodstained%2BMire)3 [Mana Confluence](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Battlefield Forge](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Battlefield%2BForge)4 [Caves of Koilos](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Caves%2Bof%2BKoilos)4 [Firedrinker Satyr](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firedrinker%2BSatyr)3 [Herald of Torment](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BTorment)1 [Tymaret, the Murder King](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tymaret%252C%2Bthe%2BMurder%2BKing)4 [Goblin Rabblemaster](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Goblin%2BRabblemaster)
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)
-
-[Deal Another Hand](https://web.archive.org/web/20140909000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tymaret%2C+the+Murder+King)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Herald+of+Torment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gnarled+Scarhide)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firedrinker+Satyr)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frenzied+Goblin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frenzied+Goblin)
+<section class="archive-deck" data-deck id="gavin_verheys_demons_run">
+<h2>Gavin Verhey's Demon's Run</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Firedrinker%2BSatyr">Firedrinker Satyr</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gnarled%2BScarhide">Gnarled Scarhide</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Herald%2Bof%2BTorment">Herald of Torment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Frenzied%2BGoblin">Frenzied Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tymaret%252C%2Bthe%2BMurder%2BKing">Tymaret, the Murder King</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Goblin%2BRabblemaster">Goblin Rabblemaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lightning%2BStrike">Lightning Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BTriumph">Temple of Triumph</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BSilence">Temple of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bloodstained%2BMire">Bloodstained Mire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BConfluence">Mana Confluence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Battlefield%2BForge">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Caves%2Bof%2BKoilos">Caves of Koilos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=War-Name+Aspirant">War-Name Aspirant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mardu+Skullhunter">Mardu Skullhunter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Butcher+of+the+Horde">Butcher of the Horde</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mardu+Charm">Mardu Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crackling+Doom">Crackling Doom</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This red-black deck splashing white deck is quick, brutal, and doesn't mess around: its goal is to kill your opponent, and quickly.
 
@@ -227,119 +188,72 @@ With both Sarkhan and [Stormbreath Dragon](https://web.archive.org/web/201409090
 
 While going pure aggressive is certainly one way to build this strategy, there's a more midrange take on Butcher that's definitely worth looking at:
 
-#### Gavin Verhey's Eager Cleaver
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140909000000/http://magic.wizards.com/en/decklist/deck-list-06905c750a0271188bd324f9f2821cce.txt?n=Gavin%20Verhey%27s%20Eager%20Cleaver)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Planeswalker (4)
-
-3 [Chandra, Pyromaster](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chandra%252C%2BPyromaster)1 [Elspeth, Sun's Champion](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion)
-
-##### Creature (9)
-
-4 [Brimaz, King of Oreskos](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos)2 [Prophetic Flamespeaker](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prophetic%2BFlamespeaker)3 [Stormbreath Dragon](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stormbreath%2BDragon)
-
-##### Sorcery (6)
-
-3 [Anger of the Gods](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anger%2Bof%2Bthe%2BGods)3 [Thoughtseize](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)
-
-##### Instant (2)
-
-2 [Lightning Strike](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike)
-
-##### Enchantment (3)
-
-3 [Chained to the Rocks](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks)
-
-##### Land (25)
-
-4 [Temple of Triumph](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BTriumph)4 [Temple of Silence](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)3 [Caves of Koilos](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Caves%2Bof%2BKoilos)1 [Battlefield Forge](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Battlefield%2BForge)2 [Mana Confluence](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Bloodstained Mire](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodstained%2BMire)6 [Mountain](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)1 [Swamp](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)
-
-##### Other (11)
-
-4 Butcher of the Horde1 Mardu Ascendancy3 Mardu Charm3 Sarkhan, the Dragonspeaker
-
-60 Cards
-
-##### White (8)
-
-4 [Brimaz, King of Oreskos](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos)3 [Chained to the Rocks](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks)1 [Elspeth, Sun's Champion](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion)
-
-##### Black (3)
-
-3 [Thoughtseize](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)
-
-##### Red (13)
-
-2 [Prophetic Flamespeaker](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prophetic%2BFlamespeaker)3 [Stormbreath Dragon](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stormbreath%2BDragon)3 [Chandra, Pyromaster](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chandra%252C%2BPyromaster)2 [Lightning Strike](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike)3 [Anger of the Gods](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anger%2Bof%2Bthe%2BGods)
-
-##### Colorless (36)
-
-4 [Temple of Triumph](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BTriumph)4 [Temple of Silence](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)3 [Caves of Koilos](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Caves%2Bof%2BKoilos)1 [Battlefield Forge](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Battlefield%2BForge)2 [Mana Confluence](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Bloodstained Mire](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodstained%2BMire)6 [Mountain](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)1 [Swamp](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)4 Butcher of the Horde1 Mardu Ascendancy3 Mardu Charm3 Sarkhan, the Dragonspeaker
-
-60 Cards
-
-##### (11)
-
-4 Butcher of the Horde1 Mardu Ascendancy3 Mardu Charm3 Sarkhan, the Dragonspeaker
-
-##### 1 (6)
-
-3 [Chained to the Rocks](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks)3 [Thoughtseize](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)
-
-##### 2 (2)
-
-2 [Lightning Strike](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike)
-
-##### 3 (9)
-
-4 [Brimaz, King of Oreskos](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos)2 [Prophetic Flamespeaker](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prophetic%2BFlamespeaker)3 [Anger of the Gods](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anger%2Bof%2Bthe%2BGods)
-
-##### 4 (3)
-
-3 [Chandra, Pyromaster](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chandra%252C%2BPyromaster)
-
-##### 5 (3)
-
-3 [Stormbreath Dragon](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stormbreath%2BDragon)
-
-##### 6 (1)
-
-1 [Elspeth, Sun's Champion](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion)
-
-35 Cards
-
-##### Common (20)
-
-6 [Mountain](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)1 [Swamp](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)4 Butcher of the Horde1 Mardu Ascendancy3 Mardu Charm3 Sarkhan, the Dragonspeaker2 [Lightning Strike](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike)
-
-##### Rare (27)
-
-4 [Temple of Triumph](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BTriumph)4 [Temple of Silence](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)3 [Caves of Koilos](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Caves%2Bof%2BKoilos)1 [Battlefield Forge](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Battlefield%2BForge)2 [Mana Confluence](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Bloodstained Mire](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodstained%2BMire)3 [Chained to the Rocks](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks)3 [Anger of the Gods](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anger%2Bof%2Bthe%2BGods)3 [Thoughtseize](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)
-
-##### Mythic (13)
-
-4 [Brimaz, King of Oreskos](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos)2 [Prophetic Flamespeaker](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prophetic%2BFlamespeaker)3 [Stormbreath Dragon](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stormbreath%2BDragon)3 [Chandra, Pyromaster](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chandra%252C%2BPyromaster)1 [Elspeth, Sun's Champion](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion)
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)
-
-[Deal Another Hand](https://web.archive.org/web/20140909000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anger+of+the+Gods)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Silence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chandra%2C+Pyromaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chained+to+the+Rocks)
+<section class="archive-deck" data-deck id="gavin_verheys_eager_cleaver">
+<h2>Gavin Verhey's Eager Cleaver</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Chandra%252C%2BPyromaster">Chandra, Pyromaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elspeth%252C%2BSun%2527s%2BChampion">Elspeth, Sun's Champion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brimaz%252C%2BKing%2Bof%2BOreskos">Brimaz, King of Oreskos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Prophetic%2BFlamespeaker">Prophetic Flamespeaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stormbreath%2BDragon">Stormbreath Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Anger%2Bof%2Bthe%2BGods">Anger of the Gods</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lightning%2BStrike">Lightning Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Chained%2Bto%2Bthe%2BRocks">Chained to the Rocks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BTriumph">Temple of Triumph</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BSilence">Temple of Silence</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Caves%2Bof%2BKoilos">Caves of Koilos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Battlefield%2BForge">Battlefield Forge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BConfluence">Mana Confluence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bloodstained%2BMire">Bloodstained Mire</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Butcher+of+the+Horde">Butcher of the Horde</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mardu+Ascendancy">Mardu Ascendancy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mardu+Charm">Mardu Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sarkhan%2C+the+Dragonspeaker">Sarkhan, the Dragonspeaker</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck is all about powerful individual threats supported by disruption. There are so many different kinds of angles this deck can attack from!
 

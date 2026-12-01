@@ -68,97 +68,48 @@ You might've heard of him. He's the [Prodigal Sorcerer](https://web.archive.org/
 
 Soon! But first, a deck! Here's a little ditty I picked up from Redland Jack, the superhero alter-ego of mild-mannered deckbuilder Robby Bullis.
 
-#### Combo Killers - Extended Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Imagecrafter](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImagecrafter%5D) 4 [Rimewind Taskmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 4 [Simic Guildmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Sparksmith](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 4 [Dwarven Demolition Team](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BDemolition%5D+%5BTeam%5D) 4 [Neurok Transmuter](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BTransmuter%5D) 4 [Arcum Dagsson](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcum%5D+%5BDagsson%5D) 
-
-##### Artifact (1)
-
-1 [Heartseeker](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartseeker%5D) 
-
-##### Enchantment (7)
-
-3 [Instill Furor](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInstill%5D+%5BFuror%5D) 4 [Frozen Solid](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 
-
-##### Land (24)
-
-9 [Snow-Covered Mountain](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 15 [Snow-Covered Island](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (20)
-
-4 [Imagecrafter](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImagecrafter%5D) 4 [Rimewind Taskmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 4 [Neurok Transmuter](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BTransmuter%5D) 4 [Arcum Dagsson](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcum%5D+%5BDagsson%5D) 4 [Frozen Solid](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 
-
-##### Red (11)
-
-4 [Sparksmith](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 4 [Dwarven Demolition Team](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BDemolition%5D+%5BTeam%5D) 3 [Instill Furor](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInstill%5D+%5BFuror%5D) 
-
-##### Multi colored (4)
-
-4 [Simic Guildmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 
-
-##### Colorless (25)
-
-9 [Snow-Covered Mountain](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 15 [Snow-Covered Island](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 1 [Heartseeker](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartseeker%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Imagecrafter](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImagecrafter%5D) 
-
-##### 2 (15)
-
-4 [Rimewind Taskmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 4 [Simic Guildmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Sparksmith](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 3 [Instill Furor](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInstill%5D+%5BFuror%5D) 
-
-##### 3 (12)
-
-4 [Dwarven Demolition Team](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BDemolition%5D+%5BTeam%5D) 4 [Neurok Transmuter](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BTransmuter%5D) 4 [Frozen Solid](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 
-
-##### 4 (5)
-
-4 [Arcum Dagsson](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcum%5D+%5BDagsson%5D) 1 [Heartseeker](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartseeker%5D) 
-
-36 Cards 
-
-##### Common (40)
-
-9 [Snow-Covered Mountain](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 15 [Snow-Covered Island](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 4 [Imagecrafter](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImagecrafter%5D) 4 [Rimewind Taskmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 4 [Sparksmith](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 4 [Frozen Solid](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 
-
-##### Uncommon (15)
-
-4 [Simic Guildmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Dwarven Demolition Team](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BDemolition%5D+%5BTeam%5D) 4 [Neurok Transmuter](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BTransmuter%5D) 3 [Instill Furor](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInstill%5D+%5BFuror%5D) 
-
-##### Rare (5)
-
-4 [Arcum Dagsson](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcum%5D+%5BDagsson%5D) 1 [Heartseeker](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartseeker%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20061004000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Guildmage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Instill+Furor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imagecrafter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frozen+Solid)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Snow-Covered Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Imagecrafter";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rimewind Taskmage";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Simic Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Sparksmith";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Dwarven Demolition Team";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Neurok Transmuter";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Arcum Dagsson";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Instill Furor";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Frozen Solid";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Heartseeker";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="combo_killers_-_extended_legal">
+<h2>Combo Killers - Extended Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImagecrafter%5D">Imagecrafter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D">Rimewind Taskmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D">Simic Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D">Sparksmith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BDemolition%5D+%5BTeam%5D">Dwarven Demolition Team</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BTransmuter%5D">Neurok Transmuter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcum%5D+%5BDagsson%5D">Arcum Dagsson</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartseeker%5D">Heartseeker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInstill%5D+%5BFuror%5D">Instill Furor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D">Frozen Solid</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D">Snow-Covered Mountain</a></li>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D">Snow-Covered Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 In Robby's words: " This deck is pretty simple. Note that it doesn't stop other combos (it's not really a 'combo killer') and I wouldn't say that it pulls out an awesome combo (there is no 'killer combo'). Instead, 'combo killers' refers to the fact that every card pairs with another to 'destroy' a creature every turn."
 
@@ -178,109 +129,63 @@ The genesis of the deck came from Robby's discovery of the next murderous duo: [
 
 Good stuff! It's always nice to see Magical creatures working together. You scratch my back, I'll scratch yours, and maybe afterwards we can kill a guy. That's freakin' teamwork! One of the things I like most about Robby's creation is that it brings back memories of one of my earliest decks. That deck demonstrated a little unbridled optimism on my part, with its Bond-villain-esque creature-killing methods. In my defense, I also played with [Terror](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror), but it was the unnecessarily convoluted double-[Prodigal Sorcerer](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer) + [Sorceress Queen](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorceress+Queen) kills that got me really excited. If it sounds familiar, I wrote about it way back during Vampire Week.
 
-#### Major Blood – Vintage Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Prodigal Sorcerer](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 3 [Sorceress Queen](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorceress%5D+%5BQueen%5D) 2 [Merfolk Assassin](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BAssassin%5D) 2 [Nettling Imp](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettling%5D+%5BImp%5D) 1 [Norritt](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorritt%5D) 1 [Royal Assassin](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 4 [Sengir Vampire](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 
-
-##### Sorcery (1)
-
-1 [Demonic Tutor](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-##### Instant (12)
-
-4 [Terror](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 4 [Counterspell](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Dark Ritual](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 
-
-##### Artifact (3)
-
-2 [War Barge](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBarge%5D) 1 [Jandor's Saddlebags](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJandor%5D+%5BSaddlebags%5D) 
-
-##### Enchantment (3)
-
-3 [Animate Dead](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimate%5D+%5BDead%5D) 
-
-##### Land (24)
-
-11 [Swamp](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 11 [Island](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Underground Sea](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 
-
-60 Cards 
-
-##### Blue (10)
-
-4 [Prodigal Sorcerer](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 2 [Merfolk Assassin](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BAssassin%5D) 4 [Counterspell](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-##### Black (23)
-
-3 [Sorceress Queen](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorceress%5D+%5BQueen%5D) 2 [Nettling Imp](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettling%5D+%5BImp%5D) 1 [Norritt](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorritt%5D) 1 [Royal Assassin](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 4 [Sengir Vampire](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 4 [Terror](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 4 [Dark Ritual](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 3 [Animate Dead](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimate%5D+%5BDead%5D) 1 [Demonic Tutor](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-##### Colorless (27)
-
-11 [Swamp](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 11 [Island](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Underground Sea](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 2 [War Barge](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBarge%5D) 1 [Jandor's Saddlebags](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJandor%5D+%5BSaddlebags%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Dark Ritual](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 
-
-##### 2 (15)
-
-2 [Merfolk Assassin](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BAssassin%5D) 4 [Terror](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 4 [Counterspell](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 3 [Animate Dead](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimate%5D+%5BDead%5D) 1 [Jandor's Saddlebags](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJandor%5D+%5BSaddlebags%5D) 1 [Demonic Tutor](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-##### 3 (10)
-
-4 [Prodigal Sorcerer](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 3 [Sorceress Queen](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorceress%5D+%5BQueen%5D) 2 [Nettling Imp](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettling%5D+%5BImp%5D) 1 [Royal Assassin](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 
-
-##### 4 (3)
-
-1 [Norritt](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorritt%5D) 2 [War Barge](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBarge%5D) 
-
-##### 5 (4)
-
-4 [Sengir Vampire](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 
-
-36 Cards 
-
-##### Common (31)
-
-11 [Swamp](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 11 [Island](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Merfolk Assassin](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BAssassin%5D) 1 [Norritt](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorritt%5D) 4 [Terror](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 2 [War Barge](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBarge%5D) 
-
-##### Uncommon (17)
-
-4 [Prodigal Sorcerer](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 2 [Nettling Imp](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettling%5D+%5BImp%5D) 4 [Sengir Vampire](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 4 [Counterspell](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 3 [Animate Dead](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimate%5D+%5BDead%5D) 
-
-##### Rare (11)
-
-2 [Underground Sea](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 3 [Sorceress Queen](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorceress%5D+%5BQueen%5D) 1 [Royal Assassin](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 4 [Dark Ritual](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 1 [Jandor's Saddlebags](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJandor%5D+%5BSaddlebags%5D) 
-
-##### Mythic (1)
-
-1 [Demonic Tutor](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20061004000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sengir+Vampire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sorceress+Queen)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jandor%27s+Saddlebags)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+Sea)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prodigal+Sorcerer)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Prodigal Sorcerer";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sorceress Queen";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Merfolk Assassin";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nettling Imp";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Norritt";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Royal Assassin";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sengir Vampire";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Terror";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Animate Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"War Barge";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Jandor's Saddlebags";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="major_blood__vintage_legal">
+<h2>Major Blood – Vintage Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D">Prodigal Sorcerer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorceress%5D+%5BQueen%5D">Sorceress Queen</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BAssassin%5D">Merfolk Assassin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettling%5D+%5BImp%5D">Nettling Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorritt%5D">Norritt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D">Royal Assassin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D">Sengir Vampire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D">Demonic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D">Terror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBarge%5D">War Barge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJandor%5D+%5BSaddlebags%5D">Jandor's Saddlebags</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimate%5D+%5BDead%5D">Animate Dead</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D">Underground Sea</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 As with Robby's deck, this one also had a number of tag-team contract killers, the Dominarian equivalent to Jules Winfield and Vincent Vega, a Royale Assassin with Cheese. You could use two Tims and a [Sorceress Queen](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorceress+Queen), as I mentioned. Or one Tim, a Queen, and a [Norritt](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Norritt). Or one Tim, a Queen, and [Jandor's Saddlebags](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jandor%27s+Saddlebags). Or [Nettling Imp](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettling+Imp) and [Royal Assassin](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin) ( *offer not valid in Serra's Realm* ). Or [Nettling Imp](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettling+Imp), [Sorceress Queen](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorceress+Queen), and [Sengir Vampire](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire). You could even bump off opposing critters (I always liked killing [Personal Incarnation](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Personal+Incarnation)) with the aquatic assassinatorial stylings of [Merfolk Assassin](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Assassin) and [War Barge](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War+Barge), a pair of cards that have, coincidentally, traveled through the wormhole and ended up in Standard with the rest of the timeshifted Cards.
 
@@ -294,101 +199,56 @@ The other timeshifted assassin that is going to fit in to the deck is *Ice Age* 
 
 [Rimewind Taskmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rimewind+Taskmage) ties all of the creatures together. He's the workhorse of the team and has the respect of everyone in the locker room. He can tap creatures for [Giant Oyster](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Oyster) or untap the otherwise untappable [Merieke Ri Berit](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merieke+Ri+Berit). Besides that, the Taskmage can allow you to get double use out of your creatures with tap abilities, like Tim, Tim Sr., Merfy, Heidar, and [Mangara of Corondor](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mangara+of+Corondor). Since the Taskmage is so important, I've also included a set of [Magewright's Stone](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magewright%27s+Stone)s, the [Jandor's Saddlebags](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jandor%27s+Saddlebags) of the 21st Century.
 
-#### Merfy’s Law – Future Standard Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Rimewind Taskmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 2 [Thought Courier](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 2 [Merfolk Assassin](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BAssassin%5D) 2 [Simic Guildmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Prodigal Sorcerer](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 2 [Mangara of Corondor](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMangara%5D+%5Bof%5D+%5BCorondor%5D) 2 [Giant Oyster](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BOyster%5D) 2 [Heidar, Rimewind Master](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeidar,%5D+%5BRimewind%5D+%5BMaster%5D) 2 [Pirate Ship](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPirate%5D+%5BShip%5D) 2 [Merieke Ri Berit](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerieke%5D+%5BRi%5D+%5BBerit%5D) 
-
-##### Artifact (6)
-
-4 [Magewright's Stone](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagewright%5D+%5BStone%5D) 2 [War Barge](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBarge%5D) 
-
-##### Enchantment (6)
-
-4 [Frozen Solid](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 2 [Sea's Claim](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BClaim%5D) 
-
-##### Land (24)
-
-12 [Snow-Covered Island](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 4 [Boreal Shelf](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BShelf%5D) 2 [Frost Marsh](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BMarsh%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Snow-Covered Plains](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 1 [Snow-Covered Swamp](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (2)
-
-2 [Mangara of Corondor](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMangara%5D+%5Bof%5D+%5BCorondor%5D) 
-
-##### Blue (24)
-
-4 [Rimewind Taskmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 2 [Thought Courier](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 2 [Merfolk Assassin](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BAssassin%5D) 4 [Prodigal Sorcerer](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 2 [Giant Oyster](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BOyster%5D) 2 [Heidar, Rimewind Master](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeidar,%5D+%5BRimewind%5D+%5BMaster%5D) 2 [Pirate Ship](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPirate%5D+%5BShip%5D) 4 [Frozen Solid](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 2 [Sea's Claim](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BClaim%5D) 
-
-##### Multi colored (4)
-
-2 [Simic Guildmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 2 [Merieke Ri Berit](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerieke%5D+%5BRi%5D+%5BBerit%5D) 
-
-##### Colorless (30)
-
-12 [Snow-Covered Island](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 4 [Boreal Shelf](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BShelf%5D) 2 [Frost Marsh](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BMarsh%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Snow-Covered Plains](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 1 [Snow-Covered Swamp](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D) 4 [Magewright's Stone](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagewright%5D+%5BStone%5D) 2 [War Barge](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBarge%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Sea's Claim](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BClaim%5D) 
-
-##### 2 (14)
-
-4 [Rimewind Taskmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 2 [Thought Courier](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 2 [Merfolk Assassin](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BAssassin%5D) 2 [Simic Guildmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Magewright's Stone](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagewright%5D+%5BStone%5D) 
-
-##### 3 (12)
-
-4 [Prodigal Sorcerer](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 2 [Mangara of Corondor](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMangara%5D+%5Bof%5D+%5BCorondor%5D) 2 [Merieke Ri Berit](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerieke%5D+%5BRi%5D+%5BBerit%5D) 4 [Frozen Solid](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 
-
-##### 4 (4)
-
-2 [Giant Oyster](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BOyster%5D) 2 [War Barge](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBarge%5D) 
-
-##### 5 (4)
-
-2 [Heidar, Rimewind Master](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeidar,%5D+%5BRimewind%5D+%5BMaster%5D) 2 [Pirate Ship](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPirate%5D+%5BShip%5D) 
-
-36 Cards 
-
-##### Common (38)
-
-12 [Snow-Covered Island](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Snow-Covered Plains](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 1 [Snow-Covered Swamp](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D) 4 [Rimewind Taskmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D) 2 [Merfolk Assassin](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BAssassin%5D) 2 [Giant Oyster](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BOyster%5D) 2 [Pirate Ship](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPirate%5D+%5BShip%5D) 2 [Merieke Ri Berit](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerieke%5D+%5BRi%5D+%5BBerit%5D) 4 [Frozen Solid](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 2 [War Barge](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBarge%5D) 2 [Sea's Claim](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BClaim%5D) 
-
-##### Uncommon (18)
-
-4 [Boreal Shelf](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BShelf%5D) 2 [Frost Marsh](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BMarsh%5D) 2 [Thought Courier](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 2 [Simic Guildmage](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Prodigal Sorcerer](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 4 [Magewright's Stone](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagewright%5D+%5BStone%5D) 
-
-##### Rare (4)
-
-2 [Mangara of Corondor](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMangara%5D+%5Bof%5D+%5BCorondor%5D) 2 [Heidar, Rimewind Master](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeidar,%5D+%5BRimewind%5D+%5BMaster%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-
-[Deal Another Hand](https://web.archive.org/web/20061004000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rimewind+Taskmage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Guildmage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sea%27s+Claim)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought+Courier)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Shelf";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Frost Marsh";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Snow-Covered Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rimewind Taskmage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Thought Courier";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Merfolk Assassin";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Simic Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Prodigal Sorcerer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Mangara of Corondor";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Oyster";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Heidar, Rimewind Master";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pirate Ship";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Merieke Ri Berit";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Frozen Solid";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Magewright's Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"War Barge";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sea's Claim";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="merfys_law__future_standard_legal">
+<h2>Merfy’s Law – Future Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimewind%5D+%5BTaskmage%5D">Rimewind Taskmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D">Thought Courier</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BAssassin%5D">Merfolk Assassin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D">Simic Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D">Prodigal Sorcerer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMangara%5D+%5Bof%5D+%5BCorondor%5D">Mangara of Corondor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BOyster%5D">Giant Oyster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeidar,%5D+%5BRimewind%5D+%5BMaster%5D">Heidar, Rimewind Master</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPirate%5D+%5BShip%5D">Pirate Ship</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerieke%5D+%5BRi%5D+%5BBerit%5D">Merieke Ri Berit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagewright%5D+%5BStone%5D">Magewright's Stone</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBarge%5D">War Barge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D">Frozen Solid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BClaim%5D">Sea's Claim</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D">Snow-Covered Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BShelf%5D">Boreal Shelf</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BMarsh%5D">Frost Marsh</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D">Snow-Covered Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D">Snow-Covered Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### I have seen the future ...
 
@@ -396,101 +256,54 @@ a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:
 
 The only solution to this problem is to reorder the turn sequence. Sounds pretty straightforward to me. Instead of alternating turns with your opponent, I think the best thing to do would be to take all of your turns consecutively. With, say, twenty turns in a row, a single Tim would be like a twenty-point [Fireball](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball). The only snag is that it's unlikely that you'll be able to take twenty straight turns. You'd be lucky if you took two straight turns. Some might even say that " one straight turn" is a contradiction in terms. Fortunately for me, a deckbuilder by the name of Nick Z. sent me the following message: " Ever since I saw [Walk the Aeons](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walk+the+Aeons) at my local *Time Spiral* prerelease, I've been trying to find a way to use it as a centerpiece in a deck. This morning I think I might have all at once figured it out."
 
-#### Tim Walk – Future Extended Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-4 [Llanowar Elves](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Azusa, Lost but Seeking](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 3 [Prodigal Sorcerer](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 2 [Drift of Phantasms](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 
-
-##### Sorcery (4)
-
-4 [Walk the Aeons](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalk%5D+%5Bthe%5D+%5BAeons%5D) 
-
-##### Instant (16)
-
-4 [Opt](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 4 [Counterspell](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Mana Leak](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Rune Snag](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 
-
-##### Artifact (3)
-
-3 [Crucible of Worlds](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrucible%5D+%5Bof%5D+%5BWorlds%5D) 
-
-##### Land (24)
-
-12 [Island](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Forest](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Breeding Pool](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 
-
-60 Cards 
-
-##### Blue (25)
-
-3 [Prodigal Sorcerer](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 2 [Drift of Phantasms](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 4 [Opt](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 4 [Counterspell](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Mana Leak](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Rune Snag](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 [Walk the Aeons](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalk%5D+%5Bthe%5D+%5BAeons%5D) 
-
-##### Green (8)
-
-4 [Llanowar Elves](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Azusa, Lost but Seeking](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 
-
-##### Colorless (27)
-
-12 [Island](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Forest](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Breeding Pool](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 3 [Crucible of Worlds](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrucible%5D+%5Bof%5D+%5BWorlds%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Llanowar Elves](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Opt](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 
-
-##### 2 (12)
-
-4 [Counterspell](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Mana Leak](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Rune Snag](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 
-
-##### 3 (12)
-
-4 [Azusa, Lost but Seeking](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 3 [Prodigal Sorcerer](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 2 [Drift of Phantasms](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 3 [Crucible of Worlds](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrucible%5D+%5Bof%5D+%5BWorlds%5D) 
-
-##### 6 (4)
-
-4 [Walk the Aeons](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalk%5D+%5Bthe%5D+%5BAeons%5D) 
-
-36 Cards 
-
-##### Common (34)
-
-12 [Island](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Forest](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Drift of Phantasms](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 4 [Mana Leak](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Rune Snag](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 
-
-##### Uncommon (11)
-
-3 [Prodigal Sorcerer](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 4 [Opt](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 4 [Counterspell](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-##### Rare (12)
-
-4 [Breeding Pool](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Azusa, Lost but Seeking](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 4 [Walk the Aeons](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalk%5D+%5Bthe%5D+%5BAeons%5D) 
-
-##### Mythic (3)
-
-3 [Crucible of Worlds](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrucible%5D+%5Bof%5D+%5BWorlds%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20061004000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rune+Snag)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Walk+the+Aeons)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prodigal+Sorcerer)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Azusa, Lost but Seeking";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Prodigal Sorcerer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Drift of Phantasms";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"Opt";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rune Snag";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crucible of Worlds";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Walk the Aeons";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="tim_walk__future_extended_legal">
+<h2>Tim Walk – Future Extended Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D">Azusa, Lost but Seeking</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D">Prodigal Sorcerer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D">Drift of Phantasms</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalk%5D+%5Bthe%5D+%5BAeons%5D">Walk the Aeons</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D">Opt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D">Rune Snag</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrucible%5D+%5Bof%5D+%5BWorlds%5D">Crucible of Worlds</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 [Walk the Aeons](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walk+the+Aeons) is a higher-priced version of [Time Walk](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) that can also be played with Buyback. Because the effect (taking an extra turn) is so powerful, the cost to buy the spell back is pretty steep. Under normal circumstances, if you sacrifice three Islands to buy back [Walk the Aeons](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walk+the+Aeons), there's a good chance that you won't have the mana to recast it on your extra turn. Even if you could replay it, chances are you will only be able to do so once, and in any case, you will eventually run out of Islands. That's where [Crucible of Worlds](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds) comes in. All those Islands will conveniently be in your graveyard, so you won't have to keep finding new ones to sacrifice. Still, you can only play one of these lands per turn. Since three is greater than one, you will quickly find yourself Islandless. That's where [Azusa, Lost but Seeking](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azusa%2C+Lost+but+Seeking) comes in. With Azusa on the table, you can play three lands per turn. Crucible lets you play those three lands directly from your graveyard. Buying back [Walk the Aeons](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walk+the+Aeons) puts three lands *into* your graveyard. I'm sensing that there's a loop here, one that allows you to play [Walk the Aeons](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walk+the+Aeons) every turn for the rest of eternity... or for aeons, whichever comes first. With all those extra turns, your [Prodigal Sorcerer](https://web.archive.org/web/20061004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer)s will be a-pinging at a steady pace. It'll take a while to win, but it's inevitable. Go Tim!
 

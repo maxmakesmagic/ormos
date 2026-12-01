@@ -105,99 +105,60 @@ Now, you'll still need a way to untap [Hell's Caretaker](https://web.archive.org
 
 [Corpse Connoisseur](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Connoisseur) serves as some cheap backup for [Buried Alive](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive). You can cast it to search for [Hell's Caretaker](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker), then block with it or sacrifice it to the Caretaker to get it in the graveyard. Using its unearth ability will allow you to go grab a [Sultai Emissary](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Emissary) and kick the combo off. Finally, I added in [Hero's Downfall](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) to help buy some time while you get things put together.
 
-#### Hell's Emissary
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150209000000/http://magic.wizards.com/en/decklist/deck-list-fa54ebc0b56950b91b7aa9ffb08c5e68?n=Hell%27s%20Emissary)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Hell's Caretaker](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hell]+[Caretaker]) 4 [Sultai Emissary](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sultai]+[Emissary]) 4 [Cadaver Imp](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cadaver]+[Imp]) 4 [Entomber Exarch](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomber]+[Exarch]) 4 [Corpse Connoisseur](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Corpse]+[Connoisseur]) 
-
-##### Sorcery (4)
-
-4 [Buried Alive](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 
-
-##### Instant (4)
-
-4 [Hero's Downfall](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### Artifact (4)
-
-4 [Thornbite Staff](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornbite]+[Staff]) 
-
-##### Enchantment (4)
-
-4 [Intruder Alarm](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Intruder]+[Alarm]) 
-
-##### Land (24)
-
-4 [Watery Grave](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Polluted Delta](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Drowned Catacomb](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 1 [Island](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 11 [Swamp](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### Blue (4)
-
-4 [Intruder Alarm](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Intruder]+[Alarm]) 
-
-##### Black (28)
-
-4 [Hell's Caretaker](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hell]+[Caretaker]) 4 [Sultai Emissary](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sultai]+[Emissary]) 4 [Buried Alive](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Cadaver Imp](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cadaver]+[Imp]) 4 [Entomber Exarch](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomber]+[Exarch]) 4 [Hero's Downfall](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Corpse Connoisseur](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Corpse]+[Connoisseur]) 
-
-##### Colorless (28)
-
-4 [Thornbite Staff](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornbite]+[Staff]) 4 [Watery Grave](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Polluted Delta](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Drowned Catacomb](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 1 [Island](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 11 [Swamp](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### 2 (8)
-
-4 [Sultai Emissary](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sultai]+[Emissary]) 4 [Thornbite Staff](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornbite]+[Staff]) 
-
-##### 3 (16)
-
-4 [Intruder Alarm](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Intruder]+[Alarm]) 4 [Buried Alive](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Cadaver Imp](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cadaver]+[Imp]) 4 [Hero's Downfall](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### 4 (8)
-
-4 [Hell's Caretaker](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hell]+[Caretaker]) 4 [Entomber Exarch](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomber]+[Exarch]) 
-
-##### 5 (4)
-
-4 [Corpse Connoisseur](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Corpse]+[Connoisseur]) 
-
-36 Cards 
-
-##### Common (20)
-
-4 [Sultai Emissary](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sultai]+[Emissary]) 4 [Cadaver Imp](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cadaver]+[Imp]) 1 [Island](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 11 [Swamp](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (16)
-
-4 [Thornbite Staff](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornbite]+[Staff]) 4 [Buried Alive](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Entomber Exarch](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomber]+[Exarch]) 4 [Corpse Connoisseur](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Corpse]+[Connoisseur]) 
-
-##### Rare (24)
-
-4 [Hell's Caretaker](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hell]+[Caretaker]) 4 [Intruder Alarm](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Intruder]+[Alarm]) 4 [Hero's Downfall](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Watery Grave](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Polluted Delta](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Drowned Catacomb](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hell%27s+Caretaker) 
-
-[Deal Another Hand](https://web.archive.org/web/20150209000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hell%27s+Caretaker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sultai+Emissary)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
+<section class="archive-deck" data-deck id="hells_emissary">
+<h2>Hell's Emissary</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hell]+[Caretaker]">Hell's Caretaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sultai]+[Emissary]">Sultai Emissary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cadaver]+[Imp]">Cadaver Imp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomber]+[Exarch]">Entomber Exarch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Corpse]+[Connoisseur]">Corpse Connoisseur</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]">Buried Alive</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornbite]+[Staff]">Thornbite Staff</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Intruder]+[Alarm]">Intruder Alarm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drowned]+[Catacomb]">Drowned Catacomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Mastery of the Complicated
 
@@ -237,111 +198,62 @@ To help put the combo together, I've included several ways to search your librar
 
 To help keep you alive long enough to put this unwieldy combo together, I've included a full play set of [Path to Exile](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) as well as two copies of [Banishing Light](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light). The latter can also be searched up with any of the enchantment Tutors in case of emergency.
 
-#### Unseenograft
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150209000000/http://magic.wizards.com/en/decklist/deck-list-6a050fa968248248033afa61531f8147?n=Unseenograft)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Skyshroud Elf](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skyshroud]+[Elf]) 4 [Farrelite Priest](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farrelite]+[Priest]) 
-
-##### Sorcery (8)
-
-4 [Idyllic Tutor](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Idyllic]+[Tutor]) 4 [Plea for Guidance](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plea]+[for]+[Guidance]) 
-
-##### Instant (8)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 4 [Path to Exile](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### Enchantment (14)
-
-4 [Mastery of the Unseen](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mastery]+[of]+[the]+[Unseen]) 4 [Mana Echoes](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Echoes]) 2 [Banishing Light](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 4 [Xenograft](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenograft]) 
-
-##### Land (24)
-
-2 [Temple Garden](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Sacred Foundry](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 1 [Stomping Ground](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Windswept Heath](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 1 [Mountain](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Plains](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Forest](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Hallowed Fountain](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 4 [Arid Mesa](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 1 [Island](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Flooded Strand](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 
-
-62 Cards 
-
-##### White (26)
-
-4 [Mastery of the Unseen](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mastery]+[of]+[the]+[Unseen]) 4 [Farrelite Priest](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farrelite]+[Priest]) 4 [Enlightened Tutor](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 4 [Idyllic Tutor](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Idyllic]+[Tutor]) 2 [Banishing Light](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 4 [Path to Exile](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 4 [Plea for Guidance](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plea]+[for]+[Guidance]) 
-
-##### Blue (4)
-
-4 [Xenograft](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenograft]) 
-
-##### Red (4)
-
-4 [Mana Echoes](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Echoes]) 
-
-##### Green (4)
-
-4 [Skyshroud Elf](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skyshroud]+[Elf]) 
-
-##### Colorless (24)
-
-2 [Temple Garden](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Sacred Foundry](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 1 [Stomping Ground](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Windswept Heath](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 1 [Mountain](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Plains](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Forest](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Hallowed Fountain](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 4 [Arid Mesa](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 1 [Island](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Flooded Strand](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 
-
-62 Cards 
-
-##### 1 (8)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 4 [Path to Exile](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### 2 (8)
-
-4 [Mastery of the Unseen](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mastery]+[of]+[the]+[Unseen]) 4 [Skyshroud Elf](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skyshroud]+[Elf]) 
-
-##### 3 (10)
-
-4 [Farrelite Priest](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farrelite]+[Priest]) 4 [Idyllic Tutor](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Idyllic]+[Tutor]) 2 [Banishing Light](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 
-
-##### 4 (4)
-
-4 [Mana Echoes](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Echoes]) 
-
-##### 5 (4)
-
-4 [Xenograft](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenograft]) 
-
-##### 6 (4)
-
-4 [Plea for Guidance](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plea]+[for]+[Guidance]) 
-
-38 Cards 
-
-##### Common (9)
-
-4 [Skyshroud Elf](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skyshroud]+[Elf]) 1 [Mountain](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Plains](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Forest](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Island](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-##### Uncommon (14)
-
-4 [Farrelite Priest](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farrelite]+[Priest]) 4 [Enlightened Tutor](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 2 [Banishing Light](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 4 [Path to Exile](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### Rare (39)
-
-4 [Mastery of the Unseen](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mastery]+[of]+[the]+[Unseen]) 4 [Mana Echoes](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Echoes]) 4 [Idyllic Tutor](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Idyllic]+[Tutor]) 4 [Plea for Guidance](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plea]+[for]+[Guidance]) 2 [Temple Garden](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Sacred Foundry](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 1 [Stomping Ground](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Windswept Heath](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Xenograft](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenograft]) 2 [Hallowed Fountain](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 4 [Arid Mesa](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 2 [Flooded Strand](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 
-
-62 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mastery+of+the+Unseen) 
-
-[Deal Another Hand](https://web.archive.org/web/20150209000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Farrelite+Priest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Idyllic+Tutor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arid+Mesa)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Echoes)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyshroud+Elf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Echoes)
+<section class="archive-deck" data-deck id="unseenograft">
+<h2>Unseenograft</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (62)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skyshroud]+[Elf]">Skyshroud Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farrelite]+[Priest]">Farrelite Priest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Idyllic]+[Tutor]">Idyllic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plea]+[for]+[Guidance]">Plea for Guidance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]">Enlightened Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]">Path to Exile</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mastery]+[of]+[the]+[Unseen]">Mastery of the Unseen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Echoes]">Mana Echoes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]">Banishing Light</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenograft]">Xenograft</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]">Hallowed Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]">Arid Mesa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 

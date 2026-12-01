@@ -84,109 +84,57 @@ The other obvious finisher is [Nihilith](https://web.archive.org/web/20070502000
 
  
 
-#### Boomstalker – Standard Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Korlash, Heir to Blackblade](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKorlash,%5D+%5BHeir%5D+%5Bto%5D+%5BBlackblade%5D) 1 [Nihilith](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilith%5D) 3 [Tombstalker](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstalker%5D) 
-
-##### Sorcery (15)
-
-4 [Bitter Ordeal](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBitter%5D+%5BOrdeal%5D) 3 [Boom // Bust](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoom%5D+%5B&%5D+%5BBust%5D) 4 [Damnation](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 4 [Rough // Tumble](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRough%5D+%5B&%5D+%5BTumble%5D) 
-
-##### Instant (4)
-
-4 [Darkblast](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 
-
-##### Artifact (9)
-
-2 [Darksteel Garrison](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BGarrison%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 3 [Rakdos Signet](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### Land (24)
-
-4 [Blood Crypt](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Kher Keep](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 2 [Mountain](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 13 [Swamp](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Black (20)
-
-4 [Korlash, Heir to Blackblade](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKorlash,%5D+%5BHeir%5D+%5Bto%5D+%5BBlackblade%5D) 1 [Nihilith](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilith%5D) 3 [Tombstalker](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstalker%5D) 4 [Bitter Ordeal](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBitter%5D+%5BOrdeal%5D) 4 [Damnation](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 4 [Darkblast](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 
-
-##### Red (7)
-
-3 [Boom // Bust](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoom%5D+%5B&%5D+%5BBust%5D) 4 [Rough // Tumble](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRough%5D+%5B&%5D+%5BTumble%5D) 
-
-##### Colorless (33)
-
-4 [Blood Crypt](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 2 [Darksteel Garrison](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BGarrison%5D) 1 [Kher Keep](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 2 [Mountain](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 13 [Swamp](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 3 [Rakdos Signet](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Darkblast](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 
-
-##### 2 (12)
-
-2 [Darksteel Garrison](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BGarrison%5D) 3 [Boom // Bust](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoom%5D+%5B&%5D+%5BBust%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 3 [Rakdos Signet](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### 3 (4)
-
-4 [Bitter Ordeal](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBitter%5D+%5BOrdeal%5D) 
-
-##### 4 (8)
-
-4 [Korlash, Heir to Blackblade](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKorlash,%5D+%5BHeir%5D+%5Bto%5D+%5BBlackblade%5D) 4 [Damnation](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-##### 6 (5)
-
-1 [Nihilith](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilith%5D) 4 [Rough // Tumble](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRough%5D+%5B&%5D+%5BTumble%5D) 
-
-##### 8 (3)
-
-3 [Tombstalker](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstalker%5D) 
-
-36 Cards 
-
-##### Common (19)
-
-2 [Mountain](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 13 [Swamp](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-##### Uncommon (15)
-
-4 [Coldsteel Heart](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 4 [Darkblast](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 3 [Rakdos Signet](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 4 [Rough // Tumble](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRough%5D+%5B&%5D+%5BTumble%5D) 
-
-##### Rare (22)
-
-4 [Blood Crypt](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 2 [Darksteel Garrison](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BGarrison%5D) 1 [Kher Keep](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 4 [Korlash, Heir to Blackblade](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKorlash,%5D+%5BHeir%5D+%5Bto%5D+%5BBlackblade%5D) 1 [Nihilith](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilith%5D) 3 [Tombstalker](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstalker%5D) 4 [Bitter Ordeal](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBitter%5D+%5BOrdeal%5D) 3 [Boom // Bust](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoom%5D+%5B&%5D+%5BBust%5D) 
-
-##### Mythic (4)
-
-4 [Damnation](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
-
-[Deal Another Hand](https://web.archive.org/web/20070502000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Signet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Signet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rough+%2F%2F+Tumble)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coldsteel+Heart)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Darksteel Garrison";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Kher Keep";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Korlash, Heir to Blackblade";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Nihilith";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tombstalker";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Bitter Ordeal";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boom // Bust";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Coldsteel Heart";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Damnation";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Darkblast";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rakdos Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rough // Tumble";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="boomstalker__standard_legal">
+<h2>Boomstalker – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKorlash,%5D+%5BHeir%5D+%5Bto%5D+%5BBlackblade%5D">Korlash, Heir to Blackblade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilith%5D">Nihilith</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstalker%5D">Tombstalker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBitter%5D+%5BOrdeal%5D">Bitter Ordeal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoom%5D+%5B&amp;%5D+%5BBust%5D">Boom // Bust</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D">Damnation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRough%5D+%5B&amp;%5D+%5BTumble%5D">Rough // Tumble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D">Darkblast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BGarrison%5D">Darksteel Garrison</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D">Coldsteel Heart</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D">Rakdos Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D">Kher Keep</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Censors Have Detected an Object Ahead, Captain
 
@@ -206,97 +154,51 @@ While Oriss is good times, all of the other timeshifted Legends like to be Harve
 
  
 
-#### Weird Chant - Legacy Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Aven Mindcensor](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BMindcensor%5D) 4 [Baru, Fist of Krosa](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaru,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 4 [Eternal Witness](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 2 [Genesis](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 4 [Oriss, Samite Guardian](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOriss,%5D+%5BSamite%5D+%5BGuardian%5D) 3 [Sakura-Tribe Elder](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Veteran Explorer](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BExplorer%5D) 1 [Wild Mongrel](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 
-
-##### Sorcery (7)
-
-4 [New Frontiers](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BFrontiers%5D) 3 [Weird Harvest](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeird%5D+%5BHarvest%5D) 
-
-##### Instant (4)
-
-4 [Eladamri's Call](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 
-
-##### Land (23)
-
-14 [Forest](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Ghost Quarter](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 6 [Plains](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Aven Mindcensor](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BMindcensor%5D) 4 [Oriss, Samite Guardian](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOriss,%5D+%5BSamite%5D+%5BGuardian%5D) 
-
-##### Green (25)
-
-4 [Baru, Fist of Krosa](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaru,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 4 [Eternal Witness](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 2 [Genesis](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 3 [Sakura-Tribe Elder](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Veteran Explorer](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BExplorer%5D) 1 [Wild Mongrel](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 4 [New Frontiers](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BFrontiers%5D) 3 [Weird Harvest](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeird%5D+%5BHarvest%5D) 
-
-##### Multi colored (4)
-
-4 [Eladamri's Call](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 
-
-##### Colorless (23)
-
-14 [Forest](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Ghost Quarter](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 6 [Plains](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Veteran Explorer](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BExplorer%5D) 4 [New Frontiers](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BFrontiers%5D) 
-
-##### 2 (11)
-
-3 [Sakura-Tribe Elder](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Wild Mongrel](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 4 [Eladamri's Call](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 3 [Weird Harvest](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeird%5D+%5BHarvest%5D) 
-
-##### 3 (12)
-
-4 [Aven Mindcensor](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BMindcensor%5D) 4 [Eternal Witness](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Oriss, Samite Guardian](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOriss,%5D+%5BSamite%5D+%5BGuardian%5D) 
-
-##### 5 (6)
-
-4 [Baru, Fist of Krosa](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaru,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 2 [Genesis](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 
-
-37 Cards 
-
-##### Common (24)
-
-14 [Forest](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Plains](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Sakura-Tribe Elder](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Wild Mongrel](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 
-
-##### Uncommon (10)
-
-2 [Ghost Quarter](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 4 [Eternal Witness](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Veteran Explorer](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BExplorer%5D) 
-
-##### Rare (26)
-
-1 [Miren, the Moaning Well](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 4 [Aven Mindcensor](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BMindcensor%5D) 4 [Baru, Fist of Krosa](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaru,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 2 [Genesis](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 4 [Oriss, Samite Guardian](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOriss,%5D+%5BSamite%5D+%5BGuardian%5D) 4 [Eladamri's Call](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 4 [New Frontiers](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BFrontiers%5D) 3 [Weird Harvest](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeird%5D+%5BHarvest%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070502000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Weird+Harvest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=New+Frontiers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=New+Frontiers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Weird+Harvest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ghost Quarter";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Miren, the Moaning Well";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aven Mindcensor";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Baru, Fist of Krosa";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eternal Witness";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Genesis";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Oriss, Samite Guardian";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Veteran Explorer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wild Mongrel";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eladamri's Call";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"New Frontiers";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Weird Harvest";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="weird_chant_-_legacy_legal">
+<h2>Weird Chant - Legacy Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BMindcensor%5D">Aven Mindcensor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaru,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D">Baru, Fist of Krosa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D">Genesis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOriss,%5D+%5BSamite%5D+%5BGuardian%5D">Oriss, Samite Guardian</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BExplorer%5D">Veteran Explorer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D">Wild Mongrel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BFrontiers%5D">New Frontiers</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeird%5D+%5BHarvest%5D">Weird Harvest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D">Eladamri's Call</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D">Ghost Quarter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D">Miren, the Moaning Well</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Other cards that go well with the Mindcensor include [Oath of Lieges](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Lieges) and Natural Balance. Since *Future Sight* has been referred to as an Un-set due to its wackiness-density, I feel like I should mention the most hilarious [Aven Mindcensor](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor) combo: [Aven Mindcensor](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor) + *Unglued*'s Incoming!! Getting up to four free permanents has never seemed so pathetic.
 
@@ -312,101 +214,52 @@ We want to keep everything as green as possible, so I turned to the Druids, led 
 
  
 
-#### Not Easy Being GGG – Legacy Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (31)
-
-3 [Ageless Entity](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgeless%5D+%5BEntity%5D) 1 [Allosaurus Rider](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllosaurus%5D+%5BRider%5D) 4 [Baru, Fist of Krosa](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaru,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 1 [Chlorophant](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChlorophant%5D) 4 [Diligent Farmhand](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiligent%5D+%5BFarmhand%5D) 1 [Genesis](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 1 [Krosan Beast](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BBeast%5D) 1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Rushwood Elemental](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushwood%5D+%5BElemental%5D) 3 [Seton, Krosan Protector](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton,%5D+%5BKrosan%5D+%5BProtector%5D) 4 [Werebear](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Yavimaya Elder](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 
-
-##### Sorcery (3)
-
-3 [Phosphorescent Feast](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhosphorescent%5D+%5BFeast%5D) 
-
-##### Enchantment (2)
-
-2 [Wild Pair](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BPair%5D) 
-
-##### Land (24)
-
-4 [Dryad Arbor](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BArbor%5D) 20 [Forest](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (40)
-
-4 [Dryad Arbor](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BArbor%5D) 3 [Ageless Entity](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgeless%5D+%5BEntity%5D) 1 [Allosaurus Rider](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllosaurus%5D+%5BRider%5D) 4 [Baru, Fist of Krosa](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaru,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 1 [Chlorophant](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChlorophant%5D) 4 [Diligent Farmhand](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiligent%5D+%5BFarmhand%5D) 1 [Genesis](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 1 [Krosan Beast](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BBeast%5D) 1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Rushwood Elemental](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushwood%5D+%5BElemental%5D) 3 [Seton, Krosan Protector](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton,%5D+%5BKrosan%5D+%5BProtector%5D) 4 [Werebear](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Yavimaya Elder](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 3 [Phosphorescent Feast](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhosphorescent%5D+%5BFeast%5D) 2 [Wild Pair](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BPair%5D) 
-
-##### Colorless (20)
-
-20 [Forest](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Diligent Farmhand](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiligent%5D+%5BFarmhand%5D) 
-
-##### 2 (5)
-
-1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Werebear](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 
-
-##### 3 (8)
-
-1 [Chlorophant](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChlorophant%5D) 3 [Seton, Krosan Protector](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton,%5D+%5BKrosan%5D+%5BProtector%5D) 4 [Yavimaya Elder](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 
-
-##### 4 (1)
-
-1 [Krosan Beast](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BBeast%5D) 
-
-##### 5 (15)
-
-3 [Ageless Entity](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgeless%5D+%5BEntity%5D) 4 [Baru, Fist of Krosa](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaru,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 1 [Genesis](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 4 [Rushwood Elemental](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushwood%5D+%5BElemental%5D) 3 [Phosphorescent Feast](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhosphorescent%5D+%5BFeast%5D) 
-
-##### 6 (2)
-
-2 [Wild Pair](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BPair%5D) 
-
-##### 7 (1)
-
-1 [Allosaurus Rider](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllosaurus%5D+%5BRider%5D) 
-
-36 Cards 
-
-##### Common (32)
-
-20 [Forest](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Diligent Farmhand](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiligent%5D+%5BFarmhand%5D) 4 [Werebear](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Yavimaya Elder](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 
-
-##### Uncommon (3)
-
-3 [Phosphorescent Feast](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhosphorescent%5D+%5BFeast%5D) 
-
-##### Rare (25)
-
-4 [Dryad Arbor](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BArbor%5D) 3 [Ageless Entity](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgeless%5D+%5BEntity%5D) 1 [Allosaurus Rider](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllosaurus%5D+%5BRider%5D) 4 [Baru, Fist of Krosa](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaru,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D) 1 [Chlorophant](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChlorophant%5D) 1 [Genesis](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 1 [Krosan Beast](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BBeast%5D) 1 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Rushwood Elemental](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushwood%5D+%5BElemental%5D) 3 [Seton, Krosan Protector](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton,%5D+%5BKrosan%5D+%5BProtector%5D) 2 [Wild Pair](https://web.archive.org/web/20070502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BPair%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dryad+Arbor)
-
-[Deal Another Hand](https://web.archive.org/web/20070502000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Werebear)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chlorophant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dryad Arbor";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ageless Entity";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Allosaurus Rider";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Baru, Fist of Krosa";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Chlorophant";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Diligent Farmhand";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Genesis";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Krosan Beast";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Rofellos, Llanowar Emissary";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rushwood Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Seton, Krosan Protector";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Werebear";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Phosphorescent Feast";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wild Pair";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="not_easy_being_ggg__legacy_legal">
+<h2>Not Easy Being GGG – Legacy Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgeless%5D+%5BEntity%5D">Ageless Entity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllosaurus%5D+%5BRider%5D">Allosaurus Rider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaru,%5D+%5BFist%5D+%5Bof%5D+%5BKrosa%5D">Baru, Fist of Krosa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChlorophant%5D">Chlorophant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiligent%5D+%5BFarmhand%5D">Diligent Farmhand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D">Genesis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BBeast%5D">Krosan Beast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D">Rofellos, Llanowar Emissary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushwood%5D+%5BElemental%5D">Rushwood Elemental</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton,%5D+%5BKrosan%5D+%5BProtector%5D">Seton, Krosan Protector</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D">Werebear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D">Yavimaya Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhosphorescent%5D+%5BFeast%5D">Phosphorescent Feast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BPair%5D">Wild Pair</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BArbor%5D">Dryad Arbor</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until next time, watch out for those red herrings!
 

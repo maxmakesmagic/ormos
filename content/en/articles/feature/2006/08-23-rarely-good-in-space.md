@@ -86,89 +86,50 @@ Haakon does his best work when he wakes up on the right side of the grumper, so 
 
 Each time I reanimate Haakon, or one of his freshly be-knighted minions, I like to say, “Wise fwom your gwaves!” as a tribute to the Sega Genesis&gt; “Classic,” *Altered Beast*. This is an incredibly fun thing to do, although your opponent might find it a touch annoying when you say it thirty-five times in the middle of your “infinite” loop.
 
-#### Dead of Knight – Extended Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Ornithopter](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 3 [Nantuko Husk](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Haakon, Stromgald Scourge](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 1 [Filth](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilth%5D) 
-
-##### Sorcery (14)
-
-4 [Buried Alive](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 4 [Night's Whisper](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Consume Spirit](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 2 [Last Rites](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BRites%5D) 
-
-##### Artifact (7)
-
-4 [Ashes of the Fallen](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshes%5D+%5Bof%5D+%5Bthe%5D+%5BFallen%5D) 3 [Phyrexian Altar](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 
-
-##### Land (23)
-
-20 [Swamp](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Cabal Coffers](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 
-
-60 Cards 
-
-##### Black (26)
-
-4 [Stromgald Crusader](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 3 [Nantuko Husk](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Haakon, Stromgald Scourge](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 1 [Filth](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilth%5D) 4 [Buried Alive](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 4 [Night's Whisper](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Consume Spirit](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 2 [Last Rites](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BRites%5D) 
-
-##### Colorless (34)
-
-20 [Swamp](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Cabal Coffers](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 4 [Ornithopter](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 4 [Ashes of the Fallen](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshes%5D+%5Bof%5D+%5Bthe%5D+%5BFallen%5D) 3 [Phyrexian Altar](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 
-
-60 Cards 
-
-##### 2 (16)
-
-4 [Stromgald Crusader](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 4 [Ashes of the Fallen](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshes%5D+%5Bof%5D+%5Bthe%5D+%5BFallen%5D) 4 [Night's Whisper](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Consume Spirit](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 
-
-##### 3 (16)
-
-3 [Nantuko Husk](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Haakon, Stromgald Scourge](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 4 [Buried Alive](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 3 [Phyrexian Altar](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 2 [Last Rites](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BRites%5D) 
-
-##### 4 (1)
-
-1 [Filth](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilth%5D) 
-
-33 Cards 
-
-##### Common (29)
-
-20 [Swamp](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Nantuko Husk](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Night's Whisper](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 2 [Last Rites](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BRites%5D) 
-
-##### Uncommon (17)
-
-4 [Ornithopter](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 1 [Filth](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilth%5D) 4 [Buried Alive](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 4 [Consume Spirit](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 
-
-##### Rare (12)
-
-1 [Miren, the Moaning Well](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 4 [Haakon, Stromgald Scourge](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D) 4 [Ashes of the Fallen](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshes%5D+%5Bof%5D+%5Bthe%5D+%5BFallen%5D) 3 [Phyrexian Altar](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 
-
-##### Mythic (2)
-
-2 [Cabal Coffers](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20060823000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Last+Rites)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Buried+Alive)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consume+Spirit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Haakon%2C+Stromgald+Scourge)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Coffers";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Miren, the Moaning Well";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ornithopter";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Stromgald Crusader";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nantuko Husk";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Haakon, Stromgald Scourge";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Filth";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ashes of the Fallen";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Buried Alive";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Consume Spirit";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Altar";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Last Rites";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dead_of_knight__extended_legal">
+<h2>Dead of Knight – Extended Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D">Ornithopter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D">Stromgald Crusader</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D">Nantuko Husk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaakon,%5D+%5BStromgald%5D+%5BScourge%5D">Haakon, Stromgald Scourge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilth%5D">Filth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D">Buried Alive</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D">Night's Whisper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D">Consume Spirit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BRites%5D">Last Rites</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshes%5D+%5Bof%5D+%5Bthe%5D+%5BFallen%5D">Ashes of the Fallen</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D">Phyrexian Altar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D">Miren, the Moaning Well</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 As always, this is just one possible way to build the deck. It's a little less dependent on [Ashes of the Fallen](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashes+of+the+Fallen) than a purer combo version. If need be, the deck like a cross between a watered-down aggro deck and a watered-down control deck. Haakon and [Stromgald Crusader](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stromgald+Crusader) will ensure that you don't run out of threats, even if your opponent destroys your Ashes, and you can always just send a huge [Cabal Coffers](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Coffers)-fueled [Consume Spirit](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit) to the dome if the game goes long enough.
 
@@ -196,97 +157,53 @@ Sweet!
 
 The creature suite is almost identical to Geo's version, but I changed the rest of the deck significantly. You really want to play [Sheltering Ancient](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sheltering+Ancient), so to help make sure that you get one, I included a full set of [Muddle the Mixture](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muddle+the+Mixture)s. You can either Transmute for an Ancient early, or protect it from removal late. Just in case your [Cytoplast Manipulator](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cytoplast+Manipulator)s are busy manipulating cytoplast somewhere other than on your playmat, you can use [Frozen Solid](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frozen+Solid), [Mystic Restraints](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Restraints), and [Freed from the Real](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Freed+from+the+Real) to prevent the creatures you'll be enhancing with [Sheltering Ancient](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sheltering+Ancient) from getting out of hand. [Freed from the Real](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Freed+from+the+Real) can be used as a sort of [Pacifism](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)-with-an-upkeep, but you can also suit up your [Cytoplast Manipulator](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cytoplast+Manipulator) and start to steal more than one creature per turn. [Plaxcaster Frogling](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plaxcaster+Frogling) does what any good frog should do, and protects your counter-laden creatures from opposing spot removal.
 
-#### Let it Tree – Standard Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Simic Initiate](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BInitiate%5D) 4 [Simic Guildmage](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Coiling Oracle](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 4 [Sheltering Ancient](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltering%5D+%5BAncient%5D) 4 [Plaxcaster Frogling](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxcaster%5D+%5BFrogling%5D) 4 [Cytoplast Manipulator](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 
-
-##### Instant (4)
-
-4 [Muddle the Mixture](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 
-
-##### Enchantment (10)
-
-4 [Frozen Solid](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 2 [Freed from the Real](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFreed%5D+%5Bfrom%5D+%5Bthe%5D+%5BReal%5D) 2 [Mystic Restraints](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRestraints%5D) 2 [Moldervine Cloak](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### Land (22)
-
-4 [Island](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Forest](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Breeding Pool](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Simic Growth Chamber](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Forbidden Orchard](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BOrchard%5D) 
-
-60 Cards 
-
-##### Blue (16)
-
-4 [Cytoplast Manipulator](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 4 [Muddle the Mixture](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 4 [Frozen Solid](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 2 [Freed from the Real](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFreed%5D+%5Bfrom%5D+%5Bthe%5D+%5BReal%5D) 2 [Mystic Restraints](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRestraints%5D) 
-
-##### Green (10)
-
-4 [Simic Initiate](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BInitiate%5D) 4 [Sheltering Ancient](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltering%5D+%5BAncient%5D) 2 [Moldervine Cloak](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### Multi colored (12)
-
-4 [Simic Guildmage](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Coiling Oracle](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 4 [Plaxcaster Frogling](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxcaster%5D+%5BFrogling%5D) 
-
-##### Colorless (22)
-
-4 [Island](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Forest](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Breeding Pool](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Simic Growth Chamber](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Forbidden Orchard](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BOrchard%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Simic Initiate](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BInitiate%5D) 
-
-##### 2 (16)
-
-4 [Simic Guildmage](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Coiling Oracle](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 4 [Sheltering Ancient](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltering%5D+%5BAncient%5D) 4 [Muddle the Mixture](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 
-
-##### 3 (12)
-
-4 [Plaxcaster Frogling](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxcaster%5D+%5BFrogling%5D) 4 [Frozen Solid](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 2 [Freed from the Real](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFreed%5D+%5Bfrom%5D+%5Bthe%5D+%5BReal%5D) 2 [Moldervine Cloak](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### 4 (6)
-
-4 [Cytoplast Manipulator](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 2 [Mystic Restraints](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRestraints%5D) 
-
-38 Cards 
-
-##### Common (26)
-
-4 [Island](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Forest](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Simic Initiate](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BInitiate%5D) 4 [Coiling Oracle](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D) 4 [Muddle the Mixture](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D) 4 [Frozen Solid](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 2 [Mystic Restraints](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRestraints%5D) 2 [Moldervine Cloak](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### Uncommon (18)
-
-4 [Simic Growth Chamber](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Simic Guildmage](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D) 4 [Sheltering Ancient](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltering%5D+%5BAncient%5D) 4 [Plaxcaster Frogling](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxcaster%5D+%5BFrogling%5D) 2 [Freed from the Real](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFreed%5D+%5Bfrom%5D+%5Bthe%5D+%5BReal%5D) 
-
-##### Rare (16)
-
-4 [Yavimaya Coast](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Breeding Pool](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Forbidden Orchard](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BOrchard%5D) 4 [Cytoplast Manipulator](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20060823000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Growth+Chamber)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sheltering+Ancient)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coiling+Oracle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Guildmage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frozen+Solid)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Coast";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Simic Growth Chamber";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Forbidden Orchard";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Simic Initiate";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Simic Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Coiling Oracle";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sheltering Ancient";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Plaxcaster Frogling";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Cytoplast Manipulator";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Muddle the Mixture";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Frozen Solid";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Freed from the Real";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mystic Restraints";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Moldervine Cloak";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="let_it_tree__standard_legal">
+<h2>Let it Tree – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BInitiate%5D">Simic Initiate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildmage%5D">Simic Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoiling%5D+%5BOracle%5D">Coiling Oracle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltering%5D+%5BAncient%5D">Sheltering Ancient</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxcaster%5D+%5BFrogling%5D">Plaxcaster Frogling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D">Cytoplast Manipulator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuddle%5D+%5Bthe%5D+%5BMixture%5D">Muddle the Mixture</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D">Frozen Solid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFreed%5D+%5Bfrom%5D+%5Bthe%5D+%5BReal%5D">Freed from the Real</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRestraints%5D">Mystic Restraints</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D">Moldervine Cloak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D">Simic Growth Chamber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BOrchard%5D">Forbidden Orchard</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Primal Surge
 
@@ -296,105 +213,62 @@ One of the neat things about *Coldsnap* is that it was designed with Limited in 
 
 A few weeks ago, I paired [Surging Sentinels](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Sentinels) with the library-stacking [Congregation at Dawn](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregation+at+Dawn), which made the odds of hitting more Sentinels with your Ripples a little more likely (say, 100% likely). Believe it or not, Ripley, you can actually pull off a very similar trick with the other Surging cards. How? I'm looking at you, [Insidious Dreams](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insidious+Dreams) from *Torment*. Like a super-powered [Vampiric Tutor](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor), you can, for example, put all of your [Surging Flame](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Flame)s on top of your library. All it will cost you is your hand. To lessen the severity of this, I've turned to another set of would-be “Collect Me's”, the Bursts from *Odyssey*. [Flame Burst](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Burst) and [Aether Burst](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Burst) join *Coldsnap*'s [Rune Snag](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune+Snag) to form a trio of controllish spells that, like Haakon, don't really mind being in the graveyard. That just means that the next one that comes along will be even better! To replenish your hand, [Deep Analysis](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) seemed ideal, since it also works well, almost twice as well, in your graveyard. [Reito Lantern](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reito+Lantern), meanwhile, allows you to restock your library with your Surging spells, which means that you can pull off the [Insidious Dreams](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insidious+Dreams) trick multiple times in a single game. [Garza Zol, Plague Queen](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garza+Zol%2C+Plague+Queen) is a fine finisher and fits the colour scheme, but mostly I used her because she's new. If you give this deck a whirl, feel free to swap her out for some other creature, like [Crosis, the Purger](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crosis%2C+the+Purger) or even [Cognivore](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cognivore).
 
-#### Surge Protector – Extended Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (3)
-
-3 [Garza Zol, Plague Queen](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarza%5D+%5BZol,%5D+%5BPlague%5D+%5BQueen%5D) 
-
-##### Sorcery (8)
-
-4 [Surging Dementia](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurging%5D+%5BDementia%5D) 4 [Deep Analysis](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 
-
-##### Instant (16)
-
-4 [Rune Snag](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 [Flame Burst](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BBurst%5D) 4 [Surging Flame](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurging%5D+%5BFlame%5D) 4 [Insidious Dreams](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 
-
-##### Artifact (1)
-
-1 [Reito Lantern](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReito%5D+%5BLantern%5D) 
-
-##### Land (24)
-
-5 [Swamp](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 6 [Mountain](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Island](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Dimir Aqueduct](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 2 [Rakdos Carnarium](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 2 [Izzet Boilerworks](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 
-
-##### Other (8)
-
-4 Aether Burst 4 Surging Aether 
-
-60 Cards 
-
-##### Blue (8)
-
-4 [Rune Snag](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 [Deep Analysis](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 
-
-##### Black (8)
-
-4 [Surging Dementia](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurging%5D+%5BDementia%5D) 4 [Insidious Dreams](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 
-
-##### Red (8)
-
-4 [Flame Burst](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BBurst%5D) 4 [Surging Flame](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurging%5D+%5BFlame%5D) 
-
-##### Multi colored (3)
-
-3 [Garza Zol, Plague Queen](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarza%5D+%5BZol,%5D+%5BPlague%5D+%5BQueen%5D) 
-
-##### Colorless (33)
-
-5 [Swamp](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 6 [Mountain](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Island](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Dimir Aqueduct](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 2 [Rakdos Carnarium](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 2 [Izzet Boilerworks](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 4 Aether Burst 4 Surging Aether 1 [Reito Lantern](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReito%5D+%5BLantern%5D) 
-
-60 Cards 
-
-##### 2 (17)
-
-4 [Rune Snag](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 [Flame Burst](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BBurst%5D) 4 [Surging Dementia](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurging%5D+%5BDementia%5D) 4 [Surging Flame](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurging%5D+%5BFlame%5D) 1 [Reito Lantern](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReito%5D+%5BLantern%5D) 
-
-##### 4 (8)
-
-4 [Insidious Dreams](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 4 [Deep Analysis](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 
-
-##### 7 (3)
-
-3 [Garza Zol, Plague Queen](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarza%5D+%5BZol,%5D+%5BPlague%5D+%5BQueen%5D) 
-
-28 Cards 
-
-##### Common (47)
-
-5 [Swamp](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 6 [Mountain](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Island](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Rakdos Carnarium](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 4 [Rune Snag](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 Aether Burst 4 [Flame Burst](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BBurst%5D) 4 [Surging Dementia](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurging%5D+%5BDementia%5D) 4 [Surging Flame](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurging%5D+%5BFlame%5D) 4 Surging Aether 4 [Deep Analysis](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 
-
-##### Uncommon (6)
-
-3 [Dimir Aqueduct](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 2 [Izzet Boilerworks](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 1 [Reito Lantern](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReito%5D+%5BLantern%5D) 
-
-##### Rare (7)
-
-3 [Garza Zol, Plague Queen](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarza%5D+%5BZol,%5D+%5BPlague%5D+%5BQueen%5D) 4 [Insidious Dreams](https://web.archive.org/web/20060823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20060823000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rune+Snag)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garza+Zol%2C+Plague+Queen)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flame+Burst)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deep+Analysis)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Surging+Dementia)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deep+Analysis)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dimir Aqueduct";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Carnarium";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Izzet Boilerworks";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Garza Zol, Plague Queen";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rune Snag";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Flame Burst";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Surging Dementia";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Surging Flame";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Insidious Dreams";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Deep Analysis";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Reito Lantern";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="surge_protector__extended_legal">
+<h2>Surge Protector – Extended Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarza%5D+%5BZol,%5D+%5BPlague%5D+%5BQueen%5D">Garza Zol, Plague Queen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurging%5D+%5BDementia%5D">Surging Dementia</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D">Deep Analysis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D">Rune Snag</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BBurst%5D">Flame Burst</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurging%5D+%5BFlame%5D">Surging Flame</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D">Insidious Dreams</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReito%5D+%5BLantern%5D">Reito Lantern</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D">Izzet Boilerworks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Burst">Aether Burst</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surging+Aether">Surging Aether</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until next time, have fun collecting!
 

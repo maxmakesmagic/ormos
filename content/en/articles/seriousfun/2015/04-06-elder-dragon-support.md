@@ -195,123 +195,76 @@ The deck is very fragile, since you are often left with nothing to do and no rea
 
 My updated version of the deck includes a few new goodies!
 
-#### Dragonstorm
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150406000000/http://magic.wizards.com/en/decklist/deck-list-3b4c2ab16fccbeae6415dca68d62b027?n=Dragonstorm)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Liliana Vess](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[Vess]) 
-
-##### Creature (17)
-
-1 [Karrthus, Tyrant of Jund](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karrthus,]+[Tyrant]+[of]+[Jund]) 1 [Dragonlord Atarka](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Atarka]) 1 [Atarka, World Render](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Atarka,]+[World]+[Render]) 1 [Boltwing Marauder](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boltwing]+[Marauder]) 1 [Darigaaz, the Igniter](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darigaaz,]+[the]+[Igniter]) 1 [Ancient Hellkite](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Hellkite]) 1 [Dragonlord Kolaghan](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Kolaghan]) 1 [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kolaghan,]+[the]+[Storm]+[Fury]) 1 [Broodmate Dragon](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Broodmate]+[Dragon]) 3 [Soulbright Flamekin](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulbright]+[Flamekin]) 1 [Wild Cantor](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Cantor]) 1 [Jungle Troll](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jungle]+[Troll]) 1 [Nezumi Graverobber](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 2 [Dragon Whelp](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Whelp]) 
-
-##### Sorcery (4)
-
-4 [Dragonstorm](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonstorm]) 
-
-##### Instant (17)
-
-3 [Dark Ritual](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 3 [Seething Song](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seething]+[Song]) 3 [Desperate Ritual](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desperate]+[Ritual]) 2 [Manamorphose](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]) 2 [Terminate](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terminate]) 1 [Wrecking Ball](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wrecking]+[Ball]) 3 [Destructive Revelry](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 
-
-##### Artifact (1)
-
-1 [Obelisk of Jund](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Obelisk]+[of]+[Jund]) 
-
-##### Land (20)
-
-2 [Blood Crypt](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Stomping Ground](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Savage Lands](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Lands]) 4 [Temple of Malice](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malice]) 4 [Geothermal Crevice](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geothermal]+[Crevice]) 4 [Vivid Crag](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vivid]+[Crag]) 
-
-60 Cards 
-
-##### Black (5)
-
-3 [Dark Ritual](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 1 [Nezumi Graverobber](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 1 [Liliana Vess](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[Vess]) 
-
-##### Red (16)
-
-4 [Dragonstorm](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonstorm]) 1 [Ancient Hellkite](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Hellkite]) 3 [Seething Song](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seething]+[Song]) 3 [Desperate Ritual](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desperate]+[Ritual]) 3 [Soulbright Flamekin](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulbright]+[Flamekin]) 2 [Dragon Whelp](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Whelp]) 
-
-##### Multi colored (18)
-
-1 [Karrthus, Tyrant of Jund](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karrthus,]+[Tyrant]+[of]+[Jund]) 1 [Dragonlord Atarka](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Atarka]) 1 [Atarka, World Render](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Atarka,]+[World]+[Render]) 1 [Boltwing Marauder](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boltwing]+[Marauder]) 1 [Darigaaz, the Igniter](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darigaaz,]+[the]+[Igniter]) 1 [Dragonlord Kolaghan](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Kolaghan]) 1 [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kolaghan,]+[the]+[Storm]+[Fury]) 1 [Broodmate Dragon](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Broodmate]+[Dragon]) 2 [Manamorphose](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]) 1 [Wild Cantor](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Cantor]) 1 [Jungle Troll](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jungle]+[Troll]) 2 [Terminate](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terminate]) 1 [Wrecking Ball](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wrecking]+[Ball]) 3 [Destructive Revelry](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 
-
-##### Colorless (21)
-
-1 [Obelisk of Jund](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Obelisk]+[of]+[Jund]) 2 [Blood Crypt](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Stomping Ground](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Savage Lands](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Lands]) 4 [Temple of Malice](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malice]) 4 [Geothermal Crevice](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geothermal]+[Crevice]) 4 [Vivid Crag](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vivid]+[Crag]) 
-
-60 Cards 
-
-##### 1 (4)
-
-3 [Dark Ritual](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 1 [Wild Cantor](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Cantor]) 
-
-##### 2 (14)
-
-3 [Desperate Ritual](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desperate]+[Ritual]) 2 [Manamorphose](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]) 3 [Soulbright Flamekin](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulbright]+[Flamekin]) 1 [Nezumi Graverobber](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 2 [Terminate](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terminate]) 3 [Destructive Revelry](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 
-
-##### 3 (5)
-
-3 [Seething Song](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seething]+[Song]) 1 [Jungle Troll](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jungle]+[Troll]) 1 [Obelisk of Jund](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Obelisk]+[of]+[Jund]) 
-
-##### 4 (3)
-
-2 [Dragon Whelp](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Whelp]) 1 [Wrecking Ball](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wrecking]+[Ball]) 
-
-##### 5 (3)
-
-1 [Boltwing Marauder](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boltwing]+[Marauder]) 1 [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kolaghan,]+[the]+[Storm]+[Fury]) 1 [Liliana Vess](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[Vess]) 
-
-##### 6 (3)
-
-1 [Darigaaz, the Igniter](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darigaaz,]+[the]+[Igniter]) 1 [Dragonlord Kolaghan](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Kolaghan]) 1 [Broodmate Dragon](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Broodmate]+[Dragon]) 
-
-##### 7 (4)
-
-1 [Karrthus, Tyrant of Jund](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karrthus,]+[Tyrant]+[of]+[Jund]) 1 [Dragonlord Atarka](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Atarka]) 1 [Atarka, World Render](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Atarka,]+[World]+[Render]) 1 [Ancient Hellkite](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Hellkite]) 
-
-##### 9 (4)
-
-4 [Dragonstorm](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonstorm]) 
-
-40 Cards 
-
-##### Common (17)
-
-3 [Dark Ritual](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 3 [Seething Song](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seething]+[Song]) 3 [Soulbright Flamekin](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulbright]+[Flamekin]) 1 [Wild Cantor](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Cantor]) 2 [Terminate](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terminate]) 1 [Obelisk of Jund](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Obelisk]+[of]+[Jund]) 4 [Geothermal Crevice](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geothermal]+[Crevice]) 
-
-##### Uncommon (21)
-
-3 [Desperate Ritual](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desperate]+[Ritual]) 2 [Manamorphose](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]) 1 [Jungle Troll](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jungle]+[Troll]) 1 [Nezumi Graverobber](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 2 [Dragon Whelp](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Whelp]) 1 [Wrecking Ball](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wrecking]+[Ball]) 3 [Destructive Revelry](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 4 [Savage Lands](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Lands]) 4 [Vivid Crag](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vivid]+[Crag]) 
-
-##### Rare (18)
-
-4 [Dragonstorm](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonstorm]) 1 [Atarka, World Render](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Atarka,]+[World]+[Render]) 1 [Boltwing Marauder](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boltwing]+[Marauder]) 1 [Darigaaz, the Igniter](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darigaaz,]+[the]+[Igniter]) 1 [Ancient Hellkite](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Hellkite]) 1 [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kolaghan,]+[the]+[Storm]+[Fury]) 1 [Broodmate Dragon](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Broodmate]+[Dragon]) 2 [Blood Crypt](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Stomping Ground](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Temple of Malice](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malice]) 
-
-##### Mythic (4)
-
-1 [Karrthus, Tyrant of Jund](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karrthus,]+[Tyrant]+[of]+[Jund]) 1 [Dragonlord Atarka](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Atarka]) 1 [Dragonlord Kolaghan](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Kolaghan]) 1 [Liliana Vess](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[Vess]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragonstorm) 
-
-[Deal Another Hand](https://web.archive.org/web/20150406000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragonlord+Kolaghan)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seething+Song)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Malice)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Crag)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulbright+Flamekin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karrthus%2C+Tyrant+of+Jund)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obelisk+of+Jund)
+<section class="archive-deck" data-deck id="dragonstorm">
+<h2>Dragonstorm</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[Vess]">Liliana Vess</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karrthus,]+[Tyrant]+[of]+[Jund]">Karrthus, Tyrant of Jund</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Atarka]">Dragonlord Atarka</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Atarka,]+[World]+[Render]">Atarka, World Render</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boltwing]+[Marauder]">Boltwing Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darigaaz,]+[the]+[Igniter]">Darigaaz, the Igniter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Hellkite]">Ancient Hellkite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Kolaghan]">Dragonlord Kolaghan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kolaghan,]+[the]+[Storm]+[Fury]">Kolaghan, the Storm's Fury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Broodmate]+[Dragon]">Broodmate Dragon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulbright]+[Flamekin]">Soulbright Flamekin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Cantor]">Wild Cantor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jungle]+[Troll]">Jungle Troll</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]">Nezumi Graverobber</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Whelp]">Dragon Whelp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonstorm]">Dragonstorm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (17)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]">Dark Ritual</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seething]+[Song]">Seething Song</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desperate]+[Ritual]">Desperate Ritual</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]">Manamorphose</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terminate]">Terminate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wrecking]+[Ball]">Wrecking Ball</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]">Destructive Revelry</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Obelisk]+[of]+[Jund]">Obelisk of Jund</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]">Blood Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Lands]">Savage Lands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malice]">Temple of Malice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geothermal]+[Crevice]">Geothermal Crevice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vivid]+[Crag]">Vivid Crag</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The deck runs [Jungle Troll](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jungle+Troll) and [Dragon Whelp](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whelp) as defense while piling up several Ritual spells. [Soulbright Flamekin](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulbright+Flamekin) turns six mana of any color into eight red mana and gives creatures trample if you're interested. Even the [Geothermal Crevice](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geothermal+Crevice), an old land from *Invasion*, can be sacrificed to get two mana instead of one. The deck is a blast to play, but is very much a one-shot type of deck. I have only played one game where I managed to cast a second [Dragonstorm](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm).
 

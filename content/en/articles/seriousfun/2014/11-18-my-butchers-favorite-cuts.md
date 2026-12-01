@@ -135,119 +135,80 @@ The first three are fairly straightforward in that they get creatures out of my 
 
 The remaining spells in the deck are there to find lands, destroy permanents, and exile libraries. The Demigods really push the mana base, while most of the smaller cards in the deck are white, so tutoring for land is important. I like my decks to have some way to deal with permanents on the battlefield, beyond trying to kill them during the combat step. Finally, my group is seeing more and more decks that abuse their graveyards. The ability to shut down a graveyard is getting more and more important in our games, so I included a couple of cards to help with that.
 
-#### My Butcher's Favorite Cuts
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141118000000/http://magic.wizards.com/en/decklist/deck-list-5a89b057a4219386fcdd3a6903a5857c.txt?n=My%20Butcher%27s%20Favorite%20Cuts)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Sorin, Lord of Innistrad](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sorin%252C%2BLord%2Bof%2BInnistrad) 
-
-##### Creature (18)
-
-4 [Demigod of Revenge](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Demigod%2Bof%2BRevenge) 3 [Butcher of the Horde](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Butcher%2Bof%2Bthe%2BHorde) 2 [Thraben Doomsayer](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thraben%2BDoomsayer) 3 [Angel of Flight Alabaster](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Angel%2Bof%2BFlight%2BAlabaster) 1 [Rag Dealer](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rag%2BDealer) 1 [Thraben Heretic](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thraben%2BHeretic) 2 [Twilight Drover](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Twilight%2BDrover) 1 [Solemn Simulacrum](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Solemn%2BSimulacrum) 1 [Treasury Thrull](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treasury%2BThrull) 
-
-##### Sorcery (1)
-
-1 [Revoke Existence](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Revoke%2BExistence) 
-
-##### Instant (4)
-
-3 [Utter End](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Utter%2BEnd) 1 [Grim Harvest](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grim%2BHarvest) 
-
-##### Artifact (3)
-
-2 [Journeyer's Kite](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Journeyer%2527s%2BKite) 1 [Druidic Satchel](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Druidic%2BSatchel) 
-
-##### Enchantment (7)
-
-4 [Banishing Light](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 2 [Luminarch Ascension](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Luminarch%2BAscension) 1 [Phyrexian Reclamation](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phyrexian%2BReclamation) 
-
-##### Land (24)
-
-1 [Temple of Malice](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMalice) 1 [Temple of Silence](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence) 2 [Bojuka Bog](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bojuka%2BBog) 7 [Plains](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 2 [Boros Garrison](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BGarrison) 1 [Rainbow Vale](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rainbow%2BVale) 2 [Swamp](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 2 [Mountain](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 4 [Nomad Outpost](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nomad%2BOutpost) 1 [Exotic Orchard](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Exotic%2BOrchard) 1 [Scoured Barrens](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scoured%2BBarrens) 
-
-60 Cards 
-
-##### White (15)
-
-2 [Thraben Doomsayer](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thraben%2BDoomsayer) 3 [Angel of Flight Alabaster](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Angel%2Bof%2BFlight%2BAlabaster) 1 [Thraben Heretic](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thraben%2BHeretic) 2 [Twilight Drover](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Twilight%2BDrover) 1 [Revoke Existence](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Revoke%2BExistence) 4 [Banishing Light](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 2 [Luminarch Ascension](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Luminarch%2BAscension) 
-
-##### Black (3)
-
-1 [Rag Dealer](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rag%2BDealer) 1 [Grim Harvest](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grim%2BHarvest) 1 [Phyrexian Reclamation](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phyrexian%2BReclamation) 
-
-##### Multi colored (14)
-
-4 [Demigod of Revenge](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Demigod%2Bof%2BRevenge) 3 [Butcher of the Horde](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Butcher%2Bof%2Bthe%2BHorde) 1 [Treasury Thrull](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treasury%2BThrull) 3 [Sorin, Lord of Innistrad](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sorin%252C%2BLord%2Bof%2BInnistrad) 3 [Utter End](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Utter%2BEnd) 
-
-##### Colorless (28)
-
-1 [Solemn Simulacrum](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Solemn%2BSimulacrum) 2 [Journeyer's Kite](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Journeyer%2527s%2BKite) 1 [Druidic Satchel](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Druidic%2BSatchel) 1 [Temple of Malice](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMalice) 1 [Temple of Silence](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence) 2 [Bojuka Bog](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bojuka%2BBog) 7 [Plains](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 2 [Boros Garrison](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BGarrison) 1 [Rainbow Vale](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rainbow%2BVale) 2 [Swamp](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 2 [Mountain](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 4 [Nomad Outpost](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nomad%2BOutpost) 1 [Exotic Orchard](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Exotic%2BOrchard) 1 [Scoured Barrens](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scoured%2BBarrens) 
-
-60 Cards 
-
-##### 1 (2)
-
-1 [Rag Dealer](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rag%2BDealer) 1 [Phyrexian Reclamation](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phyrexian%2BReclamation) 
-
-##### 2 (7)
-
-1 [Thraben Heretic](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thraben%2BHeretic) 1 [Revoke Existence](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Revoke%2BExistence) 1 [Grim Harvest](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grim%2BHarvest) 2 [Luminarch Ascension](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Luminarch%2BAscension) 2 [Journeyer's Kite](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Journeyer%2527s%2BKite) 
-
-##### 3 (9)
-
-2 [Thraben Doomsayer](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thraben%2BDoomsayer) 2 [Twilight Drover](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Twilight%2BDrover) 4 [Banishing Light](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 1 [Druidic Satchel](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Druidic%2BSatchel) 
-
-##### 4 (10)
-
-3 [Butcher of the Horde](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Butcher%2Bof%2Bthe%2BHorde) 1 [Solemn Simulacrum](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Solemn%2BSimulacrum) 3 [Sorin, Lord of Innistrad](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sorin%252C%2BLord%2Bof%2BInnistrad) 3 [Utter End](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Utter%2BEnd) 
-
-##### 5 (7)
-
-4 [Demigod of Revenge](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Demigod%2Bof%2BRevenge) 3 [Angel of Flight Alabaster](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Angel%2Bof%2BFlight%2BAlabaster) 
-
-##### 6 (1)
-
-1 [Treasury Thrull](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treasury%2BThrull) 
-
-36 Cards 
-
-##### Common (19)
-
-1 [Rag Dealer](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rag%2BDealer) 1 [Revoke Existence](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Revoke%2BExistence) 1 [Grim Harvest](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grim%2BHarvest) 2 [Bojuka Bog](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bojuka%2BBog) 7 [Plains](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 2 [Boros Garrison](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BGarrison) 2 [Swamp](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 2 [Mountain](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 1 [Scoured Barrens](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scoured%2BBarrens) 
-
-##### Uncommon (10)
-
-1 [Thraben Heretic](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thraben%2BHeretic) 4 [Banishing Light](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 1 [Phyrexian Reclamation](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phyrexian%2BReclamation) 4 [Nomad Outpost](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nomad%2BOutpost) 
-
-##### Rare (28)
-
-4 [Demigod of Revenge](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Demigod%2Bof%2BRevenge) 3 [Butcher of the Horde](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Butcher%2Bof%2Bthe%2BHorde) 2 [Thraben Doomsayer](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thraben%2BDoomsayer) 3 [Angel of Flight Alabaster](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Angel%2Bof%2BFlight%2BAlabaster) 2 [Twilight Drover](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Twilight%2BDrover) 1 [Solemn Simulacrum](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Solemn%2BSimulacrum) 1 [Treasury Thrull](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treasury%2BThrull) 3 [Utter End](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Utter%2BEnd) 2 [Luminarch Ascension](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Luminarch%2BAscension) 2 [Journeyer's Kite](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Journeyer%2527s%2BKite) 1 [Druidic Satchel](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Druidic%2BSatchel) 1 [Temple of Malice](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMalice) 1 [Temple of Silence](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence) 1 [Rainbow Vale](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rainbow%2BVale) 1 [Exotic Orchard](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Exotic%2BOrchard) 
-
-##### Mythic (3)
-
-3 [Sorin, Lord of Innistrad](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sorin%252C%2BLord%2Bof%2BInnistrad) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demigod+of+Revenge) 
-
-[Deal Another Hand](https://web.archive.org/web/20141118000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nomad+Outpost)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thraben+Doomsayer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bojuka+Bog)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Utter+End)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Reclamation)
+<section class="archive-deck" data-deck id="my_butchers_favorite_cuts">
+<h2>My Butcher's Favorite Cuts</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sorin%252C%2BLord%2Bof%2BInnistrad">Sorin, Lord of Innistrad</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Demigod%2Bof%2BRevenge">Demigod of Revenge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Butcher%2Bof%2Bthe%2BHorde">Butcher of the Horde</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thraben%2BDoomsayer">Thraben Doomsayer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Angel%2Bof%2BFlight%2BAlabaster">Angel of Flight Alabaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rag%2BDealer">Rag Dealer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thraben%2BHeretic">Thraben Heretic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Twilight%2BDrover">Twilight Drover</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Solemn%2BSimulacrum">Solemn Simulacrum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Treasury%2BThrull">Treasury Thrull</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Revoke%2BExistence">Revoke Existence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Utter%2BEnd">Utter End</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Grim%2BHarvest">Grim Harvest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Journeyer%2527s%2BKite">Journeyer's Kite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Druidic%2BSatchel">Druidic Satchel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Banishing%2BLight">Banishing Light</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Luminarch%2BAscension">Luminarch Ascension</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Phyrexian%2BReclamation">Phyrexian Reclamation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BMalice">Temple of Malice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BSilence">Temple of Silence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bojuka%2BBog">Bojuka Bog</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Boros%2BGarrison">Boros Garrison</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rainbow%2BVale">Rainbow Vale</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nomad%2BOutpost">Nomad Outpost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Exotic%2BOrchard">Exotic Orchard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Scoured%2BBarrens">Scoured Barrens</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This is not the most potent version of this deck. I'm confident that every reader out there can think of at least one card that would be better in place of another card that is currently in the deck. The joy of this deck is that I used only what I had available. I didn't need to trade for a single card in the deck!
 

@@ -75,97 +75,65 @@ One of the more interesting picks of the draft came next, when he had to choose 
 
 After that the black dried up completely, which didn't seem to bother Eugene in the least. From here out white and green picks flowed nicely, and it was clear from the depth of cards available that the chair was great for his green strategy. Here's the deck he ended up with:
 
-#### Eugene Harvey
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Kitsune Blademaster](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 1 [Humble Budoka](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BBudoka%5D) 1 [Matsu-Tribe Decoy](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D) 1 [Order of the Sacred Bell](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BSacred%5D+%5BBell%5D) 1 [Faithful Squire](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithful%5D+%5BSquire%5D) 1 [Moonlit Strider](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlit%5D+%5BStrider%5D) 1 [Waxmane Baku](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaxmane%5D+%5BBaku%5D) 1 [Forked-Branch Garami](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked-Branch%5D+%5BGarami%5D) 1 [Gnarled Mass](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BMass%5D) 1 [Petalmane Baku](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetalmane%5D+%5BBaku%5D) 1 [Traproot Kami](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraproot%5D+%5BKami%5D) 1 [Briarknit Kami](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriarknit%5D+%5BKami%5D) 1 [Elder Pine of Jukai](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 1 [Okina Nightwatch](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina%5D+%5BNightwatch%5D) 1 [Shinen of Life's Roar](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 1 [Stampeding Serow](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampeding%5D+%5BSerow%5D) 
-
-##### Sorcery (1)
-
-1 [Kodama's Reach](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Instant (4)
-
-1 [Roar of Jukai](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5BJukai%5D) 1 [Kodama's Might](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BMight%5D) 1 [Charge Across the Araba](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharge%5D+%5BAcross%5D+%5Bthe%5D+%5BAraba%5D) 1 [Inner Calm, Outer Strength](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BCalm,%5D+%5BOuter%5D+%5BStrength%5D) 
-
-##### Artifact (1)
-
-1 [O-Naginata](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BO-Naginata%5D) 
-
-##### Land (18)
-
-11 [Forest](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (5)
-
-1 [Kitsune Blademaster](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 1 [Faithful Squire](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithful%5D+%5BSquire%5D) 1 [Moonlit Strider](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlit%5D+%5BStrider%5D) 1 [Waxmane Baku](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaxmane%5D+%5BBaku%5D) 1 [Charge Across the Araba](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharge%5D+%5BAcross%5D+%5Bthe%5D+%5BAraba%5D) 
-
-##### Green (16)
-
-1 [Humble Budoka](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BBudoka%5D) 1 [Matsu-Tribe Decoy](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D) 1 [Order of the Sacred Bell](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BSacred%5D+%5BBell%5D) 1 [Forked-Branch Garami](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked-Branch%5D+%5BGarami%5D) 1 [Gnarled Mass](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BMass%5D) 1 [Petalmane Baku](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetalmane%5D+%5BBaku%5D) 1 [Traproot Kami](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraproot%5D+%5BKami%5D) 1 [Briarknit Kami](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriarknit%5D+%5BKami%5D) 1 [Elder Pine of Jukai](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 1 [Okina Nightwatch](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina%5D+%5BNightwatch%5D) 1 [Shinen of Life's Roar](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 1 [Stampeding Serow](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampeding%5D+%5BSerow%5D) 1 [Roar of Jukai](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5BJukai%5D) 1 [Kodama's Might](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BMight%5D) 1 [Kodama's Reach](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Inner Calm, Outer Strength](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BCalm,%5D+%5BOuter%5D+%5BStrength%5D) 
-
-##### Colorless (19)
-
-11 [Forest](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [O-Naginata](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BO-Naginata%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Traproot Kami](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraproot%5D+%5BKami%5D) 1 [Kodama's Might](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BMight%5D) 1 [O-Naginata](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BO-Naginata%5D) 
-
-##### 2 (3)
-
-1 [Humble Budoka](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BBudoka%5D) 1 [Petalmane Baku](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetalmane%5D+%5BBaku%5D) 1 [Shinen of Life's Roar](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 
-
-##### 3 (9)
-
-1 [Kitsune Blademaster](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 1 [Matsu-Tribe Decoy](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D) 1 [Faithful Squire](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithful%5D+%5BSquire%5D) 1 [Waxmane Baku](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaxmane%5D+%5BBaku%5D) 1 [Gnarled Mass](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BMass%5D) 1 [Elder Pine of Jukai](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 1 [Roar of Jukai](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5BJukai%5D) 1 [Kodama's Reach](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Inner Calm, Outer Strength](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BCalm,%5D+%5BOuter%5D+%5BStrength%5D) 
-
-##### 4 (3)
-
-1 [Order of the Sacred Bell](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BSacred%5D+%5BBell%5D) 1 [Moonlit Strider](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlit%5D+%5BStrider%5D) 1 [Stampeding Serow](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampeding%5D+%5BSerow%5D) 
-
-##### 5 (4)
-
-1 [Forked-Branch Garami](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked-Branch%5D+%5BGarami%5D) 1 [Briarknit Kami](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriarknit%5D+%5BKami%5D) 1 [Okina Nightwatch](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina%5D+%5BNightwatch%5D) 1 [Charge Across the Araba](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharge%5D+%5BAcross%5D+%5Bthe%5D+%5BAraba%5D) 
-
-22 Cards 
-
-##### Common (34)
-
-11 [Forest](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Kitsune Blademaster](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D) 1 [Humble Budoka](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BBudoka%5D) 1 [Matsu-Tribe Decoy](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D) 1 [Order of the Sacred Bell](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BSacred%5D+%5BBell%5D) 1 [Moonlit Strider](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlit%5D+%5BStrider%5D) 1 [Waxmane Baku](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaxmane%5D+%5BBaku%5D) 1 [Gnarled Mass](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BMass%5D) 1 [Petalmane Baku](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetalmane%5D+%5BBaku%5D) 1 [Traproot Kami](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraproot%5D+%5BKami%5D) 1 [Elder Pine of Jukai](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 1 [Okina Nightwatch](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina%5D+%5BNightwatch%5D) 1 [Shinen of Life's Roar](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 1 [Roar of Jukai](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5BJukai%5D) 1 [Kodama's Might](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BMight%5D) 1 [Kodama's Reach](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Inner Calm, Outer Strength](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BCalm,%5D+%5BOuter%5D+%5BStrength%5D) 
-
-##### Uncommon (6)
-
-1 [Faithful Squire](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithful%5D+%5BSquire%5D) 1 [Forked-Branch Garami](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked-Branch%5D+%5BGarami%5D) 1 [Briarknit Kami](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriarknit%5D+%5BKami%5D) 1 [Stampeding Serow](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampeding%5D+%5BSerow%5D) 1 [Charge Across the Araba](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharge%5D+%5BAcross%5D+%5Bthe%5D+%5BAraba%5D) 1 [O-Naginata](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BO-Naginata%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20050709000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=O-Naginata)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Order+of+the+Sacred+Bell)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Okina+Nightwatch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kitsune Blademaster";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Humble Budoka";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Matsu-Tribe Decoy";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Order of the Sacred Bell";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faithful Squire";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Moonlit Strider";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Waxmane Baku";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Forked-Branch Garami";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gnarled Mass";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Petalmane Baku";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Traproot Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Briarknit Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Elder Pine of Jukai";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Okina Nightwatch";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Shinen of Life's Roar";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Stampeding Serow";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Roar of Jukai";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Might";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Charge Across the Araba";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Inner Calm, Outer Strength";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"O-Naginata";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="eugene_harvey">
+<h2>Eugene Harvey</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BBlademaster%5D">Kitsune Blademaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BBudoka%5D">Humble Budoka</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BDecoy%5D">Matsu-Tribe Decoy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BSacred%5D+%5BBell%5D">Order of the Sacred Bell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithful%5D+%5BSquire%5D">Faithful Squire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlit%5D+%5BStrider%5D">Moonlit Strider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaxmane%5D+%5BBaku%5D">Waxmane Baku</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked-Branch%5D+%5BGarami%5D">Forked-Branch Garami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BMass%5D">Gnarled Mass</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetalmane%5D+%5BBaku%5D">Petalmane Baku</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraproot%5D+%5BKami%5D">Traproot Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriarknit%5D+%5BKami%5D">Briarknit Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D">Elder Pine of Jukai</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina%5D+%5BNightwatch%5D">Okina Nightwatch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D">Shinen of Life's Roar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampeding%5D+%5BSerow%5D">Stampeding Serow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5BJukai%5D">Roar of Jukai</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BMight%5D">Kodama's Might</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharge%5D+%5BAcross%5D+%5Bthe%5D+%5BAraba%5D">Charge Across the Araba</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BCalm,%5D+%5BOuter%5D+%5BStrength%5D">Inner Calm, Outer Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BO-Naginata%5D">O-Naginata</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 When I first sat down with him after deck building to talk about the draft, the first thing he said, before I'd even asked a question was that he didn't mind at all that he had ended up green-white. He was perfectly happy to go green-white if the cards broke that way, an archetype that many other pros have only discussed this weekend when listing the archetypes they are going out of their way to avoid.
 

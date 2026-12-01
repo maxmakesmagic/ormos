@@ -66,104 +66,66 @@ The core of this deck comes from generating lots of mana with [Gaea's Cradle](ht
 
 There are lots of subtle combinations between one-mana Elves in this deck, and this deck relies on lots of little tricks when [Glimpse of Nature](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature) is not involved. [Wirewood Symbiote](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Symbiote) can return an [Elvish Visionary](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary) to recast while untapping a [Deathrite Shaman](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) for an additional activation. [Quirion Ranger](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Ranger) can bounce [Dryad Arbor](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Arbor) back to safety (from [Wasteland](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) or an attacking creature for example). [Green Sun's Zenith](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith) helps assemble these combinations and mini-combinations, giving the deck lots of different options.
 
-#### Lantto's Elves
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140915000000/http://magic.wizards.com/en/decklist/deck-list-6e393ae5992b199d6119b9417568f47f.txt?n=Lantto%27s%20Elves)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (31)
-
-2 [Dryad Arbor](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dryad%2BArbor)1 [Birchlore Rangers](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birchlore%2BRangers)2 [Craterhoof Behemoth](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Craterhoof%2BBehemoth)4 [Deathrite Shaman](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deathrite%2BShaman)1 [Elvish Mystic](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)4 [Elvish Visionary](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BVisionary)3 [Heritage Druid](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heritage%2BDruid)3 [Nettle Sentinel](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nettle%2BSentinel)4 [Quirion Ranger](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Quirion%2BRanger)1 [Reclamation Sage](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reclamation%2BSage)1 [Scavenging Ooze](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)4 [Wirewood Symbiote](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wirewood%2BSymbiote)1 [Wren's Run Packmaster](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wren%2527s%2BRun%2BPackmaster)
-
-##### Sorcery (11)
-
-4 [Glimpse of Nature](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glimpse%2Bof%2BNature)4 [Green Sun's Zenith](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Green%2BSun%2527s%2BZenith)3 [Natural Order](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Natural%2BOrder)
-
-##### Land (18)
-
-2 [Bayou](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bayou)2 [Forest](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)4 [Gaea's Cradle](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gaea%2527s%2BCradle)4 [Misty Rainforest](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest)1 [Pendelhaven](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pendelhaven)4 [Verdant Catacombs](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)1 [Windswept Heath](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Windswept%2BHeath)
-
-60 Cards
-
-##### Sideboard (15)
-
-3 [Abrupt Decay](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay)2 [Cabal Therapy](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cabal%2BTherapy)2 [Choke](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Choke)2 [Null Rod](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Null%2BRod)2 [Pithing Needle](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pithing%2BNeedle)1 [Progenitus](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Progenitus)1 [Sylvan Library](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BLibrary)2 [Thoughtseize](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)
-
-##### Black (4)
-
-2 [Cabal Therapy](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cabal%2BTherapy)2 [Thoughtseize](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)
-
-##### Green (39)
-
-1 [Birchlore Rangers](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birchlore%2BRangers)2 [Craterhoof Behemoth](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Craterhoof%2BBehemoth)1 [Elvish Mystic](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)4 [Elvish Visionary](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BVisionary)3 [Heritage Druid](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heritage%2BDruid)3 [Nettle Sentinel](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nettle%2BSentinel)4 [Quirion Ranger](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Quirion%2BRanger)1 [Reclamation Sage](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reclamation%2BSage)1 [Scavenging Ooze](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)4 [Wirewood Symbiote](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wirewood%2BSymbiote)1 [Wren's Run Packmaster](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wren%2527s%2BRun%2BPackmaster)4 [Glimpse of Nature](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glimpse%2Bof%2BNature)4 [Green Sun's Zenith](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Green%2BSun%2527s%2BZenith)3 [Natural Order](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Natural%2BOrder)2 [Choke](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Choke)1 [Sylvan Library](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BLibrary)
-
-##### Multi colored (8)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deathrite%2BShaman)3 [Abrupt Decay](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay)1 [Progenitus](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Progenitus)
-
-##### Colorless (24)
-
-2 [Bayou](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bayou)2 [Dryad Arbor](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dryad%2BArbor)2 [Forest](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)4 [Gaea's Cradle](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gaea%2527s%2BCradle)4 [Misty Rainforest](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest)1 [Pendelhaven](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pendelhaven)4 [Verdant Catacombs](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)1 [Windswept Heath](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Windswept%2BHeath)2 [Null Rod](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Null%2BRod)2 [Pithing Needle](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pithing%2BNeedle)
-
-75 Cards
-
-##### 1 (34)
-
-1 [Birchlore Rangers](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birchlore%2BRangers)4 [Deathrite Shaman](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deathrite%2BShaman)1 [Elvish Mystic](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)3 [Heritage Druid](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heritage%2BDruid)3 [Nettle Sentinel](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nettle%2BSentinel)4 [Quirion Ranger](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Quirion%2BRanger)4 [Wirewood Symbiote](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wirewood%2BSymbiote)4 [Glimpse of Nature](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glimpse%2Bof%2BNature)4 [Green Sun's Zenith](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Green%2BSun%2527s%2BZenith)2 [Cabal Therapy](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cabal%2BTherapy)2 [Pithing Needle](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pithing%2BNeedle)2 [Thoughtseize](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)
-
-##### 2 (11)
-
-4 [Elvish Visionary](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BVisionary)1 [Scavenging Ooze](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)3 [Abrupt Decay](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay)2 [Null Rod](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Null%2BRod)1 [Sylvan Library](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BLibrary)
-
-##### 3 (3)
-
-1 [Reclamation Sage](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reclamation%2BSage)2 [Choke](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Choke)
-
-##### 4 (4)
-
-1 [Wren's Run Packmaster](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wren%2527s%2BRun%2BPackmaster)3 [Natural Order](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Natural%2BOrder)
-
-##### 8 (2)
-
-2 [Craterhoof Behemoth](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Craterhoof%2BBehemoth)
-
-##### 10 (1)
-
-1 [Progenitus](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Progenitus)
-
-55 Cards
-
-##### Common (15)
-
-2 [Forest](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)1 [Birchlore Rangers](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birchlore%2BRangers)1 [Elvish Mystic](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)4 [Elvish Visionary](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BVisionary)3 [Nettle Sentinel](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nettle%2BSentinel)4 [Quirion Ranger](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Quirion%2BRanger)
-
-##### Uncommon (13)
-
-1 [Pendelhaven](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pendelhaven)3 [Heritage Druid](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heritage%2BDruid)1 [Reclamation Sage](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reclamation%2BSage)4 [Wirewood Symbiote](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wirewood%2BSymbiote)2 [Cabal Therapy](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cabal%2BTherapy)2 [Choke](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Choke)
-
-##### Rare (38)
-
-2 [Bayou](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bayou)4 [Gaea's Cradle](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gaea%2527s%2BCradle)4 [Misty Rainforest](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest)4 [Verdant Catacombs](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)1 [Windswept Heath](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Windswept%2BHeath)4 [Deathrite Shaman](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deathrite%2BShaman)1 [Scavenging Ooze](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)1 [Wren's Run Packmaster](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wren%2527s%2BRun%2BPackmaster)4 [Glimpse of Nature](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glimpse%2Bof%2BNature)3 [Natural Order](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Natural%2BOrder)3 [Abrupt Decay](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay)2 [Null Rod](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Null%2BRod)2 [Pithing Needle](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pithing%2BNeedle)1 [Sylvan Library](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BLibrary)2 [Thoughtseize](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)
-
-##### Mythic (9)
-
-2 [Dryad Arbor](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dryad%2BArbor)2 [Craterhoof Behemoth](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Craterhoof%2BBehemoth)4 [Green Sun's Zenith](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Green%2BSun%2527s%2BZenith)1 [Progenitus](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Progenitus)
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bayou)
-
-[Deal Another Hand](https://web.archive.org/web/20140915000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Green+Sun%27s+Zenith)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pendelhaven)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Cradle)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Green+Sun%27s+Zenith)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Catacombs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quirion+Ranger)
+<section class="archive-deck" data-deck id="lanttos_elves">
+<h2>Lantto's Elves</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dryad%2BArbor">Dryad Arbor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Birchlore%2BRangers">Birchlore Rangers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Craterhoof%2BBehemoth">Craterhoof Behemoth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Deathrite%2BShaman">Deathrite Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elvish%2BMystic">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elvish%2BVisionary">Elvish Visionary</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Heritage%2BDruid">Heritage Druid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nettle%2BSentinel">Nettle Sentinel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Quirion%2BRanger">Quirion Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Reclamation%2BSage">Reclamation Sage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Scavenging%2BOoze">Scavenging Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wirewood%2BSymbiote">Wirewood Symbiote</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wren%2527s%2BRun%2BPackmaster">Wren's Run Packmaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Glimpse%2Bof%2BNature">Glimpse of Nature</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Green%2BSun%2527s%2BZenith">Green Sun's Zenith</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Natural%2BOrder">Natural Order</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bayou">Bayou</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gaea%2527s%2BCradle">Gaea's Cradle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Misty%2BRainforest">Misty Rainforest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pendelhaven">Pendelhaven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Verdant%2BCatacombs">Verdant Catacombs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Windswept%2BHeath">Windswept Heath</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Abrupt%2BDecay">Abrupt Decay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cabal%2BTherapy">Cabal Therapy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Choke">Choke</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Null%2BRod">Null Rod</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pithing%2BNeedle">Pithing Needle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Progenitus">Progenitus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sylvan%2BLibrary">Sylvan Library</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

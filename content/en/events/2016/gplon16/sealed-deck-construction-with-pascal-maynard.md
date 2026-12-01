@@ -125,596 +125,316 @@ A similar thing happened for the following PT in Atlanta. This was where the Eld
 
 Currently Maynard is a full-time *Magic* player. He also writes content for ChannelFireball and a new app to help with Booster Draft practice – Decked Drafter. Now he's based in France I'm sure we'll see more of him on European Grand Prix circuit.
 
-#### Pascal Maynard's Sealed Pool (WHITE)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-1 [Aviary Mechanic](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviary%5D+%5BMechanic%5D) 1 [Consul's Shieldguard](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BShieldguard%5D) 1 [Propeller Pioneer](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropeller%5D+%5BPioneer%5D) 1 [Tasseled Dromedary](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasseled%5D+%5BDromedary%5D) 2 [Thriving Ibex](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BIbex%5D) 
-
-##### Instant (3)
-
-1 [Acrobatic Maneuver](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcrobatic%5D+%5BManeuver%5D) 1 [Built to Last](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BLast%5D) 1 [Inspired Charge](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspired%5D+%5BCharge%5D) 
-
-##### Enchantment (2)
-
-2 [Revoke Privileges](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BPrivileges%5D) 
-
-11 Cards 
-
-##### White (11)
-
-1 [Acrobatic Maneuver](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcrobatic%5D+%5BManeuver%5D) 1 [Aviary Mechanic](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviary%5D+%5BMechanic%5D) 1 [Built to Last](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BLast%5D) 1 [Consul's Shieldguard](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BShieldguard%5D) 1 [Inspired Charge](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspired%5D+%5BCharge%5D) 1 [Propeller Pioneer](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropeller%5D+%5BPioneer%5D) 2 [Revoke Privileges](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BPrivileges%5D) 1 [Tasseled Dromedary](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasseled%5D+%5BDromedary%5D) 2 [Thriving Ibex](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BIbex%5D) 
-
-11 Cards 
-
-##### 1 (2)
-
-1 [Built to Last](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BLast%5D) 1 [Tasseled Dromedary](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasseled%5D+%5BDromedary%5D) 
-
-##### 2 (1)
-
-1 [Aviary Mechanic](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviary%5D+%5BMechanic%5D) 
-
-##### 3 (3)
-
-1 [Acrobatic Maneuver](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcrobatic%5D+%5BManeuver%5D) 2 [Revoke Privileges](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BPrivileges%5D) 
-
-##### 4 (5)
-
-1 [Consul's Shieldguard](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BShieldguard%5D) 1 [Inspired Charge](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspired%5D+%5BCharge%5D) 1 [Propeller Pioneer](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropeller%5D+%5BPioneer%5D) 2 [Thriving Ibex](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BIbex%5D) 
-
-11 Cards 
-
-##### Common (10)
-
-1 [Acrobatic Maneuver](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcrobatic%5D+%5BManeuver%5D) 1 [Aviary Mechanic](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviary%5D+%5BMechanic%5D) 1 [Built to Last](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BLast%5D) 1 [Inspired Charge](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspired%5D+%5BCharge%5D) 1 [Propeller Pioneer](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropeller%5D+%5BPioneer%5D) 2 [Revoke Privileges](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BPrivileges%5D) 1 [Tasseled Dromedary](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasseled%5D+%5BDromedary%5D) 2 [Thriving Ibex](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BIbex%5D) 
-
-##### Uncommon (1)
-
-1 [Consul's Shieldguard](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BShieldguard%5D) 
-
-11 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Acrobatic+Maneuver)
-
-[Deal Another Hand](https://web.archive.org/web/20161008000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Built+to+Last)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thriving+Ibex)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Acrobatic+Maneuver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tasseled+Dromedary)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inspired+Charge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consul%27s+Shieldguard)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Revoke+Privileges)
-
-a:9:{i:0;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Acrobatic Maneuver";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aviary Mechanic";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Built to Last";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Consul's Shieldguard";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Inspired Charge";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Propeller Pioneer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Revoke Privileges";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Tasseled Dromedary";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thriving Ibex";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### Pascal Maynard's Sealed Pool (BLUE)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-1 [Aether Theorist](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BTheorist%5D) 1 [Curio Vendor](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurio%5D+%5BVendor%5D) 1 [Gearseeker Serpent](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearseeker%5D+%5BSerpent%5D) 1 [Hightide Hermit](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHightide%5D+%5BHermit%5D) 1 [Long-Finned Skywhale](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Finned%5D+%5BSkywhale%5D) 1 [Padeem, Consul of Innovation](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPadeem,%5D+%5BConsul%5D+%5Bof%5D+%5BInnovation%5D) 1 [Wind Drake](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind%5D+%5BDrake%5D) 
-
-##### Instant (7)
-
-1 [Aether Tradewinds](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BTradewinds%5D) 1 [Disappearing Act](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisappearing%5D+%5BAct%5D) 1 [Dramatic Reversal](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BReversal%5D) 1 [Failed Inspection](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFailed%5D+%5BInspection%5D) 1 [Insidious Will](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BWill%5D) 1 [Revolutionary Rebuff](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevolutionary%5D+%5BRebuff%5D) 1 [Select for Inspection](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelect%5D+%5Bfor%5D+%5BInspection%5D) 
-
-14 Cards 
-
-##### Blue (14)
-
-1 [Aether Theorist](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BTheorist%5D) 1 [Aether Tradewinds](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BTradewinds%5D) 1 [Curio Vendor](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurio%5D+%5BVendor%5D) 1 [Disappearing Act](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisappearing%5D+%5BAct%5D) 1 [Dramatic Reversal](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BReversal%5D) 1 [Failed Inspection](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFailed%5D+%5BInspection%5D) 1 [Gearseeker Serpent](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearseeker%5D+%5BSerpent%5D) 1 [Hightide Hermit](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHightide%5D+%5BHermit%5D) 1 [Insidious Will](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BWill%5D) 1 [Long-Finned Skywhale](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Finned%5D+%5BSkywhale%5D) 1 [Padeem, Consul of Innovation](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPadeem,%5D+%5BConsul%5D+%5Bof%5D+%5BInnovation%5D) 1 [Revolutionary Rebuff](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevolutionary%5D+%5BRebuff%5D) 1 [Select for Inspection](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelect%5D+%5Bfor%5D+%5BInspection%5D) 1 [Wind Drake](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind%5D+%5BDrake%5D) 
-
-14 Cards 
-
-##### 1 (1)
-
-1 [Select for Inspection](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelect%5D+%5Bfor%5D+%5BInspection%5D) 
-
-##### 2 (4)
-
-1 [Aether Theorist](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BTheorist%5D) 1 [Curio Vendor](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurio%5D+%5BVendor%5D) 1 [Dramatic Reversal](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BReversal%5D) 1 [Revolutionary Rebuff](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevolutionary%5D+%5BRebuff%5D) 
-
-##### 3 (3)
-
-1 [Aether Tradewinds](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BTradewinds%5D) 1 [Disappearing Act](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisappearing%5D+%5BAct%5D) 1 [Wind Drake](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind%5D+%5BDrake%5D) 
-
-##### 4 (4)
-
-1 [Failed Inspection](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFailed%5D+%5BInspection%5D) 1 [Insidious Will](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BWill%5D) 1 [Long-Finned Skywhale](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Finned%5D+%5BSkywhale%5D) 1 [Padeem, Consul of Innovation](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPadeem,%5D+%5BConsul%5D+%5Bof%5D+%5BInnovation%5D) 
-
-##### 5 (1)
-
-1 [Hightide Hermit](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHightide%5D+%5BHermit%5D) 
-
-##### 7 (1)
-
-1 [Gearseeker Serpent](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearseeker%5D+%5BSerpent%5D) 
-
-14 Cards 
-
-##### Common (10)
-
-1 [Aether Theorist](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BTheorist%5D) 1 [Aether Tradewinds](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BTradewinds%5D) 1 [Curio Vendor](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurio%5D+%5BVendor%5D) 1 [Dramatic Reversal](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BReversal%5D) 1 [Failed Inspection](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFailed%5D+%5BInspection%5D) 1 [Gearseeker Serpent](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearseeker%5D+%5BSerpent%5D) 1 [Hightide Hermit](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHightide%5D+%5BHermit%5D) 1 [Revolutionary Rebuff](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevolutionary%5D+%5BRebuff%5D) 1 [Select for Inspection](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelect%5D+%5Bfor%5D+%5BInspection%5D) 1 [Wind Drake](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind%5D+%5BDrake%5D) 
-
-##### Uncommon (2)
-
-1 [Disappearing Act](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisappearing%5D+%5BAct%5D) 1 [Long-Finned Skywhale](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Finned%5D+%5BSkywhale%5D) 
-
-##### Rare (2)
-
-1 [Insidious Will](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BWill%5D) 1 [Padeem, Consul of Innovation](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPadeem,%5D+%5BConsul%5D+%5Bof%5D+%5BInnovation%5D) 
-
-14 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aether+Theorist)
-
-[Deal Another Hand](https://web.archive.org/web/20161008000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Curio+Vendor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Padeem%2C+Consul+of+Innovation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Insidious+Will)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Revolutionary+Rebuff)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disappearing+Act)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Failed+Inspection)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hightide+Hermit)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aether Theorist";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Aether Tradewinds";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Curio Vendor";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Disappearing Act";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dramatic Reversal";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Failed Inspection";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gearseeker Serpent";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hightide Hermit";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Insidious Will";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Long-Finned Skywhale";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Padeem, Consul of Innovation";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Revolutionary Rebuff";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Select for Inspection";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Wind Drake";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### Pascal Maynard's Sealed Pool (BLACK)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-1 [Dhund Operative](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDhund%5D+%5BOperative%5D) 1 [Embraal Bruiser](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbraal%5D+%5BBruiser%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 1 [Marionette Master](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarionette%5D+%5BMaster%5D) 1 [Prakhata Club Security](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BClub%5D+%5BSecurity%5D) 1 [Thriving Rats](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRats%5D) 1 [Weaponcraft Enthusiast](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaponcraft%5D+%5BEnthusiast%5D) 
-
-##### Sorcery (4)
-
-1 [Fortuitous Find](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortuitous%5D+%5BFind%5D) 2 [Live Fast](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLive%5D+%5BFast%5D) 1 [Lost Legacy](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5BLegacy%5D) 
-
-##### Instant (3)
-
-2 [Rush of Vitality](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BVitality%5D) 1 [Subtle Strike](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubtle%5D+%5BStrike%5D) 
-
-##### Enchantment (1)
-
-1 [Underhanded Designs](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderhanded%5D+%5BDesigns%5D) 
-
-15 Cards 
-
-##### Black (15)
-
-1 [Dhund Operative](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDhund%5D+%5BOperative%5D) 1 [Embraal Bruiser](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbraal%5D+%5BBruiser%5D) 1 [Fortuitous Find](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortuitous%5D+%5BFind%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 2 [Live Fast](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLive%5D+%5BFast%5D) 1 [Lost Legacy](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5BLegacy%5D) 1 [Marionette Master](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarionette%5D+%5BMaster%5D) 1 [Prakhata Club Security](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BClub%5D+%5BSecurity%5D) 2 [Rush of Vitality](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BVitality%5D) 1 [Subtle Strike](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubtle%5D+%5BStrike%5D) 1 [Thriving Rats](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRats%5D) 1 [Underhanded Designs](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderhanded%5D+%5BDesigns%5D) 1 [Weaponcraft Enthusiast](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaponcraft%5D+%5BEnthusiast%5D) 
-
-15 Cards 
-
-##### 2 (7)
-
-1 [Dhund Operative](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDhund%5D+%5BOperative%5D) 1 [Embraal Bruiser](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbraal%5D+%5BBruiser%5D) 2 [Rush of Vitality](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BVitality%5D) 1 [Subtle Strike](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubtle%5D+%5BStrike%5D) 1 [Thriving Rats](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRats%5D) 1 [Underhanded Designs](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderhanded%5D+%5BDesigns%5D) 
-
-##### 3 (6)
-
-1 [Fortuitous Find](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortuitous%5D+%5BFind%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 2 [Live Fast](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLive%5D+%5BFast%5D) 1 [Lost Legacy](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5BLegacy%5D) 1 [Weaponcraft Enthusiast](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaponcraft%5D+%5BEnthusiast%5D) 
-
-##### 4 (1)
-
-1 [Prakhata Club Security](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BClub%5D+%5BSecurity%5D) 
-
-##### 6 (1)
-
-1 [Marionette Master](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarionette%5D+%5BMaster%5D) 
-
-15 Cards 
-
-##### Common (10)
-
-1 [Dhund Operative](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDhund%5D+%5BOperative%5D) 1 [Fortuitous Find](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortuitous%5D+%5BFind%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 2 [Live Fast](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLive%5D+%5BFast%5D) 1 [Prakhata Club Security](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BClub%5D+%5BSecurity%5D) 2 [Rush of Vitality](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BVitality%5D) 1 [Subtle Strike](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubtle%5D+%5BStrike%5D) 1 [Thriving Rats](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRats%5D) 
-
-##### Uncommon (3)
-
-1 [Embraal Bruiser](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbraal%5D+%5BBruiser%5D) 1 [Underhanded Designs](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderhanded%5D+%5BDesigns%5D) 1 [Weaponcraft Enthusiast](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaponcraft%5D+%5BEnthusiast%5D) 
-
-##### Rare (2)
-
-1 [Lost Legacy](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5BLegacy%5D) 1 [Marionette Master](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarionette%5D+%5BMaster%5D) 
-
-15 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dhund+Operative)
-
-[Deal Another Hand](https://web.archive.org/web/20161008000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Weaponcraft+Enthusiast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Embraal+Bruiser)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Foundry+Screecher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fortuitous+Find)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prakhata+Club+Security)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rush+of+Vitality)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rush+of+Vitality)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dhund Operative";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Embraal Bruiser";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Fortuitous Find";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Foundry Screecher";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Live Fast";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lost Legacy";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Marionette Master";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Prakhata Club Security";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rush of Vitality";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Subtle Strike";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thriving Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Underhanded Designs";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Weaponcraft Enthusiast";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### Pascal Maynard's Sealed Pool (RED)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-1 [Aethertorch Renegade](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethertorch%5D+%5BRenegade%5D) 1 [Quicksmith Genius](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksmith%5D+%5BGenius%5D) 1 [Reckless Fireweaver](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BFireweaver%5D) 1 [Salivating Gremlins](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalivating%5D+%5BGremlins%5D) 2 [Thriving Grubs](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrubs%5D) 
-
-##### Sorcery (4)
-
-1 [Demolish](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemolish%5D) 2 [Hijack](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHijack%5D) 1 [Spark of Creativity](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5Bof%5D+%5BCreativity%5D) 
-
-##### Instant (3)
-
-1 [Built to Smash](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BSmash%5D) 2 [Welding Sparks](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BSparks%5D) 
-
-13 Cards 
-
-##### Red (13)
-
-1 [Aethertorch Renegade](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethertorch%5D+%5BRenegade%5D) 1 [Built to Smash](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BSmash%5D) 1 [Demolish](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemolish%5D) 2 [Hijack](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHijack%5D) 1 [Quicksmith Genius](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksmith%5D+%5BGenius%5D) 1 [Reckless Fireweaver](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BFireweaver%5D) 1 [Salivating Gremlins](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalivating%5D+%5BGremlins%5D) 1 [Spark of Creativity](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5Bof%5D+%5BCreativity%5D) 2 [Thriving Grubs](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrubs%5D) 2 [Welding Sparks](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BSparks%5D) 
-
-13 Cards 
-
-##### 1 (2)
-
-1 [Built to Smash](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BSmash%5D) 1 [Spark of Creativity](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5Bof%5D+%5BCreativity%5D) 
-
-##### 2 (3)
-
-1 [Reckless Fireweaver](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BFireweaver%5D) 2 [Thriving Grubs](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrubs%5D) 
-
-##### 3 (7)
-
-1 [Aethertorch Renegade](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethertorch%5D+%5BRenegade%5D) 2 [Hijack](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHijack%5D) 1 [Quicksmith Genius](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksmith%5D+%5BGenius%5D) 1 [Salivating Gremlins](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalivating%5D+%5BGremlins%5D) 2 [Welding Sparks](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BSparks%5D) 
-
-##### 4 (1)
-
-1 [Demolish](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemolish%5D) 
-
-13 Cards 
-
-##### Common (10)
-
-1 [Built to Smash](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BSmash%5D) 1 [Demolish](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemolish%5D) 2 [Hijack](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHijack%5D) 1 [Reckless Fireweaver](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BFireweaver%5D) 1 [Salivating Gremlins](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalivating%5D+%5BGremlins%5D) 2 [Thriving Grubs](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrubs%5D) 2 [Welding Sparks](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BSparks%5D) 
-
-##### Uncommon (3)
-
-1 [Aethertorch Renegade](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethertorch%5D+%5BRenegade%5D) 1 [Quicksmith Genius](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksmith%5D+%5BGenius%5D) 1 [Spark of Creativity](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5Bof%5D+%5BCreativity%5D) 
-
-13 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aethertorch+Renegade)
-
-[Deal Another Hand](https://web.archive.org/web/20161008000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Welding+Sparks)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Salivating+Gremlins)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spark+of+Creativity)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thriving+Grubs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hijack)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hijack)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demolish)
-
-a:10:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Aethertorch Renegade";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Built to Smash";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Demolish";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Hijack";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Quicksmith Genius";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Reckless Fireweaver";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Salivating Gremlins";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Spark of Creativity";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thriving Grubs";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Welding Sparks";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### Pascal Maynard's Sealed Pool (GREEN)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-1 [Cowl Prowler](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCowl%5D+%5BProwler%5D) 1 [Elegant Edgecrafters](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElegant%5D+%5BEdgecrafters%5D) 1 [Highspire Artisan](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 1 [Kujar Seedsculptor](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 1 [Peema Outrider](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 1 [Wily Bandar](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWily%5D+%5BBandar%5D) 
-
-##### Sorcery (3)
-
-2 [Attune with Aether](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 1 [Larger Than Life](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLarger%5D+%5BThan%5D+%5BLife%5D) 
-
-##### Instant (2)
-
-1 [Blossoming Defense](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 1 [Commencement of Festivities](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommencement%5D+%5Bof%5D+%5BFestivities%5D) 
-
-##### Enchantment (1)
-
-1 [Durable Handicraft](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDurable%5D+%5BHandicraft%5D) 
-
-12 Cards 
-
-##### Green (12)
-
-2 [Attune with Aether](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 1 [Blossoming Defense](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 1 [Commencement of Festivities](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommencement%5D+%5Bof%5D+%5BFestivities%5D) 1 [Cowl Prowler](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCowl%5D+%5BProwler%5D) 1 [Durable Handicraft](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDurable%5D+%5BHandicraft%5D) 1 [Elegant Edgecrafters](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElegant%5D+%5BEdgecrafters%5D) 1 [Highspire Artisan](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 1 [Kujar Seedsculptor](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 1 [Larger Than Life](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLarger%5D+%5BThan%5D+%5BLife%5D) 1 [Peema Outrider](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 1 [Wily Bandar](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWily%5D+%5BBandar%5D) 
-
-12 Cards 
-
-##### 1 (4)
-
-2 [Attune with Aether](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 1 [Blossoming Defense](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 1 [Wily Bandar](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWily%5D+%5BBandar%5D) 
-
-##### 2 (4)
-
-1 [Commencement of Festivities](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommencement%5D+%5Bof%5D+%5BFestivities%5D) 1 [Durable Handicraft](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDurable%5D+%5BHandicraft%5D) 1 [Kujar Seedsculptor](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 1 [Larger Than Life](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLarger%5D+%5BThan%5D+%5BLife%5D) 
-
-##### 3 (1)
-
-1 [Highspire Artisan](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 
-
-##### 4 (1)
-
-1 [Peema Outrider](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 
-
-##### 6 (2)
-
-1 [Cowl Prowler](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCowl%5D+%5BProwler%5D) 1 [Elegant Edgecrafters](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElegant%5D+%5BEdgecrafters%5D) 
-
-12 Cards 
-
-##### Common (9)
-
-2 [Attune with Aether](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 1 [Commencement of Festivities](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommencement%5D+%5Bof%5D+%5BFestivities%5D) 1 [Cowl Prowler](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCowl%5D+%5BProwler%5D) 1 [Highspire Artisan](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 1 [Kujar Seedsculptor](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 1 [Larger Than Life](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLarger%5D+%5BThan%5D+%5BLife%5D) 1 [Peema Outrider](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 1 [Wily Bandar](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWily%5D+%5BBandar%5D) 
-
-##### Uncommon (3)
-
-1 [Blossoming Defense](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 1 [Durable Handicraft](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDurable%5D+%5BHandicraft%5D) 1 [Elegant Edgecrafters](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElegant%5D+%5BEdgecrafters%5D) 
-
-12 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Attune+with+Aether)
-
-[Deal Another Hand](https://web.archive.org/web/20161008000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Commencement+of+Festivities)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wily+Bandar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elegant+Edgecrafters)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cowl+Prowler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Attune+with+Aether)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Attune+with+Aether)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kujar+Seedsculptor)
-
-a:11:{i:0;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Attune with Aether";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blossoming Defense";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Commencement of Festivities";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cowl Prowler";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Durable Handicraft";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Elegant Edgecrafters";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Highspire Artisan";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kujar Seedsculptor";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Larger Than Life";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Peema Outrider";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Wily Bandar";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### Pascal Maynard's Sealed Pool (ARTIFACTS, LAND and MULTI-COLORED)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-1 [Voltaic Brawler](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BBrawler%5D) 1 [Accomplished Automaton](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccomplished%5D+%5BAutomaton%5D) 1 [Bastion Mastodon](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBastion%5D+%5BMastodon%5D) 1 [Eager Construct](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BConstruct%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 1 [Workshop Assistant](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorkshop%5D+%5BAssistant%5D) 1 [Armorcraft Judge](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmorcraft%5D+%5BJudge%5D) 
-
-##### Sorcery (1)
-
-1 [Hazardous Conditions](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazardous%5D+%5BConditions%5D) 
-
-##### Instant (1)
-
-1 [Unlicensed Disintegration](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 
-
-##### Artifact (8)
-
-1 [Deadlock Trap](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadlock%5D+%5BTrap%5D) 1 [Decoction Module](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecoction%5D+%5BModule%5D) 1 [Glassblower's Puzzleknot](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlassblower%5D+%5BPuzzleknot%5D) 1 [Key to the City](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 1 [Metalspinner's Puzzleknot](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalspinner%5D+%5BPuzzleknot%5D) 1 [Prophetic Prism](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 1 [Torch Gauntlet](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorch%5D+%5BGauntlet%5D) 1 [Woodweaver's Puzzleknot](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodweaver%5D+%5BPuzzleknot%5D) 
-
-##### Land (1)
-
-1 [Blooming Marsh](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 
-
-18 Cards 
-
-##### Green (1)
-
-1 [Armorcraft Judge](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmorcraft%5D+%5BJudge%5D) 
-
-##### Multi colored (3)
-
-1 [Hazardous Conditions](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazardous%5D+%5BConditions%5D) 1 [Unlicensed Disintegration](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 1 [Voltaic Brawler](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BBrawler%5D) 
-
-##### Colorless (14)
-
-1 [Blooming Marsh](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 1 [Accomplished Automaton](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccomplished%5D+%5BAutomaton%5D) 1 [Bastion Mastodon](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBastion%5D+%5BMastodon%5D) 1 [Deadlock Trap](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadlock%5D+%5BTrap%5D) 1 [Decoction Module](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecoction%5D+%5BModule%5D) 1 [Eager Construct](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BConstruct%5D) 1 [Glassblower's Puzzleknot](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlassblower%5D+%5BPuzzleknot%5D) 1 [Key to the City](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 1 [Metalspinner's Puzzleknot](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalspinner%5D+%5BPuzzleknot%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 1 [Prophetic Prism](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 1 [Torch Gauntlet](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorch%5D+%5BGauntlet%5D) 1 [Woodweaver's Puzzleknot](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodweaver%5D+%5BPuzzleknot%5D) 1 [Workshop Assistant](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorkshop%5D+%5BAssistant%5D) 
-
-18 Cards 
-
-##### 2 (9)
-
-1 [Voltaic Brawler](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BBrawler%5D) 1 [Decoction Module](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecoction%5D+%5BModule%5D) 1 [Eager Construct](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BConstruct%5D) 1 [Glassblower's Puzzleknot](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlassblower%5D+%5BPuzzleknot%5D) 1 [Key to the City](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 1 [Metalspinner's Puzzleknot](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalspinner%5D+%5BPuzzleknot%5D) 1 [Prophetic Prism](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 1 [Torch Gauntlet](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorch%5D+%5BGauntlet%5D) 1 [Woodweaver's Puzzleknot](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodweaver%5D+%5BPuzzleknot%5D) 
-
-##### 3 (4)
-
-1 [Unlicensed Disintegration](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 1 [Deadlock Trap](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadlock%5D+%5BTrap%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 1 [Workshop Assistant](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorkshop%5D+%5BAssistant%5D) 
-
-##### 4 (2)
-
-1 [Hazardous Conditions](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazardous%5D+%5BConditions%5D) 1 [Armorcraft Judge](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmorcraft%5D+%5BJudge%5D) 
-
-##### 5 (1)
-
-1 [Bastion Mastodon](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBastion%5D+%5BMastodon%5D) 
-
-##### 7 (1)
-
-1 [Accomplished Automaton](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccomplished%5D+%5BAutomaton%5D) 
-
-17 Cards 
-
-##### Common (10)
-
-1 [Accomplished Automaton](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccomplished%5D+%5BAutomaton%5D) 1 [Bastion Mastodon](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBastion%5D+%5BMastodon%5D) 1 [Eager Construct](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BConstruct%5D) 1 [Glassblower's Puzzleknot](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlassblower%5D+%5BPuzzleknot%5D) 1 [Metalspinner's Puzzleknot](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalspinner%5D+%5BPuzzleknot%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 1 [Prophetic Prism](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 1 [Torch Gauntlet](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorch%5D+%5BGauntlet%5D) 1 [Woodweaver's Puzzleknot](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodweaver%5D+%5BPuzzleknot%5D) 1 [Workshop Assistant](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorkshop%5D+%5BAssistant%5D) 
-
-##### Uncommon (5)
-
-1 [Hazardous Conditions](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazardous%5D+%5BConditions%5D) 1 [Unlicensed Disintegration](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 1 [Voltaic Brawler](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BBrawler%5D) 1 [Decoction Module](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecoction%5D+%5BModule%5D) 1 [Armorcraft Judge](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmorcraft%5D+%5BJudge%5D) 
-
-##### Rare (3)
-
-1 [Blooming Marsh](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 1 [Deadlock Trap](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadlock%5D+%5BTrap%5D) 1 [Key to the City](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 
-
-18 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blooming+Marsh)
-
-[Deal Another Hand](https://web.archive.org/web/20161008000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bastion+Mastodon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Workshop+Assistant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodweaver%27s+Puzzleknot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Key+to+the+City)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unlicensed+Disintegration)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Metalspinner%27s+Puzzleknot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Torch+Gauntlet)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blooming Marsh";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Hazardous Conditions";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Unlicensed Disintegration";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Voltaic Brawler";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Accomplished Automaton";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bastion Mastodon";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Deadlock Trap";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Decoction Module";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eager Construct";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Glassblower's Puzzleknot";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Key to the City";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Metalspinner's Puzzleknot";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Prakhata Pillar-Bug";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Prophetic Prism";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Torch Gauntlet";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Woodweaver's Puzzleknot";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Workshop Assistant";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Armorcraft Judge";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="pascal_maynards_sealed_pool_white">
+<h2>Pascal Maynard's Sealed Pool (WHITE)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviary%5D+%5BMechanic%5D">Aviary Mechanic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BShieldguard%5D">Consul's Shieldguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropeller%5D+%5BPioneer%5D">Propeller Pioneer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasseled%5D+%5BDromedary%5D">Tasseled Dromedary</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BIbex%5D">Thriving Ibex</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcrobatic%5D+%5BManeuver%5D">Acrobatic Maneuver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BLast%5D">Built to Last</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspired%5D+%5BCharge%5D">Inspired Charge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BPrivileges%5D">Revoke Privileges</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="pascal_maynards_sealed_pool_blue">
+<h2>Pascal Maynard's Sealed Pool (BLUE)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (14)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BTheorist%5D">Aether Theorist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurio%5D+%5BVendor%5D">Curio Vendor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearseeker%5D+%5BSerpent%5D">Gearseeker Serpent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHightide%5D+%5BHermit%5D">Hightide Hermit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Finned%5D+%5BSkywhale%5D">Long-Finned Skywhale</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPadeem,%5D+%5BConsul%5D+%5Bof%5D+%5BInnovation%5D">Padeem, Consul of Innovation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind%5D+%5BDrake%5D">Wind Drake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BTradewinds%5D">Aether Tradewinds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisappearing%5D+%5BAct%5D">Disappearing Act</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BReversal%5D">Dramatic Reversal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFailed%5D+%5BInspection%5D">Failed Inspection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BWill%5D">Insidious Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevolutionary%5D+%5BRebuff%5D">Revolutionary Rebuff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelect%5D+%5Bfor%5D+%5BInspection%5D">Select for Inspection</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="pascal_maynards_sealed_pool_black">
+<h2>Pascal Maynard's Sealed Pool (BLACK)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (15)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDhund%5D+%5BOperative%5D">Dhund Operative</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbraal%5D+%5BBruiser%5D">Embraal Bruiser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D">Foundry Screecher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarionette%5D+%5BMaster%5D">Marionette Master</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BClub%5D+%5BSecurity%5D">Prakhata Club Security</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRats%5D">Thriving Rats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaponcraft%5D+%5BEnthusiast%5D">Weaponcraft Enthusiast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortuitous%5D+%5BFind%5D">Fortuitous Find</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLive%5D+%5BFast%5D">Live Fast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5BLegacy%5D">Lost Legacy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BVitality%5D">Rush of Vitality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubtle%5D+%5BStrike%5D">Subtle Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderhanded%5D+%5BDesigns%5D">Underhanded Designs</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="pascal_maynards_sealed_pool_red">
+<h2>Pascal Maynard's Sealed Pool (RED)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (13)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethertorch%5D+%5BRenegade%5D">Aethertorch Renegade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksmith%5D+%5BGenius%5D">Quicksmith Genius</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BFireweaver%5D">Reckless Fireweaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalivating%5D+%5BGremlins%5D">Salivating Gremlins</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrubs%5D">Thriving Grubs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemolish%5D">Demolish</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHijack%5D">Hijack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5Bof%5D+%5BCreativity%5D">Spark of Creativity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BSmash%5D">Built to Smash</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BSparks%5D">Welding Sparks</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="pascal_maynards_sealed_pool_green">
+<h2>Pascal Maynard's Sealed Pool (GREEN)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCowl%5D+%5BProwler%5D">Cowl Prowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElegant%5D+%5BEdgecrafters%5D">Elegant Edgecrafters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D">Highspire Artisan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D">Kujar Seedsculptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D">Peema Outrider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWily%5D+%5BBandar%5D">Wily Bandar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D">Attune with Aether</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLarger%5D+%5BThan%5D+%5BLife%5D">Larger Than Life</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D">Blossoming Defense</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommencement%5D+%5Bof%5D+%5BFestivities%5D">Commencement of Festivities</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDurable%5D+%5BHandicraft%5D">Durable Handicraft</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="pascal_maynards_sealed_pool_artifacts_land_and_multi-colored">
+<h2>Pascal Maynard's Sealed Pool (ARTIFACTS, LAND and MULTI-COLORED)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (18)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BBrawler%5D">Voltaic Brawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccomplished%5D+%5BAutomaton%5D">Accomplished Automaton</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBastion%5D+%5BMastodon%5D">Bastion Mastodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BConstruct%5D">Eager Construct</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D">Prakhata Pillar-Bug</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorkshop%5D+%5BAssistant%5D">Workshop Assistant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmorcraft%5D+%5BJudge%5D">Armorcraft Judge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazardous%5D+%5BConditions%5D">Hazardous Conditions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D">Unlicensed Disintegration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadlock%5D+%5BTrap%5D">Deadlock Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecoction%5D+%5BModule%5D">Decoction Module</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlassblower%5D+%5BPuzzleknot%5D">Glassblower's Puzzleknot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D">Key to the City</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalspinner%5D+%5BPuzzleknot%5D">Metalspinner's Puzzleknot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D">Prophetic Prism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorch%5D+%5BGauntlet%5D">Torch Gauntlet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodweaver%5D+%5BPuzzleknot%5D">Woodweaver's Puzzleknot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D">Blooming Marsh</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Now take a pause to think about what you'd build with this pool.
 
 And Pascal Maynard's build is…
 
-#### Pascal Maynard's Sealed Deck at GP London 2016
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Bastion Mastodon](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBastion%5D+%5BMastodon%5D) 1 [Eager Construct](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BConstruct%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 1 [Dhund Operative](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDhund%5D+%5BOperative%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 1 [Marionette Master](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarionette%5D+%5BMaster%5D) 1 [Prakhata Club Security](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BClub%5D+%5BSecurity%5D) 1 [Thriving Rats](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRats%5D) 1 [Weaponcraft Enthusiast](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaponcraft%5D+%5BEnthusiast%5D) 1 [Armorcraft Judge](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmorcraft%5D+%5BJudge%5D) 1 [Elegant Edgecrafters](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElegant%5D+%5BEdgecrafters%5D) 1 [Highspire Artisan](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 1 [Kujar Seedsculptor](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 1 [Peema Outrider](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 
-
-##### Sorcery (2)
-
-2 [Attune with Aether](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 
-
-##### Instant (5)
-
-1 [Unlicensed Disintegration](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 1 [Subtle Strike](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubtle%5D+%5BStrike%5D) 2 [Welding Sparks](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BSparks%5D) 1 [Blossoming Defense](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 
-
-##### Artifact (3)
-
-1 [Deadlock Trap](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadlock%5D+%5BTrap%5D) 1 [Key to the City](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 1 [Prophetic Prism](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 
-
-##### Land (16)
-
-8 [Forest](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Blooming Marsh](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 
-
-40 Cards 
-
-##### Black (7)
-
-1 [Dhund Operative](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDhund%5D+%5BOperative%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 1 [Marionette Master](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarionette%5D+%5BMaster%5D) 1 [Prakhata Club Security](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BClub%5D+%5BSecurity%5D) 1 [Subtle Strike](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubtle%5D+%5BStrike%5D) 1 [Thriving Rats](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRats%5D) 1 [Weaponcraft Enthusiast](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaponcraft%5D+%5BEnthusiast%5D) 
-
-##### Red (2)
-
-2 [Welding Sparks](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BSparks%5D) 
-
-##### Green (8)
-
-1 [Armorcraft Judge](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmorcraft%5D+%5BJudge%5D) 2 [Attune with Aether](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 1 [Blossoming Defense](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 1 [Elegant Edgecrafters](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElegant%5D+%5BEdgecrafters%5D) 1 [Highspire Artisan](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 1 [Kujar Seedsculptor](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 1 [Peema Outrider](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 
-
-##### Multi colored (1)
-
-1 [Unlicensed Disintegration](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 
-
-##### Colorless (22)
-
-8 [Forest](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Blooming Marsh](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 1 [Bastion Mastodon](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBastion%5D+%5BMastodon%5D) 1 [Deadlock Trap](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadlock%5D+%5BTrap%5D) 1 [Eager Construct](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BConstruct%5D) 1 [Key to the City](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 1 [Prophetic Prism](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-2 [Attune with Aether](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 1 [Blossoming Defense](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 
-
-##### 2 (7)
-
-1 [Eager Construct](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BConstruct%5D) 1 [Key to the City](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 1 [Prophetic Prism](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 1 [Dhund Operative](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDhund%5D+%5BOperative%5D) 1 [Subtle Strike](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubtle%5D+%5BStrike%5D) 1 [Thriving Rats](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRats%5D) 1 [Kujar Seedsculptor](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 
-
-##### 3 (8)
-
-1 [Unlicensed Disintegration](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 1 [Deadlock Trap](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadlock%5D+%5BTrap%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 1 [Weaponcraft Enthusiast](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaponcraft%5D+%5BEnthusiast%5D) 2 [Welding Sparks](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BSparks%5D) 1 [Highspire Artisan](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 
-
-##### 4 (3)
-
-1 [Prakhata Club Security](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BClub%5D+%5BSecurity%5D) 1 [Armorcraft Judge](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmorcraft%5D+%5BJudge%5D) 1 [Peema Outrider](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 
-
-##### 5 (1)
-
-1 [Bastion Mastodon](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBastion%5D+%5BMastodon%5D) 
-
-##### 6 (2)
-
-1 [Marionette Master](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarionette%5D+%5BMaster%5D) 1 [Elegant Edgecrafters](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElegant%5D+%5BEdgecrafters%5D) 
-
-24 Cards 
-
-##### Common (31)
-
-8 [Forest](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Bastion Mastodon](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBastion%5D+%5BMastodon%5D) 1 [Eager Construct](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BConstruct%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 1 [Prophetic Prism](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 1 [Dhund Operative](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDhund%5D+%5BOperative%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 1 [Prakhata Club Security](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BClub%5D+%5BSecurity%5D) 1 [Subtle Strike](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubtle%5D+%5BStrike%5D) 1 [Thriving Rats](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRats%5D) 2 [Welding Sparks](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BSparks%5D) 2 [Attune with Aether](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 1 [Highspire Artisan](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 1 [Kujar Seedsculptor](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 1 [Peema Outrider](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 
-
-##### Uncommon (5)
-
-1 [Unlicensed Disintegration](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 1 [Weaponcraft Enthusiast](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaponcraft%5D+%5BEnthusiast%5D) 1 [Armorcraft Judge](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmorcraft%5D+%5BJudge%5D) 1 [Blossoming Defense](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 1 [Elegant Edgecrafters](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElegant%5D+%5BEdgecrafters%5D) 
-
-##### Rare (4)
-
-1 [Blooming Marsh](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 1 [Deadlock Trap](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadlock%5D+%5BTrap%5D) 1 [Key to the City](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 1 [Marionette Master](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarionette%5D+%5BMaster%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20161008000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elegant+Edgecrafters)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prakhata+Club+Security)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Key+to+the+City)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kujar+Seedsculptor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blooming Marsh";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Unlicensed Disintegration";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bastion Mastodon";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Deadlock Trap";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eager Construct";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Key to the City";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Prakhata Pillar-Bug";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Prophetic Prism";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dhund Operative";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Foundry Screecher";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Marionette Master";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Prakhata Club Security";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Subtle Strike";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thriving Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Weaponcraft Enthusiast";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Welding Sparks";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Armorcraft Judge";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Attune with Aether";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blossoming Defense";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Elegant Edgecrafters";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Highspire Artisan";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kujar Seedsculptor";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Peema Outrider";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="pascal_maynards_sealed_deck_at_gp_london_">
+<h2>Pascal Maynard's Sealed Deck at GP London 2016</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBastion%5D+%5BMastodon%5D">Bastion Mastodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BConstruct%5D">Eager Construct</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D">Prakhata Pillar-Bug</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDhund%5D+%5BOperative%5D">Dhund Operative</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D">Foundry Screecher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarionette%5D+%5BMaster%5D">Marionette Master</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BClub%5D+%5BSecurity%5D">Prakhata Club Security</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRats%5D">Thriving Rats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaponcraft%5D+%5BEnthusiast%5D">Weaponcraft Enthusiast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmorcraft%5D+%5BJudge%5D">Armorcraft Judge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElegant%5D+%5BEdgecrafters%5D">Elegant Edgecrafters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D">Highspire Artisan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D">Kujar Seedsculptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D">Peema Outrider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D">Attune with Aether</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D">Unlicensed Disintegration</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubtle%5D+%5BStrike%5D">Subtle Strike</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BSparks%5D">Welding Sparks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D">Blossoming Defense</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadlock%5D+%5BTrap%5D">Deadlock Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D">Key to the City</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D">Prophetic Prism</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D">Blooming Marsh</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  

@@ -122,107 +122,53 @@ The other style of deck that works with Sylvan Offering is a type of Bear Hug de
 
 [Blood Artist](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) (and [Suture Priest](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suture+Priest)), however, are more what I want. If your opponents are going to get a prize, they need to pay the price; preferably twice with a second [Blood Artist](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) on the battlefield.
 
-#### A Little Help From Our Friends
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141028000000/http://magic.wizards.com/en/decklist/deck-list-ec7005bfc84faacb9b162bbe8db49761?n=A%20Little%20Help%20From%20Our%20Friends)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Priest of Titania](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 2 [Heedless One](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 3 [Wellwisher](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 3 [Viridian Zealot](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 4 [Suture Priest](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuture%5D+%5BPriest%5D) 4 [Blood Artist](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BArtist%5D) 3 [Massacre Wurm](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMassacre%5D+%5BWurm%5D) 
-
-##### Sorcery (7)
-
-4 [Sylvan Offering](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BOffering%5D) 3 [Phyrexian Rebirth](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRebirth%5D) 
-
-##### Enchantment (6)
-
-3 [Primal Vigor](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BVigor%5D) 3 [Screams from Within](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreams%5D+%5Bfrom%5D+%5BWithin%5D) 
-
-##### Land (24)
-
-4 [Sandsteppe Citadel](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 4 [Temple of Plenty](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 4 [Temple of Malady](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 4 [Woodland Cemetery](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BCemetery%5D) 4 [Gilt-Leaf Palace](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BPalace%5D) 4 [Temple Garden](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 
-
-60 Cards 
-
-##### White (7)
-
-4 [Suture Priest](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuture%5D+%5BPriest%5D) 3 [Phyrexian Rebirth](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRebirth%5D) 
-
-##### Black (10)
-
-4 [Blood Artist](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BArtist%5D) 3 [Massacre Wurm](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMassacre%5D+%5BWurm%5D) 3 [Screams from Within](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreams%5D+%5Bfrom%5D+%5BWithin%5D) 
-
-##### Green (19)
-
-4 [Sylvan Offering](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BOffering%5D) 4 [Priest of Titania](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 3 [Primal Vigor](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BVigor%5D) 2 [Heedless One](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 3 [Wellwisher](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 3 [Viridian Zealot](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 
-
-##### Colorless (24)
-
-4 [Sandsteppe Citadel](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 4 [Temple of Plenty](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 4 [Temple of Malady](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 4 [Woodland Cemetery](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BCemetery%5D) 4 [Gilt-Leaf Palace](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BPalace%5D) 4 [Temple Garden](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Sylvan Offering](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BOffering%5D) 
-
-##### 2 (18)
-
-4 [Priest of Titania](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 3 [Wellwisher](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 3 [Viridian Zealot](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 4 [Suture Priest](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuture%5D+%5BPriest%5D) 4 [Blood Artist](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BArtist%5D) 
-
-##### 3 (3)
-
-3 [Screams from Within](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreams%5D+%5Bfrom%5D+%5BWithin%5D) 
-
-##### 4 (2)
-
-2 [Heedless One](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 
-
-##### 5 (3)
-
-3 [Primal Vigor](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BVigor%5D) 
-
-##### 6 (6)
-
-3 [Massacre Wurm](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMassacre%5D+%5BWurm%5D) 3 [Phyrexian Rebirth](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRebirth%5D) 
-
-36 Cards 
-
-##### Common (11)
-
-4 [Priest of Titania](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 3 [Wellwisher](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 4 [Suture Priest](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuture%5D+%5BPriest%5D) 
-
-##### Uncommon (13)
-
-2 [Heedless One](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 4 [Blood Artist](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BArtist%5D) 3 [Screams from Within](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreams%5D+%5Bfrom%5D+%5BWithin%5D) 4 [Sandsteppe Citadel](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 
-
-##### Rare (33)
-
-4 [Sylvan Offering](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BOffering%5D) 3 [Primal Vigor](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BVigor%5D) 3 [Viridian Zealot](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 3 [Phyrexian Rebirth](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRebirth%5D) 4 [Temple of Plenty](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 4 [Temple of Malady](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 4 [Woodland Cemetery](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BCemetery%5D) 4 [Gilt-Leaf Palace](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BPalace%5D) 4 [Temple Garden](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 
-
-##### Mythic (3)
-
-3 [Massacre Wurm](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMassacre%5D+%5BWurm%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Offering)
-
-[Deal Another Hand](https://web.archive.org/web/20141028000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Screams+from+Within)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gilt-Leaf+Palace)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wellwisher)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Screams+from+Within)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Viridian+Zealot)
+<section class="archive-deck" data-deck id="a_little_help_from_our_friends">
+<h2>A Little Help From Our Friends</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D">Priest of Titania</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D">Heedless One</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D">Wellwisher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D">Viridian Zealot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuture%5D+%5BPriest%5D">Suture Priest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BArtist%5D">Blood Artist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMassacre%5D+%5BWurm%5D">Massacre Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BOffering%5D">Sylvan Offering</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRebirth%5D">Phyrexian Rebirth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BVigor%5D">Primal Vigor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreams%5D+%5Bfrom%5D+%5BWithin%5D">Screams from Within</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D">Sandsteppe Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D">Temple of Plenty</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D">Temple of Malady</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BCemetery%5D">Woodland Cemetery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BPalace%5D">Gilt-Leaf Palace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The goal of the deck is to play a large Sylvan Offering, then leave your opponents hoping you don't give them the tokens. The deck is best explained by breaking it down into its parts.
 

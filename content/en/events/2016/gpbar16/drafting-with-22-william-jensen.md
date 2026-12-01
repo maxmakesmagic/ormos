@@ -112,105 +112,70 @@ Jensen again left [Gatstaf Arsonists](https://web.archive.org/web/20160417000000
 
 Jensen registered the following 40 cards.
 
-#### William Jensen's Red-Green Werewolves – Grand Prix Barcelona 2016 Draft #1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-2 [Bloodmad Vampire](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodmad%5D+%5BVampire%5D) 2 [Gatstaf Arsonists](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatstaf%5D+%5BArsonists%5D) 2 [Gibbering Fiend](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BFiend%5D) 2 [Ulrich's Kindred](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlrich%5D+%5BKindred%5D) 1 [Falkenrath Gorger](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 1 [Goldnight Castigator](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldnight%5D+%5BCastigator%5D) 1 [Howlpack Wolf](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowlpack%5D+%5BWolf%5D) 1 [Mad Prophet](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BProphet%5D) 1 [Sanguinary Mage](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanguinary%5D+%5BMage%5D) 1 [Byway Courier](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BByway%5D+%5BCourier%5D) 1 [Silverfur Partisan](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverfur%5D+%5BPartisan%5D) 
-
-##### Sorcery (7)
-
-3 [Rabid Bite](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BBite%5D) 2 [Reduce to Ashes](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReduce%5D+%5Bto%5D+%5BAshes%5D) 2 [Tormenting Voice](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 
-
-##### Enchantment (1)
-
-1 [Spiteful Motives](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BMotives%5D) 
-
-##### Land (17)
-
-10 [Mountain](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-40 Cards 
-
-##### Sideboard (13)
-
-1 [Epitaph Golem](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpitaph%5D+%5BGolem%5D) 3 [Convicted Killer](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvicted%5D+%5BKiller%5D) 2 [Ulvenwald Mysteries](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BMysteries%5D) 1 [Dual Shot](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDual%5D+%5BShot%5D) 1 [Insolent Neonate](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 1 [Uncaged Fury](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUncaged%5D+%5BFury%5D) 1 [Cryptolith Rite](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptolith%5D+%5BRite%5D) 1 [Equestrian Skill](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEquestrian%5D+%5BSkill%5D) 1 [Loam Dryad](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoam%5D+%5BDryad%5D) 1 [Veteran Cathar](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BCathar%5D) 
-
-##### Red (24)
-
-2 [Bloodmad Vampire](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodmad%5D+%5BVampire%5D) 2 [Gatstaf Arsonists](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatstaf%5D+%5BArsonists%5D) 2 [Gibbering Fiend](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BFiend%5D) 2 [Reduce to Ashes](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReduce%5D+%5Bto%5D+%5BAshes%5D) 2 [Tormenting Voice](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 2 [Ulrich's Kindred](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlrich%5D+%5BKindred%5D) 1 [Falkenrath Gorger](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 1 [Goldnight Castigator](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldnight%5D+%5BCastigator%5D) 1 [Howlpack Wolf](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowlpack%5D+%5BWolf%5D) 1 [Mad Prophet](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BProphet%5D) 1 [Sanguinary Mage](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanguinary%5D+%5BMage%5D) 1 [Spiteful Motives](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BMotives%5D) 3 [Convicted Killer](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvicted%5D+%5BKiller%5D) 1 [Dual Shot](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDual%5D+%5BShot%5D) 1 [Insolent Neonate](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 1 [Uncaged Fury](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUncaged%5D+%5BFury%5D) 
-
-##### Green (11)
-
-3 [Rabid Bite](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BBite%5D) 1 [Byway Courier](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BByway%5D+%5BCourier%5D) 1 [Silverfur Partisan](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverfur%5D+%5BPartisan%5D) 2 [Ulvenwald Mysteries](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BMysteries%5D) 1 [Cryptolith Rite](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptolith%5D+%5BRite%5D) 1 [Equestrian Skill](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEquestrian%5D+%5BSkill%5D) 1 [Loam Dryad](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoam%5D+%5BDryad%5D) 1 [Veteran Cathar](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BCathar%5D) 
-
-##### Colorless (18)
-
-10 [Mountain](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Epitaph Golem](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpitaph%5D+%5BGolem%5D) 
-
-53 Cards 
-
-##### 1 (4)
-
-1 [Falkenrath Gorger](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 1 [Dual Shot](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDual%5D+%5BShot%5D) 1 [Insolent Neonate](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 1 [Loam Dryad](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoam%5D+%5BDryad%5D) 
-
-##### 2 (10)
-
-3 [Rabid Bite](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BBite%5D) 2 [Gibbering Fiend](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BFiend%5D) 2 [Tormenting Voice](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 1 [Sanguinary Mage](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanguinary%5D+%5BMage%5D) 1 [Cryptolith Rite](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptolith%5D+%5BRite%5D) 1 [Veteran Cathar](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BCathar%5D) 
-
-##### 3 (13)
-
-2 [Bloodmad Vampire](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodmad%5D+%5BVampire%5D) 2 [Ulrich's Kindred](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlrich%5D+%5BKindred%5D) 1 [Howlpack Wolf](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowlpack%5D+%5BWolf%5D) 1 [Byway Courier](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BByway%5D+%5BCourier%5D) 1 [Silverfur Partisan](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverfur%5D+%5BPartisan%5D) 3 [Convicted Killer](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvicted%5D+%5BKiller%5D) 2 [Ulvenwald Mysteries](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BMysteries%5D) 1 [Uncaged Fury](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUncaged%5D+%5BFury%5D) 
-
-##### 4 (4)
-
-1 [Goldnight Castigator](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldnight%5D+%5BCastigator%5D) 1 [Mad Prophet](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BProphet%5D) 1 [Spiteful Motives](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BMotives%5D) 1 [Equestrian Skill](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEquestrian%5D+%5BSkill%5D) 
-
-##### 5 (5)
-
-2 [Gatstaf Arsonists](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatstaf%5D+%5BArsonists%5D) 2 [Reduce to Ashes](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReduce%5D+%5Bto%5D+%5BAshes%5D) 1 [Epitaph Golem](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpitaph%5D+%5BGolem%5D) 
-
-36 Cards 
-
-##### Common (38)
-
-10 [Mountain](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Rabid Bite](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BBite%5D) 2 [Bloodmad Vampire](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodmad%5D+%5BVampire%5D) 2 [Gatstaf Arsonists](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatstaf%5D+%5BArsonists%5D) 2 [Reduce to Ashes](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReduce%5D+%5Bto%5D+%5BAshes%5D) 2 [Tormenting Voice](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 1 [Howlpack Wolf](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowlpack%5D+%5BWolf%5D) 1 [Sanguinary Mage](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanguinary%5D+%5BMage%5D) 1 [Byway Courier](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BByway%5D+%5BCourier%5D) 3 [Convicted Killer](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvicted%5D+%5BKiller%5D) 1 [Dual Shot](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDual%5D+%5BShot%5D) 1 [Insolent Neonate](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 1 [Equestrian Skill](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEquestrian%5D+%5BSkill%5D) 1 [Loam Dryad](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoam%5D+%5BDryad%5D) 
-
-##### Uncommon (11)
-
-2 [Gibbering Fiend](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BFiend%5D) 2 [Ulrich's Kindred](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlrich%5D+%5BKindred%5D) 1 [Mad Prophet](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BProphet%5D) 1 [Spiteful Motives](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BMotives%5D) 1 [Epitaph Golem](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpitaph%5D+%5BGolem%5D) 2 [Ulvenwald Mysteries](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BMysteries%5D) 1 [Uncaged Fury](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUncaged%5D+%5BFury%5D) 1 [Veteran Cathar](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BCathar%5D) 
-
-##### Rare (3)
-
-1 [Falkenrath Gorger](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 1 [Silverfur Partisan](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverfur%5D+%5BPartisan%5D) 1 [Cryptolith Rite](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptolith%5D+%5BRite%5D) 
-
-##### Mythic (1)
-
-1 [Goldnight Castigator](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldnight%5D+%5BCastigator%5D) 
-
-53 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20160417000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Byway+Courier)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goldnight+Castigator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gatstaf+Arsonists)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rabid Bite";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bloodmad Vampire";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gatstaf Arsonists";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gibbering Fiend";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reduce to Ashes";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tormenting Voice";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ulrich's Kindred";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Falkenrath Gorger";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Goldnight Castigator";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Howlpack Wolf";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mad Prophet";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sanguinary Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spiteful Motives";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Byway Courier";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Silverfur Partisan";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Epitaph Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Convicted Killer";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ulvenwald Mysteries";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dual Shot";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Insolent Neonate";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Uncaged Fury";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cryptolith Rite";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Equestrian Skill";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Loam Dryad";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Veteran Cathar";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="william_jensens_red-green_werewolves__grand_prix_barcelona__draft_">
+<h2>William Jensen's Red-Green Werewolves – Grand Prix Barcelona 2016 Draft #1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodmad%5D+%5BVampire%5D">Bloodmad Vampire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatstaf%5D+%5BArsonists%5D">Gatstaf Arsonists</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BFiend%5D">Gibbering Fiend</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlrich%5D+%5BKindred%5D">Ulrich's Kindred</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D">Falkenrath Gorger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldnight%5D+%5BCastigator%5D">Goldnight Castigator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowlpack%5D+%5BWolf%5D">Howlpack Wolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BProphet%5D">Mad Prophet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanguinary%5D+%5BMage%5D">Sanguinary Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BByway%5D+%5BCourier%5D">Byway Courier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverfur%5D+%5BPartisan%5D">Silverfur Partisan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BBite%5D">Rabid Bite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReduce%5D+%5Bto%5D+%5BAshes%5D">Reduce to Ashes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D">Tormenting Voice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BMotives%5D">Spiteful Motives</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (13)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpitaph%5D+%5BGolem%5D">Epitaph Golem</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvicted%5D+%5BKiller%5D">Convicted Killer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BMysteries%5D">Ulvenwald Mysteries</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDual%5D+%5BShot%5D">Dual Shot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D">Insolent Neonate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUncaged%5D+%5BFury%5D">Uncaged Fury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptolith%5D+%5BRite%5D">Cryptolith Rite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEquestrian%5D+%5BSkill%5D">Equestrian Skill</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoam%5D+%5BDryad%5D">Loam Dryad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BCathar%5D">Veteran Cathar</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 "It was a pretty straightforward draft and build," Jensen said. Although he had some werewolf-themed cards, there was no reason to go all-in on that, and since he already had plenty of alternative three-drops, all copies of [Convicted Killer](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Convicted+Killer) ended up in his sideboard.
 

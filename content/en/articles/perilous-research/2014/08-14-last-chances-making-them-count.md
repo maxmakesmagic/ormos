@@ -62,115 +62,79 @@ Hello and welcome back to Perilous Research! With [Pro Tour *Magic 2015*](/en/ar
 
 Earlier this week, I asked social media for PTQ-winning decklists from recent weeks. The response was incredible. Let's take a look at what people used to secure their spot in the competition at Pro Tour *Khans of Tarkir*:
 
-#### Devin Koepke's Jund
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140814000000/http://magic.wizards.com/en/decklist/deck-list-5fbed9ffa7227d9839ecb0ca95b543ab.txt?n=Devin%20Koepke%27s%20Jund)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Liliana of the Veil](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil)
-
-##### Creature (13)
-
-4 [Tarmogoyf](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf)3 [Scavenging Ooze](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)4 [Dark Confidant](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BConfidant)2 [Huntmaster of the Fells](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Huntmaster%2Bof%2Bthe%2BFells)
-
-##### Sorcery (8)
-
-4 [Thoughtseize](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)4 [Inquisition of Kozilek](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek)
-
-##### Instant (11)
-
-4 [Lightning Bolt](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BBolt)3 [Abrupt Decay](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay)2 [Terminate](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Terminate)2 [Slaughter Pact](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BPact)
-
-##### Land (24)
-
-4 [Verdant Catacombs](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)2 [Marsh Flats](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats)1 [Misty Rainforest](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest)4 [Raging Ravine](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raging%2BRavine)2 [Grove of the Burnwillows](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grove%2Bof%2Bthe%2BBurnwillows)4 [Blackcleave Cliffs](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blackcleave%2BCliffs)1 [Blood Crypt](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blood%2BCrypt)1 [Stomping Ground](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)1 [Overgrown Tomb](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb)1 [Twilight Mire](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Twilight%2BMire)2 [Swamp](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)1 [Forest](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Thrun the Last Troll2 [Ancient Grudge](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancient%2BGrudge)4 [Molten Rain](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Molten%2BRain)1 [Golgari Charm](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm)1 [Rakdos Charm](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rakdos%2BCharm)2 [Slaughter Games](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BGames)3 [Anger of the Gods](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anger%2Bof%2Bthe%2BGods)1 [Olivia Voldaren](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Olivia%2BVoldaren)
-
-##### Black (16)
-
-4 [Thoughtseize](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)4 [Inquisition of Kozilek](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek)4 [Liliana of the Veil](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil)4 [Dark Confidant](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BConfidant)
-
-##### Red (13)
-
-4 [Lightning Bolt](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BBolt)2 [Ancient Grudge](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancient%2BGrudge)4 [Molten Rain](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Molten%2BRain)3 [Anger of the Gods](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anger%2Bof%2Bthe%2BGods)
-
-##### Green (7)
-
-4 [Tarmogoyf](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf)3 [Scavenging Ooze](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)
-
-##### Multi colored (12)
-
-3 [Abrupt Decay](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay)2 [Terminate](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Terminate)2 [Huntmaster of the Fells](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Huntmaster%2Bof%2Bthe%2BFells)1 [Golgari Charm](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm)1 [Rakdos Charm](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rakdos%2BCharm)2 [Slaughter Games](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BGames)1 [Olivia Voldaren](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Olivia%2BVoldaren)
-
-##### Colorless (27)
-
-2 [Slaughter Pact](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BPact)4 [Verdant Catacombs](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)2 [Marsh Flats](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats)1 [Misty Rainforest](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest)4 [Raging Ravine](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raging%2BRavine)2 [Grove of the Burnwillows](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grove%2Bof%2Bthe%2BBurnwillows)4 [Blackcleave Cliffs](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blackcleave%2BCliffs)1 [Blood Crypt](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blood%2BCrypt)1 [Stomping Ground](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)1 [Overgrown Tomb](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb)1 [Twilight Mire](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Twilight%2BMire)2 [Swamp](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)1 [Forest](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)1 Thrun the Last Troll
-
-75 Cards
-
-##### (1)
-
-1 Thrun the Last Troll
-
-##### 1 (12)
-
-4 [Thoughtseize](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)4 [Inquisition of Kozilek](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek)4 [Lightning Bolt](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BBolt)
-
-##### 2 (20)
-
-3 [Abrupt Decay](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay)2 [Terminate](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Terminate)4 [Tarmogoyf](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf)3 [Scavenging Ooze](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)4 [Dark Confidant](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BConfidant)2 [Ancient Grudge](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancient%2BGrudge)1 [Golgari Charm](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm)1 [Rakdos Charm](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rakdos%2BCharm)
-
-##### 3 (11)
-
-4 [Liliana of the Veil](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil)4 [Molten Rain](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Molten%2BRain)3 [Anger of the Gods](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anger%2Bof%2Bthe%2BGods)
-
-##### 4 (5)
-
-2 [Huntmaster of the Fells](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Huntmaster%2Bof%2Bthe%2BFells)2 [Slaughter Games](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BGames)1 [Olivia Voldaren](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Olivia%2BVoldaren)
-
-49 Cards
-
-##### Common (16)
-
-4 [Lightning Bolt](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BBolt)2 [Terminate](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Terminate)2 [Swamp](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)1 [Forest](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)1 Thrun the Last Troll2 [Ancient Grudge](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancient%2BGrudge)4 [Molten Rain](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Molten%2BRain)
-
-##### Uncommon (6)
-
-4 [Inquisition of Kozilek](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inquisition%2Bof%2BKozilek)1 [Golgari Charm](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm)1 [Rakdos Charm](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rakdos%2BCharm)
-
-##### Rare (36)
-
-4 [Thoughtseize](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)3 [Abrupt Decay](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay)2 [Slaughter Pact](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BPact)3 [Scavenging Ooze](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)4 [Verdant Catacombs](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)2 [Marsh Flats](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats)1 [Misty Rainforest](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest)4 [Raging Ravine](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raging%2BRavine)4 [Blackcleave Cliffs](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blackcleave%2BCliffs)1 [Blood Crypt](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blood%2BCrypt)1 [Stomping Ground](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)1 [Overgrown Tomb](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb)1 [Twilight Mire](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Twilight%2BMire)2 [Slaughter Games](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BGames)3 [Anger of the Gods](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anger%2Bof%2Bthe%2BGods)
-
-##### Mythic (17)
-
-4 [Liliana of the Veil](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2Bof%2Bthe%2BVeil)4 [Tarmogoyf](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf)4 [Dark Confidant](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BConfidant)2 [Huntmaster of the Fells](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Huntmaster%2Bof%2Bthe%2BFells)2 [Grove of the Burnwillows](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grove%2Bof%2Bthe%2BBurnwillows)1 [Olivia Voldaren](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Olivia%2BVoldaren)
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)
-
-[Deal Another Hand](https://web.archive.org/web/20140814000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Catacombs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Slaughter+Pact)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abrupt+Decay)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blackcleave+Cliffs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blackcleave+Cliffs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
+<section class="archive-deck" data-deck id="devin_koepkes_jund">
+<h2>Devin Koepke's Jund</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Liliana%2Bof%2Bthe%2BVeil">Liliana of the Veil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tarmogoyf">Tarmogoyf</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Scavenging%2BOoze">Scavenging Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dark%2BConfidant">Dark Confidant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Huntmaster%2Bof%2Bthe%2BFells">Huntmaster of the Fells</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Inquisition%2Bof%2BKozilek">Inquisition of Kozilek</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lightning%2BBolt">Lightning Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Abrupt%2BDecay">Abrupt Decay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Terminate">Terminate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Slaughter%2BPact">Slaughter Pact</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Verdant%2BCatacombs">Verdant Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Marsh%2BFlats">Marsh Flats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Misty%2BRainforest">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Raging%2BRavine">Raging Ravine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Grove%2Bof%2Bthe%2BBurnwillows">Grove of the Burnwillows</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Blackcleave%2BCliffs">Blackcleave Cliffs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Blood%2BCrypt">Blood Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stomping%2BGround">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Overgrown%2BTomb">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Twilight%2BMire">Twilight Mire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thrun+the+Last+Troll">Thrun the Last Troll</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ancient%2BGrudge">Ancient Grudge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Molten%2BRain">Molten Rain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Golgari%2BCharm">Golgari Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rakdos%2BCharm">Rakdos Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Slaughter%2BGames">Slaughter Games</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Anger%2Bof%2Bthe%2BGods">Anger of the Gods</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Olivia%2BVoldaren">Olivia Voldaren</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Devin Koepke managed to take down a PTQ with Jund. Jund uses the format's best removal, disruption, and threats in tandem to win games on the back of its cards superior power level. Jund matches up well against [Birthing Pod](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) decks because of [Thoughtseize](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and [Anger of the Gods](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods). [Abrupt Decay](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) is a nice upgrade to the traditional Jund shell that has become increasingly successful given the popularity of [Splinter Twin](https://web.archive.org/web/20140814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) strategies. Devin Koepke has been grinding his way through various *Magic* tournaments over the course of the last few years. His Modern Jund deck gave him the opportunity to show what he's capable of at the world's biggest stage in Honolulu last fall.
 

@@ -78,108 +78,79 @@ While we talk about "[Birthing Pod](https://web.archive.org/web/20141126000000/h
 
 The combo in this version is an infinite life combo, achieved through the combination of [Spike Feeder](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Feeder) and [Archangel of Thune](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+of+Thune). But, as you can see from the list, that's just a side dish. The main dish of this deck is actually midrange beatdown. I personally like this sort of deck, where there is a game-winning strategy separate from the combo. If you manage to get the combo, great, but the deck can still function without it.
 
-#### Kevin Grove's Birthing Pod
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141126000000/http://magic.wizards.com/en/decklist/deck-list-45f0b16bf4d5d14277814e5a3be8583a.txt?n=Kevin%20Grove%27s%20Birthing%20Pod)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-4 [Birds of Paradise](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 3 [Wall of Roots](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BRoots) 3 [Voice of Resurgence](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voice%2Bof%2BResurgence) 3 [Kitchen Finks](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kitchen%2BFinks) 2 [Siege Rhino](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 2 [Noble Hierarch](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Noble%2BHierarch) 2 [Archangel of Thune](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Archangel%2Bof%2BThune) 1 [Orzhov Pontiff](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Orzhov%2BPontiff) 1 [Reclamation Sage](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reclamation%2BSage) 1 [Murderous Redcap](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BRedcap) 1 [Scavenging Ooze](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze) 1 [Shriekmaw](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shriekmaw) 1 [Linvala, Keeper of Silence](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Linvala%252C%2BKeeper%2Bof%2BSilence) 1 [Sin Collector](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sin%2BCollector) 1 [Spellskite](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spellskite) 1 [Spike Feeder](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spike%2BFeeder) 1 [Eternal Witness](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eternal%2BWitness) 1 [Restoration Angel](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Restoration%2BAngel) 
-
-##### Instant (3)
-
-3 [Abrupt Decay](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay) 
-
-##### Artifact (4)
-
-4 [Birthing Pod](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birthing%2BPod) 
-
-##### Land (23)
-
-4 [Verdant Catacombs](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs) 4 [Windswept Heath](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Windswept%2BHeath) 3 [Forest](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 3 [Razorverge Thicket](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Razorverge%2BThicket) 2 [Overgrown Tomb](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 3 [Gavony Township](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gavony%2BTownship) 1 [Temple Garden](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden) 1 [Swamp](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 1 [Godless Shrine](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine) 1 [Plains](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Orzhov Pontiff](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Orzhov%2BPontiff) 1 [Sin Collector](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sin%2BCollector) 4 [Thoughtseize](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 2 [Choke](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Choke) 2 [Fracturing Gust](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fracturing%2BGust) 2 [Path to Exile](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile) 1 [Entomber Exarch](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Entomber%2BExarch) 1 [Eidolon of Rhetoric](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BRhetoric) 1 [Thrun, the Last Troll](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thrun%252C%2Bthe%2BLast%2BTroll) 
-
-##### White (7)
-
-2 [Archangel of Thune](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Archangel%2Bof%2BThune) 1 [Linvala, Keeper of Silence](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Linvala%252C%2BKeeper%2Bof%2BSilence) 1 [Restoration Angel](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Restoration%2BAngel) 2 [Path to Exile](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile) 1 [Eidolon of Rhetoric](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BRhetoric) 
-
-##### Black (6)
-
-1 [Shriekmaw](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shriekmaw) 4 [Thoughtseize](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 1 [Entomber Exarch](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Entomber%2BExarch) 
-
-##### Green (20)
-
-4 [Birds of Paradise](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 3 [Wall of Roots](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BRoots) 2 [Noble Hierarch](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Noble%2BHierarch) 1 [Reclamation Sage](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reclamation%2BSage) 1 [Scavenging Ooze](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze) 1 [Spike Feeder](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spike%2BFeeder) 1 [Eternal Witness](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eternal%2BWitness) 4 [Birthing Pod](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birthing%2BPod) 2 [Choke](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Choke) 1 [Thrun, the Last Troll](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thrun%252C%2Bthe%2BLast%2BTroll) 
-
-##### Multi colored (18)
-
-3 [Voice of Resurgence](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voice%2Bof%2BResurgence) 3 [Kitchen Finks](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kitchen%2BFinks) 2 [Siege Rhino](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 2 [Orzhov Pontiff](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Orzhov%2BPontiff) 1 [Murderous Redcap](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BRedcap) 2 [Sin Collector](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sin%2BCollector) 3 [Abrupt Decay](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay) 2 [Fracturing Gust](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fracturing%2BGust) 
-
-##### Colorless (24)
-
-1 [Spellskite](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spellskite) 4 [Verdant Catacombs](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs) 4 [Windswept Heath](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Windswept%2BHeath) 3 [Forest](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 3 [Razorverge Thicket](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Razorverge%2BThicket) 2 [Overgrown Tomb](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 3 [Gavony Township](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gavony%2BTownship) 1 [Temple Garden](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden) 1 [Swamp](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 1 [Godless Shrine](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine) 1 [Plains](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 
-
-75 Cards 
-
-##### 1 (12)
-
-4 [Birds of Paradise](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 2 [Noble Hierarch](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Noble%2BHierarch) 4 [Thoughtseize](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 2 [Path to Exile](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile) 
-
-##### 2 (11)
-
-3 [Wall of Roots](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BRoots) 3 [Voice of Resurgence](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voice%2Bof%2BResurgence) 1 [Scavenging Ooze](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze) 1 [Spellskite](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spellskite) 3 [Abrupt Decay](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay) 
-
-##### 3 (13)
-
-3 [Kitchen Finks](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kitchen%2BFinks) 2 [Orzhov Pontiff](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Orzhov%2BPontiff) 1 [Reclamation Sage](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reclamation%2BSage) 2 [Sin Collector](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sin%2BCollector) 1 [Spike Feeder](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spike%2BFeeder) 1 [Eternal Witness](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eternal%2BWitness) 2 [Choke](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Choke) 1 [Eidolon of Rhetoric](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BRhetoric) 
-
-##### 4 (11)
-
-2 [Siege Rhino](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 1 [Murderous Redcap](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BRedcap) 1 [Linvala, Keeper of Silence](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Linvala%252C%2BKeeper%2Bof%2BSilence) 1 [Restoration Angel](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Restoration%2BAngel) 4 [Birthing Pod](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birthing%2BPod) 1 [Entomber Exarch](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Entomber%2BExarch) 1 [Thrun, the Last Troll](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thrun%252C%2Bthe%2BLast%2BTroll) 
-
-##### 5 (5)
-
-2 [Archangel of Thune](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Archangel%2Bof%2BThune) 1 [Shriekmaw](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shriekmaw) 2 [Fracturing Gust](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fracturing%2BGust) 
-
-52 Cards 
-
-##### Common (8)
-
-3 [Wall of Roots](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BRoots) 3 [Forest](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 1 [Swamp](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 1 [Plains](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 
-
-##### Uncommon (16)
-
-3 [Kitchen Finks](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kitchen%2BFinks) 1 [Reclamation Sage](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reclamation%2BSage) 1 [Murderous Redcap](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BRedcap) 1 [Shriekmaw](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shriekmaw) 2 [Sin Collector](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sin%2BCollector) 1 [Spike Feeder](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spike%2BFeeder) 1 [Eternal Witness](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eternal%2BWitness) 2 [Choke](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Choke) 2 [Path to Exile](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile) 1 [Entomber Exarch](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Entomber%2BExarch) 1 [Eidolon of Rhetoric](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BRhetoric) 
-
-##### Rare (42)
-
-4 [Birds of Paradise](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 2 [Siege Rhino](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BRhino) 2 [Noble Hierarch](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Noble%2BHierarch) 2 [Orzhov Pontiff](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Orzhov%2BPontiff) 1 [Scavenging Ooze](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze) 1 [Spellskite](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spellskite) 1 [Restoration Angel](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Restoration%2BAngel) 4 [Birthing Pod](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birthing%2BPod) 3 [Abrupt Decay](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay) 4 [Verdant Catacombs](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs) 4 [Windswept Heath](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Windswept%2BHeath) 3 [Razorverge Thicket](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Razorverge%2BThicket) 2 [Overgrown Tomb](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 3 [Gavony Township](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gavony%2BTownship) 1 [Temple Garden](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden) 1 [Godless Shrine](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine) 4 [Thoughtseize](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 
-
-##### Mythic (9)
-
-3 [Voice of Resurgence](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voice%2Bof%2BResurgence) 2 [Archangel of Thune](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Archangel%2Bof%2BThune) 1 [Linvala, Keeper of Silence](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Linvala%252C%2BKeeper%2Bof%2BSilence) 2 [Fracturing Gust](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fracturing%2BGust) 1 [Thrun, the Last Troll](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thrun%252C%2Bthe%2BLast%2BTroll) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise) 
-
-[Deal Another Hand](https://web.archive.org/web/20141126000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Archangel+of+Thune)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voice+of+Resurgence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Catacombs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birthing+Pod)
+<section class="archive-deck" data-deck id="kevin_groves_birthing_pod">
+<h2>Kevin Grove's Birthing Pod</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Birds%2Bof%2BParadise">Birds of Paradise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wall%2Bof%2BRoots">Wall of Roots</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Voice%2Bof%2BResurgence">Voice of Resurgence</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kitchen%2BFinks">Kitchen Finks</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Siege%2BRhino">Siege Rhino</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Noble%2BHierarch">Noble Hierarch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Archangel%2Bof%2BThune">Archangel of Thune</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Orzhov%2BPontiff">Orzhov Pontiff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Reclamation%2BSage">Reclamation Sage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Murderous%2BRedcap">Murderous Redcap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Scavenging%2BOoze">Scavenging Ooze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Shriekmaw">Shriekmaw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Linvala%252C%2BKeeper%2Bof%2BSilence">Linvala, Keeper of Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sin%2BCollector">Sin Collector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spellskite">Spellskite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spike%2BFeeder">Spike Feeder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Eternal%2BWitness">Eternal Witness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Restoration%2BAngel">Restoration Angel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Abrupt%2BDecay">Abrupt Decay</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Birthing%2BPod">Birthing Pod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Verdant%2BCatacombs">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Windswept%2BHeath">Windswept Heath</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Razorverge%2BThicket">Razorverge Thicket</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Overgrown%2BTomb">Overgrown Tomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gavony%2BTownship">Gavony Township</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2BGarden">Temple Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Godless%2BShrine">Godless Shrine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Orzhov%2BPontiff">Orzhov Pontiff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sin%2BCollector">Sin Collector</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Choke">Choke</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Fracturing%2BGust">Fracturing Gust</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Path%2Bto%2BExile">Path to Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Entomber%2BExarch">Entomber Exarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Eidolon%2Bof%2BRhetoric">Eidolon of Rhetoric</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thrun%252C%2Bthe%2BLast%2BTroll">Thrun, the Last Troll</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

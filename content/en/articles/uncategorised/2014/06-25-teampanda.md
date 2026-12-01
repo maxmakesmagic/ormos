@@ -63,120 +63,85 @@ This deck relies on the same [Thoughtseize](https://web.archive.org/web/20140625
 
 You can read more about [Mariah's story, here](https://www.giveforward.com/fundraiser/78s4/mariah-s-medical-fund).
 
-#### Ben Friedman's Black-White Midrange
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140625000000/http://magic.wizards.com/en/decklist/deck-list-db51465bbbd24a54004e95cb8393abfa.txt?n=Ben%20Friedman%27s%20Black-White%20Midrange)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Elspeth, Sun's Champion](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion)
-
-##### Creature (14)
-
-4 [Lifebane Zombie](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lifebane%2BZombie)2 [Obzedat, Ghost Council](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Obzedat%252C%2BGhost%2BCouncil)4 [Desecration Demon](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Desecration%2BDemon)4 [Pack Rat](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pack%2BRat)
-
-##### Sorcery (5)
-
-1 [Read the Bones](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Read%2Bthe%2BBones)4 [Thoughtseize](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)
-
-##### Instant (7)
-
-2 [Hero's Downfall](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2527s%2BDownfall)3 [Devour Flesh](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Devour%2BFlesh)2 [Ultimate Price](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ultimate%2BPrice)
-
-##### Artifact (1)
-
-1 [Whip of Erebos](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Whip%2Bof%2BErebos)
-
-##### Enchantment (5)
-
-2 [Banishing Light](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)3 [Underworld Connections](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Underworld%2BConnections)
-
-##### Land (26)
-
-4 [Temple of Silence](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)1 [Orzhov Guildgate](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Orzhov%2BGuildgate)4 [Mutavault](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)4 [Godless Shrine](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine)3 [Plains](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)10 [Swamp](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Banishing Light](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)1 [Whip of Erebos](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Whip%2Bof%2BErebos)1 [Obzedat, Ghost Council](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Obzedat%252C%2BGhost%2BCouncil)1 [Underworld Connections](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Underworld%2BConnections)1 [Deicide](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deicide)1 [Bile Blight](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight)1 [Erebos, God of the Dead](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Erebos%252C%2BGod%2Bof%2Bthe%2BDead)2 [Pharika's Cure](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pharika%2527s%2BCure)2 [Sin Collector](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sin%2BCollector)2 [Doom Blade](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade)2 [Duress](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duress)
-
-##### White (6)
-
-3 [Banishing Light](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)2 [Elspeth, Sun's Champion](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion)1 [Deicide](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deicide)
-
-##### Black (38)
-
-2 [Hero's Downfall](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2527s%2BDownfall)2 [Whip of Erebos](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Whip%2Bof%2BErebos)1 [Read the Bones](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Read%2Bthe%2BBones)4 [Lifebane Zombie](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lifebane%2BZombie)3 [Devour Flesh](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Devour%2BFlesh)2 [Ultimate Price](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ultimate%2BPrice)4 [Underworld Connections](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Underworld%2BConnections)4 [Desecration Demon](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Desecration%2BDemon)4 [Pack Rat](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pack%2BRat)4 [Thoughtseize](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)1 [Bile Blight](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight)1 [Erebos, God of the Dead](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Erebos%252C%2BGod%2Bof%2Bthe%2BDead)2 [Pharika's Cure](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pharika%2527s%2BCure)2 [Doom Blade](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade)2 [Duress](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duress)
-
-##### Multi colored (5)
-
-3 [Obzedat, Ghost Council](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Obzedat%252C%2BGhost%2BCouncil)2 [Sin Collector](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sin%2BCollector)
-
-##### Colorless (26)
-
-4 [Temple of Silence](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)1 [Orzhov Guildgate](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Orzhov%2BGuildgate)4 [Mutavault](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)4 [Godless Shrine](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine)3 [Plains](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)10 [Swamp](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)
-
-75 Cards
-
-##### 1 (6)
-
-4 [Thoughtseize](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)2 [Duress](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duress)
-
-##### 2 (15)
-
-3 [Devour Flesh](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Devour%2BFlesh)2 [Ultimate Price](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ultimate%2BPrice)4 [Pack Rat](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pack%2BRat)1 [Deicide](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deicide)1 [Bile Blight](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight)2 [Pharika's Cure](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pharika%2527s%2BCure)2 [Doom Blade](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade)
-
-##### 3 (16)
-
-3 [Banishing Light](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)2 [Hero's Downfall](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2527s%2BDownfall)1 [Read the Bones](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Read%2Bthe%2BBones)4 [Lifebane Zombie](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lifebane%2BZombie)4 [Underworld Connections](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Underworld%2BConnections)2 [Sin Collector](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sin%2BCollector)
-
-##### 4 (7)
-
-2 [Whip of Erebos](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Whip%2Bof%2BErebos)4 [Desecration Demon](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Desecration%2BDemon)1 [Erebos, God of the Dead](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Erebos%252C%2BGod%2Bof%2Bthe%2BDead)
-
-##### 5 (3)
-
-3 [Obzedat, Ghost Council](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Obzedat%252C%2BGhost%2BCouncil)
-
-##### 6 (2)
-
-2 [Elspeth, Sun's Champion](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion)
-
-49 Cards
-
-##### Common (22)
-
-1 [Read the Bones](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Read%2Bthe%2BBones)3 [Devour Flesh](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Devour%2BFlesh)1 [Orzhov Guildgate](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Orzhov%2BGuildgate)3 [Plains](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)10 [Swamp](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)2 [Pharika's Cure](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pharika%2527s%2BCure)2 [Duress](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duress)
-
-##### Uncommon (10)
-
-3 [Banishing Light](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)2 [Ultimate Price](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ultimate%2BPrice)1 [Bile Blight](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight)2 [Sin Collector](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sin%2BCollector)2 [Doom Blade](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade)
-
-##### Rare (37)
-
-2 [Hero's Downfall](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2527s%2BDownfall)4 [Temple of Silence](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence)2 [Whip of Erebos](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Whip%2Bof%2BErebos)4 [Lifebane Zombie](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lifebane%2BZombie)4 [Underworld Connections](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Underworld%2BConnections)4 [Desecration Demon](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Desecration%2BDemon)4 [Pack Rat](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pack%2BRat)4 [Mutavault](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)4 [Thoughtseize](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)4 [Godless Shrine](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine)1 [Deicide](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deicide)
-
-##### Mythic (6)
-
-2 [Elspeth, Sun's Champion](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion)3 [Obzedat, Ghost Council](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Obzedat%252C%2BGhost%2BCouncil)1 [Erebos, God of the Dead](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Erebos%252C%2BGod%2Bof%2Bthe%2BDead)
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Banishing+Light)
-
-[Deal Another Hand](https://web.archive.org/web/20140625000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Banishing+Light)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whip+of+Erebos)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underworld+Connections)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lifebane+Zombie)
+<section class="archive-deck" data-deck id="ben_friedmans_black-white_midrange">
+<h2>Ben Friedman's Black-White Midrange</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elspeth%252C%2BSun%2527s%2BChampion">Elspeth, Sun's Champion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lifebane%2BZombie">Lifebane Zombie</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Obzedat%252C%2BGhost%2BCouncil">Obzedat, Ghost Council</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Desecration%2BDemon">Desecration Demon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pack%2BRat">Pack Rat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Read%2Bthe%2BBones">Read the Bones</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hero%2527s%2BDownfall">Hero's Downfall</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Devour%2BFlesh">Devour Flesh</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ultimate%2BPrice">Ultimate Price</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Whip%2Bof%2BErebos">Whip of Erebos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Banishing%2BLight">Banishing Light</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Underworld%2BConnections">Underworld Connections</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BSilence">Temple of Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Orzhov%2BGuildgate">Orzhov Guildgate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mutavault">Mutavault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Godless%2BShrine">Godless Shrine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Banishing%2BLight">Banishing Light</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Whip%2Bof%2BErebos">Whip of Erebos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Obzedat%252C%2BGhost%2BCouncil">Obzedat, Ghost Council</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Underworld%2BConnections">Underworld Connections</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Deicide">Deicide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bile%2BBlight">Bile Blight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Erebos%252C%2BGod%2Bof%2Bthe%2BDead">Erebos, God of the Dead</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pharika%2527s%2BCure">Pharika's Cure</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sin%2BCollector">Sin Collector</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Doom%2BBlade">Doom Blade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Duress">Duress</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -81,109 +81,65 @@ What could Mr. Destiny do with all that extra mana? He realized that [Clockwork 
 
 Shattered and I tried to make [Lodestone Myr](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Myr) happy. We gave it a whole bunch of cheap artifacts that work even when they're tapped. “Hey, [Lodestone Myr](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Myr),” we said, “here's a [Sun Droplet](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Droplet) and a [Jinxed Choker](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jinxed+Choker) and a [Leonin Bola](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola) and a [Lightning Greaves](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves) for you to tap! If you just tap those things, and leave the Urn and the Mine alone, everyone will be happy!” But [Lodestone Myr](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Myr) just got bigger, and meaner, and still it wanted to tap *all* the artifacts! “I bet it's lonely,” we said. “If we give it some friends to play with like Pests and Pentavites, it would stop being so grumpy.” But still [Lodestone Myr](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Myr) wanted to tap *all* the artifacts! “Maybe if it could run around outside near the [Tree of Tales](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tree+of+Tales) or the [Seat of the Synod](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod), it wouldn't be so mean anymore.” But still it wanted to tap *all* the artifacts! That's when we noticed that mean ol' jolly ol' selfish ol' [Lodestone Myr](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Myr) was a 10/10 trampler that deprived our opponents of cards and mana, and we got the hell out of its way.
 
-#### Heavy Lode
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-2 [Clockwork Dragon](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockwork%5D+%5BDragon%5D) 4 [Lodestone Myr](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BMyr%5D) 2 [Pentavus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 2 [Viridian Shaman](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 
-
-##### Sorcery (4)
-
-1 [Fabricate](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 3 [Sylvan Scrying](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 
-
-##### Instant (4)
-
-2 [Annul](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnul%5D) 2 [Thirst for Knowledge](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Artifact (18)
-
-4 [Blinkmoth Urn](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BUrn%5D) 3 [Howling Mine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 1 [Jinxed Choker](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJinxed%5D+%5BChoker%5D) 2 [Leonin Bola](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 2 [Lightning Greaves](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 1 [Nuisance Engine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 1 [Oblivion Stone](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BStone%5D) 1 [Sculpting Steel](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 3 [Sun Droplet](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 
-
-##### Land (24)
-
-3 [Island](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Forest](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Tree of Tales](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 2 [Blinkmoth Nexus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 4 [Cloudpost](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 
-
-60 Cards 
-
-##### Blue (5)
-
-2 [Annul](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnul%5D) 1 [Fabricate](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 2 [Thirst for Knowledge](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Green (5)
-
-2 [Viridian Shaman](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 3 [Sylvan Scrying](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 
-
-##### Colorless (50)
-
-3 [Island](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Forest](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Tree of Tales](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 2 [Blinkmoth Nexus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 4 [Cloudpost](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 2 [Clockwork Dragon](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockwork%5D+%5BDragon%5D) 4 [Lodestone Myr](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BMyr%5D) 2 [Pentavus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 4 [Blinkmoth Urn](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BUrn%5D) 3 [Howling Mine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 1 [Jinxed Choker](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJinxed%5D+%5BChoker%5D) 2 [Leonin Bola](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 2 [Lightning Greaves](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 1 [Nuisance Engine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 1 [Oblivion Stone](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BStone%5D) 1 [Sculpting Steel](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 3 [Sun Droplet](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-2 [Annul](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnul%5D) 2 [Leonin Bola](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 
-
-##### 2 (11)
-
-3 [Howling Mine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 2 [Lightning Greaves](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 3 [Sun Droplet](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 3 [Sylvan Scrying](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 
-
-##### 3 (9)
-
-2 [Viridian Shaman](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 1 [Fabricate](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 1 [Jinxed Choker](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJinxed%5D+%5BChoker%5D) 1 [Nuisance Engine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 1 [Oblivion Stone](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BStone%5D) 1 [Sculpting Steel](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 2 [Thirst for Knowledge](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### 4 (4)
-
-4 [Lodestone Myr](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BMyr%5D) 
-
-##### 5 (4)
-
-4 [Blinkmoth Urn](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BUrn%5D) 
-
-##### 7 (4)
-
-2 [Clockwork Dragon](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockwork%5D+%5BDragon%5D) 2 [Pentavus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 
-
-36 Cards 
-
-##### Common (26)
-
-3 [Island](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Forest](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Tree of Tales](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 4 [Cloudpost](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D) 2 [Annul](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnul%5D) 2 [Leonin Bola](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 3 [Sylvan Scrying](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 
-
-##### Uncommon (14)
-
-3 [Mirrodin's Core](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 2 [Viridian Shaman](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 1 [Fabricate](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 2 [Lightning Greaves](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 1 [Nuisance Engine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 3 [Sun Droplet](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 2 [Thirst for Knowledge](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Rare (19)
-
-2 [Blinkmoth Nexus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 2 [Clockwork Dragon](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockwork%5D+%5BDragon%5D) 4 [Lodestone Myr](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BMyr%5D) 2 [Pentavus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 4 [Blinkmoth Urn](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BUrn%5D) 3 [Howling Mine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 1 [Jinxed Choker](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJinxed%5D+%5BChoker%5D) 1 [Oblivion Stone](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BStone%5D) 
-
-##### Mythic (1)
-
-1 [Sculpting Steel](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040304000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Annul)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lodestone+Myr)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Viridian+Shaman)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudpost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leonin+Bola)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seat of the Synod";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tree of Tales";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cloudpost";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Clockwork Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lodestone Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pentavus";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Annul";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blinkmoth Urn";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Fabricate";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Howling Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jinxed Choker";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Leonin Bola";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lightning Greaves";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nuisance Engine";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Oblivion Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sculpting Steel";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sun Droplet";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sylvan Scrying";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="heavy_lode">
+<h2>Heavy Lode</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockwork%5D+%5BDragon%5D">Clockwork Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BMyr%5D">Lodestone Myr</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D">Pentavus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D">Viridian Shaman</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D">Fabricate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D">Sylvan Scrying</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnul%5D">Annul</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D">Thirst for Knowledge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BUrn%5D">Blinkmoth Urn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D">Howling Mine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJinxed%5D+%5BChoker%5D">Jinxed Choker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D">Leonin Bola</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D">Lightning Greaves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D">Nuisance Engine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BStone%5D">Oblivion Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D">Sculpting Steel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D">Sun Droplet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D">Seat of the Synod</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D">Tree of Tales</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D">Blinkmoth Nexus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D">Cloudpost</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The moral of the story is that it's much better to bribe bullies and have them be on your side than to get your face punched.
 
@@ -205,101 +161,56 @@ I split Rick's deck into two decks pretty quickly. My “serious” Confusion in
 
 Though I put the deck together in December, I never got a chance to post it before the holidays and the *Darksteel* previews. The new set contributes the very-hard-to-steal [Blinkmoth Nexus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus). Finally, since this deck tends to roll over to weenie decks, [Pyroclasm](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) and [Slice and Dice](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slice+and+Dice) help contain the early beats.
 
-#### Confusion in the Desert
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-4 [Rust Elemental](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRust%5D+%5BElemental%5D) 3 [Siege-Gang Commander](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 4 [Viashino Sandstalker](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BSandstalker%5D) 2 [Warbreak Trumpeter](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 
-
-##### Sorcery (7)
-
-4 [Pyroclasm](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Slice and Dice](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-##### Artifact (8)
-
-3 [Lightning Greaves](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 3 [Nuisance Engine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 2 [Tel-Jilad Stylus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BStylus%5D) 
-
-##### Enchantment (4)
-
-4 [Confusion in the Ranks](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfusion%5D+%5Bin%5D+%5Bthe%5D+%5BRanks%5D) 
-
-##### Land (28)
-
-13 [Mountain](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Forgotten Cave](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 4 [Great Furnace](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Temple of the False God](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 4 [Blinkmoth Nexus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 
-
-60 Cards 
-
-##### Red (20)
-
-3 [Siege-Gang Commander](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 4 [Viashino Sandstalker](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BSandstalker%5D) 2 [Warbreak Trumpeter](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 4 [Confusion in the Ranks](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfusion%5D+%5Bin%5D+%5Bthe%5D+%5BRanks%5D) 4 [Pyroclasm](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Slice and Dice](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-##### Colorless (40)
-
-13 [Mountain](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Forgotten Cave](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 4 [Great Furnace](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Temple of the False God](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 4 [Blinkmoth Nexus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 4 [Rust Elemental](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRust%5D+%5BElemental%5D) 3 [Lightning Greaves](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 3 [Nuisance Engine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 2 [Tel-Jilad Stylus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BStylus%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-2 [Warbreak Trumpeter](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 2 [Tel-Jilad Stylus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BStylus%5D) 
-
-##### 2 (7)
-
-3 [Lightning Greaves](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 4 [Pyroclasm](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### 3 (7)
-
-4 [Viashino Sandstalker](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BSandstalker%5D) 3 [Nuisance Engine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 
-
-##### 4 (4)
-
-4 [Rust Elemental](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRust%5D+%5BElemental%5D) 
-
-##### 5 (7)
-
-3 [Siege-Gang Commander](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 4 [Confusion in the Ranks](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfusion%5D+%5Bin%5D+%5Bthe%5D+%5BRanks%5D) 
-
-##### 6 (3)
-
-3 [Slice and Dice](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-32 Cards 
-
-##### Common (17)
-
-13 [Mountain](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Great Furnace](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 
-
-##### Uncommon (32)
-
-3 [Forgotten Cave](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 4 [Temple of the False God](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 4 [Rust Elemental](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRust%5D+%5BElemental%5D) 4 [Viashino Sandstalker](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BSandstalker%5D) 2 [Warbreak Trumpeter](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 3 [Lightning Greaves](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 3 [Nuisance Engine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 4 [Pyroclasm](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Slice and Dice](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 2 [Tel-Jilad Stylus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BStylus%5D) 
-
-##### Rare (11)
-
-4 [Blinkmoth Nexus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 3 [Siege-Gang Commander](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 4 [Confusion in the Ranks](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfusion%5D+%5Bin%5D+%5Bthe%5D+%5BRanks%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20040304000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warbreak+Trumpeter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Viashino+Sandstalker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinkmoth+Nexus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinkmoth+Nexus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tel-Jilad+Stylus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Viashino+Sandstalker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nuisance+Engine)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Forgotten Cave";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Great Furnace";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Temple of the False God";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rust Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Siege-Gang Commander";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Viashino Sandstalker";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Warbreak Trumpeter";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Confusion in the Ranks";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lightning Greaves";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nuisance Engine";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroclasm";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Slice and Dice";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tel-Jilad Stylus";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="confusion_in_the_desert">
+<h2>Confusion in the Desert</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRust%5D+%5BElemental%5D">Rust Elemental</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D">Siege-Gang Commander</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BSandstalker%5D">Viashino Sandstalker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D">Warbreak Trumpeter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D">Slice and Dice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D">Lightning Greaves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D">Nuisance Engine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BStylus%5D">Tel-Jilad Stylus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfusion%5D+%5Bin%5D+%5Bthe%5D+%5BRanks%5D">Confusion in the Ranks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (28)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D">Forgotten Cave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D">Great Furnace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D">Temple of the False God</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D">Blinkmoth Nexus</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Chaotic Goo
 
@@ -315,97 +226,63 @@ More fun? Commander, Sandstalker, and Trumpeter are still good here. But how abo
 
  
 
-#### Confusing Chaos
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-1 [Duplicant](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 1 [Okk](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkk%5D) 2 [Siege-Gang Commander](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 3 [Viashino Sandstalker](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BSandstalker%5D) 1 [Warbreak Trumpeter](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 2 [Drooling Ogre](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrooling%5D+%5BOgre%5D) 1 [Gemini Engine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemini%5D+%5BEngine%5D) 
-
-##### Sorcery (6)
-
-2 [Fireball](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 2 [Pyroclasm](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 2 [Slice and Dice](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-##### Artifact (8)
-
-4 [Extraplanar Lens](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 1 [Genesis Chamber](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 2 [Howling Mine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 1 [Viridian Longbow](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 
-
-##### Enchantment (11)
-
-4 [Confusion in the Ranks](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfusion%5D+%5Bin%5D+%5Bthe%5D+%5BRanks%5D) 1 [Custody Battle](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCustody%5D+%5BBattle%5D) 2 [Fractured Loyalty](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFractured%5D+%5BLoyalty%5D) 3 [Grip of Chaos](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrip%5D+%5Bof%5D+%5BChaos%5D) 1 [Risky Move](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRisky%5D+%5BMove%5D) 
-
-##### Land (24)
-
-20 [Mountain](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Great Furnace](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 2 [Blinkmoth Nexus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 
-
-60 Cards 
-
-##### Red (26)
-
-1 [Okk](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkk%5D) 2 [Siege-Gang Commander](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 3 [Viashino Sandstalker](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BSandstalker%5D) 1 [Warbreak Trumpeter](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 2 [Drooling Ogre](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrooling%5D+%5BOgre%5D) 4 [Confusion in the Ranks](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfusion%5D+%5Bin%5D+%5Bthe%5D+%5BRanks%5D) 1 [Custody Battle](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCustody%5D+%5BBattle%5D) 2 [Fireball](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 2 [Fractured Loyalty](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFractured%5D+%5BLoyalty%5D) 3 [Grip of Chaos](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrip%5D+%5Bof%5D+%5BChaos%5D) 2 [Pyroclasm](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 1 [Risky Move](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRisky%5D+%5BMove%5D) 2 [Slice and Dice](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-##### Colorless (34)
-
-20 [Mountain](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Great Furnace](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 2 [Blinkmoth Nexus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 1 [Duplicant](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 1 [Gemini Engine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemini%5D+%5BEngine%5D) 4 [Extraplanar Lens](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 1 [Genesis Chamber](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 2 [Howling Mine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 1 [Viridian Longbow](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-1 [Warbreak Trumpeter](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 2 [Fireball](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 1 [Viridian Longbow](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 
-
-##### 2 (11)
-
-1 [Okk](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkk%5D) 2 [Drooling Ogre](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrooling%5D+%5BOgre%5D) 1 [Custody Battle](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCustody%5D+%5BBattle%5D) 2 [Fractured Loyalty](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFractured%5D+%5BLoyalty%5D) 1 [Genesis Chamber](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 2 [Howling Mine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 2 [Pyroclasm](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### 3 (7)
-
-3 [Viashino Sandstalker](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BSandstalker%5D) 4 [Extraplanar Lens](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 
-
-##### 5 (6)
-
-2 [Siege-Gang Commander](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 4 [Confusion in the Ranks](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfusion%5D+%5Bin%5D+%5Bthe%5D+%5BRanks%5D) 
-
-##### 6 (8)
-
-1 [Duplicant](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 1 [Gemini Engine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemini%5D+%5BEngine%5D) 3 [Grip of Chaos](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrip%5D+%5Bof%5D+%5BChaos%5D) 1 [Risky Move](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRisky%5D+%5BMove%5D) 2 [Slice and Dice](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-36 Cards 
-
-##### Common (25)
-
-20 [Mountain](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Great Furnace](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 2 [Drooling Ogre](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrooling%5D+%5BOgre%5D) 1 [Viridian Longbow](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 
-
-##### Uncommon (14)
-
-3 [Viashino Sandstalker](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BSandstalker%5D) 1 [Warbreak Trumpeter](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 1 [Custody Battle](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCustody%5D+%5BBattle%5D) 2 [Fireball](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 2 [Fractured Loyalty](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFractured%5D+%5BLoyalty%5D) 1 [Genesis Chamber](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 2 [Pyroclasm](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 2 [Slice and Dice](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-##### Rare (21)
-
-2 [Blinkmoth Nexus](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 1 [Duplicant](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 1 [Okk](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkk%5D) 2 [Siege-Gang Commander](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 1 [Gemini Engine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemini%5D+%5BEngine%5D) 4 [Confusion in the Ranks](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfusion%5D+%5Bin%5D+%5Bthe%5D+%5BRanks%5D) 4 [Extraplanar Lens](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 3 [Grip of Chaos](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrip%5D+%5Bof%5D+%5BChaos%5D) 2 [Howling Mine](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 1 [Risky Move](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRisky%5D+%5BMove%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20040304000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drooling+Ogre)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Howling+Mine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Howling+Mine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grip+of+Chaos)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warbreak+Trumpeter)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Great Furnace";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Duplicant";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"Okk";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Siege-Gang Commander";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Viashino Sandstalker";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Warbreak Trumpeter";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Drooling Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gemini Engine";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Confusion in the Ranks";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Custody Battle";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Extraplanar Lens";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fireball";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fractured Loyalty";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Genesis Chamber";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grip of Chaos";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Howling Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroclasm";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Risky Move";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Slice and Dice";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Viridian Longbow";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="confusing_chaos">
+<h2>Confusing Chaos</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D">Duplicant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkk%5D">Okk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D">Siege-Gang Commander</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BSandstalker%5D">Viashino Sandstalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D">Warbreak Trumpeter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrooling%5D+%5BOgre%5D">Drooling Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemini%5D+%5BEngine%5D">Gemini Engine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D">Fireball</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D">Slice and Dice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D">Extraplanar Lens</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D">Genesis Chamber</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D">Howling Mine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D">Viridian Longbow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfusion%5D+%5Bin%5D+%5Bthe%5D+%5BRanks%5D">Confusion in the Ranks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCustody%5D+%5BBattle%5D">Custody Battle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFractured%5D+%5BLoyalty%5D">Fractured Loyalty</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrip%5D+%5Bof%5D+%5BChaos%5D">Grip of Chaos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRisky%5D+%5BMove%5D">Risky Move</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D">Great Furnace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D">Blinkmoth Nexus</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I strongly considered [Shunt](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shunt) for that deck, because it trumps your own [Grip of Chaos](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip+of+Chaos). Someone plays a targeted spell like [Shock](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock). Grip randomly reselects its target. Now you can [Shunt](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shunt) the Shock to whatever target you want, and Grip is powerless to stop you! The flaw with this plan is that once [Grip of Chaos](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip+of+Chaos) is in play, no one plays targeted spells anymore.
 
@@ -419,113 +296,59 @@ When playing the deck, get out some Walls and stall. Hope your opponent has an a
 
 What if your opponent is suspicious? That's what [Mindslaver](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) is for. Put it on top of your deck with a Tutor. If she tries to Dissect for it, use another Tutor (you have another Tutor, right?) to plant the [Leveler](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler) instead. If your opponent is *still* suspicious (smart!) and doesn't use the Dissector, just pop the [Mindslaver](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) and fetch out your [Leveler](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler) for her. Look how kind you are—you're even sharing your brain.
 
-#### Colossus Shmolossus
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-2 [Leveler](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeveler%5D) 4 [Psychic Membrane](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BMembrane%5D) 4 [Wall of Tears](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BTears%5D) 
-
-##### Sorcery (9)
-
-3 [Fabricate](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 3 [Juxtapose](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuxtapose%5D) 3 [Legerdemain](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegerdemain%5D) 
-
-##### Instant (8)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 4 [Mystical Tutor](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 
-
-##### Artifact (6)
-
-2 [Mindslaver](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 4 [Thought Dissector](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BDissector%5D) 
-
-##### Enchantment (4)
-
-4 [Lilting Refrain](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLilting%5D+%5BRefrain%5D) 
-
-##### Land (23)
-
-10 [Plains](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 13 [Island](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### White (4)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 
-
-##### Blue (25)
-
-4 [Psychic Membrane](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BMembrane%5D) 4 [Wall of Tears](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BTears%5D) 3 [Fabricate](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 3 [Juxtapose](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuxtapose%5D) 3 [Legerdemain](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegerdemain%5D) 4 [Lilting Refrain](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLilting%5D+%5BRefrain%5D) 4 [Mystical Tutor](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 
-
-##### Colorless (31)
-
-10 [Plains](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 13 [Island](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Leveler](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeveler%5D) 2 [Mindslaver](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 4 [Thought Dissector](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BDissector%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 4 [Mystical Tutor](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 
-
-##### 2 (8)
-
-4 [Wall of Tears](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BTears%5D) 4 [Lilting Refrain](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLilting%5D+%5BRefrain%5D) 
-
-##### 3 (7)
-
-4 [Psychic Membrane](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BMembrane%5D) 3 [Fabricate](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 
-
-##### 4 (10)
-
-3 [Juxtapose](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuxtapose%5D) 3 [Legerdemain](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegerdemain%5D) 4 [Thought Dissector](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BDissector%5D) 
-
-##### 5 (2)
-
-2 [Leveler](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeveler%5D) 
-
-##### 6 (2)
-
-2 [Mindslaver](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 
-
-37 Cards 
-
-##### Common (25)
-
-10 [Plains](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 13 [Island](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Leveler](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeveler%5D) 
-
-##### Uncommon (25)
-
-4 [Psychic Membrane](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BMembrane%5D) 4 [Wall of Tears](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BTears%5D) 4 [Enlightened Tutor](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 3 [Fabricate](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 3 [Juxtapose](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuxtapose%5D) 3 [Legerdemain](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegerdemain%5D) 4 [Lilting Refrain](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLilting%5D+%5BRefrain%5D) 
-
-##### Rare (4)
-
-4 [Thought Dissector](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BDissector%5D) 
-
-##### Mythic (6)
-
-2 [Mindslaver](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 4 [Mystical Tutor](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20040304000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fabricate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Legerdemain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enlightened+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Legerdemain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Legerdemain)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Leveler";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Psychic Membrane";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Tears";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Enlightened Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Fabricate";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Juxtapose";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Legerdemain";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lilting Refrain";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mindslaver";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mystical Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thought Dissector";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="colossus_shmolossus">
+<h2>Colossus Shmolossus</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeveler%5D">Leveler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BMembrane%5D">Psychic Membrane</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BTears%5D">Wall of Tears</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D">Fabricate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuxtapose%5D">Juxtapose</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegerdemain%5D">Legerdemain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D">Enlightened Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D">Mystical Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D">Mindslaver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BDissector%5D">Thought Dissector</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLilting%5D+%5BRefrain%5D">Lilting Refrain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 That's the deck exactly as sent to me by Chris. The support cards are negotiable; for example, I can think of a handful of white or blue Walls I'd use over [Psychic Membrane](https://web.archive.org/web/20040304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Membrane), and there are plenty of good nonbasic lands available. Give it a shot using the cards you have, because I would love to hear any stories of times when this worked. Let's keep up the sharing!
 

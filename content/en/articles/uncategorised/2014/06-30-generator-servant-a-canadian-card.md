@@ -102,103 +102,57 @@ The benefit a creature offers that sorceries and artifacts don't is the ability 
 
 My personal "Fatty Recommendation" is [Sun Titan](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan). Tap and sacrifice the Generator Servant, then spend two white mana and two more to get a [Sun Titan](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan) with haste. Oh look, you can get the Generator Servant back to the battlefield! Swing with your vigilant [Sun Titan](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan), bringing a second creature back (perhaps another Generator Servant). You now have two Generator Servants and a [Sun Titan](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan) to protect you. The Generator Servants now offer a four-mana discount for the next turn! Somehow, a red-white deck seems very appropriate for Canada Day. Best wishes to all my compatriots in the Great White North! 
 
-#### Tom Sawyer
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140630000000/http://magic.wizards.com/en/decklist/deck-list-550fa64dfdf4835fc4d4ffefbfbc4b0f.txt?n=Tom%20Sawyer)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (32)
-
-4 [Generator Servant](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Generator%2BServant)4 [Sun Titan](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sun%2BTitan)4 [Treasonous Ogre](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treasonous%2BOgre)2 [Firemane Avenger](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firemane%2BAvenger)1 [Foundry Champion](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foundry%2BChampion)1 [Angelic Skirmisher](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Angelic%2BSkirmisher)4 [Banisher Priest](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banisher%2BPriest)1 [Kargan Dragonlord](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kargan%2BDragonlord)1 [Tajic, Blade of the Legion](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tajic%252C%2BBlade%2Bof%2Bthe%2BLegion)2 [Keldon Vandals](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Keldon%2BVandals)2 [Lavacore Elemental](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lavacore%2BElemental)2 [Aven Riftwatcher](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aven%2BRiftwatcher)2 [Blade Splicer](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blade%2BSplicer)2 [Mentor of the Meek](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mentor%2Bof%2Bthe%2BMeek)
-
-##### Sorcery (2)
-
-2 [Planar Cleansing](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Planar%2BCleansing)
-
-##### Enchantment (2)
-
-2 [Assemble the Legion](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Assemble%2Bthe%2BLegion)
-
-##### Land (24)
-
-4 [Sacred Foundry](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sacred%2BFoundry)4 [Rugged Prairie](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rugged%2BPrairie)4 [Temple of Triumph](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BTriumph)5 [Mountain](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)7 [Plains](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)
-
-60 Cards
-
-##### White (17)
-
-4 [Sun Titan](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sun%2BTitan)1 [Angelic Skirmisher](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Angelic%2BSkirmisher)4 [Banisher Priest](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banisher%2BPriest)2 [Aven Riftwatcher](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aven%2BRiftwatcher)2 [Blade Splicer](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blade%2BSplicer)2 [Mentor of the Meek](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mentor%2Bof%2Bthe%2BMeek)2 [Planar Cleansing](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Planar%2BCleansing)
-
-##### Red (13)
-
-4 [Generator Servant](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Generator%2BServant)4 [Treasonous Ogre](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treasonous%2BOgre)1 [Kargan Dragonlord](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kargan%2BDragonlord)2 [Keldon Vandals](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Keldon%2BVandals)2 [Lavacore Elemental](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lavacore%2BElemental)
-
-##### Multi colored (6)
-
-2 [Firemane Avenger](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firemane%2BAvenger)1 [Foundry Champion](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foundry%2BChampion)1 [Tajic, Blade of the Legion](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tajic%252C%2BBlade%2Bof%2Bthe%2BLegion)2 [Assemble the Legion](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Assemble%2Bthe%2BLegion)
-
-##### Colorless (24)
-
-4 [Sacred Foundry](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sacred%2BFoundry)4 [Rugged Prairie](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rugged%2BPrairie)4 [Temple of Triumph](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BTriumph)5 [Mountain](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)7 [Plains](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)
-
-60 Cards
-
-##### 2 (5)
-
-4 [Generator Servant](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Generator%2BServant)1 [Kargan Dragonlord](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kargan%2BDragonlord)
-
-##### 3 (14)
-
-4 [Banisher Priest](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banisher%2BPriest)2 [Keldon Vandals](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Keldon%2BVandals)2 [Lavacore Elemental](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lavacore%2BElemental)2 [Aven Riftwatcher](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aven%2BRiftwatcher)2 [Blade Splicer](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blade%2BSplicer)2 [Mentor of the Meek](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mentor%2Bof%2Bthe%2BMeek)
-
-##### 4 (7)
-
-4 [Treasonous Ogre](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treasonous%2BOgre)2 [Firemane Avenger](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firemane%2BAvenger)1 [Tajic, Blade of the Legion](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tajic%252C%2BBlade%2Bof%2Bthe%2BLegion)
-
-##### 5 (2)
-
-2 [Assemble the Legion](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Assemble%2Bthe%2BLegion)
-
-##### 6 (8)
-
-4 [Sun Titan](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sun%2BTitan)1 [Foundry Champion](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foundry%2BChampion)1 [Angelic Skirmisher](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Angelic%2BSkirmisher)2 [Planar Cleansing](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Planar%2BCleansing)
-
-36 Cards
-
-##### Common (20)
-
-4 [Generator Servant](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Generator%2BServant)2 [Keldon Vandals](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Keldon%2BVandals)2 [Aven Riftwatcher](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aven%2BRiftwatcher)5 [Mountain](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)7 [Plains](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)
-
-##### Uncommon (10)
-
-4 [Treasonous Ogre](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treasonous%2BOgre)4 [Banisher Priest](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banisher%2BPriest)2 [Lavacore Elemental](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lavacore%2BElemental)
-
-##### Rare (25)
-
-2 [Firemane Avenger](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firemane%2BAvenger)1 [Foundry Champion](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foundry%2BChampion)1 [Angelic Skirmisher](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Angelic%2BSkirmisher)1 [Tajic, Blade of the Legion](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tajic%252C%2BBlade%2Bof%2Bthe%2BLegion)2 [Blade Splicer](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blade%2BSplicer)2 [Mentor of the Meek](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mentor%2Bof%2Bthe%2BMeek)2 [Planar Cleansing](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Planar%2BCleansing)2 [Assemble the Legion](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Assemble%2Bthe%2BLegion)4 [Sacred Foundry](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sacred%2BFoundry)4 [Rugged Prairie](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rugged%2BPrairie)4 [Temple of Triumph](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BTriumph)
-
-##### Mythic (5)
-
-4 [Sun Titan](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sun%2BTitan)1 [Kargan Dragonlord](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kargan%2BDragonlord)
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Generator+Servant)
-
-[Deal Another Hand](https://web.archive.org/web/20140630000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kargan+Dragonlord)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sun+Titan)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rugged+Prairie)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sun+Titan)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sun+Titan)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treasonous+Ogre)
+<section class="archive-deck" data-deck id="tom_sawyer">
+<h2>Tom Sawyer</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Generator%2BServant">Generator Servant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sun%2BTitan">Sun Titan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Treasonous%2BOgre">Treasonous Ogre</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Firemane%2BAvenger">Firemane Avenger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Foundry%2BChampion">Foundry Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Angelic%2BSkirmisher">Angelic Skirmisher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Banisher%2BPriest">Banisher Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kargan%2BDragonlord">Kargan Dragonlord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tajic%252C%2BBlade%2Bof%2Bthe%2BLegion">Tajic, Blade of the Legion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Keldon%2BVandals">Keldon Vandals</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lavacore%2BElemental">Lavacore Elemental</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Aven%2BRiftwatcher">Aven Riftwatcher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Blade%2BSplicer">Blade Splicer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mentor%2Bof%2Bthe%2BMeek">Mentor of the Meek</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Planar%2BCleansing">Planar Cleansing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Assemble%2Bthe%2BLegion">Assemble the Legion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sacred%2BFoundry">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rugged%2BPrairie">Rugged Prairie</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BTriumph">Temple of Triumph</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The deck looks to win in a rush, using Generator Servants and Treasonous Ogres to bring out hasty three- and four-mana creatures for only one or two mana, or less if you are willing to pay the life to make it happen. Treasonous Ogre can provide some of the red mana while keeping you away from dethrone, the mechanic *du jour* in many groups that have been enjoying **Conspiracy** for the last month. Unfortunately, his nickel cost means you won't be getting him back with [Sun Titan](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan). 
 

@@ -86,103 +86,56 @@ Picture, if you will, the ideal creature to enchant with [Snake Cult Initiation]
 
 The deck can win one of two ways: either through [Daybreak Coronet](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daybreak+Coronet)-fuelled beats or poison. Besides [Auratouched Mage](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auratouched+Mage) and [Jodah's Avenger](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jodah%27s+Avenger), [Looter il-Kor](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looter+il-Kor) and [Spirit en-Dal](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+en-Dal) make excellent targets for you auras, especially [Snake Cult Initiation](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+Cult+Initiation). Later in the game, [Retether](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retether) can turn any of your shadow guys into killing machines by bringing back all of your spent SCIs. Since poisonous is cumulative (i.e., four instances of poisonous 3 will result in twelve poison counters), one hit from a quad-poisonous Looter will cause instant death. Here's the deck:
 
-#### Ill Coronet
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Looter il-Kor](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 2 [Thought Courier](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 1 [Zur the Enchanter](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5Bthe%5D+%5BEnchanter%5D) 2 [Spirit en-Dal](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5Ben-Dal%5D) 4 [Auratouched Mage](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratouched%5D+%5BMage%5D) 4 [Jodah's Avenger](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJodah%5D+%5BAvenger%5D) 
-
-##### Sorcery (4)
-
-2 [Résurrection](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BR%C3%A9surrection%5D) 2 [Retether](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetether%5D) 
-
-##### Enchantment (16)
-
-4 [Pacifism](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 3 [Shielding Plax](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShielding%5D+%5BPlax%5D) 1 [Pentarch Ward](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentarch%5D+%5BWard%5D) 3 [Daybreak Coronet](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BCoronet%5D) 4 [Snake Cult Initiation](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BCult%5D+%5BInitiation%5D) 1 [Shape of the Wiitigo](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShape%5D+%5Bof%5D+%5Bthe%5D+%5BWiitigo%5D) 
-
-##### Land (23)
-
-7 [Island](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Plains](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Nimbus Maze](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BMaze%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Urza's Factory](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 1 [Swamp](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (18)
-
-2 [Spirit en-Dal](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5Ben-Dal%5D) 4 [Auratouched Mage](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratouched%5D+%5BMage%5D) 4 [Pacifism](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Pentarch Ward](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentarch%5D+%5BWard%5D) 3 [Daybreak Coronet](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BCoronet%5D) 2 [Résurrection](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BR%C3%A9surrection%5D) 2 [Retether](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetether%5D) 
-
-##### Blue (10)
-
-4 [Looter il-Kor](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 2 [Thought Courier](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 4 [Jodah's Avenger](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJodah%5D+%5BAvenger%5D) 
-
-##### Black (4)
-
-4 [Snake Cult Initiation](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BCult%5D+%5BInitiation%5D) 
-
-##### Green (1)
-
-1 [Shape of the Wiitigo](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShape%5D+%5Bof%5D+%5Bthe%5D+%5BWiitigo%5D) 
-
-##### Multi colored (4)
-
-1 [Zur the Enchanter](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5Bthe%5D+%5BEnchanter%5D) 3 [Shielding Plax](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShielding%5D+%5BPlax%5D) 
-
-##### Colorless (23)
-
-7 [Island](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Plains](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Nimbus Maze](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BMaze%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Urza's Factory](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 1 [Swamp](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 2 (13)
-
-4 [Looter il-Kor](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 2 [Thought Courier](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 4 [Pacifism](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 3 [Daybreak Coronet](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BCoronet%5D) 
-
-##### 3 (6)
-
-2 [Spirit en-Dal](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5Ben-Dal%5D) 3 [Shielding Plax](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShielding%5D+%5BPlax%5D) 1 [Pentarch Ward](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentarch%5D+%5BWard%5D) 
-
-##### 4 (9)
-
-1 [Zur the Enchanter](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5Bthe%5D+%5BEnchanter%5D) 4 [Snake Cult Initiation](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BCult%5D+%5BInitiation%5D) 2 [Résurrection](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BR%C3%A9surrection%5D) 2 [Retether](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetether%5D) 
-
-##### 6 (9)
-
-4 [Auratouched Mage](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratouched%5D+%5BMage%5D) 4 [Jodah's Avenger](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJodah%5D+%5BAvenger%5D) 1 [Shape of the Wiitigo](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShape%5D+%5Bof%5D+%5Bthe%5D+%5BWiitigo%5D) 
-
-37 Cards 
-
-##### Common (30)
-
-7 [Island](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Plains](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Swamp](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Looter il-Kor](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 2 [Thought Courier](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 3 [Shielding Plax](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShielding%5D+%5BPlax%5D) 1 [Pentarch Ward](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentarch%5D+%5BWard%5D) 2 [Résurrection](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BR%C3%A9surrection%5D) 
-
-##### Uncommon (19)
-
-1 [Urza's Factory](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 2 [Spirit en-Dal](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5Ben-Dal%5D) 4 [Auratouched Mage](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratouched%5D+%5BMage%5D) 4 [Jodah's Avenger](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJodah%5D+%5BAvenger%5D) 4 [Pacifism](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 4 [Snake Cult Initiation](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BCult%5D+%5BInitiation%5D) 
-
-##### Rare (11)
-
-4 [Nimbus Maze](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BMaze%5D) 1 [Zur the Enchanter](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5Bthe%5D+%5BEnchanter%5D) 3 [Daybreak Coronet](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BCoronet%5D) 2 [Retether](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetether%5D) 1 [Shape of the Wiitigo](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShape%5D+%5Bof%5D+%5Bthe%5D+%5BWiitigo%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20070704000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought+Courier)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pentarch+Ward)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="ill_coronet">
+<h2>Ill Coronet</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D">Looter il-Kor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D">Thought Courier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZur%5D+%5Bthe%5D+%5BEnchanter%5D">Zur the Enchanter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5Ben-Dal%5D">Spirit en-Dal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratouched%5D+%5BMage%5D">Auratouched Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJodah%5D+%5BAvenger%5D">Jodah's Avenger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BR%C3%A9surrection%5D">Résurrection</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetether%5D">Retether</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D">Pacifism</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShielding%5D+%5BPlax%5D">Shielding Plax</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentarch%5D+%5BWard%5D">Pentarch Ward</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BCoronet%5D">Daybreak Coronet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BCult%5D+%5BInitiation%5D">Snake Cult Initiation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShape%5D+%5Bof%5D+%5Bthe%5D+%5BWiitigo%5D">Shape of the Wiitigo</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BMaze%5D">Nimbus Maze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D">Urza's Factory</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Standard Legal  
  Workin' on our [Night Dealings](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+Dealings)
@@ -197,103 +150,63 @@ Arjan used [Slith Bloodletter](https://web.archive.org/web/20070704000000/http:/
 
 I made a few tweaks to Arjan's deck, to make it legal in Extended and to add in another cute enchantment-based combo. The cards are [Hunted Horror](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Horror) and [Grave Peril](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Peril). A neat thing about [Grave Peril](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Peril) is that it destroys creatures without ever targeting them. This, believe it or not, means that you can use it to kill creatures with protection from black, like the centaurs produced by [Hunted Horror](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Horror). Yes, my centaur friends, you *can* face a little peril. This seems like as good a deck as any for [Hunted Horror](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Horror), since a kicked [Breath of Darigaaz](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breath+of+Darigaaz) will also fry the centaurs and the token from [Pact of the Titan](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+the+Titan) can squish centaurs in combat. Here's the slightly altered version of Arjan's deck:
 
-#### Deep Im-Pact
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Slith Bloodletter](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlith%5D+%5BBloodletter%5D) 4 [Hunted Horror](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 1 [Maga, Traitor to Mortals](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaga,%5D+%5BTraitor%5D+%5Bto%5D+%5BMortals%5D) 4 [Korlash, Heir to Blackblade](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKorlash,%5D+%5BHeir%5D+%5Bto%5D+%5BBlackblade%5D) 1 [Reiver Demon](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 
-
-##### Sorcery (4)
-
-4 [Breath of Darigaaz](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BDarigaaz%5D) 
-
-##### Instant (6)
-
-3 [Slaughter Pact](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BPact%5D) 3 [Pact of the Titan](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5Bthe%5D+%5BTitan%5D) 
-
-##### Artifact (4)
-
-4 [Rakdos Signet](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### Enchantment (8)
-
-4 [Grave Peril](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPeril%5D) 4 [Night Dealings](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 
-
-##### Land (24)
-
-12 [Swamp](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Blood Crypt](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Cabal Coffers](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 1 [Mountain](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 
-
-60 Cards 
-
-##### Black (22)
-
-4 [Slith Bloodletter](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlith%5D+%5BBloodletter%5D) 4 [Hunted Horror](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 1 [Maga, Traitor to Mortals](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaga,%5D+%5BTraitor%5D+%5Bto%5D+%5BMortals%5D) 4 [Korlash, Heir to Blackblade](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKorlash,%5D+%5BHeir%5D+%5Bto%5D+%5BBlackblade%5D) 1 [Reiver Demon](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 4 [Grave Peril](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPeril%5D) 4 [Night Dealings](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 
-
-##### Red (4)
-
-4 [Breath of Darigaaz](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BDarigaaz%5D) 
-
-##### Colorless (34)
-
-12 [Swamp](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Blood Crypt](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Cabal Coffers](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 1 [Mountain](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 4 [Rakdos Signet](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 3 [Slaughter Pact](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BPact%5D) 3 [Pact of the Titan](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5Bthe%5D+%5BTitan%5D) 
-
-60 Cards 
-
-##### 2 (20)
-
-4 [Slith Bloodletter](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlith%5D+%5BBloodletter%5D) 4 [Hunted Horror](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 4 [Rakdos Signet](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 4 [Grave Peril](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPeril%5D) 4 [Breath of Darigaaz](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BDarigaaz%5D) 
-
-##### 3 (1)
-
-1 [Maga, Traitor to Mortals](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaga,%5D+%5BTraitor%5D+%5Bto%5D+%5BMortals%5D) 
-
-##### 4 (8)
-
-4 [Korlash, Heir to Blackblade](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKorlash,%5D+%5BHeir%5D+%5Bto%5D+%5BBlackblade%5D) 4 [Night Dealings](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 
-
-##### 8 (1)
-
-1 [Reiver Demon](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 
-
-30 Cards 
-
-##### Common (21)
-
-12 [Swamp](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mountain](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Rakdos Signet](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 4 [Grave Peril](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPeril%5D) 
-
-##### Uncommon (10)
-
-2 [Cabal Coffers](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 4 [Slith Bloodletter](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlith%5D+%5BBloodletter%5D) 4 [Breath of Darigaaz](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BDarigaaz%5D) 
-
-##### Rare (21)
-
-1 [Shizo, Death's Storehouse](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 4 [Hunted Horror](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 1 [Maga, Traitor to Mortals](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaga,%5D+%5BTraitor%5D+%5Bto%5D+%5BMortals%5D) 4 [Korlash, Heir to Blackblade](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKorlash,%5D+%5BHeir%5D+%5Bto%5D+%5BBlackblade%5D) 1 [Reiver Demon](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 4 [Night Dealings](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D) 3 [Slaughter Pact](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BPact%5D) 3 [Pact of the Titan](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5Bthe%5D+%5BTitan%5D) 
-
-##### Mythic (8)
-
-4 [Blood Crypt](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20070704000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grave+Peril)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grave+Peril)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Signet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Slaughter+Pact)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
+<section class="archive-deck" data-deck id="deep_im-pact">
+<h2>Deep Im-Pact</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlith%5D+%5BBloodletter%5D">Slith Bloodletter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D">Hunted Horror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaga,%5D+%5BTraitor%5D+%5Bto%5D+%5BMortals%5D">Maga, Traitor to Mortals</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKorlash,%5D+%5BHeir%5D+%5Bto%5D+%5BBlackblade%5D">Korlash, Heir to Blackblade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D">Reiver Demon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreath%5D+%5Bof%5D+%5BDarigaaz%5D">Breath of Darigaaz</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BPact%5D">Slaughter Pact</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5Bthe%5D+%5BTitan%5D">Pact of the Titan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D">Rakdos Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPeril%5D">Grave Peril</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BDealings%5D">Night Dealings</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Another subset of cards that you can fetch with having to use theft counters is the cycle of no-mana-cost suspenders from *Time Spiral*. I was thinking of adding [Living End](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) and [Wheel of Fate](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Fate) to Arjan's deck, but I decided to save them for the next one.
 
@@ -309,103 +222,65 @@ The deck has a ton of ways to make tokens, which will become little Riggers as l
 
 I'm using [Wheel of Fate](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Fate) and [Living End](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) to recreate a little of that old Goblin-Bidding fun, with [Steamflogger Boss](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamflogger+Boss) in the role of [Goblin Warchief](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief). The Wheels, along with the [Exhume](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume)rs and [Sparkspitter](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparkspitter)s, help to fill up your graveyard with creatures for the eventual [Living End](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End). If you don't like that plan, you can just use [Endrek Sahr, Master Breeder](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Endrek%2BSahr%252C%2BMaster%2BBreeder) to make tons of Rigger tokens. With [Conspiracy](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy) and Endrek on the table, you can play [Steamflogger Boss](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamflogger+Boss) and make four 2/1 Rigger tokens with haste. [Sengir Autocrat](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Autocrat) will give you six points of hasty power, and best of all, won't take his Serf tokens with him when he kicks the bucket (because there won't be any Serf tokens!). Here's where I ended up:
 
-#### Rigger Mortis
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-4 [Skirk Ridge Exhumer](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BRidge%5D+%5BExhumer%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 2 [Sparkspitter](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkspitter%5D) 4 [Sengir Autocrat](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 4 [Steamflogger Boss](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteamflogger%5D+%5BBoss%5D) 3 [Endrek Sahr, Master Breeder](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndrek%5D+%5BSahr,%5D+%5BMaster%5D+%5BBreeder%5D) 
-
-##### Sorcery (6)
-
-2 [Wheel of Fate](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWheel%5D+%5Bof%5D+%5BFate%5D) 3 [Living End](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BEnd%5D) 1 [Brainspoil](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Instant (4)
-
-4 [Fury Charm](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFury%5D+%5BCharm%5D) 
-
-##### Artifact (3)
-
-2 [Sarpadian Empires, Vol. VII](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarpadian%5D+%5BEmpires,%5D+%5BVol.%5D+%5BVII%5D) 1 [Coat of Arms](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 
-
-##### Enchantment (3)
-
-3 [Conspiracy](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 
-
-##### Land (23)
-
-8 [Swamp](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Mountain](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Graven Cairns](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D) 1 [Urza's Factory](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 1 [Kher Keep](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 1 [Dark Depths](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 
-
-60 Cards 
-
-##### Black (15)
-
-4 [Skirk Ridge Exhumer](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BRidge%5D+%5BExhumer%5D) 4 [Sengir Autocrat](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 3 [Endrek Sahr, Master Breeder](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndrek%5D+%5BSahr,%5D+%5BMaster%5D+%5BBreeder%5D) 3 [Conspiracy](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 1 [Brainspoil](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Red (14)
-
-4 [Mogg War Marshal](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 2 [Sparkspitter](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkspitter%5D) 4 [Steamflogger Boss](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteamflogger%5D+%5BBoss%5D) 4 [Fury Charm](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFury%5D+%5BCharm%5D) 
-
-##### Colorless (31)
-
-8 [Swamp](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Mountain](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Graven Cairns](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D) 1 [Urza's Factory](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 1 [Kher Keep](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 1 [Dark Depths](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 2 [Wheel of Fate](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWheel%5D+%5Bof%5D+%5BFate%5D) 3 [Living End](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BEnd%5D) 2 [Sarpadian Empires, Vol. VII](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarpadian%5D+%5BEmpires,%5D+%5BVol.%5D+%5BVII%5D) 1 [Coat of Arms](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 
-
-60 Cards 
-
-##### 2 (12)
-
-4 [Skirk Ridge Exhumer](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BRidge%5D+%5BExhumer%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Fury Charm](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFury%5D+%5BCharm%5D) 
-
-##### 3 (4)
-
-2 [Sparkspitter](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkspitter%5D) 2 [Sarpadian Empires, Vol. VII](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarpadian%5D+%5BEmpires,%5D+%5BVol.%5D+%5BVII%5D) 
-
-##### 4 (8)
-
-4 [Sengir Autocrat](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 4 [Steamflogger Boss](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteamflogger%5D+%5BBoss%5D) 
-
-##### 5 (8)
-
-3 [Endrek Sahr, Master Breeder](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndrek%5D+%5BSahr,%5D+%5BMaster%5D+%5BBreeder%5D) 3 [Conspiracy](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 1 [Brainspoil](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 1 [Coat of Arms](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 
-
-32 Cards 
-
-##### Common (32)
-
-8 [Swamp](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Mountain](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Sengir Autocrat](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 4 [Fury Charm](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFury%5D+%5BCharm%5D) 3 [Conspiracy](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 1 [Brainspoil](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Uncommon (7)
-
-1 [Urza's Factory](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 4 [Skirk Ridge Exhumer](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BRidge%5D+%5BExhumer%5D) 2 [Sparkspitter](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkspitter%5D) 
-
-##### Rare (17)
-
-1 [Kher Keep](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 1 [Dark Depths](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 4 [Steamflogger Boss](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteamflogger%5D+%5BBoss%5D) 3 [Endrek Sahr, Master Breeder](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndrek%5D+%5BSahr,%5D+%5BMaster%5D+%5BBreeder%5D) 2 [Wheel of Fate](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWheel%5D+%5Bof%5D+%5BFate%5D) 3 [Living End](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BEnd%5D) 2 [Sarpadian Empires, Vol. VII](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarpadian%5D+%5BEmpires,%5D+%5BVol.%5D+%5BVII%5D) 1 [Coat of Arms](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 
-
-##### Mythic (4)
-
-4 [Graven Cairns](https://web.archive.org/web/20070704000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20070704000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fury+Charm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fury+Charm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fury+Charm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skirk+Ridge+Exhumer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sarpadian+Empires%2C+Vol.+VII)
+<section class="archive-deck" data-deck id="rigger_mortis">
+<h2>Rigger Mortis</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BRidge%5D+%5BExhumer%5D">Skirk Ridge Exhumer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D">Mogg War Marshal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkspitter%5D">Sparkspitter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D">Sengir Autocrat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteamflogger%5D+%5BBoss%5D">Steamflogger Boss</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndrek%5D+%5BSahr,%5D+%5BMaster%5D+%5BBreeder%5D">Endrek Sahr, Master Breeder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWheel%5D+%5Bof%5D+%5BFate%5D">Wheel of Fate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BEnd%5D">Living End</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D">Brainspoil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFury%5D+%5BCharm%5D">Fury Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarpadian%5D+%5BEmpires,%5D+%5BVol.%5D+%5BVII%5D">Sarpadian Empires, Vol. VII</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D">Coat of Arms</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D">Conspiracy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D">Graven Cairns</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D">Urza's Factory</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D">Kher Keep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D">Dark Depths</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until next time, keep on flogging.
 

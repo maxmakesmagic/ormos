@@ -131,121 +131,77 @@ Run it through the [random list generator](http://random.org/):
 
 And end up with the following starting deck heyah!:
 
-#### Final Red 1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Akki Lavarunner](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BLavarunner%5D) 1 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Hammerfist Giant](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 1 [Tephraderm](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTephraderm%5D) 1 [Balthor the Stout](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 1 [Lightning Crafter](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BCrafter%5D) 1 [Scourge of Kher Ridges](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BKher%5D+%5BRidges%5D) 1 [Reckless Embermage](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BEmbermage%5D) 1 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 1 [Vulshok Battlemaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBattlemaster%5D) 1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 1 [Ben-Ben, Akki Hermit](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBen-Ben,%5D+%5BAkki%5D+%5BHermit%5D) 1 [Karplusan Yeti](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BYeti%5D) 1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 
-
-##### Sorcery (5)
-
-1 [Overmaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvermaster%5D) 1 [Breaking Point](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 1 [Rally the Horde](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BHorde%5D) 
-
-##### Instant (3)
-
-1 [Radiate](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 1 [Mudhole](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMudhole%5D) 1 [Through the Breach](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrough%5D+%5Bthe%5D+%5BBreach%5D) 
-
-##### Enchantment (5)
-
-1 [Wild Research](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BResearch%5D) 1 [Fervor](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervor%5D) 1 [Impatience](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpatience%5D) 1 [Tide of War](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTide%5D+%5Bof%5D+%5BWar%5D) 1 [Stand or Fall](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStand%5D+%5Bor%5D+%5BFall%5D) 
-
-##### Land (25)
-
-25 [Mountain](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (34)
-
-1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Akki Lavarunner](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BLavarunner%5D) 1 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Hammerfist Giant](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 1 [Tephraderm](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTephraderm%5D) 1 [Balthor the Stout](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 1 [Lightning Crafter](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BCrafter%5D) 1 [Scourge of Kher Ridges](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BKher%5D+%5BRidges%5D) 1 [Reckless Embermage](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BEmbermage%5D) 1 [Vulshok Battlemaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBattlemaster%5D) 1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 1 [Ben-Ben, Akki Hermit](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBen-Ben,%5D+%5BAkki%5D+%5BHermit%5D) 1 [Karplusan Yeti](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BYeti%5D) 1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 1 [Wild Research](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BResearch%5D) 1 [Fervor](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervor%5D) 1 [Overmaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvermaster%5D) 1 [Radiate](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 1 [Impatience](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpatience%5D) 1 [Mudhole](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMudhole%5D) 1 [Breaking Point](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 1 [Tide of War](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTide%5D+%5Bof%5D+%5BWar%5D) 1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 1 [Rally the Horde](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BHorde%5D) 1 [Stand or Fall](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStand%5D+%5Bor%5D+%5BFall%5D) 1 [Through the Breach](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrough%5D+%5Bthe%5D+%5BBreach%5D) 
-
-##### Multi colored (1)
-
-1 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 
-
-##### Colorless (25)
-
-25 [Mountain](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (1)
-
-1 [Overmaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvermaster%5D) 
-
-##### 3 (6)
-
-1 [Balthor the Stout](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 1 [Wild Research](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BResearch%5D) 1 [Fervor](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervor%5D) 1 [Impatience](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpatience%5D) 1 [Mudhole](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMudhole%5D) 1 [Breaking Point](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 
-
-##### 4 (8)
-
-1 [Akki Lavarunner](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BLavarunner%5D) 1 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Lightning Crafter](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BCrafter%5D) 1 [Reckless Embermage](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BEmbermage%5D) 1 [Ben-Ben, Akki Hermit](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBen-Ben,%5D+%5BAkki%5D+%5BHermit%5D) 1 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 1 [Stand or Fall](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStand%5D+%5Bor%5D+%5BFall%5D) 
-
-##### 5 (8)
-
-1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 1 [Tephraderm](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTephraderm%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 1 [Vulshok Battlemaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBattlemaster%5D) 1 [Karplusan Yeti](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BYeti%5D) 1 [Radiate](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 1 [Through the Breach](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrough%5D+%5Bthe%5D+%5BBreach%5D) 
-
-##### 6 (8)
-
-1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Hammerfist Giant](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 1 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 1 [Tide of War](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTide%5D+%5Bof%5D+%5BWar%5D) 1 [Rally the Horde](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BHorde%5D) 
-
-##### 7 (1)
-
-1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 
-
-##### 8 (1)
-
-1 [Scourge of Kher Ridges](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BKher%5D+%5BRidges%5D) 
-
-##### 9 (1)
-
-1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 
-
-##### 10 (1)
-
-1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 
-
-35 Cards 
-
-##### Common (26)
-
-25 [Mountain](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Through the Breach](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrough%5D+%5Bthe%5D+%5BBreach%5D) 
-
-##### Uncommon (1)
-
-1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 
-
-##### Rare (31)
-
-1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Akki Lavarunner](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BLavarunner%5D) 1 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Hammerfist Giant](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 1 [Tephraderm](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTephraderm%5D) 1 [Balthor the Stout](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 1 [Lightning Crafter](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BCrafter%5D) 1 [Scourge of Kher Ridges](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BKher%5D+%5BRidges%5D) 1 [Reckless Embermage](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BEmbermage%5D) 1 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 1 [Vulshok Battlemaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBattlemaster%5D) 1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 1 [Ben-Ben, Akki Hermit](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBen-Ben,%5D+%5BAkki%5D+%5BHermit%5D) 1 [Karplusan Yeti](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BYeti%5D) 1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Wild Research](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BResearch%5D) 1 [Fervor](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervor%5D) 1 [Overmaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvermaster%5D) 1 [Radiate](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 1 [Impatience](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpatience%5D) 1 [Mudhole](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMudhole%5D) 1 [Breaking Point](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 1 [Tide of War](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTide%5D+%5Bof%5D+%5BWar%5D) 1 [Rally the Horde](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BHorde%5D) 1 [Stand or Fall](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStand%5D+%5Bor%5D+%5BFall%5D) 
-
-##### Mythic (2)
-
-1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20080813000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tephraderm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cragganwick+Cremator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impatience)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ryusei%2C+the+Falling+Star)
-
-a:36:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"25";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ryusei, the Falling Star";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Akki Lavarunner";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lavaborn Muse";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hammerfist Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shivan Hellkite";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shard Phoenix";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Skirk Fire Marshal";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Tephraderm";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Balthor the Stout";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Heartless Hidetsugu";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lightning Crafter";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Scourge of Kher Ridges";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Reckless Embermage";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Wort, the Raidmother";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Vulshok Battlemaster";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Furnace Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Ben-Ben, Akki Hermit";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Karplusan Yeti";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Cragganwick Cremator";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shivan Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Skarrgan Firebird";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wild Research";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Fervor";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Overmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Radiate";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Impatience";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Mudhole";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Breaking Point";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Relentless Assault";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tide of War";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Decree of Annihilation";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rally the Horde";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stand or Fall";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Through the Breach";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="final_red_">
+<h2>Final Red 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D">Ryusei, the Falling Star</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BLavarunner%5D">Akki Lavarunner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D">Lavaborn Muse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D">Hammerfist Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D">Shivan Hellkite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D">Shard Phoenix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D">Skirk Fire Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTephraderm%5D">Tephraderm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D">Balthor the Stout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D">Heartless Hidetsugu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BCrafter%5D">Lightning Crafter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BKher%5D+%5BRidges%5D">Scourge of Kher Ridges</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BEmbermage%5D">Reckless Embermage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D">Wort, the Raidmother</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBattlemaster%5D">Vulshok Battlemaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D">Furnace Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBen-Ben,%5D+%5BAkki%5D+%5BHermit%5D">Ben-Ben, Akki Hermit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BYeti%5D">Karplusan Yeti</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D">Cragganwick Cremator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D">Shivan Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D">Skarrgan Firebird</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvermaster%5D">Overmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D">Breaking Point</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D">Relentless Assault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D">Decree of Annihilation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BHorde%5D">Rally the Horde</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D">Radiate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMudhole%5D">Mudhole</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrough%5D+%5Bthe%5D+%5BBreach%5D">Through the Breach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BResearch%5D">Wild Research</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervor%5D">Fervor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpatience%5D">Impatience</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTide%5D+%5Bof%5D+%5BWar%5D">Tide of War</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStand%5D+%5Bor%5D+%5BFall%5D">Stand or Fall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="25"><span class="archive-deck-quantity">25</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -266,121 +222,74 @@ Record: 0-1
 
 I like the idea of having something to use with a lot of [Mountain](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s, and [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jaws+of+Stone) seems like a ton of fun for a mono-red deck—kind of like [Volcanic Wind](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Wind)s, but able to go straight to the head. I also have visions of being about to conspire it with Wort, for a good 12-14 damage to the head.
 
-#### Final Red 2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Akki Lavarunner](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BLavarunner%5D) 1 [Vulshok Battlemaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBattlemaster%5D) 1 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Hammerfist Giant](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 1 [Tephraderm](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTephraderm%5D) 1 [Balthor the Stout](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 1 [Lightning Crafter](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BCrafter%5D) 1 [Karplusan Yeti](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BYeti%5D) 1 [Scourge of Kher Ridges](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BKher%5D+%5BRidges%5D) 1 [Reckless Embermage](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BEmbermage%5D) 1 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 1 [Ben-Ben, Akki Hermit](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBen-Ben,%5D+%5BAkki%5D+%5BHermit%5D) 1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 
-
-##### Sorcery (9)
-
-1 [Overmaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvermaster%5D) 1 [Breaking Point](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 1 [Rally the Horde](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BHorde%5D) 4 [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaws%5D+%5Bof%5D+%5BStone%5D) 
-
-##### Instant (2)
-
-1 [Radiate](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 1 [Through the Breach](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrough%5D+%5Bthe%5D+%5BBreach%5D) 
-
-##### Enchantment (2)
-
-1 [Fervor](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervor%5D) 1 [Stand or Fall](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStand%5D+%5Bor%5D+%5BFall%5D) 
-
-##### Land (25)
-
-25 [Mountain](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (34)
-
-1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Akki Lavarunner](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BLavarunner%5D) 1 [Vulshok Battlemaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBattlemaster%5D) 1 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Hammerfist Giant](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 1 [Tephraderm](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTephraderm%5D) 1 [Balthor the Stout](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 1 [Lightning Crafter](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BCrafter%5D) 1 [Karplusan Yeti](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BYeti%5D) 1 [Scourge of Kher Ridges](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BKher%5D+%5BRidges%5D) 1 [Reckless Embermage](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BEmbermage%5D) 1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 1 [Ben-Ben, Akki Hermit](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBen-Ben,%5D+%5BAkki%5D+%5BHermit%5D) 1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 1 [Fervor](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervor%5D) 1 [Overmaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvermaster%5D) 1 [Radiate](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 1 [Breaking Point](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 1 [Through the Breach](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrough%5D+%5Bthe%5D+%5BBreach%5D) 1 [Rally the Horde](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BHorde%5D) 4 [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaws%5D+%5Bof%5D+%5BStone%5D) 1 [Stand or Fall](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStand%5D+%5Bor%5D+%5BFall%5D) 
-
-##### Multi colored (1)
-
-1 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 
-
-##### Colorless (25)
-
-25 [Mountain](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (1)
-
-1 [Overmaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvermaster%5D) 
-
-##### 3 (3)
-
-1 [Balthor the Stout](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 1 [Fervor](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervor%5D) 1 [Breaking Point](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 
-
-##### 4 (8)
-
-1 [Akki Lavarunner](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BLavarunner%5D) 1 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Lightning Crafter](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BCrafter%5D) 1 [Reckless Embermage](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BEmbermage%5D) 1 [Ben-Ben, Akki Hermit](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBen-Ben,%5D+%5BAkki%5D+%5BHermit%5D) 1 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 1 [Stand or Fall](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStand%5D+%5Bor%5D+%5BFall%5D) 
-
-##### 5 (8)
-
-1 [Vulshok Battlemaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBattlemaster%5D) 1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 1 [Tephraderm](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTephraderm%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 1 [Karplusan Yeti](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BYeti%5D) 1 [Radiate](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 1 [Through the Breach](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrough%5D+%5Bthe%5D+%5BBreach%5D) 
-
-##### 6 (11)
-
-1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Hammerfist Giant](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 1 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 1 [Rally the Horde](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BHorde%5D) 4 [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaws%5D+%5Bof%5D+%5BStone%5D) 
-
-##### 7 (1)
-
-1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 
-
-##### 8 (1)
-
-1 [Scourge of Kher Ridges](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BKher%5D+%5BRidges%5D) 
-
-##### 9 (1)
-
-1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 
-
-##### 10 (1)
-
-1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 
-
-35 Cards 
-
-##### Common (26)
-
-25 [Mountain](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Through the Breach](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrough%5D+%5Bthe%5D+%5BBreach%5D) 
-
-##### Uncommon (5)
-
-1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 4 [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaws%5D+%5Bof%5D+%5BStone%5D) 
-
-##### Rare (27)
-
-1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Akki Lavarunner](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BLavarunner%5D) 1 [Vulshok Battlemaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBattlemaster%5D) 1 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Hammerfist Giant](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 1 [Tephraderm](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTephraderm%5D) 1 [Balthor the Stout](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 1 [Lightning Crafter](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BCrafter%5D) 1 [Karplusan Yeti](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BYeti%5D) 1 [Scourge of Kher Ridges](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BKher%5D+%5BRidges%5D) 1 [Reckless Embermage](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BEmbermage%5D) 1 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 1 [Ben-Ben, Akki Hermit](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBen-Ben,%5D+%5BAkki%5D+%5BHermit%5D) 1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Fervor](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervor%5D) 1 [Overmaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvermaster%5D) 1 [Radiate](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 1 [Breaking Point](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 1 [Rally the Horde](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BHorde%5D) 1 [Stand or Fall](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStand%5D+%5Bor%5D+%5BFall%5D) 
-
-##### Mythic (2)
-
-1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20080813000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Furnace+Dragon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cragganwick+Cremator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skarrgan+Firebird)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akki+Lavarunner)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:33:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"25";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ryusei, the Falling Star";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Akki Lavarunner";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Vulshok Battlemaster";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lavaborn Muse";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hammerfist Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shivan Hellkite";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shard Phoenix";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Skirk Fire Marshal";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Tephraderm";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Balthor the Stout";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Heartless Hidetsugu";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lightning Crafter";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Karplusan Yeti";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Scourge of Kher Ridges";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Reckless Embermage";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Wort, the Raidmother";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Furnace Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Ben-Ben, Akki Hermit";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Cragganwick Cremator";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shivan Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Skarrgan Firebird";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Fervor";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Overmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Radiate";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Breaking Point";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Relentless Assault";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Decree of Annihilation";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Through the Breach";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rally the Horde";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jaws of Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stand or Fall";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="final_red_">
+<h2>Final Red 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D">Ryusei, the Falling Star</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BLavarunner%5D">Akki Lavarunner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBattlemaster%5D">Vulshok Battlemaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D">Lavaborn Muse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D">Hammerfist Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D">Shivan Hellkite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D">Shard Phoenix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D">Skirk Fire Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTephraderm%5D">Tephraderm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D">Balthor the Stout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D">Heartless Hidetsugu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BCrafter%5D">Lightning Crafter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BYeti%5D">Karplusan Yeti</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BKher%5D+%5BRidges%5D">Scourge of Kher Ridges</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BEmbermage%5D">Reckless Embermage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D">Wort, the Raidmother</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D">Furnace Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBen-Ben,%5D+%5BAkki%5D+%5BHermit%5D">Ben-Ben, Akki Hermit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D">Cragganwick Cremator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D">Shivan Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D">Skarrgan Firebird</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvermaster%5D">Overmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D">Breaking Point</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D">Relentless Assault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D">Decree of Annihilation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BHorde%5D">Rally the Horde</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaws%5D+%5Bof%5D+%5BStone%5D">Jaws of Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D">Radiate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrough%5D+%5Bthe%5D+%5BBreach%5D">Through the Breach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervor%5D">Fervor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStand%5D+%5Bor%5D+%5BFall%5D">Stand or Fall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="25"><span class="archive-deck-quantity">25</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -417,117 +326,62 @@ Record: 2-2
 
 Yup, conspire + Jaws = dead opponents. I add in some more creatures that have done well for me so far, and take out some of the chaff from the deck.
 
-#### Final Red 3
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Lightning Crafter](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BCrafter%5D) 1 [Reckless Embermage](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BEmbermage%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 1 [Karplusan Yeti](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BYeti%5D) 1 [Tephraderm](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTephraderm%5D) 1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 1 [Balthor the Stout](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 3 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 1 [Ben-Ben, Akki Hermit](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBen-Ben,%5D+%5BAkki%5D+%5BHermit%5D) 4 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Scourge of Kher Ridges](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BKher%5D+%5BRidges%5D) 3 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 1 [Hammerfist Giant](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 
-
-##### Sorcery (7)
-
-1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 4 [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaws%5D+%5Bof%5D+%5BStone%5D) 1 [Overmaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvermaster%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 
-
-##### Instant (1)
-
-1 [Radiate](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 
-
-##### Land (25)
-
-25 [Mountain](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (31)
-
-1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Lightning Crafter](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BCrafter%5D) 1 [Reckless Embermage](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BEmbermage%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 1 [Karplusan Yeti](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BYeti%5D) 1 [Tephraderm](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTephraderm%5D) 1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 1 [Balthor the Stout](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 3 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 1 [Ben-Ben, Akki Hermit](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBen-Ben,%5D+%5BAkki%5D+%5BHermit%5D) 1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Scourge of Kher Ridges](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BKher%5D+%5BRidges%5D) 3 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 1 [Hammerfist Giant](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 4 [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaws%5D+%5Bof%5D+%5BStone%5D) 1 [Overmaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvermaster%5D) 1 [Radiate](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 
-
-##### Multi colored (4)
-
-4 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 
-
-##### Colorless (25)
-
-25 [Mountain](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (1)
-
-1 [Overmaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvermaster%5D) 
-
-##### 3 (1)
-
-1 [Balthor the Stout](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 
-
-##### 4 (10)
-
-1 [Lightning Crafter](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BCrafter%5D) 1 [Reckless Embermage](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BEmbermage%5D) 3 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Ben-Ben, Akki Hermit](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBen-Ben,%5D+%5BAkki%5D+%5BHermit%5D) 3 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 
-
-##### 5 (6)
-
-1 [Karplusan Yeti](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BYeti%5D) 1 [Tephraderm](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTephraderm%5D) 1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 1 [Radiate](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 
-
-##### 6 (13)
-
-1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Hammerfist Giant](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 4 [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaws%5D+%5Bof%5D+%5BStone%5D) 
-
-##### 7 (1)
-
-1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 
-
-##### 8 (1)
-
-1 [Scourge of Kher Ridges](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BKher%5D+%5BRidges%5D) 
-
-##### 9 (1)
-
-1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 
-
-##### 10 (1)
-
-1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 
-
-35 Cards 
-
-##### Common (25)
-
-25 [Mountain](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (5)
-
-1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 4 [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaws%5D+%5Bof%5D+%5BStone%5D) 
-
-##### Rare (28)
-
-1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Lightning Crafter](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BCrafter%5D) 1 [Reckless Embermage](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BEmbermage%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 1 [Karplusan Yeti](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BYeti%5D) 1 [Tephraderm](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTephraderm%5D) 1 [Balthor the Stout](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D) 3 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 1 [Ben-Ben, Akki Hermit](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBen-Ben,%5D+%5BAkki%5D+%5BHermit%5D) 4 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Scourge of Kher Ridges](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BKher%5D+%5BRidges%5D) 3 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Skirk Fire Marshal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 1 [Hammerfist Giant](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 1 [Overmaster](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvermaster%5D) 1 [Radiate](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 
-
-##### Mythic (2)
-
-1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20080813000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jaws+of+Stone)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cragganwick+Cremator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cragganwick+Cremator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"25";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lightning Crafter";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Reckless Embermage";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shivan Hellkite";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Karplusan Yeti";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Tephraderm";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shard Phoenix";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Balthor the Stout";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Cragganwick Cremator";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Furnace Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Ben-Ben, Akki Hermit";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Wort, the Raidmother";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ryusei, the Falling Star";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Skarrgan Firebird";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shivan Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Scourge of Kher Ridges";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lavaborn Muse";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Skirk Fire Marshal";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Heartless Hidetsugu";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hammerfist Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Decree of Annihilation";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jaws of Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Overmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Radiate";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Relentless Assault";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="final_red_">
+<h2>Final Red 3</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BCrafter%5D">Lightning Crafter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BEmbermage%5D">Reckless Embermage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D">Shivan Hellkite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BYeti%5D">Karplusan Yeti</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTephraderm%5D">Tephraderm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D">Shard Phoenix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BStout%5D">Balthor the Stout</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D">Cragganwick Cremator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D">Furnace Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBen-Ben,%5D+%5BAkki%5D+%5BHermit%5D">Ben-Ben, Akki Hermit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D">Wort, the Raidmother</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D">Ryusei, the Falling Star</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D">Skarrgan Firebird</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D">Shivan Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BKher%5D+%5BRidges%5D">Scourge of Kher Ridges</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D">Lavaborn Muse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BFire%5D+%5BMarshal%5D">Skirk Fire Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D">Heartless Hidetsugu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D">Hammerfist Giant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D">Decree of Annihilation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaws%5D+%5Bof%5D+%5BStone%5D">Jaws of Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvermaster%5D">Overmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D">Relentless Assault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiate%5D">Radiate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="25"><span class="archive-deck-quantity">25</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -554,113 +408,53 @@ Record: 3-3
 
 I've had a few games that ended so far with a hugely conspired [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jaws+of+Stone). So I decide to make the focus of the deck "Bang! You're dead!" I want cards that will destroy my opponent from out of nowhere. [Blazing Shoal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Shoal) is a fun choice, because I already have a bunch of high-cost cards in my deck (4 Wort, 4 [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jaws+of+Stone)), so it will often pitch for +6 damage. I add in [Akroma, Angel of Fury](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Fury), because I can both play it early game (turn three), morph it (turn six), drop it steady (turn eight), or pitch it to Shoal (+8 damage). [Oxidda Golem](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidda+Golem) is another "[Mountain](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s matter" card to add to this deck, adding a bit of speed via haste.
 
-#### Final Red 4
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Oxidda Golem](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BGolem%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 3 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 3 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 4 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 4 [Akroma, Angel of Fury](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 
-
-##### Sorcery (6)
-
-1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 4 [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaws%5D+%5Bof%5D+%5BStone%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 
-
-##### Instant (4)
-
-4 [Blazing Shoal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 
-
-##### Land (25)
-
-25 [Mountain](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (27)
-
-1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 3 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 3 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 4 [Akroma, Angel of Fury](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 4 [Blazing Shoal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 4 [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaws%5D+%5Bof%5D+%5BStone%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 
-
-##### Multi colored (4)
-
-4 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 
-
-##### Colorless (29)
-
-25 [Mountain](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Oxidda Golem](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BGolem%5D) 
-
-60 Cards 
-
-##### 2 (4)
-
-4 [Blazing Shoal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 
-
-##### 4 (7)
-
-3 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 3 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 
-
-##### 5 (1)
-
-1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 
-
-##### 6 (16)
-
-1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Oxidda Golem](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BGolem%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 4 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 4 [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaws%5D+%5Bof%5D+%5BStone%5D) 
-
-##### 7 (1)
-
-1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 
-
-##### 8 (4)
-
-4 [Akroma, Angel of Fury](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 
-
-##### 9 (1)
-
-1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 
-
-##### 10 (1)
-
-1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 
-
-35 Cards 
-
-##### Common (29)
-
-25 [Mountain](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Oxidda Golem](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BGolem%5D) 
-
-##### Uncommon (5)
-
-1 [Skarrgan Firebird](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D) 4 [Jaws of Stone](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaws%5D+%5Bof%5D+%5BStone%5D) 
-
-##### Rare (20)
-
-1 [Hostility](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Shivan Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 1 [Furnace Dragon](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 3 [Lavaborn Muse](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 3 [Cragganwick Cremator](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D) 1 [Ryusei, the Falling Star](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 4 [Wort, the Raidmother](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D) 4 [Blazing Shoal](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 1 [Relentless Assault](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 
-
-##### Mythic (6)
-
-1 [Shard Phoenix](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 4 [Akroma, Angel of Fury](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D) 1 [Decree of Annihilation](https://web.archive.org/web/20080813000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20080813000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skarrgan+Firebird)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oxidda+Golem)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wort%2C+the+Raidmother)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oxidda+Golem)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jaws+of+Stone)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"25";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Oxidda Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shivan Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Furnace Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lavaborn Muse";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shard Phoenix";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Cragganwick Cremator";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ryusei, the Falling Star";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shivan Hellkite";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Wort, the Raidmother";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Akroma, Angel of Fury";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Skarrgan Firebird";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Decree of Annihilation";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blazing Shoal";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jaws of Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Relentless Assault";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="final_red_">
+<h2>Final Red 4</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BGolem%5D">Oxidda Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D">Shivan Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D">Furnace Dragon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D">Lavaborn Muse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D">Shard Phoenix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragganwick%5D+%5BCremator%5D">Cragganwick Cremator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D">Ryusei, the Falling Star</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D">Shivan Hellkite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWort,%5D+%5Bthe%5D+%5BRaidmother%5D">Wort, the Raidmother</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BFury%5D">Akroma, Angel of Fury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BFirebird%5D">Skarrgan Firebird</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D">Decree of Annihilation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaws%5D+%5Bof%5D+%5BStone%5D">Jaws of Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D">Relentless Assault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D">Blazing Shoal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="25"><span class="archive-deck-quantity">25</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Game 7: thordeer (Elves)**
 

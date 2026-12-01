@@ -111,103 +111,62 @@ Now, there are a lot of cards here that kill everyone, but I haven't yet made it
 
 [Syphon Soul](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syphon+Soul) is the original card I had in the deck, stealing 2 life from every opponent and giving it to you. With three other players at the table, you're effectively getting an 8-point life swing for just three mana. More recent sets have brought some new and better cards to the table. [Blood Tithe](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Tithe) is pretty straightforward, simply bumping up [Syphon Soul](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syphon+Soul)'s numbers by one. Then we have [Exsanguinate](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exsanguinate), which can drain as much life as you want, provided you have the mana to pump into it. At lower mana costs it's less effective than the other two, but once you hit six mana it starts to become impressive, giving you 12 life from three opponents.
 
-#### Everybody Dies
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141013000000/http://magic.wizards.com/en/decklist/deck-list-2d74008eea57d3f6b69e7f17fe63ba4b?n=Everybody%20Dies)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-2 [Seizan, Perverter of Truth](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 4 [Deathrite Shaman](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D) 4 [Wall of Souls](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BSouls%5D) 
-
-##### Sorcery (16)
-
-4 [Syphon Soul](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyphon%5D+%5BSoul%5D) 4 [Blood Tithe](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BTithe%5D) 4 [Exsanguinate](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExsanguinate%5D) 4 [Damnation](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-##### Instant (3)
-
-3 [Batwing Brume](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatwing%5D+%5BBrume%5D) 
-
-##### Artifact (4)
-
-4 [Copper Tablet](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BTablet%5D) 
-
-##### Enchantment (4)
-
-4 [Spiteful Visions](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BVisions%5D) 
-
-##### Land (23)
-
-11 [Swamp](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Marsh Flats](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Polluted Delta](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Overgrown Tomb](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 1 [Godless Shrine](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 
-
-60 Cards 
-
-##### Black (22)
-
-4 [Syphon Soul](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyphon%5D+%5BSoul%5D) 4 [Blood Tithe](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BTithe%5D) 4 [Exsanguinate](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExsanguinate%5D) 4 [Damnation](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 2 [Seizan, Perverter of Truth](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 4 [Wall of Souls](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BSouls%5D) 
-
-##### Multi colored (11)
-
-4 [Spiteful Visions](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BVisions%5D) 4 [Deathrite Shaman](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D) 3 [Batwing Brume](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatwing%5D+%5BBrume%5D) 
-
-##### Colorless (27)
-
-4 [Copper Tablet](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BTablet%5D) 11 [Swamp](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Marsh Flats](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Polluted Delta](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Overgrown Tomb](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 1 [Godless Shrine](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D) 
-
-##### 2 (15)
-
-4 [Copper Tablet](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BTablet%5D) 4 [Exsanguinate](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExsanguinate%5D) 4 [Wall of Souls](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BSouls%5D) 3 [Batwing Brume](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatwing%5D+%5BBrume%5D) 
-
-##### 3 (4)
-
-4 [Syphon Soul](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyphon%5D+%5BSoul%5D) 
-
-##### 4 (12)
-
-4 [Blood Tithe](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BTithe%5D) 4 [Spiteful Visions](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BVisions%5D) 4 [Damnation](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-##### 5 (2)
-
-2 [Seizan, Perverter of Truth](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 
-
-37 Cards 
-
-##### Common (19)
-
-4 [Syphon Soul](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyphon%5D+%5BSoul%5D) 4 [Blood Tithe](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BTithe%5D) 11 [Swamp](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (15)
-
-4 [Copper Tablet](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BTablet%5D) 4 [Exsanguinate](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExsanguinate%5D) 4 [Wall of Souls](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BSouls%5D) 3 [Batwing Brume](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatwing%5D+%5BBrume%5D) 
-
-##### Rare (26)
-
-4 [Spiteful Visions](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BVisions%5D) 4 [Damnation](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 2 [Seizan, Perverter of Truth](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D) 4 [Deathrite Shaman](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D) 2 [Marsh Flats](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Polluted Delta](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Overgrown Tomb](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 1 [Godless Shrine](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Syphon+Soul)
-
-[Deal Another Hand](https://web.archive.org/web/20141013000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Souls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Copper+Tablet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Syphon+Soul)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Batwing+Brume)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Syphon+Soul)
+<section class="archive-deck" data-deck id="everybody_dies">
+<h2>Everybody Dies</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeizan,%5D+%5BPerverter%5D+%5Bof%5D+%5BTruth%5D">Seizan, Perverter of Truth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D">Deathrite Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BSouls%5D">Wall of Souls</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyphon%5D+%5BSoul%5D">Syphon Soul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BTithe%5D">Blood Tithe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExsanguinate%5D">Exsanguinate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D">Damnation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatwing%5D+%5BBrume%5D">Batwing Brume</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BTablet%5D">Copper Tablet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BVisions%5D">Spiteful Visions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D">Marsh Flats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D">Godless Shrine</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # God of Straight-Up Murdering Folks
 
@@ -221,121 +180,123 @@ There are many commanders that can support that kind of strategy, but one of the
 
 I'll give you this enormously long decklist to start off with, then highlight some of the key cards in the deck, and some of the more unique choices.
 
-#### Tokens of the Forge
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141013000000/http://magic.wizards.com/en/decklist/deck-list-faae84eb46a15954fab27dd58b40e7ae?n=Tokens%20of%20the%20Forge)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-COMMANDER: Purphoros, God of the Forge 
-
-##### Planeswalker (1)
-
-1 [Karn Liberated](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn%5D+%5BLiberated%5D) 
-
-##### Creature (14)
-
-1 [Warbreak Trumpeter](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 1 [Goblin Rabblemaster](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 1 [Krenko, Mob Boss](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko,%5D+%5BMob%5D+%5BBoss%5D) 1 [Emrakul's Hatcher](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul%5D+%5BHatcher%5D) 1 [Siege-Gang Commander](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 1 [Goblin Marshal](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMarshal%5D) 1 [Rapacious One](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapacious%5D+%5BOne%5D) 1 [Thopter Assembly](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BAssembly%5D) 1 [Chancellor of the Forge](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChancellor%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 1 [Myr Battlesphere](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BBattlesphere%5D) 1 [Spawnsire of Ulamog](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawnsire%5D+%5Bof%5D+%5BUlamog%5D) 1 [Norin the Wary](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorin%5D+%5Bthe%5D+%5BWary%5D) 1 [Grinning Ignus](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BIgnus%5D) 1 [Solemn Simulacrum](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 
-
-##### Sorcery (14)
-
-1 [Tempt with Vengeance](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempt%5D+%5Bwith%5D+%5BVengeance%5D) 1 [Firecat Blitz](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 1 [Goblin Offensive](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BOffensive%5D) 1 [Empty the Warrens](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D) 1 [Goblin Rally](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRally%5D) 1 [Mogg Infestation](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BInfestation%5D) 1 [Hellion Eruption](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellion%5D+%5BEruption%5D) 1 [Rally the Horde](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BHorde%5D) 1 [Skittering Invasion](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkittering%5D+%5BInvasion%5D) 1 [Ruination](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuination%5D) 1 [From the Ashes](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrom%5D+%5Bthe%5D+%5BAshes%5D) 1 [Aftershock](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAftershock%5D) 1 [Vandalblast](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVandalblast%5D) 1 [Recoup](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 
-
-##### Instant (1)
-
-1 [Shattering Pulse](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BPulse%5D) 
-
-##### Artifact (22)
-
-1 [Orochi Hatchery](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D) 1 [Spawning Pit](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 1 [Mimic Vat](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 1 [Snake Basket](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BBasket%5D) 1 [Gauntlet of Power](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 1 [Extraplanar Lens](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 1 [Caged Sun](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaged%5D+%5BSun%5D) 1 [Mind's Eye](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BEye%5D) 1 [Sol Ring](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 1 [Wayfarer's Bauble](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 1 [Worn Powerstone](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorn%5D+%5BPowerstone%5D) 1 [Thran Dynamo](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 1 [Brittle Effigy](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrittle%5D+%5BEffigy%5D) 1 [Ashnod's Altar](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 1 [Phyrexian Altar](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 1 [Myr Incubator](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BIncubator%5D) 1 [Skullclamp](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 1 [Trading Post](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrading%5D+%5BPost%5D) 1 [Ruby Medallion](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuby%5D+%5BMedallion%5D) 1 [Cloudstone Curio](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudstone%5D+%5BCurio%5D) 1 [Staff of Nin](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BNin%5D) 1 [Monkey Cage](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonkey%5D+%5BCage%5D) 
-
-##### Enchantment (9)
-
-1 [Goblin Assault](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BAssault%5D) 1 [Goblin Warrens](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWarrens%5D) 1 [Goblinslide](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblinslide%5D) 1 [Elemental Mastery](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BMastery%5D) 1 [Tooth and Claw](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Band%5D+%5BClaw%5D) 1 [Goblin Bombardment](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 1 [Gratuitous Violence](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGratuitous%5D+%5BViolence%5D) 1 [Burning Earth](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BEarth%5D) 1 [Warstorm Surge](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarstorm%5D+%5BSurge%5D) 
-
-##### Land (38)
-
-1 [Kher Keep](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 1 [Valakut, the Molten Pinnacle](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut,%5D+%5Bthe%5D+%5BMolten%5D+%5BPinnacle%5D) 36 [Mountain](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-99 Cards 
-
-##### Red (33)
-
-1 [Tempt with Vengeance](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempt%5D+%5Bwith%5D+%5BVengeance%5D) 1 [Warbreak Trumpeter](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 1 [Firecat Blitz](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 1 [Goblin Assault](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BAssault%5D) 1 [Goblin Offensive](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BOffensive%5D) 1 [Goblin Rabblemaster](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 1 [Goblin Warrens](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWarrens%5D) 1 [Goblinslide](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblinslide%5D) 1 [Elemental Mastery](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BMastery%5D) 1 [Empty the Warrens](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D) 1 [Krenko, Mob Boss](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko,%5D+%5BMob%5D+%5BBoss%5D) 1 [Tooth and Claw](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Band%5D+%5BClaw%5D) 1 [Emrakul's Hatcher](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul%5D+%5BHatcher%5D) 1 [Goblin Rally](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRally%5D) 1 [Mogg Infestation](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BInfestation%5D) 1 [Siege-Gang Commander](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 1 [Goblin Marshal](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMarshal%5D) 1 [Hellion Eruption](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellion%5D+%5BEruption%5D) 1 [Rally the Horde](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BHorde%5D) 1 [Rapacious One](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapacious%5D+%5BOne%5D) 1 [Chancellor of the Forge](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChancellor%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 1 [Goblin Bombardment](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 1 [Gratuitous Violence](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGratuitous%5D+%5BViolence%5D) 1 [Burning Earth](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BEarth%5D) 1 [Ruination](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuination%5D) 1 [From the Ashes](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrom%5D+%5Bthe%5D+%5BAshes%5D) 1 [Norin the Wary](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorin%5D+%5Bthe%5D+%5BWary%5D) 1 [Aftershock](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAftershock%5D) 1 [Grinning Ignus](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BIgnus%5D) 1 [Shattering Pulse](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BPulse%5D) 1 [Vandalblast](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVandalblast%5D) 1 [Warstorm Surge](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarstorm%5D+%5BSurge%5D) 1 [Recoup](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 
-
-##### Colorless (66)
-
-1 [Kher Keep](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 1 [Orochi Hatchery](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D) 1 [Spawning Pit](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 1 [Mimic Vat](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 1 [Snake Basket](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BBasket%5D) 1 [Thopter Assembly](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BAssembly%5D) 1 [Myr Battlesphere](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BBattlesphere%5D) 1 [Skittering Invasion](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkittering%5D+%5BInvasion%5D) 1 [Spawnsire of Ulamog](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawnsire%5D+%5Bof%5D+%5BUlamog%5D) 1 [Gauntlet of Power](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 1 [Extraplanar Lens](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 1 [Caged Sun](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaged%5D+%5BSun%5D) 1 [Mind's Eye](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BEye%5D) 1 [Sol Ring](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 1 [Wayfarer's Bauble](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 1 [Worn Powerstone](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorn%5D+%5BPowerstone%5D) 1 [Karn Liberated](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn%5D+%5BLiberated%5D) 1 [Thran Dynamo](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 1 [Valakut, the Molten Pinnacle](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut,%5D+%5Bthe%5D+%5BMolten%5D+%5BPinnacle%5D) 1 [Brittle Effigy](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrittle%5D+%5BEffigy%5D) 1 [Ashnod's Altar](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 1 [Phyrexian Altar](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 1 [Myr Incubator](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BIncubator%5D) 1 [Skullclamp](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 1 [Trading Post](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrading%5D+%5BPost%5D) 1 [Ruby Medallion](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuby%5D+%5BMedallion%5D) 1 [Solemn Simulacrum](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 36 [Mountain](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Cloudstone Curio](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudstone%5D+%5BCurio%5D) 1 [Staff of Nin](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BNin%5D) 1 [Monkey Cage](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonkey%5D+%5BCage%5D) 
-
-99 Cards 
-
-##### 1 (8)
-
-1 [Tempt with Vengeance](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempt%5D+%5Bwith%5D+%5BVengeance%5D) 1 [Warbreak Trumpeter](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 1 [Norin the Wary](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorin%5D+%5Bthe%5D+%5BWary%5D) 1 [Sol Ring](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 1 [Wayfarer's Bauble](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 1 [Brittle Effigy](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrittle%5D+%5BEffigy%5D) 1 [Vandalblast](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVandalblast%5D) 1 [Skullclamp](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 
-
-##### 2 (6)
-
-1 [Firecat Blitz](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 1 [Spawning Pit](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 1 [Goblin Bombardment](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 1 [Shattering Pulse](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BPulse%5D) 1 [Ruby Medallion](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuby%5D+%5BMedallion%5D) 1 [Recoup](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 
-
-##### 3 (12)
-
-1 [Goblin Assault](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BAssault%5D) 1 [Goblin Offensive](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BOffensive%5D) 1 [Goblin Rabblemaster](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 1 [Goblin Warrens](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWarrens%5D) 1 [Goblinslide](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblinslide%5D) 1 [Mimic Vat](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 1 [Extraplanar Lens](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 1 [Worn Powerstone](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorn%5D+%5BPowerstone%5D) 1 [Ashnod's Altar](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 1 [Phyrexian Altar](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 1 [Grinning Ignus](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BIgnus%5D) 1 [Cloudstone Curio](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudstone%5D+%5BCurio%5D) 
-
-##### 4 (12)
-
-1 [Elemental Mastery](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BMastery%5D) 1 [Empty the Warrens](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D) 1 [Krenko, Mob Boss](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko,%5D+%5BMob%5D+%5BBoss%5D) 1 [Snake Basket](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BBasket%5D) 1 [Tooth and Claw](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Band%5D+%5BClaw%5D) 1 [Burning Earth](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BEarth%5D) 1 [Ruination](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuination%5D) 1 [From the Ashes](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrom%5D+%5Bthe%5D+%5BAshes%5D) 1 [Thran Dynamo](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 1 [Aftershock](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAftershock%5D) 1 [Trading Post](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrading%5D+%5BPost%5D) 1 [Solemn Simulacrum](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 
-
-##### 5 (8)
-
-1 [Emrakul's Hatcher](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul%5D+%5BHatcher%5D) 1 [Goblin Rally](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRally%5D) 1 [Mogg Infestation](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BInfestation%5D) 1 [Siege-Gang Commander](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 1 [Gauntlet of Power](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 1 [Gratuitous Violence](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGratuitous%5D+%5BViolence%5D) 1 [Mind's Eye](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BEye%5D) 1 [Monkey Cage](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonkey%5D+%5BCage%5D) 
-
-##### 6 (9)
-
-1 [Goblin Marshal](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMarshal%5D) 1 [Hellion Eruption](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellion%5D+%5BEruption%5D) 1 [Rally the Horde](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BHorde%5D) 1 [Rapacious One](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapacious%5D+%5BOne%5D) 1 [Thopter Assembly](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BAssembly%5D) 1 [Caged Sun](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaged%5D+%5BSun%5D) 1 [Myr Incubator](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BIncubator%5D) 1 [Staff of Nin](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BNin%5D) 1 [Warstorm Surge](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarstorm%5D+%5BSurge%5D) 
-
-##### 7 (4)
-
-1 [Chancellor of the Forge](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChancellor%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 1 [Myr Battlesphere](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BBattlesphere%5D) 1 [Skittering Invasion](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkittering%5D+%5BInvasion%5D) 1 [Karn Liberated](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn%5D+%5BLiberated%5D) 
-
-##### 10 (1)
-
-1 [Spawnsire of Ulamog](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawnsire%5D+%5Bof%5D+%5BUlamog%5D) 
-
-60 Cards 
-
-##### Common (41)
-
-1 [Empty the Warrens](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D) 1 [Emrakul's Hatcher](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul%5D+%5BHatcher%5D) 1 [Wayfarer's Bauble](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 1 [Aftershock](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAftershock%5D) 1 [Shattering Pulse](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BPulse%5D) 36 [Mountain](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (16)
-
-1 [Warbreak Trumpeter](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 1 [Firecat Blitz](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 1 [Spawning Pit](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 1 [Goblin Offensive](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BOffensive%5D) 1 [Goblinslide](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblinslide%5D) 1 [Goblin Rally](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRally%5D) 1 [Rapacious One](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapacious%5D+%5BOne%5D) 1 [Goblin Bombardment](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 1 [Skittering Invasion](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkittering%5D+%5BInvasion%5D) 1 [Sol Ring](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 1 [Worn Powerstone](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorn%5D+%5BPowerstone%5D) 1 [Thran Dynamo](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 1 [Grinning Ignus](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BIgnus%5D) 1 [Vandalblast](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVandalblast%5D) 1 [Skullclamp](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 1 [Recoup](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 
-
-##### Rare (41)
-
-1 [Kher Keep](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 1 [Orochi Hatchery](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D) 1 [Tempt with Vengeance](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempt%5D+%5Bwith%5D+%5BVengeance%5D) 1 [Goblin Assault](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BAssault%5D) 1 [Goblin Rabblemaster](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 1 [Goblin Warrens](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWarrens%5D) 1 [Mimic Vat](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 1 [Elemental Mastery](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BMastery%5D) 1 [Krenko, Mob Boss](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko,%5D+%5BMob%5D+%5BBoss%5D) 1 [Snake Basket](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BBasket%5D) 1 [Tooth and Claw](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Band%5D+%5BClaw%5D) 1 [Mogg Infestation](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BInfestation%5D) 1 [Siege-Gang Commander](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 1 [Goblin Marshal](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMarshal%5D) 1 [Hellion Eruption](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellion%5D+%5BEruption%5D) 1 [Rally the Horde](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BHorde%5D) 1 [Thopter Assembly](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BAssembly%5D) 1 [Chancellor of the Forge](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChancellor%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 1 [Myr Battlesphere](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BBattlesphere%5D) 1 [Spawnsire of Ulamog](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawnsire%5D+%5Bof%5D+%5BUlamog%5D) 1 [Gauntlet of Power](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 1 [Extraplanar Lens](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D) 1 [Caged Sun](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaged%5D+%5BSun%5D) 1 [Gratuitous Violence](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGratuitous%5D+%5BViolence%5D) 1 [Burning Earth](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BEarth%5D) 1 [Ruination](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuination%5D) 1 [From the Ashes](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrom%5D+%5Bthe%5D+%5BAshes%5D) 1 [Norin the Wary](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorin%5D+%5Bthe%5D+%5BWary%5D) 1 [Mind's Eye](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BEye%5D) 1 [Valakut, the Molten Pinnacle](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut,%5D+%5Bthe%5D+%5BMolten%5D+%5BPinnacle%5D) 1 [Brittle Effigy](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrittle%5D+%5BEffigy%5D) 1 [Ashnod's Altar](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 1 [Phyrexian Altar](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 1 [Myr Incubator](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BIncubator%5D) 1 [Trading Post](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrading%5D+%5BPost%5D) 1 [Ruby Medallion](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuby%5D+%5BMedallion%5D) 1 [Solemn Simulacrum](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 1 [Cloudstone Curio](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudstone%5D+%5BCurio%5D) 1 [Staff of Nin](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BNin%5D) 1 [Warstorm Surge](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarstorm%5D+%5BSurge%5D) 1 [Monkey Cage](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonkey%5D+%5BCage%5D) 
-
-##### Mythic (1)
-
-1 [Karn Liberated](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn%5D+%5BLiberated%5D) 
-
-99 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Purphoros%2C+God+of+the+Forge)
-
-[Deal Another Hand](https://web.archive.org/web/20141013000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Siege-Gang+Commander)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sol+Ring)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="tokens_of_the_forge">
+<h2>Tokens of the Forge</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (99)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn%5D+%5BLiberated%5D">Karn Liberated</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D">Warbreak Trumpeter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D">Goblin Rabblemaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko,%5D+%5BMob%5D+%5BBoss%5D">Krenko, Mob Boss</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul%5D+%5BHatcher%5D">Emrakul's Hatcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D">Siege-Gang Commander</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMarshal%5D">Goblin Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapacious%5D+%5BOne%5D">Rapacious One</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThopter%5D+%5BAssembly%5D">Thopter Assembly</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChancellor%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D">Chancellor of the Forge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BBattlesphere%5D">Myr Battlesphere</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawnsire%5D+%5Bof%5D+%5BUlamog%5D">Spawnsire of Ulamog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorin%5D+%5Bthe%5D+%5BWary%5D">Norin the Wary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BIgnus%5D">Grinning Ignus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D">Solemn Simulacrum</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempt%5D+%5Bwith%5D+%5BVengeance%5D">Tempt with Vengeance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D">Firecat Blitz</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BOffensive%5D">Goblin Offensive</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D">Empty the Warrens</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRally%5D">Goblin Rally</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BInfestation%5D">Mogg Infestation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellion%5D+%5BEruption%5D">Hellion Eruption</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BHorde%5D">Rally the Horde</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkittering%5D+%5BInvasion%5D">Skittering Invasion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuination%5D">Ruination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrom%5D+%5Bthe%5D+%5BAshes%5D">From the Ashes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAftershock%5D">Aftershock</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVandalblast%5D">Vandalblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D">Recoup</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BPulse%5D">Shattering Pulse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D">Orochi Hatchery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D">Spawning Pit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D">Mimic Vat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BBasket%5D">Snake Basket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D">Gauntlet of Power</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtraplanar%5D+%5BLens%5D">Extraplanar Lens</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaged%5D+%5BSun%5D">Caged Sun</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BEye%5D">Mind's Eye</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D">Sol Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorn%5D+%5BPowerstone%5D">Worn Powerstone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D">Thran Dynamo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrittle%5D+%5BEffigy%5D">Brittle Effigy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D">Ashnod's Altar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D">Phyrexian Altar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BIncubator%5D">Myr Incubator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D">Skullclamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrading%5D+%5BPost%5D">Trading Post</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuby%5D+%5BMedallion%5D">Ruby Medallion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudstone%5D+%5BCurio%5D">Cloudstone Curio</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BNin%5D">Staff of Nin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonkey%5D+%5BCage%5D">Monkey Cage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BAssault%5D">Goblin Assault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWarrens%5D">Goblin Warrens</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblinslide%5D">Goblinslide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BMastery%5D">Elemental Mastery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Band%5D+%5BClaw%5D">Tooth and Claw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D">Goblin Bombardment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGratuitous%5D+%5BViolence%5D">Gratuitous Violence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BEarth%5D">Burning Earth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarstorm%5D+%5BSurge%5D">Warstorm Surge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (38)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D">Kher Keep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut,%5D+%5Bthe%5D+%5BMolten%5D+%5BPinnacle%5D">Valakut, the Molten Pinnacle</a></li>
+<li data-quantity="36"><span class="archive-deck-quantity">36</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Commander</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Purphoros%2C+God+of+the+Forge">Purphoros, God of the Forge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Obviously, most of the key cards in the deck involve making tokens. If you make twenty creatures enter the battlefield with Purphoros out, you probably win the game. Tokens are the fastest way to make that happen. Cards like [Goblin Offensive](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Offensive) and [Tempt with Vengeance](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempt+with+Vengeance) are the best, effectively functioning as a double [Fireball](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) that hits every opponent at once. Also you get a pile of 1/1s. Yeah, it's pretty nuts. With cards like [Caged Sun](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caged+Sun), [Gauntlet of Power](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet+of+Power), and [Extraplanar Lens](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extraplanar+Lens) to double your mana production, you can potentially kill every opponent in one shot.
 

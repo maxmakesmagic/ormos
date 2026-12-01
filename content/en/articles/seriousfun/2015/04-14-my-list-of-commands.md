@@ -189,115 +189,75 @@ The only downside to [Cryptic Command](https://web.archive.org/web/2015041400000
 
 I know the card is a sorcery. I know it costs six mana. That doesn't matter. [Austere Command](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Austere+Command) fixes any problem you have. You need artifacts gone? They're gone. You need enchantments gone? They're gone. You need creatures gone? They're gone. Perhaps you are running mostly smaller creatures, as white sometimes likes to do. No problem, [Austere Command](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Austere+Command) will wipe all the big creatures off the battlefield, leaving the way clear. Are you running mostly Angels and other big flyers? [Austere Command](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Austere+Command) can help you too, clearing out all those annoying chump blockers so you can take out big chunks of damage.
 
-#### Cauldron of Allies
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Kazuul Warlord](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BWarlord%5D) 4 [Umara Raptor](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 2 [Ondu Cleric](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D) 2 [Kazandu Blademaster](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 1 [Seascape Aerialist](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 1 [Sea Gate Loremaster](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 1 [Murasa Pyromancer](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurasa%5D+%5BPyromancer%5D) 2 [Avian Changeling](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvian%5D+%5BChangeling%5D) 1 [Kabira Evangel](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 1 [Numot, the Devastator](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNumot,%5D+%5Bthe%5D+%5BDevastator%5D) 
-
-##### Sorcery (3)
-
-3 [Austere Command](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 
-
-##### Instant (5)
-
-1 [Orim's Thunder](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim%5D+%5BThunder%5D) 3 [Path to Exile](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 1 [Altar's Light](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5BLight%5D) 
-
-##### Artifact (4)
-
-4 [Cauldron of Souls](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCauldron%5D+%5Bof%5D+%5BSouls%5D) 
-
-##### Enchantment (5)
-
-2 [Banishing Light](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 1 [Aura of Silence](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 2 [Crystallization](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystallization%5D) 
-
-##### Land (24)
-
-1 [Soaring Seacliff](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D) 1 [Kabira Crossroads](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BCrossroads%5D) 1 [Sejiri Steppe](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D) 2 [Mountain](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Island](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Plains](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mystic Monastery](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D) 2 [Temple of Enlightenment](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 2 [Temple of Epiphany](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 2 [Sacred Foundry](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 1 [Cavern of Souls](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 
-
-60 Cards 
-
-##### White (18)
-
-3 [Austere Command](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 2 [Banishing Light](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 2 [Ondu Cleric](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D) 2 [Kazandu Blademaster](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 2 [Avian Changeling](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvian%5D+%5BChangeling%5D) 1 [Kabira Evangel](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 1 [Orim's Thunder](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim%5D+%5BThunder%5D) 3 [Path to Exile](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 1 [Aura of Silence](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 1 [Altar's Light](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5BLight%5D) 
-
-##### Blue (6)
-
-4 [Umara Raptor](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 1 [Seascape Aerialist](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 1 [Sea Gate Loremaster](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 
-
-##### Red (5)
-
-4 [Kazuul Warlord](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BWarlord%5D) 1 [Murasa Pyromancer](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurasa%5D+%5BPyromancer%5D) 
-
-##### Multi colored (3)
-
-1 [Numot, the Devastator](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNumot,%5D+%5Bthe%5D+%5BDevastator%5D) 2 [Crystallization](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystallization%5D) 
-
-##### Colorless (28)
-
-4 [Cauldron of Souls](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCauldron%5D+%5Bof%5D+%5BSouls%5D) 1 [Soaring Seacliff](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D) 1 [Kabira Crossroads](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BCrossroads%5D) 1 [Sejiri Steppe](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D) 2 [Mountain](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Island](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Plains](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mystic Monastery](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D) 2 [Temple of Enlightenment](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 2 [Temple of Epiphany](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 2 [Sacred Foundry](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 1 [Cavern of Souls](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Path to Exile](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### 2 (6)
-
-2 [Ondu Cleric](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D) 2 [Kazandu Blademaster](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 2 [Crystallization](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystallization%5D) 
-
-##### 3 (11)
-
-2 [Banishing Light](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 4 [Umara Raptor](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 2 [Avian Changeling](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvian%5D+%5BChangeling%5D) 1 [Kabira Evangel](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 1 [Orim's Thunder](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim%5D+%5BThunder%5D) 1 [Aura of Silence](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 
-
-##### 4 (1)
-
-1 [Altar's Light](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5BLight%5D) 
-
-##### 5 (10)
-
-4 [Cauldron of Souls](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCauldron%5D+%5Bof%5D+%5BSouls%5D) 4 [Kazuul Warlord](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BWarlord%5D) 1 [Seascape Aerialist](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 1 [Sea Gate Loremaster](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 
-
-##### 6 (5)
-
-3 [Austere Command](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 1 [Murasa Pyromancer](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurasa%5D+%5BPyromancer%5D) 1 [Numot, the Devastator](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNumot,%5D+%5Bthe%5D+%5BDevastator%5D) 
-
-36 Cards 
-
-##### Common (24)
-
-4 [Umara Raptor](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 2 [Ondu Cleric](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D) 2 [Avian Changeling](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvian%5D+%5BChangeling%5D) 1 [Orim's Thunder](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim%5D+%5BThunder%5D) 2 [Crystallization](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystallization%5D) 1 [Soaring Seacliff](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D) 1 [Kabira Crossroads](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BCrossroads%5D) 1 [Sejiri Steppe](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D) 2 [Mountain](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Island](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Plains](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (15)
-
-2 [Banishing Light](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 2 [Kazandu Blademaster](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 1 [Seascape Aerialist](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 1 [Murasa Pyromancer](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurasa%5D+%5BPyromancer%5D) 3 [Path to Exile](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 1 [Aura of Silence](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D) 1 [Altar's Light](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5BLight%5D) 4 [Mystic Monastery](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D) 
-
-##### Rare (21)
-
-3 [Austere Command](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 4 [Cauldron of Souls](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCauldron%5D+%5Bof%5D+%5BSouls%5D) 4 [Kazuul Warlord](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BWarlord%5D) 1 [Sea Gate Loremaster](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 1 [Kabira Evangel](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 1 [Numot, the Devastator](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNumot,%5D+%5Bthe%5D+%5BDevastator%5D) 2 [Temple of Enlightenment](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 2 [Temple of Epiphany](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 2 [Sacred Foundry](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 1 [Cavern of Souls](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Austere+Command)
-
-[Deal Another Hand](https://web.archive.org/web/20150414000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umara+Raptor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soaring+Seacliff)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avian+Changeling)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystic+Monastery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umara+Raptor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murasa+Pyromancer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crystallization)
+<section class="archive-deck" data-deck id="cauldron_of_allies">
+<h2>Cauldron of Allies</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BWarlord%5D">Kazuul Warlord</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D">Umara Raptor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D">Ondu Cleric</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D">Kazandu Blademaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D">Seascape Aerialist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D">Sea Gate Loremaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurasa%5D+%5BPyromancer%5D">Murasa Pyromancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvian%5D+%5BChangeling%5D">Avian Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D">Kabira Evangel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNumot,%5D+%5Bthe%5D+%5BDevastator%5D">Numot, the Devastator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D">Austere Command</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim%5D+%5BThunder%5D">Orim's Thunder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D">Path to Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5BLight%5D">Altar's Light</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCauldron%5D+%5Bof%5D+%5BSouls%5D">Cauldron of Souls</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D">Banishing Light</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5Bof%5D+%5BSilence%5D">Aura of Silence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystallization%5D">Crystallization</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D">Soaring Seacliff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BCrossroads%5D">Kabira Crossroads</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D">Sejiri Steppe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D">Mystic Monastery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D">Temple of Enlightenment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D">Temple of Epiphany</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D">Cavern of Souls</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 [Austere Command](https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Austere+Command) is simply the answer card you are looking for, almost all the time!
 

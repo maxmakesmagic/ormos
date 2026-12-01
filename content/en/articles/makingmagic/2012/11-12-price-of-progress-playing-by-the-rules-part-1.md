@@ -330,109 +330,59 @@ First off, many of you keyed in right away on the double-demon package of [Rakdo
 
 Here is nightwyrm's version of the Rakdos deck, touching blue lightly for [Blustersquall](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blustersquall) as a finisher: 
 
-#### nightwyrm's Homework
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Bloodfray Giant](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfray%5D+%5BGiant%5D) 1 [Desecration Demon](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BDemon%5D) 2 [Frostburn Weird](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 1 [Grim Roustabout](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BRoustabout%5D) 1 [Lobber Crew](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobber%5D+%5BCrew%5D) 1 [Perilous Shadow](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerilous%5D+%5BShadow%5D) 1 [Rakdos Shred-Freak](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BShred-Freak%5D) 1 [Rakdos, Lord of Riots](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos,%5D+%5BLord%5D+%5Bof%5D+%5BRiots%5D) 1 [Rix Maadi Guildmage](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi%5D+%5BGuildmage%5D) 1 [Sewer Shambler](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewer%5D+%5BShambler%5D) 2 [Splatter Thug](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D) 2 [Tavern Swindler](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTavern%5D+%5BSwindler%5D) 1 [Tenement Crasher](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTenement%5D+%5BCrasher%5D) 1 [Volatile Rig](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolatile%5D+%5BRig%5D) 
-
-##### Sorcery (2)
-
-1 [Assassin's Strike](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassin%5D+%5BStrike%5D) 1 [Traitorous Instinct](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 
-
-##### Instant (3)
-
-1 [Blustersquall](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlustersquall%5D) 1 [Electrickery](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrickery%5D) 1 [Launch Party](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaunch%5D+%5BParty%5D) 
-
-##### Land (18)
-
-1 [Island](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Izzet Guildgate](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildgate%5D) 
-
-40 Cards 
-
-##### Blue (1)
-
-1 [Blustersquall](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlustersquall%5D) 
-
-##### Black (8)
-
-1 [Desecration Demon](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BDemon%5D) 1 [Grim Roustabout](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BRoustabout%5D) 1 [Perilous Shadow](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerilous%5D+%5BShadow%5D) 1 [Sewer Shambler](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewer%5D+%5BShambler%5D) 2 [Tavern Swindler](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTavern%5D+%5BSwindler%5D) 1 [Assassin's Strike](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassin%5D+%5BStrike%5D) 1 [Launch Party](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaunch%5D+%5BParty%5D) 
-
-##### Red (7)
-
-1 [Bloodfray Giant](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfray%5D+%5BGiant%5D) 1 [Lobber Crew](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobber%5D+%5BCrew%5D) 2 [Splatter Thug](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D) 1 [Tenement Crasher](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTenement%5D+%5BCrasher%5D) 1 [Electrickery](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrickery%5D) 1 [Traitorous Instinct](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 
-
-##### Multi colored (5)
-
-2 [Frostburn Weird](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 1 [Rakdos Shred-Freak](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BShred-Freak%5D) 1 [Rakdos, Lord of Riots](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos,%5D+%5BLord%5D+%5Bof%5D+%5BRiots%5D) 1 [Rix Maadi Guildmage](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi%5D+%5BGuildmage%5D) 
-
-##### Colorless (19)
-
-1 [Island](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Izzet Guildgate](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildgate%5D) 1 [Volatile Rig](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolatile%5D+%5BRig%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Blustersquall](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlustersquall%5D) 1 [Electrickery](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrickery%5D) 
-
-##### 2 (7)
-
-2 [Frostburn Weird](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 1 [Grim Roustabout](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BRoustabout%5D) 1 [Rakdos Shred-Freak](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BShred-Freak%5D) 1 [Rix Maadi Guildmage](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi%5D+%5BGuildmage%5D) 2 [Tavern Swindler](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTavern%5D+%5BSwindler%5D) 
-
-##### 3 (4)
-
-1 [Lobber Crew](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobber%5D+%5BCrew%5D) 1 [Sewer Shambler](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewer%5D+%5BShambler%5D) 2 [Splatter Thug](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D) 
-
-##### 4 (7)
-
-1 [Bloodfray Giant](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfray%5D+%5BGiant%5D) 1 [Desecration Demon](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BDemon%5D) 1 [Perilous Shadow](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerilous%5D+%5BShadow%5D) 1 [Rakdos, Lord of Riots](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos,%5D+%5BLord%5D+%5Bof%5D+%5BRiots%5D) 1 [Volatile Rig](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolatile%5D+%5BRig%5D) 1 [Launch Party](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaunch%5D+%5BParty%5D) 1 [Traitorous Instinct](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 
-
-##### 6 (2)
-
-1 [Tenement Crasher](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTenement%5D+%5BCrasher%5D) 1 [Assassin's Strike](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassin%5D+%5BStrike%5D) 
-
-22 Cards 
-
-##### Common (31)
-
-1 [Island](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Izzet Guildgate](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildgate%5D) 2 [Frostburn Weird](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 1 [Grim Roustabout](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BRoustabout%5D) 1 [Lobber Crew](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobber%5D+%5BCrew%5D) 1 [Perilous Shadow](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerilous%5D+%5BShadow%5D) 1 [Rakdos Shred-Freak](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BShred-Freak%5D) 1 [Sewer Shambler](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewer%5D+%5BShambler%5D) 2 [Splatter Thug](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D) 1 [Tenement Crasher](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTenement%5D+%5BCrasher%5D) 1 [Electrickery](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrickery%5D) 1 [Launch Party](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaunch%5D+%5BParty%5D) 1 [Traitorous Instinct](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 
-
-##### Uncommon (6)
-
-1 [Bloodfray Giant](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfray%5D+%5BGiant%5D) 1 [Rix Maadi Guildmage](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi%5D+%5BGuildmage%5D) 2 [Tavern Swindler](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTavern%5D+%5BSwindler%5D) 1 [Assassin's Strike](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassin%5D+%5BStrike%5D) 1 [Blustersquall](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlustersquall%5D) 
-
-##### Rare (2)
-
-1 [Desecration Demon](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BDemon%5D) 1 [Volatile Rig](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolatile%5D+%5BRig%5D) 
-
-##### Mythic (1)
-
-1 [Rakdos, Lord of Riots](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos,%5D+%5BLord%5D+%5Bof%5D+%5BRiots%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20121112000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frostburn+Weird)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blustersquall)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodfray+Giant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Assassin%27s+Strike)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Izzet Guildgate";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Bloodfray Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Desecration Demon";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Frostburn Weird";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Grim Roustabout";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lobber Crew";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Perilous Shadow";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rakdos Shred-Freak";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Rakdos, Lord of Riots";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rix Maadi Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sewer Shambler";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Splatter Thug";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tavern Swindler";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tenement Crasher";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Volatile Rig";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Assassin's Strike";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blustersquall";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Electrickery";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Launch Party";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Traitorous Instinct";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="nightwyrms_homework">
+<h2>nightwyrm's Homework</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfray%5D+%5BGiant%5D">Bloodfray Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BDemon%5D">Desecration Demon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D">Frostburn Weird</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BRoustabout%5D">Grim Roustabout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobber%5D+%5BCrew%5D">Lobber Crew</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerilous%5D+%5BShadow%5D">Perilous Shadow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BShred-Freak%5D">Rakdos Shred-Freak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos,%5D+%5BLord%5D+%5Bof%5D+%5BRiots%5D">Rakdos, Lord of Riots</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi%5D+%5BGuildmage%5D">Rix Maadi Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewer%5D+%5BShambler%5D">Sewer Shambler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D">Splatter Thug</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTavern%5D+%5BSwindler%5D">Tavern Swindler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTenement%5D+%5BCrasher%5D">Tenement Crasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolatile%5D+%5BRig%5D">Volatile Rig</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassin%5D+%5BStrike%5D">Assassin's Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D">Traitorous Instinct</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlustersquall%5D">Blustersquall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrickery%5D">Electrickery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaunch%5D+%5BParty%5D">Launch Party</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildgate%5D">Izzet Guildgate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -444,109 +394,62 @@ The other big guild to tug at people was the Azorius combination of [Righteous A
 
 Here's what DJSamurai37 came up with:
 
-#### DJSamurai37's Homework
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Azorius Arrester](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BArrester%5D) 1 [Fencing Ace](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFencing%5D+%5BAce%5D) 2 [Isperia's Skywatch](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsperia%5D+%5BSkywatch%5D) 1 [New Prahv Guildmage](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPrahv%5D+%5BGuildmage%5D) 1 [Runewing](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 3 [Seller of Songbirds](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeller%5D+%5Bof%5D+%5BSongbirds%5D) 1 [Sphinx of the Chimes](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5Bthe%5D+%5BChimes%5D) 1 [Stealer of Secrets](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStealer%5D+%5Bof%5D+%5BSecrets%5D) 1 [Sunspire Griffin](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspire%5D+%5BGriffin%5D) 1 [Vassal Soul](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVassal%5D+%5BSoul%5D) 1 [Voidwielder](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidwielder%5D) 1 [Volatile Rig](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolatile%5D+%5BRig%5D) 
-
-##### Sorcery (1)
-
-1 [Inaction Injunction](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInaction%5D+%5BInjunction%5D) 
-
-##### Instant (5)
-
-1 [Dramatic Rescue](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BRescue%5D) 1 [Inspiration](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiration%5D) 2 [Rootborn Defenses](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootborn%5D+%5BDefenses%5D) 1 [Swift Justice](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwift%5D+%5BJustice%5D) 
-
-##### Enchantment (2)
-
-1 [Ethereal Armor](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BArmor%5D) 1 [Righteous Authority](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BAuthority%5D) 
-
-##### Land (17)
-
-7 [Island](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Plains](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (10)
-
-1 [Azorius Arrester](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BArrester%5D) 1 [Fencing Ace](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFencing%5D+%5BAce%5D) 3 [Seller of Songbirds](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeller%5D+%5Bof%5D+%5BSongbirds%5D) 1 [Sunspire Griffin](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspire%5D+%5BGriffin%5D) 1 [Ethereal Armor](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BArmor%5D) 2 [Rootborn Defenses](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootborn%5D+%5BDefenses%5D) 1 [Swift Justice](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwift%5D+%5BJustice%5D) 
-
-##### Blue (8)
-
-2 [Isperia's Skywatch](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsperia%5D+%5BSkywatch%5D) 1 [Runewing](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 1 [Sphinx of the Chimes](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5Bthe%5D+%5BChimes%5D) 1 [Stealer of Secrets](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStealer%5D+%5Bof%5D+%5BSecrets%5D) 1 [Voidwielder](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidwielder%5D) 1 [Inaction Injunction](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInaction%5D+%5BInjunction%5D) 1 [Inspiration](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiration%5D) 
-
-##### Multi colored (4)
-
-1 [New Prahv Guildmage](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPrahv%5D+%5BGuildmage%5D) 1 [Vassal Soul](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVassal%5D+%5BSoul%5D) 1 [Dramatic Rescue](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BRescue%5D) 1 [Righteous Authority](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BAuthority%5D) 
-
-##### Colorless (18)
-
-7 [Island](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Plains](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Volatile Rig](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolatile%5D+%5BRig%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Ethereal Armor](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BArmor%5D) 1 [Swift Justice](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwift%5D+%5BJustice%5D) 
-
-##### 2 (5)
-
-1 [Azorius Arrester](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BArrester%5D) 1 [Fencing Ace](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFencing%5D+%5BAce%5D) 1 [New Prahv Guildmage](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPrahv%5D+%5BGuildmage%5D) 1 [Dramatic Rescue](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BRescue%5D) 1 [Inaction Injunction](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInaction%5D+%5BInjunction%5D) 
-
-##### 3 (8)
-
-3 [Seller of Songbirds](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeller%5D+%5Bof%5D+%5BSongbirds%5D) 1 [Stealer of Secrets](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStealer%5D+%5Bof%5D+%5BSecrets%5D) 1 [Sunspire Griffin](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspire%5D+%5BGriffin%5D) 1 [Vassal Soul](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVassal%5D+%5BSoul%5D) 2 [Rootborn Defenses](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootborn%5D+%5BDefenses%5D) 
-
-##### 4 (3)
-
-1 [Runewing](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 1 [Volatile Rig](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolatile%5D+%5BRig%5D) 1 [Inspiration](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiration%5D) 
-
-##### 5 (2)
-
-1 [Voidwielder](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidwielder%5D) 1 [Righteous Authority](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BAuthority%5D) 
-
-##### 6 (3)
-
-2 [Isperia's Skywatch](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsperia%5D+%5BSkywatch%5D) 1 [Sphinx of the Chimes](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5Bthe%5D+%5BChimes%5D) 
-
-23 Cards 
-
-##### Common (35)
-
-7 [Island](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Plains](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Azorius Arrester](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BArrester%5D) 2 [Isperia's Skywatch](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsperia%5D+%5BSkywatch%5D) 1 [Runewing](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 3 [Seller of Songbirds](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeller%5D+%5Bof%5D+%5BSongbirds%5D) 1 [Stealer of Secrets](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStealer%5D+%5Bof%5D+%5BSecrets%5D) 1 [Sunspire Griffin](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspire%5D+%5BGriffin%5D) 1 [Vassal Soul](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVassal%5D+%5BSoul%5D) 1 [Voidwielder](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidwielder%5D) 1 [Dramatic Rescue](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BRescue%5D) 1 [Ethereal Armor](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BArmor%5D) 1 [Inaction Injunction](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInaction%5D+%5BInjunction%5D) 1 [Inspiration](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiration%5D) 2 [Rootborn Defenses](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootborn%5D+%5BDefenses%5D) 1 [Swift Justice](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwift%5D+%5BJustice%5D) 
-
-##### Uncommon (2)
-
-1 [Fencing Ace](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFencing%5D+%5BAce%5D) 1 [New Prahv Guildmage](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPrahv%5D+%5BGuildmage%5D) 
-
-##### Rare (3)
-
-1 [Sphinx of the Chimes](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5Bthe%5D+%5BChimes%5D) 1 [Volatile Rig](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolatile%5D+%5BRig%5D) 1 [Righteous Authority](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BAuthority%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20121112000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inspiration)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seller+of+Songbirds)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunspire+Griffin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vassal+Soul)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Azorius Arrester";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fencing Ace";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Isperia's Skywatch";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"New Prahv Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Runewing";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Seller of Songbirds";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Sphinx of the Chimes";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Stealer of Secrets";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sunspire Griffin";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vassal Soul";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Voidwielder";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Volatile Rig";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dramatic Rescue";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ethereal Armor";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Inaction Injunction";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Inspiration";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Righteous Authority";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rootborn Defenses";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Swift Justice";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="djsamurais_homework">
+<h2>DJSamurai37's Homework</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BArrester%5D">Azorius Arrester</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFencing%5D+%5BAce%5D">Fencing Ace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsperia%5D+%5BSkywatch%5D">Isperia's Skywatch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPrahv%5D+%5BGuildmage%5D">New Prahv Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D">Runewing</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeller%5D+%5Bof%5D+%5BSongbirds%5D">Seller of Songbirds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5Bthe%5D+%5BChimes%5D">Sphinx of the Chimes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStealer%5D+%5Bof%5D+%5BSecrets%5D">Stealer of Secrets</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspire%5D+%5BGriffin%5D">Sunspire Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVassal%5D+%5BSoul%5D">Vassal Soul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidwielder%5D">Voidwielder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolatile%5D+%5BRig%5D">Volatile Rig</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInaction%5D+%5BInjunction%5D">Inaction Injunction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BRescue%5D">Dramatic Rescue</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiration%5D">Inspiration</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootborn%5D+%5BDefenses%5D">Rootborn Defenses</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwift%5D+%5BJustice%5D">Swift Justice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BArmor%5D">Ethereal Armor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BAuthority%5D">Righteous Authority</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -564,109 +467,65 @@ That being said, [Ethereal Armor](https://web.archive.org/web/20121112000000/htt
 
 I like both of these decks, and I think that they are both very solid. I think I might prefer the Rakdos deck over the Azorius deck, but they are both still quite solid. As for me, I chose to go with a different approach. Here's what I built:
 
-#### Nate's Homework
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Bloodfray Giant](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfray%5D+%5BGiant%5D) 2 [Frostburn Weird](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 2 [Isperia's Skywatch](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsperia%5D+%5BSkywatch%5D) 1 [Lobber Crew](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobber%5D+%5BCrew%5D) 1 [New Prahv Guildmage](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPrahv%5D+%5BGuildmage%5D) 1 [Rakdos Shred-Freak](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BShred-Freak%5D) 1 [Runewing](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 1 [Sphinx of the Chimes](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5Bthe%5D+%5BChimes%5D) 2 [Splatter Thug](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D) 1 [Stealer of Secrets](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStealer%5D+%5Bof%5D+%5BSecrets%5D) 1 [Tower Drake](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDrake%5D) 1 [Vassal Soul](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVassal%5D+%5BSoul%5D) 1 [Voidwielder](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidwielder%5D) 1 [Volatile Rig](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolatile%5D+%5BRig%5D) 
-
-##### Sorcery (2)
-
-1 [Inaction Injunction](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInaction%5D+%5BInjunction%5D) 1 [Traitorous Instinct](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 
-
-##### Instant (3)
-
-1 [Blustersquall](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlustersquall%5D) 1 [Chemister's Trick](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChemister%5D+%5BTrick%5D) 1 [Inspiration](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiration%5D) 
-
-##### Enchantment (1)
-
-1 [Righteous Authority](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BAuthority%5D) 
-
-##### Land (17)
-
-7 [Island](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Izzet Guildgate](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildgate%5D) 
-
-40 Cards 
-
-##### Blue (10)
-
-2 [Isperia's Skywatch](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsperia%5D+%5BSkywatch%5D) 1 [Runewing](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 1 [Sphinx of the Chimes](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5Bthe%5D+%5BChimes%5D) 1 [Stealer of Secrets](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStealer%5D+%5Bof%5D+%5BSecrets%5D) 1 [Tower Drake](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDrake%5D) 1 [Voidwielder](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidwielder%5D) 1 [Blustersquall](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlustersquall%5D) 1 [Inaction Injunction](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInaction%5D+%5BInjunction%5D) 1 [Inspiration](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiration%5D) 
-
-##### Red (5)
-
-1 [Bloodfray Giant](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfray%5D+%5BGiant%5D) 1 [Lobber Crew](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobber%5D+%5BCrew%5D) 2 [Splatter Thug](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D) 1 [Traitorous Instinct](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 
-
-##### Multi colored (7)
-
-2 [Frostburn Weird](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 1 [New Prahv Guildmage](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPrahv%5D+%5BGuildmage%5D) 1 [Rakdos Shred-Freak](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BShred-Freak%5D) 1 [Vassal Soul](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVassal%5D+%5BSoul%5D) 1 [Chemister's Trick](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChemister%5D+%5BTrick%5D) 1 [Righteous Authority](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BAuthority%5D) 
-
-##### Colorless (18)
-
-7 [Island](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Izzet Guildgate](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildgate%5D) 1 [Volatile Rig](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolatile%5D+%5BRig%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Blustersquall](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlustersquall%5D) 
-
-##### 2 (6)
-
-2 [Frostburn Weird](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 1 [New Prahv Guildmage](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPrahv%5D+%5BGuildmage%5D) 1 [Rakdos Shred-Freak](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BShred-Freak%5D) 1 [Chemister's Trick](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChemister%5D+%5BTrick%5D) 1 [Inaction Injunction](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInaction%5D+%5BInjunction%5D) 
-
-##### 3 (6)
-
-1 [Lobber Crew](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobber%5D+%5BCrew%5D) 2 [Splatter Thug](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D) 1 [Stealer of Secrets](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStealer%5D+%5Bof%5D+%5BSecrets%5D) 1 [Tower Drake](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDrake%5D) 1 [Vassal Soul](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVassal%5D+%5BSoul%5D) 
-
-##### 4 (5)
-
-1 [Bloodfray Giant](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfray%5D+%5BGiant%5D) 1 [Runewing](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 1 [Volatile Rig](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolatile%5D+%5BRig%5D) 1 [Inspiration](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiration%5D) 1 [Traitorous Instinct](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 
-
-##### 5 (2)
-
-1 [Voidwielder](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidwielder%5D) 1 [Righteous Authority](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BAuthority%5D) 
-
-##### 6 (3)
-
-2 [Isperia's Skywatch](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsperia%5D+%5BSkywatch%5D) 1 [Sphinx of the Chimes](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5Bthe%5D+%5BChimes%5D) 
-
-23 Cards 
-
-##### Common (34)
-
-7 [Island](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Izzet Guildgate](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildgate%5D) 2 [Frostburn Weird](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 2 [Isperia's Skywatch](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsperia%5D+%5BSkywatch%5D) 1 [Lobber Crew](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobber%5D+%5BCrew%5D) 1 [Rakdos Shred-Freak](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BShred-Freak%5D) 1 [Runewing](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 2 [Splatter Thug](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D) 1 [Stealer of Secrets](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStealer%5D+%5Bof%5D+%5BSecrets%5D) 1 [Tower Drake](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDrake%5D) 1 [Vassal Soul](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVassal%5D+%5BSoul%5D) 1 [Voidwielder](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidwielder%5D) 1 [Chemister's Trick](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChemister%5D+%5BTrick%5D) 1 [Inaction Injunction](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInaction%5D+%5BInjunction%5D) 1 [Inspiration](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiration%5D) 1 [Traitorous Instinct](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 
-
-##### Uncommon (3)
-
-1 [Bloodfray Giant](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfray%5D+%5BGiant%5D) 1 [New Prahv Guildmage](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPrahv%5D+%5BGuildmage%5D) 1 [Blustersquall](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlustersquall%5D) 
-
-##### Rare (3)
-
-1 [Sphinx of the Chimes](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5Bthe%5D+%5BChimes%5D) 1 [Volatile Rig](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolatile%5D+%5BRig%5D) 1 [Righteous Authority](https://web.archive.org/web/20121112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BAuthority%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20121112000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Traitorous+Instinct)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blustersquall)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=New+Prahv+Guildmage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Izzet+Guildgate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sphinx+of+the+Chimes)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Izzet Guildgate";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Bloodfray Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Frostburn Weird";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Isperia's Skywatch";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lobber Crew";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"New Prahv Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rakdos Shred-Freak";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Runewing";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Sphinx of the Chimes";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Splatter Thug";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Stealer of Secrets";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tower Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vassal Soul";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Voidwielder";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Volatile Rig";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blustersquall";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Chemister's Trick";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Inaction Injunction";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Inspiration";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Righteous Authority";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Traitorous Instinct";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="nates_homework">
+<h2>Nate's Homework</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfray%5D+%5BGiant%5D">Bloodfray Giant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D">Frostburn Weird</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsperia%5D+%5BSkywatch%5D">Isperia's Skywatch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobber%5D+%5BCrew%5D">Lobber Crew</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPrahv%5D+%5BGuildmage%5D">New Prahv Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BShred-Freak%5D">Rakdos Shred-Freak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D">Runewing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5Bthe%5D+%5BChimes%5D">Sphinx of the Chimes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D">Splatter Thug</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStealer%5D+%5Bof%5D+%5BSecrets%5D">Stealer of Secrets</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDrake%5D">Tower Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVassal%5D+%5BSoul%5D">Vassal Soul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidwielder%5D">Voidwielder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolatile%5D+%5BRig%5D">Volatile Rig</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInaction%5D+%5BInjunction%5D">Inaction Injunction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D">Traitorous Instinct</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlustersquall%5D">Blustersquall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChemister%5D+%5BTrick%5D">Chemister's Trick</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiration%5D">Inspiration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BAuthority%5D">Righteous Authority</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildgate%5D">Izzet Guildgate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

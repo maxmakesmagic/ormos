@@ -75,120 +75,89 @@ The Community Team's deck represented greed mostly by building a four-color deck
 
 Despite getting some criticism about off-flavor lands and removal spells, as well as choosing the wrong Liliana, the Community Team still received ten flavor points for their efforts. It was also really fun to see both teams' [Avarice Amulet](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avarice+Amulet) decks in action. In addition to switching controllers of Amulets back and forth, creatures were also flying across the table. The Community Team's [Dragonlord Silumgar](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) was stealing creatures, and the Wizards Team's [Daring Thief](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Thief) and [Shifting Loyalties](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shifting+Loyalties) meant that no creature was safe from being stolen. When playing *Magic: The Gathering*, being greedy really does pay off.
 
-#### Meghan Wolff’s Avarice Amulet
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150930000000/http://magic.wizards.com/en/decklist/deck-list-18ca1645a259e17c2728dd39d26e7aa0?n=Meghan%20Wolff%E2%80%99s%20Avarice%20Amulet)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Archfiend of Depravity](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BDepravity%5D) 2 [Avaricious Dragon](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvaricious%5D+%5BDragon%5D) 1 [Custodian of the Trove](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCustodian%5D+%5Bof%5D+%5Bthe%5D+%5BTrove%5D) 1 [Dragonlord Silumgar](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D) 1 [Gold-Forged Sentinel](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold-Forged%5D+%5BSentinel%5D) 2 [Hoarding Dragon](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoarding%5D+%5BDragon%5D) 1 [King Macar, the Gold-Cursed](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKing%5D+%5BMacar,%5D+%5Bthe%5D+%5BGold-Cursed%5D) 1 [Kothophed, Soul Hoarder](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKothophed,%5D+%5BSoul%5D+%5BHoarder%5D) 1 [Liliana, Heretical Healer](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BHeretical%5D+%5BHealer%5D) 1 [Master of the Feast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BFeast%5D) 1 [Priest of the Blood Rite](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BRite%5D) 1 [Prized Unicorn](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BUnicorn%5D) 1 [Rakshasa Vizier](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakshasa%5D+%5BVizier%5D) 1 [Tasigur, the Golden Fang](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D) 1 [Tormented Hero](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D) 
-
-##### Sorcery (8)
-
-3 [Bathe in Dragonfire](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBathe%5D+%5Bin%5D+%5BDragonfire%5D) 3 [Gild](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGild%5D) 2 [Sign in Blood](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 
-
-##### Instant (4)
-
-4 [Hero's Downfall](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Artifact (6)
-
-4 [Avarice Amulet](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarice%5D+%5BAmulet%5D) 1 [Briber's Purse](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriber%5D+%5BPurse%5D) 1 [Perilous Vault](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerilous%5D+%5BVault%5D) 
-
-##### Enchantment (2)
-
-1 [Demonic Pact](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BPact%5D) 1 [Palace Siege](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BSiege%5D) 
-
-##### Land (27)
-
-4 [Bloodstained Mire](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 1 [Island](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Opulent Palace](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpulent%5D+%5BPalace%5D) 2 [Polluted Delta](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 2 [Swamp](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Temple of Abandon](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 4 [Temple of Deceit](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D) 2 [Temple of Malady](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 4 [Temple of Malice](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalice%5D) 
-
-64 Cards 
-
-##### Sideboard (13)
-
-2 [Defeat](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefeat%5D) 2 [Eternal Thirst](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BThirst%5D) 2 [Reave Soul](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReave%5D+%5BSoul%5D) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Inflicted%5D+%5BWound%5D) 4 [Tormented Thoughts](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BThoughts%5D) 
-
-##### Black (32)
-
-1 [Archfiend of Depravity](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BDepravity%5D) 1 [King Macar, the Gold-Cursed](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKing%5D+%5BMacar,%5D+%5Bthe%5D+%5BGold-Cursed%5D) 1 [Kothophed, Soul Hoarder](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKothophed,%5D+%5BSoul%5D+%5BHoarder%5D) 1 [Liliana, Heretical Healer](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BHeretical%5D+%5BHealer%5D) 1 [Master of the Feast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BFeast%5D) 1 [Priest of the Blood Rite](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BRite%5D) 1 [Tasigur, the Golden Fang](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D) 1 [Tormented Hero](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D) 1 [Demonic Pact](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BPact%5D) 3 [Gild](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGild%5D) 4 [Hero's Downfall](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 1 [Palace Siege](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BSiege%5D) 2 [Sign in Blood](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 2 [Defeat](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefeat%5D) 2 [Eternal Thirst](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BThirst%5D) 2 [Reave Soul](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReave%5D+%5BSoul%5D) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Inflicted%5D+%5BWound%5D) 4 [Tormented Thoughts](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BThoughts%5D) 
-
-##### Red (7)
-
-2 [Avaricious Dragon](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvaricious%5D+%5BDragon%5D) 2 [Hoarding Dragon](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoarding%5D+%5BDragon%5D) 3 [Bathe in Dragonfire](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBathe%5D+%5Bin%5D+%5BDragonfire%5D) 
-
-##### Green (1)
-
-1 [Prized Unicorn](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BUnicorn%5D) 
-
-##### Multi colored (2)
-
-1 [Dragonlord Silumgar](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D) 1 [Rakshasa Vizier](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakshasa%5D+%5BVizier%5D) 
-
-##### Colorless (35)
-
-4 [Avarice Amulet](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarice%5D+%5BAmulet%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 1 [Island](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Opulent Palace](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpulent%5D+%5BPalace%5D) 2 [Polluted Delta](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 2 [Swamp](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Temple of Abandon](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 4 [Temple of Deceit](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D) 2 [Temple of Malady](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 4 [Temple of Malice](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalice%5D) 1 [Custodian of the Trove](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCustodian%5D+%5Bof%5D+%5Bthe%5D+%5BTrove%5D) 1 [Gold-Forged Sentinel](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold-Forged%5D+%5BSentinel%5D) 1 [Briber's Purse](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriber%5D+%5BPurse%5D) 1 [Perilous Vault](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerilous%5D+%5BVault%5D) 
-
-77 Cards 
-
-##### 1 (1)
-
-1 [Tormented Hero](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D) 
-
-##### 2 (11)
-
-2 [Sign in Blood](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 2 [Defeat](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefeat%5D) 2 [Eternal Thirst](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BThirst%5D) 2 [Reave Soul](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReave%5D+%5BSoul%5D) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Inflicted%5D+%5BWound%5D) 
-
-##### 3 (14)
-
-1 [Custodian of the Trove](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCustodian%5D+%5Bof%5D+%5Bthe%5D+%5BTrove%5D) 1 [Liliana, Heretical Healer](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BHeretical%5D+%5BHealer%5D) 1 [Master of the Feast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BFeast%5D) 3 [Bathe in Dragonfire](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBathe%5D+%5Bin%5D+%5BDragonfire%5D) 4 [Hero's Downfall](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 4 [Tormented Thoughts](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BThoughts%5D) 
-
-##### 4 (13)
-
-4 [Avarice Amulet](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarice%5D+%5BAmulet%5D) 2 [Avaricious Dragon](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvaricious%5D+%5BDragon%5D) 1 [King Macar, the Gold-Cursed](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKing%5D+%5BMacar,%5D+%5Bthe%5D+%5BGold-Cursed%5D) 1 [Prized Unicorn](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BUnicorn%5D) 1 [Demonic Pact](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BPact%5D) 3 [Gild](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGild%5D) 1 [Perilous Vault](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerilous%5D+%5BVault%5D) 
-
-##### 5 (6)
-
-1 [Archfiend of Depravity](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BDepravity%5D) 2 [Hoarding Dragon](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoarding%5D+%5BDragon%5D) 1 [Priest of the Blood Rite](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BRite%5D) 1 [Rakshasa Vizier](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakshasa%5D+%5BVizier%5D) 1 [Palace Siege](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BSiege%5D) 
-
-##### 6 (4)
-
-1 [Dragonlord Silumgar](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D) 1 [Gold-Forged Sentinel](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold-Forged%5D+%5BSentinel%5D) 1 [Kothophed, Soul Hoarder](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKothophed,%5D+%5BSoul%5D+%5BHoarder%5D) 1 [Tasigur, the Golden Fang](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D) 
-
-49 Cards 
-
-##### Common (17)
-
-1 [Island](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Swamp](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Custodian of the Trove](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCustodian%5D+%5Bof%5D+%5Bthe%5D+%5BTrove%5D) 3 [Bathe in Dragonfire](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBathe%5D+%5Bin%5D+%5BDragonfire%5D) 2 [Sign in Blood](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 2 [Defeat](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefeat%5D) 2 [Eternal Thirst](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BThirst%5D) 2 [Reave Soul](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReave%5D+%5BSoul%5D) 
-
-##### Uncommon (15)
-
-4 [Opulent Palace](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpulent%5D+%5BPalace%5D) 1 [Gold-Forged Sentinel](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold-Forged%5D+%5BSentinel%5D) 1 [Prized Unicorn](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BUnicorn%5D) 1 [Tormented Hero](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D) 1 [Briber's Purse](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriber%5D+%5BPurse%5D) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Inflicted%5D+%5BWound%5D) 4 [Tormented Thoughts](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BThoughts%5D) 
-
-##### Rare (39)
-
-4 [Avarice Amulet](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarice%5D+%5BAmulet%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Polluted Delta](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 2 [Temple of Abandon](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 4 [Temple of Deceit](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D) 2 [Temple of Malady](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 4 [Temple of Malice](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalice%5D) 1 [Archfiend of Depravity](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BDepravity%5D) 2 [Hoarding Dragon](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoarding%5D+%5BDragon%5D) 1 [King Macar, the Gold-Cursed](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKing%5D+%5BMacar,%5D+%5Bthe%5D+%5BGold-Cursed%5D) 1 [Kothophed, Soul Hoarder](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKothophed,%5D+%5BSoul%5D+%5BHoarder%5D) 1 [Master of the Feast](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BFeast%5D) 1 [Priest of the Blood Rite](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BRite%5D) 1 [Rakshasa Vizier](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakshasa%5D+%5BVizier%5D) 1 [Tasigur, the Golden Fang](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D) 3 [Gild](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGild%5D) 4 [Hero's Downfall](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 1 [Palace Siege](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BSiege%5D) 
-
-##### Mythic (6)
-
-2 [Avaricious Dragon](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvaricious%5D+%5BDragon%5D) 1 [Dragonlord Silumgar](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D) 1 [Liliana, Heretical Healer](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BHeretical%5D+%5BHealer%5D) 1 [Demonic Pact](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BPact%5D) 1 [Perilous Vault](https://web.archive.org/web/20150930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerilous%5D+%5BVault%5D) 
-
-77 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avarice+Amulet)
-
-[Deal Another Hand](https://web.archive.org/web/20150930000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demonic+Pact)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+the+Feast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Perilous+Vault)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bathe+in+Dragonfire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Malice)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)
+<section class="archive-deck" data-deck id="meghan_wolffs_avarice_amulet">
+<h2>Meghan Wolff’s Avarice Amulet</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (64)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BDepravity%5D">Archfiend of Depravity</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvaricious%5D+%5BDragon%5D">Avaricious Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCustodian%5D+%5Bof%5D+%5Bthe%5D+%5BTrove%5D">Custodian of the Trove</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D">Dragonlord Silumgar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold-Forged%5D+%5BSentinel%5D">Gold-Forged Sentinel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoarding%5D+%5BDragon%5D">Hoarding Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKing%5D+%5BMacar,%5D+%5Bthe%5D+%5BGold-Cursed%5D">King Macar, the Gold-Cursed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKothophed,%5D+%5BSoul%5D+%5BHoarder%5D">Kothophed, Soul Hoarder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BHeretical%5D+%5BHealer%5D">Liliana, Heretical Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BFeast%5D">Master of the Feast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BRite%5D">Priest of the Blood Rite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BUnicorn%5D">Prized Unicorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakshasa%5D+%5BVizier%5D">Rakshasa Vizier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D">Tasigur, the Golden Fang</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D">Tormented Hero</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBathe%5D+%5Bin%5D+%5BDragonfire%5D">Bathe in Dragonfire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGild%5D">Gild</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D">Sign in Blood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarice%5D+%5BAmulet%5D">Avarice Amulet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriber%5D+%5BPurse%5D">Briber's Purse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerilous%5D+%5BVault%5D">Perilous Vault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BPact%5D">Demonic Pact</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BSiege%5D">Palace Siege</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpulent%5D+%5BPalace%5D">Opulent Palace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D">Temple of Abandon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D">Temple of Deceit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D">Temple of Malady</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalice%5D">Temple of Malice</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (13)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefeat%5D">Defeat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BThirst%5D">Eternal Thirst</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReave%5D+%5BSoul%5D">Reave Soul</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Inflicted%5D+%5BWound%5D">Self-Inflicted Wound</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BThoughts%5D">Tormented Thoughts</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

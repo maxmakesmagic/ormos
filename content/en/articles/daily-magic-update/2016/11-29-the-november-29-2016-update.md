@@ -139,106 +139,63 @@ From there, [Reckless Fireweaver](https://web.archive.org/web/20161129000000/htt
 
 The deck is a blast to play and iterate on. Plus, if you can remember a sideboard (Bhatt left one off because he was used to Commander, where there are no sideboards), there are even more directions you can take the deck!
 
-#### Infinite Thopters!
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Saheeli Rai](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaheeli%5D+%5BRai%5D) 
-
-##### Creature (18)
-
-4 [Aether Theorist](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BTheorist%5D) 3 [Glint-Nest Crane](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Nest%5D+%5BCrane%5D) 2 [Pia Nalaar](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5BNalaar%5D) 1 [Reckless Bushwhacker](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 4 [Reckless Fireweaver](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BFireweaver%5D) 4 [Whirler Virtuoso](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BVirtuoso%5D) 
-
-##### Sorcery (2)
-
-2 [Saheeli's Artistry](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaheeli%5D+%5BArtistry%5D) 
-
-##### Instant (2)
-
-2 [Negate](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Artifact (12)
-
-4 [Decoction Module](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecoction%5D+%5BModule%5D) 2 [Fabrication Module](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabrication%5D+%5BModule%5D) 2 [Glassblower's Puzzleknot](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlassblower%5D+%5BPuzzleknot%5D) 4 [Panharmonicon](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanharmonicon%5D) 
-
-##### Land (24)
-
-4 [Aether Hub](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 2 [Spirebluff Canal](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D) 2 [Highland Lake](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BLake%5D) 2 [Evolving Wilds](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 2 [Inventors' Fair](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D) 5 [Mountain](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Island](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (11)
-
-4 [Aether Theorist](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BTheorist%5D) 3 [Glint-Nest Crane](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Nest%5D+%5BCrane%5D) 2 [Negate](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Saheeli's Artistry](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaheeli%5D+%5BArtistry%5D) 
-
-##### Red (7)
-
-2 [Pia Nalaar](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5BNalaar%5D) 1 [Reckless Bushwhacker](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 4 [Reckless Fireweaver](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BFireweaver%5D) 
-
-##### Multi colored (6)
-
-4 [Whirler Virtuoso](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BVirtuoso%5D) 2 [Saheeli Rai](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaheeli%5D+%5BRai%5D) 
-
-##### Colorless (36)
-
-4 [Decoction Module](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecoction%5D+%5BModule%5D) 2 [Fabrication Module](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabrication%5D+%5BModule%5D) 2 [Glassblower's Puzzleknot](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlassblower%5D+%5BPuzzleknot%5D) 4 [Panharmonicon](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanharmonicon%5D) 4 [Aether Hub](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 2 [Spirebluff Canal](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D) 2 [Highland Lake](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BLake%5D) 2 [Evolving Wilds](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 2 [Inventors' Fair](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D) 5 [Mountain](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Island](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 2 (19)
-
-4 [Aether Theorist](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BTheorist%5D) 3 [Glint-Nest Crane](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Nest%5D+%5BCrane%5D) 4 [Reckless Fireweaver](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BFireweaver%5D) 2 [Negate](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 4 [Decoction Module](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecoction%5D+%5BModule%5D) 2 [Glassblower's Puzzleknot](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlassblower%5D+%5BPuzzleknot%5D) 
-
-##### 3 (11)
-
-2 [Pia Nalaar](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5BNalaar%5D) 1 [Reckless Bushwhacker](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 4 [Whirler Virtuoso](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BVirtuoso%5D) 2 [Saheeli Rai](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaheeli%5D+%5BRai%5D) 2 [Fabrication Module](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabrication%5D+%5BModule%5D) 
-
-##### 4 (4)
-
-4 [Panharmonicon](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanharmonicon%5D) 
-
-##### 6 (2)
-
-2 [Saheeli's Artistry](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaheeli%5D+%5BArtistry%5D) 
-
-36 Cards 
-
-##### Common (28)
-
-4 [Aether Theorist](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BTheorist%5D) 4 [Reckless Fireweaver](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BFireweaver%5D) 2 [Glassblower's Puzzleknot](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlassblower%5D+%5BPuzzleknot%5D) 4 [Panharmonicon](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanharmonicon%5D) 2 [Evolving Wilds](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 5 [Mountain](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Island](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (22)
-
-3 [Glint-Nest Crane](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Nest%5D+%5BCrane%5D) 1 [Reckless Bushwhacker](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 4 [Whirler Virtuoso](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BVirtuoso%5D) 2 [Negate](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 4 [Decoction Module](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecoction%5D+%5BModule%5D) 2 [Fabrication Module](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabrication%5D+%5BModule%5D) 4 [Aether Hub](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 2 [Highland Lake](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BLake%5D) 
-
-##### Rare (8)
-
-2 [Pia Nalaar](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5BNalaar%5D) 2 [Saheeli's Artistry](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaheeli%5D+%5BArtistry%5D) 2 [Spirebluff Canal](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D) 2 [Inventors' Fair](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D) 
-
-##### Mythic (2)
-
-2 [Saheeli Rai](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaheeli%5D+%5BRai%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aether+Theorist)
-
-[Deal Another Hand](https://web.archive.org/web/20161129000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Decoction+Module)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Decoction+Module)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spirebluff+Canal)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whirler+Virtuoso)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whirler+Virtuoso)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glassblower%27s+Puzzleknot)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aether Theorist";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Glint-Nest Crane";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Pia Nalaar";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Reckless Bushwhacker";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Reckless Fireweaver";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Whirler Virtuoso";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Saheeli Rai";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Negate";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Saheeli's Artistry";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Decoction Module";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Fabrication Module";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Glassblower's Puzzleknot";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Panharmonicon";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Aether Hub";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spirebluff Canal";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Highland Lake";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Inventors' Fair";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="infinite_thopters">
+<h2>Infinite Thopters!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaheeli%5D+%5BRai%5D">Saheeli Rai</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BTheorist%5D">Aether Theorist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Nest%5D+%5BCrane%5D">Glint-Nest Crane</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5BNalaar%5D">Pia Nalaar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D">Reckless Bushwhacker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BFireweaver%5D">Reckless Fireweaver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BVirtuoso%5D">Whirler Virtuoso</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaheeli%5D+%5BArtistry%5D">Saheeli's Artistry</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecoction%5D+%5BModule%5D">Decoction Module</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabrication%5D+%5BModule%5D">Fabrication Module</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlassblower%5D+%5BPuzzleknot%5D">Glassblower's Puzzleknot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanharmonicon%5D">Panharmonicon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D">Aether Hub</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirebluff%5D+%5BCanal%5D">Spirebluff Canal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighland%5D+%5BLake%5D">Highland Lake</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D">Inventors' Fair</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -140,103 +140,57 @@ Confession time: I'm too chicken to play [Endless Whispers](https://web.archive.
 
 In fact, let's see what we can do to make [Endless Whispers](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Whispers) a little less symmetrical. We want to get double use out of our creatures, deny creatures to everyone else, and if they do get big dudes out we want to punish them for it.
 
-#### Careful Whispers
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Rotting Rats](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BRats%5D) 4 [Puppeteer Clique](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D+%5BClique%5D) 4 [Fleshbag Marauder](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 3 [Mikaeus, the Unhallowed](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikaeus,%5D+%5Bthe%5D+%5BUnhallowed%5D) 1 [Kalitas, Bloodchief of Ghet](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BBloodchief%5D+%5Bof%5D+%5BGhet%5D) 
-
-##### Sorcery (7)
-
-4 [Exhume](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExhume%5D) 3 [Reign of the Pit](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReign%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 
-
-##### Instant (6)
-
-3 [Grim Return](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BReturn%5D) 3 [Corpse Dance](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 
-
-##### Enchantment (4)
-
-4 [Endless Whispers](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 
-
-##### Land (23)
-
-17 [Swamp](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 1 [Bojuka Bog](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBog%5D) 1 [Swarmyard](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarmyard%5D) 1 [Volrath's Stronghold](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D) 
-
-60 Cards 
-
-##### Black (37)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Rotting Rats](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BRats%5D) 4 [Puppeteer Clique](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D+%5BClique%5D) 4 [Fleshbag Marauder](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 3 [Mikaeus, the Unhallowed](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikaeus,%5D+%5Bthe%5D+%5BUnhallowed%5D) 1 [Kalitas, Bloodchief of Ghet](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BBloodchief%5D+%5Bof%5D+%5BGhet%5D) 4 [Exhume](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExhume%5D) 3 [Grim Return](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BReturn%5D) 4 [Endless Whispers](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 3 [Corpse Dance](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 3 [Reign of the Pit](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReign%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 
-
-##### Colorless (23)
-
-17 [Swamp](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 1 [Bojuka Bog](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBog%5D) 1 [Swarmyard](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarmyard%5D) 1 [Volrath's Stronghold](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D) 
-
-60 Cards 
-
-##### 2 (12)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Rotting Rats](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BRats%5D) 4 [Exhume](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExhume%5D) 
-
-##### 3 (10)
-
-4 [Fleshbag Marauder](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 3 [Grim Return](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BReturn%5D) 3 [Corpse Dance](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 
-
-##### 4 (4)
-
-4 [Endless Whispers](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 
-
-##### 5 (4)
-
-4 [Puppeteer Clique](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D+%5BClique%5D) 
-
-##### 6 (6)
-
-3 [Mikaeus, the Unhallowed](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikaeus,%5D+%5Bthe%5D+%5BUnhallowed%5D) 3 [Reign of the Pit](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReign%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 
-
-##### 7 (1)
-
-1 [Kalitas, Bloodchief of Ghet](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BBloodchief%5D+%5Bof%5D+%5BGhet%5D) 
-
-37 Cards 
-
-##### Common (26)
-
-4 [Rotting Rats](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BRats%5D) 4 [Exhume](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExhume%5D) 17 [Swamp](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Bojuka Bog](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBog%5D) 
-
-##### Uncommon (8)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Fleshbag Marauder](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 
-
-##### Rare (21)
-
-4 [Puppeteer Clique](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D+%5BClique%5D) 3 [Grim Return](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BReturn%5D) 4 [Endless Whispers](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D) 3 [Corpse Dance](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 3 [Reign of the Pit](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReign%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 3 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 1 [Swarmyard](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarmyard%5D) 
-
-##### Mythic (5)
-
-3 [Mikaeus, the Unhallowed](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikaeus,%5D+%5Bthe%5D+%5BUnhallowed%5D) 1 [Kalitas, Bloodchief of Ghet](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BBloodchief%5D+%5Bof%5D+%5BGhet%5D) 1 [Volrath's Stronghold](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
-
-[Deal Another Hand](https://web.archive.org/web/20141015000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kalitas%2C+Bloodchief+of+Ghet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nykthos%2C+Shrine+to+Nyx)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mikaeus%2C+the+Unhallowed)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Return)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="careful_whispers">
+<h2>Careful Whispers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BRats%5D">Rotting Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D+%5BClique%5D">Puppeteer Clique</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D">Fleshbag Marauder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikaeus,%5D+%5Bthe%5D+%5BUnhallowed%5D">Mikaeus, the Unhallowed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BBloodchief%5D+%5Bof%5D+%5BGhet%5D">Kalitas, Bloodchief of Ghet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExhume%5D">Exhume</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReign%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D">Reign of the Pit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BReturn%5D">Grim Return</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D">Corpse Dance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BWhispers%5D">Endless Whispers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBog%5D">Bojuka Bog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarmyard%5D">Swarmyard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D">Volrath's Stronghold</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 How it works: the party starts early with [Rotting Rats](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotting+Rats) to fill up graveyards and [Exhume](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume), [Nezumi Graverobber](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Graverobber), and [Puppeteer Clique](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppeteer+Clique) to take advantage of whatever gets discarded. [Fleshbag Marauder](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder)s are your main control element, but the amount of recursion in the deck means that a single Marauder can be enough to keep the board under control for as long as you need ([Corpse Dance](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Dance) is incredible here...but then, it's incredible everywhere).
 

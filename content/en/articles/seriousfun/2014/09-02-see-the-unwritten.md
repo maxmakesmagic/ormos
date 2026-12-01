@@ -121,247 +121,200 @@ Another benefit that See the Unwritten (and [Genesis Wave](https://web.archive.o
 
 So where does See the Unwritten work best? I want a deck that runs big creatures and plays for a longer game. I want a deck that uses its graveyard as a resource, since I'm going to be dumping seven cards whenever See the Unwritten is cast. I want a deck that runs creatures in a variety of colors, since See the Unwritten makes it easier to cast your three-colored wedge creatures.
 
-#### Read Between the Lines
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140902000000/http://magic.wizards.com/en/decklist/deck-list-4e357c109ccf4ce647c13246c5dba17d?n=Read%20Between%20the%20Lines)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-3 [Deathrite Shaman](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 3 [Birds of Paradise](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 1 [Solemn Simulacrum](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 4 [Grave Titan](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grave]+[Titan]) 3 [Riptide Entrancer](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Riptide]+[Entrancer]) 4 [Shriekmaw](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 4 [Acidic Slime](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 1 [Griselbrand](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griselbrand]) 1 [Soul of Innistrad](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Innistrad]) 1 [Soul of the Harvest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[the]+[Harvest]) 
-
-##### Sorcery (3)
-
-3 [See the Unwritten](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[See]+[the]+[Unwritten]) 
-
-##### Instant (2)
-
-2 [Harrow](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harrow]) 
-
-##### Enchantment (2)
-
-2 [Deadbridge Chant](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadbridge]+[Chant]) 
-
-##### Land (24)
-
-2 [Swamp](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Island](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Forest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Bojuka Bog](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]) 3 [Overgrown Tomb](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Watery Grave](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Breeding Pool](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 3 [Verdant Catacombs](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Misty Rainforest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 2 [Polluted Delta](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 
-
-##### Other (4)
-
-4 Next Week's Preview Card! 
-
-60 Cards 
-
-##### Blue (3)
-
-3 [Riptide Entrancer](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Riptide]+[Entrancer]) 
-
-##### Black (10)
-
-4 [Grave Titan](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grave]+[Titan]) 4 [Shriekmaw](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 1 [Griselbrand](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griselbrand]) 1 [Soul of Innistrad](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Innistrad]) 
-
-##### Green (13)
-
-3 [See the Unwritten](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[See]+[the]+[Unwritten]) 3 [Birds of Paradise](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Acidic Slime](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 2 [Harrow](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harrow]) 1 [Soul of the Harvest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[the]+[Harvest]) 
-
-##### Multi colored (5)
-
-2 [Deadbridge Chant](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadbridge]+[Chant]) 3 [Deathrite Shaman](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 
-
-##### Colorless (29)
-
-4 Next Week's Preview Card! 1 [Solemn Simulacrum](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 2 [Swamp](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Island](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Forest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Bojuka Bog](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]) 3 [Overgrown Tomb](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Watery Grave](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Breeding Pool](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 3 [Verdant Catacombs](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Misty Rainforest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 2 [Polluted Delta](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 
-
-60 Cards 
-
-##### (4)
-
-4 Next Week's Preview Card! 
-
-##### 1 (6)
-
-3 [Deathrite Shaman](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 3 [Birds of Paradise](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 
-
-##### 3 (5)
-
-3 [Riptide Entrancer](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Riptide]+[Entrancer]) 2 [Harrow](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harrow]) 
-
-##### 4 (1)
-
-1 [Solemn Simulacrum](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 
-
-##### 5 (8)
-
-4 [Shriekmaw](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 4 [Acidic Slime](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 
-
-##### 6 (11)
-
-3 [See the Unwritten](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[See]+[the]+[Unwritten]) 2 [Deadbridge Chant](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadbridge]+[Chant]) 4 [Grave Titan](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grave]+[Titan]) 1 [Soul of Innistrad](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Innistrad]) 1 [Soul of the Harvest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[the]+[Harvest]) 
-
-##### 8 (1)
-
-1 [Griselbrand](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griselbrand]) 
-
-36 Cards 
-
-##### Common (16)
-
-4 Next Week's Preview Card! 2 [Harrow](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harrow]) 2 [Swamp](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Island](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Forest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Bojuka Bog](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]) 
-
-##### Uncommon (8)
-
-4 [Shriekmaw](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 4 [Acidic Slime](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 
-
-##### Rare (25)
-
-3 [Deathrite Shaman](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 3 [Birds of Paradise](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 1 [Solemn Simulacrum](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 3 [Riptide Entrancer](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Riptide]+[Entrancer]) 1 [Soul of the Harvest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[the]+[Harvest]) 3 [Overgrown Tomb](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Watery Grave](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Breeding Pool](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 3 [Verdant Catacombs](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Misty Rainforest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 2 [Polluted Delta](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 
-
-##### Mythic (11)
-
-3 [See the Unwritten](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[See]+[the]+[Unwritten]) 2 [Deadbridge Chant](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadbridge]+[Chant]) 4 [Grave Titan](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grave]+[Titan]) 1 [Griselbrand](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griselbrand]) 1 [Soul of Innistrad](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Innistrad]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=See+the+Unwritten) 
-
-[Deal Another Hand](https://web.archive.org/web/20140902000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shriekmaw)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-
-#### Stybs's Pro Tour Pharika
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140902000000/http://magic.wizards.com/en/decklist/deck-list-749fec758f0f3ba5054166efff4a5be0?n=Stybs%27s%20Pro%20Tour%20Pharika)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-COMMANDER: Pharika, God of Affliction 
-
-##### Creature (44)
-
-1 [Dryad Arbor](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Arbor]) 1 [Big Game Hunter](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Big]+[Game]+[Hunter]) 1 [Woodfall Primus](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodfall]+[Primus]) 1 [Yavimaya Dryad](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Dryad]) 1 [Thornling](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornling]) 1 [Skullmulcher](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullmulcher]) 1 [Bone Shredder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bone]+[Shredder]) 1 [Diligent Farmhand](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diligent]+[Farmhand]) 1 [Corpse Connoisseur](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Corpse]+[Connoisseur]) 1 [Yavimaya Granger](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Granger]) 1 [Nighthowler](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nighthowler]) 1 [Sepulchral Primordial](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sepulchral]+[Primordial]) 1 [Silverglade Elemental](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silverglade]+[Elemental]) 1 [Phyrexian Gargantua](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Gargantua]) 1 [Kokusho, the Evening Star](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kokusho,]+[the]+[Evening]+[Star]) 1 [Krosan Tusker](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Tusker]) 1 [Grave Titan](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grave]+[Titan]) 1 [Shadowborn Demon](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shadowborn]+[Demon]) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 1 [Shriekmaw](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 1 [Baleful Force](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Baleful]+[Force]) 1 [Fertilid](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertilid]) 1 [Bloodgift Demon](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodgift]+[Demon]) 1 [Nékrataal](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[N%C3%A9krataal]) 1 [Masked Admirers](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masked]+[Admirers]) 1 [Pelakka Wurm](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pelakka]+[Wurm]) 1 [Mitotic Slime](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mitotic]+[Slime]) 1 [Korozda Guildmage](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 1 [Indrik Stomphowler](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Indrik]+[Stomphowler]) 1 [Lord of Extinction](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lord]+[of]+[Extinction]) 1 [Acidic Slime](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 1 [Civic Wayfinder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Civic]+[Wayfinder]) 1 [Seedguide Ash](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seedguide]+[Ash]) 1 [Artisan of Kozilek](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artisan]+[of]+[Kozilek]) 1 [Pharika's Mender](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Mender]) 1 [Graveborn Muse](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graveborn]+[Muse]) 1 [Yavimaya Elder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Elder]) 1 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 1 [Brutalizer Exarch](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutalizer]+[Exarch]) 1 [Spearbreaker Behemoth](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spearbreaker]+[Behemoth]) 1 [Dawntreader Elk](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dawntreader]+[Elk]) 1 [Wood Elves](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wood]+[Elves]) 1 [Solemn Simulacrum](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 1 [Fierce Empath](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fierce]+[Empath]) 
-
-##### Sorcery (6)
-
-1 [See the Unwritten](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[See]+[the]+[Unwritten]) 1 [Jarad's Orders](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad]+[Orders]) 1 [Overwhelming Forces](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overwhelming]+[Forces]) 1 [Maelstrom Pulse](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maelstrom]+[Pulse]) 1 [Genesis Wave](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Genesis]+[Wave]) 1 [Living Death](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[Death]) 
-
-##### Instant (4)
-
-1 [Rescue from the Underworld](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rescue]+[from]+[the]+[Underworld]) 1 [Moonlight Bargain](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Moonlight]+[Bargain]) 1 [Slaughter Pact](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Pact]) 1 [Putrefy](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Putrefy]) 
-
-##### Artifact (5)
-
-1 [Carnage Altar](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carnage]+[Altar]) 1 [Birthing Pod](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birthing]+[Pod]) 1 [Whip of Erebos](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 1 [Moonsilver Spear](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Moonsilver]+[Spear]) 1 [Erratic Portal](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erratic]+[Portal]) 
-
-##### Enchantment (5)
-
-1 [Survival of the Fittest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Survival]+[of]+[the]+[Fittest]) 1 [Greater Good](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Greater]+[Good]) 1 [Pernicious Deed](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pernicious]+[Deed]) 1 [Deadbridge Chant](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadbridge]+[Chant]) 1 [Tainted Well](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tainted]+[Well]) 
-
-##### Land (35)
-
-11 [Forest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 9 [Swamp](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Wasteland](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 1 [Verdant Catacombs](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 1 [Woodland Cemetery](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 1 [Overgrown Tomb](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 1 [Llanowar Wastes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 1 [Grim Backwoods](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Backwoods]) 1 [Strip Mine](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 1 [Bayou](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]) 1 [Golgari Rot Farm](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Golgari]+[Rot]+[Farm]) 1 [Treetop Village](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treetop]+[Village]) 1 [High Market](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[High]+[Market]) 1 [Temple of Malady](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 1 [Miren, the Moaning Well](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Miren,]+[the]+[Moaning]+[Well]) 1 [Twilight Mire](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twilight]+[Mire]) 1 [Svogthos, the Restless Tomb](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Svogthos,]+[the]+[Restless]+[Tomb]) 
-
-99 Cards 
-
-##### Black (20)
-
-1 [Rescue from the Underworld](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rescue]+[from]+[the]+[Underworld]) 1 [Big Game Hunter](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Big]+[Game]+[Hunter]) 1 [Bone Shredder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bone]+[Shredder]) 1 [Moonlight Bargain](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Moonlight]+[Bargain]) 1 [Corpse Connoisseur](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Corpse]+[Connoisseur]) 1 [Nighthowler](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nighthowler]) 1 [Sepulchral Primordial](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sepulchral]+[Primordial]) 1 [Phyrexian Gargantua](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Gargantua]) 1 [Kokusho, the Evening Star](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kokusho,]+[the]+[Evening]+[Star]) 1 [Grave Titan](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grave]+[Titan]) 1 [Shadowborn Demon](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shadowborn]+[Demon]) 1 [Overwhelming Forces](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overwhelming]+[Forces]) 1 [Whip of Erebos](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 1 [Shriekmaw](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 1 [Baleful Force](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Baleful]+[Force]) 1 [Bloodgift Demon](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodgift]+[Demon]) 1 [Nékrataal](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[N%C3%A9krataal]) 1 [Graveborn Muse](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graveborn]+[Muse]) 1 [Tainted Well](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tainted]+[Well]) 1 [Living Death](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[Death]) 
-
-##### Green (28)
-
-1 [See the Unwritten](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[See]+[the]+[Unwritten]) 1 [Survival of the Fittest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Survival]+[of]+[the]+[Fittest]) 1 [Woodfall Primus](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodfall]+[Primus]) 1 [Yavimaya Dryad](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Dryad]) 1 [Thornling](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornling]) 1 [Skullmulcher](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullmulcher]) 1 [Diligent Farmhand](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diligent]+[Farmhand]) 1 [Yavimaya Granger](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Granger]) 1 [Birthing Pod](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birthing]+[Pod]) 1 [Silverglade Elemental](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silverglade]+[Elemental]) 1 [Krosan Tusker](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Tusker]) 1 [Greater Good](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Greater]+[Good]) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 1 [Fertilid](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertilid]) 1 [Masked Admirers](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masked]+[Admirers]) 1 [Pelakka Wurm](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pelakka]+[Wurm]) 1 [Genesis Wave](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Genesis]+[Wave]) 1 [Mitotic Slime](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mitotic]+[Slime]) 1 [Indrik Stomphowler](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Indrik]+[Stomphowler]) 1 [Acidic Slime](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 1 [Civic Wayfinder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Civic]+[Wayfinder]) 1 [Seedguide Ash](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seedguide]+[Ash]) 1 [Yavimaya Elder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Elder]) 1 [Brutalizer Exarch](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutalizer]+[Exarch]) 1 [Spearbreaker Behemoth](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spearbreaker]+[Behemoth]) 1 [Dawntreader Elk](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dawntreader]+[Elk]) 1 [Wood Elves](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wood]+[Elves]) 1 [Fierce Empath](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fierce]+[Empath]) 
-
-##### Multi colored (9)
-
-1 [Jarad's Orders](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad]+[Orders]) 1 [Maelstrom Pulse](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maelstrom]+[Pulse]) 1 [Pernicious Deed](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pernicious]+[Deed]) 1 [Korozda Guildmage](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 1 [Lord of Extinction](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lord]+[of]+[Extinction]) 1 [Pharika's Mender](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Mender]) 1 [Deadbridge Chant](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadbridge]+[Chant]) 1 [Putrefy](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Putrefy]) 1 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 
-
-##### Colorless (42)
-
-11 [Forest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 9 [Swamp](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Carnage Altar](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carnage]+[Altar]) 1 [Wasteland](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 1 [Dryad Arbor](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Arbor]) 1 [Verdant Catacombs](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 1 [Woodland Cemetery](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 1 [Overgrown Tomb](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 1 [Llanowar Wastes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 1 [Grim Backwoods](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Backwoods]) 1 [Strip Mine](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 1 [Bayou](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]) 1 [Golgari Rot Farm](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Golgari]+[Rot]+[Farm]) 1 [Treetop Village](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treetop]+[Village]) 1 [Slaughter Pact](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Pact]) 1 [High Market](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[High]+[Market]) 1 [Moonsilver Spear](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Moonsilver]+[Spear]) 1 [Temple of Malady](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 1 [Miren, the Moaning Well](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Miren,]+[the]+[Moaning]+[Well]) 1 [Artisan of Kozilek](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artisan]+[of]+[Kozilek]) 1 [Twilight Mire](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twilight]+[Mire]) 1 [Svogthos, the Restless Tomb](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Svogthos,]+[the]+[Restless]+[Tomb]) 1 [Erratic Portal](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erratic]+[Portal]) 1 [Solemn Simulacrum](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 
-
-99 Cards 
-
-##### 1 (1)
-
-1 [Diligent Farmhand](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diligent]+[Farmhand]) 
-
-##### 2 (5)
-
-1 [Carnage Altar](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carnage]+[Altar]) 1 [Survival of the Fittest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Survival]+[of]+[the]+[Fittest]) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 1 [Korozda Guildmage](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 1 [Dawntreader Elk](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dawntreader]+[Elk]) 
-
-##### 3 (15)
-
-1 [Big Game Hunter](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Big]+[Game]+[Hunter]) 1 [Yavimaya Dryad](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Dryad]) 1 [Bone Shredder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bone]+[Shredder]) 1 [Yavimaya Granger](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Granger]) 1 [Nighthowler](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nighthowler]) 1 [Maelstrom Pulse](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maelstrom]+[Pulse]) 1 [Pernicious Deed](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pernicious]+[Deed]) 1 [Fertilid](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertilid]) 1 [Genesis Wave](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Genesis]+[Wave]) 1 [Civic Wayfinder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Civic]+[Wayfinder]) 1 [Tainted Well](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tainted]+[Well]) 1 [Yavimaya Elder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Elder]) 1 [Putrefy](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Putrefy]) 1 [Wood Elves](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wood]+[Elves]) 1 [Fierce Empath](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fierce]+[Empath]) 
-
-##### 4 (11)
-
-1 [Jarad's Orders](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad]+[Orders]) 1 [Birthing Pod](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birthing]+[Pod]) 1 [Greater Good](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Greater]+[Good]) 1 [Whip of Erebos](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 1 [Nékrataal](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[N%C3%A9krataal]) 1 [Masked Admirers](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masked]+[Admirers]) 1 [Moonsilver Spear](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Moonsilver]+[Spear]) 1 [Graveborn Muse](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graveborn]+[Muse]) 1 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 1 [Erratic Portal](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erratic]+[Portal]) 1 [Solemn Simulacrum](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 
-
-##### 5 (16)
-
-1 [Rescue from the Underworld](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rescue]+[from]+[the]+[Underworld]) 1 [Thornling](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornling]) 1 [Skullmulcher](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullmulcher]) 1 [Moonlight Bargain](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Moonlight]+[Bargain]) 1 [Corpse Connoisseur](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Corpse]+[Connoisseur]) 1 [Silverglade Elemental](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silverglade]+[Elemental]) 1 [Shadowborn Demon](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shadowborn]+[Demon]) 1 [Shriekmaw](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 1 [Bloodgift Demon](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodgift]+[Demon]) 1 [Mitotic Slime](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mitotic]+[Slime]) 1 [Indrik Stomphowler](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Indrik]+[Stomphowler]) 1 [Lord of Extinction](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lord]+[of]+[Extinction]) 1 [Acidic Slime](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 1 [Seedguide Ash](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seedguide]+[Ash]) 1 [Pharika's Mender](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Mender]) 1 [Living Death](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[Death]) 
-
-##### 6 (6)
-
-1 [See the Unwritten](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[See]+[the]+[Unwritten]) 1 [Phyrexian Gargantua](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Gargantua]) 1 [Kokusho, the Evening Star](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kokusho,]+[the]+[Evening]+[Star]) 1 [Grave Titan](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grave]+[Titan]) 1 [Deadbridge Chant](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadbridge]+[Chant]) 1 [Brutalizer Exarch](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutalizer]+[Exarch]) 
-
-##### 7 (4)
-
-1 [Sepulchral Primordial](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sepulchral]+[Primordial]) 1 [Krosan Tusker](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Tusker]) 1 [Pelakka Wurm](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pelakka]+[Wurm]) 1 [Spearbreaker Behemoth](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spearbreaker]+[Behemoth]) 
-
-##### 8 (3)
-
-1 [Woodfall Primus](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodfall]+[Primus]) 1 [Overwhelming Forces](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overwhelming]+[Forces]) 1 [Baleful Force](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Baleful]+[Force]) 
-
-##### 9 (1)
-
-1 [Artisan of Kozilek](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artisan]+[of]+[Kozilek]) 
-
-62 Cards 
-
-##### Common (32)
-
-11 [Forest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 9 [Swamp](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Diligent Farmhand](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diligent]+[Farmhand]) 1 [Yavimaya Granger](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Granger]) 1 [Silverglade Elemental](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silverglade]+[Elemental]) 1 [Krosan Tusker](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Tusker]) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 1 [Fertilid](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertilid]) 1 [Civic Wayfinder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Civic]+[Wayfinder]) 1 [Tainted Well](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tainted]+[Well]) 1 [Yavimaya Elder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Elder]) 1 [Dawntreader Elk](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dawntreader]+[Elk]) 1 [Wood Elves](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wood]+[Elves]) 1 [Fierce Empath](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fierce]+[Empath]) 
-
-##### Uncommon (21)
-
-1 [Carnage Altar](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carnage]+[Altar]) 1 [Rescue from the Underworld](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rescue]+[from]+[the]+[Underworld]) 1 [Big Game Hunter](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Big]+[Game]+[Hunter]) 1 [Yavimaya Dryad](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Dryad]) 1 [Bone Shredder](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bone]+[Shredder]) 1 [Corpse Connoisseur](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Corpse]+[Connoisseur]) 1 [Phyrexian Gargantua](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Gargantua]) 1 [Shriekmaw](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 1 [Nékrataal](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[N%C3%A9krataal]) 1 [Golgari Rot Farm](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Golgari]+[Rot]+[Farm]) 1 [Treetop Village](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treetop]+[Village]) 1 [Pelakka Wurm](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pelakka]+[Wurm]) 1 [Korozda Guildmage](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 1 [Indrik Stomphowler](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Indrik]+[Stomphowler]) 1 [Acidic Slime](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 1 [Seedguide Ash](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seedguide]+[Ash]) 1 [Artisan of Kozilek](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artisan]+[of]+[Kozilek]) 1 [Pharika's Mender](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Mender]) 1 [Svogthos, the Restless Tomb](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Svogthos,]+[the]+[Restless]+[Tomb]) 1 [Putrefy](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Putrefy]) 1 [Brutalizer Exarch](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutalizer]+[Exarch]) 
-
-##### Rare (33)
-
-1 [Wasteland](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 1 [Woodfall Primus](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodfall]+[Primus]) 1 [Jarad's Orders](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad]+[Orders]) 1 [Skullmulcher](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullmulcher]) 1 [Moonlight Bargain](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Moonlight]+[Bargain]) 1 [Birthing Pod](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birthing]+[Pod]) 1 [Nighthowler](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nighthowler]) 1 [Sepulchral Primordial](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sepulchral]+[Primordial]) 1 [Verdant Catacombs](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 1 [Woodland Cemetery](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 1 [Greater Good](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Greater]+[Good]) 1 [Overwhelming Forces](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overwhelming]+[Forces]) 1 [Whip of Erebos](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 1 [Maelstrom Pulse](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maelstrom]+[Pulse]) 1 [Overgrown Tomb](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 1 [Llanowar Wastes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 1 [Grim Backwoods](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Backwoods]) 1 [Strip Mine](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 1 [Baleful Force](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Baleful]+[Force]) 1 [Bloodgift Demon](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodgift]+[Demon]) 1 [Bayou](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]) 1 [Slaughter Pact](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Pact]) 1 [Masked Admirers](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masked]+[Admirers]) 1 [Genesis Wave](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Genesis]+[Wave]) 1 [Mitotic Slime](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mitotic]+[Slime]) 1 [Moonsilver Spear](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Moonsilver]+[Spear]) 1 [Temple of Malady](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 1 [Miren, the Moaning Well](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Miren,]+[the]+[Moaning]+[Well]) 1 [Twilight Mire](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twilight]+[Mire]) 1 [Graveborn Muse](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graveborn]+[Muse]) 1 [Spearbreaker Behemoth](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spearbreaker]+[Behemoth]) 1 [Erratic Portal](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erratic]+[Portal]) 1 [Solemn Simulacrum](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 
-
-##### Mythic (13)
-
-1 [See the Unwritten](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[See]+[the]+[Unwritten]) 1 [Dryad Arbor](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Arbor]) 1 [Survival of the Fittest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Survival]+[of]+[the]+[Fittest]) 1 [Thornling](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornling]) 1 [Kokusho, the Evening Star](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kokusho,]+[the]+[Evening]+[Star]) 1 [Grave Titan](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grave]+[Titan]) 1 [Shadowborn Demon](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shadowborn]+[Demon]) 1 [Pernicious Deed](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pernicious]+[Deed]) 1 [High Market](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[High]+[Market]) 1 [Lord of Extinction](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lord]+[of]+[Extinction]) 1 [Deadbridge Chant](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadbridge]+[Chant]) 1 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 1 [Living Death](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[Death]) 
-
-99 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pharika%2C+God+of+Affliction) 
-
-[Deal Another Hand](https://web.archive.org/web/20140902000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Elder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Strip+Mine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Good)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullmulcher)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Artisan+of+Kozilek)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Catacombs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mitotic+Slime)
+<section class="archive-deck" data-deck id="read_between_the_lines">
+<h2>Read Between the Lines</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]">Deathrite Shaman</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]">Birds of Paradise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]">Solemn Simulacrum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grave]+[Titan]">Grave Titan</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Riptide]+[Entrancer]">Riptide Entrancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]">Shriekmaw</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]">Acidic Slime</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griselbrand]">Griselbrand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Innistrad]">Soul of Innistrad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[the]+[Harvest]">Soul of the Harvest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[See]+[the]+[Unwritten]">See the Unwritten</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harrow]">Harrow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadbridge]+[Chant]">Deadbridge Chant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]">Bojuka Bog</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]">Breeding Pool</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]">Misty Rainforest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Next+Week%27s+Preview+Card%21">Next Week's Preview Card!</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="stybss_pro_tour_pharika">
+<h2>Stybs's Pro Tour Pharika</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (99)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (44)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Arbor]">Dryad Arbor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Big]+[Game]+[Hunter]">Big Game Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodfall]+[Primus]">Woodfall Primus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Dryad]">Yavimaya Dryad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornling]">Thornling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullmulcher]">Skullmulcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bone]+[Shredder]">Bone Shredder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diligent]+[Farmhand]">Diligent Farmhand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Corpse]+[Connoisseur]">Corpse Connoisseur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Granger]">Yavimaya Granger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nighthowler]">Nighthowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sepulchral]+[Primordial]">Sepulchral Primordial</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silverglade]+[Elemental]">Silverglade Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Gargantua]">Phyrexian Gargantua</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kokusho,]+[the]+[Evening]+[Star]">Kokusho, the Evening Star</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Tusker]">Krosan Tusker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grave]+[Titan]">Grave Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shadowborn]+[Demon]">Shadowborn Demon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]">Sakura-Tribe Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]">Shriekmaw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Baleful]+[Force]">Baleful Force</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertilid]">Fertilid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodgift]+[Demon]">Bloodgift Demon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[N%C3%A9krataal]">Nékrataal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masked]+[Admirers]">Masked Admirers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pelakka]+[Wurm]">Pelakka Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mitotic]+[Slime]">Mitotic Slime</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]">Korozda Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Indrik]+[Stomphowler]">Indrik Stomphowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lord]+[of]+[Extinction]">Lord of Extinction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]">Acidic Slime</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Civic]+[Wayfinder]">Civic Wayfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seedguide]+[Ash]">Seedguide Ash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artisan]+[of]+[Kozilek]">Artisan of Kozilek</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Mender]">Pharika's Mender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graveborn]+[Muse]">Graveborn Muse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Elder]">Yavimaya Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]">Jarad, Golgari Lich Lord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutalizer]+[Exarch]">Brutalizer Exarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spearbreaker]+[Behemoth]">Spearbreaker Behemoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dawntreader]+[Elk]">Dawntreader Elk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wood]+[Elves]">Wood Elves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]">Solemn Simulacrum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fierce]+[Empath]">Fierce Empath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[See]+[the]+[Unwritten]">See the Unwritten</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad]+[Orders]">Jarad's Orders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overwhelming]+[Forces]">Overwhelming Forces</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maelstrom]+[Pulse]">Maelstrom Pulse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Genesis]+[Wave]">Genesis Wave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Living]+[Death]">Living Death</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rescue]+[from]+[the]+[Underworld]">Rescue from the Underworld</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Moonlight]+[Bargain]">Moonlight Bargain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Pact]">Slaughter Pact</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Putrefy]">Putrefy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carnage]+[Altar]">Carnage Altar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birthing]+[Pod]">Birthing Pod</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]">Whip of Erebos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Moonsilver]+[Spear]">Moonsilver Spear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erratic]+[Portal]">Erratic Portal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Survival]+[of]+[the]+[Fittest]">Survival of the Fittest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Greater]+[Good]">Greater Good</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pernicious]+[Deed]">Pernicious Deed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadbridge]+[Chant]">Deadbridge Chant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tainted]+[Well]">Tainted Well</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (35)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]">Wasteland</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]">Woodland Cemetery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]">Llanowar Wastes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Backwoods]">Grim Backwoods</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]">Strip Mine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]">Bayou</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Golgari]+[Rot]+[Farm]">Golgari Rot Farm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treetop]+[Village]">Treetop Village</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[High]+[Market]">High Market</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]">Temple of Malady</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Miren,]+[the]+[Moaning]+[Well]">Miren, the Moaning Well</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twilight]+[Mire]">Twilight Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Svogthos,]+[the]+[Restless]+[Tomb]">Svogthos, the Restless Tomb</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Commander</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pharika%2C+God+of+Affliction">Pharika, God of Affliction</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 These decks both take advantage of the cards in the graveyard while offering up plenty of juicy options in the library for See the Unwritten to find. [Deadbridge Chant](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadbridge+Chant); [Jarad, Golgari Lich Lord](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jarad%2C+Golgari+Lich+Lord); and [Living Death](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death) are just three of the cards that take advantage of all the goodies in the graveyard. [Artisan of Kozilek](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artisan+of+Kozilek), [Grave Titan](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan), and Next Week's Preview Card are just some of the bigger creatures that you can find with See the Unwritten. My thanks to Adam Styborski for his Commander decklist.
 

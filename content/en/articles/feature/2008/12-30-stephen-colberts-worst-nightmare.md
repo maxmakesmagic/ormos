@@ -68,65 +68,38 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### Anyone but Stephen Colbert's BEARS!
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (40)
-
-4 [Knight Errant](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5BErrant%5D) 4 [Glory Seeker](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 4 [Fresh Volunteers](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFresh%5D+%5BVolunteers%5D) 4 [Cylian Elf](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BElf%5D) 4 [Woodland Changeling](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 4 [Grizzly Bears](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Balduvian Bears](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Barbary Apes](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbary%5D+%5BApes%5D) 4 [Forest Bear](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D+%5BBear%5D) 4 [Bear Cub](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BCub%5D) 
-
-##### Land (20)
-
-8 [Plains](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 12 [Forest](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### White (12)
-
-4 [Knight Errant](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5BErrant%5D) 4 [Glory Seeker](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 4 [Fresh Volunteers](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFresh%5D+%5BVolunteers%5D) 
-
-##### Green (28)
-
-4 [Cylian Elf](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BElf%5D) 4 [Woodland Changeling](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 4 [Grizzly Bears](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Balduvian Bears](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Barbary Apes](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbary%5D+%5BApes%5D) 4 [Forest Bear](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D+%5BBear%5D) 4 [Bear Cub](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BCub%5D) 
-
-##### Colorless (20)
-
-8 [Plains](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 12 [Forest](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 2 (40)
-
-4 [Knight Errant](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5BErrant%5D) 4 [Glory Seeker](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 4 [Fresh Volunteers](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFresh%5D+%5BVolunteers%5D) 4 [Cylian Elf](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BElf%5D) 4 [Woodland Changeling](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 4 [Grizzly Bears](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Balduvian Bears](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Barbary Apes](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbary%5D+%5BApes%5D) 4 [Forest Bear](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D+%5BBear%5D) 4 [Bear Cub](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BCub%5D) 
-
-40 Cards 
-
-##### Common (60)
-
-8 [Plains](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 12 [Forest](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Knight Errant](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5BErrant%5D) 4 [Glory Seeker](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D) 4 [Fresh Volunteers](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFresh%5D+%5BVolunteers%5D) 4 [Cylian Elf](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BElf%5D) 4 [Woodland Changeling](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 4 [Grizzly Bears](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Balduvian Bears](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Barbary Apes](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbary%5D+%5BApes%5D) 4 [Forest Bear](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D+%5BBear%5D) 4 [Bear Cub](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BCub%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20081230000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barbary+Apes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodland+Changeling)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight+Errant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest+Bear)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grizzly+Bears)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bear+Cub)
-
-a:12:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Knight Errant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Glory Seeker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Fresh Volunteers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Cylian Elf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Woodland Changeling";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grizzly Bears";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Balduvian Bears";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Barbary Apes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Forest Bear";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Bear Cub";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="anyone_but_stephen_colberts_bears">
+<h2>Anyone but Stephen Colbert's BEARS!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (40)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5BErrant%5D">Knight Errant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D+%5BSeeker%5D">Glory Seeker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFresh%5D+%5BVolunteers%5D">Fresh Volunteers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BElf%5D">Cylian Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D">Woodland Changeling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D">Grizzly Bears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D">Balduvian Bears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbary%5D+%5BApes%5D">Barbary Apes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D+%5BBear%5D">Forest Bear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BCub%5D">Bear Cub</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

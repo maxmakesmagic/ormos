@@ -153,93 +153,56 @@ My only prior experience with kobolds came on a theme night several years ago. J
 
 I think cards like [Mob Justice](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mob+Justice) and [Reckless Charge](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge) are probably in flavor with a kobolds theme deck. Here is a stab at it:
 
-#### Kher Keep
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Crimson Kobolds](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BKobolds%5D) 4 [Crookshank Kobolds](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrookshank%5D+%5BKobolds%5D) 4 [Kobolds of Kher Keep](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobolds%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D) 4 [Kobold Drill Sergeant](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BDrill%5D+%5BSergeant%5D) 4 [Kobold Overlord](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BOverlord%5D) 4 [Kobold Taskmaster](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BTaskmaster%5D) 1 [Rohgahh of Kher Keep](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRohgahh%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D) 
-
-##### Sorcery (10)
-
-4 [Reckless Charge](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 4 [Mob Justice](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMob%5D+%5BJustice%5D) 2 [Reckless Abandon](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BAbandon%5D) 
-
-##### Instant (4)
-
-4 [Panic](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D) 
-
-##### Enchantment (4)
-
-4 [Maniacal Rage](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 
-
-##### Land (17)
-
-9 [Mountain](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Badlands](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 
-
-60 Cards 
-
-##### Red (30)
-
-4 [Kobold Drill Sergeant](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BDrill%5D+%5BSergeant%5D) 4 [Kobold Overlord](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BOverlord%5D) 4 [Kobold Taskmaster](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BTaskmaster%5D) 4 [Panic](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D) 4 [Reckless Charge](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 4 [Maniacal Rage](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 4 [Mob Justice](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMob%5D+%5BJustice%5D) 2 [Reckless Abandon](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BAbandon%5D) 
-
-##### Multi colored (1)
-
-1 [Rohgahh of Kher Keep](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRohgahh%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D) 
-
-##### Colorless (29)
-
-9 [Mountain](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Badlands](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Crimson Kobolds](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BKobolds%5D) 4 [Crookshank Kobolds](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrookshank%5D+%5BKobolds%5D) 4 [Kobolds of Kher Keep](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobolds%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D) 
-
-60 Cards 
-
-##### 1 (10)
-
-4 [Panic](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D) 4 [Reckless Charge](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 2 [Reckless Abandon](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BAbandon%5D) 
-
-##### 2 (20)
-
-4 [Kobold Drill Sergeant](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BDrill%5D+%5BSergeant%5D) 4 [Kobold Overlord](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BOverlord%5D) 4 [Kobold Taskmaster](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BTaskmaster%5D) 4 [Maniacal Rage](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 4 [Mob Justice](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMob%5D+%5BJustice%5D) 
-
-##### 6 (1)
-
-1 [Rohgahh of Kher Keep](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRohgahh%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D) 
-
-31 Cards 
-
-##### Common (43)
-
-9 [Mountain](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Crimson Kobolds](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BKobolds%5D) 4 [Crookshank Kobolds](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrookshank%5D+%5BKobolds%5D) 4 [Kobolds of Kher Keep](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobolds%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D) 4 [Kobold Taskmaster](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BTaskmaster%5D) 4 [Panic](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D) 4 [Reckless Charge](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 4 [Maniacal Rage](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 4 [Mob Justice](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMob%5D+%5BJustice%5D) 2 [Reckless Abandon](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BAbandon%5D) 
-
-##### Uncommon (8)
-
-4 [Kobold Drill Sergeant](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BDrill%5D+%5BSergeant%5D) 4 [Kobold Overlord](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BOverlord%5D) 
-
-##### Rare (9)
-
-4 [Badlands](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 1 [Rohgahh of Kher Keep](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRohgahh%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20020307000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kobold+Drill+Sergeant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Badlands)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfurous+Springs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crimson+Kobolds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kobolds+of+Kher+Keep)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kobold+Taskmaster)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Badlands";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crimson Kobolds";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crookshank Kobolds";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Kobolds of Kher Keep";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Kobold Drill Sergeant";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kobold Overlord";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Kobold Taskmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Rohgahh of Kher Keep";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Panic";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reckless Charge";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Maniacal Rage";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mob Justice";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Reckless Abandon";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="kher_keep">
+<h2>Kher Keep</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BKobolds%5D">Crimson Kobolds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrookshank%5D+%5BKobolds%5D">Crookshank Kobolds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobolds%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D">Kobolds of Kher Keep</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BDrill%5D+%5BSergeant%5D">Kobold Drill Sergeant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BOverlord%5D">Kobold Overlord</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BTaskmaster%5D">Kobold Taskmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRohgahh%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D">Rohgahh of Kher Keep</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D">Reckless Charge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMob%5D+%5BJustice%5D">Mob Justice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BAbandon%5D">Reckless Abandon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D">Panic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D">Maniacal Rage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D">Badlands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### #2: SOL'KANAR THE SWAMP KING
 
@@ -249,101 +212,52 @@ He is the Swamp King, he can do *ANYTHING*. From the silly to the stalwart, [Sol
 
 If you include near-synonyms for “swamp” like bog, marsh, mire,and moor, there are far too many choices to figure out an appropriate theme deck. Since Sol'kanar is the Swamp King, I decided he probably wouldn't want to sacrifice Swamps à la [Marsh Lurker](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marsh+Lurker). In fact, I decided to only use cards that really celebrate the presence of Swamps in the world. The result is a fun -- if not mucky and oozy -- deck:
 
-#### The King
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Bog Imp](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BImp%5D) 4 [Sedge Troll](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedge%5D+%5BTroll%5D) 4 [Dirtwater Wraith](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirtwater%5D+%5BWraith%5D) 4 [Mire Kavu](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 4 [Moor Fiend](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoor%5D+%5BFiend%5D) 3 [Sol'kanar the Swamp King](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%27kanar%5D+%5Bthe%5D+%5BSwamp%5D+%5BKing%5D) 
-
-##### Sorcery (10)
-
-4 [Bubbling Muck](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBubbling%5D+%5BMuck%5D) 4 [Befoul](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 1 [Mind Sludge](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 1 [Dregs of Sorrow](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDregs%5D+%5Bof%5D+%5BSorrow%5D) 
-
-##### Enchantment (3)
-
-3 [Blanket of Night](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanket%5D+%5Bof%5D+%5BNight%5D) 
-
-##### Land (24)
-
-10 [Swamp](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Badlands](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Tainted Peak](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 4 [Underground Sea](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 2 [Tainted Isle](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D) 
-
-60 Cards 
-
-##### Black (25)
-
-4 [Bog Imp](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BImp%5D) 4 [Dirtwater Wraith](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirtwater%5D+%5BWraith%5D) 4 [Moor Fiend](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoor%5D+%5BFiend%5D) 4 [Bubbling Muck](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBubbling%5D+%5BMuck%5D) 4 [Befoul](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 3 [Blanket of Night](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanket%5D+%5Bof%5D+%5BNight%5D) 1 [Mind Sludge](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 1 [Dregs of Sorrow](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDregs%5D+%5Bof%5D+%5BSorrow%5D) 
-
-##### Red (8)
-
-4 [Sedge Troll](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedge%5D+%5BTroll%5D) 4 [Mire Kavu](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 
-
-##### Multi colored (3)
-
-3 [Sol'kanar the Swamp King](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%27kanar%5D+%5Bthe%5D+%5BSwamp%5D+%5BKing%5D) 
-
-##### Colorless (24)
-
-10 [Swamp](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Badlands](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Tainted Peak](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 4 [Underground Sea](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 2 [Tainted Isle](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Bubbling Muck](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBubbling%5D+%5BMuck%5D) 
-
-##### 2 (4)
-
-4 [Bog Imp](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BImp%5D) 
-
-##### 3 (7)
-
-4 [Sedge Troll](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedge%5D+%5BTroll%5D) 3 [Blanket of Night](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanket%5D+%5Bof%5D+%5BNight%5D) 
-
-##### 4 (16)
-
-4 [Dirtwater Wraith](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirtwater%5D+%5BWraith%5D) 4 [Mire Kavu](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 4 [Moor Fiend](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoor%5D+%5BFiend%5D) 4 [Befoul](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 
-
-##### 5 (5)
-
-3 [Sol'kanar the Swamp King](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%27kanar%5D+%5Bthe%5D+%5BSwamp%5D+%5BKing%5D) 1 [Mind Sludge](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 1 [Dregs of Sorrow](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDregs%5D+%5Bof%5D+%5BSorrow%5D) 
-
-36 Cards 
-
-##### Common (37)
-
-10 [Swamp](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Bog Imp](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BImp%5D) 4 [Dirtwater Wraith](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirtwater%5D+%5BWraith%5D) 4 [Mire Kavu](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 4 [Moor Fiend](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoor%5D+%5BFiend%5D) 3 [Sol'kanar the Swamp King](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%27kanar%5D+%5Bthe%5D+%5BSwamp%5D+%5BKing%5D) 4 [Bubbling Muck](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBubbling%5D+%5BMuck%5D) 4 [Befoul](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 
-
-##### Uncommon (10)
-
-4 [Tainted Peak](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 2 [Tainted Isle](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D) 3 [Blanket of Night](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanket%5D+%5Bof%5D+%5BNight%5D) 1 [Mind Sludge](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 
-
-##### Rare (13)
-
-4 [Badlands](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Underground Sea](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Sedge Troll](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedge%5D+%5BTroll%5D) 1 [Dregs of Sorrow](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDregs%5D+%5Bof%5D+%5BSorrow%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20020307000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moor+Fiend)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tainted+Peak)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Badlands)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sedge+Troll)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Befoul)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sedge+Troll)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Badlands";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tainted Peak";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tainted Isle";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Bog Imp";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sedge Troll";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Dirtwater Wraith";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mire Kavu";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Moor Fiend";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Sol'kanar the Swamp King";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Bubbling Muck";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Befoul";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blanket of Night";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mind Sludge";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dregs of Sorrow";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_king">
+<h2>The King</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BImp%5D">Bog Imp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedge%5D+%5BTroll%5D">Sedge Troll</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirtwater%5D+%5BWraith%5D">Dirtwater Wraith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D">Mire Kavu</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoor%5D+%5BFiend%5D">Moor Fiend</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%27kanar%5D+%5Bthe%5D+%5BSwamp%5D+%5BKing%5D">Sol'kanar the Swamp King</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBubbling%5D+%5BMuck%5D">Bubbling Muck</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D">Befoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D">Mind Sludge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDregs%5D+%5Bof%5D+%5BSorrow%5D">Dregs of Sorrow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanket%5D+%5Bof%5D+%5BNight%5D">Blanket of Night</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D">Badlands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D">Tainted Peak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D">Underground Sea</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D">Tainted Isle</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### #1: EUREKA
 
@@ -357,129 +271,82 @@ After looking into an “exclamatory” theme deck to no avail, I decided an exp
 
 Although [Hazezon Tamar](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazezon+Tamar); [Molimo, Maro-Sorcerer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molimo%2C+Maro-Sorcerer); and [Cognivore](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cognivore) are not truly in theme, I couldn't find a better way to use [Eureka](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eureka). [Cognivore](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cognivore) makes some vague sense, and Hazezon is at least in *Legends*. Molimo, on the other hand, would get booed out of the theme party. If you have a better idea as a finisher that fits the theme, let me know.
 
-#### Eureka!
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-4 [Veteran Explorer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BExplorer%5D) 4 [Quirion Explorer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 4 [Talas Explorer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalas%5D+%5BExplorer%5D) 4 [Archivist](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchivist%5D) 4 [Talas Researcher](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalas%5D+%5BResearcher%5D) 4 [Benthic Explorers](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenthic%5D+%5BExplorers%5D) 4 [Wall of Wonder](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BWonder%5D) 1 [Academy Researchers](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BResearchers%5D) 1 [Hazezon Tamar](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazezon%5D+%5BTamar%5D) 1 [Molimo, Maro-Sorcerer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolimo,%5D+%5BMaro-Sorcerer%5D) 1 [Cognivore](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCognivore%5D) 
-
-##### Sorcery (5)
-
-4 [Careful Study](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 1 [Eureka](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEureka%5D) 
-
-##### Instant (17)
-
-4 [Obsessive Search](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 4 [Accumulated Knowledge](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccumulated%5D+%5BKnowledge%5D) 4 [Frantic Search](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BSearch%5D) 4 [Inspiration](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiration%5D) 1 [Stroke of Genius](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 
-
-##### Artifact (4)
-
-3 [Volrath's Laboratory](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BLaboratory%5D) 1 [Well of Discovery](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWell%5D+%5Bof%5D+%5BDiscovery%5D) 
-
-##### Enchantment (8)
-
-4 [Exploration](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 2 [Private Research](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivate%5D+%5BResearch%5D) 2 [Rhystic Study](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhystic%5D+%5BStudy%5D) 
-
-##### Land (43)
-
-21 [Island](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Forest](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Skyshroud Forest](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BForest%5D) 4 [Tropical Island](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 2 [Reflecting Pool](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 2 [Undiscovered Paradise](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D) 
-
-##### Other (1)
-
-1 Wizard's School 
-
-110 Cards 
-
-##### Blue (47)
-
-4 [Talas Explorer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalas%5D+%5BExplorer%5D) 4 [Archivist](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchivist%5D) 4 [Talas Researcher](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalas%5D+%5BResearcher%5D) 4 [Benthic Explorers](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenthic%5D+%5BExplorers%5D) 4 [Wall of Wonder](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BWonder%5D) 1 [Academy Researchers](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BResearchers%5D) 1 [Cognivore](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCognivore%5D) 4 [Careful Study](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 4 [Obsessive Search](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 4 [Accumulated Knowledge](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccumulated%5D+%5BKnowledge%5D) 4 [Frantic Search](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BSearch%5D) 4 [Inspiration](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiration%5D) 2 [Private Research](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivate%5D+%5BResearch%5D) 2 [Rhystic Study](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhystic%5D+%5BStudy%5D) 1 [Stroke of Genius](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 
-
-##### Green (14)
-
-4 [Veteran Explorer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BExplorer%5D) 4 [Quirion Explorer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 1 [Molimo, Maro-Sorcerer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolimo,%5D+%5BMaro-Sorcerer%5D) 4 [Exploration](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 1 [Eureka](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEureka%5D) 
-
-##### Multi colored (1)
-
-1 [Hazezon Tamar](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazezon%5D+%5BTamar%5D) 
-
-##### Colorless (48)
-
-21 [Island](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Forest](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Skyshroud Forest](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BForest%5D) 4 [Tropical Island](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 2 [Reflecting Pool](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 2 [Undiscovered Paradise](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D) 1 Wizard's School 3 [Volrath's Laboratory](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BLaboratory%5D) 1 [Well of Discovery](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWell%5D+%5Bof%5D+%5BDiscovery%5D) 
-
-110 Cards 
-
-##### 1 (18)
-
-4 [Veteran Explorer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BExplorer%5D) 4 [Careful Study](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 4 [Exploration](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 4 [Obsessive Search](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 2 [Private Research](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivate%5D+%5BResearch%5D) 
-
-##### 2 (12)
-
-4 [Quirion Explorer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 4 [Talas Explorer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalas%5D+%5BExplorer%5D) 4 [Accumulated Knowledge](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccumulated%5D+%5BKnowledge%5D) 
-
-##### 3 (8)
-
-1 [Academy Researchers](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BResearchers%5D) 4 [Frantic Search](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BSearch%5D) 2 [Rhystic Study](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhystic%5D+%5BStudy%5D) 1 [Stroke of Genius](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 
-
-##### 4 (17)
-
-4 [Archivist](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchivist%5D) 4 [Benthic Explorers](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenthic%5D+%5BExplorers%5D) 4 [Wall of Wonder](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BWonder%5D) 4 [Inspiration](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiration%5D) 1 [Eureka](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEureka%5D) 
-
-##### 5 (7)
-
-4 [Talas Researcher](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalas%5D+%5BResearcher%5D) 3 [Volrath's Laboratory](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BLaboratory%5D) 
-
-##### 6 (1)
-
-1 [Well of Discovery](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWell%5D+%5Bof%5D+%5BDiscovery%5D) 
-
-##### 7 (2)
-
-1 [Hazezon Tamar](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazezon%5D+%5BTamar%5D) 1 [Molimo, Maro-Sorcerer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolimo,%5D+%5BMaro-Sorcerer%5D) 
-
-##### 8 (1)
-
-1 [Cognivore](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCognivore%5D) 
-
-66 Cards 
-
-##### Common (60)
-
-21 [Island](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Forest](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 Wizard's School 4 [Quirion Explorer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 4 [Talas Explorer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalas%5D+%5BExplorer%5D) 4 [Benthic Explorers](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenthic%5D+%5BExplorers%5D) 4 [Careful Study](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 4 [Obsessive Search](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 4 [Accumulated Knowledge](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccumulated%5D+%5BKnowledge%5D) 4 [Frantic Search](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BSearch%5D) 4 [Inspiration](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiration%5D) 
-
-##### Uncommon (15)
-
-4 [Skyshroud Forest](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BForest%5D) 4 [Veteran Explorer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BExplorer%5D) 4 [Talas Researcher](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalas%5D+%5BResearcher%5D) 1 [Academy Researchers](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BResearchers%5D) 2 [Private Research](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivate%5D+%5BResearch%5D) 
-
-##### Rare (34)
-
-4 [Tropical Island](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 2 [Reflecting Pool](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 2 [Undiscovered Paradise](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D) 4 [Archivist](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchivist%5D) 4 [Wall of Wonder](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BWonder%5D) 1 [Hazezon Tamar](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazezon%5D+%5BTamar%5D) 1 [Molimo, Maro-Sorcerer](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolimo,%5D+%5BMaro-Sorcerer%5D) 1 [Cognivore](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCognivore%5D) 4 [Exploration](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 3 [Volrath's Laboratory](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BLaboratory%5D) 2 [Rhystic Study](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhystic%5D+%5BStudy%5D) 1 [Stroke of Genius](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 1 [Well of Discovery](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWell%5D+%5Bof%5D+%5BDiscovery%5D) 
-
-##### Mythic (1)
-
-1 [Eureka](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEureka%5D) 
-
-110 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20020307000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talas+Researcher)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Wonder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volrath%27s+Laboratory)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Wonder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Veteran+Explorer)
-
-a:31:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"21";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skyshroud Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tropical Island";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Coast";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reflecting Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Undiscovered Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Veteran Explorer";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Quirion Explorer";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Talas Explorer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Archivist";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Talas Researcher";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Benthic Explorers";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wall of Wonder";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Academy Researchers";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hazezon Tamar";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Molimo, Maro-Sorcerer";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cognivore";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Careful Study";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Exploration";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Obsessive Search";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Accumulated Knowledge";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Frantic Search";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Inspiration";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Volrath's Laboratory";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Private Research";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rhystic Study";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Stroke of Genius";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Eureka";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Well of Discovery";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="eureka">
+<h2>Eureka!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (110)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BExplorer%5D">Veteran Explorer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D">Quirion Explorer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalas%5D+%5BExplorer%5D">Talas Explorer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchivist%5D">Archivist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalas%5D+%5BResearcher%5D">Talas Researcher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenthic%5D+%5BExplorers%5D">Benthic Explorers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BWonder%5D">Wall of Wonder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BResearchers%5D">Academy Researchers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazezon%5D+%5BTamar%5D">Hazezon Tamar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolimo,%5D+%5BMaro-Sorcerer%5D">Molimo, Maro-Sorcerer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCognivore%5D">Cognivore</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D">Careful Study</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEureka%5D">Eureka</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D">Obsessive Search</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccumulated%5D+%5BKnowledge%5D">Accumulated Knowledge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BSearch%5D">Frantic Search</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiration%5D">Inspiration</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D">Stroke of Genius</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BLaboratory%5D">Volrath's Laboratory</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWell%5D+%5Bof%5D+%5BDiscovery%5D">Well of Discovery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D">Exploration</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivate%5D+%5BResearch%5D">Private Research</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhystic%5D+%5BStudy%5D">Rhystic Study</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (43)</h4>
+<ul>
+<li data-quantity="21"><span class="archive-deck-quantity">21</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BForest%5D">Skyshroud Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D">Tropical Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D">Reflecting Pool</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D">Undiscovered Paradise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wizard%27s+School">Wizard's School</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Yay theme decks! Here's hoping that influenza, colds and [The Abyss](https://web.archive.org/web/20020307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Abyss) don't keep *your* theme parties down!
 

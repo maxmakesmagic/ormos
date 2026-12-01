@@ -58,100 +58,60 @@ render_recovery:
 ---
 Playing in his first Pro Tour, Jasper Johnson-Epstein shows off his Mono-Black Zombies and Demons deck from Standard.
 
-#### Jasper Johnson-Epstein
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120209000000/http://magic.wizards.com/en/decklist/deck-list-8b3399e75e0b54203cabc2702563a7f8?n=Jasper%20Johnson-Epstein)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Diregraf Ghoul](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diregraf]+[Ghoul]) 3 [Fume Spitter](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fume]+[Spitter]) 4 [Gravecrawler](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 4 [Skirsdag High Priest](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skirsdag]+[High]+[Priest]) 4 [Geralf's Messenger](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geralf]+[Messenger]) 1 [Bloodline Keeper](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodline]+[Keeper]) 1 [Skinrender](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skinrender]) 3 [Porcelain Legionnaire](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Porcelain]+[Legionnaire]) 
-
-##### Instant (8)
-
-4 [Tragic Slip](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 4 [Geth's Verdict](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geth]+[Verdict]) 
-
-##### Artifact (4)
-
-3 [Mortarpod](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mortarpod]) 1 [Lashwrithe](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lashwrithe]) 
-
-##### Land (24)
-
-24 [Swamp](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Phyrexian Obliterator](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Obliterator]) 1 [Nihil Spellbomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nihil]+[Spellbomb]) 3 [Ratchet Bomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ratchet]+[Bomb]) 3 [Distress](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 2 [Black Sun's Zenith](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Sun]+[Zenith]) 1 [Sword of War and Peace](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[War]+[and]+[Peace]) 2 [Mental Misstep](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mental]+[Misstep]) 
-
-##### White (3)
-
-3 [Porcelain Legionnaire](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Porcelain]+[Legionnaire]) 
-
-##### Blue (2)
-
-2 [Mental Misstep](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mental]+[Misstep]) 
-
-##### Black (37)
-
-4 [Diregraf Ghoul](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diregraf]+[Ghoul]) 3 [Fume Spitter](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fume]+[Spitter]) 4 [Gravecrawler](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 4 [Skirsdag High Priest](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skirsdag]+[High]+[Priest]) 4 [Geralf's Messenger](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geralf]+[Messenger]) 1 [Bloodline Keeper](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodline]+[Keeper]) 1 [Skinrender](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skinrender]) 4 [Tragic Slip](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 4 [Geth's Verdict](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geth]+[Verdict]) 3 [Phyrexian Obliterator](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Obliterator]) 3 [Distress](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 2 [Black Sun's Zenith](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Sun]+[Zenith]) 
-
-##### Colorless (33)
-
-24 [Swamp](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Mortarpod](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mortarpod]) 1 [Lashwrithe](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lashwrithe]) 1 [Nihil Spellbomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nihil]+[Spellbomb]) 3 [Ratchet Bomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ratchet]+[Bomb]) 1 [Sword of War and Peace](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[War]+[and]+[Peace]) 
-
-75 Cards 
-
-##### 1 (18)
-
-4 [Diregraf Ghoul](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diregraf]+[Ghoul]) 3 [Fume Spitter](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fume]+[Spitter]) 4 [Gravecrawler](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 4 [Tragic Slip](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 1 [Nihil Spellbomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nihil]+[Spellbomb]) 2 [Mental Misstep](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mental]+[Misstep]) 
-
-##### 2 (19)
-
-4 [Skirsdag High Priest](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skirsdag]+[High]+[Priest]) 4 [Geth's Verdict](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geth]+[Verdict]) 3 [Mortarpod](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mortarpod]) 3 [Ratchet Bomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ratchet]+[Bomb]) 3 [Distress](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 2 [Black Sun's Zenith](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Sun]+[Zenith]) 
-
-##### 3 (8)
-
-4 [Geralf's Messenger](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geralf]+[Messenger]) 3 [Porcelain Legionnaire](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Porcelain]+[Legionnaire]) 1 [Sword of War and Peace](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[War]+[and]+[Peace]) 
-
-##### 4 (6)
-
-1 [Bloodline Keeper](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodline]+[Keeper]) 1 [Skinrender](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skinrender]) 1 [Lashwrithe](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lashwrithe]) 3 [Phyrexian Obliterator](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Obliterator]) 
-
-51 Cards 
-
-##### Common (42)
-
-24 [Swamp](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Fume Spitter](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fume]+[Spitter]) 3 [Porcelain Legionnaire](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Porcelain]+[Legionnaire]) 4 [Tragic Slip](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 4 [Geth's Verdict](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geth]+[Verdict]) 1 [Nihil Spellbomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nihil]+[Spellbomb]) 3 [Distress](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 
-
-##### Uncommon (10)
-
-4 [Diregraf Ghoul](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diregraf]+[Ghoul]) 1 [Skinrender](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skinrender]) 3 [Mortarpod](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mortarpod]) 2 [Mental Misstep](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mental]+[Misstep]) 
-
-##### Rare (19)
-
-4 [Gravecrawler](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 4 [Skirsdag High Priest](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skirsdag]+[High]+[Priest]) 4 [Geralf's Messenger](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geralf]+[Messenger]) 1 [Bloodline Keeper](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodline]+[Keeper]) 1 [Lashwrithe](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lashwrithe]) 3 [Ratchet Bomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ratchet]+[Bomb]) 2 [Black Sun's Zenith](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Sun]+[Zenith]) 
-
-##### Mythic (4)
-
-3 [Phyrexian Obliterator](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Obliterator]) 1 [Sword of War and Peace](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[War]+[and]+[Peace]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20120209000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skirsdag+High+Priest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Geth%27s+Verdict)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravecrawler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="jasper_johnson-epstein">
+<h2>Jasper Johnson-Epstein</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diregraf]+[Ghoul]">Diregraf Ghoul</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fume]+[Spitter]">Fume Spitter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]">Gravecrawler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skirsdag]+[High]+[Priest]">Skirsdag High Priest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geralf]+[Messenger]">Geralf's Messenger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodline]+[Keeper]">Bloodline Keeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skinrender]">Skinrender</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Porcelain]+[Legionnaire]">Porcelain Legionnaire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]">Tragic Slip</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geth]+[Verdict]">Geth's Verdict</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mortarpod]">Mortarpod</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lashwrithe]">Lashwrithe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Obliterator]">Phyrexian Obliterator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nihil]+[Spellbomb]">Nihil Spellbomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ratchet]+[Bomb]">Ratchet Bomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]">Distress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Sun]+[Zenith]">Black Sun's Zenith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[War]+[and]+[Peace]">Sword of War and Peace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mental]+[Misstep]">Mental Misstep</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -164,119 +164,60 @@ Now, if you want to go a little more midrange, that's perfectly okay, because yo
 
 Before being able to add in the other new *Magic 2015* Slivers, I would probably look at something like this:
 
-#### Gavin Verhey's Family of Blood
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (31)
-
-4 [Manaweft Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 4 [Predatory Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D) 4 [Sliver Hivelord](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHivelord%5D) 3 [Galerider Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 4 [Syphon Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyphon%5D+%5BSliver%5D) 3 [Bonescythe Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonescythe%5D+%5BSliver%5D) 2 [Striking Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D) 3 [Blur Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlur%5D+%5BSliver%5D) 3 [Sentinel Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D) 1 [Megantic Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegantic%5D+%5BSliver%5D) 
-
-##### Sorcery (2)
-
-2 [Hive Stirrings](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHive%5D+%5BStirrings%5D) 
-
-##### Enchantment (3)
-
-3 [Banishing Light](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 
-
-##### Land (24)
-
-4 [Sliver Hive](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D) 4 [Mana Confluence](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 2 [Mutavault](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 4 [Temple of Plenty](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 2 [Stomping Ground](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Breeding Pool](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Overgrown Tomb](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 2 [Sacred Foundry](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 1 [Godless Shrine](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Hallowed Fountain](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 1 [Blood Crypt](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Temple of Deceit](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D) 
-
-60 Cards 
-
-##### White (11)
-
-3 [Bonescythe Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonescythe%5D+%5BSliver%5D) 3 [Sentinel Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D) 3 [Banishing Light](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 2 [Hive Stirrings](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHive%5D+%5BStirrings%5D) 
-
-##### Blue (3)
-
-3 [Galerider Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 
-
-##### Black (4)
-
-4 [Syphon Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyphon%5D+%5BSliver%5D) 
-
-##### Red (5)
-
-2 [Striking Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D) 3 [Blur Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlur%5D+%5BSliver%5D) 
-
-##### Green (9)
-
-4 [Manaweft Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 4 [Predatory Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D) 1 [Megantic Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegantic%5D+%5BSliver%5D) 
-
-##### Multi colored (4)
-
-4 [Sliver Hivelord](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHivelord%5D) 
-
-##### Colorless (24)
-
-4 [Sliver Hive](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D) 4 [Mana Confluence](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 2 [Mutavault](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 4 [Temple of Plenty](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 2 [Stomping Ground](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Breeding Pool](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Overgrown Tomb](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 2 [Sacred Foundry](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 1 [Godless Shrine](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Hallowed Fountain](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 1 [Blood Crypt](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Temple of Deceit](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-3 [Galerider Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 2 [Striking Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D) 
-
-##### 2 (11)
-
-4 [Manaweft Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 4 [Predatory Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D) 3 [Sentinel Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D) 
-
-##### 3 (12)
-
-4 [Syphon Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyphon%5D+%5BSliver%5D) 3 [Blur Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlur%5D+%5BSliver%5D) 3 [Banishing Light](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 2 [Hive Stirrings](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHive%5D+%5BStirrings%5D) 
-
-##### 4 (3)
-
-3 [Bonescythe Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonescythe%5D+%5BSliver%5D) 
-
-##### 5 (4)
-
-4 [Sliver Hivelord](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHivelord%5D) 
-
-##### 6 (1)
-
-1 [Megantic Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegantic%5D+%5BSliver%5D) 
-
-36 Cards 
-
-##### Common (14)
-
-4 [Predatory Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D) 2 [Striking Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D) 3 [Blur Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlur%5D+%5BSliver%5D) 3 [Sentinel Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D) 2 [Hive Stirrings](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHive%5D+%5BStirrings%5D) 
-
-##### Uncommon (7)
-
-4 [Manaweft Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 3 [Banishing Light](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 
-
-##### Rare (35)
-
-4 [Sliver Hive](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D) 4 [Mana Confluence](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 2 [Mutavault](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 4 [Temple of Plenty](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 2 [Stomping Ground](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Breeding Pool](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Overgrown Tomb](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 2 [Sacred Foundry](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 1 [Godless Shrine](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Hallowed Fountain](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 1 [Blood Crypt](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Temple of Deceit](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D) 3 [Galerider Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 4 [Syphon Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyphon%5D+%5BSliver%5D) 3 [Bonescythe Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonescythe%5D+%5BSliver%5D) 1 [Megantic Sliver](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegantic%5D+%5BSliver%5D) 
-
-##### Mythic (4)
-
-4 [Sliver Hivelord](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHivelord%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Hive)
-
-[Deal Another Hand](https://web.archive.org/web/20140630000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Hivelord)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Hivelord)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bonescythe+Sliver)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blur+Sliver)
+<section class="archive-deck" data-deck id="gavin_verheys_family_of_blood">
+<h2>Gavin Verhey's Family of Blood</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D">Manaweft Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D">Predatory Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHivelord%5D">Sliver Hivelord</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D">Galerider Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyphon%5D+%5BSliver%5D">Syphon Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonescythe%5D+%5BSliver%5D">Bonescythe Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D">Striking Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlur%5D+%5BSliver%5D">Blur Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D">Sentinel Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegantic%5D+%5BSliver%5D">Megantic Sliver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHive%5D+%5BStirrings%5D">Hive Stirrings</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D">Banishing Light</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D">Sliver Hive</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D">Mana Confluence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D">Mutavault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D">Temple of Plenty</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D">Overgrown Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D">Godless Shrine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D">Hallowed Fountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D">Temple of Deceit</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There are so many combinations with indestructible that are hard to beat.
 

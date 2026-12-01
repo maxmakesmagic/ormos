@@ -104,89 +104,53 @@ The problem was that all our blue decks had [Repulse](https://web.archive.org/we
 
 [Repulse](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse) demonstrated to us that tokens aren’t really the same things as creatures. If I play [Trained Armodon](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trained+Armodon) and you [Repulse](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse) it, I’m just going to play it again next turn. However, if you [Repulse](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse) the token I got from [Call of the Herd](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) that just pretty much sucks for me. I do still get to play it again, but the price for that wasn’t always as cheap as it wound up.
 
-#### Iron City Beatdown
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Skyshroud Ranger](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BRanger%5D) 4 [Metallic Sliver](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BSliver%5D) 4 [Muscle Sliver](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D) 4 [Horned Sliver](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BSliver%5D) 4 [Rootwalla](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwalla%5D) 3 [Trained Armodon](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BArmodon%5D) 
-
-##### Sorcery (4)
-
-4 [Winter's Grasp](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BGrasp%5D) 
-
-##### Instant (4)
-
-4 [Elvish Fury](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BFury%5D) 
-
-##### Artifact (4)
-
-4 [Cursed Scroll](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-##### Land (25)
-
-18 [Forest](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Wasteland](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 3 [Ancient Tomb](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BTomb%5D) 
-
-60 Cards 
-
-##### Green (27)
-
-4 [Skyshroud Ranger](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BRanger%5D) 4 [Muscle Sliver](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D) 4 [Horned Sliver](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BSliver%5D) 4 [Rootwalla](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwalla%5D) 3 [Trained Armodon](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BArmodon%5D) 4 [Winter's Grasp](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BGrasp%5D) 4 [Elvish Fury](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BFury%5D) 
-
-##### Colorless (33)
-
-18 [Forest](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Wasteland](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 3 [Ancient Tomb](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BTomb%5D) 4 [Metallic Sliver](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BSliver%5D) 4 [Cursed Scroll](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-60 Cards 
-
-##### 1 (16)
-
-4 [Skyshroud Ranger](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BRanger%5D) 4 [Metallic Sliver](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BSliver%5D) 4 [Elvish Fury](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BFury%5D) 4 [Cursed Scroll](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-##### 2 (4)
-
-4 [Muscle Sliver](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D) 
-
-##### 3 (15)
-
-4 [Horned Sliver](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BSliver%5D) 4 [Rootwalla](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwalla%5D) 3 [Trained Armodon](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BArmodon%5D) 4 [Winter's Grasp](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BGrasp%5D) 
-
-35 Cards 
-
-##### Common (45)
-
-18 [Forest](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Skyshroud Ranger](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BRanger%5D) 4 [Metallic Sliver](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BSliver%5D) 4 [Muscle Sliver](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D) 4 [Horned Sliver](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BSliver%5D) 4 [Rootwalla](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwalla%5D) 3 [Trained Armodon](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BArmodon%5D) 4 [Elvish Fury](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BFury%5D) 
-
-##### Uncommon (4)
-
-4 [Winter's Grasp](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BGrasp%5D) 
-
-##### Mythic (11)
-
-4 [Wasteland](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 3 [Ancient Tomb](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BTomb%5D) 4 [Cursed Scroll](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20020531000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Fury)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Tomb)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Winter%27s+Grasp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Metallic+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rootwalla)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horned+Sliver)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wasteland";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ancient Tomb";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skyshroud Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Metallic Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Muscle Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Horned Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rootwalla";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Trained Armodon";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Winter's Grasp";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Elvish Fury";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cursed Scroll";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="iron_city_beatdown">
+<h2>Iron City Beatdown</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BRanger%5D">Skyshroud Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BSliver%5D">Metallic Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D">Muscle Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BSliver%5D">Horned Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwalla%5D">Rootwalla</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BArmodon%5D">Trained Armodon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BGrasp%5D">Winter's Grasp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BFury%5D">Elvish Fury</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D">Cursed Scroll</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D">Wasteland</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BTomb%5D">Ancient Tomb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 [Trained Armodon](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trained+Armodon) was the card we kept going back to as a point of comparison. It’s never been good enough to make the cut in Standard, but Brian Schneider and I played three copies each in a mono-green beatdown deck that put us each in the Top 16 of Pro Tour L.A. 3 (the *Tempest*-only block constructed tournament that Dave Price won with Deadguy Red). Knowing that [Trained Armodon](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trained+Armodon) was almost good enough, we figured we should add a mana and then add another mana for the flashbacked version. Several weeks of [Repulse](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse)d Elephant tokens later the card was down to a ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) base-price (the same as [Trained Armodon](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trained+Armodon)), and then, finally, to ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif). ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) to put a 3/3 token creature into play still isn’t as good as ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/green.gif) for a [Trained Armodon](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trained+Armodon) so we were able to drop the flashback cost as well. In the end, we wound up with mana costs that make [Call of the Herd](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) quite a good card and we also wound up with special bonus knowledge of how much better a creature is than a creature token.
 

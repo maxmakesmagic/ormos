@@ -74,105 +74,63 @@ Put down whatever **Magic** cards you are leafing through right this second. Loo
 
 For its many points of utility, [Shard Phoenix](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shard+Phoenix) has been used successfully in many different kinds of decks. Ironically for such a storied role player, the Phoenix's defining spot in **Magic** history came shortly after its first appearance; the card's adoption only grew from there. After [Cursed Scroll](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll) was banned in Rath Cycle, forever ending the unconditional reign of Dave Price's [Jackal Pup](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup)s and [Mogg Fanatic](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic)s in their most dominant format, [Shard Phoenix](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shard+Phoenix) joined forces with the incomparable Intuition to produce the highly successful Counter-Phoenix deck. Shard Phoenix was so efficient with [Forbid](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbid) and a high mana count of 29-31 lands (!) that eventual Grand Vizier of **Magic: the Gathering** Randy Buehler *didn't even play [Whispers of the Muse](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispers+of+the+Muse)* in his version.
 
-#### "THE FORBIDDEN PHOENIX", 1998
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (5)
-
-4 [Shard Phoenix](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 1 [Mogg Fanatic](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 
-
-##### Instant (25)
-
-4 [Intuition](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 4 [Mana Leak](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Counterspell](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Forbid](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbid%5D) 2 [Dismiss](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D) 4 [Shock](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 3 [Capsize](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 
-
-##### Artifact (1)
-
-1 [Scroll Rack](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BRack%5D) 
-
-##### Land (29)
-
-14 [Island](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Reflecting Pool](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 1 [Caldera Lake](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaldera%5D+%5BLake%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Mogg Fanatic](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 1 [Dismiss](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D) 3 [Portcullis](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortcullis%5D) 3 [Thalakos Drifters](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BDrifters%5D) 3 [Shattering Pulse](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BPulse%5D) 2 [Stalking Stones](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D) 
-
-##### Blue (25)
-
-4 [Intuition](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 4 [Mana Leak](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Counterspell](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Forbid](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbid%5D) 3 [Dismiss](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D) 3 [Capsize](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 3 [Thalakos Drifters](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BDrifters%5D) 
-
-##### Red (15)
-
-4 [Shard Phoenix](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 4 [Mogg Fanatic](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 4 [Shock](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 3 [Shattering Pulse](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BPulse%5D) 
-
-##### Colorless (35)
-
-14 [Island](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Reflecting Pool](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 1 [Caldera Lake](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaldera%5D+%5BLake%5D) 1 [Scroll Rack](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BRack%5D) 3 [Portcullis](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortcullis%5D) 2 [Stalking Stones](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Mogg Fanatic](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 4 [Shock](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### 2 (12)
-
-4 [Mana Leak](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Counterspell](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 1 [Scroll Rack](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BRack%5D) 3 [Shattering Pulse](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BPulse%5D) 
-
-##### 3 (11)
-
-4 [Intuition](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 4 [Forbid](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbid%5D) 3 [Capsize](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 
-
-##### 4 (9)
-
-3 [Dismiss](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D) 3 [Portcullis](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortcullis%5D) 3 [Thalakos Drifters](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BDrifters%5D) 
-
-##### 5 (4)
-
-4 [Shard Phoenix](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 
-
-44 Cards 
-
-##### Common (39)
-
-14 [Island](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Mogg Fanatic](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 4 [Mana Leak](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Shock](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 3 [Shattering Pulse](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BPulse%5D) 
-
-##### Uncommon (16)
-
-1 [Caldera Lake](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaldera%5D+%5BLake%5D) 4 [Counterspell](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 3 [Dismiss](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D) 3 [Capsize](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 3 [Thalakos Drifters](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BDrifters%5D) 2 [Stalking Stones](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D) 
-
-##### Rare (16)
-
-4 [Reflecting Pool](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 4 [Intuition](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 4 [Forbid](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbid%5D) 1 [Scroll Rack](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BRack%5D) 3 [Portcullis](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortcullis%5D) 
-
-##### Mythic (4)
-
-4 [Shard Phoenix](https://web.archive.org/web/20060119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20060119000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Fanatic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dismiss)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forbid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reflecting Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Caldera Lake";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shard Phoenix";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mogg Fanatic";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Intuition";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forbid";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Dismiss";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Capsize";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Scroll Rack";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Portcullis";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thalakos Drifters";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Shattering Pulse";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stalking Stones";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_forbidden_phoenix_">
+<h2>&quot;THE FORBIDDEN PHOENIX&quot;, 1998</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BPhoenix%5D">Shard Phoenix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D">Mogg Fanatic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D">Intuition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbid%5D">Forbid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D">Dismiss</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D">Capsize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BRack%5D">Scroll Rack</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (29)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D">Reflecting Pool</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaldera%5D+%5BLake%5D">Caldera Lake</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D">Mogg Fanatic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D">Dismiss</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortcullis%5D">Portcullis</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BDrifters%5D">Thalakos Drifters</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BPulse%5D">Shattering Pulse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D">Stalking Stones</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 ![Ball Lightning](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ball+Lightning)
 

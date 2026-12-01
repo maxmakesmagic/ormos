@@ -176,129 +176,79 @@ So, how do we cast [The Locust God](https://web.archive.org/web/20170718000000/h
 
 Finding the right engine can be tricky, but after a lot of thought, what I really like is the [New Perspectives](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=New+Perspectives) deck [Ben Friedman](http://www.starcitygames.com/events/coverage/new_perspectives_with_ben_frie.html) used at a StarCityGames.com Invitational.
 
-#### New Locust
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-4 [Shefet Monitor](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BMonitor%5D) 4 [Vizier of Tumbling Sands](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D) 1 [The Locust God](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLocust%5D+%5BGod%5D) 
-
-##### Sorcery (6)
-
-3 [Sweltering Suns](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweltering%5D+%5BSuns%5D) 3 [Traverse the Ulvenwald](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 
-
-##### Instant (14)
-
-4 [Censor](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 3 [Haze of Pollen](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaze%5D+%5Bof%5D+%5BPollen%5D) 3 [Shadow of the Grave](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5Bthe%5D+%5BGrave%5D) 1 [Failure // Comply](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFailure%5D+%5B&%5D+%5BComply%5D) 3 [Hieroglyphic Illumination](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 
-
-##### Enchantment (10)
-
-4 [New Perspectives](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPerspectives%5D) 1 [Drake Haven](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D) 4 [Weirding Wood](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirding%5D+%5BWood%5D) 1 [Gift of Paradise](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D) 
-
-##### Land (21)
-
-6 [Forest](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Sheltered Thicket](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D) 4 [Fetid Pools](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D) 1 [Mountain](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Scattered Groves](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattered%5D+%5BGroves%5D) 2 [Island](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Canyon Slough](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BSlough%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [The Locust God](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLocust%5D+%5BGod%5D) 2 [Drake Haven](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D) 1 [Sweltering Suns](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweltering%5D+%5BSuns%5D) 1 [Failure // Comply](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFailure%5D+%5B&%5D+%5BComply%5D) 1 [Faith of the Devoted](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5Bof%5D+%5Bthe%5D+%5BDevoted%5D) 1 [Kefnet the Mindful](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKefnet%5D+%5Bthe%5D+%5BMindful%5D) 2 [Dissenter's Deliverance](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissenter%5D+%5BDeliverance%5D) 3 [Dispel](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Negate](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Approach of the Second Sun](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 
-
-##### White (1)
-
-1 [Approach of the Second Sun](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 
-
-##### Blue (26)
-
-4 [Vizier of Tumbling Sands](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D) 4 [New Perspectives](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPerspectives%5D) 4 [Censor](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 3 [Drake Haven](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D) 2 [Failure // Comply](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFailure%5D+%5B&%5D+%5BComply%5D) 3 [Hieroglyphic Illumination](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 1 [Kefnet the Mindful](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKefnet%5D+%5Bthe%5D+%5BMindful%5D) 3 [Dispel](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Negate](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Black (4)
-
-3 [Shadow of the Grave](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5Bthe%5D+%5BGrave%5D) 1 [Faith of the Devoted](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5Bof%5D+%5Bthe%5D+%5BDevoted%5D) 
-
-##### Red (4)
-
-4 [Sweltering Suns](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweltering%5D+%5BSuns%5D) 
-
-##### Green (17)
-
-4 [Shefet Monitor](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BMonitor%5D) 3 [Haze of Pollen](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaze%5D+%5Bof%5D+%5BPollen%5D) 3 [Traverse the Ulvenwald](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 4 [Weirding Wood](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirding%5D+%5BWood%5D) 1 [Gift of Paradise](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D) 2 [Dissenter's Deliverance](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissenter%5D+%5BDeliverance%5D) 
-
-##### Multi colored (2)
-
-2 [The Locust God](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLocust%5D+%5BGod%5D) 
-
-##### Colorless (21)
-
-6 [Forest](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Sheltered Thicket](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D) 4 [Fetid Pools](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D) 1 [Mountain](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Scattered Groves](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattered%5D+%5BGroves%5D) 2 [Island](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Canyon Slough](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BSlough%5D) 
-
-75 Cards 
-
-##### 1 (6)
-
-3 [Traverse the Ulvenwald](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 3 [Dispel](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 
-
-##### 2 (16)
-
-4 [Censor](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 3 [Haze of Pollen](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaze%5D+%5Bof%5D+%5BPollen%5D) 3 [Shadow of the Grave](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5Bthe%5D+%5BGrave%5D) 2 [Failure // Comply](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFailure%5D+%5B&%5D+%5BComply%5D) 2 [Dissenter's Deliverance](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissenter%5D+%5BDeliverance%5D) 2 [Negate](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### 3 (18)
-
-4 [Vizier of Tumbling Sands](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D) 3 [Drake Haven](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D) 4 [Sweltering Suns](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweltering%5D+%5BSuns%5D) 4 [Weirding Wood](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirding%5D+%5BWood%5D) 1 [Gift of Paradise](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D) 1 [Faith of the Devoted](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5Bof%5D+%5Bthe%5D+%5BDevoted%5D) 1 [Kefnet the Mindful](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKefnet%5D+%5Bthe%5D+%5BMindful%5D) 
-
-##### 4 (3)
-
-3 [Hieroglyphic Illumination](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 
-
-##### 6 (10)
-
-4 [Shefet Monitor](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BMonitor%5D) 4 [New Perspectives](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPerspectives%5D) 2 [The Locust God](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLocust%5D+%5BGod%5D) 
-
-##### 7 (1)
-
-1 [Approach of the Second Sun](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 
-
-54 Cards 
-
-##### Common (24)
-
-3 [Haze of Pollen](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaze%5D+%5Bof%5D+%5BPollen%5D) 1 [Gift of Paradise](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D) 3 [Hieroglyphic Illumination](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 6 [Forest](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Island](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Kefnet the Mindful](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKefnet%5D+%5Bthe%5D+%5BMindful%5D) 2 [Dissenter's Deliverance](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissenter%5D+%5BDeliverance%5D) 3 [Dispel](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Negate](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Uncommon (17)
-
-4 [Shefet Monitor](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BMonitor%5D) 4 [Vizier of Tumbling Sands](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D) 4 [Censor](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 4 [Weirding Wood](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirding%5D+%5BWood%5D) 1 [Faith of the Devoted](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5Bof%5D+%5Bthe%5D+%5BDevoted%5D) 
-
-##### Rare (32)
-
-4 [New Perspectives](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPerspectives%5D) 3 [Shadow of the Grave](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5Bthe%5D+%5BGrave%5D) 3 [Drake Haven](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D) 4 [Sweltering Suns](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweltering%5D+%5BSuns%5D) 3 [Traverse the Ulvenwald](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 2 [Failure // Comply](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFailure%5D+%5B&%5D+%5BComply%5D) 4 [Sheltered Thicket](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D) 4 [Fetid Pools](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D) 2 [Scattered Groves](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattered%5D+%5BGroves%5D) 2 [Canyon Slough](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BSlough%5D) 1 [Approach of the Second Sun](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 
-
-##### Mythic (2)
-
-2 [The Locust God](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLocust%5D+%5BGod%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shefet+Monitor)
-
-[Deal Another Hand](https://web.archive.org/web/20170718000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Censor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Traverse+the+Ulvenwald)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sweltering+Suns)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Canyon+Slough)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=New+Perspectives)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Traverse+the+Ulvenwald)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Traverse+the+Ulvenwald)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Shefet Monitor";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Vizier of Tumbling Sands";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"New Perspectives";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Censor";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Haze of Pollen";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Shadow of the Grave";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"The Locust God";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Drake Haven";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sweltering Suns";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Traverse the Ulvenwald";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Weirding Wood";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gift of Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Failure // Comply";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Hieroglyphic Illumination";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sheltered Thicket";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fetid Pools";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Scattered Groves";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Canyon Slough";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Faith of the Devoted";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kefnet the Mindful";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Dissenter's Deliverance";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Dispel";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Negate";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Approach of the Second Sun";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="new_locust">
+<h2>New Locust</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BMonitor%5D">Shefet Monitor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D">Vizier of Tumbling Sands</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLocust%5D+%5BGod%5D">The Locust God</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweltering%5D+%5BSuns%5D">Sweltering Suns</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D">Traverse the Ulvenwald</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D">Censor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaze%5D+%5Bof%5D+%5BPollen%5D">Haze of Pollen</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5Bthe%5D+%5BGrave%5D">Shadow of the Grave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFailure%5D+%5B&amp;%5D+%5BComply%5D">Failure // Comply</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D">Hieroglyphic Illumination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPerspectives%5D">New Perspectives</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D">Drake Haven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirding%5D+%5BWood%5D">Weirding Wood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D">Gift of Paradise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D">Sheltered Thicket</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D">Fetid Pools</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattered%5D+%5BGroves%5D">Scattered Groves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BSlough%5D">Canyon Slough</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLocust%5D+%5BGod%5D">The Locust God</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D">Drake Haven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweltering%5D+%5BSuns%5D">Sweltering Suns</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFailure%5D+%5B&amp;%5D+%5BComply%5D">Failure // Comply</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5Bof%5D+%5Bthe%5D+%5BDevoted%5D">Faith of the Devoted</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKefnet%5D+%5Bthe%5D+%5BMindful%5D">Kefnet the Mindful</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissenter%5D+%5BDeliverance%5D">Dissenter's Deliverance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D">Approach of the Second Sun</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 I modified the framework of this deck to use [The Locust God](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=430828) as a main win condition instead of [Approach of the Second Sun](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Approach+of+the+Second+Sun), but the engine remains the same: use [Weirding Wood](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weirding+Wood) or [Gift of Paradise](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Paradise) to ramp into [New Perspectives](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=New+Perspectives), cycle with [Vizier of Tumbling Sands](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Tumbling+Sands) and [Shefet Monitor](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shefet+Monitor) to generate mana to cast [The Locust God](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=430828), then cycle a lot. It seems like a tall order, but we've got [Traverse the Ulvenwald](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) to find the card and [Shadow of the Grave](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+of+the+Grave) to reuse our cycling cards.
 

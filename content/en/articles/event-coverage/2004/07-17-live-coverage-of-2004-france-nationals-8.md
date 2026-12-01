@@ -55,93 +55,63 @@ Il a beaucoup testé le draft lorsqu'il était à Seattle (pour le Pro Tour en t
 
 Pour les rondes de construit il a choisit de jouer goblin/bidding. 
 
-#### 
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Prospecteur skirkien](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProspecteur%5D+%5Bskirkien%5D) 4 [Lugeur gobelin](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLugeur%5D+%5Bgobelin%5D) 4 [Goblin Sharpshooter](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 4 [Chef de guerre gobelin](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChef%5D+%5Bde%5D+%5Bguerre%5D+%5Bgobelin%5D) 4 [Sparksmith](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 
-
-##### Instant (3)
-
-3 [Electrostatic Bolt](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 
-
-##### Land (20)
-
-13 [Montagne](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMontagne%5D) 3 [Marais](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarais%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 
-
-##### Other (17)
-
-3 cité d’airain 4 commandant des assiégeant 4 cliquetteur rampant 4 piledriver 2 patriarch’s bidding 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Electrostatic Bolt](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 2 patriarch’s bidding 4 [Detonate](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDetonate%5D) 2 [Fracasser](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFracasser%5D) 3 [Vortex sulfureux](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVortex%5D+%5Bsulfureux%5D) 3 dwarfen blastminer 
-
-##### Red (33)
-
-4 [Prospecteur skirkien](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProspecteur%5D+%5Bskirkien%5D) 4 [Lugeur gobelin](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLugeur%5D+%5Bgobelin%5D) 4 [Goblin Sharpshooter](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 4 [Chef de guerre gobelin](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChef%5D+%5Bde%5D+%5Bguerre%5D+%5Bgobelin%5D) 4 [Sparksmith](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 4 [Electrostatic Bolt](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 4 [Detonate](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDetonate%5D) 2 [Fracasser](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFracasser%5D) 3 [Vortex sulfureux](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVortex%5D+%5Bsulfureux%5D) 
-
-##### Colorless (42)
-
-13 [Montagne](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMontagne%5D) 3 [Marais](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarais%5D) 3 cité d’airain 4 [Bloodstained Mire](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 commandant des assiégeant 4 cliquetteur rampant 4 piledriver 4 patriarch’s bidding 3 dwarfen blastminer 
-
-75 Cards 
-
-##### 1 (16)
-
-4 [Prospecteur skirkien](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProspecteur%5D+%5Bskirkien%5D) 4 [Lugeur gobelin](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLugeur%5D+%5Bgobelin%5D) 4 [Electrostatic Bolt](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 4 [Detonate](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDetonate%5D) 
-
-##### 2 (6)
-
-4 [Sparksmith](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 2 [Fracasser](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFracasser%5D) 
-
-##### 3 (11)
-
-4 [Goblin Sharpshooter](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 4 [Chef de guerre gobelin](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChef%5D+%5Bde%5D+%5Bguerre%5D+%5Bgobelin%5D) 3 [Vortex sulfureux](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVortex%5D+%5Bsulfureux%5D) 
-
-33 Cards 
-
-##### Common (56)
-
-13 [Montagne](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMontagne%5D) 3 [Marais](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarais%5D) 3 cité d’airain 4 [Prospecteur skirkien](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProspecteur%5D+%5Bskirkien%5D) 4 [Lugeur gobelin](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLugeur%5D+%5Bgobelin%5D) 4 commandant des assiégeant 4 cliquetteur rampant 4 [Sparksmith](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D) 4 piledriver 4 [Electrostatic Bolt](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 4 patriarch’s bidding 2 [Fracasser](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFracasser%5D) 3 dwarfen blastminer 
-
-##### Uncommon (8)
-
-4 [Chef de guerre gobelin](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChef%5D+%5Bde%5D+%5Bguerre%5D+%5Bgobelin%5D) 4 [Detonate](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDetonate%5D) 
-
-##### Rare (7)
-
-4 [Goblin Sharpshooter](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 3 [Vortex sulfureux](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVortex%5D+%5Bsulfureux%5D) 
-
-##### Mythic (4)
-
-4 [Bloodstained Mire](https://web.archive.org/web/20040717000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Montagne)
-
-[Deal Another Hand](https://web.archive.org/web/20040717000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sharpshooter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lugeur+gobelin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sharpshooter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Montagne)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Electrostatic+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Montagne)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chef+de+guerre+gobelin)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Montagne";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Marais";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":2:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodstained Mire";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Prospecteur skirkien";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lugeur gobelin";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Goblin Sharpshooter";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Chef de guerre gobelin";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":2:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":2:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Sparksmith";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":2:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Electrostatic Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":2:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Detonate";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Fracasser";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Vortex sulfureux";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":2:{s:4:"type";s:5:"Other";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProspecteur%5D+%5Bskirkien%5D">Prospecteur skirkien</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLugeur%5D+%5Bgobelin%5D">Lugeur gobelin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D">Goblin Sharpshooter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChef%5D+%5Bde%5D+%5Bguerre%5D+%5Bgobelin%5D">Chef de guerre gobelin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparksmith%5D">Sparksmith</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D">Electrostatic Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMontagne%5D">Montagne</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarais%5D">Marais</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (17)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=cit%C3%A9+d%E2%80%99airain">cité d’airain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=commandant+des+assi%C3%A9geant">commandant des assiégeant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=cliquetteur+rampant">cliquetteur rampant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=piledriver">piledriver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=patriarch%E2%80%99s+bidding">patriarch’s bidding</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D">Electrostatic Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=patriarch%E2%80%99s+bidding">patriarch’s bidding</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDetonate%5D">Detonate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFracasser%5D">Fracasser</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVortex%5D+%5Bsulfureux%5D">Vortex sulfureux</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=dwarfen+blastminer">dwarfen blastminer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Sa motivation : il a trouvé tous les decks qu'il a testé ennuyeux , il a donc choisit le seul non testé. Il semble s'apercevoir aujourd'hui que ce n'est pas forcément le choix optimal, son deck ne peut gagner que contre blanc/vert contrôle.  
  Il a quand même gagné ses deux premières rondes. Il précise que c'est avec beaucoup de chance. Son 1er adversaire a fait de très mauvaises sorties, en jouant affinity/modular. Sa 2e adversaire a manqué de mana, elle jouait aussi affinity, mais elle a posé 3 cité d'airain comme seuls terrains et ne jouait pas pyroclasm en réserve. 

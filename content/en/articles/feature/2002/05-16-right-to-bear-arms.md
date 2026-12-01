@@ -144,460 +144,276 @@ Next Week: The Second House of Cards Deck Challenge!
 
 -j
 
-#### Grizzly Fate
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Balduvian Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Striped Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BBears%5D) 
-
-##### Sorcery (7)
-
-4 [Insist](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsist%5D) 3 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 
-
-##### Instant (4)
-
-3 [Wild Might](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMight%5D) 1 [Might of Oaks](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-##### Artifact (3)
-
-3 [Winter Orb](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D) 
-
-##### Enchantment (6)
-
-4 [Rancor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 2 [Bearscape](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearscape%5D) 
-
-##### Land (20)
-
-4 [Hickory Woodlot](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHickory%5D+%5BWoodlot%5D) 16 [Forest](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (37)
-
-4 [Balduvian Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Striped Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BBears%5D) 4 [Insist](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsist%5D) 4 [Rancor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 3 [Wild Might](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMight%5D) 3 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 2 [Bearscape](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearscape%5D) 1 [Might of Oaks](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-##### Colorless (23)
-
-4 [Hickory Woodlot](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHickory%5D+%5BWoodlot%5D) 16 [Forest](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Winter Orb](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Insist](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsist%5D) 4 [Rancor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 
-
-##### 2 (22)
-
-4 [Balduvian Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 3 [Winter Orb](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D) 3 [Wild Might](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMight%5D) 
-
-##### 3 (2)
-
-2 [Bearscape](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearscape%5D) 
-
-##### 4 (5)
-
-4 [Striped Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BBears%5D) 1 [Might of Oaks](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-##### 5 (3)
-
-3 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 
-
-40 Cards 
-
-##### Common (43)
-
-4 [Hickory Woodlot](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHickory%5D+%5BWoodlot%5D) 16 [Forest](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Balduvian Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Striped Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BBears%5D) 4 [Rancor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 3 [Wild Might](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMight%5D) 
-
-##### Uncommon (7)
-
-4 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 3 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 
-
-##### Rare (10)
-
-4 [Insist](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsist%5D) 3 [Winter Orb](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D) 2 [Bearscape](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearscape%5D) 1 [Might of Oaks](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hickory+Woodlot)
-
-[Deal Another Hand](https://web.archive.org/web/20020516000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spectral+Bears)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Werebear)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Might)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hickory Woodlot";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Balduvian Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grizzly Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spectral Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Werebear";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Striped Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Insist";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Rancor";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Winter Orb";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Wild Might";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Grizzly Fate";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Bearscape";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Might of Oaks";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### Bear Necessities
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Balduvian Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Forest Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D+%5BBear%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Striped Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BBears%5D) 
-
-##### Sorcery (7)
-
-4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 3 [Overrun](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Instant (4)
-
-4 [Aggressive Urge](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAggressive%5D+%5BUrge%5D) 
-
-##### Enchantment (4)
-
-4 [Rancor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 
-
-##### Land (21)
-
-3 [Havenwood Battleground](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavenwood%5D+%5BBattleground%5D) 3 [Slippery Karst](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlippery%5D+%5BKarst%5D) 15 [Forest](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (39)
-
-4 [Balduvian Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Forest Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D+%5BBear%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Striped Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BBears%5D) 4 [Rancor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 4 [Aggressive Urge](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAggressive%5D+%5BUrge%5D) 4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 3 [Overrun](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Colorless (21)
-
-3 [Havenwood Battleground](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavenwood%5D+%5BBattleground%5D) 3 [Slippery Karst](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlippery%5D+%5BKarst%5D) 15 [Forest](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Rancor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 
-
-##### 2 (24)
-
-4 [Balduvian Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Forest Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D+%5BBear%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Aggressive Urge](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAggressive%5D+%5BUrge%5D) 
-
-##### 4 (4)
-
-4 [Striped Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BBears%5D) 
-
-##### 5 (7)
-
-4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 3 [Overrun](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-39 Cards 
-
-##### Common (46)
-
-3 [Slippery Karst](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlippery%5D+%5BKarst%5D) 15 [Forest](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Balduvian Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Forest Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D+%5BBear%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Striped Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BBears%5D) 4 [Rancor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 4 [Aggressive Urge](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAggressive%5D+%5BUrge%5D) 
-
-##### Uncommon (14)
-
-3 [Havenwood Battleground](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavenwood%5D+%5BBattleground%5D) 4 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 3 [Overrun](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Havenwood+Battleground)
-
-[Deal Another Hand](https://web.archive.org/web/20020516000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balduvian+Bears)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aggressive+Urge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aggressive+Urge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balduvian+Bears)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Havenwood Battleground";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Slippery Karst";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Balduvian Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Forest Bear";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grizzly Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spectral Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Werebear";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Striped Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Rancor";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aggressive Urge";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Grizzly Fate";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Overrun";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### Bearing Arms
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-4 [Shield Mate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5BMate%5D) 4 [Angelic Page](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPage%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Longbow Archer](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 4 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 4 [Thelonite Druid](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BDruid%5D) 4 [River Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BBear%5D) 
-
-##### Sorcery (5)
-
-4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 1 [Blinding Light](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BLight%5D) 
-
-##### Land (23)
-
-3 [Grasslands](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasslands%5D) 10 [Forest](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Plains](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (13)
-
-4 [Shield Mate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5BMate%5D) 4 [Angelic Page](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPage%5D) 4 [Longbow Archer](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 1 [Blinding Light](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BLight%5D) 
-
-##### Green (24)
-
-4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 4 [Thelonite Druid](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BDruid%5D) 4 [River Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BBear%5D) 4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 
-
-##### Colorless (23)
-
-3 [Grasslands](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasslands%5D) 10 [Forest](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Plains](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Shield Mate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5BMate%5D) 
-
-##### 2 (20)
-
-4 [Angelic Page](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPage%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Longbow Archer](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 4 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 
-
-##### 3 (5)
-
-4 [Thelonite Druid](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BDruid%5D) 1 [Blinding Light](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BLight%5D) 
-
-##### 4 (4)
-
-4 [River Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BBear%5D) 
-
-##### 5 (4)
-
-4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 
-
-37 Cards 
-
-##### Common (36)
-
-10 [Forest](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Plains](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Shield Mate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5BMate%5D) 4 [Angelic Page](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPage%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 
-
-##### Uncommon (19)
-
-3 [Grasslands](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasslands%5D) 4 [Longbow Archer](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 4 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 4 [River Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BBear%5D) 4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 
-
-##### Rare (5)
-
-4 [Thelonite Druid](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BDruid%5D) 1 [Blinding Light](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BLight%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grasslands)
-
-[Deal Another Hand](https://web.archive.org/web/20020516000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield+Mate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angelic+Page)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield+Mate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grizzly+Fate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angelic+Page)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spectral+Bears)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Grasslands";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shield Mate";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Angelic Page";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grizzly Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Werebear";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Longbow Archer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spectral Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Thelonite Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"River Bear";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Grizzly Fate";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blinding Light";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### A Bear's Life
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Gaea's Skyfolk](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BSkyfolk%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Llanowar Dead](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BDead%5D) 4 [Llanowar Knight](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BKnight%5D) 4 [Nomadic Elf](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomadic%5D+%5BElf%5D) 4 [Wild Mongrel](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 4 [Yavimaya Barbarian](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BBarbarian%5D) 
-
-##### Sorcery (4)
-
-4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 
-
-##### Instant (2)
-
-2 [Crop Rotation](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 
-
-##### Enchantment (4)
-
-4 [Earnest Fellowship](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarnest%5D+%5BFellowship%5D) 
-
-##### Land (22)
-
-4 [City of Brass](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Gemstone Mine](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 4 [Reflecting Pool](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 4 [Timberland Ruins](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberland%5D+%5BRuins%5D) 3 [Undiscovered Paradise](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D) 2 [Rith's Grove](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRith%5D+%5BGrove%5D) 1 [Dromar's Cavern](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D) 
-
-60 Cards 
-
-##### White (4)
-
-4 [Earnest Fellowship](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarnest%5D+%5BFellowship%5D) 
-
-##### Green (18)
-
-4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Nomadic Elf](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomadic%5D+%5BElf%5D) 4 [Wild Mongrel](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 2 [Crop Rotation](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 
-
-##### Multi colored (16)
-
-4 [Gaea's Skyfolk](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BSkyfolk%5D) 4 [Llanowar Dead](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BDead%5D) 4 [Llanowar Knight](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BKnight%5D) 4 [Yavimaya Barbarian](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BBarbarian%5D) 
-
-##### Colorless (22)
-
-4 [City of Brass](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Gemstone Mine](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 4 [Reflecting Pool](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 4 [Timberland Ruins](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberland%5D+%5BRuins%5D) 3 [Undiscovered Paradise](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D) 2 [Rith's Grove](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRith%5D+%5BGrove%5D) 1 [Dromar's Cavern](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Crop Rotation](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 
-
-##### 2 (32)
-
-4 [Gaea's Skyfolk](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BSkyfolk%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Llanowar Dead](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BDead%5D) 4 [Llanowar Knight](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BKnight%5D) 4 [Nomadic Elf](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomadic%5D+%5BElf%5D) 4 [Wild Mongrel](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 4 [Yavimaya Barbarian](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BBarbarian%5D) 4 [Earnest Fellowship](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarnest%5D+%5BFellowship%5D) 
-
-##### 5 (4)
-
-4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 
-
-38 Cards 
-
-##### Common (38)
-
-4 [Gemstone Mine](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 4 [Timberland Ruins](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberland%5D+%5BRuins%5D) 4 [Gaea's Skyfolk](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BSkyfolk%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Llanowar Dead](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BDead%5D) 4 [Llanowar Knight](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BKnight%5D) 4 [Nomadic Elf](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomadic%5D+%5BElf%5D) 4 [Wild Mongrel](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 4 [Yavimaya Barbarian](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BBarbarian%5D) 2 [Crop Rotation](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 
-
-##### Uncommon (7)
-
-2 [Rith's Grove](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRith%5D+%5BGrove%5D) 1 [Dromar's Cavern](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D) 4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 
-
-##### Rare (15)
-
-4 [City of Brass](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Reflecting Pool](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 3 [Undiscovered Paradise](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D) 4 [Earnest Fellowship](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarnest%5D+%5BFellowship%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)
-
-[Deal Another Hand](https://web.archive.org/web/20020516000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Mongrel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nomadic+Elf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Earnest+Fellowship)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Undiscovered+Paradise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timberland+Ruins)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reflecting+Pool)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemstone+Mine)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gemstone Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reflecting Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Timberland Ruins";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Undiscovered Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Rith's Grove";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dromar's Cavern";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gaea's Skyfolk";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grizzly Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Llanowar Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Nomadic Elf";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wild Mongrel";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Yavimaya Barbarian";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Earnest Fellowship";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Grizzly Fate";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Crop Rotation";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### The Bear Tribe
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Balduvian Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Golden Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BBear%5D) 4 [Striped Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BBears%5D) 4 [Razorclaw Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorclaw%5D+%5BBear%5D) 1 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 1 [Pale Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPale%5D+%5BBears%5D) 1 [River Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BBear%5D) 
-
-##### Sorcery (11)
-
-4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 1 [Insist](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsist%5D) 1 [Hurricane](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 1 [Squall](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D) 1 [Tranquility](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquility%5D) 1 [Hush](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHush%5D) 1 [Creeping Mold](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 1 [Overrun](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Instant (7)
-
-1 [Constant Mists](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConstant%5D+%5BMists%5D) 1 [Bind](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBind%5D) 1 [Tangle](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D) 1 [Stampede](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampede%5D) 1 [Might of Oaks](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 1 [Storm Seeker](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BSeeker%5D) 1 [Bounty of the Hunt](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBounty%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 
-
-##### Artifact (6)
-
-1 [Sol Ring](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 1 [Defense Grid](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5BGrid%5D) 1 [Pit Trap](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPit%5D+%5BTrap%5D) 1 [Winter Orb](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D) 1 [Caltrops](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaltrops%5D) 1 [Serrated Arrows](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### Enchantment (5)
-
-3 [Bearscape](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearscape%5D) 1 [Rancor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 1 [Blanchwood Armor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 
-
-##### Land (34)
-
-33 [Forest](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gaea's Cradle](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 
-
-90 Cards 
-
-##### Green (50)
-
-4 [Balduvian Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Golden Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BBear%5D) 4 [Striped Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BBears%5D) 4 [Razorclaw Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorclaw%5D+%5BBear%5D) 1 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 1 [Pale Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPale%5D+%5BBears%5D) 1 [River Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BBear%5D) 4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 3 [Bearscape](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearscape%5D) 1 [Insist](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsist%5D) 1 [Rancor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 1 [Hurricane](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 1 [Constant Mists](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConstant%5D+%5BMists%5D) 1 [Bind](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBind%5D) 1 [Tangle](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D) 1 [Blanchwood Armor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 1 [Squall](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D) 1 [Tranquility](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquility%5D) 1 [Stampede](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampede%5D) 1 [Hush](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHush%5D) 1 [Might of Oaks](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 1 [Storm Seeker](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BSeeker%5D) 1 [Creeping Mold](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 1 [Bounty of the Hunt](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBounty%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Overrun](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Colorless (40)
-
-33 [Forest](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gaea's Cradle](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 1 [Sol Ring](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 1 [Defense Grid](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5BGrid%5D) 1 [Pit Trap](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPit%5D+%5BTrap%5D) 1 [Winter Orb](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D) 1 [Caltrops](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaltrops%5D) 1 [Serrated Arrows](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-90 Cards 
-
-##### 1 (4)
-
-1 [Sol Ring](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 1 [Insist](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsist%5D) 1 [Rancor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 1 [Hurricane](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 
-
-##### 2 (19)
-
-4 [Balduvian Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 1 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 1 [Defense Grid](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5BGrid%5D) 1 [Pit Trap](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPit%5D+%5BTrap%5D) 1 [Winter Orb](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D) 1 [Constant Mists](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConstant%5D+%5BMists%5D) 1 [Bind](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBind%5D) 1 [Tangle](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D) 
-
-##### 3 (9)
-
-1 [Pale Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPale%5D+%5BBears%5D) 3 [Bearscape](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearscape%5D) 1 [Caltrops](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaltrops%5D) 1 [Blanchwood Armor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 1 [Squall](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D) 1 [Tranquility](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquility%5D) 1 [Stampede](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampede%5D) 
-
-##### 4 (18)
-
-4 [Golden Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BBear%5D) 4 [Striped Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BBears%5D) 4 [Razorclaw Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorclaw%5D+%5BBear%5D) 1 [River Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BBear%5D) 1 [Serrated Arrows](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 1 [Hush](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHush%5D) 1 [Might of Oaks](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 1 [Storm Seeker](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BSeeker%5D) 1 [Creeping Mold](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 
-
-##### 5 (6)
-
-4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 1 [Bounty of the Hunt](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBounty%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Overrun](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-56 Cards 
-
-##### Common (58)
-
-33 [Forest](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Balduvian Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D) 4 [Grizzly Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Werebear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Golden Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BBear%5D) 4 [Striped Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BBears%5D) 1 [Rancor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 1 [Tangle](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D) 1 [Squall](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D) 1 [Serrated Arrows](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 1 [Hush](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHush%5D) 
-
-##### Uncommon (17)
-
-1 [Spectral Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 1 [River Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BBear%5D) 4 [Grizzly Fate](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D) 1 [Sol Ring](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 1 [Pit Trap](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPit%5D+%5BTrap%5D) 1 [Constant Mists](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConstant%5D+%5BMists%5D) 1 [Caltrops](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaltrops%5D) 1 [Blanchwood Armor](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 1 [Tranquility](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquility%5D) 1 [Stampede](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampede%5D) 1 [Storm Seeker](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BSeeker%5D) 1 [Creeping Mold](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 1 [Bounty of the Hunt](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBounty%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Overrun](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Rare (15)
-
-1 [Gaea's Cradle](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 4 [Razorclaw Bear](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorclaw%5D+%5BBear%5D) 1 [Pale Bears](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPale%5D+%5BBears%5D) 3 [Bearscape](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearscape%5D) 1 [Insist](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsist%5D) 1 [Hurricane](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 1 [Defense Grid](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5BGrid%5D) 1 [Winter Orb](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D) 1 [Bind](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBind%5D) 1 [Might of Oaks](https://web.archive.org/web/20020516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-90 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20020516000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Striped+Bears)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Werebear)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stampede)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golden+Bear)
-
-a:35:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"33";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gaea's Cradle";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Balduvian Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grizzly Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Werebear";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Golden Bear";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Striped Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Razorclaw Bear";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spectral Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Pale Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"River Bear";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Grizzly Fate";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Bearscape";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sol Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Insist";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Rancor";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hurricane";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Defense Grid";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pit Trap";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Winter Orb";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Constant Mists";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Bind";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Tangle";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Caltrops";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blanchwood Armor";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Squall";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tranquility";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Stampede";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serrated Arrows";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Hush";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Might of Oaks";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Storm Seeker";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Creeping Mold";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bounty of the Hunt";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Overrun";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="grizzly_fate">
+<h2>Grizzly Fate</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D">Balduvian Bears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D">Grizzly Bears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D">Spectral Bears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D">Werebear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BBears%5D">Striped Bears</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsist%5D">Insist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D">Grizzly Fate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMight%5D">Wild Might</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D">Might of Oaks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D">Winter Orb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D">Rancor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearscape%5D">Bearscape</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHickory%5D+%5BWoodlot%5D">Hickory Woodlot</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="bear_necessities">
+<h2>Bear Necessities</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D">Balduvian Bears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D+%5BBear%5D">Forest Bear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D">Grizzly Bears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D">Spectral Bears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D">Werebear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BBears%5D">Striped Bears</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D">Grizzly Fate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D">Overrun</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAggressive%5D+%5BUrge%5D">Aggressive Urge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D">Rancor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavenwood%5D+%5BBattleground%5D">Havenwood Battleground</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlippery%5D+%5BKarst%5D">Slippery Karst</a></li>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="bearing_arms">
+<h2>Bearing Arms</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5BMate%5D">Shield Mate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPage%5D">Angelic Page</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D">Grizzly Bears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D">Werebear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D">Longbow Archer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D">Spectral Bears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BDruid%5D">Thelonite Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BBear%5D">River Bear</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D">Grizzly Fate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BLight%5D">Blinding Light</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasslands%5D">Grasslands</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="a_bears_life">
+<h2>A Bear's Life</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BSkyfolk%5D">Gaea's Skyfolk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D">Grizzly Bears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BDead%5D">Llanowar Dead</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BKnight%5D">Llanowar Knight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomadic%5D+%5BElf%5D">Nomadic Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D">Wild Mongrel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BBarbarian%5D">Yavimaya Barbarian</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D">Grizzly Fate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D">Crop Rotation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarnest%5D+%5BFellowship%5D">Earnest Fellowship</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D">Gemstone Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D">Reflecting Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberland%5D+%5BRuins%5D">Timberland Ruins</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D">Undiscovered Paradise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRith%5D+%5BGrove%5D">Rith's Grove</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromar%5D+%5BCavern%5D">Dromar's Cavern</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="the_bear_tribe">
+<h2>The Bear Tribe</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (90)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BBears%5D">Balduvian Bears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D">Grizzly Bears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D">Werebear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolden%5D+%5BBear%5D">Golden Bear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriped%5D+%5BBears%5D">Striped Bears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorclaw%5D+%5BBear%5D">Razorclaw Bear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D">Spectral Bears</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPale%5D+%5BBears%5D">Pale Bears</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BBear%5D">River Bear</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BFate%5D">Grizzly Fate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsist%5D">Insist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D">Hurricane</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D">Squall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquility%5D">Tranquility</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHush%5D">Hush</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D">Creeping Mold</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D">Overrun</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConstant%5D+%5BMists%5D">Constant Mists</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBind%5D">Bind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D">Tangle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStampede%5D">Stampede</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D">Might of Oaks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BSeeker%5D">Storm Seeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBounty%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D">Bounty of the Hunt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D">Sol Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5BGrid%5D">Defense Grid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPit%5D+%5BTrap%5D">Pit Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D">Winter Orb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaltrops%5D">Caltrops</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D">Serrated Arrows</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearscape%5D">Bearscape</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D">Rancor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D">Blanchwood Armor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (34)</h4>
+<ul>
+<li data-quantity="33"><span class="archive-deck-quantity">33</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D">Gaea's Cradle</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 *Jay may be reached at houseofcards@wizards.com.*

@@ -130,98 +130,54 @@ Thanks to his victory at [Grand Prix London](/en/articles/event-coverage/undated
 
 Looking at this deck, it is no wonder how it snagged first place last weekend at Grand Prix London. Starting turn two, the deck is almost guaranteed to be dropping at least one intimidating creature every turn. And with a nearly endless supply of energy for [Voltaic Brawler](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Brawler) and [Spontaneous Artist](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spontaneous+Artist), this deck is going to be hitting fast and hard before the opponent even knows what's hitting them. Even without *three* solid rares for the build ([Pia Nalaar](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar), [Bristling Hydra](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bristling+Hydra), and [Lathnu Hellion](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lathnu+Hellion)), this deck would be a hard force to counter, but all three made it an undefeated deck at GP London.
 
-#### Márcio Carvalho's Red-Green Energy
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-2 [Voltaic Brawler](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BBrawler%5D) 2 [Self-Assembler](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Assembler%5D) 2 [Spontaneous Artist](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpontaneous%5D+%5BArtist%5D) 2 [Servant of the Conduit](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 1 [Weldfast Monitor](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeldfast%5D+%5BMonitor%5D) 1 [Brazen Scourge](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BScourge%5D) 1 [Pia Nalaar](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=417697) 1 [Lathnu Hellion](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLathnu%5D+%5BHellion%5D) 1 [Thriving Grubs](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrubs%5D) 1 [Bristling Hydra](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBristling%5D+%5BHydra%5D) 1 [Peema Outrider](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 1 [Sage of Shaila's Claim](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BShaila%5D+%5BClaim%5D) 
-
-##### Sorcery (2)
-
-1 [Furious Reprisal](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BReprisal%5D) 1 [Hunt the Weak](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 
-
-##### Instant (6)
-
-2 [Built to Smash](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BSmash%5D) 1 [Chandra's Pyrohelix](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPyrohelix%5D) 1 [Fateful Showdown](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFateful%5D+%5BShowdown%5D) 1 [Welding Sparks](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BSparks%5D) 1 [Appetite for the Unnatural](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAppetite%5D+%5Bfor%5D+%5Bthe%5D+%5BUnnatural%5D) 
-
-##### Land (16)
-
-8 [Forest](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### Red (12)
-
-2 [Spontaneous Artist](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpontaneous%5D+%5BArtist%5D) 1 [Brazen Scourge](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BScourge%5D) 1 [Pia Nalaar](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=417697) 1 [Lathnu Hellion](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLathnu%5D+%5BHellion%5D) 1 [Thriving Grubs](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrubs%5D) 1 [Furious Reprisal](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BReprisal%5D) 2 [Built to Smash](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BSmash%5D) 1 [Chandra's Pyrohelix](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPyrohelix%5D) 1 [Fateful Showdown](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFateful%5D+%5BShowdown%5D) 1 [Welding Sparks](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BSparks%5D) 
-
-##### Green (7)
-
-2 [Servant of the Conduit](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 1 [Bristling Hydra](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBristling%5D+%5BHydra%5D) 1 [Peema Outrider](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 1 [Sage of Shaila's Claim](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BShaila%5D+%5BClaim%5D) 1 [Hunt the Weak](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 1 [Appetite for the Unnatural](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAppetite%5D+%5Bfor%5D+%5Bthe%5D+%5BUnnatural%5D) 
-
-##### Multi colored (2)
-
-2 [Voltaic Brawler](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BBrawler%5D) 
-
-##### Colorless (19)
-
-2 [Self-Assembler](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Assembler%5D) 1 [Weldfast Monitor](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeldfast%5D+%5BMonitor%5D) 8 [Forest](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-2 [Built to Smash](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BSmash%5D) 
-
-##### 2 (7)
-
-2 [Voltaic Brawler](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BBrawler%5D) 2 [Servant of the Conduit](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 1 [Thriving Grubs](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrubs%5D) 1 [Sage of Shaila's Claim](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BShaila%5D+%5BClaim%5D) 1 [Chandra's Pyrohelix](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPyrohelix%5D) 
-
-##### 3 (6)
-
-1 [Weldfast Monitor](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeldfast%5D+%5BMonitor%5D) 1 [Brazen Scourge](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BScourge%5D) 1 [Pia Nalaar](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=417697) 1 [Lathnu Hellion](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLathnu%5D+%5BHellion%5D) 1 [Welding Sparks](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BSparks%5D) 1 [Appetite for the Unnatural](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAppetite%5D+%5Bfor%5D+%5Bthe%5D+%5BUnnatural%5D) 
-
-##### 4 (7)
-
-2 [Spontaneous Artist](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpontaneous%5D+%5BArtist%5D) 1 [Bristling Hydra](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBristling%5D+%5BHydra%5D) 1 [Peema Outrider](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 1 [Furious Reprisal](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BReprisal%5D) 1 [Hunt the Weak](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 1 [Fateful Showdown](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFateful%5D+%5BShowdown%5D) 
-
-##### 5 (2)
-
-2 [Self-Assembler](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Assembler%5D) 
-
-24 Cards 
-
-##### Common (30)
-
-2 [Self-Assembler](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Assembler%5D) 2 [Spontaneous Artist](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpontaneous%5D+%5BArtist%5D) 1 [Weldfast Monitor](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeldfast%5D+%5BMonitor%5D) 1 [Thriving Grubs](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrubs%5D) 1 [Peema Outrider](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 1 [Sage of Shaila's Claim](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BShaila%5D+%5BClaim%5D) 1 [Hunt the Weak](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 2 [Built to Smash](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BSmash%5D) 1 [Chandra's Pyrohelix](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPyrohelix%5D) 1 [Welding Sparks](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BSparks%5D) 1 [Appetite for the Unnatural](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAppetite%5D+%5Bfor%5D+%5Bthe%5D+%5BUnnatural%5D) 8 [Forest](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (6)
-
-2 [Voltaic Brawler](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BBrawler%5D) 2 [Servant of the Conduit](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 1 [Brazen Scourge](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BScourge%5D) 1 [Furious Reprisal](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BReprisal%5D) 
-
-##### Rare (4)
-
-1 [Pia Nalaar](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=417697) 1 [Lathnu Hellion](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLathnu%5D+%5BHellion%5D) 1 [Bristling Hydra](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBristling%5D+%5BHydra%5D) 1 [Fateful Showdown](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFateful%5D+%5BShowdown%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voltaic+Brawler)
-
-[Deal Another Hand](https://web.archive.org/web/20161012000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Self-Assembler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Appetite+for+the+Unnatural)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Built+to+Smash)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fateful+Showdown)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Voltaic Brawler";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Self-Assembler";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Spontaneous Artist";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Servant of the Conduit";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Weldfast Monitor";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Brazen Scourge";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Pia Nalaar";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lathnu Hellion";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thriving Grubs";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Bristling Hydra";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Peema Outrider";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Sage of Shaila's Claim";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Furious Reprisal";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunt the Weak";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Built to Smash";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Chandra's Pyrohelix";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Fateful Showdown";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Welding Sparks";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Appetite for the Unnatural";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="mrcio_carvalhos_red-green_energy">
+<h2>Márcio Carvalho's Red-Green Energy</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BBrawler%5D">Voltaic Brawler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Assembler%5D">Self-Assembler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpontaneous%5D+%5BArtist%5D">Spontaneous Artist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D">Servant of the Conduit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeldfast%5D+%5BMonitor%5D">Weldfast Monitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BScourge%5D">Brazen Scourge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=417697">Pia Nalaar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLathnu%5D+%5BHellion%5D">Lathnu Hellion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrubs%5D">Thriving Grubs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBristling%5D+%5BHydra%5D">Bristling Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D">Peema Outrider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BShaila%5D+%5BClaim%5D">Sage of Shaila's Claim</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BReprisal%5D">Furious Reprisal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D">Hunt the Weak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BSmash%5D">Built to Smash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPyrohelix%5D">Chandra's Pyrohelix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFateful%5D+%5BShowdown%5D">Fateful Showdown</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWelding%5D+%5BSparks%5D">Welding Sparks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAppetite%5D+%5Bfor%5D+%5Bthe%5D+%5BUnnatural%5D">Appetite for the Unnatural</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

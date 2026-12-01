@@ -115,107 +115,60 @@ I would attack with all my Allies into bad matchups, just to get a couple of poi
 
 It seems to me that Angelic Captain, an Ally that encourages attacking, would fit pretty well into a deck like this.
 
-#### O Captain, Angelic Captain!
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-3 [Kabira Evangel](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 4 [Angelic Captain](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BCaptain%5D) 3 [Avian Changeling](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvian%5D+%5BChangeling%5D) 3 [Makindi Shieldmate](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BShieldmate%5D) 3 [Zada, Hedron Grinder](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada,%5D+%5BHedron%5D+%5BGrinder%5D) 2 [Kazandu Blademaster](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 4 [Kazuul Warlord](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BWarlord%5D) 2 [Murasa Pyromancer](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurasa%5D+%5BPyromancer%5D) 
-
-##### Sorcery (3)
-
-3 [Chandra's Ignition](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BIgnition%5D) 
-
-##### Instant (6)
-
-3 [Join the Ranks](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoin%5D+%5Bthe%5D+%5BRanks%5D) 3 [Titan's Strength](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 
-
-##### Artifact (3)
-
-3 [Cauldron of Souls](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCauldron%5D+%5Bof%5D+%5BSouls%5D) 
-
-##### Land (24)
-
-2 [Cavern of Souls](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 2 [Sejiri Steppe](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D) 4 [Temple of Triumph](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 3 [Boros Garrison](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 3 [Winding Canyons](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinding%5D+%5BCanyons%5D) 5 [Mountain](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Plains](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (14)
-
-3 [Kabira Evangel](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 3 [Avian Changeling](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvian%5D+%5BChangeling%5D) 3 [Makindi Shieldmate](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BShieldmate%5D) 3 [Join the Ranks](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoin%5D+%5Bthe%5D+%5BRanks%5D) 2 [Kazandu Blademaster](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 
-
-##### Red (15)
-
-3 [Zada, Hedron Grinder](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada,%5D+%5BHedron%5D+%5BGrinder%5D) 4 [Kazuul Warlord](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BWarlord%5D) 2 [Murasa Pyromancer](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurasa%5D+%5BPyromancer%5D) 3 [Chandra's Ignition](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BIgnition%5D) 3 [Titan's Strength](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 
-
-##### Multi colored (4)
-
-4 [Angelic Captain](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BCaptain%5D) 
-
-##### Colorless (27)
-
-3 [Cauldron of Souls](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCauldron%5D+%5Bof%5D+%5BSouls%5D) 2 [Cavern of Souls](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 2 [Sejiri Steppe](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D) 4 [Temple of Triumph](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 3 [Boros Garrison](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 3 [Winding Canyons](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinding%5D+%5BCanyons%5D) 5 [Mountain](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Plains](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Titan's Strength](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 
-
-##### 2 (2)
-
-2 [Kazandu Blademaster](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 
-
-##### 3 (9)
-
-3 [Kabira Evangel](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 3 [Avian Changeling](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvian%5D+%5BChangeling%5D) 3 [Makindi Shieldmate](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BShieldmate%5D) 
-
-##### 4 (6)
-
-3 [Join the Ranks](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoin%5D+%5Bthe%5D+%5BRanks%5D) 3 [Zada, Hedron Grinder](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada,%5D+%5BHedron%5D+%5BGrinder%5D) 
-
-##### 5 (14)
-
-4 [Angelic Captain](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BCaptain%5D) 4 [Kazuul Warlord](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BWarlord%5D) 3 [Chandra's Ignition](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BIgnition%5D) 3 [Cauldron of Souls](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCauldron%5D+%5Bof%5D+%5BSouls%5D) 
-
-##### 6 (2)
-
-2 [Murasa Pyromancer](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurasa%5D+%5BPyromancer%5D) 
-
-36 Cards 
-
-##### Common (27)
-
-3 [Avian Changeling](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvian%5D+%5BChangeling%5D) 3 [Makindi Shieldmate](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BShieldmate%5D) 3 [Join the Ranks](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoin%5D+%5Bthe%5D+%5BRanks%5D) 3 [Titan's Strength](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 2 [Sejiri Steppe](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D) 3 [Boros Garrison](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 5 [Mountain](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Plains](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (4)
-
-2 [Kazandu Blademaster](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 2 [Murasa Pyromancer](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurasa%5D+%5BPyromancer%5D) 
-
-##### Rare (29)
-
-3 [Kabira Evangel](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 4 [Angelic Captain](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BCaptain%5D) 3 [Zada, Hedron Grinder](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada,%5D+%5BHedron%5D+%5BGrinder%5D) 4 [Kazuul Warlord](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BWarlord%5D) 3 [Chandra's Ignition](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BIgnition%5D) 3 [Cauldron of Souls](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCauldron%5D+%5Bof%5D+%5BSouls%5D) 2 [Cavern of Souls](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 4 [Temple of Triumph](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 3 [Winding Canyons](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinding%5D+%5BCanyons%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kabira+Evangel)
-
-[Deal Another Hand](https://web.archive.org/web/20150915000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Titan%27s+Strength)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Titan%27s+Strength)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cauldron+of+Souls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kazandu+Blademaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sejiri+Steppe)
+<section class="archive-deck" data-deck id="o_captain_angelic_captain">
+<h2>O Captain, Angelic Captain!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D">Kabira Evangel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BCaptain%5D">Angelic Captain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvian%5D+%5BChangeling%5D">Avian Changeling</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BShieldmate%5D">Makindi Shieldmate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada,%5D+%5BHedron%5D+%5BGrinder%5D">Zada, Hedron Grinder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D">Kazandu Blademaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BWarlord%5D">Kazuul Warlord</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurasa%5D+%5BPyromancer%5D">Murasa Pyromancer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BIgnition%5D">Chandra's Ignition</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoin%5D+%5Bthe%5D+%5BRanks%5D">Join the Ranks</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D">Titan's Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCauldron%5D+%5Bof%5D+%5BSouls%5D">Cauldron of Souls</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D">Cavern of Souls</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D">Sejiri Steppe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D">Temple of Triumph</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D">Boros Garrison</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinding%5D+%5BCanyons%5D">Winding Canyons</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![](http://media.wizards.com/2015/bfz_8asdifk2Sk2cs/en_v0mRZCG8JG.png)
 

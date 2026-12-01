@@ -93,100 +93,79 @@ Both cards are easy to cast; [Grindstone](https://web.archive.org/web/2015030200
 
 The combo can be disrupted by removing [Painter's Servant](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painter%27s+Servant) with [Grindstone](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grindstone)'s activation on the stack. To prevent this, Painter makes all spells blue. [Swords to Plowshares](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) and [Lightning Bolt](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) are blue and therefore can be countered. Of course, those evil blue counterspells can be countered as well, at any time, for the low, low price of one red mana.
 
-#### Jack Kitchen's Painter SCG Premier IQ—Baltimore
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150302000000/http://magic.wizards.com/en/decklist/deck-list-2eac320f831ebf6ce792a073218dcea9?n=Jack%20Kitchen%27s%20Painter%20SCG%20Premier%20IQ%E2%80%94Baltimore)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Painter's Servant](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Painter]+[Servant]) 4 [Imperial Recruiter](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Recruiter]) 3 [Goblin Welder](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 2 [Simian Spirit Guide](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Spirit]+[Guide]) 1 [Magus of the Moon](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magus]+[of]+[the]+[Moon]) 1 [Jaya Ballard, Task Mage](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jaya]+[Ballard,]+[Task]+[Mage]) 1 [Phyrexian Revoker](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Revoker]) 
-
-##### Instant (9)
-
-4 [Pyroblast](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 3 [Red Elemental Blast](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 2 [Enlightened Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 
-
-##### Artifact (13)
-
-1 [Great Furnace](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Great]+[Furnace]) 4 [Grindstone](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grindstone]) 3 [Lotus Petal](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 2 [Ensnaring Bridge](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]) 2 [Sensei's Divining Top](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 1 [Engineered Explosives](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Explosives]) 
-
-##### Enchantment (4)
-
-4 [Blood Moon](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 
-
-##### Land (18)
-
-4 [Ancient Tomb](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Tomb]) 4 [Mountain](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [City of Traitors](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[City]+[of]+[Traitors]) 3 [Bloodstained Mire](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 2 [Plateau](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plateau]) 2 [Wooded Foothills](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Red Elemental Blast](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 1 [Enlightened Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 1 [Ensnaring Bridge](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]) 1 [Thorn of Amethyst](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thorn]+[of]+[Amethyst]) 2 [Koth of the Hammer](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Koth]+[of]+[the]+[Hammer]) 1 [Sphere of Law](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphere]+[of]+[Law]) 1 [Trinisphère](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trinisph%C3%A8re]) 1 [Tormod's Crypt](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 1 [Rest in Peace](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 1 [Ethersworn Canonist](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethersworn]+[Canonist]) 4 [Firebolt](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firebolt]) 
-
-##### White (6)
-
-3 [Enlightened Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 1 [Sphere of Law](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphere]+[of]+[Law]) 1 [Rest in Peace](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 1 [Ethersworn Canonist](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethersworn]+[Canonist]) 
-
-##### Red (29)
-
-4 [Imperial Recruiter](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Recruiter]) 3 [Goblin Welder](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 2 [Simian Spirit Guide](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Spirit]+[Guide]) 1 [Magus of the Moon](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magus]+[of]+[the]+[Moon]) 1 [Jaya Ballard, Task Mage](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jaya]+[Ballard,]+[Task]+[Mage]) 4 [Pyroblast](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 4 [Red Elemental Blast](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 4 [Blood Moon](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 2 [Koth of the Hammer](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Koth]+[of]+[the]+[Hammer]) 4 [Firebolt](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firebolt]) 
-
-##### Colorless (40)
-
-4 [Painter's Servant](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Painter]+[Servant]) 4 [Ancient Tomb](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Tomb]) 4 [Mountain](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [City of Traitors](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[City]+[of]+[Traitors]) 3 [Bloodstained Mire](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 2 [Plateau](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plateau]) 2 [Wooded Foothills](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 1 [Great Furnace](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Great]+[Furnace]) 1 [Phyrexian Revoker](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Revoker]) 4 [Grindstone](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grindstone]) 3 [Lotus Petal](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 3 [Ensnaring Bridge](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]) 2 [Sensei's Divining Top](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 1 [Engineered Explosives](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Explosives]) 1 [Thorn of Amethyst](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thorn]+[of]+[Amethyst]) 1 [Trinisphère](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trinisph%C3%A8re]) 1 [Tormod's Crypt](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 
-
-75 Cards 
-
-##### 1 (24)
-
-3 [Goblin Welder](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 4 [Pyroblast](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 4 [Red Elemental Blast](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 3 [Enlightened Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 4 [Grindstone](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grindstone]) 2 [Sensei's Divining Top](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 4 [Firebolt](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firebolt]) 
-
-##### 2 (8)
-
-4 [Painter's Servant](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Painter]+[Servant]) 1 [Phyrexian Revoker](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Revoker]) 1 [Thorn of Amethyst](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thorn]+[of]+[Amethyst]) 1 [Rest in Peace](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 1 [Ethersworn Canonist](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethersworn]+[Canonist]) 
-
-##### 3 (16)
-
-4 [Imperial Recruiter](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Recruiter]) 2 [Simian Spirit Guide](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Spirit]+[Guide]) 1 [Magus of the Moon](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magus]+[of]+[the]+[Moon]) 1 [Jaya Ballard, Task Mage](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jaya]+[Ballard,]+[Task]+[Mage]) 4 [Blood Moon](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 3 [Ensnaring Bridge](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]) 1 [Trinisphère](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trinisph%C3%A8re]) 
-
-##### 4 (3)
-
-2 [Koth of the Hammer](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Koth]+[of]+[the]+[Hammer]) 1 [Sphere of Law](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphere]+[of]+[Law]) 
-
-51 Cards 
-
-##### Common (15)
-
-4 [Mountain](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Great Furnace](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Great]+[Furnace]) 2 [Simian Spirit Guide](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Spirit]+[Guide]) 4 [Pyroblast](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]) 4 [Firebolt](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firebolt]) 
-
-##### Uncommon (16)
-
-4 [Ancient Tomb](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Tomb]) 4 [Red Elemental Blast](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 3 [Enlightened Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 3 [Lotus Petal](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 1 [Sphere of Law](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphere]+[of]+[Law]) 1 [Tormod's Crypt](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 
-
-##### Rare (36)
-
-4 [Painter's Servant](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Painter]+[Servant]) 3 [City of Traitors](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[City]+[of]+[Traitors]) 3 [Bloodstained Mire](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 2 [Plateau](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plateau]) 2 [Wooded Foothills](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Imperial Recruiter](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Recruiter]) 3 [Goblin Welder](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]) 1 [Magus of the Moon](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magus]+[of]+[the]+[Moon]) 1 [Jaya Ballard, Task Mage](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jaya]+[Ballard,]+[Task]+[Mage]) 1 [Phyrexian Revoker](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Revoker]) 4 [Blood Moon](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 3 [Ensnaring Bridge](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]) 1 [Engineered Explosives](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Explosives]) 1 [Thorn of Amethyst](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thorn]+[of]+[Amethyst]) 1 [Trinisphère](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trinisph%C3%A8re]) 1 [Rest in Peace](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 1 [Ethersworn Canonist](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethersworn]+[Canonist]) 
-
-##### Mythic (8)
-
-4 [Grindstone](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grindstone]) 2 [Sensei's Divining Top](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 2 [Koth of the Hammer](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Koth]+[of]+[the]+[Hammer]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Painter%27s+Servant) 
-
-[Deal Another Hand](https://web.archive.org/web/20150302000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Revoker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Painter%27s+Servant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simian+Spirit+Guide)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imperial+Recruiter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Tomb)
+<section class="archive-deck" data-deck id="jack_kitchens_painter_scg_premier_iqbaltimore">
+<h2>Jack Kitchen's Painter SCG Premier IQ—Baltimore</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Painter]+[Servant]">Painter's Servant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imperial]+[Recruiter]">Imperial Recruiter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Welder]">Goblin Welder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Spirit]+[Guide]">Simian Spirit Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magus]+[of]+[the]+[Moon]">Magus of the Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jaya]+[Ballard,]+[Task]+[Mage]">Jaya Ballard, Task Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Revoker]">Phyrexian Revoker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroblast]">Pyroblast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]">Red Elemental Blast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]">Enlightened Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Great]+[Furnace]">Great Furnace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grindstone]">Grindstone</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]">Lotus Petal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]">Ensnaring Bridge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]">Sensei's Divining Top</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Explosives]">Engineered Explosives</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]">Blood Moon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Tomb]">Ancient Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[City]+[of]+[Traitors]">City of Traitors</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]">Bloodstained Mire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plateau]">Plateau</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]">Red Elemental Blast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]">Enlightened Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]">Ensnaring Bridge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thorn]+[of]+[Amethyst]">Thorn of Amethyst</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Koth]+[of]+[the]+[Hammer]">Koth of the Hammer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphere]+[of]+[Law]">Sphere of Law</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trinisph%C3%A8re]">Trinisphère</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]">Tormod's Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]">Rest in Peace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethersworn]+[Canonist]">Ethersworn Canonist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firebolt]">Firebolt</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

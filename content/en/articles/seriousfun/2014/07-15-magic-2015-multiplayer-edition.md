@@ -141,105 +141,53 @@ The reason I include it on the multiplayer list of cards is the deterrence effec
 
 I don't think you'll want to run this Specter-themed deck without adding a few wrinkles to surprise your opponents, but it shows just how strong [Waste Not](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waste+Not) can be when multiple opponents are discarding cards on a regular basis. Now, if you can just catch someone running a looter…
 
-#### Make Waste
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Indulgent Tormentor](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndulgent%5D+%5BTormentor%5D) 4 [Hypnotic Specter](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSpecter%5D) 3 [Needle Specter](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpecter%5D) 4 [Locust Miser](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLocust%5D+%5BMiser%5D) 4 [Hollow Specter](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 
-
-##### Sorcery (2)
-
-2 [In Garruk's Wake](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIn%5D+%5BGarruk%5D+%5BWake%5D) 
-
-##### Instant (11)
-
-4 [Dark Ritual](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Hero's Downfall](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 2 [Crypt Incursion](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D) 1 [Fated Return](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BReturn%5D) 
-
-##### Enchantment (4)
-
-4 [Waste Not](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaste%5D+%5BNot%5D) 
-
-##### Land (24)
-
-24 [Swamp](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (36)
-
-4 [Indulgent Tormentor](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndulgent%5D+%5BTormentor%5D) 4 [Waste Not](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaste%5D+%5BNot%5D) 4 [Dark Ritual](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 2 [In Garruk's Wake](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIn%5D+%5BGarruk%5D+%5BWake%5D) 4 [Hypnotic Specter](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSpecter%5D) 3 [Needle Specter](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpecter%5D) 4 [Locust Miser](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLocust%5D+%5BMiser%5D) 4 [Hollow Specter](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 4 [Hero's Downfall](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 2 [Crypt Incursion](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D) 1 [Fated Return](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BReturn%5D) 
-
-##### Colorless (24)
-
-24 [Swamp](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Dark Ritual](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 
-
-##### 2 (4)
-
-4 [Waste Not](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaste%5D+%5BNot%5D) 
-
-##### 3 (17)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSpecter%5D) 3 [Needle Specter](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpecter%5D) 4 [Hollow Specter](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 4 [Hero's Downfall](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 2 [Crypt Incursion](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D) 
-
-##### 4 (4)
-
-4 [Locust Miser](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLocust%5D+%5BMiser%5D) 
-
-##### 5 (4)
-
-4 [Indulgent Tormentor](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndulgent%5D+%5BTormentor%5D) 
-
-##### 7 (1)
-
-1 [Fated Return](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BReturn%5D) 
-
-##### 9 (2)
-
-2 [In Garruk's Wake](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIn%5D+%5BGarruk%5D+%5BWake%5D) 
-
-36 Cards 
-
-##### Common (26)
-
-24 [Swamp](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Crypt Incursion](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D) 
-
-##### Uncommon (12)
-
-4 [Indulgent Tormentor](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndulgent%5D+%5BTormentor%5D) 4 [Locust Miser](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLocust%5D+%5BMiser%5D) 4 [Hero's Downfall](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Rare (22)
-
-4 [Waste Not](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaste%5D+%5BNot%5D) 4 [Dark Ritual](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 2 [In Garruk's Wake](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIn%5D+%5BGarruk%5D+%5BWake%5D) 4 [Hypnotic Specter](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSpecter%5D) 3 [Needle Specter](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpecter%5D) 4 [Hollow Specter](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Fated Return](https://web.archive.org/web/20140715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BReturn%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20140715000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crypt+Incursion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hypnotic+Specter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Indulgent+Tormentor)
-
-a:12:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Indulgent Tormentor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Waste Not";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"In Garruk's Wake";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hypnotic Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Needle Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Locust Miser";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hollow Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hero's Downfall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crypt Incursion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fated Return";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="make_waste">
+<h2>Make Waste</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndulgent%5D+%5BTormentor%5D">Indulgent Tormentor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSpecter%5D">Hypnotic Specter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpecter%5D">Needle Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLocust%5D+%5BMiser%5D">Locust Miser</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D">Hollow Specter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIn%5D+%5BGarruk%5D+%5BWake%5D">In Garruk's Wake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BIncursion%5D">Crypt Incursion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BReturn%5D">Fated Return</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaste%5D+%5BNot%5D">Waste Not</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Bruce Richard
 

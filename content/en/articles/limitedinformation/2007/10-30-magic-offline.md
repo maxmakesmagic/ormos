@@ -98,145 +98,124 @@ render_recovery:
 
 In retrospect, I think this is a really fun pool. It doesn't bring with it the difficult choices that I hoped to bring to the table. There is no real clash between colours or tribes. But there are difficult deck building decisions to be made and for that, this brings a lot of spice. I am getting ahead of myself, though. Here is the pool we have to work with today:
 
-#### Lorwyn Sealed Deck Pool
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Liliana Vess](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 
-
-##### Creature (44)
-
-1 [Cenn's Heir](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BHeir%5D) 1 [Dawnfluke](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnfluke%5D) 1 [Judge of Currents](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5Bof%5D+%5BCurrents%5D) 1 [Kithkin Greatheart](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BGreatheart%5D) 1 [Goldmeadow Harrier](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BHarrier%5D) 1 [Oaken Brawler](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOaken%5D+%5BBrawler%5D) 1 [Wellgabber Apothecary](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellgabber%5D+%5BApothecary%5D) 1 [Wispmare](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWispmare%5D) 1 [Benthicore](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenthicore%5D) 1 [Faerie Harbinger](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BHarbinger%5D) 1 [Paperfin Rascal](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 2 [Pestermite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 2 [Ringskipper](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRingskipper%5D) 1 [Sentinels of Glen Elendra](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinels%5D+%5Bof%5D+%5BGlen%5D+%5BElendra%5D) 2 [Black Poplar Shaman](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BPoplar%5D+%5BShaman%5D) 2 [Dreamspoiler Witches](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamspoiler%5D+%5BWitches%5D) 1 [Mournwhelk](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMournwhelk%5D) 1 [Nath's Buffoon](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNath%5D+%5BBuffoon%5D) 2 [Nectar Faerie](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNectar%5D+%5BFaerie%5D) 1 [Scarred Vinebreeder](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarred%5D+%5BVinebreeder%5D) 1 [Warren Pilferers](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BPilferers%5D) 1 [Faultgrinder](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaultgrinder%5D) 1 [Goatnapper](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoatnapper%5D) 1 [Ingot Chewer](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIngot%5D+%5BChewer%5D) 1 [Soulbright Flamekin](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 1 [Stinkdrinker Daredevil](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkdrinker%5D+%5BDaredevil%5D) 1 [Battlewand Oak](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewand%5D+%5BOak%5D) 2 [Elvish Eulogist](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BEulogist%5D) 1 [Guardian of Cloverdell](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BCloverdell%5D) 1 [Imperious Perfect](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 1 [Jagged-Scar Archers](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged-Scar%5D+%5BArchers%5D) 1 [Lys Alana Huntmaster](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLys%5D+%5BAlana%5D+%5BHuntmaster%5D) 1 [Nath's Elite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNath%5D+%5BElite%5D) 2 [Oakgnarl Warrior](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOakgnarl%5D+%5BWarrior%5D) 2 [Treefolk Harbinger](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreefolk%5D+%5BHarbinger%5D) 1 [Gaddock Teeg](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 
-
-##### Sorcery (7)
-
-1 [Aquitect's Will](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquitect%5D+%5BWill%5D) 1 [Fathom Trawl](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 1 [Boggart Birth Rite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BBirth%5D+%5BRite%5D) 1 [Consuming Bonfire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BBonfire%5D) 1 [Giant's Ire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BIre%5D) 2 [Hurly-Burly](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurly-Burly%5D) 
-
-##### Instant (3)
-
-1 [Neck Snap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeck%5D+%5BSnap%5D) 1 [Broken Ambitions](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 1 [Lash Out](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 
-
-##### Artifact (3)
-
-1 [Herbal Poultice](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerbal%5D+%5BPoultice%5D) 1 [Runed Stalactite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BStalactite%5D) 1 [Springleaf Drum](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 
-
-##### Enchantment (7)
-
-1 [Soaring Hope](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BHope%5D) 1 [Captivating Glance](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BGlance%5D) 1 [Forced Fruition](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForced%5D+%5BFruition%5D) 1 [Glimmerdust Nap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmerdust%5D+%5BNap%5D) 1 [Zephyr Net](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephyr%5D+%5BNet%5D) 2 [Rebellion of the Flamekin](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebellion%5D+%5Bof%5D+%5Bthe%5D+%5BFlamekin%5D) 
-
-##### Land (5)
-
-1 [Secluded Glen](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D) 3 [Shimmering Grotto](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 1 [Vivid Meadow](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 
-
-##### Tribal instant (4)
-
-1 [Crib Swap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 1 [Peppersmoke](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 1 [Tarfire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 1 [Rootgrapple](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootgrapple%5D) 
-
-##### Other (1)
-
-1 AEthersnipe 
-
-75 Cards 
-
-##### White (11)
-
-1 [Cenn's Heir](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BHeir%5D) 1 [Crib Swap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 1 [Dawnfluke](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnfluke%5D) 1 [Judge of Currents](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5Bof%5D+%5BCurrents%5D) 1 [Kithkin Greatheart](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BGreatheart%5D) 1 [Goldmeadow Harrier](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BHarrier%5D) 1 [Neck Snap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeck%5D+%5BSnap%5D) 1 [Oaken Brawler](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOaken%5D+%5BBrawler%5D) 1 [Soaring Hope](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BHope%5D) 1 [Wellgabber Apothecary](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellgabber%5D+%5BApothecary%5D) 1 [Wispmare](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWispmare%5D) 
-
-##### Blue (15)
-
-1 [Aquitect's Will](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquitect%5D+%5BWill%5D) 1 [Benthicore](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenthicore%5D) 1 [Broken Ambitions](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 1 [Captivating Glance](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BGlance%5D) 1 [Faerie Harbinger](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BHarbinger%5D) 1 [Fathom Trawl](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 1 [Forced Fruition](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForced%5D+%5BFruition%5D) 1 [Glimmerdust Nap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmerdust%5D+%5BNap%5D) 1 [Paperfin Rascal](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 2 [Pestermite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 2 [Ringskipper](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRingskipper%5D) 1 [Sentinels of Glen Elendra](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinels%5D+%5Bof%5D+%5BGlen%5D+%5BElendra%5D) 1 [Zephyr Net](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephyr%5D+%5BNet%5D) 
-
-##### Black (13)
-
-2 [Black Poplar Shaman](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BPoplar%5D+%5BShaman%5D) 1 [Boggart Birth Rite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BBirth%5D+%5BRite%5D) 2 [Dreamspoiler Witches](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamspoiler%5D+%5BWitches%5D) 1 [Liliana Vess](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 1 [Mournwhelk](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMournwhelk%5D) 1 [Nath's Buffoon](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNath%5D+%5BBuffoon%5D) 2 [Nectar Faerie](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNectar%5D+%5BFaerie%5D) 1 [Peppersmoke](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 1 [Scarred Vinebreeder](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarred%5D+%5BVinebreeder%5D) 1 [Warren Pilferers](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BPilferers%5D) 
-
-##### Red (13)
-
-1 [Consuming Bonfire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BBonfire%5D) 1 [Faultgrinder](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaultgrinder%5D) 1 [Giant's Ire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BIre%5D) 1 [Goatnapper](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoatnapper%5D) 2 [Hurly-Burly](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurly-Burly%5D) 1 [Ingot Chewer](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIngot%5D+%5BChewer%5D) 1 [Lash Out](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 2 [Rebellion of the Flamekin](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebellion%5D+%5Bof%5D+%5Bthe%5D+%5BFlamekin%5D) 1 [Soulbright Flamekin](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 1 [Stinkdrinker Daredevil](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkdrinker%5D+%5BDaredevil%5D) 1 [Tarfire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-##### Green (13)
-
-1 [Battlewand Oak](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewand%5D+%5BOak%5D) 2 [Elvish Eulogist](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BEulogist%5D) 1 [Guardian of Cloverdell](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BCloverdell%5D) 1 [Imperious Perfect](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 1 [Jagged-Scar Archers](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged-Scar%5D+%5BArchers%5D) 1 [Lys Alana Huntmaster](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLys%5D+%5BAlana%5D+%5BHuntmaster%5D) 1 [Nath's Elite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNath%5D+%5BElite%5D) 2 [Oakgnarl Warrior](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOakgnarl%5D+%5BWarrior%5D) 1 [Rootgrapple](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootgrapple%5D) 2 [Treefolk Harbinger](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreefolk%5D+%5BHarbinger%5D) 
-
-##### Multi colored (1)
-
-1 [Gaddock Teeg](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 
-
-##### Colorless (9)
-
-1 AEthersnipe 1 [Herbal Poultice](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerbal%5D+%5BPoultice%5D) 1 [Runed Stalactite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BStalactite%5D) 1 [Springleaf Drum](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 1 [Secluded Glen](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D) 3 [Shimmering Grotto](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 1 [Vivid Meadow](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 
-
-75 Cards 
-
-##### 1 (12)
-
-1 [Goldmeadow Harrier](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BHarrier%5D) 1 [Aquitect's Will](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquitect%5D+%5BWill%5D) 1 [Broken Ambitions](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 1 [Boggart Birth Rite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BBirth%5D+%5BRite%5D) 1 [Peppersmoke](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 1 [Tarfire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 2 [Elvish Eulogist](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BEulogist%5D) 2 [Treefolk Harbinger](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreefolk%5D+%5BHarbinger%5D) 1 [Runed Stalactite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BStalactite%5D) 1 [Springleaf Drum](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 
-
-##### 2 (15)
-
-1 [Cenn's Heir](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BHeir%5D) 1 [Judge of Currents](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5Bof%5D+%5BCurrents%5D) 1 [Kithkin Greatheart](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BGreatheart%5D) 2 [Ringskipper](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRingskipper%5D) 1 [Zephyr Net](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephyr%5D+%5BNet%5D) 1 [Nath's Buffoon](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNath%5D+%5BBuffoon%5D) 2 [Nectar Faerie](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNectar%5D+%5BFaerie%5D) 1 [Scarred Vinebreeder](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarred%5D+%5BVinebreeder%5D) 2 [Hurly-Burly](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurly-Burly%5D) 1 [Lash Out](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 1 [Soulbright Flamekin](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 1 [Gaddock Teeg](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 
-
-##### 3 (14)
-
-1 [Crib Swap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 1 [Wispmare](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWispmare%5D) 1 [Captivating Glance](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BGlance%5D) 1 [Glimmerdust Nap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmerdust%5D+%5BNap%5D) 1 [Paperfin Rascal](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 2 [Pestermite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 2 [Black Poplar Shaman](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BPoplar%5D+%5BShaman%5D) 1 [Goatnapper](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoatnapper%5D) 1 [Stinkdrinker Daredevil](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkdrinker%5D+%5BDaredevil%5D) 1 [Battlewand Oak](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewand%5D+%5BOak%5D) 1 [Imperious Perfect](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 1 [Jagged-Scar Archers](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged-Scar%5D+%5BArchers%5D) 
-
-##### 4 (11)
-
-1 [Dawnfluke](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnfluke%5D) 1 [Neck Snap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeck%5D+%5BSnap%5D) 1 [Oaken Brawler](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOaken%5D+%5BBrawler%5D) 1 [Faerie Harbinger](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BHarbinger%5D) 1 [Sentinels of Glen Elendra](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinels%5D+%5Bof%5D+%5BGlen%5D+%5BElendra%5D) 2 [Dreamspoiler Witches](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamspoiler%5D+%5BWitches%5D) 1 [Giant's Ire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BIre%5D) 2 [Rebellion of the Flamekin](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebellion%5D+%5Bof%5D+%5Bthe%5D+%5BFlamekin%5D) 1 [Lys Alana Huntmaster](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLys%5D+%5BAlana%5D+%5BHuntmaster%5D) 
-
-##### 5 (9)
-
-1 [Soaring Hope](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BHope%5D) 1 [Wellgabber Apothecary](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellgabber%5D+%5BApothecary%5D) 1 [Fathom Trawl](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 1 [Liliana Vess](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 1 [Warren Pilferers](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BPilferers%5D) 1 [Consuming Bonfire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BBonfire%5D) 1 [Ingot Chewer](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIngot%5D+%5BChewer%5D) 1 [Nath's Elite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNath%5D+%5BElite%5D) 1 [Rootgrapple](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootgrapple%5D) 
-
-##### 6 (1)
-
-1 [Forced Fruition](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForced%5D+%5BFruition%5D) 
-
-##### 7 (6)
-
-1 [Benthicore](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenthicore%5D) 1 [Mournwhelk](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMournwhelk%5D) 1 [Faultgrinder](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaultgrinder%5D) 1 [Guardian of Cloverdell](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BCloverdell%5D) 2 [Oakgnarl Warrior](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOakgnarl%5D+%5BWarrior%5D) 
-
-68 Cards 
-
-##### Common (52)
-
-1 [Cenn's Heir](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BHeir%5D) 1 [Dawnfluke](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnfluke%5D) 1 [Judge of Currents](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5Bof%5D+%5BCurrents%5D) 1 [Kithkin Greatheart](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BGreatheart%5D) 1 [Goldmeadow Harrier](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BHarrier%5D) 1 [Neck Snap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeck%5D+%5BSnap%5D) 1 [Oaken Brawler](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOaken%5D+%5BBrawler%5D) 1 [Soaring Hope](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BHope%5D) 1 [Wellgabber Apothecary](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellgabber%5D+%5BApothecary%5D) 1 [Wispmare](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWispmare%5D) 1 AEthersnipe 1 [Aquitect's Will](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquitect%5D+%5BWill%5D) 1 [Broken Ambitions](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 1 [Glimmerdust Nap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmerdust%5D+%5BNap%5D) 1 [Paperfin Rascal](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 2 [Pestermite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 2 [Ringskipper](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRingskipper%5D) 1 [Sentinels of Glen Elendra](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinels%5D+%5Bof%5D+%5BGlen%5D+%5BElendra%5D) 1 [Zephyr Net](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephyr%5D+%5BNet%5D) 2 [Black Poplar Shaman](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BPoplar%5D+%5BShaman%5D) 1 [Boggart Birth Rite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BBirth%5D+%5BRite%5D) 2 [Dreamspoiler Witches](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamspoiler%5D+%5BWitches%5D) 1 [Mournwhelk](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMournwhelk%5D) 1 [Nath's Buffoon](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNath%5D+%5BBuffoon%5D) 1 [Peppersmoke](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 1 [Scarred Vinebreeder](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarred%5D+%5BVinebreeder%5D) 1 [Warren Pilferers](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BPilferers%5D) 1 [Consuming Bonfire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BBonfire%5D) 1 [Faultgrinder](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaultgrinder%5D) 1 [Giant's Ire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BIre%5D) 2 [Hurly-Burly](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurly-Burly%5D) 1 [Ingot Chewer](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIngot%5D+%5BChewer%5D) 1 [Lash Out](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 1 [Soulbright Flamekin](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 1 [Stinkdrinker Daredevil](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkdrinker%5D+%5BDaredevil%5D) 1 [Tarfire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 1 [Battlewand Oak](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewand%5D+%5BOak%5D) 2 [Elvish Eulogist](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BEulogist%5D) 1 [Lys Alana Huntmaster](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLys%5D+%5BAlana%5D+%5BHuntmaster%5D) 1 [Nath's Elite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNath%5D+%5BElite%5D) 2 [Oakgnarl Warrior](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOakgnarl%5D+%5BWarrior%5D) 1 [Rootgrapple](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootgrapple%5D) 1 [Herbal Poultice](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerbal%5D+%5BPoultice%5D) 1 [Runed Stalactite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BStalactite%5D) 1 [Springleaf Drum](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 
-
-##### Uncommon (18)
-
-1 [Crib Swap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 1 [Benthicore](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenthicore%5D) 1 [Captivating Glance](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BGlance%5D) 1 [Faerie Harbinger](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BHarbinger%5D) 2 [Nectar Faerie](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNectar%5D+%5BFaerie%5D) 1 [Goatnapper](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoatnapper%5D) 2 [Rebellion of the Flamekin](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebellion%5D+%5Bof%5D+%5Bthe%5D+%5BFlamekin%5D) 1 [Guardian of Cloverdell](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BCloverdell%5D) 1 [Imperious Perfect](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 1 [Jagged-Scar Archers](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged-Scar%5D+%5BArchers%5D) 2 [Treefolk Harbinger](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreefolk%5D+%5BHarbinger%5D) 3 [Shimmering Grotto](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 1 [Vivid Meadow](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 
-
-##### Rare (4)
-
-1 [Fathom Trawl](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 1 [Forced Fruition](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForced%5D+%5BFruition%5D) 1 [Gaddock Teeg](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D) 1 [Secluded Glen](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D) 
-
-##### Mythic (1)
-
-1 [Liliana Vess](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cenn%27s+Heir)
-
-[Deal Another Hand](https://web.archive.org/web/20071030000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lash+Out)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kithkin+Greatheart)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treefolk+Harbinger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wellgabber+Apothecary)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nath%27s+Buffoon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scarred+Vinebreeder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Guardian+of+Cloverdell)
-
-a:63:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Cenn's Heir";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Crib Swap";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dawnfluke";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Judge of Currents";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kithkin Greatheart";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goldmeadow Harrier";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Neck Snap";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Oaken Brawler";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Soaring Hope";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Wellgabber Apothecary";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Wispmare";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aquitect's Will";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Benthicore";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Broken Ambitions";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Captivating Glance";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Faerie Harbinger";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fathom Trawl";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Forced Fruition";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Glimmerdust Nap";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Paperfin Rascal";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Pestermite";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ringskipper";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Sentinels of Glen Elendra";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Zephyr Net";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Black Poplar Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Boggart Birth Rite";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Dreamspoiler Witches";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Liliana Vess";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mournwhelk";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nath's Buffoon";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Nectar Faerie";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Peppersmoke";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Scarred Vinebreeder";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Warren Pilferers";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Consuming Bonfire";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Faultgrinder";s:22:"field\_card\_image\_front";a:0:{}}}i:37;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Giant's Ire";s:22:"field\_card\_image\_front";a:0:{}}}i:38;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Goatnapper";s:22:"field\_card\_image\_front";a:0:{}}}i:39;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hurly-Burly";s:22:"field\_card\_image\_front";a:0:{}}}i:40;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ingot Chewer";s:22:"field\_card\_image\_front";a:0:{}}}i:41;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Lash Out";s:22:"field\_card\_image\_front";a:0:{}}}i:42;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Rebellion of the Flamekin";s:22:"field\_card\_image\_front";a:0:{}}}i:43;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Soulbright Flamekin";s:22:"field\_card\_image\_front";a:0:{}}}i:44;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Stinkdrinker Daredevil";s:22:"field\_card\_image\_front";a:0:{}}}i:45;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Tarfire";s:22:"field\_card\_image\_front";a:0:{}}}i:46;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Battlewand Oak";s:22:"field\_card\_image\_front";a:0:{}}}i:47;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Elvish Eulogist";s:22:"field\_card\_image\_front";a:0:{}}}i:48;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Guardian of Cloverdell";s:22:"field\_card\_image\_front";a:0:{}}}i:49;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Imperious Perfect";s:22:"field\_card\_image\_front";a:0:{}}}i:50;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Jagged-Scar Archers";s:22:"field\_card\_image\_front";a:0:{}}}i:51;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Lys Alana Huntmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:52;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nath's Elite";s:22:"field\_card\_image\_front";a:0:{}}}i:53;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Oakgnarl Warrior";s:22:"field\_card\_image\_front";a:0:{}}}i:54;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Rootgrapple";s:22:"field\_card\_image\_front";a:0:{}}}i:55;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Treefolk Harbinger";s:22:"field\_card\_image\_front";a:0:{}}}i:56;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gaddock Teeg";s:22:"field\_card\_image\_front";a:0:{}}}i:57;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Herbal Poultice";s:22:"field\_card\_image\_front";a:0:{}}}i:58;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Runed Stalactite";s:22:"field\_card\_image\_front";a:0:{}}}i:59;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Springleaf Drum";s:22:"field\_card\_image\_front";a:0:{}}}i:60;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Secluded Glen";s:22:"field\_card\_image\_front";a:0:{}}}i:61;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shimmering Grotto";s:22:"field\_card\_image\_front";a:0:{}}}i:62;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vivid Meadow";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="lorwyn_sealed_deck_pool">
+<h2>Lorwyn Sealed Deck Pool</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (75)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D">Liliana Vess</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (44)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BHeir%5D">Cenn's Heir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnfluke%5D">Dawnfluke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5Bof%5D+%5BCurrents%5D">Judge of Currents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BGreatheart%5D">Kithkin Greatheart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BHarrier%5D">Goldmeadow Harrier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOaken%5D+%5BBrawler%5D">Oaken Brawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellgabber%5D+%5BApothecary%5D">Wellgabber Apothecary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWispmare%5D">Wispmare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenthicore%5D">Benthicore</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BHarbinger%5D">Faerie Harbinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D">Paperfin Rascal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D">Pestermite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRingskipper%5D">Ringskipper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinels%5D+%5Bof%5D+%5BGlen%5D+%5BElendra%5D">Sentinels of Glen Elendra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BPoplar%5D+%5BShaman%5D">Black Poplar Shaman</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamspoiler%5D+%5BWitches%5D">Dreamspoiler Witches</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMournwhelk%5D">Mournwhelk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNath%5D+%5BBuffoon%5D">Nath's Buffoon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNectar%5D+%5BFaerie%5D">Nectar Faerie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarred%5D+%5BVinebreeder%5D">Scarred Vinebreeder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BPilferers%5D">Warren Pilferers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaultgrinder%5D">Faultgrinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoatnapper%5D">Goatnapper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIngot%5D+%5BChewer%5D">Ingot Chewer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D">Soulbright Flamekin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkdrinker%5D+%5BDaredevil%5D">Stinkdrinker Daredevil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewand%5D+%5BOak%5D">Battlewand Oak</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BEulogist%5D">Elvish Eulogist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BCloverdell%5D">Guardian of Cloverdell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D">Imperious Perfect</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged-Scar%5D+%5BArchers%5D">Jagged-Scar Archers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLys%5D+%5BAlana%5D+%5BHuntmaster%5D">Lys Alana Huntmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNath%5D+%5BElite%5D">Nath's Elite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOakgnarl%5D+%5BWarrior%5D">Oakgnarl Warrior</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreefolk%5D+%5BHarbinger%5D">Treefolk Harbinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaddock%5D+%5BTeeg%5D">Gaddock Teeg</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquitect%5D+%5BWill%5D">Aquitect's Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D">Fathom Trawl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BBirth%5D+%5BRite%5D">Boggart Birth Rite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BBonfire%5D">Consuming Bonfire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BIre%5D">Giant's Ire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurly-Burly%5D">Hurly-Burly</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeck%5D+%5BSnap%5D">Neck Snap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D">Broken Ambitions</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D">Lash Out</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerbal%5D+%5BPoultice%5D">Herbal Poultice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BStalactite%5D">Runed Stalactite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D">Springleaf Drum</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BHope%5D">Soaring Hope</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BGlance%5D">Captivating Glance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForced%5D+%5BFruition%5D">Forced Fruition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmerdust%5D+%5BNap%5D">Glimmerdust Nap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephyr%5D+%5BNet%5D">Zephyr Net</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebellion%5D+%5Bof%5D+%5Bthe%5D+%5BFlamekin%5D">Rebellion of the Flamekin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D">Secluded Glen</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D">Shimmering Grotto</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D">Vivid Meadow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D">Crib Swap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D">Peppersmoke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D">Tarfire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootgrapple%5D">Rootgrapple</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=AEthersnipe">AEthersnipe</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Initial Steps
 
@@ -340,133 +319,81 @@ It should be noted in the photo of the final deck that I've curved almost every 
 
 ![](https://i.ormos.uk/07/d7/07d72b5fda207581a76f876886497b765b5828dbafbcdb972d8772758d0bd7cb.jpg)
 
-#### Final Deck
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Liliana Vess](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 
-
-##### Creature (12)
-
-1 [Benthicore](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenthicore%5D) 1 [Black Poplar Shaman](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BPoplar%5D+%5BShaman%5D) 2 [Dreamspoiler Witches](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamspoiler%5D+%5BWitches%5D) 1 [Faerie Harbinger](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BHarbinger%5D) 1 [Imperious Perfect](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 1 [Mournwhelk](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMournwhelk%5D) 1 [Paperfin Rascal](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 2 [Pestermite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 1 [Sentinels of Glen Elendra](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinels%5D+%5Bof%5D+%5BGlen%5D+%5BElendra%5D) 1 [Warren Pilferers](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BPilferers%5D) 
-
-##### Sorcery (1)
-
-1 [Fathom Trawl](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 
-
-##### Instant (3)
-
-1 [Broken Ambitions](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 1 [Lash Out](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 1 [Neck Snap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeck%5D+%5BSnap%5D) 
-
-##### Enchantment (1)
-
-1 [Glimmerdust Nap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmerdust%5D+%5BNap%5D) 
-
-##### Land (18)
-
-7 [Island](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Secluded Glen](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D) 3 [Shimmering Grotto](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 6 [Swamp](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Vivid Meadow](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 
-
-##### Other (1)
-
-1 Aethersnipe 
-
-##### Tribal instant (3)
-
-1 [Crib Swap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 1 [Peppersmoke](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 1 [Tarfire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-40 Cards 
-
-##### White (2)
-
-1 [Crib Swap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 1 [Neck Snap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeck%5D+%5BSnap%5D) 
-
-##### Blue (9)
-
-1 [Benthicore](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenthicore%5D) 1 [Faerie Harbinger](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BHarbinger%5D) 1 [Paperfin Rascal](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 2 [Pestermite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 1 [Sentinels of Glen Elendra](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinels%5D+%5Bof%5D+%5BGlen%5D+%5BElendra%5D) 1 [Broken Ambitions](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 1 [Fathom Trawl](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 1 [Glimmerdust Nap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmerdust%5D+%5BNap%5D) 
-
-##### Black (7)
-
-1 [Black Poplar Shaman](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BPoplar%5D+%5BShaman%5D) 2 [Dreamspoiler Witches](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamspoiler%5D+%5BWitches%5D) 1 [Mournwhelk](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMournwhelk%5D) 1 [Warren Pilferers](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BPilferers%5D) 1 [Liliana Vess](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 1 [Peppersmoke](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 
-
-##### Red (2)
-
-1 [Lash Out](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 1 [Tarfire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-##### Green (1)
-
-1 [Imperious Perfect](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 
-
-##### Colorless (19)
-
-7 [Island](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Secluded Glen](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D) 3 [Shimmering Grotto](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 6 [Swamp](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Vivid Meadow](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 1 Aethersnipe 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Broken Ambitions](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 1 [Peppersmoke](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 1 [Tarfire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-##### 2 (1)
-
-1 [Lash Out](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 
-
-##### 3 (7)
-
-1 [Black Poplar Shaman](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BPoplar%5D+%5BShaman%5D) 1 [Imperious Perfect](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 1 [Paperfin Rascal](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 2 [Pestermite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 1 [Crib Swap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 1 [Glimmerdust Nap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmerdust%5D+%5BNap%5D) 
-
-##### 4 (5)
-
-2 [Dreamspoiler Witches](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamspoiler%5D+%5BWitches%5D) 1 [Faerie Harbinger](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BHarbinger%5D) 1 [Sentinels of Glen Elendra](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinels%5D+%5Bof%5D+%5BGlen%5D+%5BElendra%5D) 1 [Neck Snap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeck%5D+%5BSnap%5D) 
-
-##### 5 (3)
-
-1 [Warren Pilferers](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BPilferers%5D) 1 [Fathom Trawl](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 1 [Liliana Vess](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 
-
-##### 7 (2)
-
-1 [Benthicore](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenthicore%5D) 1 [Mournwhelk](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMournwhelk%5D) 
-
-21 Cards 
-
-##### Common (29)
-
-7 [Island](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Swamp](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Aethersnipe 1 [Black Poplar Shaman](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BPoplar%5D+%5BShaman%5D) 2 [Dreamspoiler Witches](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamspoiler%5D+%5BWitches%5D) 1 [Mournwhelk](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMournwhelk%5D) 1 [Paperfin Rascal](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 2 [Pestermite](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 1 [Sentinels of Glen Elendra](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinels%5D+%5Bof%5D+%5BGlen%5D+%5BElendra%5D) 1 [Warren Pilferers](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BPilferers%5D) 1 [Broken Ambitions](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 1 [Glimmerdust Nap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmerdust%5D+%5BNap%5D) 1 [Lash Out](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 1 [Neck Snap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeck%5D+%5BSnap%5D) 1 [Peppersmoke](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 1 [Tarfire](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-##### Uncommon (8)
-
-3 [Shimmering Grotto](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 1 [Vivid Meadow](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 1 [Benthicore](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenthicore%5D) 1 [Faerie Harbinger](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BHarbinger%5D) 1 [Imperious Perfect](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 1 [Crib Swap](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-##### Rare (2)
-
-1 [Secluded Glen](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D) 1 [Fathom Trawl](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 
-
-##### Mythic (1)
-
-1 [Liliana Vess](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20071030000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crib+Swap)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Broken+Ambitions)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secluded+Glen)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faerie+Harbinger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imperious+Perfect)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shimmering+Grotto)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Secluded Glen";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shimmering Grotto";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vivid Meadow";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Benthicore";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Black Poplar Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Dreamspoiler Witches";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Faerie Harbinger";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Imperious Perfect";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mournwhelk";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Paperfin Rascal";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Pestermite";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Sentinels of Glen Elendra";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Warren Pilferers";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Broken Ambitions";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Crib Swap";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fathom Trawl";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Glimmerdust Nap";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Lash Out";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Liliana Vess";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Neck Snap";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Peppersmoke";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Tarfire";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="final_deck">
+<h2>Final Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D">Liliana Vess</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenthicore%5D">Benthicore</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BPoplar%5D+%5BShaman%5D">Black Poplar Shaman</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamspoiler%5D+%5BWitches%5D">Dreamspoiler Witches</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BHarbinger%5D">Faerie Harbinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D">Imperious Perfect</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMournwhelk%5D">Mournwhelk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D">Paperfin Rascal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D">Pestermite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinels%5D+%5Bof%5D+%5BGlen%5D+%5BElendra%5D">Sentinels of Glen Elendra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BPilferers%5D">Warren Pilferers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D">Fathom Trawl</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D">Broken Ambitions</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D">Lash Out</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeck%5D+%5BSnap%5D">Neck Snap</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmerdust%5D+%5BNap%5D">Glimmerdust Nap</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D">Secluded Glen</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D">Shimmering Grotto</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D">Vivid Meadow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethersnipe">Aethersnipe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D">Crib Swap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D">Peppersmoke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D">Tarfire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Sideboarding options
 

@@ -248,125 +248,86 @@ Once at the highest levels of competition, players need to maximize their chance
 
 How will the draft master from days of yore perform in the draft portion of Day 2 at Pro Tour *Magic 2015*? Stay tuned to continuing coverage to find out! 
 
-#### Neil Reeves's Day 2 Draft – Pro Tour Magic 2015
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Gargoyle Sentinel](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BSentinel%5D) 2 [Will-Forged Golem](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 1 [Borderland Marauder](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMarauder%5D) 1 [Goblin Kaboomist](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKaboomist%5D) 1 [Kird Chieftain](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BChieftain%5D) 1 [Krenko's Enforcer](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BEnforcer%5D) 1 [Miner's Bane](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiner%5D+%5BBane%5D) 1 [Scrapyard Mongrel](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapyard%5D+%5BMongrel%5D) 1 [Carnivorous Moss-Beast](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnivorous%5D+%5BMoss-Beast%5D) 2 [Elvish Mystic](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 1 [Living Totem](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BTotem%5D) 1 [Runeclaw Bear](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuneclaw%5D+%5BBear%5D) 1 [Satyr Wayfinder](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 
-
-##### Sorcery (2)
-
-1 [Feral Incarnation](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BIncarnation%5D) 1 [Hunt the Weak](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 
-
-##### Instant (4)
-
-1 [Crowd's Favor](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrowd%5D+%5BFavor%5D) 1 [Heat Ray](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeat%5D+%5BRay%5D) 2 [Lightning Strike](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 
-
-##### Enchantment (2)
-
-2 [Inferno Fist](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BFist%5D) 
-
-##### Land (17)
-
-9 [Forest](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### Sideboard (19)
-
-1 [Crowd's Favor](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrowd%5D+%5BFavor%5D) 1 [Marked by Honor](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarked%5D+%5Bby%5D+%5BHonor%5D) 1 [Solemn Offering](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BOffering%5D) 1 [Tireless Missionaries](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTireless%5D+%5BMissionaries%5D) 1 [Encrust](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D) 1 [Glacial Crasher](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BCrasher%5D) 1 [Research Assistant](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5BAssistant%5D) 1 [Accursed Spirit](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccursed%5D+%5BSpirit%5D) 2 [Rogue's Gloves](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BGloves%5D) 1 [Staff of the Wild Magus](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D+%5BMagus%5D) 1 [Blastfire Bolt](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlastfire%5D+%5BBolt%5D) 1 [Clear a Path](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClear%5D+%5Ba%5D+%5BPath%5D) 1 [Lava Axe](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 1 [Wall of Fire](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFire%5D) 2 [Naturalize](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 1 [Plummet](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlummet%5D) 1 [Verdant Haven](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BHaven%5D) 
-
-##### White (3)
-
-1 [Marked by Honor](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarked%5D+%5Bby%5D+%5BHonor%5D) 1 [Solemn Offering](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BOffering%5D) 1 [Tireless Missionaries](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTireless%5D+%5BMissionaries%5D) 
-
-##### Blue (3)
-
-1 [Encrust](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D) 1 [Glacial Crasher](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BCrasher%5D) 1 [Research Assistant](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5BAssistant%5D) 
-
-##### Black (1)
-
-1 [Accursed Spirit](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccursed%5D+%5BSpirit%5D) 
-
-##### Red (17)
-
-1 [Borderland Marauder](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMarauder%5D) 2 [Crowd's Favor](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrowd%5D+%5BFavor%5D) 1 [Goblin Kaboomist](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKaboomist%5D) 1 [Heat Ray](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeat%5D+%5BRay%5D) 2 [Inferno Fist](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BFist%5D) 1 [Kird Chieftain](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BChieftain%5D) 1 [Krenko's Enforcer](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BEnforcer%5D) 2 [Lightning Strike](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Miner's Bane](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiner%5D+%5BBane%5D) 1 [Scrapyard Mongrel](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapyard%5D+%5BMongrel%5D) 1 [Blastfire Bolt](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlastfire%5D+%5BBolt%5D) 1 [Clear a Path](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClear%5D+%5Ba%5D+%5BPath%5D) 1 [Lava Axe](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 1 [Wall of Fire](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Green (12)
-
-1 [Carnivorous Moss-Beast](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnivorous%5D+%5BMoss-Beast%5D) 2 [Elvish Mystic](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 1 [Feral Incarnation](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BIncarnation%5D) 1 [Hunt the Weak](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 1 [Living Totem](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BTotem%5D) 1 [Runeclaw Bear](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuneclaw%5D+%5BBear%5D) 1 [Satyr Wayfinder](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 2 [Naturalize](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 1 [Plummet](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlummet%5D) 1 [Verdant Haven](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BHaven%5D) 
-
-##### Colorless (23)
-
-1 [Gargoyle Sentinel](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BSentinel%5D) 2 [Will-Forged Golem](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 9 [Forest](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Rogue's Gloves](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BGloves%5D) 1 [Staff of the Wild Magus](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D+%5BMagus%5D) 
-
-59 Cards 
-
-##### 1 (6)
-
-2 [Crowd's Favor](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrowd%5D+%5BFavor%5D) 1 [Heat Ray](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeat%5D+%5BRay%5D) 2 [Elvish Mystic](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 1 [Clear a Path](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClear%5D+%5Ba%5D+%5BPath%5D) 
-
-##### 2 (14)
-
-1 [Borderland Marauder](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMarauder%5D) 1 [Goblin Kaboomist](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKaboomist%5D) 2 [Inferno Fist](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BFist%5D) 2 [Lightning Strike](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Runeclaw Bear](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuneclaw%5D+%5BBear%5D) 1 [Satyr Wayfinder](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 1 [Research Assistant](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5BAssistant%5D) 2 [Rogue's Gloves](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BGloves%5D) 2 [Naturalize](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 1 [Plummet](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlummet%5D) 
-
-##### 3 (7)
-
-1 [Gargoyle Sentinel](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BSentinel%5D) 1 [Krenko's Enforcer](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BEnforcer%5D) 1 [Solemn Offering](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BOffering%5D) 1 [Encrust](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D) 1 [Staff of the Wild Magus](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D+%5BMagus%5D) 1 [Wall of Fire](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFire%5D) 1 [Verdant Haven](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BHaven%5D) 
-
-##### 4 (6)
-
-1 [Kird Chieftain](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BChieftain%5D) 1 [Scrapyard Mongrel](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapyard%5D+%5BMongrel%5D) 1 [Hunt the Weak](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 1 [Living Totem](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BTotem%5D) 1 [Marked by Honor](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarked%5D+%5Bby%5D+%5BHonor%5D) 1 [Accursed Spirit](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccursed%5D+%5BSpirit%5D) 
-
-##### 5 (2)
-
-1 [Tireless Missionaries](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTireless%5D+%5BMissionaries%5D) 1 [Lava Axe](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 
-
-##### 6 (6)
-
-2 [Will-Forged Golem](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 1 [Miner's Bane](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiner%5D+%5BBane%5D) 1 [Carnivorous Moss-Beast](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnivorous%5D+%5BMoss-Beast%5D) 1 [Glacial Crasher](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BCrasher%5D) 1 [Blastfire Bolt](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlastfire%5D+%5BBolt%5D) 
-
-##### 9 (1)
-
-1 [Feral Incarnation](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BIncarnation%5D) 
-
-42 Cards 
-
-##### Common (51)
-
-2 [Will-Forged Golem](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 1 [Borderland Marauder](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMarauder%5D) 2 [Crowd's Favor](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrowd%5D+%5BFavor%5D) 1 [Heat Ray](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeat%5D+%5BRay%5D) 2 [Inferno Fist](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BFist%5D) 1 [Krenko's Enforcer](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BEnforcer%5D) 2 [Lightning Strike](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Miner's Bane](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiner%5D+%5BBane%5D) 1 [Scrapyard Mongrel](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapyard%5D+%5BMongrel%5D) 1 [Carnivorous Moss-Beast](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnivorous%5D+%5BMoss-Beast%5D) 2 [Elvish Mystic](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 1 [Hunt the Weak](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 1 [Living Totem](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BTotem%5D) 1 [Runeclaw Bear](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuneclaw%5D+%5BBear%5D) 1 [Satyr Wayfinder](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 9 [Forest](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Marked by Honor](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarked%5D+%5Bby%5D+%5BHonor%5D) 1 [Tireless Missionaries](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTireless%5D+%5BMissionaries%5D) 1 [Encrust](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D) 1 [Glacial Crasher](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BCrasher%5D) 1 [Research Assistant](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5BAssistant%5D) 1 [Accursed Spirit](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccursed%5D+%5BSpirit%5D) 1 [Blastfire Bolt](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlastfire%5D+%5BBolt%5D) 1 [Clear a Path](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClear%5D+%5Ba%5D+%5BPath%5D) 1 [Lava Axe](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 1 [Wall of Fire](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFire%5D) 2 [Naturalize](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 1 [Plummet](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlummet%5D) 1 [Verdant Haven](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BHaven%5D) 
-
-##### Uncommon (7)
-
-1 [Gargoyle Sentinel](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BSentinel%5D) 1 [Kird Chieftain](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BChieftain%5D) 1 [Feral Incarnation](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BIncarnation%5D) 1 [Solemn Offering](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BOffering%5D) 2 [Rogue's Gloves](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BGloves%5D) 1 [Staff of the Wild Magus](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D+%5BMagus%5D) 
-
-##### Rare (1)
-
-1 [Goblin Kaboomist](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKaboomist%5D) 
-
-59 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gargoyle+Sentinel)
-
-[Deal Another Hand](https://web.archive.org/web/20140802000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Carnivorous+Moss-Beast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Will-Forged+Golem)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Will-Forged+Golem)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunt+the+Weak)
-
-a:37:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gargoyle Sentinel";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Will-Forged Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Borderland Marauder";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Crowd's Favor";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Goblin Kaboomist";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Heat Ray";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Inferno Fist";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kird Chieftain";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Krenko's Enforcer";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lightning Strike";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Miner's Bane";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scrapyard Mongrel";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Carnivorous Moss-Beast";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Elvish Mystic";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Feral Incarnation";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunt the Weak";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Living Totem";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Runeclaw Bear";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Satyr Wayfinder";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Marked by Honor";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Solemn Offering";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Tireless Missionaries";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Encrust";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Glacial Crasher";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Research Assistant";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Accursed Spirit";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rogue's Gloves";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Staff of the Wild Magus";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blastfire Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Clear a Path";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Lava Axe";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wall of Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Plummet";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Verdant Haven";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="neil_reevess_day__draft__pro_tour_magic_">
+<h2>Neil Reeves's Day 2 Draft – Pro Tour Magic 2015</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BSentinel%5D">Gargoyle Sentinel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D">Will-Forged Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMarauder%5D">Borderland Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKaboomist%5D">Goblin Kaboomist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BChieftain%5D">Kird Chieftain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BEnforcer%5D">Krenko's Enforcer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiner%5D+%5BBane%5D">Miner's Bane</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapyard%5D+%5BMongrel%5D">Scrapyard Mongrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnivorous%5D+%5BMoss-Beast%5D">Carnivorous Moss-Beast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BTotem%5D">Living Totem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuneclaw%5D+%5BBear%5D">Runeclaw Bear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D">Satyr Wayfinder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BIncarnation%5D">Feral Incarnation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D">Hunt the Weak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrowd%5D+%5BFavor%5D">Crowd's Favor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeat%5D+%5BRay%5D">Heat Ray</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BFist%5D">Inferno Fist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (19)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrowd%5D+%5BFavor%5D">Crowd's Favor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarked%5D+%5Bby%5D+%5BHonor%5D">Marked by Honor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BOffering%5D">Solemn Offering</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTireless%5D+%5BMissionaries%5D">Tireless Missionaries</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D">Encrust</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BCrasher%5D">Glacial Crasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5BAssistant%5D">Research Assistant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccursed%5D+%5BSpirit%5D">Accursed Spirit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BGloves%5D">Rogue's Gloves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D+%5BMagus%5D">Staff of the Wild Magus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlastfire%5D+%5BBolt%5D">Blastfire Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClear%5D+%5Ba%5D+%5BPath%5D">Clear a Path</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D">Lava Axe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFire%5D">Wall of Fire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlummet%5D">Plummet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BHaven%5D">Verdant Haven</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

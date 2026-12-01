@@ -114,115 +114,64 @@ Abzan-Size Me
 
 Green and white are the two colors that generally get the best creatures, and certainly the most efficient ones. When you put them all together and mix it with a tad of black disruption, you end up with a deck that plays some gigantic threats quickly and forces your opponent to deal with them—and if they do, Abzan Ascendancy ensures all of your creatures spawn into more creatures. Check it out:
 
-#### Gavin Verhey's Oversized Abzan
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140902000000/http://magic.wizards.com/en/decklist/deck-list-57dd093a08394c9d60d7ed43df604977.txt?n=Gavin%20Verhey%27s%20Oversized%20Abzan)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Nissa, Worldwaker](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nissa,]+[Worldwaker]) 
-
-##### Creature (24)
-
-2 [Brimaz, King of Oreskos](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 4 [Courser of Kruphix](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 4 [Elvish Mystic](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 4 [Sylvan Caryatid](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Fleecemane Lion](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 2 [Heir of the Wilds](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heir]+[of]+[the]+[Wilds]) 4 [Anafenza, the Foremost](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[the]+[Foremost]) 
-
-##### Sorcery (2)
-
-2 [Thoughtseize](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Enchantment (4)
-
-4 [Abzan Ascendancy](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abzan]+[Ascendancy]) 
-
-##### Land (23)
-
-4 [Windswept Heath](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Temple of Silence](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 1 [Temple of Malady](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 4 [Mana Confluence](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 4 [Llanowar Wastes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 4 [Forest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-##### Other (4)
-
-4 Polukranos, World-Eater 
-
-60 Cards 
-
-##### White (2)
-
-2 [Brimaz, King of Oreskos](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 
-
-##### Black (2)
-
-2 [Thoughtseize](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Green (17)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 4 [Elvish Mystic](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 4 [Sylvan Caryatid](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 2 [Heir of the Wilds](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heir]+[of]+[the]+[Wilds]) 3 [Nissa, Worldwaker](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nissa,]+[Worldwaker]) 
-
-##### Multi colored (12)
-
-4 [Fleecemane Lion](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 4 [Anafenza, the Foremost](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[the]+[Foremost]) 4 [Abzan Ascendancy](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abzan]+[Ascendancy]) 
-
-##### Colorless (27)
-
-4 [Windswept Heath](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Temple of Silence](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 1 [Temple of Malady](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 4 [Mana Confluence](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 4 [Llanowar Wastes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 4 [Forest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 Polukranos, World-Eater 
-
-60 Cards 
-
-##### (4)
-
-4 Polukranos, World-Eater 
-
-##### 1 (6)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 2 [Thoughtseize](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### 2 (10)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Fleecemane Lion](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 2 [Heir of the Wilds](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heir]+[of]+[the]+[Wilds]) 
-
-##### 3 (14)
-
-2 [Brimaz, King of Oreskos](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 4 [Courser of Kruphix](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 4 [Anafenza, the Foremost](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[the]+[Foremost]) 4 [Abzan Ascendancy](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abzan]+[Ascendancy]) 
-
-##### 5 (3)
-
-3 [Nissa, Worldwaker](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nissa,]+[Worldwaker]) 
-
-37 Cards 
-
-##### Common (14)
-
-4 [Forest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 Polukranos, World-Eater 4 [Elvish Mystic](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 
-
-##### Uncommon (2)
-
-2 [Heir of the Wilds](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heir]+[of]+[the]+[Wilds]) 
-
-##### Rare (35)
-
-4 [Windswept Heath](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Temple of Silence](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 1 [Temple of Malady](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 4 [Mana Confluence](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 4 [Llanowar Wastes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 4 [Courser of Kruphix](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 4 [Sylvan Caryatid](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Fleecemane Lion](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 2 [Thoughtseize](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Abzan Ascendancy](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abzan]+[Ascendancy]) 
-
-##### Mythic (9)
-
-2 [Brimaz, King of Oreskos](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 4 [Anafenza, the Foremost](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[the]+[Foremost]) 3 [Nissa, Worldwaker](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nissa,]+[Worldwaker]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath) 
-
-[Deal Another Hand](https://web.archive.org/web/20140902000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Silence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anafenza%2C+the+Foremost)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Wastes)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fleecemane+Lion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abzan+Ascendancy)
+<section class="archive-deck" data-deck id="gavin_verheys_oversized_abzan">
+<h2>Gavin Verhey's Oversized Abzan</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nissa,]+[Worldwaker]">Nissa, Worldwaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]">Brimaz, King of Oreskos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]">Fleecemane Lion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heir]+[of]+[the]+[Wilds]">Heir of the Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[the]+[Foremost]">Anafenza, the Foremost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abzan]+[Ascendancy]">Abzan Ascendancy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]">Temple of Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]">Temple of Malady</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]">Mana Confluence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]">Llanowar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Polukranos%2C+World-Eater">Polukranos, World-Eater</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck can deploy a ton of power quickly. This deck can kill surprisingly fast—don't blink or you might just miss it.
 
@@ -250,115 +199,65 @@ Abzan Ascendancy was built to work with Abzan's themes, and as previously mentio
 
 I would start by trying something like this:
 
-#### Gavin Verhey's Counterattack
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140902000000/http://magic.wizards.com/en/decklist/deck-list-ddcfc57c9caae70b6cb265eab397ec27.txt?n=Gavin%20Verhey%27s%20Counterattack)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-2 [Ajani Steadfast](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Steadfast]) 1 [Ajani, Mentor of Heroes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Mentor]+[of]+[Heroes]) 
-
-##### Creature (23)
-
-4 [Anafenza, the Foremost](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[the]+[Foremost]) 4 [Ainok Bond-Kin](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ainok]+[Bond-Kin]) 2 [Herald of Anafenza](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Herald]+[of]+[Anafenza]) 1 [Genesis Hydra](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Genesis]+[Hydra]) 4 [Sylvan Caryatid](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Fleecemane Lion](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 4 [Chronicler of Heroes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chronicler]+[of]+[Heroes]) 
-
-##### Sorcery (3)
-
-3 [Thoughtseize](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Instant (2)
-
-2 [Hero's Downfall](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### Enchantment (4)
-
-4 [Abzan Ascendancy](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abzan]+[Ascendancy]) 
-
-##### Land (25)
-
-4 [Windswept Heath](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Temple of Malady](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 4 [Llanowar Wastes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 4 [Temple of Silence](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 3 [Forest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 5 [Plains](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Mana Confluence](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Ainok Bond-Kin](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ainok]+[Bond-Kin]) 2 [Herald of Anafenza](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Herald]+[of]+[Anafenza]) 2 [Ajani Steadfast](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Steadfast]) 
-
-##### Black (5)
-
-3 [Thoughtseize](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Hero's Downfall](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### Green (5)
-
-1 [Genesis Hydra](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Genesis]+[Hydra]) 4 [Sylvan Caryatid](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 
-
-##### Multi colored (17)
-
-4 [Anafenza, the Foremost](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[the]+[Foremost]) 4 [Fleecemane Lion](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 4 [Chronicler of Heroes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chronicler]+[of]+[Heroes]) 4 [Abzan Ascendancy](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abzan]+[Ascendancy]) 1 [Ajani, Mentor of Heroes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Mentor]+[of]+[Heroes]) 
-
-##### Colorless (25)
-
-4 [Windswept Heath](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Temple of Malady](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 4 [Llanowar Wastes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 4 [Temple of Silence](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 3 [Forest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 5 [Plains](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Mana Confluence](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 
-
-60 Cards 
-
-##### 1 (5)
-
-2 [Herald of Anafenza](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Herald]+[of]+[Anafenza]) 3 [Thoughtseize](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### 2 (13)
-
-4 [Ainok Bond-Kin](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ainok]+[Bond-Kin]) 1 [Genesis Hydra](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Genesis]+[Hydra]) 4 [Sylvan Caryatid](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Fleecemane Lion](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 
-
-##### 3 (14)
-
-4 [Anafenza, the Foremost](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[the]+[Foremost]) 4 [Chronicler of Heroes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chronicler]+[of]+[Heroes]) 4 [Abzan Ascendancy](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abzan]+[Ascendancy]) 2 [Hero's Downfall](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### 4 (2)
-
-2 [Ajani Steadfast](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Steadfast]) 
-
-##### 5 (1)
-
-1 [Ajani, Mentor of Heroes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Mentor]+[of]+[Heroes]) 
-
-35 Cards 
-
-##### Common (12)
-
-3 [Forest](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 5 [Plains](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Ainok Bond-Kin](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ainok]+[Bond-Kin]) 
-
-##### Uncommon (4)
-
-4 [Chronicler of Heroes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chronicler]+[of]+[Heroes]) 
-
-##### Rare (37)
-
-4 [Windswept Heath](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Temple of Malady](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 4 [Llanowar Wastes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 4 [Temple of Silence](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 1 [Mana Confluence](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 2 [Herald of Anafenza](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Herald]+[of]+[Anafenza]) 1 [Genesis Hydra](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Genesis]+[Hydra]) 4 [Sylvan Caryatid](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Fleecemane Lion](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 3 [Thoughtseize](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Abzan Ascendancy](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abzan]+[Ascendancy]) 2 [Hero's Downfall](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### Mythic (7)
-
-4 [Anafenza, the Foremost](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[the]+[Foremost]) 2 [Ajani Steadfast](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Steadfast]) 1 [Ajani, Mentor of Heroes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Mentor]+[of]+[Heroes]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath) 
-
-[Deal Another Hand](https://web.archive.org/web/20140902000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anafenza%2C+the+Foremost)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ainok+Bond-Kin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Silence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani+Steadfast)
+<section class="archive-deck" data-deck id="gavin_verheys_counterattack">
+<h2>Gavin Verhey's Counterattack</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Steadfast]">Ajani Steadfast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Mentor]+[of]+[Heroes]">Ajani, Mentor of Heroes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anafenza,]+[the]+[Foremost]">Anafenza, the Foremost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ainok]+[Bond-Kin]">Ainok Bond-Kin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Herald]+[of]+[Anafenza]">Herald of Anafenza</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Genesis]+[Hydra]">Genesis Hydra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]">Fleecemane Lion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chronicler]+[of]+[Heroes]">Chronicler of Heroes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abzan]+[Ascendancy]">Abzan Ascendancy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]">Temple of Malady</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]">Llanowar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]">Temple of Silence</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]">Mana Confluence</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 With the +1/+1 counters-matters cards revealed so far, this is where I would start. Both Ajanis work well in this kind of deck, and [Chronicler of Heroes](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chronicler+of+Heroes) is a nice *Theros* plant.
 

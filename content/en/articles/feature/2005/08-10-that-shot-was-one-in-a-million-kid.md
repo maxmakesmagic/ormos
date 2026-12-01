@@ -137,101 +137,63 @@ Ok… how about burning your opponent to death?
 
 Yeah? Ok… good deal. Hold on to your hats… here’s how I would go about it (you didn’t think I would be normal about it did ya’?).
 
-#### Irestorm
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (2)
-
-2 [Ideas Unbound](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdeas%5D+%5BUnbound%5D) 
-
-##### Instant (31)
-
-4 [Consuming Vortex](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 4 [Dampen Thought](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDampen%5D+%5BThought%5D) 4 [Glacial Ray](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 4 [Ire of Kaminari](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIre%5D+%5Bof%5D+%5BKaminari%5D) 4 [Murmurs from Beyond](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmurs%5D+%5Bfrom%5D+%5BBeyond%5D) 4 [Psychic Puppetry](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 4 [Reach Through Mists](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 3 [Twincast](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 
-
-##### Artifact (4)
-
-4 [Mesmeric Orb](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BOrb%5D) 
-
-##### Land (23)
-
-4 [City of Brass](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 14 [Island](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Twincast](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 2 [Mephidross Vampire](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMephidross%5D+%5BVampire%5D) 4 [Thoughtbind](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtbind%5D) 4 [Toils of Night and Day](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToils%5D+%5Bof%5D+%5BNight%5D+%5Band%5D+%5BDay%5D) 1 [Triskelion](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 2 [Unforge](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnforge%5D) 1 [Uyo, Silent Prophet](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 
-
-##### Blue (35)
-
-4 [Consuming Vortex](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 4 [Dampen Thought](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDampen%5D+%5BThought%5D) 2 [Ideas Unbound](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdeas%5D+%5BUnbound%5D) 4 [Murmurs from Beyond](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmurs%5D+%5Bfrom%5D+%5BBeyond%5D) 4 [Psychic Puppetry](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 4 [Reach Through Mists](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 4 [Twincast](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 4 [Thoughtbind](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtbind%5D) 4 [Toils of Night and Day](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToils%5D+%5Bof%5D+%5BNight%5D+%5Band%5D+%5BDay%5D) 1 [Uyo, Silent Prophet](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 
-
-##### Black (2)
-
-2 [Mephidross Vampire](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMephidross%5D+%5BVampire%5D) 
-
-##### Red (10)
-
-4 [Glacial Ray](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 4 [Ire of Kaminari](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIre%5D+%5Bof%5D+%5BKaminari%5D) 2 [Unforge](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnforge%5D) 
-
-##### Colorless (28)
-
-4 [City of Brass](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 14 [Island](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Mesmeric Orb](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BOrb%5D) 1 [Triskelion](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Reach Through Mists](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 
-
-##### 2 (26)
-
-4 [Consuming Vortex](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 4 [Dampen Thought](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDampen%5D+%5BThought%5D) 4 [Glacial Ray](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 2 [Ideas Unbound](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdeas%5D+%5BUnbound%5D) 4 [Mesmeric Orb](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BOrb%5D) 4 [Psychic Puppetry](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 4 [Twincast](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 
-
-##### 3 (14)
-
-4 [Murmurs from Beyond](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmurs%5D+%5Bfrom%5D+%5BBeyond%5D) 4 [Thoughtbind](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtbind%5D) 4 [Toils of Night and Day](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToils%5D+%5Bof%5D+%5BNight%5D+%5Band%5D+%5BDay%5D) 2 [Unforge](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnforge%5D) 
-
-##### 4 (4)
-
-4 [Ire of Kaminari](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIre%5D+%5Bof%5D+%5BKaminari%5D) 
-
-##### 6 (4)
-
-2 [Mephidross Vampire](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMephidross%5D+%5BVampire%5D) 1 [Triskelion](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 1 [Uyo, Silent Prophet](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 
-
-52 Cards 
-
-##### Common (59)
-
-14 [Island](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Consuming Vortex](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 4 [Dampen Thought](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDampen%5D+%5BThought%5D) 4 [Glacial Ray](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 2 [Ideas Unbound](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdeas%5D+%5BUnbound%5D) 4 [Ire of Kaminari](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIre%5D+%5Bof%5D+%5BKaminari%5D) 4 [Murmurs from Beyond](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmurs%5D+%5Bfrom%5D+%5BBeyond%5D) 4 [Psychic Puppetry](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D) 4 [Reach Through Mists](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 4 [Thoughtbind](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtbind%5D) 4 [Toils of Night and Day](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToils%5D+%5Bof%5D+%5BNight%5D+%5Band%5D+%5BDay%5D) 2 [Unforge](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnforge%5D) 
-
-##### Rare (16)
-
-4 [City of Brass](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Mesmeric Orb](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BOrb%5D) 4 [Twincast](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 2 [Mephidross Vampire](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMephidross%5D+%5BVampire%5D) 1 [Triskelion](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 1 [Uyo, Silent Prophet](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)
-
-[Deal Another Hand](https://web.archive.org/web/20050810000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mesmeric+Orb)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mesmeric+Orb)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twincast)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Consuming Vortex";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dampen Thought";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ideas Unbound";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ire of Kaminari";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mesmeric Orb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Murmurs from Beyond";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Psychic Puppetry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Reach Through Mists";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Twincast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mephidross Vampire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Thoughtbind";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Toils of Night and Day";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Triskelion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Unforge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Uyo, Silent Prophet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="irestorm">
+<h2>Irestorm</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdeas%5D+%5BUnbound%5D">Ideas Unbound</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (31)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D">Consuming Vortex</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDampen%5D+%5BThought%5D">Dampen Thought</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D">Glacial Ray</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIre%5D+%5Bof%5D+%5BKaminari%5D">Ire of Kaminari</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmurs%5D+%5Bfrom%5D+%5BBeyond%5D">Murmurs from Beyond</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BPuppetry%5D">Psychic Puppetry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D">Reach Through Mists</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D">Twincast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BOrb%5D">Mesmeric Orb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D">Twincast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMephidross%5D+%5BVampire%5D">Mephidross Vampire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtbind%5D">Thoughtbind</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToils%5D+%5Bof%5D+%5BNight%5D+%5Band%5D+%5BDay%5D">Toils of Night and Day</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D">Triskelion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnforge%5D">Unforge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D">Uyo, Silent Prophet</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 The premise of the deck is simple. Fill up your graveyard with Arcane spells and then aim an Ire of Kaminari at your opponent’s head. The Mesmeric Orbs speed up this strategy immensely, so you almost always want it to be your second-turn play. Usually you will play the tempo and/or control game from turns three through six. Consuming Vortex, Psychic Puppetry, and Glacial Ray do a nice job helping you with those functions. Vortexing their only relevant creature and tapping a land with a spliced on Psychic Puppetry during their upkeep is a fine play on turn three, and downright silly depending upon whether or not you already have Ire of Kaminari in hand and/or Mesmeric Orb in play. After all, this means they will replay their creature again, provided they do not miss a land drop, and you can still tap it next turn. Just hope it is not a Troll Ascetic. He is your worst enemy. Although, I have lived through one Troll assaulting me early on with this deck. It can be done. Two Trolls, now that’s another story.
 

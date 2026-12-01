@@ -166,117 +166,68 @@ My best piece of advice is simply to recognize that drawing the wrong number of 
 
 Let's take a look at an example sealed deck, with an eye toward its mana.
 
-#### Example Sealed Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Leaf Gilder](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaf%5D+%5BGilder%5D) 1 [Undercity Troll](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndercity%5D+%5BTroll%5D) 2 [Elvish Visionary](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 1 [Ghirapur Gearcrafter](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGearcrafter%5D) 1 [Boggart Brute](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BBrute%5D) 1 [Yeva's Forcemage](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYeva%5D+%5BForcemage%5D) 1 [Valeron Wardens](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValeron%5D+%5BWardens%5D) 1 [Orchard Spirit](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrchard%5D+%5BSpirit%5D) 1 [Chandra, Fire of Kaladesh](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFire%5D+%5Bof%5D+%5BKaladesh%5D) 1 [Blazing Hellhound](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BHellhound%5D) 1 [Llanowar Empath](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BEmpath%5D) 1 [Outland Colossus](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutland%5D+%5BColossus%5D) 1 [Prickleboar](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickleboar%5D) 1 [Rhox Maulers](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BMaulers%5D) 1 [Volcanic Rambler](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BRambler%5D) 
-
-##### Sorcery (3)
-
-1 [Lightning Javelin](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BJavelin%5D) 1 [Joraga Invocation](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BInvocation%5D) 1 [Wild Instincts](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BInstincts%5D) 
-
-##### Instant (3)
-
-1 [Fiery Impulse](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BImpulse%5D) 1 [Ravaging Blaze](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavaging%5D+%5BBlaze%5D) 1 [Cruel Revival](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BRevival%5D) 
-
-##### Artifact (1)
-
-1 [Meteorite](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeteorite%5D) 
-
-##### Land (17)
-
-1 [Llanowar Wastes](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 1 [Evolving Wilds](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Swamp](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Forest](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### Black (1)
-
-1 [Cruel Revival](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BRevival%5D) 
-
-##### Red (8)
-
-1 [Ghirapur Gearcrafter](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGearcrafter%5D) 1 [Boggart Brute](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BBrute%5D) 1 [Chandra, Fire of Kaladesh](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFire%5D+%5Bof%5D+%5BKaladesh%5D) 1 [Prickleboar](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickleboar%5D) 1 [Volcanic Rambler](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BRambler%5D) 1 [Fiery Impulse](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BImpulse%5D) 1 [Lightning Javelin](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BJavelin%5D) 1 [Ravaging Blaze](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavaging%5D+%5BBlaze%5D) 
-
-##### Green (12)
-
-1 [Leaf Gilder](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaf%5D+%5BGilder%5D) 1 [Undercity Troll](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndercity%5D+%5BTroll%5D) 2 [Elvish Visionary](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 1 [Yeva's Forcemage](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYeva%5D+%5BForcemage%5D) 1 [Valeron Wardens](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValeron%5D+%5BWardens%5D) 1 [Orchard Spirit](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrchard%5D+%5BSpirit%5D) 1 [Llanowar Empath](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BEmpath%5D) 1 [Outland Colossus](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutland%5D+%5BColossus%5D) 1 [Rhox Maulers](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BMaulers%5D) 1 [Joraga Invocation](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BInvocation%5D) 1 [Wild Instincts](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BInstincts%5D) 
-
-##### Multi colored (1)
-
-1 [Blazing Hellhound](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BHellhound%5D) 
-
-##### Colorless (18)
-
-1 [Meteorite](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeteorite%5D) 1 [Llanowar Wastes](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 1 [Evolving Wilds](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Swamp](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Forest](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Fiery Impulse](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BImpulse%5D) 
-
-##### 2 (5)
-
-1 [Leaf Gilder](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaf%5D+%5BGilder%5D) 1 [Undercity Troll](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndercity%5D+%5BTroll%5D) 2 [Elvish Visionary](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 1 [Ravaging Blaze](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavaging%5D+%5BBlaze%5D) 
-
-##### 3 (6)
-
-1 [Ghirapur Gearcrafter](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGearcrafter%5D) 1 [Boggart Brute](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BBrute%5D) 1 [Yeva's Forcemage](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYeva%5D+%5BForcemage%5D) 1 [Valeron Wardens](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValeron%5D+%5BWardens%5D) 1 [Orchard Spirit](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrchard%5D+%5BSpirit%5D) 1 [Chandra, Fire of Kaladesh](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFire%5D+%5Bof%5D+%5BKaladesh%5D) 
-
-##### 4 (4)
-
-1 [Blazing Hellhound](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BHellhound%5D) 1 [Llanowar Empath](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BEmpath%5D) 1 [Lightning Javelin](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BJavelin%5D) 1 [Wild Instincts](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BInstincts%5D) 
-
-##### 5 (5)
-
-1 [Outland Colossus](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutland%5D+%5BColossus%5D) 1 [Prickleboar](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickleboar%5D) 1 [Rhox Maulers](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BMaulers%5D) 1 [Meteorite](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeteorite%5D) 1 [Cruel Revival](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BRevival%5D) 
-
-##### 6 (2)
-
-1 [Volcanic Rambler](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BRambler%5D) 1 [Joraga Invocation](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BInvocation%5D) 
-
-23 Cards 
-
-##### Common (30)
-
-1 [Leaf Gilder](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaf%5D+%5BGilder%5D) 2 [Elvish Visionary](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 1 [Ghirapur Gearcrafter](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGearcrafter%5D) 1 [Boggart Brute](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BBrute%5D) 1 [Yeva's Forcemage](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYeva%5D+%5BForcemage%5D) 1 [Orchard Spirit](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrchard%5D+%5BSpirit%5D) 1 [Llanowar Empath](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BEmpath%5D) 1 [Prickleboar](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickleboar%5D) 1 [Rhox Maulers](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BMaulers%5D) 1 [Volcanic Rambler](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BRambler%5D) 1 [Fiery Impulse](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BImpulse%5D) 1 [Lightning Javelin](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BJavelin%5D) 1 [Wild Instincts](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BInstincts%5D) 1 [Evolving Wilds](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Swamp](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Forest](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (7)
-
-1 [Undercity Troll](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndercity%5D+%5BTroll%5D) 1 [Valeron Wardens](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValeron%5D+%5BWardens%5D) 1 [Blazing Hellhound](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BHellhound%5D) 1 [Meteorite](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeteorite%5D) 1 [Ravaging Blaze](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavaging%5D+%5BBlaze%5D) 1 [Joraga Invocation](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BInvocation%5D) 1 [Cruel Revival](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BRevival%5D) 
-
-##### Rare (2)
-
-1 [Outland Colossus](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutland%5D+%5BColossus%5D) 1 [Llanowar Wastes](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 
-
-##### Mythic (1)
-
-1 [Chandra, Fire of Kaladesh](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFire%5D+%5Bof%5D+%5BKaladesh%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leaf+Gilder)
-
-[Deal Another Hand](https://web.archive.org/web/20150706000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Javelin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Valeron+Wardens)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boggart+Brute)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cruel+Revival)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Undercity+Troll)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Leaf Gilder";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Undercity Troll";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Visionary";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Ghirapur Gearcrafter";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Boggart Brute";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Yeva's Forcemage";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Valeron Wardens";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Orchard Spirit";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Chandra, Fire of Kaladesh";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Blazing Hellhound";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Empath";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Outland Colossus";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Prickleboar";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Rhox Maulers";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Volcanic Rambler";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Fiery Impulse";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lightning Javelin";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Meteorite";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ravaging Blaze";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Joraga Invocation";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wild Instincts";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cruel Revival";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="example_sealed_deck">
+<h2>Example Sealed Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaf%5D+%5BGilder%5D">Leaf Gilder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndercity%5D+%5BTroll%5D">Undercity Troll</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D">Elvish Visionary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGearcrafter%5D">Ghirapur Gearcrafter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BBrute%5D">Boggart Brute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYeva%5D+%5BForcemage%5D">Yeva's Forcemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValeron%5D+%5BWardens%5D">Valeron Wardens</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrchard%5D+%5BSpirit%5D">Orchard Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFire%5D+%5Bof%5D+%5BKaladesh%5D">Chandra, Fire of Kaladesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BHellhound%5D">Blazing Hellhound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BEmpath%5D">Llanowar Empath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutland%5D+%5BColossus%5D">Outland Colossus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickleboar%5D">Prickleboar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BMaulers%5D">Rhox Maulers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BRambler%5D">Volcanic Rambler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BJavelin%5D">Lightning Javelin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BInvocation%5D">Joraga Invocation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BInstincts%5D">Wild Instincts</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BImpulse%5D">Fiery Impulse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavaging%5D+%5BBlaze%5D">Ravaging Blaze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BRevival%5D">Cruel Revival</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeteorite%5D">Meteorite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ***To see the new cards from*** ***Magic Origins, check them out in the*** ***[*Card Image Gallery*](/en/articles/card-image-gallery/2015/07-03-magic-origins).***
 

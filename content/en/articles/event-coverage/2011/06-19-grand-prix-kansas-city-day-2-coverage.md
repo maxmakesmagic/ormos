@@ -428,105 +428,63 @@ Luis summed up the Scars of Mirrodin pack with one word: "Horrible!" He had yet 
 
 Luis thought the deck had one win in it at best and was certain that if he did not beat David Ochoa he would be on the rail watching the draft instead of participating.
 
-#### Luis Scott-Vargas
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Myrsmith](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyrsmith%5D) 1 [Rust Tick](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRust%5D+%5BTick%5D) 1 [Silver Myr](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Sylvok Replica](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvok%5D+%5BReplica%5D) 1 [Tine Shrike](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTine%5D+%5BShrike%5D) 1 [Viridian Corrupter](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BCorrupter%5D) 1 [Phyrexian Digester](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDigester%5D) 1 [Plague Myr](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BMyr%5D) 1 [Lost Leonin](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5BLeonin%5D) 3 [Shriek Raptor](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriek%5D+%5BRaptor%5D) 1 [Spined Thopter](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpined%5D+%5BThopter%5D) 1 [Pith Driller](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPith%5D+%5BDriller%5D) 1 [Blinding Souleater](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BSouleater%5D) 1 [Pestilent Souleater](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestilent%5D+%5BSouleater%5D) 
-
-##### Sorcery (1)
-
-1 [Remember the Fallen](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemember%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### Instant (2)
-
-1 [Banishment Decree](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishment%5D+%5BDecree%5D) 1 [Mirran Mettle](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BMettle%5D) 
-
-##### Artifact (4)
-
-1 [Horizon Spellbomb](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BSpellbomb%5D) 2 [Piston Sledge](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiston%5D+%5BSledge%5D) 1 [Viridian Claw](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BClaw%5D) 
-
-##### Land (17)
-
-8 [Forest](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Plains](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (8)
-
-1 [Myrsmith](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyrsmith%5D) 1 [Tine Shrike](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTine%5D+%5BShrike%5D) 1 [Lost Leonin](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5BLeonin%5D) 3 [Shriek Raptor](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriek%5D+%5BRaptor%5D) 1 [Banishment Decree](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishment%5D+%5BDecree%5D) 1 [Remember the Fallen](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemember%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### Blue (1)
-
-1 [Spined Thopter](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpined%5D+%5BThopter%5D) 
-
-##### Black (1)
-
-1 [Pith Driller](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPith%5D+%5BDriller%5D) 
-
-##### Green (2)
-
-1 [Viridian Corrupter](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BCorrupter%5D) 1 [Mirran Mettle](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BMettle%5D) 
-
-##### Colorless (28)
-
-8 [Forest](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Plains](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Rust Tick](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRust%5D+%5BTick%5D) 1 [Silver Myr](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Sylvok Replica](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvok%5D+%5BReplica%5D) 1 [Phyrexian Digester](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDigester%5D) 1 [Plague Myr](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BMyr%5D) 1 [Blinding Souleater](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BSouleater%5D) 1 [Pestilent Souleater](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestilent%5D+%5BSouleater%5D) 1 [Horizon Spellbomb](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BSpellbomb%5D) 2 [Piston Sledge](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiston%5D+%5BSledge%5D) 1 [Viridian Claw](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BClaw%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Horizon Spellbomb](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BSpellbomb%5D) 1 [Mirran Mettle](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BMettle%5D) 
-
-##### 2 (5)
-
-1 [Myrsmith](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyrsmith%5D) 1 [Silver Myr](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Plague Myr](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BMyr%5D) 1 [Lost Leonin](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5BLeonin%5D) 1 [Viridian Claw](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BClaw%5D) 
-
-##### 3 (9)
-
-1 [Rust Tick](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRust%5D+%5BTick%5D) 1 [Sylvok Replica](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvok%5D+%5BReplica%5D) 1 [Viridian Corrupter](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BCorrupter%5D) 1 [Phyrexian Digester](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDigester%5D) 1 [Spined Thopter](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpined%5D+%5BThopter%5D) 1 [Blinding Souleater](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BSouleater%5D) 2 [Piston Sledge](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiston%5D+%5BSledge%5D) 1 [Remember the Fallen](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemember%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### 4 (1)
-
-1 [Tine Shrike](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTine%5D+%5BShrike%5D) 
-
-##### 5 (6)
-
-3 [Shriek Raptor](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriek%5D+%5BRaptor%5D) 1 [Pith Driller](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPith%5D+%5BDriller%5D) 1 [Pestilent Souleater](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestilent%5D+%5BSouleater%5D) 1 [Banishment Decree](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishment%5D+%5BDecree%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-8 [Forest](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Plains](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Silver Myr](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Sylvok Replica](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvok%5D+%5BReplica%5D) 1 [Tine Shrike](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTine%5D+%5BShrike%5D) 1 [Phyrexian Digester](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDigester%5D) 1 [Lost Leonin](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5BLeonin%5D) 3 [Shriek Raptor](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriek%5D+%5BRaptor%5D) 1 [Spined Thopter](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpined%5D+%5BThopter%5D) 1 [Pith Driller](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPith%5D+%5BDriller%5D) 1 [Blinding Souleater](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BSouleater%5D) 1 [Pestilent Souleater](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestilent%5D+%5BSouleater%5D) 1 [Horizon Spellbomb](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BSpellbomb%5D) 1 [Banishment Decree](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishment%5D+%5BDecree%5D) 1 [Mirran Mettle](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BMettle%5D) 1 [Remember the Fallen](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemember%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### Uncommon (7)
-
-1 [Myrsmith](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyrsmith%5D) 1 [Rust Tick](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRust%5D+%5BTick%5D) 1 [Viridian Corrupter](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BCorrupter%5D) 1 [Plague Myr](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BMyr%5D) 2 [Piston Sledge](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiston%5D+%5BSledge%5D) 1 [Viridian Claw](https://web.archive.org/web/20110619000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BClaw%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20110619000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plague+Myr)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Piston+Sledge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pith+Driller)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Myrsmith";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rust Tick";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Silver Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sylvok Replica";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tine Shrike";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Viridian Corrupter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Phyrexian Digester";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Plague Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lost Leonin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shriek Raptor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spined Thopter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Pith Driller";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blinding Souleater";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Pestilent Souleater";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Horizon Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Banishment Decree";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mirran Mettle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Piston Sledge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Viridian Claw";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Remember the Fallen";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="luis_scott-vargas">
+<h2>Luis Scott-Vargas</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyrsmith%5D">Myrsmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRust%5D+%5BTick%5D">Rust Tick</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D">Silver Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvok%5D+%5BReplica%5D">Sylvok Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTine%5D+%5BShrike%5D">Tine Shrike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BCorrupter%5D">Viridian Corrupter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDigester%5D">Phyrexian Digester</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BMyr%5D">Plague Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5BLeonin%5D">Lost Leonin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriek%5D+%5BRaptor%5D">Shriek Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpined%5D+%5BThopter%5D">Spined Thopter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPith%5D+%5BDriller%5D">Pith Driller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BSouleater%5D">Blinding Souleater</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestilent%5D+%5BSouleater%5D">Pestilent Souleater</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemember%5D+%5Bthe%5D+%5BFallen%5D">Remember the Fallen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishment%5D+%5BDecree%5D">Banishment Decree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BMettle%5D">Mirran Mettle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BSpellbomb%5D">Horizon Spellbomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPiston%5D+%5BSledge%5D">Piston Sledge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BClaw%5D">Viridian Claw</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ## Sunday, 5:03 p.m.: Kansas City Slinging with Zac Hill and Ryan Miller
 

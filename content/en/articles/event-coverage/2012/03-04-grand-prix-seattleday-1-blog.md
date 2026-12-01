@@ -319,109 +319,65 @@ After winning his Round Six Feature Match in the matter of minutes, Owen Turtenw
 
 Turtenwald spent a few more minutes deciding what he wanted his final build to be, before ultimately settling on the following 40 cards.
 
-#### Owen Turtenwald - Sealed Deck Building Exercise
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Grimgrin, Corpse-Born](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrimgrin,%5D+%5BCorpse-Born%5D) 1 [Dungeon Geists](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 1 [Gravecrawler](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravecrawler%5D) 1 [Deranged Assistant](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 1 [Highborn Ghoul](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighborn%5D+%5BGhoul%5D) 1 [Walking Corpse](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BCorpse%5D) 1 [One-Eyed Scarecrow](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne-Eyed%5D+%5BScarecrow%5D) 1 [Skirsdag High Priest](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BHigh%5D+%5BPriest%5D) 1 [Headless Skaab](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadless%5D+%5BSkaab%5D) 1 [Markov Patrician](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarkov%5D+%5BPatrician%5D) 1 [Skirsdag Flayer](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BFlayer%5D) 1 [Wakedancer](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWakedancer%5D) 1 [Battleground Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattleground%5D+%5BGeist%5D) 1 [Diregraf Captain](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BCaptain%5D) 1 [Tower Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGeist%5D) 
-
-##### Sorcery (4)
-
-2 [Grasp of Phantoms](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BPhantoms%5D) 1 [Harrowing Journey](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrowing%5D+%5BJourney%5D) 1 [Reap the Seagraf](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReap%5D+%5Bthe%5D+%5BSeagraf%5D) 
-
-##### Instant (3)
-
-2 [Thought Scour](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 1 [Corpse Lunge](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BLunge%5D) 
-
-##### Artifact (1)
-
-1 [Blazing Torch](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 
-
-##### Land (17)
-
-8 [Swamp](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Island](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Evolving Wilds](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 
-
-40 Cards 
-
-##### Blue (9)
-
-1 [Dungeon Geists](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 1 [Deranged Assistant](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 1 [Headless Skaab](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadless%5D+%5BSkaab%5D) 1 [Battleground Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattleground%5D+%5BGeist%5D) 1 [Tower Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGeist%5D) 2 [Thought Scour](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 2 [Grasp of Phantoms](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BPhantoms%5D) 
-
-##### Black (10)
-
-1 [Gravecrawler](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravecrawler%5D) 1 [Highborn Ghoul](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighborn%5D+%5BGhoul%5D) 1 [Walking Corpse](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BCorpse%5D) 1 [Skirsdag High Priest](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BHigh%5D+%5BPriest%5D) 1 [Markov Patrician](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarkov%5D+%5BPatrician%5D) 1 [Skirsdag Flayer](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BFlayer%5D) 1 [Wakedancer](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWakedancer%5D) 1 [Harrowing Journey](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrowing%5D+%5BJourney%5D) 1 [Corpse Lunge](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BLunge%5D) 1 [Reap the Seagraf](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReap%5D+%5Bthe%5D+%5BSeagraf%5D) 
-
-##### Multi colored (2)
-
-1 [Grimgrin, Corpse-Born](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrimgrin,%5D+%5BCorpse-Born%5D) 1 [Diregraf Captain](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BCaptain%5D) 
-
-##### Colorless (19)
-
-8 [Swamp](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Island](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Evolving Wilds](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [One-Eyed Scarecrow](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne-Eyed%5D+%5BScarecrow%5D) 1 [Blazing Torch](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 
-
-40 Cards 
-
-##### 1 (4)
-
-1 [Gravecrawler](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravecrawler%5D) 1 [Blazing Torch](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 2 [Thought Scour](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### 2 (5)
-
-1 [Deranged Assistant](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 1 [Highborn Ghoul](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighborn%5D+%5BGhoul%5D) 1 [Walking Corpse](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BCorpse%5D) 1 [Skirsdag High Priest](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BHigh%5D+%5BPriest%5D) 1 [Skirsdag Flayer](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BFlayer%5D) 
-
-##### 3 (7)
-
-1 [One-Eyed Scarecrow](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne-Eyed%5D+%5BScarecrow%5D) 1 [Headless Skaab](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadless%5D+%5BSkaab%5D) 1 [Markov Patrician](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarkov%5D+%5BPatrician%5D) 1 [Wakedancer](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWakedancer%5D) 1 [Diregraf Captain](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BCaptain%5D) 1 [Corpse Lunge](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BLunge%5D) 1 [Reap the Seagraf](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReap%5D+%5Bthe%5D+%5BSeagraf%5D) 
-
-##### 4 (4)
-
-1 [Dungeon Geists](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 1 [Tower Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGeist%5D) 2 [Grasp of Phantoms](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BPhantoms%5D) 
-
-##### 5 (3)
-
-1 [Grimgrin, Corpse-Born](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrimgrin,%5D+%5BCorpse-Born%5D) 1 [Battleground Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattleground%5D+%5BGeist%5D) 1 [Harrowing Journey](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrowing%5D+%5BJourney%5D) 
-
-23 Cards 
-
-##### Common (29)
-
-8 [Swamp](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Island](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Evolving Wilds](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Deranged Assistant](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 1 [Highborn Ghoul](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighborn%5D+%5BGhoul%5D) 1 [Walking Corpse](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BCorpse%5D) 1 [One-Eyed Scarecrow](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne-Eyed%5D+%5BScarecrow%5D) 1 [Headless Skaab](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadless%5D+%5BSkaab%5D) 1 [Markov Patrician](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarkov%5D+%5BPatrician%5D) 1 [Wakedancer](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWakedancer%5D) 1 [Blazing Torch](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 2 [Thought Scour](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 1 [Corpse Lunge](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BLunge%5D) 1 [Reap the Seagraf](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReap%5D+%5Bthe%5D+%5BSeagraf%5D) 
-
-##### Uncommon (7)
-
-1 [Skirsdag Flayer](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BFlayer%5D) 1 [Battleground Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattleground%5D+%5BGeist%5D) 1 [Diregraf Captain](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BCaptain%5D) 1 [Tower Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGeist%5D) 2 [Grasp of Phantoms](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BPhantoms%5D) 1 [Harrowing Journey](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrowing%5D+%5BJourney%5D) 
-
-##### Rare (3)
-
-1 [Dungeon Geists](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 1 [Gravecrawler](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravecrawler%5D) 1 [Skirsdag High Priest](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BHigh%5D+%5BPriest%5D) 
-
-##### Mythic (1)
-
-1 [Grimgrin, Corpse-Born](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrimgrin,%5D+%5BCorpse-Born%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20120304000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skirsdag+High+Priest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Walking+Corpse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought+Scour)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harrowing+Journey)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:24:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Grimgrin, Corpse-Born";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dungeon Geists";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gravecrawler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Deranged Assistant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Highborn Ghoul";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Walking Corpse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"One-Eyed Scarecrow";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Skirsdag High Priest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Headless Skaab";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Markov Patrician";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Skirsdag Flayer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Wakedancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Battleground Geist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Diregraf Captain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tower Geist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blazing Torch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thought Scour";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Grasp of Phantoms";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Harrowing Journey";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Corpse Lunge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Reap the Seagraf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="owen_turtenwald_-_sealed_deck_building_exercise">
+<h2>Owen Turtenwald - Sealed Deck Building Exercise</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrimgrin,%5D+%5BCorpse-Born%5D">Grimgrin, Corpse-Born</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D">Dungeon Geists</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravecrawler%5D">Gravecrawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D">Deranged Assistant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighborn%5D+%5BGhoul%5D">Highborn Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BCorpse%5D">Walking Corpse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne-Eyed%5D+%5BScarecrow%5D">One-Eyed Scarecrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BHigh%5D+%5BPriest%5D">Skirsdag High Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadless%5D+%5BSkaab%5D">Headless Skaab</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarkov%5D+%5BPatrician%5D">Markov Patrician</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BFlayer%5D">Skirsdag Flayer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWakedancer%5D">Wakedancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattleground%5D+%5BGeist%5D">Battleground Geist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BCaptain%5D">Diregraf Captain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGeist%5D">Tower Geist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BPhantoms%5D">Grasp of Phantoms</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrowing%5D+%5BJourney%5D">Harrowing Journey</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReap%5D+%5Bthe%5D+%5BSeagraf%5D">Reap the Seagraf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D">Thought Scour</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BLunge%5D">Corpse Lunge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D">Blazing Torch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 "You definitely play blue-black with this pool. [Slayer of the Wicked](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slayer+of+the+Wicked) was the only card that I really debated over. [Slayer of the Wicked](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slayer+of+the+Wicked) seems like it should be worth running because you have [Evolving Wilds](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds) – but it just doesn't do quite enough for you to make it worth it to add another color."
 
@@ -471,109 +427,57 @@ He reconsidered the [Harrowing Journey](https://web.archive.org/web/201203040000
 
 Here's what he settled on, saying it was "within a card or two of what I'd play. Frankly, you'd have to be crazy not to play blue-black."
 
-#### Michael Jacob - Sealed Deck Building Exercise
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [One-Eyed Scarecrow](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne-Eyed%5D+%5BScarecrow%5D) 1 [Skirsdag High Priest](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BHigh%5D+%5BPriest%5D) 1 [Highborn Ghoul](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighborn%5D+%5BGhoul%5D) 1 [Skirsdag Cultist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BCultist%5D) 1 [Grimgrin, Corpse-Born](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrimgrin,%5D+%5BCorpse-Born%5D) 1 [Battleground Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattleground%5D+%5BGeist%5D) 1 [Tower Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGeist%5D) 1 [Deranged Assistant](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 1 [Dungeon Geists](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 1 [Wakedancer](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWakedancer%5D) 1 [Headless Skaab](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadless%5D+%5BSkaab%5D) 1 [Diregraf Captain](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BCaptain%5D) 1 [Gravecrawler](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravecrawler%5D) 
-
-##### Sorcery (6)
-
-1 [Night Terrors](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BTerrors%5D) 1 [Gruesome Discovery](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruesome%5D+%5BDiscovery%5D) 2 [Grasp of Phantoms](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BPhantoms%5D) 1 [Harrowing Journey](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrowing%5D+%5BJourney%5D) 1 [Reap the Seagraf](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReap%5D+%5Bthe%5D+%5BSeagraf%5D) 
-
-##### Instant (2)
-
-2 [Thought Scour](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### Artifact (2)
-
-1 [Wolfhunter's Quiver](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfhunter%5D+%5BQuiver%5D) 1 [Blazing Torch](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 
-
-23 Cards 
-
-##### Blue (9)
-
-1 [Battleground Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattleground%5D+%5BGeist%5D) 1 [Tower Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGeist%5D) 1 [Deranged Assistant](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 1 [Dungeon Geists](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 1 [Headless Skaab](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadless%5D+%5BSkaab%5D) 2 [Grasp of Phantoms](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BPhantoms%5D) 2 [Thought Scour](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### Black (8)
-
-1 [Skirsdag High Priest](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BHigh%5D+%5BPriest%5D) 1 [Highborn Ghoul](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighborn%5D+%5BGhoul%5D) 1 [Wakedancer](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWakedancer%5D) 1 [Gravecrawler](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravecrawler%5D) 1 [Night Terrors](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BTerrors%5D) 1 [Gruesome Discovery](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruesome%5D+%5BDiscovery%5D) 1 [Harrowing Journey](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrowing%5D+%5BJourney%5D) 1 [Reap the Seagraf](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReap%5D+%5Bthe%5D+%5BSeagraf%5D) 
-
-##### Red (1)
-
-1 [Skirsdag Cultist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BCultist%5D) 
-
-##### Multi colored (2)
-
-1 [Grimgrin, Corpse-Born](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrimgrin,%5D+%5BCorpse-Born%5D) 1 [Diregraf Captain](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BCaptain%5D) 
-
-##### Colorless (3)
-
-1 [One-Eyed Scarecrow](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne-Eyed%5D+%5BScarecrow%5D) 1 [Wolfhunter's Quiver](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfhunter%5D+%5BQuiver%5D) 1 [Blazing Torch](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 
-
-23 Cards 
-
-##### 1 (5)
-
-1 [Gravecrawler](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravecrawler%5D) 1 [Wolfhunter's Quiver](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfhunter%5D+%5BQuiver%5D) 2 [Thought Scour](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 1 [Blazing Torch](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 
-
-##### 2 (3)
-
-1 [Skirsdag High Priest](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BHigh%5D+%5BPriest%5D) 1 [Highborn Ghoul](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighborn%5D+%5BGhoul%5D) 1 [Deranged Assistant](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 
-
-##### 3 (6)
-
-1 [One-Eyed Scarecrow](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne-Eyed%5D+%5BScarecrow%5D) 1 [Wakedancer](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWakedancer%5D) 1 [Headless Skaab](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadless%5D+%5BSkaab%5D) 1 [Diregraf Captain](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BCaptain%5D) 1 [Night Terrors](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BTerrors%5D) 1 [Reap the Seagraf](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReap%5D+%5Bthe%5D+%5BSeagraf%5D) 
-
-##### 4 (6)
-
-1 [Skirsdag Cultist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BCultist%5D) 1 [Tower Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGeist%5D) 1 [Dungeon Geists](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 1 [Gruesome Discovery](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruesome%5D+%5BDiscovery%5D) 2 [Grasp of Phantoms](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BPhantoms%5D) 
-
-##### 5 (3)
-
-1 [Grimgrin, Corpse-Born](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrimgrin,%5D+%5BCorpse-Born%5D) 1 [Battleground Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattleground%5D+%5BGeist%5D) 1 [Harrowing Journey](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrowing%5D+%5BJourney%5D) 
-
-23 Cards 
-
-##### Common (11)
-
-1 [One-Eyed Scarecrow](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne-Eyed%5D+%5BScarecrow%5D) 1 [Highborn Ghoul](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighborn%5D+%5BGhoul%5D) 1 [Deranged Assistant](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 1 [Wakedancer](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWakedancer%5D) 1 [Headless Skaab](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadless%5D+%5BSkaab%5D) 1 [Night Terrors](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BTerrors%5D) 1 [Gruesome Discovery](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruesome%5D+%5BDiscovery%5D) 2 [Thought Scour](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 1 [Blazing Torch](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 1 [Reap the Seagraf](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReap%5D+%5Bthe%5D+%5BSeagraf%5D) 
-
-##### Uncommon (8)
-
-1 [Skirsdag Cultist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BCultist%5D) 1 [Battleground Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattleground%5D+%5BGeist%5D) 1 [Tower Geist](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGeist%5D) 1 [Diregraf Captain](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BCaptain%5D) 1 [Wolfhunter's Quiver](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfhunter%5D+%5BQuiver%5D) 2 [Grasp of Phantoms](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BPhantoms%5D) 1 [Harrowing Journey](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrowing%5D+%5BJourney%5D) 
-
-##### Rare (3)
-
-1 [Skirsdag High Priest](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BHigh%5D+%5BPriest%5D) 1 [Dungeon Geists](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 1 [Gravecrawler](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravecrawler%5D) 
-
-##### Mythic (1)
-
-1 [Grimgrin, Corpse-Born](https://web.archive.org/web/20120304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrimgrin,%5D+%5BCorpse-Born%5D) 
-
-23 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=One-Eyed+Scarecrow)
-
-[Deal Another Hand](https://web.archive.org/web/20120304000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dungeon+Geists)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Night+Terrors)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Highborn+Ghoul)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reap+the+Seagraf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gruesome+Discovery)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought+Scour)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diregraf+Captain)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"One-Eyed Scarecrow";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Skirsdag High Priest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Highborn Ghoul";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skirsdag Cultist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Grimgrin, Corpse-Born";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Battleground Geist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tower Geist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Deranged Assistant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dungeon Geists";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Wakedancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Headless Skaab";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Diregraf Captain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gravecrawler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Night Terrors";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Wolfhunter's Quiver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gruesome Discovery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Grasp of Phantoms";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thought Scour";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blazing Torch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Harrowing Journey";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Reap the Seagraf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="michael_jacob_-_sealed_deck_building_exercise">
+<h2>Michael Jacob - Sealed Deck Building Exercise</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (23)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne-Eyed%5D+%5BScarecrow%5D">One-Eyed Scarecrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BHigh%5D+%5BPriest%5D">Skirsdag High Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighborn%5D+%5BGhoul%5D">Highborn Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BCultist%5D">Skirsdag Cultist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrimgrin,%5D+%5BCorpse-Born%5D">Grimgrin, Corpse-Born</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattleground%5D+%5BGeist%5D">Battleground Geist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGeist%5D">Tower Geist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D">Deranged Assistant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D">Dungeon Geists</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWakedancer%5D">Wakedancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadless%5D+%5BSkaab%5D">Headless Skaab</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiregraf%5D+%5BCaptain%5D">Diregraf Captain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravecrawler%5D">Gravecrawler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BTerrors%5D">Night Terrors</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruesome%5D+%5BDiscovery%5D">Gruesome Discovery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BPhantoms%5D">Grasp of Phantoms</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrowing%5D+%5BJourney%5D">Harrowing Journey</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReap%5D+%5Bthe%5D+%5BSeagraf%5D">Reap the Seagraf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D">Thought Scour</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfhunter%5D+%5BQuiver%5D">Wolfhunter's Quiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D">Blazing Torch</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ## Saturday, 9:00 p.m. - Sealed Deck Round Table
 

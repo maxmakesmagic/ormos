@@ -172,113 +172,75 @@ Yukuhiro will be "sacrificing” Grand Prix Hong Kong in order to spend more tim
 
 Well, he certainly lived up to expectations and went 8-0, also drafting a 4-Color Dragons deck to 3-0 his Draft Pod. Let's take a look at this masterpiece!
 
-#### Ken Yukuhiro's 5-Color Dragons
-
-##### Japan Nationals 2018 - Round 6
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Omenspeaker](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmenspeaker%5D) 2 [Wall of Mist](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMist%5D) 1 [Aven Wind Mage](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWind%5D+%5BMage%5D) 1 [Aviation Pioneer](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviation%5D+%5BPioneer%5D) 1 [Mirror Image](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BImage%5D) 1 [Volley Veteran](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolley%5D+%5BVeteran%5D) 1 [Skyrider Patrol](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyrider%5D+%5BPatrol%5D) 1 [Arcades, the Strategist](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcades,%5D+%5Bthe%5D+%5BStrategist%5D) 2 [Sparktongue Dragon](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparktongue%5D+%5BDragon%5D) 1 [Volcanic Dragon](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BDragon%5D) 1 [Psychic Symbiont](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BSymbiont%5D) 
-
-##### Sorcery (3)
-
-1 [Divination](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Sleep](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 1 [Banefire](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanefire%5D) 
-
-##### Instant (3)
-
-1 [Anticipate](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 1 [Lightning Strike](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Electrify](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrify%5D) 
-
-##### Artifact (1)
-
-1 [Dragon's Hoard](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHoard%5D) 
-
-##### Enchantment (3)
-
-2 [Dwindle](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwindle%5D) 1 [Metamorphic Alteration](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphic%5D+%5BAlteration%5D) 
-
-##### Land (17)
-
-2 [Rupture Spire](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D) 1 [Submerged Boneyard](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerged%5D+%5BBoneyard%5D) 1 [Timber Gorge](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BGorge%5D) 1 [Woodland Stream](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BStream%5D) 1 [Forest](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### Blue (12)
-
-1 [Omenspeaker](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmenspeaker%5D) 2 [Wall of Mist](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMist%5D) 1 [Aven Wind Mage](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWind%5D+%5BMage%5D) 1 [Aviation Pioneer](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviation%5D+%5BPioneer%5D) 1 [Mirror Image](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BImage%5D) 1 [Anticipate](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 1 [Divination](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 2 [Dwindle](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwindle%5D) 1 [Metamorphic Alteration](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphic%5D+%5BAlteration%5D) 1 [Sleep](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 
-
-##### Red (7)
-
-1 [Volley Veteran](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolley%5D+%5BVeteran%5D) 2 [Sparktongue Dragon](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparktongue%5D+%5BDragon%5D) 1 [Volcanic Dragon](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BDragon%5D) 1 [Lightning Strike](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Electrify](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrify%5D) 1 [Banefire](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanefire%5D) 
-
-##### Multi colored (3)
-
-1 [Skyrider Patrol](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyrider%5D+%5BPatrol%5D) 1 [Arcades, the Strategist](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcades,%5D+%5Bthe%5D+%5BStrategist%5D) 1 [Psychic Symbiont](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BSymbiont%5D) 
-
-##### Colorless (18)
-
-2 [Rupture Spire](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D) 1 [Submerged Boneyard](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerged%5D+%5BBoneyard%5D) 1 [Timber Gorge](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BGorge%5D) 1 [Woodland Stream](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BStream%5D) 1 [Forest](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Dragon's Hoard](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHoard%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Banefire](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanefire%5D) 
-
-##### 2 (6)
-
-1 [Omenspeaker](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmenspeaker%5D) 2 [Wall of Mist](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMist%5D) 1 [Anticipate](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 1 [Lightning Strike](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Metamorphic Alteration](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphic%5D+%5BAlteration%5D) 
-
-##### 3 (7)
-
-1 [Aven Wind Mage](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWind%5D+%5BMage%5D) 1 [Aviation Pioneer](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviation%5D+%5BPioneer%5D) 1 [Mirror Image](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BImage%5D) 1 [Divination](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 2 [Dwindle](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwindle%5D) 1 [Dragon's Hoard](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHoard%5D) 
-
-##### 4 (5)
-
-1 [Volley Veteran](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolley%5D+%5BVeteran%5D) 1 [Skyrider Patrol](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyrider%5D+%5BPatrol%5D) 1 [Arcades, the Strategist](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcades,%5D+%5Bthe%5D+%5BStrategist%5D) 1 [Sleep](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 1 [Electrify](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrify%5D) 
-
-##### 5 (2)
-
-2 [Sparktongue Dragon](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparktongue%5D+%5BDragon%5D) 
-
-##### 6 (2)
-
-1 [Volcanic Dragon](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BDragon%5D) 1 [Psychic Symbiont](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BSymbiont%5D) 
-
-23 Cards 
-
-##### Common (30)
-
-2 [Rupture Spire](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D) 1 [Timber Gorge](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BGorge%5D) 1 [Woodland Stream](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BStream%5D) 1 [Forest](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Omenspeaker](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmenspeaker%5D) 2 [Wall of Mist](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMist%5D) 1 [Aven Wind Mage](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWind%5D+%5BMage%5D) 1 [Aviation Pioneer](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviation%5D+%5BPioneer%5D) 1 [Arcades, the Strategist](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcades,%5D+%5Bthe%5D+%5BStrategist%5D) 2 [Sparktongue Dragon](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparktongue%5D+%5BDragon%5D) 1 [Anticipate](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 1 [Lightning Strike](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Divination](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 2 [Dwindle](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwindle%5D) 1 [Electrify](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrify%5D) 
-
-##### Uncommon (7)
-
-1 [Submerged Boneyard](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerged%5D+%5BBoneyard%5D) 1 [Mirror Image](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BImage%5D) 1 [Volley Veteran](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolley%5D+%5BVeteran%5D) 1 [Skyrider Patrol](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyrider%5D+%5BPatrol%5D) 1 [Volcanic Dragon](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BDragon%5D) 1 [Psychic Symbiont](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BSymbiont%5D) 1 [Sleep](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 
-
-##### Rare (3)
-
-1 [Metamorphic Alteration](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphic%5D+%5BAlteration%5D) 1 [Dragon's Hoard](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHoard%5D) 1 [Banefire](https://web.archive.org/web/20180909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanefire%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rupture+Spire)
-
-[Deal Another Hand](https://web.archive.org/web/20180909000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Dragon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodland+Stream)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dwindle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sleep)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rupture+Spire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timber+Gorge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:28:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rupture Spire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Submerged Boneyard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Timber Gorge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Woodland Stream";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Omenspeaker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wall of Mist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Aven Wind Mage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aviation Pioneer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mirror Image";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Volley Veteran";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Skyrider Patrol";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Arcades, the Strategist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sparktongue Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Psychic Symbiont";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Anticipate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lightning Strike";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Divination";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Dwindle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Metamorphic Alteration";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dragon's Hoard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Sleep";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Electrify";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Banefire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="ken_yukuhiros_-color_dragons">
+<h2>Ken Yukuhiro's 5-Color Dragons</h2>
+<p class="archive-deck-subtitle">Japan Nationals 2018 - Round 6</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmenspeaker%5D">Omenspeaker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMist%5D">Wall of Mist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWind%5D+%5BMage%5D">Aven Wind Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviation%5D+%5BPioneer%5D">Aviation Pioneer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BImage%5D">Mirror Image</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolley%5D+%5BVeteran%5D">Volley Veteran</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyrider%5D+%5BPatrol%5D">Skyrider Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcades,%5D+%5Bthe%5D+%5BStrategist%5D">Arcades, the Strategist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparktongue%5D+%5BDragon%5D">Sparktongue Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BDragon%5D">Volcanic Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BSymbiont%5D">Psychic Symbiont</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D">Divination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D">Sleep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanefire%5D">Banefire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D">Anticipate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrify%5D">Electrify</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHoard%5D">Dragon's Hoard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwindle%5D">Dwindle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphic%5D+%5BAlteration%5D">Metamorphic Alteration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D">Rupture Spire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerged%5D+%5BBoneyard%5D">Submerged Boneyard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimber%5D+%5BGorge%5D">Timber Gorge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BStream%5D">Woodland Stream</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # The 8-0 Players
 

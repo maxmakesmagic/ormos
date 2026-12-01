@@ -83,119 +83,66 @@ As Ochoa made his final tweaks to the Sultai deck, four cards found themselves o
 
 The other three cards hit the bench. "I wouldn't want to run the Vizier without the Mandrils," he said, while the sorcery-speed Roar is often better coming out of the sideboard. "It's one of those cards that is match-up dependent, since it will be good against the green decks, and not as good against the blue or Jeskai decks with [Crippling Chill](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Chill), [Force Away](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Away) and [Smite the Monstrous](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite+the+Monstrous)," he said. "Once I've identified the role I'll be playing in the matchup, I'm more happy to play Roar."
 
-#### David Ochoa
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141213000000/http://magic.wizards.com/en/decklist/deck-list-f0fbf660a4b1916c500ee76288739a88?n=David%20Ochoa)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Wetland Sambar](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wetland]+[Sambar]) 1 [Witness of the Ages](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witness]+[of]+[the]+[Ages]) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[of]+[the]+[Hidden]+[Way]) 1 [Sagu Archer](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Archer]) 1 [Icefeather Aven](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefeather]+[Aven]) 1 [Sagu Mauler](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Mauler]) 1 [Pine Walker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pine]+[Walker]) 2 [Woolly Loxodon](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woolly]+[Loxodon]) 5 [Abomination of Gudul](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abomination]+[of]+[Gudul]) 
-
-##### Sorcery (1)
-
-1 [Bitter Revelation](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitter]+[Revelation]) 
-
-##### Instant (5)
-
-1 [Force Away](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 1 [Crippling Chill](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crippling]+[Chill]) 2 [Awaken the Bear](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Awaken]+[the]+[Bear]) 1 [Throttle](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Throttle]) 
-
-##### Artifact (1)
-
-1 [Ghostfire Blade](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghostfire]+[Blade]) 
-
-##### Enchantment (1)
-
-1 [Trail of Mystery](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 
-
-##### Land (18)
-
-1 [Dismal Backwater](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]) 7 [Forest](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Island](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-40 Cards 
-
-##### Blue (4)
-
-1 [Wetland Sambar](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wetland]+[Sambar]) 1 [Force Away](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 1 [Crippling Chill](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crippling]+[Chill]) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[of]+[the]+[Hidden]+[Way]) 
-
-##### Black (2)
-
-1 [Bitter Revelation](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitter]+[Revelation]) 1 [Throttle](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Throttle]) 
-
-##### Green (7)
-
-1 [Trail of Mystery](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 2 [Awaken the Bear](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Awaken]+[the]+[Bear]) 1 [Sagu Archer](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Archer]) 1 [Pine Walker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pine]+[Walker]) 2 [Woolly Loxodon](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woolly]+[Loxodon]) 
-
-##### Multi colored (7)
-
-1 [Icefeather Aven](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefeather]+[Aven]) 1 [Sagu Mauler](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Mauler]) 5 [Abomination of Gudul](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abomination]+[of]+[Gudul]) 
-
-##### Colorless (20)
-
-1 [Ghostfire Blade](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghostfire]+[Blade]) 1 [Witness of the Ages](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witness]+[of]+[the]+[Ages]) 1 [Dismal Backwater](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]) 7 [Forest](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Island](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Ghostfire Blade](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghostfire]+[Blade]) 
-
-##### 2 (4)
-
-1 [Wetland Sambar](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wetland]+[Sambar]) 1 [Trail of Mystery](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 1 [Force Away](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 1 [Icefeather Aven](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefeather]+[Aven]) 
-
-##### 3 (3)
-
-1 [Crippling Chill](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crippling]+[Chill]) 2 [Awaken the Bear](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Awaken]+[the]+[Bear]) 
-
-##### 4 (1)
-
-1 [Bitter Revelation](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitter]+[Revelation]) 
-
-##### 5 (4)
-
-1 [Throttle](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Throttle]) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[of]+[the]+[Hidden]+[Way]) 1 [Sagu Archer](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Archer]) 1 [Pine Walker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pine]+[Walker]) 
-
-##### 6 (7)
-
-1 [Witness of the Ages](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witness]+[of]+[the]+[Ages]) 1 [Sagu Mauler](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Mauler]) 5 [Abomination of Gudul](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abomination]+[of]+[Gudul]) 
-
-##### 7 (2)
-
-2 [Woolly Loxodon](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woolly]+[Loxodon]) 
-
-22 Cards 
-
-##### Common (34)
-
-1 [Wetland Sambar](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wetland]+[Sambar]) 1 [Force Away](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 1 [Crippling Chill](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crippling]+[Chill]) 2 [Awaken the Bear](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Awaken]+[the]+[Bear]) 1 [Bitter Revelation](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitter]+[Revelation]) 1 [Throttle](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Throttle]) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[of]+[the]+[Hidden]+[Way]) 1 [Sagu Archer](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Archer]) 2 [Woolly Loxodon](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woolly]+[Loxodon]) 5 [Abomination of Gudul](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abomination]+[of]+[Gudul]) 1 [Dismal Backwater](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]) 7 [Forest](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Island](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (3)
-
-1 [Witness of the Ages](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witness]+[of]+[the]+[Ages]) 1 [Icefeather Aven](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefeather]+[Aven]) 1 [Pine Walker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pine]+[Walker]) 
-
-##### Rare (3)
-
-1 [Ghostfire Blade](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghostfire]+[Blade]) 1 [Trail of Mystery](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 1 [Sagu Mauler](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Mauler]) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wetland+Sambar) 
-
-[Deal Another Hand](https://web.archive.org/web/20141213000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abomination+of+Gudul)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Witness+of+the+Ages)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woolly+Loxodon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="david_ochoa">
+<h2>David Ochoa</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wetland]+[Sambar]">Wetland Sambar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witness]+[of]+[the]+[Ages]">Witness of the Ages</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[of]+[the]+[Hidden]+[Way]">Mystic of the Hidden Way</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Archer]">Sagu Archer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefeather]+[Aven]">Icefeather Aven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Mauler]">Sagu Mauler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pine]+[Walker]">Pine Walker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woolly]+[Loxodon]">Woolly Loxodon</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abomination]+[of]+[Gudul]">Abomination of Gudul</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitter]+[Revelation]">Bitter Revelation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]">Force Away</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crippling]+[Chill]">Crippling Chill</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Awaken]+[the]+[Bear]">Awaken the Bear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Throttle]">Throttle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghostfire]+[Blade]">Ghostfire Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]">Trail of Mystery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]">Dismal Backwater</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -223,119 +170,66 @@ As Ochoa winnowed the deck down to its final cuts he was forced to choose betwee
 
 The downside to Jeskai, as with Sultai, was that there was but a single nonbasic land—in this case a [Mystic Monastery](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Monastery)—to help fix his mana. We need white mana on turn two every single game, Ochoa said, which ideally meant nine sources of white. After jiggering and rejiggering his Plains, Islands and Mountains he decided he would have to settle for eight.
 
-#### David Ochoa
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141213000000/http://magic.wizards.com/en/decklist/deck-list-f0fbf660a4b1916c500ee76288739a88?n=David%20Ochoa)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Wetland Sambar](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wetland]+[Sambar]) 1 [Witness of the Ages](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witness]+[of]+[the]+[Ages]) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[of]+[the]+[Hidden]+[Way]) 1 [Sagu Archer](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Archer]) 1 [Icefeather Aven](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefeather]+[Aven]) 1 [Sagu Mauler](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Mauler]) 1 [Pine Walker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pine]+[Walker]) 2 [Woolly Loxodon](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woolly]+[Loxodon]) 5 [Abomination of Gudul](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abomination]+[of]+[Gudul]) 
-
-##### Sorcery (1)
-
-1 [Bitter Revelation](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitter]+[Revelation]) 
-
-##### Instant (5)
-
-1 [Force Away](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 1 [Crippling Chill](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crippling]+[Chill]) 2 [Awaken the Bear](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Awaken]+[the]+[Bear]) 1 [Throttle](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Throttle]) 
-
-##### Artifact (1)
-
-1 [Ghostfire Blade](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghostfire]+[Blade]) 
-
-##### Enchantment (1)
-
-1 [Trail of Mystery](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 
-
-##### Land (18)
-
-1 [Dismal Backwater](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]) 7 [Forest](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Island](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-40 Cards 
-
-##### Blue (4)
-
-1 [Wetland Sambar](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wetland]+[Sambar]) 1 [Force Away](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 1 [Crippling Chill](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crippling]+[Chill]) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[of]+[the]+[Hidden]+[Way]) 
-
-##### Black (2)
-
-1 [Bitter Revelation](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitter]+[Revelation]) 1 [Throttle](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Throttle]) 
-
-##### Green (7)
-
-1 [Trail of Mystery](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 2 [Awaken the Bear](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Awaken]+[the]+[Bear]) 1 [Sagu Archer](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Archer]) 1 [Pine Walker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pine]+[Walker]) 2 [Woolly Loxodon](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woolly]+[Loxodon]) 
-
-##### Multi colored (7)
-
-1 [Icefeather Aven](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefeather]+[Aven]) 1 [Sagu Mauler](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Mauler]) 5 [Abomination of Gudul](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abomination]+[of]+[Gudul]) 
-
-##### Colorless (20)
-
-1 [Ghostfire Blade](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghostfire]+[Blade]) 1 [Witness of the Ages](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witness]+[of]+[the]+[Ages]) 1 [Dismal Backwater](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]) 7 [Forest](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Island](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Ghostfire Blade](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghostfire]+[Blade]) 
-
-##### 2 (4)
-
-1 [Wetland Sambar](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wetland]+[Sambar]) 1 [Trail of Mystery](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 1 [Force Away](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 1 [Icefeather Aven](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefeather]+[Aven]) 
-
-##### 3 (3)
-
-1 [Crippling Chill](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crippling]+[Chill]) 2 [Awaken the Bear](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Awaken]+[the]+[Bear]) 
-
-##### 4 (1)
-
-1 [Bitter Revelation](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitter]+[Revelation]) 
-
-##### 5 (4)
-
-1 [Throttle](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Throttle]) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[of]+[the]+[Hidden]+[Way]) 1 [Sagu Archer](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Archer]) 1 [Pine Walker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pine]+[Walker]) 
-
-##### 6 (7)
-
-1 [Witness of the Ages](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witness]+[of]+[the]+[Ages]) 1 [Sagu Mauler](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Mauler]) 5 [Abomination of Gudul](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abomination]+[of]+[Gudul]) 
-
-##### 7 (2)
-
-2 [Woolly Loxodon](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woolly]+[Loxodon]) 
-
-22 Cards 
-
-##### Common (34)
-
-1 [Wetland Sambar](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wetland]+[Sambar]) 1 [Force Away](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 1 [Crippling Chill](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crippling]+[Chill]) 2 [Awaken the Bear](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Awaken]+[the]+[Bear]) 1 [Bitter Revelation](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitter]+[Revelation]) 1 [Throttle](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Throttle]) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[of]+[the]+[Hidden]+[Way]) 1 [Sagu Archer](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Archer]) 2 [Woolly Loxodon](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woolly]+[Loxodon]) 5 [Abomination of Gudul](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abomination]+[of]+[Gudul]) 1 [Dismal Backwater](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]) 7 [Forest](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Island](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Swamp](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (3)
-
-1 [Witness of the Ages](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witness]+[of]+[the]+[Ages]) 1 [Icefeather Aven](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefeather]+[Aven]) 1 [Pine Walker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pine]+[Walker]) 
-
-##### Rare (3)
-
-1 [Ghostfire Blade](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghostfire]+[Blade]) 1 [Trail of Mystery](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]) 1 [Sagu Mauler](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Mauler]) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wetland+Sambar) 
-
-[Deal Another Hand](https://web.archive.org/web/20141213000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abomination+of+Gudul)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Witness+of+the+Ages)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woolly+Loxodon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="david_ochoa">
+<h2>David Ochoa</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wetland]+[Sambar]">Wetland Sambar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Witness]+[of]+[the]+[Ages]">Witness of the Ages</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[of]+[the]+[Hidden]+[Way]">Mystic of the Hidden Way</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Archer]">Sagu Archer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefeather]+[Aven]">Icefeather Aven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Mauler]">Sagu Mauler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pine]+[Walker]">Pine Walker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woolly]+[Loxodon]">Woolly Loxodon</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abomination]+[of]+[Gudul]">Abomination of Gudul</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitter]+[Revelation]">Bitter Revelation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]">Force Away</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crippling]+[Chill]">Crippling Chill</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Awaken]+[the]+[Bear]">Awaken the Bear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Throttle]">Throttle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghostfire]+[Blade]">Ghostfire Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trail]+[of]+[Mystery]">Trail of Mystery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]">Dismal Backwater</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

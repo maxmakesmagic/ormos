@@ -441,121 +441,63 @@ With one round left, the German amateur now is one point away from his very firs
 
  
 
-#### Simon Ritzka
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Chainbreaker](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chainbreaker]) 1 [Grief Tyrant](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grief]+[Tyrant]) 1 [Heartmender](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heartmender]) 1 [Juvenile Gloomwidow](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Juvenile]+[Gloomwidow]) 1 [Merrow Wavebreakers](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merrow]+[Wavebreakers]) 1 [Morselhoarder](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Morselhoarder]) 1 [Old Ghastbark](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Old]+[Ghastbark]) 1 [Pili-Pala](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pili-Pala]) 1 [Reaper King](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reaper]+[King]) 1 [Rustrazor Butcher](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rustrazor]+[Butcher]) 1 [Scrapbasket](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scrapbasket]) 1 [Scuttlemutt](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttlemutt]) 1 [Scuzzback Scrapper](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuzzback]+[Scrapper]) 1 [Tatterkite](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tatterkite]) 1 [Tattermunge Witch](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tattermunge]+[Witch]) 1 [Valleymaker](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valleymaker]) 
-
-##### Sorcery (4)
-
-1 [Beseech the Queen](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Beseech]+[the]+[Queen]) 1 [Howl of the Night Pack](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Howl]+[of]+[the]+[Night]+[Pack]) 1 [River's Grasp](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[River]+[Grasp]) 1 [Splitting Headache](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splitting]+[Headache]) 
-
-##### Instant (2)
-
-1 [Manamorphose](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]) 1 [Viridescent Wisps](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridescent]+[Wisps]) 
-
-##### Land (17)
-
-5 [Mountain](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 8 [Forest](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Swamp](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Island](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Graven Cairns](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graven]+[Cairns]) 
-
-39 Cards 
-
-##### Blue (1)
-
-1 [Merrow Wavebreakers](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merrow]+[Wavebreakers]) 
-
-##### Black (2)
-
-1 [Beseech the Queen](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Beseech]+[the]+[Queen]) 1 [Splitting Headache](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splitting]+[Headache]) 
-
-##### Red (1)
-
-1 [Rustrazor Butcher](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rustrazor]+[Butcher]) 
-
-##### Green (3)
-
-1 [Juvenile Gloomwidow](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Juvenile]+[Gloomwidow]) 1 [Howl of the Night Pack](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Howl]+[of]+[the]+[Night]+[Pack]) 1 [Viridescent Wisps](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridescent]+[Wisps]) 
-
-##### Multi colored (10)
-
-1 [Grief Tyrant](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grief]+[Tyrant]) 1 [Heartmender](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heartmender]) 1 [Morselhoarder](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Morselhoarder]) 1 [Old Ghastbark](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Old]+[Ghastbark]) 1 [Reaper King](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reaper]+[King]) 1 [Scuzzback Scrapper](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuzzback]+[Scrapper]) 1 [Tattermunge Witch](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tattermunge]+[Witch]) 1 [Valleymaker](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valleymaker]) 1 [Manamorphose](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]) 1 [River's Grasp](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[River]+[Grasp]) 
-
-##### Colorless (22)
-
-5 [Mountain](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 8 [Forest](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Swamp](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Island](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Graven Cairns](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graven]+[Cairns]) 1 [Chainbreaker](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chainbreaker]) 1 [Pili-Pala](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pili-Pala]) 1 [Scrapbasket](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scrapbasket]) 1 [Scuttlemutt](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttlemutt]) 1 [Tatterkite](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tatterkite]) 
-
-39 Cards 
-
-##### 1 (2)
-
-1 [Scuzzback Scrapper](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuzzback]+[Scrapper]) 1 [Viridescent Wisps](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridescent]+[Wisps]) 
-
-##### 2 (6)
-
-1 [Chainbreaker](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chainbreaker]) 1 [Juvenile Gloomwidow](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Juvenile]+[Gloomwidow]) 1 [Pili-Pala](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pili-Pala]) 1 [Rustrazor Butcher](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rustrazor]+[Butcher]) 1 [Tattermunge Witch](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tattermunge]+[Witch]) 1 [Manamorphose](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]) 
-
-##### 3 (2)
-
-1 [Scuttlemutt](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttlemutt]) 1 [Tatterkite](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tatterkite]) 
-
-##### 4 (4)
-
-1 [Heartmender](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heartmender]) 1 [Scrapbasket](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scrapbasket]) 1 [River's Grasp](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[River]+[Grasp]) 1 [Splitting Headache](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splitting]+[Headache]) 
-
-##### 5 (2)
-
-1 [Merrow Wavebreakers](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merrow]+[Wavebreakers]) 1 [Old Ghastbark](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Old]+[Ghastbark]) 
-
-##### 6 (4)
-
-1 [Grief Tyrant](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grief]+[Tyrant]) 1 [Morselhoarder](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Morselhoarder]) 1 [Valleymaker](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valleymaker]) 1 [Beseech the Queen](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Beseech]+[the]+[Queen]) 
-
-##### 7 (1)
-
-1 [Howl of the Night Pack](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Howl]+[of]+[the]+[Night]+[Pack]) 
-
-##### 10 (1)
-
-1 [Reaper King](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reaper]+[King]) 
-
-22 Cards 
-
-##### Common (27)
-
-5 [Mountain](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 8 [Forest](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Swamp](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Island](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Chainbreaker](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chainbreaker]) 1 [Juvenile Gloomwidow](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Juvenile]+[Gloomwidow]) 1 [Merrow Wavebreakers](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merrow]+[Wavebreakers]) 1 [Morselhoarder](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Morselhoarder]) 1 [Old Ghastbark](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Old]+[Ghastbark]) 1 [Pili-Pala](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pili-Pala]) 1 [Rustrazor Butcher](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rustrazor]+[Butcher]) 1 [Scrapbasket](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scrapbasket]) 1 [Scuzzback Scrapper](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuzzback]+[Scrapper]) 1 [Splitting Headache](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splitting]+[Headache]) 1 [Viridescent Wisps](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridescent]+[Wisps]) 
-
-##### Uncommon (8)
-
-1 [Grief Tyrant](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grief]+[Tyrant]) 1 [Scuttlemutt](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttlemutt]) 1 [Tatterkite](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tatterkite]) 1 [Tattermunge Witch](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tattermunge]+[Witch]) 1 [Beseech the Queen](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Beseech]+[the]+[Queen]) 1 [Howl of the Night Pack](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Howl]+[of]+[the]+[Night]+[Pack]) 1 [Manamorphose](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]) 1 [River's Grasp](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[River]+[Grasp]) 
-
-##### Rare (4)
-
-1 [Graven Cairns](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graven]+[Cairns]) 1 [Heartmender](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heartmender]) 1 [Reaper King](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reaper]+[King]) 1 [Valleymaker](https://web.archive.org/web/20220808202327/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valleymaker]) 
-
-39 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain) 
-
-[Deal Another Hand](https://web.archive.org/web/20220808202327/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reaper+King)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scrapbasket)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tattermunge+Witch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merrow+Wavebreakers)
-
-a:27:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Graven Cairns";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Chainbreaker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Grief Tyrant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Heartmender";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Juvenile Gloomwidow";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Merrow Wavebreakers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Morselhoarder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Old Ghastbark";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pili-Pala";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Reaper King";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rustrazor Butcher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Scrapbasket";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Scuttlemutt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Scuzzback Scrapper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Tatterkite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tattermunge Witch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Valleymaker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Beseech the Queen";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Howl of the Night Pack";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Manamorphose";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"River's Grasp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Splitting Headache";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Viridescent Wisps";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="simon_ritzka">
+<h2>Simon Ritzka</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chainbreaker]">Chainbreaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grief]+[Tyrant]">Grief Tyrant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heartmender]">Heartmender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Juvenile]+[Gloomwidow]">Juvenile Gloomwidow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Merrow]+[Wavebreakers]">Merrow Wavebreakers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Morselhoarder]">Morselhoarder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Old]+[Ghastbark]">Old Ghastbark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pili-Pala]">Pili-Pala</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reaper]+[King]">Reaper King</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rustrazor]+[Butcher]">Rustrazor Butcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scrapbasket]">Scrapbasket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttlemutt]">Scuttlemutt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuzzback]+[Scrapper]">Scuzzback Scrapper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tatterkite]">Tatterkite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tattermunge]+[Witch]">Tattermunge Witch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valleymaker]">Valleymaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Beseech]+[the]+[Queen]">Beseech the Queen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Howl]+[of]+[the]+[Night]+[Pack]">Howl of the Night Pack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[River]+[Grasp]">River's Grasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splitting]+[Headache]">Splitting Headache</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]">Manamorphose</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridescent]+[Wisps]">Viridescent Wisps</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graven]+[Cairns]">Graven Cairns</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ## Feature Match: Round 14 - Fabio Reinhardt vs. Rogier Kleij
 

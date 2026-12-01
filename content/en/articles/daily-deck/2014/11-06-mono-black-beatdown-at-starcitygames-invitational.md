@@ -81,96 +81,59 @@ Looking over the list, one merit jumps out: [Squelching Leeches](https://web.arc
 
 There's another saucy card in the mix: [Gray Merchant of Asphodel](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel). A lot of people may have forgotten about "Dead Gary" with the introduction of all the new shiny toys in *Khans of Tarkir*, but with the relative lack of board sweepers, it's likely he'll be able to suck more than a few life points.
 
-#### Kenji Takawashi's Mono-Black Beatdown
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141106000000/http://magic.wizards.com/en/decklist/deck-list-d8f2482348ffa0f127ebea97675f595d?n=Kenji%20Takawashi%27s%20Mono-Black%20Beatdown)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Bloodsoaked Champion](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodsoaked]+[Champion]) 4 [Tormented Hero](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormented]+[Hero]) 4 [Gnarled Scarhide](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gnarled]+[Scarhide]) 4 [Pain Seer](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Seer]) 3 [Herald of Torment](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Herald]+[of]+[Torment]) 4 [Squelching Leeches](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Squelching]+[Leeches]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 
-
-##### Sorcery (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Instant (6)
-
-2 [Bile Blight](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 4 [Hero's Downfall](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### Land (23)
-
-3 [Bloodstained Mire](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 3 [Polluted Delta](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 17 [Swamp](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Bile Blight](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 4 [Master of the Feast](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[the]+[Feast]) 2 [Empty the Pits](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Empty]+[the]+[Pits]) 2 [Stain the Mind](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stain]+[the]+[Mind]) 2 [Whip of Erebos](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 3 [Dictate of Erebos](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[Erebos]) 
-
-##### Black (52)
-
-4 [Bloodsoaked Champion](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodsoaked]+[Champion]) 4 [Tormented Hero](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormented]+[Hero]) 4 [Gnarled Scarhide](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gnarled]+[Scarhide]) 4 [Pain Seer](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Seer]) 3 [Herald of Torment](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Herald]+[of]+[Torment]) 4 [Squelching Leeches](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Squelching]+[Leeches]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 4 [Thoughtseize](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Bile Blight](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 4 [Hero's Downfall](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Master of the Feast](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[the]+[Feast]) 2 [Empty the Pits](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Empty]+[the]+[Pits]) 2 [Stain the Mind](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stain]+[the]+[Mind]) 2 [Whip of Erebos](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 3 [Dictate of Erebos](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[Erebos]) 
-
-##### Colorless (23)
-
-3 [Bloodstained Mire](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 3 [Polluted Delta](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 17 [Swamp](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-75 Cards 
-
-##### 1 (16)
-
-4 [Bloodsoaked Champion](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodsoaked]+[Champion]) 4 [Tormented Hero](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormented]+[Hero]) 4 [Gnarled Scarhide](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gnarled]+[Scarhide]) 4 [Thoughtseize](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### 2 (8)
-
-4 [Pain Seer](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Seer]) 4 [Bile Blight](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 
-
-##### 3 (11)
-
-3 [Herald of Torment](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Herald]+[of]+[Torment]) 4 [Hero's Downfall](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Master of the Feast](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[the]+[Feast]) 
-
-##### 4 (8)
-
-4 [Squelching Leeches](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Squelching]+[Leeches]) 2 [Empty the Pits](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Empty]+[the]+[Pits]) 2 [Whip of Erebos](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 
-
-##### 5 (9)
-
-4 [Gray Merchant of Asphodel](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 2 [Stain the Mind](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stain]+[the]+[Mind]) 3 [Dictate of Erebos](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[Erebos]) 
-
-52 Cards 
-
-##### Common (21)
-
-4 [Gray Merchant of Asphodel](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 17 [Swamp](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (16)
-
-4 [Tormented Hero](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormented]+[Hero]) 4 [Gnarled Scarhide](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gnarled]+[Scarhide]) 4 [Squelching Leeches](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Squelching]+[Leeches]) 4 [Bile Blight](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 
-
-##### Rare (36)
-
-4 [Bloodsoaked Champion](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodsoaked]+[Champion]) 4 [Pain Seer](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Seer]) 3 [Herald of Torment](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Herald]+[of]+[Torment]) 4 [Thoughtseize](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Hero's Downfall](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 3 [Bloodstained Mire](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 3 [Polluted Delta](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Master of the Feast](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[the]+[Feast]) 2 [Stain the Mind](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stain]+[the]+[Mind]) 2 [Whip of Erebos](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 3 [Dictate of Erebos](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[Erebos]) 
-
-##### Mythic (2)
-
-2 [Empty the Pits](https://web.archive.org/web/20141106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Empty]+[the]+[Pits]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodsoaked+Champion) 
-
-[Deal Another Hand](https://web.archive.org/web/20141106000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Herald+of+Torment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
+<section class="archive-deck" data-deck id="kenji_takawashis_mono-black_beatdown">
+<h2>Kenji Takawashi's Mono-Black Beatdown</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodsoaked]+[Champion]">Bloodsoaked Champion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormented]+[Hero]">Tormented Hero</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gnarled]+[Scarhide]">Gnarled Scarhide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Seer]">Pain Seer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Herald]+[of]+[Torment]">Herald of Torment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Squelching]+[Leeches]">Squelching Leeches</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]">Gray Merchant of Asphodel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]">Bile Blight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]">Bloodstained Mire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]">Bile Blight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[the]+[Feast]">Master of the Feast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Empty]+[the]+[Pits]">Empty the Pits</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stain]+[the]+[Mind]">Stain the Mind</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]">Whip of Erebos</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[Erebos]">Dictate of Erebos</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

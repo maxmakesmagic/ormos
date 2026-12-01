@@ -116,105 +116,64 @@ One last card that I want to mention is [Jinxed Choker](https://web.archive.org/
 
 I could be wrong, but I think the most likely place to which one would descend (while gibbering) would be the fiery depths of heck. H-E-Double-hockey-sticks. They have plenty of fire there, tons of Madness, and I hear the guy who's in charge wields an axe made of frickin' lightning (or at least he or she should). Gibbering Descent enables the Madness of both [Fiery Temper](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) and [Violent Eruption](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Violent+Eruption), and is in turned enabled by [Lightning Axe](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Axe), [Kindle the Carnage](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kindle+the+Carnage), [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rix+Maadi%2C+Dungeon+Palace), and the Great Dame of Flame herself, [Jaya Ballard, Task Mage](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jaya+Ballard%2C+Task+Mage). All of these cards accelerate you to Hellbent, which is a nice place to be if you're a [Magus of the Scroll](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Scroll) or an anthropomorphized [Demonfire](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire). Once you get to your hand-free destination, let Gibbering Descent make it upkeep-free as well. That would make both [Sulfuric Vortex](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfuric+Vortex) and the aforementioned [Jinxed Choker](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jinxed+Choker) very happy.
 
-#### Descent Into Heck – Extended Legal
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-4 [Magus of the Scroll](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BScroll%5D) 2 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 
-
-##### Sorcery (6)
-
-4 [Kindle the Carnage](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKindle%5D+%5Bthe%5D+%5BCarnage%5D) 2 [Demonfire](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonfire%5D) 
-
-##### Instant (12)
-
-4 [Lightning Axe](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 4 [Fiery Temper](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Violent Eruption](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 
-
-##### Artifact (2)
-
-2 [Jinxed Choker](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJinxed%5D+%5BChoker%5D) 
-
-##### Enchantment (11)
-
-4 [Gibbering Descent](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BDescent%5D) 4 [Seal of Fire](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 3 [Sulfuric Vortex](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 
-
-##### Land (23)
-
-8 [Mountain](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Blood Crypt](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 1 [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 
-
-60 Cards 
-
-##### Black (4)
-
-4 [Gibbering Descent](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BDescent%5D) 
-
-##### Red (31)
-
-4 [Magus of the Scroll](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BScroll%5D) 2 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 4 [Seal of Fire](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 4 [Lightning Axe](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 3 [Sulfuric Vortex](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 4 [Fiery Temper](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Violent Eruption](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 4 [Kindle the Carnage](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKindle%5D+%5Bthe%5D+%5BCarnage%5D) 2 [Demonfire](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonfire%5D) 
-
-##### Colorless (25)
-
-8 [Mountain](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Blood Crypt](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 1 [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 2 [Jinxed Choker](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJinxed%5D+%5BChoker%5D) 
-
-60 Cards 
-
-##### 1 (14)
-
-4 [Magus of the Scroll](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BScroll%5D) 4 [Seal of Fire](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 4 [Lightning Axe](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 2 [Demonfire](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonfire%5D) 
-
-##### 3 (15)
-
-2 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 3 [Sulfuric Vortex](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 4 [Fiery Temper](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Kindle the Carnage](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKindle%5D+%5Bthe%5D+%5BCarnage%5D) 2 [Jinxed Choker](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJinxed%5D+%5BChoker%5D) 
-
-##### 4 (4)
-
-4 [Violent Eruption](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 
-
-##### 6 (4)
-
-4 [Gibbering Descent](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BDescent%5D) 
-
-37 Cards 
-
-##### Common (16)
-
-8 [Mountain](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Seal of Fire](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 4 [Fiery Temper](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### Uncommon (13)
-
-1 [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D) 4 [Lightning Axe](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 4 [Violent Eruption](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 4 [Kindle the Carnage](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKindle%5D+%5Bthe%5D+%5BCarnage%5D) 
-
-##### Rare (23)
-
-4 [Sulfurous Springs](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 4 [Magus of the Scroll](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BScroll%5D) 2 [Jaya Ballard, Task Mage](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D) 4 [Gibbering Descent](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BDescent%5D) 3 [Sulfuric Vortex](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 2 [Jinxed Choker](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJinxed%5D+%5BChoker%5D) 2 [Demonfire](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonfire%5D) 
-
-##### Mythic (8)
-
-4 [Bloodstained Mire](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Blood Crypt](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070418000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kindle+the+Carnage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfurous+Springs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gibbering+Descent)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seal+of+Fire)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodstained Mire";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Rix Maadi, Dungeon Palace";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Shinka, the Bloodsoaked Keep";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Magus of the Scroll";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Jaya Ballard, Task Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gibbering Descent";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seal of Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lightning Axe";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sulfuric Vortex";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiery Temper";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Violent Eruption";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kindle the Carnage";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jinxed Choker";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Demonfire";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="descent_into_heck__extended_legal">
+<h2>Descent Into Heck – Extended Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BScroll%5D">Magus of the Scroll</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJaya%5D+%5BBallard,%5D+%5BTask%5D+%5BMage%5D">Jaya Ballard, Task Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKindle%5D+%5Bthe%5D+%5BCarnage%5D">Kindle the Carnage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonfire%5D">Demonfire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D">Lightning Axe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D">Violent Eruption</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJinxed%5D+%5BChoker%5D">Jinxed Choker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BDescent%5D">Gibbering Descent</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D">Seal of Fire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D">Sulfuric Vortex</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D">Rix Maadi, Dungeon Palace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D">Shinka, the Bloodsoaked Keep</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Nether Traitor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nether+Traitor)
 
@@ -224,113 +183,59 @@ If you're not, like, a pyromaniac, and burning things to a crisp doesn't float y
 
 To help you get your Gibbering Descents out early, I've used [Putrid Imp](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Imp), [Zombie Infestation](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Infestation), and the card Mark Rosewater previewed on Monday, Gathan Raiders. A pair of [Nightshade Assassin](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightshade+Assassin)s are the only other Madness cards, but [Nether Traitor](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Traitor) and [Dread Return](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return) are fine to discard as well. I added some [Lavaborn Muse](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavaborn+Muse)s because they not only work well with multiple Gibbering Descents, but they also introduce a nice tension when you also have Braids and/or Kuon and/or [Razormane Masticore](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razormane+Masticore) on the table. If your opponent doesn't play any more permanents, Braids will quickly gobble up the existing ones, but if he or she does commit more cards to the board, the Muse will start doing it's old Lightning-Bolt-you-every-turn routine.
 
-#### Mmm…Braids – Extended Legal
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Putrid Imp](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BImp%5D) 4 [Nether Traitor](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 2 [Nightshade Assassin](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BAssassin%5D) 4 [Braids, Cabal Minion](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraids,%5D+%5BCabal%5D+%5BMinion%5D) 3 [Lavaborn Muse](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Waning Wurm](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaning%5D+%5BWurm%5D) 3 [Razormane Masticore](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazormane%5D+%5BMasticore%5D) 2 [Liege of the Pit](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiege%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 
-
-##### Sorcery (2)
-
-2 [Dread Return](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BReturn%5D) 
-
-##### Enchantment (9)
-
-1 [Kuon, Ogre Ascendant](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuon,%5D+%5BOgre%5D+%5BAscendant%5D) 4 [Gibbering Descent](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BDescent%5D) 4 [Zombie Infestation](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### Land (23)
-
-1 [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D) 13 [Swamp](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Blood Crypt](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Kher Keep](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 
-
-##### Other (3)
-
-3 Gathan Raider 
-
-60 Cards 
-
-##### Black (28)
-
-4 [Putrid Imp](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BImp%5D) 4 [Nether Traitor](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 1 [Kuon, Ogre Ascendant](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuon,%5D+%5BOgre%5D+%5BAscendant%5D) 2 [Nightshade Assassin](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BAssassin%5D) 4 [Braids, Cabal Minion](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraids,%5D+%5BCabal%5D+%5BMinion%5D) 1 [Waning Wurm](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaning%5D+%5BWurm%5D) 2 [Liege of the Pit](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiege%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 4 [Gibbering Descent](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BDescent%5D) 4 [Zombie Infestation](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 2 [Dread Return](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BReturn%5D) 
-
-##### Red (3)
-
-3 [Lavaborn Muse](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 
-
-##### Colorless (29)
-
-1 [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D) 13 [Swamp](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Blood Crypt](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Kher Keep](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 3 Gathan Raider 3 [Razormane Masticore](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazormane%5D+%5BMasticore%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Putrid Imp](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BImp%5D) 
-
-##### 2 (8)
-
-4 [Nether Traitor](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 4 [Zombie Infestation](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### 3 (1)
-
-1 [Kuon, Ogre Ascendant](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuon,%5D+%5BOgre%5D+%5BAscendant%5D) 
-
-##### 4 (12)
-
-2 [Nightshade Assassin](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BAssassin%5D) 4 [Braids, Cabal Minion](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraids,%5D+%5BCabal%5D+%5BMinion%5D) 3 [Lavaborn Muse](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 1 [Waning Wurm](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaning%5D+%5BWurm%5D) 2 [Dread Return](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BReturn%5D) 
-
-##### 5 (3)
-
-3 [Razormane Masticore](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazormane%5D+%5BMasticore%5D) 
-
-##### 6 (4)
-
-4 [Gibbering Descent](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BDescent%5D) 
-
-##### 8 (2)
-
-2 [Liege of the Pit](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiege%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 
-
-34 Cards 
-
-##### Common (20)
-
-13 [Swamp](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 Gathan Raider 4 [Putrid Imp](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BImp%5D) 
-
-##### Uncommon (10)
-
-1 [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D) 2 [Nightshade Assassin](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BAssassin%5D) 1 [Waning Wurm](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaning%5D+%5BWurm%5D) 4 [Zombie Infestation](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 2 [Dread Return](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BReturn%5D) 
-
-##### Rare (22)
-
-1 [Kher Keep](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 4 [Nether Traitor](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 1 [Kuon, Ogre Ascendant](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuon,%5D+%5BOgre%5D+%5BAscendant%5D) 4 [Braids, Cabal Minion](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraids,%5D+%5BCabal%5D+%5BMinion%5D) 3 [Lavaborn Muse](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 3 [Razormane Masticore](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazormane%5D+%5BMasticore%5D) 2 [Liege of the Pit](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiege%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 4 [Gibbering Descent](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BDescent%5D) 
-
-##### Mythic (8)
-
-4 [Bloodstained Mire](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Blood Crypt](https://web.archive.org/web/20070418000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rix+Maadi%2C+Dungeon+Palace)
-
-[Deal Another Hand](https://web.archive.org/web/20070418000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nether+Traitor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dread+Return)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Razormane+Masticore)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gibbering+Descent)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Rix Maadi, Dungeon Palace";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodstained Mire";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Kher Keep";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Putrid Imp";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nether Traitor";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Kuon, Ogre Ascendant";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Nightshade Assassin";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Braids, Cabal Minion";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lavaborn Muse";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Waning Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Razormane Masticore";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Liege of the Pit";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gibbering Descent";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Zombie Infestation";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dread Return";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="mmmbraids__extended_legal">
+<h2>Mmm…Braids – Extended Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BImp%5D">Putrid Imp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D">Nether Traitor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightshade%5D+%5BAssassin%5D">Nightshade Assassin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraids,%5D+%5BCabal%5D+%5BMinion%5D">Braids, Cabal Minion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D">Lavaborn Muse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaning%5D+%5BWurm%5D">Waning Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazormane%5D+%5BMasticore%5D">Razormane Masticore</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiege%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D">Liege of the Pit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BReturn%5D">Dread Return</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuon,%5D+%5BOgre%5D+%5BAscendant%5D">Kuon, Ogre Ascendant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BDescent%5D">Gibbering Descent</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D">Zombie Infestation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D">Rix Maadi, Dungeon Palace</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D">Kher Keep</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gathan+Raider">Gathan Raider</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until next time, have fun gibbering!
 

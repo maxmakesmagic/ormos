@@ -81,119 +81,70 @@ This deck even has shades of a WW beatdown deck, with four [Brave the Elements](
 
 Lastly, the four main-deck Blood Barons are a nod to the popularity of mono-black, and certainly can't hurt to have in this format.
 
-#### Dennis Bogdanov's Devotion to White
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20131202000000/http://magic.wizards.com/en/decklist/deck-list-c40c18796a329176abf19145d972ad88.txt?n=Dennis%20Bogdanov%27s%20Devotion%20to%20White)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (6)
-
-2 [Ajani, Caller of the Pride](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Caller]+[of]+[the]+[Pride]) 2 [Elspeth, Sun's Champion](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 2 [Gideon, Champion of Justice](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon,]+[Champion]+[of]+[Justice]) 
-
-##### Creature (23)
-
-4 [Blood Baron of Vizkopa](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]) 4 [Precinct Captain](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Precinct]+[Captain]) 3 [Imposing Sovereign](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imposing]+[Sovereign]) 4 [Boros Reckoner](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 4 [Soldier of the Pantheon](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 2 [Angel of Serenity](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Angel]+[of]+[Serenity]) 2 [Heliod, God of the Sun](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heliod,]+[God]+[of]+[the]+[Sun]) 
-
-##### Instant (4)
-
-4 [Brave the Elements](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brave]+[the]+[Elements]) 
-
-##### Artifact (3)
-
-3 [Spear of Heliod](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 
-
-##### Land (24)
-
-4 [Godless Shrine](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Temple of Silence](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 12 [Plains](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-60 Cards 
-
-##### Sideboard (11)
-
-2 [Thoughtseize](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Orzhov Charm](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Charm]) 2 [Fiendslayer Paladin](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fiendslayer]+[Paladin]) 2 [Celestial Flare](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Celestial]+[Flare]) 1 [Rootborn Defenses](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootborn]+[Defenses]) 2 [Glare of Heresy](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 
-
-##### White (35)
-
-4 [Precinct Captain](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Precinct]+[Captain]) 3 [Imposing Sovereign](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imposing]+[Sovereign]) 4 [Soldier of the Pantheon](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 2 [Angel of Serenity](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Angel]+[of]+[Serenity]) 2 [Heliod, God of the Sun](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heliod,]+[God]+[of]+[the]+[Sun]) 4 [Brave the Elements](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brave]+[the]+[Elements]) 3 [Spear of Heliod](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 2 [Ajani, Caller of the Pride](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Caller]+[of]+[the]+[Pride]) 2 [Elspeth, Sun's Champion](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 2 [Gideon, Champion of Justice](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon,]+[Champion]+[of]+[Justice]) 2 [Fiendslayer Paladin](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fiendslayer]+[Paladin]) 2 [Celestial Flare](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Celestial]+[Flare]) 1 [Rootborn Defenses](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootborn]+[Defenses]) 2 [Glare of Heresy](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 
-
-##### Black (2)
-
-2 [Thoughtseize](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Multi colored (10)
-
-4 [Blood Baron of Vizkopa](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]) 4 [Boros Reckoner](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 2 [Orzhov Charm](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Charm]) 
-
-##### Colorless (24)
-
-4 [Godless Shrine](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Temple of Silence](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 12 [Plains](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-71 Cards 
-
-##### 1 (10)
-
-4 [Soldier of the Pantheon](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 4 [Brave the Elements](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brave]+[the]+[Elements]) 2 [Thoughtseize](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### 2 (13)
-
-4 [Precinct Captain](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Precinct]+[Captain]) 3 [Imposing Sovereign](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imposing]+[Sovereign]) 2 [Orzhov Charm](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Charm]) 2 [Celestial Flare](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Celestial]+[Flare]) 2 [Glare of Heresy](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 
-
-##### 3 (12)
-
-4 [Boros Reckoner](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 3 [Spear of Heliod](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 2 [Ajani, Caller of the Pride](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Caller]+[of]+[the]+[Pride]) 2 [Fiendslayer Paladin](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fiendslayer]+[Paladin]) 1 [Rootborn Defenses](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootborn]+[Defenses]) 
-
-##### 4 (4)
-
-2 [Heliod, God of the Sun](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heliod,]+[God]+[of]+[the]+[Sun]) 2 [Gideon, Champion of Justice](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon,]+[Champion]+[of]+[Justice]) 
-
-##### 5 (4)
-
-4 [Blood Baron of Vizkopa](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]) 
-
-##### 6 (2)
-
-2 [Elspeth, Sun's Champion](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-##### 7 (2)
-
-2 [Angel of Serenity](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Angel]+[of]+[Serenity]) 
-
-47 Cards 
-
-##### Common (15)
-
-12 [Plains](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Celestial Flare](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Celestial]+[Flare]) 1 [Rootborn Defenses](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootborn]+[Defenses]) 
-
-##### Uncommon (8)
-
-4 [Brave the Elements](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brave]+[the]+[Elements]) 2 [Orzhov Charm](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Charm]) 2 [Glare of Heresy](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 
-
-##### Rare (34)
-
-4 [Godless Shrine](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Temple of Silence](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 4 [Precinct Captain](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Precinct]+[Captain]) 3 [Imposing Sovereign](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imposing]+[Sovereign]) 4 [Boros Reckoner](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 4 [Soldier of the Pantheon](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 3 [Spear of Heliod](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 2 [Thoughtseize](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Fiendslayer Paladin](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fiendslayer]+[Paladin]) 
-
-##### Mythic (14)
-
-4 [Blood Baron of Vizkopa](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]) 2 [Angel of Serenity](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Angel]+[of]+[Serenity]) 2 [Heliod, God of the Sun](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heliod,]+[God]+[of]+[the]+[Sun]) 2 [Ajani, Caller of the Pride](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Caller]+[of]+[the]+[Pride]) 2 [Elspeth, Sun's Champion](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 2 [Gideon, Champion of Justice](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon,]+[Champion]+[of]+[Justice]) 
-
-71 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine) 
-
-[Deal Another Hand](https://web.archive.org/web/20131202000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angel+of+Serenity)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soldier+of+the+Pantheon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Reckoner)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Silence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angel+of+Serenity)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spear+of+Heliod)
+<section class="archive-deck" data-deck id="dennis_bogdanovs_devotion_to_white">
+<h2>Dennis Bogdanov's Devotion to White</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Caller]+[of]+[the]+[Pride]">Ajani, Caller of the Pride</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]">Elspeth, Sun's Champion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon,]+[Champion]+[of]+[Justice]">Gideon, Champion of Justice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]">Blood Baron of Vizkopa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Precinct]+[Captain]">Precinct Captain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imposing]+[Sovereign]">Imposing Sovereign</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]">Boros Reckoner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]">Soldier of the Pantheon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Angel]+[of]+[Serenity]">Angel of Serenity</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heliod,]+[God]+[of]+[the]+[Sun]">Heliod, God of the Sun</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brave]+[the]+[Elements]">Brave the Elements</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]">Spear of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]">Temple of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (11)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Charm]">Orzhov Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fiendslayer]+[Paladin]">Fiendslayer Paladin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Celestial]+[Flare]">Celestial Flare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootborn]+[Defenses]">Rootborn Defenses</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]">Glare of Heresy</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
   

@@ -63,114 +63,68 @@ The first game of the quarterfinals was hardest for him. He wanted to take home 
 
 He was quite overcome by day's events. His many supporters wouldn't let him pass without shaking his hand, patting him on the back, and shouting out his victory. All he could add to the celebration was that "Winning is wonderful!"
 
-#### Carlos Romao
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Nightscape Apprentice](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BApprentice%5D) 2 [Thunderscape Familiar](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderscape%5D+%5BFamiliar%5D) 1 [Cinder Shade](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BShade%5D) 1 [Caldera Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaldera%5D+%5BKavu%5D) 1 [Plague Spitter](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 1 [Hooded Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BKavu%5D) 1 [Kavu Runner](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BRunner%5D) 1 [Slimy Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlimy%5D+%5BKavu%5D) 1 [Stormscape Battlemage](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BBattlemage%5D) 2 [Quirion Trailblazer](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BTrailblazer%5D) 1 [Voracious Cobra](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoracious%5D+%5BCobra%5D) 1 [Firescreamer](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirescreamer%5D) 1 [Root Greevil](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot%5D+%5BGreevil%5D) 2 [Serpentine Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpentine%5D+%5BKavu%5D) 1 [Duskwalker](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskwalker%5D) 
-
-##### Sorcery (2)
-
-1 [Tribal Flames](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BFlames%5D) 1 [Diabolic Intent](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 
-
-##### Instant (3)
-
-1 [Zap](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 1 [Magma Burst](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BBurst%5D) 1 [Death Bomb](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BBomb%5D) 
-
-##### Land (17)
-
-5 [Forest](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Sideboard (4)
-
-1 [Honorable Scout](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonorable%5D+%5BScout%5D) 1 [Wallop](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWallop%5D) 1 [Viashino Grappler](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BGrappler%5D) 1 [Ravenous Rats](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 
-
-##### White (1)
-
-1 [Honorable Scout](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonorable%5D+%5BScout%5D) 
-
-##### Blue (1)
-
-1 [Stormscape Battlemage](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BBattlemage%5D) 
-
-##### Black (7)
-
-1 [Nightscape Apprentice](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BApprentice%5D) 1 [Plague Spitter](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 1 [Firescreamer](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirescreamer%5D) 1 [Duskwalker](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskwalker%5D) 1 [Diabolic Intent](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 1 [Death Bomb](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BBomb%5D) 1 [Ravenous Rats](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 
-
-##### Red (10)
-
-2 [Thunderscape Familiar](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderscape%5D+%5BFamiliar%5D) 1 [Caldera Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaldera%5D+%5BKavu%5D) 1 [Hooded Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BKavu%5D) 1 [Kavu Runner](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BRunner%5D) 1 [Slimy Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlimy%5D+%5BKavu%5D) 1 [Tribal Flames](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BFlames%5D) 1 [Zap](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 1 [Magma Burst](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BBurst%5D) 1 [Viashino Grappler](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BGrappler%5D) 
-
-##### Green (6)
-
-2 [Quirion Trailblazer](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BTrailblazer%5D) 1 [Root Greevil](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot%5D+%5BGreevil%5D) 2 [Serpentine Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpentine%5D+%5BKavu%5D) 1 [Wallop](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWallop%5D) 
-
-##### Multi colored (2)
-
-1 [Cinder Shade](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BShade%5D) 1 [Voracious Cobra](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoracious%5D+%5BCobra%5D) 
-
-##### Colorless (17)
-
-5 [Forest](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-44 Cards 
-
-##### 1 (3)
-
-1 [Nightscape Apprentice](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BApprentice%5D) 1 [Duskwalker](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskwalker%5D) 1 [Honorable Scout](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonorable%5D+%5BScout%5D) 
-
-##### 2 (6)
-
-2 [Thunderscape Familiar](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderscape%5D+%5BFamiliar%5D) 1 [Tribal Flames](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BFlames%5D) 1 [Diabolic Intent](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 1 [Wallop](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWallop%5D) 1 [Ravenous Rats](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 
-
-##### 3 (8)
-
-1 [Cinder Shade](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BShade%5D) 1 [Caldera Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaldera%5D+%5BKavu%5D) 1 [Plague Spitter](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 1 [Hooded Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BKavu%5D) 1 [Slimy Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlimy%5D+%5BKavu%5D) 1 [Stormscape Battlemage](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BBattlemage%5D) 1 [Zap](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 1 [Viashino Grappler](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BGrappler%5D) 
-
-##### 4 (8)
-
-1 [Kavu Runner](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BRunner%5D) 2 [Quirion Trailblazer](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BTrailblazer%5D) 1 [Voracious Cobra](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoracious%5D+%5BCobra%5D) 1 [Firescreamer](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirescreamer%5D) 1 [Root Greevil](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot%5D+%5BGreevil%5D) 1 [Magma Burst](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BBurst%5D) 1 [Death Bomb](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BBomb%5D) 
-
-##### 5 (2)
-
-2 [Serpentine Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpentine%5D+%5BKavu%5D) 
-
-27 Cards 
-
-##### Common (37)
-
-1 [Nightscape Apprentice](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BApprentice%5D) 2 [Thunderscape Familiar](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderscape%5D+%5BFamiliar%5D) 1 [Caldera Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaldera%5D+%5BKavu%5D) 1 [Hooded Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BKavu%5D) 1 [Slimy Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlimy%5D+%5BKavu%5D) 2 [Quirion Trailblazer](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BTrailblazer%5D) 1 [Firescreamer](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirescreamer%5D) 1 [Root Greevil](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot%5D+%5BGreevil%5D) 2 [Serpentine Kavu](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpentine%5D+%5BKavu%5D) 1 [Duskwalker](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskwalker%5D) 1 [Tribal Flames](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BFlames%5D) 1 [Zap](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 1 [Magma Burst](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BBurst%5D) 1 [Death Bomb](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BBomb%5D) 5 [Forest](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Honorable Scout](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonorable%5D+%5BScout%5D) 1 [Viashino Grappler](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BGrappler%5D) 1 [Ravenous Rats](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 
-
-##### Uncommon (6)
-
-1 [Cinder Shade](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BShade%5D) 1 [Plague Spitter](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 1 [Kavu Runner](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BRunner%5D) 1 [Stormscape Battlemage](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BBattlemage%5D) 1 [Voracious Cobra](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoracious%5D+%5BCobra%5D) 1 [Wallop](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWallop%5D) 
-
-##### Rare (1)
-
-1 [Diabolic Intent](https://web.archive.org/web/20010311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 
-
-44 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nightscape+Apprentice)
-
-[Deal Another Hand](https://web.archive.org/web/20010311000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quirion+Trailblazer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stormscape+Battlemage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cinder+Shade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duskwalker)
-
-a:28:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Nightscape Apprentice";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Thunderscape Familiar";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cinder Shade";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Caldera Kavu";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Plague Spitter";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hooded Kavu";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Kavu Runner";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Slimy Kavu";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Stormscape Battlemage";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Quirion Trailblazer";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Voracious Cobra";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Firescreamer";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Root Greevil";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serpentine Kavu";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Duskwalker";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tribal Flames";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Diabolic Intent";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"Zap";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Magma Burst";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Death Bomb";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Honorable Scout";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Wallop";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Viashino Grappler";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="carlos_romao">
+<h2>Carlos Romao</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BApprentice%5D">Nightscape Apprentice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderscape%5D+%5BFamiliar%5D">Thunderscape Familiar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BShade%5D">Cinder Shade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaldera%5D+%5BKavu%5D">Caldera Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D">Plague Spitter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BKavu%5D">Hooded Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BRunner%5D">Kavu Runner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlimy%5D+%5BKavu%5D">Slimy Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BBattlemage%5D">Stormscape Battlemage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BTrailblazer%5D">Quirion Trailblazer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoracious%5D+%5BCobra%5D">Voracious Cobra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirescreamer%5D">Firescreamer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot%5D+%5BGreevil%5D">Root Greevil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpentine%5D+%5BKavu%5D">Serpentine Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskwalker%5D">Duskwalker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BFlames%5D">Tribal Flames</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D">Diabolic Intent</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D">Zap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BBurst%5D">Magma Burst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BBomb%5D">Death Bomb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (4)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonorable%5D+%5BScout%5D">Honorable Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWallop%5D">Wallop</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BGrappler%5D">Viashino Grappler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

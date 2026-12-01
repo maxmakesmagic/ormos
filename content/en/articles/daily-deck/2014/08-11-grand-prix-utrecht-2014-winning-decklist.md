@@ -60,100 +60,63 @@ render_recovery:
 ---
 Congratulation to Oliver Polak-Rottmann, who won the weekend's [Grand Prix Utrecht 2014](/en/articles/event-coverage/undated/grand-prix-utrecht-2014-coverage-events) with his Mono-Blue Devotion deck.
 
-#### Mono-Blue Devotion by Oliver Polak-Rottmann
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140811000000/http://magic.wizards.com/en/decklist/deck-list-cc8a006948d34e91ac82a7b5abe42479.txt?n=Mono-Blue%20Devotion%20by%20Oliver%20Polak-Rottmann)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Master of Waves](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2BWaves) 4 [Cloudfin Raptor](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudfin%2BRaptor) 4 [Nightveil Specter](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nightveil%2BSpecter) 4 [Tidebinder Mage](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tidebinder%2BMage) 4 [Frostburn Weird](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Frostburn%2BWeird) 4 [Thassa, God of the Sea](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thassa%252C%2BGod%2Bof%2Bthe%2BSea) 4 [Judge's Familiar](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Judge%2527s%2BFamiliar) 
-
-##### Instant (4)
-
-1 [Cyclonic Rift](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cyclonic%2BRift) 3 [Rapid Hybridization](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rapid%2BHybridization) 
-
-##### Artifact (3)
-
-1 [Hall of Triumph](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hall%2Bof%2BTriumph) 2 [Bident of Thassa](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bident%2Bof%2BThassa) 
-
-##### Land (25)
-
-20 [Island](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 4 [Mutavault](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nykthos%252C%2BShrine%2Bto%2BNyx) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Cyclonic Rift](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cyclonic%2BRift) 2 [Domestication](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Domestication) 1 [Polymorphist's Jest](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polymorphist%2527s%2BJest) 1 AEtherling 2 [Negate](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate) 2 [Dissolve](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 1 [Dispel](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dispel) 3 [Gainsay](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gainsay) 2 [Jace, Architect of Thought](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2BArchitect%2Bof%2BThought) 
-
-##### Blue (36)
-
-4 [Master of Waves](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2BWaves) 4 [Cloudfin Raptor](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudfin%2BRaptor) 2 [Bident of Thassa](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bident%2Bof%2BThassa) 2 [Cyclonic Rift](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cyclonic%2BRift) 3 [Rapid Hybridization](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rapid%2BHybridization) 4 [Tidebinder Mage](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tidebinder%2BMage) 4 [Thassa, God of the Sea](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thassa%252C%2BGod%2Bof%2Bthe%2BSea) 2 [Domestication](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Domestication) 1 [Polymorphist's Jest](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polymorphist%2527s%2BJest) 2 [Negate](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate) 2 [Dissolve](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 1 [Dispel](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dispel) 3 [Gainsay](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gainsay) 2 [Jace, Architect of Thought](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2BArchitect%2Bof%2BThought) 
-
-##### Multi colored (12)
-
-4 [Nightveil Specter](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nightveil%2BSpecter) 4 [Frostburn Weird](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Frostburn%2BWeird) 4 [Judge's Familiar](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Judge%2527s%2BFamiliar) 
-
-##### Colorless (27)
-
-1 [Hall of Triumph](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hall%2Bof%2BTriumph) 20 [Island](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 4 [Mutavault](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nykthos%252C%2BShrine%2Bto%2BNyx) 1 AEtherling 
-
-75 Cards 
-
-##### (1)
-
-1 AEtherling 
-
-##### 1 (12)
-
-4 [Cloudfin Raptor](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudfin%2BRaptor) 3 [Rapid Hybridization](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rapid%2BHybridization) 4 [Judge's Familiar](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Judge%2527s%2BFamiliar) 1 [Dispel](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dispel) 
-
-##### 2 (15)
-
-2 [Cyclonic Rift](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cyclonic%2BRift) 4 [Tidebinder Mage](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tidebinder%2BMage) 4 [Frostburn Weird](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Frostburn%2BWeird) 2 [Negate](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate) 3 [Gainsay](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gainsay) 
-
-##### 3 (12)
-
-1 [Hall of Triumph](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hall%2Bof%2BTriumph) 4 [Nightveil Specter](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nightveil%2BSpecter) 4 [Thassa, God of the Sea](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thassa%252C%2BGod%2Bof%2Bthe%2BSea) 1 [Polymorphist's Jest](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polymorphist%2527s%2BJest) 2 [Dissolve](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 
-
-##### 4 (10)
-
-4 [Master of Waves](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2BWaves) 2 [Bident of Thassa](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bident%2Bof%2BThassa) 2 [Domestication](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Domestication) 2 [Jace, Architect of Thought](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2BArchitect%2Bof%2BThought) 
-
-50 Cards 
-
-##### Common (32)
-
-4 [Cloudfin Raptor](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudfin%2BRaptor) 4 [Frostburn Weird](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Frostburn%2BWeird) 20 [Island](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 1 AEtherling 2 [Negate](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Negate) 1 [Dispel](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dispel) 
-
-##### Uncommon (12)
-
-3 [Rapid Hybridization](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rapid%2BHybridization) 4 [Judge's Familiar](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Judge%2527s%2BFamiliar) 2 [Dissolve](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 3 [Gainsay](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gainsay) 
-
-##### Rare (21)
-
-1 [Hall of Triumph](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hall%2Bof%2BTriumph) 2 [Bident of Thassa](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bident%2Bof%2BThassa) 2 [Cyclonic Rift](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cyclonic%2BRift) 4 [Nightveil Specter](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nightveil%2BSpecter) 4 [Tidebinder Mage](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tidebinder%2BMage) 4 [Mutavault](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nykthos%252C%2BShrine%2Bto%2BNyx) 2 [Domestication](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Domestication) 1 [Polymorphist's Jest](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polymorphist%2527s%2BJest) 
-
-##### Mythic (10)
-
-4 [Master of Waves](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Master%2Bof%2BWaves) 4 [Thassa, God of the Sea](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thassa%252C%2BGod%2Bof%2Bthe%2BSea) 2 [Jace, Architect of Thought](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2BArchitect%2Bof%2BThought) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Waves) 
-
-[Deal Another Hand](https://web.archive.org/web/20140811000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Waves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudfin+Raptor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frostburn+Weird)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Judge%27s+Familiar)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rapid+Hybridization)
+<section class="archive-deck" data-deck id="mono-blue_devotion_by_oliver_polak-rottmann">
+<h2>Mono-Blue Devotion by Oliver Polak-Rottmann</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Master%2Bof%2BWaves">Master of Waves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cloudfin%2BRaptor">Cloudfin Raptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nightveil%2BSpecter">Nightveil Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tidebinder%2BMage">Tidebinder Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Frostburn%2BWeird">Frostburn Weird</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thassa%252C%2BGod%2Bof%2Bthe%2BSea">Thassa, God of the Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Judge%2527s%2BFamiliar">Judge's Familiar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cyclonic%2BRift">Cyclonic Rift</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rapid%2BHybridization">Rapid Hybridization</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hall%2Bof%2BTriumph">Hall of Triumph</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bident%2Bof%2BThassa">Bident of Thassa</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mutavault">Mutavault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nykthos%252C%2BShrine%2Bto%2BNyx">Nykthos, Shrine to Nyx</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cyclonic%2BRift">Cyclonic Rift</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Domestication">Domestication</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Polymorphist%2527s%2BJest">Polymorphist's Jest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=AEtherling">AEtherling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Negate">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dissolve">Dissolve</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dispel">Dispel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gainsay">Gainsay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Jace%252C%2BArchitect%2Bof%2BThought">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

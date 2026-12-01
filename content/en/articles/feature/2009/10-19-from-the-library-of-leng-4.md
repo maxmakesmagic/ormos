@@ -124,109 +124,69 @@ Creatures are one of the most effective means of dealing damage in **Magic**, bu
 Your main concern is to keep in mind [Autumn Willow](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Autumn+Willow)'s strengths and keep from inadvertently countering them. For example, while [Fyndhorn Elves](https://web.archive.org/web/20091019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fyndhorn%2BElves) or [Llanowar Elves](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) seem like good additions to the deck—they provide fast mana for getting out your expensive creatures—your opponent will probably have a hand full of anti-creature cards that she hasn't been able to use on [Autumn Willow](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Autumn+Willow) and [Blinking Spirit](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinking+Spirit). This deck capitalizes on your opponent's having dead cards in her hand, and if she can't use her [Terror](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) on [Autumn Willow](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Autumn+Willow), she will most certainly use it on Elves.  
  —Melody Alder
 
-#### The Untouchables
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Autumn Willow](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutumn%5D+%5BWillow%5D) 4 [Blinking Spirit](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinking%5D+%5BSpirit%5D) 
-
-##### Sorcery (8)
-
-4 [Wrath of God](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 1 [Balance](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalance%5D) 2 [Hurricane](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 1 [Forgotten Lore](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BLore%5D) 
-
-##### Instant (8)
-
-4 [Swords to Plowshares](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 1 [Reverse Damage](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverse%5D+%5BDamage%5D) 2 [Disenchant](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Divine Offering](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 
-
-##### Artifact (7)
-
-1 [Jalum Tome](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJalum%5D+%5BTome%5D) 1 [Ivory Tower](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 1 [Fountain of Youth](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFountain%5D+%5Bof%5D+%5BYouth%5D) 1 [Zuran Orb](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 2 [Barbed Sextant](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BSextant%5D) 1 [Icy Manipulator](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 
-
-##### Enchantment (6)
-
-2 [Spirit Link](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLink%5D) 1 [Land Tax](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 1 [Arenson's Aura](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArenson%5D+%5BAura%5D) 1 [Sylvan Library](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 1 [Primal Order](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BOrder%5D) 
-
-##### Land (24)
-
-11 [Forest](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 13 [Plains](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-61 Cards 
-
-##### White (21)
-
-4 [Blinking Spirit](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinking%5D+%5BSpirit%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 4 [Wrath of God](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 1 [Reverse Damage](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverse%5D+%5BDamage%5D) 2 [Disenchant](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Spirit Link](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLink%5D) 1 [Divine Offering](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 1 [Land Tax](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 1 [Arenson's Aura](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArenson%5D+%5BAura%5D) 1 [Balance](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalance%5D) 
-
-##### Green (9)
-
-4 [Autumn Willow](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutumn%5D+%5BWillow%5D) 2 [Hurricane](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 1 [Sylvan Library](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 1 [Forgotten Lore](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BLore%5D) 1 [Primal Order](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BOrder%5D) 
-
-##### Colorless (31)
-
-11 [Forest](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 13 [Plains](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Jalum Tome](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJalum%5D+%5BTome%5D) 1 [Ivory Tower](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 1 [Fountain of Youth](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFountain%5D+%5Bof%5D+%5BYouth%5D) 1 [Zuran Orb](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 2 [Barbed Sextant](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BSextant%5D) 1 [Icy Manipulator](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 
-
-61 Cards 
-
-##### 1 (13)
-
-4 [Swords to Plowshares](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 2 [Spirit Link](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLink%5D) 1 [Land Tax](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 1 [Ivory Tower](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 2 [Barbed Sextant](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BSextant%5D) 2 [Hurricane](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 1 [Forgotten Lore](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BLore%5D) 
-
-##### 2 (5)
-
-2 [Disenchant](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Divine Offering](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 1 [Balance](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalance%5D) 1 [Sylvan Library](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 
-
-##### 3 (3)
-
-1 [Reverse Damage](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverse%5D+%5BDamage%5D) 1 [Arenson's Aura](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArenson%5D+%5BAura%5D) 1 [Jalum Tome](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJalum%5D+%5BTome%5D) 
-
-##### 4 (10)
-
-4 [Blinking Spirit](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinking%5D+%5BSpirit%5D) 4 [Wrath of God](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 1 [Icy Manipulator](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Primal Order](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BOrder%5D) 
-
-##### 6 (4)
-
-4 [Autumn Willow](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutumn%5D+%5BWillow%5D) 
-
-35 Cards 
-
-##### Common (30)
-
-11 [Forest](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 13 [Plains](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Disenchant](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Divine Offering](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 1 [Jalum Tome](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJalum%5D+%5BTome%5D) 2 [Barbed Sextant](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BSextant%5D) 
-
-##### Uncommon (12)
-
-4 [Swords to Plowshares](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 2 [Spirit Link](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLink%5D) 1 [Arenson's Aura](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArenson%5D+%5BAura%5D) 1 [Ivory Tower](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 1 [Fountain of Youth](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFountain%5D+%5Bof%5D+%5BYouth%5D) 1 [Zuran Orb](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 1 [Icy Manipulator](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Forgotten Lore](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BLore%5D) 
-
-##### Rare (17)
-
-4 [Autumn Willow](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutumn%5D+%5BWillow%5D) 4 [Blinking Spirit](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinking%5D+%5BSpirit%5D) 4 [Wrath of God](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 1 [Reverse Damage](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverse%5D+%5BDamage%5D) 2 [Hurricane](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 1 [Sylvan Library](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 1 [Primal Order](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BOrder%5D) 
-
-##### Mythic (2)
-
-1 [Land Tax](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 1 [Balance](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalance%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20091019000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fountain+of+Youth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jalum+Tome)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ivory+Tower)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Autumn+Willow)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hurricane)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Autumn Willow";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinking Spirit";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Swords to Plowshares";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Reverse Damage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disenchant";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Spirit Link";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Divine Offering";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Land Tax";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Arenson's Aura";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Balance";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Jalum Tome";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ivory Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fountain of Youth";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Zuran Orb";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Barbed Sextant";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Icy Manipulator";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hurricane";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sylvan Library";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Forgotten Lore";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Primal Order";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_untouchables">
+<h2>The Untouchables</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutumn%5D+%5BWillow%5D">Autumn Willow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinking%5D+%5BSpirit%5D">Blinking Spirit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalance%5D">Balance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D">Hurricane</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BLore%5D">Forgotten Lore</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D">Swords to Plowshares</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverse%5D+%5BDamage%5D">Reverse Damage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D">Divine Offering</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJalum%5D+%5BTome%5D">Jalum Tome</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D">Ivory Tower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFountain%5D+%5Bof%5D+%5BYouth%5D">Fountain of Youth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D">Zuran Orb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BSextant%5D">Barbed Sextant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D">Icy Manipulator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLink%5D">Spirit Link</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D">Land Tax</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArenson%5D+%5BAura%5D">Arenson's Aura</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D">Sylvan Library</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BOrder%5D">Primal Order</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -273,109 +233,68 @@ There are several decent combos in this deck, each designed to give your opponen
 Single-color decks are notoriously vulnerable, which is why sideboarding is so important. When playing against a white deck, switch in four [Gloom](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gloom)s along with [Ihsan's Shade](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ihsan%27s+Shade)s and [Irini Sengir](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irini+Sengir)s. Against green decks, use [Irini Sengir](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irini+Sengir)s and [Deathgrip](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathgrip)s to limit non-creature cards. If playing against a black deck, take out [Bad Moon](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bad+Moon)s and [Terror](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror)s and put in [Bog Wraith](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bog+Wraith)s. And if playing against a "weenie-madness" deck, well—it's feeding time for Dead Men Walking.  
  —Jon Wilkie
 
-#### Dead Men Walking
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-3 [Will-o'-the-Wisp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-o%27-the-Wisp%5D) 3 [Armor Thrull](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmor%5D+%5BThrull%5D) 2 [Baron Sengir](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaron%5D+%5BSengir%5D) 2 [Grandmother Sengir](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrandmother%5D+%5BSengir%5D) 4 [Krovikan Vampire](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrovikan%5D+%5BVampire%5D) 4 [Sengir Vampire](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 3 [Vampire Bats](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BBats%5D) 
-
-##### Sorcery (2)
-
-2 [Soul Exchange](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BExchange%5D) 
-
-##### Instant (6)
-
-2 [Terror](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 4 [Dark Ritual](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 
-
-##### Enchantment (7)
-
-3 [Bad Moon](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 2 [Feast of the Unicorn](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeast%5D+%5Bof%5D+%5Bthe%5D+%5BUnicorn%5D) 2 [Unholy Strength](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BStrength%5D) 
-
-##### Land (24)
-
-4 [Ebon Stronghold](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEbon%5D+%5BStronghold%5D) 20 [Swamp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Bog Wraith](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BWraith%5D) 2 [Ihsan's Shade](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIhsan%5D+%5BShade%5D) 2 [Irini Sengir](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrini%5D+%5BSengir%5D) 4 [Gloom](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloom%5D) 3 [Deathgrip](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathgrip%5D) 
-
-##### Black (51)
-
-3 [Will-o'-the-Wisp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-o%27-the-Wisp%5D) 3 [Armor Thrull](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmor%5D+%5BThrull%5D) 2 [Baron Sengir](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaron%5D+%5BSengir%5D) 2 [Grandmother Sengir](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrandmother%5D+%5BSengir%5D) 4 [Krovikan Vampire](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrovikan%5D+%5BVampire%5D) 4 [Sengir Vampire](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 3 [Vampire Bats](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BBats%5D) 3 [Bad Moon](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 2 [Feast of the Unicorn](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeast%5D+%5Bof%5D+%5Bthe%5D+%5BUnicorn%5D) 2 [Unholy Strength](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BStrength%5D) 2 [Terror](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 4 [Dark Ritual](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 2 [Soul Exchange](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BExchange%5D) 4 [Bog Wraith](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BWraith%5D) 2 [Ihsan's Shade](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIhsan%5D+%5BShade%5D) 2 [Irini Sengir](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrini%5D+%5BSengir%5D) 4 [Gloom](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloom%5D) 3 [Deathgrip](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathgrip%5D) 
-
-##### Colorless (24)
-
-4 [Ebon Stronghold](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEbon%5D+%5BStronghold%5D) 20 [Swamp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-75 Cards 
-
-##### 1 (12)
-
-3 [Will-o'-the-Wisp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-o%27-the-Wisp%5D) 3 [Vampire Bats](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BBats%5D) 2 [Unholy Strength](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BStrength%5D) 4 [Dark Ritual](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 
-
-##### 2 (10)
-
-3 [Bad Moon](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 2 [Terror](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 2 [Soul Exchange](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BExchange%5D) 3 [Deathgrip](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathgrip%5D) 
-
-##### 3 (7)
-
-3 [Armor Thrull](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmor%5D+%5BThrull%5D) 4 [Gloom](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloom%5D) 
-
-##### 4 (8)
-
-2 [Feast of the Unicorn](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeast%5D+%5Bof%5D+%5Bthe%5D+%5BUnicorn%5D) 4 [Bog Wraith](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BWraith%5D) 2 [Irini Sengir](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrini%5D+%5BSengir%5D) 
-
-##### 5 (10)
-
-2 [Grandmother Sengir](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrandmother%5D+%5BSengir%5D) 4 [Krovikan Vampire](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrovikan%5D+%5BVampire%5D) 4 [Sengir Vampire](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 
-
-##### 6 (2)
-
-2 [Ihsan's Shade](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIhsan%5D+%5BShade%5D) 
-
-##### 8 (2)
-
-2 [Baron Sengir](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaron%5D+%5BSengir%5D) 
-
-51 Cards 
-
-##### Common (32)
-
-20 [Swamp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Armor Thrull](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmor%5D+%5BThrull%5D) 3 [Vampire Bats](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BBats%5D) 2 [Feast of the Unicorn](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeast%5D+%5Bof%5D+%5Bthe%5D+%5BUnicorn%5D) 2 [Unholy Strength](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BStrength%5D) 2 [Terror](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 
-
-##### Uncommon (25)
-
-4 [Ebon Stronghold](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEbon%5D+%5BStronghold%5D) 3 [Will-o'-the-Wisp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-o%27-the-Wisp%5D) 4 [Krovikan Vampire](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrovikan%5D+%5BVampire%5D) 4 [Sengir Vampire](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 2 [Soul Exchange](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BExchange%5D) 4 [Bog Wraith](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BWraith%5D) 2 [Ihsan's Shade](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIhsan%5D+%5BShade%5D) 2 [Irini Sengir](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrini%5D+%5BSengir%5D) 
-
-##### Rare (18)
-
-2 [Baron Sengir](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaron%5D+%5BSengir%5D) 2 [Grandmother Sengir](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrandmother%5D+%5BSengir%5D) 3 [Bad Moon](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 4 [Dark Ritual](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Gloom](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloom%5D) 3 [Deathgrip](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathgrip%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ebon+Stronghold)
-
-[Deal Another Hand](https://web.archive.org/web/20091019000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Will-o%27-the-Wisp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armor+Thrull)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Ritual)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krovikan+Vampire)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ebon Stronghold";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Will-o'-the-Wisp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Armor Thrull";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Baron Sengir";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Grandmother Sengir";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Krovikan Vampire";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sengir Vampire";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vampire Bats";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Bad Moon";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Feast of the Unicorn";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Unholy Strength";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Terror";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Soul Exchange";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Bog Wraith";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ihsan's Shade";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Irini Sengir";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Gloom";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Deathgrip";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dead_men_walking">
+<h2>Dead Men Walking</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-o%27-the-Wisp%5D">Will-o'-the-Wisp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmor%5D+%5BThrull%5D">Armor Thrull</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaron%5D+%5BSengir%5D">Baron Sengir</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrandmother%5D+%5BSengir%5D">Grandmother Sengir</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrovikan%5D+%5BVampire%5D">Krovikan Vampire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D">Sengir Vampire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BBats%5D">Vampire Bats</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BExchange%5D">Soul Exchange</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D">Terror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D">Bad Moon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeast%5D+%5Bof%5D+%5Bthe%5D+%5BUnicorn%5D">Feast of the Unicorn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BStrength%5D">Unholy Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEbon%5D+%5BStronghold%5D">Ebon Stronghold</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BWraith%5D">Bog Wraith</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIhsan%5D+%5BShade%5D">Ihsan's Shade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrini%5D+%5BSengir%5D">Irini Sengir</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloom%5D">Gloom</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathgrip%5D">Deathgrip</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -410,113 +329,64 @@ Lord of Tresserhorn is a powerful minion of Lim-Dûl; thus, I wanted to create a
 [Lord of Tresserhorn](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Tresserhorn) is a little like Marlon Brando: impressive, but sometimes unwieldy. When the card comes into play, you have to pay 2 life and sacrifice two creatures, and a target opponent draws two cards. The deck below, affectionately called "Apocalypse Now," utilizes the card's strong points. Burn your opponents' land with [Magical Hack](https://web.archive.org/web/20091019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magical%2BHack) and [Flashfire](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfire)s and waste their creatures with [Withering Wisp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withering+Wisp)s. After [Withering Wisp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withering+Wisp)s has damaged your own [Spiny Starfish](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiny+Starfish) (from *Alliances*) a few times you should have enough 0/1 Starfish tokens to sacrifice to [Lord of Tresserhorn](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Tresserhorn) when it comes into play. The Lord is hard to get out, but once you do get it out, it'll quickly take out any remaining blockers. [Sol'Kanar, the Swamp King](https://web.archive.org/web/20091019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sol%2527Kanar%252C%2Bthe%2BSwamp%2BKing) can also help out, and a single [Magical Hack](https://web.archive.org/web/20091019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magical%2BHack) can make it unblockable. The deck even has a light spicing of direct damage and countering ability!  
  —Jon Wilkie
 
-#### Apocalypse Now
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-2 [Will-o'-the-Wisp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-o%27-the-Wisp%5D) 4 [Spiny Starfish](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiny%5D+%5BStarfish%5D) 2 [Lord of Tresserhorn](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BTresserhorn%5D) 2 [Sol'kanar the Swamp King](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%27kanar%5D+%5Bthe%5D+%5BSwamp%5D+%5BKing%5D) 
-
-##### Sorcery (6)
-
-2 [Fireball](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 4 [Flashfires](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfires%5D) 
-
-##### Instant (15)
-
-2 [Dark Banishing](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBanishing%5D) 3 [Dark Ritual](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 2 [Demonic Consultation](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 4 [Magical Hack](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagical%5D+%5BHack%5D) 4 [Power Sink](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BSink%5D) 
-
-##### Artifact (3)
-
-1 [Black Vise](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BVise%5D) 1 [Fountain of Youth](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFountain%5D+%5Bof%5D+%5BYouth%5D) 1 [Zuran Orb](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 
-
-##### Enchantment (3)
-
-3 [Withering Wisps](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithering%5D+%5BWisps%5D) 
-
-##### Land (24)
-
-7 [Island](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Snow-Covered Swamp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D) 
-
-61 Cards 
-
-##### Blue (12)
-
-4 [Spiny Starfish](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiny%5D+%5BStarfish%5D) 4 [Magical Hack](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagical%5D+%5BHack%5D) 4 [Power Sink](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BSink%5D) 
-
-##### Black (12)
-
-2 [Will-o'-the-Wisp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-o%27-the-Wisp%5D) 2 [Dark Banishing](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBanishing%5D) 3 [Dark Ritual](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 2 [Demonic Consultation](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 3 [Withering Wisps](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithering%5D+%5BWisps%5D) 
-
-##### Red (6)
-
-2 [Fireball](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 4 [Flashfires](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfires%5D) 
-
-##### Multi colored (4)
-
-2 [Lord of Tresserhorn](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BTresserhorn%5D) 2 [Sol'kanar the Swamp King](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%27kanar%5D+%5Bthe%5D+%5BSwamp%5D+%5BKing%5D) 
-
-##### Colorless (27)
-
-7 [Island](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Snow-Covered Swamp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D) 1 [Black Vise](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BVise%5D) 1 [Fountain of Youth](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFountain%5D+%5Bof%5D+%5BYouth%5D) 1 [Zuran Orb](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 
-
-61 Cards 
-
-##### 1 (18)
-
-2 [Will-o'-the-Wisp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-o%27-the-Wisp%5D) 3 [Dark Ritual](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 2 [Demonic Consultation](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 4 [Magical Hack](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagical%5D+%5BHack%5D) 4 [Power Sink](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BSink%5D) 2 [Fireball](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 1 [Black Vise](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BVise%5D) 
-
-##### 3 (9)
-
-4 [Spiny Starfish](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiny%5D+%5BStarfish%5D) 2 [Dark Banishing](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBanishing%5D) 3 [Withering Wisps](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithering%5D+%5BWisps%5D) 
-
-##### 4 (6)
-
-2 [Lord of Tresserhorn](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BTresserhorn%5D) 4 [Flashfires](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfires%5D) 
-
-##### 5 (2)
-
-2 [Sol'kanar the Swamp King](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%27kanar%5D+%5Bthe%5D+%5BSwamp%5D+%5BKing%5D) 
-
-35 Cards 
-
-##### Common (28)
-
-7 [Island](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Snow-Covered Swamp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D) 2 [Sol'kanar the Swamp King](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%27kanar%5D+%5Bthe%5D+%5BSwamp%5D+%5BKing%5D) 2 [Dark Banishing](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBanishing%5D) 
-
-##### Uncommon (23)
-
-2 [Will-o'-the-Wisp](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-o%27-the-Wisp%5D) 4 [Spiny Starfish](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiny%5D+%5BStarfish%5D) 2 [Demonic Consultation](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 3 [Withering Wisps](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithering%5D+%5BWisps%5D) 4 [Power Sink](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BSink%5D) 2 [Fireball](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 4 [Flashfires](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfires%5D) 1 [Fountain of Youth](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFountain%5D+%5Bof%5D+%5BYouth%5D) 1 [Zuran Orb](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 
-
-##### Rare (9)
-
-2 [Lord of Tresserhorn](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BTresserhorn%5D) 3 [Dark Ritual](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Magical Hack](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagical%5D+%5BHack%5D) 
-
-##### Mythic (1)
-
-1 [Black Vise](https://web.archive.org/web/20091019000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BVise%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20091019000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Power+Sink)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flashfires)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sol%27kanar+the+Swamp+King)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spiny+Starfish)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sol%27kanar+the+Swamp+King)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Snow-Covered Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Will-o'-the-Wisp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spiny Starfish";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Lord of Tresserhorn";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Sol'kanar the Swamp King";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dark Banishing";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Demonic Consultation";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Withering Wisps";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Magical Hack";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Power Sink";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fireball";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Flashfires";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Black Vise";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fountain of Youth";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Zuran Orb";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="apocalypse_now">
+<h2>Apocalypse Now</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-o%27-the-Wisp%5D">Will-o'-the-Wisp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiny%5D+%5BStarfish%5D">Spiny Starfish</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BTresserhorn%5D">Lord of Tresserhorn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%27kanar%5D+%5Bthe%5D+%5BSwamp%5D+%5BKing%5D">Sol'kanar the Swamp King</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D">Fireball</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfires%5D">Flashfires</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBanishing%5D">Dark Banishing</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D">Demonic Consultation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagical%5D+%5BHack%5D">Magical Hack</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BSink%5D">Power Sink</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BVise%5D">Black Vise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFountain%5D+%5Bof%5D+%5BYouth%5D">Fountain of Youth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D">Zuran Orb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithering%5D+%5BWisps%5D">Withering Wisps</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D">Snow-Covered Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

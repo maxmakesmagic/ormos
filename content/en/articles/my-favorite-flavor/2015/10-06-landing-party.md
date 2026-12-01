@@ -115,103 +115,65 @@ As for basic lands, I really love Noah Bradley's lava-tinged Mountain from *Batt
 
 It's unclear to me whether Meignaud's portal Mountain is supposed to be [Akoum](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akoum) or the Skyfang Mountains of [Murasa](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murasa). I suspect the latter, so I'm going to leave it on the sidelines. If you want to call it part of [Akoum](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akoum), though, I wouldn't blame you.
 
-#### The Fires of Akoum
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20151006000000/http://magic.wizards.com/en/decklist/deck-list-0d3a99f383ba303aa6bf83918bedf3a6?n=The%20Fires%20of%20Akoum)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Molten Ravager](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRavager%5D) 4 [Plated Geopede](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlated%5D+%5BGeopede%5D) 4 [Tunneling Geopede](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTunneling%5D+%5BGeopede%5D) 3 [Akoum Hellkite](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BHellkite%5D) 3 [Akoum Stonewaker](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BStonewaker%5D) 2 [Vent Sentinel](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVent%5D+%5BSentinel%5D) 2 [Akoum Boulderfoot](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BBoulderfoot%5D) 1 [Akoum Firebird](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BFirebird%5D) 1 [Obsidian Fireheart](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BFireheart%5D) 1 [Akoum Battlesinger](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BBattlesinger%5D) 
-
-##### Sorcery (4)
-
-1 [Rolling Thunder](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BThunder%5D) 1 [Boiling Earth](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoiling%5D+%5BEarth%5D) 1 [Magma Rift](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BRift%5D) 1 [Devastating Summons](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevastating%5D+%5BSummons%5D) 
-
-##### Instant (8)
-
-4 [Burst Lightning](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 2 [Searing Blaze](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 1 [Stonefury](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonefury%5D) 1 [Inferno Trap](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BTrap%5D) 
-
-##### Enchantment (2)
-
-2 [Crusher Zendikon](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusher%5D+%5BZendikon%5D) 
-
-##### Land (21)
-
-1 [Akoum Refuge](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BRefuge%5D) 1 [Cinder Glade](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 1 [Smoldering Spires](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D) 1 [Island](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 17 [Mountain](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (39)
-
-4 [Molten Ravager](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRavager%5D) 4 [Burst Lightning](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 4 [Plated Geopede](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlated%5D+%5BGeopede%5D) 4 [Tunneling Geopede](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTunneling%5D+%5BGeopede%5D) 3 [Akoum Hellkite](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BHellkite%5D) 3 [Akoum Stonewaker](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BStonewaker%5D) 2 [Vent Sentinel](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVent%5D+%5BSentinel%5D) 2 [Crusher Zendikon](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusher%5D+%5BZendikon%5D) 2 [Searing Blaze](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 2 [Akoum Boulderfoot](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BBoulderfoot%5D) 1 [Akoum Firebird](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BFirebird%5D) 1 [Obsidian Fireheart](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BFireheart%5D) 1 [Akoum Battlesinger](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BBattlesinger%5D) 1 [Rolling Thunder](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BThunder%5D) 1 [Boiling Earth](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoiling%5D+%5BEarth%5D) 1 [Stonefury](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonefury%5D) 1 [Magma Rift](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BRift%5D) 1 [Inferno Trap](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BTrap%5D) 1 [Devastating Summons](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevastating%5D+%5BSummons%5D) 
-
-##### Colorless (21)
-
-1 [Akoum Refuge](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BRefuge%5D) 1 [Cinder Glade](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 1 [Smoldering Spires](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D) 1 [Island](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 17 [Mountain](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-4 [Burst Lightning](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 1 [Devastating Summons](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevastating%5D+%5BSummons%5D) 
-
-##### 2 (12)
-
-4 [Plated Geopede](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlated%5D+%5BGeopede%5D) 3 [Akoum Stonewaker](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BStonewaker%5D) 2 [Searing Blaze](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 1 [Akoum Battlesinger](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BBattlesinger%5D) 1 [Rolling Thunder](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BThunder%5D) 1 [Boiling Earth](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoiling%5D+%5BEarth%5D) 
-
-##### 3 (11)
-
-4 [Molten Ravager](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRavager%5D) 4 [Tunneling Geopede](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTunneling%5D+%5BGeopede%5D) 2 [Crusher Zendikon](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusher%5D+%5BZendikon%5D) 1 [Magma Rift](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BRift%5D) 
-
-##### 4 (5)
-
-2 [Vent Sentinel](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVent%5D+%5BSentinel%5D) 1 [Akoum Firebird](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BFirebird%5D) 1 [Obsidian Fireheart](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BFireheart%5D) 1 [Inferno Trap](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BTrap%5D) 
-
-##### 5 (1)
-
-1 [Stonefury](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonefury%5D) 
-
-##### 6 (5)
-
-3 [Akoum Hellkite](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BHellkite%5D) 2 [Akoum Boulderfoot](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BBoulderfoot%5D) 
-
-39 Cards 
-
-##### Common (41)
-
-4 [Molten Ravager](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRavager%5D) 4 [Burst Lightning](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 4 [Plated Geopede](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlated%5D+%5BGeopede%5D) 2 [Vent Sentinel](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVent%5D+%5BSentinel%5D) 2 [Crusher Zendikon](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusher%5D+%5BZendikon%5D) 2 [Searing Blaze](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 1 [Akoum Battlesinger](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BBattlesinger%5D) 1 [Boiling Earth](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoiling%5D+%5BEarth%5D) 1 [Stonefury](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonefury%5D) 1 [Magma Rift](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BRift%5D) 1 [Smoldering Spires](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D) 1 [Island](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 17 [Mountain](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (12)
-
-4 [Tunneling Geopede](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTunneling%5D+%5BGeopede%5D) 3 [Akoum Stonewaker](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BStonewaker%5D) 2 [Akoum Boulderfoot](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BBoulderfoot%5D) 1 [Rolling Thunder](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BThunder%5D) 1 [Inferno Trap](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BTrap%5D) 1 [Akoum Refuge](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BRefuge%5D) 
-
-##### Rare (5)
-
-3 [Akoum Hellkite](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BHellkite%5D) 1 [Devastating Summons](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevastating%5D+%5BSummons%5D) 1 [Cinder Glade](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 
-
-##### Mythic (2)
-
-1 [Akoum Firebird](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BFirebird%5D) 1 [Obsidian Fireheart](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BFireheart%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Molten+Ravager)
-
-[Deal Another Hand](https://web.archive.org/web/20151006000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akoum+Refuge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plated+Geopede)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Molten+Ravager)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cinder+Glade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tunneling+Geopede)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tunneling+Geopede)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Rift)
+<section class="archive-deck" data-deck id="the_fires_of_akoum">
+<h2>The Fires of Akoum</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRavager%5D">Molten Ravager</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlated%5D+%5BGeopede%5D">Plated Geopede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTunneling%5D+%5BGeopede%5D">Tunneling Geopede</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BHellkite%5D">Akoum Hellkite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BStonewaker%5D">Akoum Stonewaker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVent%5D+%5BSentinel%5D">Vent Sentinel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BBoulderfoot%5D">Akoum Boulderfoot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BFirebird%5D">Akoum Firebird</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BFireheart%5D">Obsidian Fireheart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BBattlesinger%5D">Akoum Battlesinger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BThunder%5D">Rolling Thunder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoiling%5D+%5BEarth%5D">Boiling Earth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BRift%5D">Magma Rift</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevastating%5D+%5BSummons%5D">Devastating Summons</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D">Burst Lightning</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D">Searing Blaze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonefury%5D">Stonefury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BTrap%5D">Inferno Trap</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusher%5D+%5BZendikon%5D">Crusher Zendikon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkoum%5D+%5BRefuge%5D">Akoum Refuge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D">Cinder Glade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BSpires%5D">Smoldering Spires</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 It will be a little harder to make good decks for [Tazeem](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tazeem), Ondu, and [Murasa](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murasa), considering how diverse they are, but a Guul Draz deck that takes advantages of Vampire tribal synergies would be fun and powerful. That's the next deck I'll work on if I decide to complete the cycle.
 
@@ -237,111 +199,62 @@ The answer, I think, lies in *Worldwake*'s Zendikons. [Wind Zendikon](https://we
 
 Here's my first stab at a list:
 
-#### Awakening Zone
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20151006000000/http://magic.wizards.com/en/decklist/deck-list-0b4f031a44a0aa160598883c7ca632c2?n=Awakening%20Zone)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (24)
-
-4 [Ondu Rising](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BRising%5D) 3 [Rush of Ice](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BIce%5D) 3 [Sheer Drop](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheer%5D+%5BDrop%5D) 3 [Coastal Discovery](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BDiscovery%5D) 2 [Mire's Malice](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BMalice%5D) 2 [Rising Miasma](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRising%5D+%5BMiasma%5D) 2 [Planar Outburst](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 2 [Ruinous Path](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 2 [Roil Spout](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoil%5D+%5BSpout%5D) 1 [Part the Waterveil](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPart%5D+%5Bthe%5D+%5BWaterveil%5D) 
-
-##### Instant (6)
-
-4 [Encircling Fissure](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncircling%5D+%5BFissure%5D) 2 [Scatter to the Winds](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bto%5D+%5Bthe%5D+%5BWinds%5D) 
-
-##### Enchantment (8)
-
-4 [Wind Zendikon](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind%5D+%5BZendikon%5D) 4 [Guardian Zendikon](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5BZendikon%5D) 
-
-##### Land (22)
-
-1 [Celestial Colonnade](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BColonnade%5D) 1 [Creeping Tar Pit](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BTar%5D+%5BPit%5D) 1 [Evolving Wilds](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Sandstone Bridge](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BBridge%5D) 1 [Skyline Cascade](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyline%5D+%5BCascade%5D) 1 [Mortuary Mire](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D+%5BMire%5D) 1 [Prairie Stream](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 1 [Shambling Vent](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BVent%5D) 1 [Magosi, the Waterveil](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagosi,%5D+%5Bthe%5D+%5BWaterveil%5D) 5 [Island](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (17)
-
-4 [Guardian Zendikon](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5BZendikon%5D) 4 [Encircling Fissure](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncircling%5D+%5BFissure%5D) 4 [Ondu Rising](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BRising%5D) 3 [Sheer Drop](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheer%5D+%5BDrop%5D) 2 [Planar Outburst](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 
-
-##### Blue (13)
-
-4 [Wind Zendikon](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind%5D+%5BZendikon%5D) 3 [Rush of Ice](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BIce%5D) 3 [Coastal Discovery](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BDiscovery%5D) 2 [Scatter to the Winds](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bto%5D+%5Bthe%5D+%5BWinds%5D) 1 [Part the Waterveil](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPart%5D+%5Bthe%5D+%5BWaterveil%5D) 
-
-##### Black (6)
-
-2 [Mire's Malice](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BMalice%5D) 2 [Rising Miasma](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRising%5D+%5BMiasma%5D) 2 [Ruinous Path](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 
-
-##### Multi colored (2)
-
-2 [Roil Spout](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoil%5D+%5BSpout%5D) 
-
-##### Colorless (22)
-
-1 [Celestial Colonnade](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BColonnade%5D) 1 [Creeping Tar Pit](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BTar%5D+%5BPit%5D) 1 [Evolving Wilds](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Sandstone Bridge](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BBridge%5D) 1 [Skyline Cascade](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyline%5D+%5BCascade%5D) 1 [Mortuary Mire](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D+%5BMire%5D) 1 [Prairie Stream](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 1 [Shambling Vent](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BVent%5D) 1 [Magosi, the Waterveil](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagosi,%5D+%5Bthe%5D+%5BWaterveil%5D) 5 [Island](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Wind Zendikon](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind%5D+%5BZendikon%5D) 3 [Rush of Ice](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BIce%5D) 
-
-##### 2 (4)
-
-4 [Ondu Rising](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BRising%5D) 
-
-##### 3 (17)
-
-4 [Guardian Zendikon](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5BZendikon%5D) 4 [Encircling Fissure](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncircling%5D+%5BFissure%5D) 3 [Sheer Drop](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheer%5D+%5BDrop%5D) 2 [Ruinous Path](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 2 [Scatter to the Winds](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bto%5D+%5Bthe%5D+%5BWinds%5D) 2 [Roil Spout](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoil%5D+%5BSpout%5D) 
-
-##### 4 (7)
-
-3 [Coastal Discovery](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BDiscovery%5D) 2 [Mire's Malice](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BMalice%5D) 2 [Rising Miasma](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRising%5D+%5BMiasma%5D) 
-
-##### 5 (2)
-
-2 [Planar Outburst](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 
-
-##### 6 (1)
-
-1 [Part the Waterveil](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPart%5D+%5Bthe%5D+%5BWaterveil%5D) 
-
-38 Cards 
-
-##### Common (33)
-
-4 [Wind Zendikon](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind%5D+%5BZendikon%5D) 4 [Guardian Zendikon](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5BZendikon%5D) 3 [Rush of Ice](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BIce%5D) 3 [Sheer Drop](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheer%5D+%5BDrop%5D) 2 [Mire's Malice](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BMalice%5D) 1 [Evolving Wilds](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Sandstone Bridge](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BBridge%5D) 1 [Skyline Cascade](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyline%5D+%5BCascade%5D) 1 [Mortuary Mire](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D+%5BMire%5D) 5 [Island](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (15)
-
-4 [Encircling Fissure](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncircling%5D+%5BFissure%5D) 4 [Ondu Rising](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BRising%5D) 3 [Coastal Discovery](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BDiscovery%5D) 2 [Rising Miasma](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRising%5D+%5BMiasma%5D) 2 [Roil Spout](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoil%5D+%5BSpout%5D) 
-
-##### Rare (11)
-
-2 [Planar Outburst](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 2 [Ruinous Path](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 2 [Scatter to the Winds](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bto%5D+%5Bthe%5D+%5BWinds%5D) 1 [Celestial Colonnade](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BColonnade%5D) 1 [Creeping Tar Pit](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BTar%5D+%5BPit%5D) 1 [Prairie Stream](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 1 [Shambling Vent](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BVent%5D) 1 [Magosi, the Waterveil](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagosi,%5D+%5Bthe%5D+%5BWaterveil%5D) 
-
-##### Mythic (1)
-
-1 [Part the Waterveil](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPart%5D+%5Bthe%5D+%5BWaterveil%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wind+Zendikon)
-
-[Deal Another Hand](https://web.archive.org/web/20151006000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scatter+to+the+Winds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wind+Zendikon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ruinous+Path)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sheer+Drop)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyline+Cascade)
+<section class="archive-deck" data-deck id="awakening_zone">
+<h2>Awakening Zone</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BRising%5D">Ondu Rising</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BIce%5D">Rush of Ice</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheer%5D+%5BDrop%5D">Sheer Drop</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BDiscovery%5D">Coastal Discovery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BMalice%5D">Mire's Malice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRising%5D+%5BMiasma%5D">Rising Miasma</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D">Planar Outburst</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D">Ruinous Path</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoil%5D+%5BSpout%5D">Roil Spout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPart%5D+%5Bthe%5D+%5BWaterveil%5D">Part the Waterveil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncircling%5D+%5BFissure%5D">Encircling Fissure</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bto%5D+%5Bthe%5D+%5BWinds%5D">Scatter to the Winds</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind%5D+%5BZendikon%5D">Wind Zendikon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5BZendikon%5D">Guardian Zendikon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BColonnade%5D">Celestial Colonnade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BTar%5D+%5BPit%5D">Creeping Tar Pit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BBridge%5D">Sandstone Bridge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyline%5D+%5BCascade%5D">Skyline Cascade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D+%5BMire%5D">Mortuary Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D">Prairie Stream</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BVent%5D">Shambling Vent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagosi,%5D+%5Bthe%5D+%5BWaterveil%5D">Magosi, the Waterveil</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 You may want to consider adding a few more lands to this deck—22 is land-light for a deck that wants to attack and block with its mana producers, and it's possible that the correct number is closer to 27 or 28. It might also be worth adding green-mana ramp spells to the deck in order to increase its velocity. I like the purity of sticking to the primary awaken colors here, though, so that's why I chose this path.
 

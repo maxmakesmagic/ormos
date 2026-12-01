@@ -101,111 +101,60 @@ At first I considered turning to a card like [Blood Artist](https://web.archive.
 
 Many of the potential combo pieces in this deck cost five mana, so I wanted a way to cast them more quickly. [Cultivate](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivate) seemed like a solid option. You can cast it on turn three, and it will guarantee that you have five mana on turn four even if you didn't have a land in hand. [Fertile Ground](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertile+Ground) and [Trace of Abundance](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trace+of+Abundance) come down a turn earlier, and can give you any color of mana you might need. If cast after turn two, they also have a net cost of just one mana. I've also included [Go for the Throat](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Go+for+the+Throat) to allow you to dispatch any powerful creatures you might run into.
 
-#### Sprouting Hydra, Hidden Dragon
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150302000000/http://magic.wizards.com/en/decklist/deck-list-7e0e6f70e5bd418c34cd042a22fc2b75?n=Sprouting%20Hydra%2C%20Hidden%20Dragon)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Sprouting Phytohydra](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sprouting]+[Phytohydra]) 4 [Scourge of Valkas](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[of]+[Valkas]) 
-
-##### Sorcery (8)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Tutor]) 4 [Cultivate](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cultivate]) 
-
-##### Instant (7)
-
-4 [Worldly Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 3 [Go for the Throat](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 
-
-##### Enchantment (13)
-
-4 [Dragon Tempest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Tempest]) 4 [Conspiracy](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Conspiracy]) 4 [Fertile Ground](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertile]+[Ground]) 1 [Trace of Abundance](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trace]+[of]+[Abundance]) 
-
-##### Land (24)
-
-2 [Overgrown Tomb](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Blood Crypt](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Stomping Ground](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 2 [Swamp](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Mountain](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Forest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Verdant Catacombs](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Bloodstained Mire](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Wooded Foothills](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-60 Cards 
-
-##### Black (11)
-
-4 [Conspiracy](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Conspiracy]) 4 [Diabolic Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Tutor]) 3 [Go for the Throat](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 
-
-##### Red (8)
-
-4 [Dragon Tempest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Tempest]) 4 [Scourge of Valkas](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[of]+[Valkas]) 
-
-##### Green (16)
-
-4 [Sprouting Phytohydra](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sprouting]+[Phytohydra]) 4 [Fertile Ground](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertile]+[Ground]) 4 [Cultivate](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cultivate]) 4 [Worldly Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 
-
-##### Multi colored (1)
-
-1 [Trace of Abundance](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trace]+[of]+[Abundance]) 
-
-##### Colorless (24)
-
-2 [Overgrown Tomb](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Blood Crypt](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Stomping Ground](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 2 [Swamp](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Mountain](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Forest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Verdant Catacombs](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Bloodstained Mire](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Wooded Foothills](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Worldly Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 
-
-##### 2 (12)
-
-4 [Dragon Tempest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Tempest]) 4 [Fertile Ground](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertile]+[Ground]) 3 [Go for the Throat](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 1 [Trace of Abundance](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trace]+[of]+[Abundance]) 
-
-##### 3 (4)
-
-4 [Cultivate](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cultivate]) 
-
-##### 4 (4)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Tutor]) 
-
-##### 5 (12)
-
-4 [Sprouting Phytohydra](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sprouting]+[Phytohydra]) 4 [Conspiracy](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Conspiracy]) 4 [Scourge of Valkas](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[of]+[Valkas]) 
-
-36 Cards 
-
-##### Common (19)
-
-4 [Conspiracy](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Conspiracy]) 4 [Fertile Ground](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertile]+[Ground]) 4 [Cultivate](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cultivate]) 2 [Swamp](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Mountain](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Forest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Trace of Abundance](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trace]+[of]+[Abundance]) 
-
-##### Uncommon (11)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Tutor]) 4 [Worldly Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]) 3 [Go for the Throat](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 
-
-##### Rare (26)
-
-4 [Sprouting Phytohydra](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sprouting]+[Phytohydra]) 4 [Dragon Tempest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Tempest]) 2 [Overgrown Tomb](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Blood Crypt](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Stomping Ground](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Verdant Catacombs](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Bloodstained Mire](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Wooded Foothills](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-##### Mythic (4)
-
-4 [Scourge of Valkas](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[of]+[Valkas]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sprouting+Phytohydra) 
-
-[Deal Another Hand](https://web.archive.org/web/20150302000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fertile+Ground)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cultivate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cultivate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diabolic+Tutor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Catacombs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sprouting+Phytohydra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Catacombs)
+<section class="archive-deck" data-deck id="sprouting_hydra_hidden_dragon">
+<h2>Sprouting Hydra, Hidden Dragon</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sprouting]+[Phytohydra]">Sprouting Phytohydra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[of]+[Valkas]">Scourge of Valkas</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Tutor]">Diabolic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cultivate]">Cultivate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldly]+[Tutor]">Worldly Tutor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]">Go for the Throat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Tempest]">Dragon Tempest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Conspiracy]">Conspiracy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fertile]+[Ground]">Fertile Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trace]+[of]+[Abundance]">Trace of Abundance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]">Blood Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]">Stomping Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]">Bloodstained Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 
@@ -229,103 +178,58 @@ I always like having backup systems in place, and this deck has plenty of them. 
 
 To help you survive long enough to get this combo together, I decided to include the double threat of [Mana Leak](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) and [Rune Snag](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune+Snag). With color-intensive cards like [Scourge of Valkas](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Valkas) in the deck, I wanted to avoid a double-blue casting cost. Although not quite as effective later in the game as something like [Dissipate](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate), the early game is when you want to be casting these anyway. I also included four copies of [Flame Slash](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Slash) to help you deal with any creatures you don't have a counterspell for. Killing a 4-toughness creature for just one mana is a pretty sweet deal, and will leave you with plenty left for that [Mana Leak](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak).
 
-#### TokenTempest
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150302000000/http://magic.wizards.com/en/decklist/deck-list-4272f7ef34b9116f3afb3d14be9d770c?n=TokenTempest)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Scourge of Valkas](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[of]+[Valkas]) 
-
-##### Sorcery (8)
-
-4 [One Dozen Eyes](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[One]+[Dozen]+[Eyes]) 4 [Flame Slash](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flame]+[Slash]) 
-
-##### Instant (12)
-
-4 [Artificial Evolution](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artificial]+[Evolution]) 4 [Mana Leak](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Rune Snag](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rune]+[Snag]) 
-
-##### Enchantment (12)
-
-4 [Dragon Tempest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Tempest]) 4 [Xenograft](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenograft]) 4 [Saproling Burst](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Saproling]+[Burst]) 
-
-##### Land (24)
-
-4 [Breeding Pool](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Stomping Ground](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Steam Vents](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 2 [Mountain](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Island](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Forest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Wooded Foothills](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Scalding Tarn](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]) 
-
-60 Cards 
-
-##### Blue (16)
-
-4 [Artificial Evolution](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artificial]+[Evolution]) 4 [Xenograft](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenograft]) 4 [Mana Leak](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Rune Snag](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rune]+[Snag]) 
-
-##### Red (12)
-
-4 [Dragon Tempest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Tempest]) 4 [Scourge of Valkas](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[of]+[Valkas]) 4 [Flame Slash](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flame]+[Slash]) 
-
-##### Green (8)
-
-4 [One Dozen Eyes](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[One]+[Dozen]+[Eyes]) 4 [Saproling Burst](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Saproling]+[Burst]) 
-
-##### Colorless (24)
-
-4 [Breeding Pool](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Stomping Ground](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Steam Vents](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 2 [Mountain](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Island](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Forest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Wooded Foothills](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Scalding Tarn](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Artificial Evolution](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artificial]+[Evolution]) 4 [Flame Slash](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flame]+[Slash]) 
-
-##### 2 (12)
-
-4 [Dragon Tempest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Tempest]) 4 [Mana Leak](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Rune Snag](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rune]+[Snag]) 
-
-##### 5 (12)
-
-4 [Scourge of Valkas](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[of]+[Valkas]) 4 [Xenograft](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenograft]) 4 [Saproling Burst](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Saproling]+[Burst]) 
-
-##### 6 (4)
-
-4 [One Dozen Eyes](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[One]+[Dozen]+[Eyes]) 
-
-36 Cards 
-
-##### Common (16)
-
-2 [Mountain](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Island](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Forest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Mana Leak](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Rune Snag](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rune]+[Snag]) 4 [Flame Slash](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flame]+[Slash]) 
-
-##### Uncommon (4)
-
-4 [One Dozen Eyes](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[One]+[Dozen]+[Eyes]) 
-
-##### Rare (36)
-
-4 [Dragon Tempest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Tempest]) 4 [Artificial Evolution](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artificial]+[Evolution]) 4 [Xenograft](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenograft]) 4 [Breeding Pool](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Stomping Ground](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Steam Vents](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 4 [Wooded Foothills](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Saproling Burst](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Saproling]+[Burst]) 4 [Scalding Tarn](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]) 
-
-##### Mythic (4)
-
-4 [Scourge of Valkas](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[of]+[Valkas]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Tempest) 
-
-[Deal Another Hand](https://web.archive.org/web/20150302000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steam+Vents)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Artificial+Evolution)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rune+Snag)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalding+Tarn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Artificial+Evolution)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saproling+Burst)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
+<section class="archive-deck" data-deck id="tokentempest">
+<h2>TokenTempest</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[of]+[Valkas]">Scourge of Valkas</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[One]+[Dozen]+[Eyes]">One Dozen Eyes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flame]+[Slash]">Flame Slash</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artificial]+[Evolution]">Artificial Evolution</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rune]+[Snag]">Rune Snag</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Tempest]">Dragon Tempest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenograft]">Xenograft</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Saproling]+[Burst]">Saproling Burst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]">Steam Vents</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]">Scalding Tarn</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 

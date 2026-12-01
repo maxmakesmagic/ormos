@@ -66,112 +66,77 @@ Yuuki's is a midrange deck focused on using Planeswalkers as his primary threats
 
 Check out all of [the coverage from Pro Tour *Magic 2015* here](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events)!
 
-#### Yuuki Ichikawa's Jund Planeswalkers
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140806000000/http://magic.wizards.com/en/decklist/deck-list-421b3782d2a956218321c5d432b4a0db.txt?n=Yuuki%20Ichikawa%27s%20Jund%20Planeswalkers)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Planeswalker (11)
-
-4 [Xenagos, the Reveler](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)4 [Nissa, Worldwaker](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker)2 [Chandra, Pyromaster](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chandra%252C%2BPyromaster)1 [Vraska the Unseen](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vraska%2Bthe%2BUnseen)
-
-##### Creature (12)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)4 [Sylvan Caryatid](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Courser of Kruphix](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)
-
-##### Sorcery (8)
-
-2 [Thoughtseize](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)3 [Mizzium Mortars](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)2 [Dreadbore](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dreadbore)1 [Rakdos's Return](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rakdos%2527s%2BReturn)
-
-##### Instant (5)
-
-1 [Golgari Charm](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm)1 [Abrupt Decay](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay)1 [Putrefy](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Putrefy)2 [Ultimate Price](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ultimate%2BPrice)
-
-##### Land (24)
-
-2 [Mutavault](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)3 [Forest](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)2 [Overgrown Tomb](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb)1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth)3 [Llanowar Wastes](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BWastes)4 [Stomping Ground](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)4 [Temple of Abandon](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BAbandon)1 [Blood Crypt](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blood%2BCrypt)4 [Temple of Malice](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMalice)
-
-60 Cards
-
-##### Sideboard (15)
-
-2 [Thoughtseize](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)1 [Mizzium Mortars](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)1 [Golgari Charm](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm)1 [Rakdos's Return](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rakdos%2527s%2BReturn)2 [Magma Spray](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BSpray)4 [Mistcutter Hydra](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mistcutter%2BHydra)2 [Doom Blade](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade)2 [Scavenging Ooze](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)
-
-##### Black (8)
-
-4 [Thoughtseize](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)2 [Ultimate Price](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ultimate%2BPrice)2 [Doom Blade](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade)
-
-##### Red (8)
-
-2 [Chandra, Pyromaster](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chandra%252C%2BPyromaster)4 [Mizzium Mortars](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)2 [Magma Spray](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BSpray)
-
-##### Green (22)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)4 [Sylvan Caryatid](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Courser of Kruphix](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)4 [Nissa, Worldwaker](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker)4 [Mistcutter Hydra](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mistcutter%2BHydra)2 [Scavenging Ooze](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)
-
-##### Multi colored (13)
-
-4 [Xenagos, the Reveler](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)1 [Vraska the Unseen](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vraska%2Bthe%2BUnseen)2 [Dreadbore](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dreadbore)2 [Golgari Charm](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm)1 [Abrupt Decay](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay)1 [Putrefy](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Putrefy)2 [Rakdos's Return](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rakdos%2527s%2BReturn)
-
-##### Colorless (24)
-
-2 [Mutavault](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)3 [Forest](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)2 [Overgrown Tomb](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb)1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth)3 [Llanowar Wastes](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BWastes)4 [Stomping Ground](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)4 [Temple of Abandon](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BAbandon)1 [Blood Crypt](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blood%2BCrypt)4 [Temple of Malice](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMalice)
-
-75 Cards
-
-##### 1 (14)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)4 [Thoughtseize](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)2 [Magma Spray](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BSpray)4 [Mistcutter Hydra](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mistcutter%2BHydra)
-
-##### 2 (21)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Mizzium Mortars](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)2 [Dreadbore](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dreadbore)2 [Golgari Charm](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm)1 [Abrupt Decay](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay)2 [Ultimate Price](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ultimate%2BPrice)2 [Rakdos's Return](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rakdos%2527s%2BReturn)2 [Doom Blade](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade)2 [Scavenging Ooze](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)
-
-##### 3 (5)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)1 [Putrefy](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Putrefy)
-
-##### 4 (6)
-
-4 [Xenagos, the Reveler](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)2 [Chandra, Pyromaster](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chandra%252C%2BPyromaster)
-
-##### 5 (5)
-
-4 [Nissa, Worldwaker](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker)1 [Vraska the Unseen](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vraska%2Bthe%2BUnseen)
-
-51 Cards
-
-##### Common (9)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BMystic)3 [Forest](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)2 [Magma Spray](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BSpray)
-
-##### Uncommon (7)
-
-2 [Golgari Charm](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Golgari%2BCharm)1 [Putrefy](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Putrefy)2 [Ultimate Price](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ultimate%2BPrice)2 [Doom Blade](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade)
-
-##### Rare (46)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BCaryatid)4 [Courser of Kruphix](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Courser%2Bof%2BKruphix)4 [Thoughtseize](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize)4 [Mizzium Mortars](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars)2 [Dreadbore](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dreadbore)1 [Abrupt Decay](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abrupt%2BDecay)2 [Mutavault](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault)2 [Overgrown Tomb](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb)1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth)3 [Llanowar Wastes](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BWastes)4 [Stomping Ground](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)4 [Temple of Abandon](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BAbandon)1 [Blood Crypt](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blood%2BCrypt)4 [Temple of Malice](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BMalice)4 [Mistcutter Hydra](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mistcutter%2BHydra)2 [Scavenging Ooze](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)
-
-##### Mythic (13)
-
-4 [Xenagos, the Reveler](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Xenagos%252C%2Bthe%2BReveler)4 [Nissa, Worldwaker](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nissa%252C%2BWorldwaker)2 [Chandra, Pyromaster](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chandra%252C%2BPyromaster)1 [Vraska the Unseen](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vraska%2Bthe%2BUnseen)2 [Rakdos's Return](https://web.archive.org/web/20140806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rakdos%2527s%2BReturn)
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-
-[Deal Another Hand](https://web.archive.org/web/20140806000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Worldwaker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Malice)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abrupt+Decay)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Worldwaker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Malice)
+<section class="archive-deck" data-deck id="yuuki_ichikawas_jund_planeswalkers">
+<h2>Yuuki Ichikawa's Jund Planeswalkers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Xenagos%252C%2Bthe%2BReveler">Xenagos, the Reveler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nissa%252C%2BWorldwaker">Nissa, Worldwaker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Chandra%252C%2BPyromaster">Chandra, Pyromaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Vraska%2Bthe%2BUnseen">Vraska the Unseen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elvish%2BMystic">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sylvan%2BCaryatid">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Courser%2Bof%2BKruphix">Courser of Kruphix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mizzium%2BMortars">Mizzium Mortars</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dreadbore">Dreadbore</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rakdos%2527s%2BReturn">Rakdos's Return</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Golgari%2BCharm">Golgari Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Abrupt%2BDecay">Abrupt Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Putrefy">Putrefy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ultimate%2BPrice">Ultimate Price</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mutavault">Mutavault</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Overgrown%2BTomb">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Urborg%252C%2BTomb%2Bof%2BYawgmoth">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Llanowar%2BWastes">Llanowar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stomping%2BGround">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BAbandon">Temple of Abandon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Blood%2BCrypt">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BMalice">Temple of Malice</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mizzium%2BMortars">Mizzium Mortars</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Golgari%2BCharm">Golgari Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rakdos%2527s%2BReturn">Rakdos's Return</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Magma%2BSpray">Magma Spray</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mistcutter%2BHydra">Mistcutter Hydra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Doom%2BBlade">Doom Blade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Scavenging%2BOoze">Scavenging Ooze</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

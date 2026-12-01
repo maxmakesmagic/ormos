@@ -124,217 +124,111 @@ There are still a few tricks up these sleeves, courtesy of the readers who made 
 
 If you're not interested in playing [Bogardan Hellkite](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)s for whatever reason (tired of [Dragonstorm](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm), say), you could try swapping them for [Skizzik Surger](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik+Surger)s and then swapping the [Soulbright Flamekin](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulbright+Flamekin)s for [Thick-Skinned Goblin](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thick-Skinned+Goblin)s. Noel himself passed on the Hellkites, using [Vengeful Firebrand](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Firebrand)s instead ([Nameless Inversion](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion) and other changeling cards gave him the Warrior he needed to be in the graveyard). Here's a modified version of Noel's deck:
 
-#### Curious Gorger
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Soulbright Flamekin](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 3 [Withered Wretch](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Sensation Gorger](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensation%5D+%5BGorger%5D) 4 [Inner-Flame Acolyte](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner-Flame%5D+%5BAcolyte%5D) 3 [Maralen of the Mornsong](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaralen%5D+%5Bof%5D+%5Bthe%5D+%5BMornsong%5D) 1 [Changeling Berserker](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChangeling%5D+%5BBerserker%5D) 4 [Bogardan Hellkite](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogardan%5D+%5BHellkite%5D) 
-
-##### Sorcery (6)
-
-3 [Living End](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BEnd%5D) 2 [Incendiary Command](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BCommand%5D) 1 [Mind Shatter](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BShatter%5D) 
-
-##### Land (23)
-
-7 [Snow-Covered Mountain](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 6 [Snow-Covered Swamp](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D) 4 [Tresserhorn Sinks](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTresserhorn%5D+%5BSinks%5D) 3 [Scrying Sheets](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D) 3 [Howltooth Hollow](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowltooth%5D+%5BHollow%5D) 
-
-##### Tribal instant (4)
-
-4 [Nameless Inversion](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 
-
-60 Cards 
-
-##### Black (14)
-
-3 [Withered Wretch](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 3 [Maralen of the Mornsong](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaralen%5D+%5Bof%5D+%5Bthe%5D+%5BMornsong%5D) 4 [Nameless Inversion](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 3 [Living End](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BEnd%5D) 1 [Mind Shatter](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BShatter%5D) 
-
-##### Red (23)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Soulbright Flamekin](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 4 [Sensation Gorger](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensation%5D+%5BGorger%5D) 4 [Inner-Flame Acolyte](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner-Flame%5D+%5BAcolyte%5D) 1 [Changeling Berserker](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChangeling%5D+%5BBerserker%5D) 4 [Bogardan Hellkite](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogardan%5D+%5BHellkite%5D) 2 [Incendiary Command](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BCommand%5D) 
-
-##### Colorless (23)
-
-7 [Snow-Covered Mountain](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 6 [Snow-Covered Swamp](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D) 4 [Tresserhorn Sinks](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTresserhorn%5D+%5BSinks%5D) 3 [Scrying Sheets](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D) 3 [Howltooth Hollow](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowltooth%5D+%5BHollow%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 
-
-##### 2 (12)
-
-4 [Soulbright Flamekin](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 3 [Withered Wretch](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nameless Inversion](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 1 [Mind Shatter](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BShatter%5D) 
-
-##### 3 (11)
-
-4 [Sensation Gorger](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensation%5D+%5BGorger%5D) 4 [Inner-Flame Acolyte](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner-Flame%5D+%5BAcolyte%5D) 3 [Maralen of the Mornsong](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaralen%5D+%5Bof%5D+%5Bthe%5D+%5BMornsong%5D) 
-
-##### 4 (1)
-
-1 [Changeling Berserker](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChangeling%5D+%5BBerserker%5D) 
-
-##### 5 (2)
-
-2 [Incendiary Command](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BCommand%5D) 
-
-##### 8 (4)
-
-4 [Bogardan Hellkite](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogardan%5D+%5BHellkite%5D) 
-
-34 Cards 
-
-##### Common (25)
-
-4 [Soulbright Flamekin](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 4 [Inner-Flame Acolyte](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner-Flame%5D+%5BAcolyte%5D) 4 [Nameless Inversion](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 7 [Snow-Covered Mountain](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 6 [Snow-Covered Swamp](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D) 
-
-##### Uncommon (12)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 3 [Withered Wretch](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 1 [Changeling Berserker](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChangeling%5D+%5BBerserker%5D) 4 [Tresserhorn Sinks](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTresserhorn%5D+%5BSinks%5D) 
-
-##### Rare (16)
-
-4 [Sensation Gorger](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensation%5D+%5BGorger%5D) 3 [Maralen of the Mornsong](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaralen%5D+%5Bof%5D+%5Bthe%5D+%5BMornsong%5D) 2 [Incendiary Command](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BCommand%5D) 1 [Mind Shatter](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BShatter%5D) 3 [Scrying Sheets](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D) 3 [Howltooth Hollow](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowltooth%5D+%5BHollow%5D) 
-
-##### Mythic (7)
-
-4 [Bogardan Hellkite](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogardan%5D+%5BHellkite%5D) 3 [Living End](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BEnd%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamekin+Harbinger)
-
-[Deal Another Hand](https://web.archive.org/web/20080124000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tresserhorn+Sinks)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inner-Flame+Acolyte)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nameless+Inversion)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Flamekin Harbinger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Soulbright Flamekin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Withered Wretch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sensation Gorger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Inner-Flame Acolyte";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Maralen of the Mornsong";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Changeling Berserker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bogardan Hellkite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nameless Inversion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Living End";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Incendiary Command";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mind Shatter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Snow-Covered Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Snow-Covered Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tresserhorn Sinks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Scrying Sheets";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Howltooth Hollow";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="curious_gorger">
+<h2>Curious Gorger</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D">Flamekin Harbinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D">Soulbright Flamekin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D">Withered Wretch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensation%5D+%5BGorger%5D">Sensation Gorger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner-Flame%5D+%5BAcolyte%5D">Inner-Flame Acolyte</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaralen%5D+%5Bof%5D+%5Bthe%5D+%5BMornsong%5D">Maralen of the Mornsong</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChangeling%5D+%5BBerserker%5D">Changeling Berserker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogardan%5D+%5BHellkite%5D">Bogardan Hellkite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BEnd%5D">Living End</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BCommand%5D">Incendiary Command</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BShatter%5D">Mind Shatter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D">Snow-Covered Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D">Snow-Covered Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTresserhorn%5D+%5BSinks%5D">Tresserhorn Sinks</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D">Scrying Sheets</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowltooth%5D+%5BHollow%5D">Howltooth Hollow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D">Nameless Inversion</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The next deck comes from Tama C., who writes of [Maralen of the Mornsong](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maralen+of+the+Mornsong): "How about this lady with [Aven Mindcensor](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor)? I like her with [Shadow of Doubt](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+of+Doubt) (although you don't get to draw either). Put that on an [Isochron Scepter](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) and watch the fun disappear. Combine with [Isochron Scepter](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) + [Orim's Chant](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orim%27s+Chant) for a possible lawsuit." While I agree that Scepter-Chant makes for a less than thrilling game (on top of making Maralen somewhat unnecessary), I would have no regrets about putting [Shadow of Doubt](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+of+Doubt) on a Scepter. I've done it before.
 
 With [Aven Mindcensor](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor) in play, your opponent will be limited to searching the top four cards of library. This makes Maralen into an [Impulse](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse) for you, a [Grim Tutor](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Tutor) for me. [Shadow of Doubt](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+of+Doubt), of course, shuts down Maralen for a whole turn (preferably your opponent's). Here's a tweaked version of Tama's deck, using several of the tricks I've discussed, as well as some new-ish ones (like replaying a Beacon every turn):
 
-#### Safe Aven
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-4 [Maralen of the Mornsong](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaralen%5D+%5Bof%5D+%5Bthe%5D+%5BMornsong%5D) 4 [Aven Mindcensor](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BMindcensor%5D) 2 [Tombstalker](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstalker%5D) 1 [Dread](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D) 
-
-##### Sorcery (6)
-
-4 [Distress](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 2 [Death Grasp](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BGrasp%5D) 
-
-##### Instant (16)
-
-4 [Terror](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 4 [Shadow of Doubt](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 4 [Tendrils of Corruption](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 3 [Extirpate](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 1 [Beacon of Immortality](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 
-
-##### Artifact (3)
-
-3 [Isochron Scepter](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 
-
-##### Land (24)
-
-8 [Swamp](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Plains](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Godless Shrine](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 2 [Cabal Coffers](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 2 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 
-
-60 Cards 
-
-##### White (5)
-
-4 [Aven Mindcensor](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BMindcensor%5D) 1 [Beacon of Immortality](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 
-
-##### Black (22)
-
-4 [Maralen of the Mornsong](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaralen%5D+%5Bof%5D+%5Bthe%5D+%5BMornsong%5D) 2 [Tombstalker](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstalker%5D) 1 [Dread](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D) 4 [Distress](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 4 [Terror](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 4 [Tendrils of Corruption](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 3 [Extirpate](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 
-
-##### Multi colored (6)
-
-4 [Shadow of Doubt](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 2 [Death Grasp](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BGrasp%5D) 
-
-##### Colorless (27)
-
-3 [Isochron Scepter](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 8 [Swamp](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Plains](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Godless Shrine](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 2 [Cabal Coffers](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 2 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Extirpate](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 
-
-##### 2 (17)
-
-4 [Distress](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 4 [Terror](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 4 [Shadow of Doubt](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 3 [Isochron Scepter](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 2 [Death Grasp](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BGrasp%5D) 
-
-##### 3 (8)
-
-4 [Maralen of the Mornsong](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaralen%5D+%5Bof%5D+%5Bthe%5D+%5BMornsong%5D) 4 [Aven Mindcensor](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BMindcensor%5D) 
-
-##### 4 (4)
-
-4 [Tendrils of Corruption](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 
-
-##### 6 (2)
-
-1 [Dread](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D) 1 [Beacon of Immortality](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 
-
-##### 8 (2)
-
-2 [Tombstalker](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstalker%5D) 
-
-36 Cards 
-
-##### Common (24)
-
-4 [Distress](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 4 [Terror](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 4 [Tendrils of Corruption](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 8 [Swamp](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Plains](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (3)
-
-3 [Isochron Scepter](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 
-
-##### Rare (27)
-
-4 [Maralen of the Mornsong](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaralen%5D+%5Bof%5D+%5Bthe%5D+%5BMornsong%5D) 4 [Aven Mindcensor](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BMindcensor%5D) 2 [Tombstalker](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstalker%5D) 1 [Dread](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D) 4 [Shadow of Doubt](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 3 [Extirpate](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 2 [Death Grasp](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BGrasp%5D) 1 [Beacon of Immortality](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D) 4 [Godless Shrine](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 2 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 
-
-##### Mythic (6)
-
-4 [Bloodstained Mire](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Cabal Coffers](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maralen+of+the+Mornsong)
-
-[Deal Another Hand](https://web.archive.org/web/20080124000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terror)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tendrils+of+Corruption)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terror)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terror)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maralen+of+the+Mornsong)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Maralen of the Mornsong";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aven Mindcensor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tombstalker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Dread";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Distress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Terror";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shadow of Doubt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Tendrils of Corruption";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Extirpate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Isochron Scepter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Death Grasp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beacon of Immortality";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodstained Mire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Godless Shrine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Coffers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Urborg, Tomb of Yawgmoth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="safe_aven">
+<h2>Safe Aven</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaralen%5D+%5Bof%5D+%5Bthe%5D+%5BMornsong%5D">Maralen of the Mornsong</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BMindcensor%5D">Aven Mindcensor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstalker%5D">Tombstalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D">Dread</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D">Distress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BGrasp%5D">Death Grasp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D">Terror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D">Shadow of Doubt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D">Tendrils of Corruption</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D">Extirpate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BImmortality%5D">Beacon of Immortality</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D">Isochron Scepter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D">Godless Shrine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D">Urborg, Tomb of Yawgmoth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I hope that gives you some ideas for [Maralen of the Mornsong](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maralen+of+the+Mornsong) decks of your own.
 

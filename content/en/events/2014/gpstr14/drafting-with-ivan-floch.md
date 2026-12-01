@@ -115,106 +115,60 @@ In detail, he was worried that Temur might not be open after passing a few good 
 
 "That might have been a questionable pick, to take [Bring Low](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+Low) over [Snowhorn Rider](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider), but since it was early in the draft I wanted to keep my options open for Jeskai as well. In the end I think my deck turned out good. It looked bad for a while, but there are some cards, like [Barrage of Boulders](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrage+of+Boulders) and [Roar of Challenge](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+Challenge) that aren't good in any other decks, so you can get them late and never have to worry about getting enough playables," he said. 
 
-#### Ivan Floch, Temur, Draft 1 Grand Prix Strasbourg
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141130000000/http://magic.wizards.com/en/decklist/deck-list-250699db07b2cf66f50c4d9efc71ea09?n=Ivan%20Floch%2C%20Temur%2C%20Draft%201%20Grand%20Prix%20Strasbourg)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [War-Name Aspirant](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[War-Name]+[Aspirant]) 2 [Horde Ambusher](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Horde]+[Ambusher]) 1 [Smoke Teller](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smoke]+[Teller]) 1 [Leaping Master](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leaping]+[Master]) 1 [Bloodfire Expert](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfire]+[Expert]) 1 [Alpine Grizzly](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alpine]+[Grizzly]) 1 [Kin-Tree Warden](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kin-Tree]+[Warden]) 1 [Woolly Loxodon](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woolly]+[Loxodon]) 1 [Ainok Tracker](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ainok]+[Tracker]) 2 [Canyon Lurkers](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Canyon]+[Lurkers]) 2 [Summit Prowler](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Summit]+[Prowler]) 1 [Mardu Warshrieker](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Warshrieker]) 1 [Bear's Companion](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bear]+[Companion]) 
-
-##### Sorcery (5)
-
-1 [Crater's Claws](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crater]+[Claws]) 1 [Savage Punch](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Punch]) 1 [Barrage of Boulders](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barrage]+[of]+[Boulders]) 1 [Arrow Storm](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arrow]+[Storm]) 1 [Roar of Challenge](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Roar]+[of]+[Challenge]) 
-
-##### Instant (2)
-
-1 [Bring Low](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bring]+[Low]) 1 [Temur Charm](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temur]+[Charm]) 
-
-##### Land (17)
-
-5 [Forest](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Island](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 8 [Mountain](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Thornwood Falls](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornwood]+[Falls]) 1 [Rugged Highlands](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Highlands]) 
-
-40 Cards 
-
-##### Red (15)
-
-1 [War-Name Aspirant](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[War-Name]+[Aspirant]) 2 [Horde Ambusher](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Horde]+[Ambusher]) 1 [Leaping Master](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leaping]+[Master]) 1 [Bloodfire Expert](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfire]+[Expert]) 1 [Ainok Tracker](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ainok]+[Tracker]) 2 [Canyon Lurkers](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Canyon]+[Lurkers]) 2 [Summit Prowler](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Summit]+[Prowler]) 1 [Mardu Warshrieker](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Warshrieker]) 1 [Crater's Claws](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crater]+[Claws]) 1 [Barrage of Boulders](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barrage]+[of]+[Boulders]) 1 [Bring Low](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bring]+[Low]) 1 [Arrow Storm](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arrow]+[Storm]) 
-
-##### Green (6)
-
-1 [Smoke Teller](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smoke]+[Teller]) 1 [Alpine Grizzly](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alpine]+[Grizzly]) 1 [Kin-Tree Warden](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kin-Tree]+[Warden]) 1 [Woolly Loxodon](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woolly]+[Loxodon]) 1 [Savage Punch](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Punch]) 1 [Roar of Challenge](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Roar]+[of]+[Challenge]) 
-
-##### Multi colored (2)
-
-1 [Bear's Companion](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bear]+[Companion]) 1 [Temur Charm](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temur]+[Charm]) 
-
-##### Colorless (17)
-
-5 [Forest](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Island](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 8 [Mountain](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Thornwood Falls](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornwood]+[Falls]) 1 [Rugged Highlands](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Highlands]) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Kin-Tree Warden](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kin-Tree]+[Warden]) 1 [Crater's Claws](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crater]+[Claws]) 
-
-##### 2 (6)
-
-1 [War-Name Aspirant](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[War-Name]+[Aspirant]) 2 [Horde Ambusher](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Horde]+[Ambusher]) 1 [Smoke Teller](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smoke]+[Teller]) 1 [Leaping Master](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leaping]+[Master]) 1 [Savage Punch](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Punch]) 
-
-##### 3 (5)
-
-1 [Bloodfire Expert](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfire]+[Expert]) 1 [Alpine Grizzly](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alpine]+[Grizzly]) 1 [Barrage of Boulders](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barrage]+[of]+[Boulders]) 1 [Temur Charm](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temur]+[Charm]) 1 [Roar of Challenge](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Roar]+[of]+[Challenge]) 
-
-##### 4 (4)
-
-2 [Summit Prowler](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Summit]+[Prowler]) 1 [Mardu Warshrieker](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Warshrieker]) 1 [Bring Low](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bring]+[Low]) 
-
-##### 5 (4)
-
-2 [Canyon Lurkers](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Canyon]+[Lurkers]) 1 [Bear's Companion](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bear]+[Companion]) 1 [Arrow Storm](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arrow]+[Storm]) 
-
-##### 6 (1)
-
-1 [Ainok Tracker](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ainok]+[Tracker]) 
-
-##### 7 (1)
-
-1 [Woolly Loxodon](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woolly]+[Loxodon]) 
-
-23 Cards 
-
-##### Common (33)
-
-1 [Smoke Teller](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smoke]+[Teller]) 1 [Leaping Master](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leaping]+[Master]) 1 [Bloodfire Expert](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfire]+[Expert]) 1 [Alpine Grizzly](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alpine]+[Grizzly]) 1 [Kin-Tree Warden](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kin-Tree]+[Warden]) 1 [Woolly Loxodon](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woolly]+[Loxodon]) 1 [Ainok Tracker](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ainok]+[Tracker]) 2 [Canyon Lurkers](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Canyon]+[Lurkers]) 2 [Summit Prowler](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Summit]+[Prowler]) 1 [Mardu Warshrieker](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Warshrieker]) 1 [Savage Punch](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Punch]) 1 [Barrage of Boulders](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barrage]+[of]+[Boulders]) 1 [Bring Low](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bring]+[Low]) 1 [Arrow Storm](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arrow]+[Storm]) 5 [Forest](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Island](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 8 [Mountain](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Thornwood Falls](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornwood]+[Falls]) 1 [Rugged Highlands](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Highlands]) 
-
-##### Uncommon (6)
-
-1 [War-Name Aspirant](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[War-Name]+[Aspirant]) 2 [Horde Ambusher](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Horde]+[Ambusher]) 1 [Bear's Companion](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bear]+[Companion]) 1 [Temur Charm](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temur]+[Charm]) 1 [Roar of Challenge](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Roar]+[of]+[Challenge]) 
-
-##### Rare (1)
-
-1 [Crater's Claws](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crater]+[Claws]) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=War-Name+Aspirant) 
-
-[Deal Another Hand](https://web.archive.org/web/20141130000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horde+Ambusher)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Summit+Prowler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Punch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="ivan_floch_temur_draft__grand_prix_strasbourg">
+<h2>Ivan Floch, Temur, Draft 1 Grand Prix Strasbourg</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[War-Name]+[Aspirant]">War-Name Aspirant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Horde]+[Ambusher]">Horde Ambusher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smoke]+[Teller]">Smoke Teller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leaping]+[Master]">Leaping Master</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfire]+[Expert]">Bloodfire Expert</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alpine]+[Grizzly]">Alpine Grizzly</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kin-Tree]+[Warden]">Kin-Tree Warden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woolly]+[Loxodon]">Woolly Loxodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ainok]+[Tracker]">Ainok Tracker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Canyon]+[Lurkers]">Canyon Lurkers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Summit]+[Prowler]">Summit Prowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Warshrieker]">Mardu Warshrieker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bear]+[Companion]">Bear's Companion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crater]+[Claws]">Crater's Claws</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Punch]">Savage Punch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Barrage]+[of]+[Boulders]">Barrage of Boulders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arrow]+[Storm]">Arrow Storm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Roar]+[of]+[Challenge]">Roar of Challenge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bring]+[Low]">Bring Low</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temur]+[Charm]">Temur Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thornwood]+[Falls]">Thornwood Falls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Highlands]">Rugged Highlands</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 *   [Complete coverage of Grand Prix Strasbourg](https://web.archive.org/web/20141130000000/http://magic.wizards.com/node/314644)

@@ -69,122 +69,82 @@ Laying out his cards for construction, Kuroda had to cut three to get down to tw
 
 His deck turned out fine, if unremarkable. A solid curve of bears through to beasts backed by tricks like [Tribal Unity](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Unity) and [Primal Boost](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Boost) should give him a pair of wins. His shortness on spot removal could prove troublesome. Kuroda was satisfied, but his positioning in the draft should have handed him a 3-0 machine.
 
-#### Masashiro Kuroda
-
-##### 
-
- ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Anurid Murkdiver](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnurid%5D+%5BMurkdiver%5D) 1 [Festering Goblin](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 2 [Severed Legion](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevered%5D+%5BLegion%5D) 1 [Thrashing Mudspawn](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BMudspawn%5D) 1 [Barkhide Mauler](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarkhide%5D+%5BMauler%5D) 1 [Elvish Warrior](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 1 [Symbiotic Elf](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BElf%5D) 1 [Treespring Lorian](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreespring%5D+%5BLorian%5D) 1 [Wirewood Elf](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BElf%5D) 1 [Skinthinner](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 1 [Glowering Rogon](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlowering%5D+%5BRogon%5D) 1 [Krosan Vorine](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVorine%5D) 1 [Needleshot Gourna](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedleshot%5D+%5BGourna%5D) 2 [Stonewood Invoker](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewood%5D+%5BInvoker%5D) 1 [Timberwatch Elf](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 
-
-##### Sorcery (1)
-
-1 [Infest](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 
-
-##### Instant (4)
-
-1 [Swat](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwat%5D) 1 [Primal Boost](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBoost%5D) 1 [Tribal Unity](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BUnity%5D) 1 [Vitality Charm](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitality%5D+%5BCharm%5D) 
-
-##### Land (16)
-
-9 [Swamp](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Forest](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Other (2)
-
-2 tranquil ticket 
-
-40 Cards 
-
-##### Sideboard (19)
-
-1 [Glowering Rogon](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlowering%5D+%5BRogon%5D) 1 [Soulless One](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BOne%5D) 1 [Break Open](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreak%5D+%5BOpen%5D) 3 [Birchlore Rangers](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 3 [Elvish Pathcutter](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BPathcutter%5D) 1 [Naturalize](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 1 [Tempting Wurm](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempting%5D+%5BWurm%5D) 1 [Wirewood Pride](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BPride%5D) 1 [Starlight Invoker](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlight%5D+%5BInvoker%5D) 1 [Cephalid Pathmage](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BPathmage%5D) 1 [Dripping Dead](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping%5D+%5BDead%5D) 2 [Gempalm Polluter](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BPolluter%5D) 1 [Hundroog](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHundroog%5D) 1 [Wirewood Hivemaster](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 
-
-##### White (1)
-
-1 [Starlight Invoker](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlight%5D+%5BInvoker%5D) 
-
-##### Blue (1)
-
-1 [Cephalid Pathmage](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BPathmage%5D) 
-
-##### Black (12)
-
-1 [Anurid Murkdiver](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnurid%5D+%5BMurkdiver%5D) 1 [Festering Goblin](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 2 [Severed Legion](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevered%5D+%5BLegion%5D) 1 [Thrashing Mudspawn](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BMudspawn%5D) 1 [Skinthinner](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 1 [Infest](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 1 [Swat](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwat%5D) 1 [Soulless One](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BOne%5D) 1 [Dripping Dead](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping%5D+%5BDead%5D) 2 [Gempalm Polluter](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BPolluter%5D) 
-
-##### Red (1)
-
-1 [Break Open](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreak%5D+%5BOpen%5D) 
-
-##### Green (26)
-
-1 [Barkhide Mauler](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarkhide%5D+%5BMauler%5D) 1 [Elvish Warrior](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 1 [Symbiotic Elf](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BElf%5D) 1 [Treespring Lorian](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreespring%5D+%5BLorian%5D) 1 [Wirewood Elf](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BElf%5D) 2 [Glowering Rogon](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlowering%5D+%5BRogon%5D) 1 [Krosan Vorine](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVorine%5D) 1 [Needleshot Gourna](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedleshot%5D+%5BGourna%5D) 2 [Stonewood Invoker](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewood%5D+%5BInvoker%5D) 1 [Timberwatch Elf](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 1 [Primal Boost](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBoost%5D) 1 [Tribal Unity](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BUnity%5D) 1 [Vitality Charm](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitality%5D+%5BCharm%5D) 3 [Birchlore Rangers](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 3 [Elvish Pathcutter](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BPathcutter%5D) 1 [Naturalize](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 1 [Tempting Wurm](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempting%5D+%5BWurm%5D) 1 [Wirewood Pride](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BPride%5D) 1 [Hundroog](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHundroog%5D) 1 [Wirewood Hivemaster](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 
-
-##### Colorless (18)
-
-9 [Swamp](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Forest](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 tranquil ticket 
-
-59 Cards 
-
-##### 1 (6)
-
-1 [Festering Goblin](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 1 [Vitality Charm](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitality%5D+%5BCharm%5D) 3 [Birchlore Rangers](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 1 [Wirewood Pride](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BPride%5D) 
-
-##### 2 (10)
-
-1 [Elvish Warrior](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 1 [Wirewood Elf](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BElf%5D) 1 [Skinthinner](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 2 [Stonewood Invoker](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewood%5D+%5BInvoker%5D) 1 [Break Open](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreak%5D+%5BOpen%5D) 1 [Naturalize](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 1 [Tempting Wurm](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempting%5D+%5BWurm%5D) 1 [Starlight Invoker](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlight%5D+%5BInvoker%5D) 1 [Wirewood Hivemaster](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 
-
-##### 3 (8)
-
-2 [Severed Legion](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevered%5D+%5BLegion%5D) 1 [Timberwatch Elf](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 1 [Infest](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 1 [Swat](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwat%5D) 1 [Primal Boost](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBoost%5D) 1 [Tribal Unity](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BUnity%5D) 1 [Cephalid Pathmage](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BPathmage%5D) 
-
-##### 4 (6)
-
-1 [Symbiotic Elf](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BElf%5D) 1 [Krosan Vorine](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVorine%5D) 1 [Soulless One](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BOne%5D) 3 [Elvish Pathcutter](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BPathcutter%5D) 
-
-##### 5 (2)
-
-1 [Thrashing Mudspawn](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BMudspawn%5D) 1 [Barkhide Mauler](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarkhide%5D+%5BMauler%5D) 
-
-##### 6 (8)
-
-1 [Anurid Murkdiver](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnurid%5D+%5BMurkdiver%5D) 1 [Treespring Lorian](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreespring%5D+%5BLorian%5D) 2 [Glowering Rogon](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlowering%5D+%5BRogon%5D) 1 [Needleshot Gourna](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedleshot%5D+%5BGourna%5D) 1 [Dripping Dead](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping%5D+%5BDead%5D) 2 [Gempalm Polluter](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BPolluter%5D) 
-
-##### 7 (1)
-
-1 [Hundroog](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHundroog%5D) 
-
-41 Cards 
-
-##### Common (51)
-
-9 [Swamp](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Forest](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 tranquil ticket 1 [Anurid Murkdiver](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnurid%5D+%5BMurkdiver%5D) 1 [Festering Goblin](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 2 [Severed Legion](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevered%5D+%5BLegion%5D) 1 [Barkhide Mauler](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarkhide%5D+%5BMauler%5D) 1 [Elvish Warrior](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 1 [Symbiotic Elf](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BElf%5D) 1 [Treespring Lorian](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreespring%5D+%5BLorian%5D) 1 [Wirewood Elf](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BElf%5D) 1 [Skinthinner](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 2 [Glowering Rogon](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlowering%5D+%5BRogon%5D) 1 [Krosan Vorine](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVorine%5D) 1 [Needleshot Gourna](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedleshot%5D+%5BGourna%5D) 2 [Stonewood Invoker](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewood%5D+%5BInvoker%5D) 1 [Timberwatch Elf](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 1 [Swat](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwat%5D) 1 [Vitality Charm](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitality%5D+%5BCharm%5D) 1 [Break Open](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreak%5D+%5BOpen%5D) 3 [Birchlore Rangers](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 3 [Elvish Pathcutter](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BPathcutter%5D) 1 [Naturalize](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 1 [Wirewood Pride](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BPride%5D) 1 [Cephalid Pathmage](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BPathmage%5D) 1 [Dripping Dead](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping%5D+%5BDead%5D) 2 [Gempalm Polluter](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BPolluter%5D) 1 [Hundroog](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHundroog%5D) 
-
-##### Uncommon (7)
-
-1 [Thrashing Mudspawn](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BMudspawn%5D) 1 [Infest](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 1 [Primal Boost](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBoost%5D) 1 [Tribal Unity](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BUnity%5D) 1 [Soulless One](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BOne%5D) 1 [Starlight Invoker](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlight%5D+%5BInvoker%5D) 1 [Wirewood Hivemaster](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 
-
-##### Rare (1)
-
-1 [Tempting Wurm](https://web.archive.org/web/20030329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempting%5D+%5BWurm%5D) 
-
-59 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20030329000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glowering+Rogon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Severed+Legion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treespring+Lorian)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stonewood+Invoker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Vorine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thrashing+Mudspawn)
-
-a:36:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Anurid Murkdiver";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Festering Goblin";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Severed Legion";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Thrashing Mudspawn";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Barkhide Mauler";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elvish Warrior";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Symbiotic Elf";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Treespring Lorian";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wirewood Elf";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Skinthinner";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Glowering Rogon";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Krosan Vorine";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Needleshot Gourna";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Stonewood Invoker";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Timberwatch Elf";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Infest";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Swat";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Primal Boost";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tribal Unity";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vitality Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Soulless One";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Break Open";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birchlore Rangers";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Elvish Pathcutter";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tempting Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wirewood Pride";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Starlight Invoker";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cephalid Pathmage";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dripping Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gempalm Polluter";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Hundroog";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Wirewood Hivemaster";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="masashiro_kuroda">
+<h2>Masashiro Kuroda</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnurid%5D+%5BMurkdiver%5D">Anurid Murkdiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D">Festering Goblin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevered%5D+%5BLegion%5D">Severed Legion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BMudspawn%5D">Thrashing Mudspawn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarkhide%5D+%5BMauler%5D">Barkhide Mauler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D">Elvish Warrior</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BElf%5D">Symbiotic Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreespring%5D+%5BLorian%5D">Treespring Lorian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BElf%5D">Wirewood Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D">Skinthinner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlowering%5D+%5BRogon%5D">Glowering Rogon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVorine%5D">Krosan Vorine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedleshot%5D+%5BGourna%5D">Needleshot Gourna</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewood%5D+%5BInvoker%5D">Stonewood Invoker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D">Timberwatch Elf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D">Infest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwat%5D">Swat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBoost%5D">Primal Boost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BUnity%5D">Tribal Unity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitality%5D+%5BCharm%5D">Vitality Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=tranquil+ticket">tranquil ticket</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (19)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlowering%5D+%5BRogon%5D">Glowering Rogon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BOne%5D">Soulless One</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreak%5D+%5BOpen%5D">Break Open</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D">Birchlore Rangers</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BPathcutter%5D">Elvish Pathcutter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempting%5D+%5BWurm%5D">Tempting Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BPride%5D">Wirewood Pride</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlight%5D+%5BInvoker%5D">Starlight Invoker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BPathmage%5D">Cephalid Pathmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping%5D+%5BDead%5D">Dripping Dead</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BPolluter%5D">Gempalm Polluter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHundroog%5D">Hundroog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D">Wirewood Hivemaster</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

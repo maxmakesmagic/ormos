@@ -74,128 +74,76 @@ But in Legacy thinking mode, the answer to the first part of the question is eas
 
 Looking closer, we can see this deck is built around [Burning Wish](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish) as the axis. Since the Wish is used to get [Show and Tell](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell), there are effectively seven copies of that card. Then, with [Omniscience](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience), the Wish can be used to pull in [Enter the Infinite](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enter+the+Infinite), which lets you go into super-combo mode with infinite [Emrakul, the Aeons Torn](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn). Free Eldrazi? Sure, why not?
 
-#### Hisayuki Houseki's Omniscience—4th Place, Eternal Festival
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141127000000/http://magic.wizards.com/en/decklist/deck-list-055db1048eaf57e94cbb47010da57771.txt?n=Hisayuki%20Houseki%27s%20Omniscience%E2%80%944th%20Place%2C%20Eternal%20Festival)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (2)
-
-2 [Emrakul, the Aeons Torn](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Emrakul%252C%2Bthe%2BAeons%2BTorn) 
-
-##### Sorcery (20)
-
-4 [Burning Wish](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Burning%2BWish) 3 [Show and Tell](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Show%2Band%2BTell) 4 [Ponder](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder) 4 [Preordain](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain) 2 [Gitaxian Probe](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gitaxian%2BProbe) 3 [Thoughtseize](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 
-
-##### Instant (14)
-
-4 [Force of Will](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill) 4 [Brainstorm](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 4 [Dig Through Time](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dig%2BThrough%2BTime) 2 [Intuition](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Intuition) 
-
-##### Enchantment (4)
-
-4 [Omniscience](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omniscience) 
-
-##### Land (20)
-
-3 [Volcanic Island](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Volcanic%2BIsland) 2 [Underground Sea](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Underground%2BSea) 4 [Scalding Tarn](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scalding%2BTarn) 4 [Polluted Delta](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 2 [Ancient Tomb](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancient%2BTomb) 2 [City of Traitors](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=City%2Bof%2BTraitors) 2 [Island](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 1 [Mountain](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Show and Tell](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Show%2Band%2BTell) 1 [Enter the Infinite](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Enter%2Bthe%2BInfinite) 1 [Overmaster](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overmaster) 1 [Massacre](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Massacre) 1 [Slaughter Games](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BGames) 1 [Void Snare](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Void%2BSnare) 2 [Pyroclasm](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroclasm) 2 [Grafdigger's Cage](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage) 1 [Red Elemental Blast](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Red%2BElemental%2BBlast) 2 [Pyroblast](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroblast) 2 [Defense Grid](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Defense%2BGrid) 
-
-##### Blue (34)
-
-4 [Omniscience](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omniscience) 4 [Show and Tell](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Show%2Band%2BTell) 4 [Ponder](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder) 4 [Preordain](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain) 2 [Gitaxian Probe](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gitaxian%2BProbe) 4 [Force of Will](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill) 4 [Brainstorm](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 4 [Dig Through Time](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dig%2BThrough%2BTime) 2 [Intuition](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Intuition) 1 [Enter the Infinite](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Enter%2Bthe%2BInfinite) 1 [Void Snare](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Void%2BSnare) 
-
-##### Black (4)
-
-3 [Thoughtseize](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 1 [Massacre](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Massacre) 
-
-##### Red (10)
-
-4 [Burning Wish](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Burning%2BWish) 1 [Overmaster](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overmaster) 2 [Pyroclasm](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroclasm) 1 [Red Elemental Blast](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Red%2BElemental%2BBlast) 2 [Pyroblast](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroblast) 
-
-##### Multi colored (1)
-
-1 [Slaughter Games](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BGames) 
-
-##### Colorless (26)
-
-2 [Emrakul, the Aeons Torn](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Emrakul%252C%2Bthe%2BAeons%2BTorn) 3 [Volcanic Island](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Volcanic%2BIsland) 2 [Underground Sea](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Underground%2BSea) 4 [Scalding Tarn](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scalding%2BTarn) 4 [Polluted Delta](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 2 [Ancient Tomb](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancient%2BTomb) 2 [City of Traitors](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=City%2Bof%2BTraitors) 2 [Island](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 1 [Mountain](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 2 [Grafdigger's Cage](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage) 2 [Defense Grid](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Defense%2BGrid) 
-
-75 Cards 
-
-##### 1 (24)
-
-4 [Ponder](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder) 4 [Preordain](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain) 2 [Gitaxian Probe](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gitaxian%2BProbe) 3 [Thoughtseize](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 4 [Brainstorm](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 1 [Overmaster](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overmaster) 1 [Void Snare](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Void%2BSnare) 2 [Grafdigger's Cage](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage) 1 [Red Elemental Blast](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Red%2BElemental%2BBlast) 2 [Pyroblast](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroblast) 
-
-##### 2 (8)
-
-4 [Burning Wish](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Burning%2BWish) 2 [Pyroclasm](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroclasm) 2 [Defense Grid](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Defense%2BGrid) 
-
-##### 3 (6)
-
-4 [Show and Tell](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Show%2Band%2BTell) 2 [Intuition](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Intuition) 
-
-##### 4 (2)
-
-1 [Massacre](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Massacre) 1 [Slaughter Games](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BGames) 
-
-##### 5 (4)
-
-4 [Force of Will](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill) 
-
-##### 8 (4)
-
-4 [Dig Through Time](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dig%2BThrough%2BTime) 
-
-##### 10 (4)
-
-4 [Omniscience](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omniscience) 
-
-##### 12 (1)
-
-1 [Enter the Infinite](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Enter%2Bthe%2BInfinite) 
-
-##### 15 (2)
-
-2 [Emrakul, the Aeons Torn](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Emrakul%252C%2Bthe%2BAeons%2BTorn) 
-
-55 Cards 
-
-##### Common (20)
-
-4 [Ponder](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder) 4 [Preordain](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain) 2 [Gitaxian Probe](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gitaxian%2BProbe) 4 [Brainstorm](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 2 [Island](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 1 [Mountain](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 1 [Void Snare](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Void%2BSnare) 2 [Pyroblast](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroblast) 
-
-##### Uncommon (4)
-
-1 [Massacre](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Massacre) 2 [Pyroclasm](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroclasm) 1 [Red Elemental Blast](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Red%2BElemental%2BBlast) 
-
-##### Rare (44)
-
-4 [Burning Wish](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Burning%2BWish) 4 [Show and Tell](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Show%2Band%2BTell) 3 [Thoughtseize](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 4 [Force of Will](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill) 4 [Dig Through Time](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dig%2BThrough%2BTime) 2 [Intuition](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Intuition) 3 [Volcanic Island](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Volcanic%2BIsland) 2 [Underground Sea](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Underground%2BSea) 4 [Scalding Tarn](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scalding%2BTarn) 4 [Polluted Delta](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 2 [Ancient Tomb](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancient%2BTomb) 2 [City of Traitors](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=City%2Bof%2BTraitors) 1 [Overmaster](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overmaster) 1 [Slaughter Games](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughter%2BGames) 2 [Grafdigger's Cage](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage) 2 [Defense Grid](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Defense%2BGrid) 
-
-##### Mythic (7)
-
-2 [Emrakul, the Aeons Torn](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Emrakul%252C%2Bthe%2BAeons%2BTorn) 4 [Omniscience](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omniscience) 1 [Enter the Infinite](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Enter%2Bthe%2BInfinite) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emrakul%2C+the+Aeons+Torn) 
-
-[Deal Another Hand](https://web.archive.org/web/20141127000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Preordain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Island)
+<section class="archive-deck" data-deck id="hisayuki_housekis_omniscienceth_place_eternal_festival">
+<h2>Hisayuki Houseki's Omniscience—4th Place, Eternal Festival</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Emrakul%252C%2Bthe%2BAeons%2BTorn">Emrakul, the Aeons Torn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Burning%2BWish">Burning Wish</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Show%2Band%2BTell">Show and Tell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ponder">Ponder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Preordain">Preordain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gitaxian%2BProbe">Gitaxian Probe</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Force%2Bof%2BWill">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brainstorm">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dig%2BThrough%2BTime">Dig Through Time</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Intuition">Intuition</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Omniscience">Omniscience</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Volcanic%2BIsland">Volcanic Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Underground%2BSea">Underground Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Scalding%2BTarn">Scalding Tarn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Polluted%2BDelta">Polluted Delta</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ancient%2BTomb">Ancient Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=City%2Bof%2BTraitors">City of Traitors</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Show%2Band%2BTell">Show and Tell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Enter%2Bthe%2BInfinite">Enter the Infinite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Overmaster">Overmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Massacre">Massacre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Slaughter%2BGames">Slaughter Games</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Void%2BSnare">Void Snare</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pyroclasm">Pyroclasm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Grafdigger%2527s%2BCage">Grafdigger's Cage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Red%2BElemental%2BBlast">Red Elemental Blast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pyroblast">Pyroblast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Defense%2BGrid">Defense Grid</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -121,89 +121,47 @@ That's it! If you're interested in helping out, please e-mail me at BuildingonaB
 
 A few months ago, Mark Rosewater was gunslinging at a high-level event, and he packed the heat of this Black Weenie deck:
 
-#### Mark Rosewater Black
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 4 [Rimebound Dead](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimebound%5D+%5BDead%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 
-
-##### Instant (4)
-
-4 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-##### Enchantment (9)
-
-4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 1 [Phyrexian Etchings](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BEtchings%5D) 
-
-##### Land (23)
-
-23 [Snow-Covered Swamp](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (37)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 4 [Rimebound Dead](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimebound%5D+%5BDead%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 1 [Phyrexian Etchings](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BEtchings%5D) 4 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-##### Colorless (23)
-
-23 [Snow-Covered Swamp](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 4 [Rimebound Dead](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimebound%5D+%5BDead%5D) 
-
-##### 2 (20)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 
-
-##### 3 (5)
-
-4 [Phyrexian Arena](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 1 [Phyrexian Etchings](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BEtchings%5D) 
-
-##### 7 (4)
-
-4 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-37 Cards 
-
-##### Common (31)
-
-23 [Snow-Covered Swamp](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D) 4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 4 [Rimebound Dead](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimebound%5D+%5BDead%5D) 
-
-##### Uncommon (12)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 
-
-##### Rare (17)
-
-4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 1 [Phyrexian Etchings](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BEtchings%5D) 4 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20070521000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stromgald+Crusader)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Spike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Withered+Wretch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Swamp)
-
-a:11:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"23";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Snow-Covered Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dauthi Slayer";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Plagued Rusalka";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Withered Wretch";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nether Traitor";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rimebound Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Stromgald Crusader";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Bad Moon";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Arena";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Phyrexian Etchings";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Soul Spike";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="mark_rosewater_black">
+<h2>Mark Rosewater Black</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D">Dauthi Slayer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D">Plagued Rusalka</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D">Withered Wretch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D">Nether Traitor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimebound%5D+%5BDead%5D">Rimebound Dead</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D">Stromgald Crusader</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D">Soul Spike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D">Bad Moon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D">Phyrexian Arena</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BEtchings%5D">Phyrexian Etchings</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BSwamp%5D">Snow-Covered Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This ended up being a really efficient deck, with many built-in synergies. The most among them—the interaction between [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagued+Rusalka) and [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Traitor). With the two of them working in tandem, [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagued+Rusalka) could give any creature -2/-2 for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif)—sacrifice the [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Traitor), then sacrifice another creature to bring back the [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Traitor). In this way, you ended up only losing one guy, but giving an opposing creature the ol' [Enfeeblement](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enfeeblement) treatment.
 
@@ -253,93 +211,47 @@ In exchange for the Arenas coming out, I decided to try a bunch of higher-end ca
 Out: 4 [Phyrexian Arena](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena) (-16 tickets), 1 [Phyrexian Etchings](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Etchings) (-.5 tickets) — (19.5 tickets total)  
  In: 4 [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roiling+Horror) (.5 tickets), 3 [Enslave](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enslave), 2 [Twisted Abomination](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination) — (21.5 tickets total)
 
-#### Little Big Black 1
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 2 [Twisted Abomination](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 4 [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 
-
-##### Instant (4)
-
-4 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-##### Enchantment (7)
-
-4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 3 [Enslave](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 
-
-##### Land (23)
-
-23 [Swamp](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (37)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 2 [Twisted Abomination](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 4 [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 3 [Enslave](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 4 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-##### Colorless (23)
-
-23 [Swamp](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 
-
-##### 2 (20)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 
-
-##### 5 (4)
-
-4 [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 
-
-##### 6 (5)
-
-2 [Twisted Abomination](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 3 [Enslave](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 
-
-##### 7 (4)
-
-4 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-37 Cards 
-
-##### Common (29)
-
-23 [Swamp](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 2 [Twisted Abomination](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-##### Uncommon (15)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 3 [Enslave](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 
-
-##### Rare (16)
-
-4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 4 [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 4 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20070521000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stromgald+Crusader)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bad+Moon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nether+Traitor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Spike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:11:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"23";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dauthi Slayer";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Plagued Rusalka";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Twisted Abomination";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Withered Wretch";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nether Traitor";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Roiling Horror";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Stromgald Crusader";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Bad Moon";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Enslave";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Soul Spike";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="little_big_black_">
+<h2>Little Big Black 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D">Dauthi Slayer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D">Plagued Rusalka</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D">Twisted Abomination</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D">Withered Wretch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D">Nether Traitor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D">Roiling Horror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D">Stromgald Crusader</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D">Soul Spike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D">Bad Moon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D">Enslave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Game 1: Rupes (White Weenie)  
  I get turn-one [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagued+Rusalka) and turn-two Strongald [Crusade](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusade)r. The [Crusade](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusade)r ends up going all the way. I do get [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagued+Rusalka) and [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Traitor) to kill a [Knight of the Holy Nimbus](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Holy+Nimbus), to make sure I can keep racing against a [Serra Avenger](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avenger) and [Tivadar of Thorn](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tivadar+of+Thorn).  
@@ -375,101 +287,54 @@ I also have found that [Enslave](https://web.archive.org/web/20070521000000/http
 
 In the end, I take out two [Enslave](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enslave)s (leaving one in the deck for fun), a [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roiling+Horror), and a [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Spike), and add in three [Nightmare Void](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare+Void) and a [Helldozer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helldozer). [Helldozer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helldozer) is a huge, massive beast who can both swing for a lot of damage and set my opponent back from playing their huge bombs.
 
-#### Little Big Black 2
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 1 [Helldozer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 2 [Twisted Abomination](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 3 [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 
-
-##### Sorcery (3)
-
-3 [Nightmare Void](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Instant (3)
-
-3 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-##### Enchantment (5)
-
-4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 1 [Enslave](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 
-
-##### Land (23)
-
-23 [Swamp](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (37)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 1 [Helldozer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 2 [Twisted Abomination](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 3 [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 3 [Nightmare Void](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 1 [Enslave](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 3 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-##### Colorless (23)
-
-23 [Swamp](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 
-
-##### 2 (20)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 
-
-##### 4 (3)
-
-3 [Nightmare Void](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### 5 (3)
-
-3 [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 
-
-##### 6 (4)
-
-1 [Helldozer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 2 [Twisted Abomination](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 1 [Enslave](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 
-
-##### 7 (3)
-
-3 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-37 Cards 
-
-##### Common (29)
-
-23 [Swamp](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 2 [Twisted Abomination](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-##### Uncommon (16)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 3 [Nightmare Void](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 1 [Enslave](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 
-
-##### Rare (15)
-
-1 [Helldozer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 3 [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 3 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20070521000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Roiling+Horror)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plagued+Rusalka)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stromgald+Crusader)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dauthi+Slayer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Spike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"23";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dauthi Slayer";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Helldozer";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Plagued Rusalka";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Twisted Abomination";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Withered Wretch";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nether Traitor";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Roiling Horror";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Stromgald Crusader";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Bad Moon";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nightmare Void";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Enslave";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Soul Spike";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="little_big_black_">
+<h2>Little Big Black 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D">Dauthi Slayer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D">Helldozer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D">Plagued Rusalka</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D">Twisted Abomination</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D">Withered Wretch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D">Nether Traitor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D">Roiling Horror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D">Stromgald Crusader</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D">Nightmare Void</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D">Soul Spike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D">Bad Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D">Enslave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Out: 1 [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roiling+Horror), 1 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Spike), 2 [Enslave](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enslave)  
  In: 3 [Nightmare Void](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare+Void), 1 [Helldozer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helldozer)  
@@ -497,101 +362,54 @@ Game 10: EndDream (R/W/U Angels)
 
 I've taken a few mulligans over the past couple of games, unable to reach two mana early. [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roiling+Horror) still isn't working out well, so I decide to kill two birds with one stone—out go two more Horrors, and in come a [Swamp](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) and a [Twisted Abomination](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination) (which can work as both a fatty and a [Swamp](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), as previously stated). This should help smooth out my mana problems.
 
-#### Little Big Black 3
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 1 [Helldozer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 3 [Twisted Abomination](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 1 [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 
-
-##### Sorcery (3)
-
-3 [Nightmare Void](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Instant (3)
-
-3 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-##### Enchantment (5)
-
-4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 1 [Enslave](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 
-
-##### Land (24)
-
-24 [Swamp](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (36)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 1 [Helldozer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 3 [Twisted Abomination](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 1 [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 3 [Nightmare Void](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 1 [Enslave](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 3 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-##### Colorless (24)
-
-24 [Swamp](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 
-
-##### 2 (20)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 
-
-##### 4 (3)
-
-3 [Nightmare Void](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### 5 (1)
-
-1 [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 
-
-##### 6 (5)
-
-1 [Helldozer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 3 [Twisted Abomination](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 1 [Enslave](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 
-
-##### 7 (3)
-
-3 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-36 Cards 
-
-##### Common (31)
-
-24 [Swamp](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Plagued Rusalka](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 3 [Twisted Abomination](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-##### Uncommon (16)
-
-4 [Dauthi Slayer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Withered Wretch](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Stromgald Crusader](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 3 [Nightmare Void](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 1 [Enslave](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D) 
-
-##### Rare (13)
-
-1 [Helldozer](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 4 [Nether Traitor](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 1 [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 4 [Bad Moon](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D) 3 [Soul Spike](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20070521000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bad+Moon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twisted+Abomination)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nether+Traitor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Spike)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dauthi Slayer";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Helldozer";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Plagued Rusalka";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Twisted Abomination";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Withered Wretch";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nether Traitor";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Roiling Horror";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Stromgald Crusader";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Bad Moon";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nightmare Void";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Enslave";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Soul Spike";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="little_big_black_">
+<h2>Little Big Black 3</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D">Dauthi Slayer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D">Helldozer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D">Plagued Rusalka</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D">Twisted Abomination</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D">Withered Wretch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D">Nether Traitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D">Roiling Horror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D">Stromgald Crusader</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D">Nightmare Void</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D">Soul Spike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BMoon%5D">Bad Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslave%5D">Enslave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Out: 2 [Roiling Horror](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roiling+Horror)  
  In: 1 [Swamp](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), 1 [Twisted Abomination](https://web.archive.org/web/20070521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination)

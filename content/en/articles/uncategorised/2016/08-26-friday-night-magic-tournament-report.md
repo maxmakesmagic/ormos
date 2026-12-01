@@ -91,105 +91,63 @@ My goodness, what a mess. There were no strong signals in pack one, or anything 
 
 Now we're talking! My deck could definitely pivot into green-white. I have a [Spirit of the Hunt](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Hunt), [Tangleclaw Werewolf](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangleclaw+Werewolf), [It of the Horrid Swarm](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=It+of+the+Horrid+Swarm), and [Faith Unbroken](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith+Unbroken), and both green and white were relatively open from the right. Pick by pick, I ended up with this deck:
 
-#### Gaby's Green-White Humans
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Bruna, the Fading Light](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBruna,%5D+%5Bthe%5D+%5BFading%5D+%5BLight%5D) 1 [Steadfast Cathar](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteadfast%5D+%5BCathar%5D) 1 [Noose Constrictor](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D) 1 [Sigardian Priest](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigardian%5D+%5BPriest%5D) 1 [Ulvenwald Captive](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BCaptive%5D) 1 [Woodland Patrol](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BPatrol%5D) 2 [Ironclad Slayer](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronclad%5D+%5BSlayer%5D) 1 [Spirit of the Hunt](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Hermit of the Natterknolls](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermit%5D+%5Bof%5D+%5Bthe%5D+%5BNatterknolls%5D) 1 [Tangleclaw Werewolf](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangleclaw%5D+%5BWerewolf%5D) 1 [Nearheath Chaplain](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNearheath%5D+%5BChaplain%5D) 1 [Faithbearer Paladin](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithbearer%5D+%5BPaladin%5D) 1 [Drogskol Cavalry](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrogskol%5D+%5BCavalry%5D) 1 [It of the Horrid Swarm](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIt%5D+%5Bof%5D+%5Bthe%5D+%5BHorrid%5D+%5BSwarm%5D) 
-
-##### Sorcery (1)
-
-1 [Angelic Purge](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPurge%5D) 
-
-##### Artifact (2)
-
-1 [True-Faith Censer](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue-Faith%5D+%5BCenser%5D) 1 [Cryptolith Fragment](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptolith%5D+%5BFragment%5D) 
-
-##### Enchantment (4)
-
-1 [Vessel of Ephemera](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVessel%5D+%5Bof%5D+%5BEphemera%5D) 1 [Bound by Moonsilver](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBound%5D+%5Bby%5D+%5BMoonsilver%5D) 2 [Faith Unbroken](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BUnbroken%5D) 
-
-##### Land (18)
-
-9 [Forest](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Plains](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (13)
-
-1 [Bruna, the Fading Light](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBruna,%5D+%5Bthe%5D+%5BFading%5D+%5BLight%5D) 1 [Steadfast Cathar](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteadfast%5D+%5BCathar%5D) 1 [Sigardian Priest](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigardian%5D+%5BPriest%5D) 1 [Vessel of Ephemera](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVessel%5D+%5Bof%5D+%5BEphemera%5D) 2 [Ironclad Slayer](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronclad%5D+%5BSlayer%5D) 1 [Nearheath Chaplain](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNearheath%5D+%5BChaplain%5D) 1 [Faithbearer Paladin](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithbearer%5D+%5BPaladin%5D) 1 [Drogskol Cavalry](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrogskol%5D+%5BCavalry%5D) 1 [Bound by Moonsilver](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBound%5D+%5Bby%5D+%5BMoonsilver%5D) 1 [Angelic Purge](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPurge%5D) 2 [Faith Unbroken](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BUnbroken%5D) 
-
-##### Green (6)
-
-1 [Noose Constrictor](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D) 1 [Ulvenwald Captive](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BCaptive%5D) 1 [Woodland Patrol](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BPatrol%5D) 1 [Spirit of the Hunt](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Hermit of the Natterknolls](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermit%5D+%5Bof%5D+%5Bthe%5D+%5BNatterknolls%5D) 1 [Tangleclaw Werewolf](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangleclaw%5D+%5BWerewolf%5D) 
-
-##### Colorless (21)
-
-1 [It of the Horrid Swarm](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIt%5D+%5Bof%5D+%5Bthe%5D+%5BHorrid%5D+%5BSwarm%5D) 1 [True-Faith Censer](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue-Faith%5D+%5BCenser%5D) 1 [Cryptolith Fragment](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptolith%5D+%5BFragment%5D) 9 [Forest](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Plains](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 2 (6)
-
-1 [Steadfast Cathar](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteadfast%5D+%5BCathar%5D) 1 [Noose Constrictor](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D) 1 [Sigardian Priest](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigardian%5D+%5BPriest%5D) 1 [Vessel of Ephemera](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVessel%5D+%5Bof%5D+%5BEphemera%5D) 1 [Ulvenwald Captive](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BCaptive%5D) 1 [True-Faith Censer](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue-Faith%5D+%5BCenser%5D) 
-
-##### 3 (8)
-
-1 [Woodland Patrol](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BPatrol%5D) 2 [Ironclad Slayer](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronclad%5D+%5BSlayer%5D) 1 [Spirit of the Hunt](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Hermit of the Natterknolls](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermit%5D+%5Bof%5D+%5Bthe%5D+%5BNatterknolls%5D) 1 [Cryptolith Fragment](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptolith%5D+%5BFragment%5D) 1 [Bound by Moonsilver](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBound%5D+%5Bby%5D+%5BMoonsilver%5D) 1 [Angelic Purge](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPurge%5D) 
-
-##### 4 (4)
-
-1 [Tangleclaw Werewolf](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangleclaw%5D+%5BWerewolf%5D) 1 [Nearheath Chaplain](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNearheath%5D+%5BChaplain%5D) 2 [Faith Unbroken](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BUnbroken%5D) 
-
-##### 5 (1)
-
-1 [Faithbearer Paladin](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithbearer%5D+%5BPaladin%5D) 
-
-##### 7 (2)
-
-1 [Bruna, the Fading Light](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBruna,%5D+%5Bthe%5D+%5BFading%5D+%5BLight%5D) 1 [Drogskol Cavalry](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrogskol%5D+%5BCavalry%5D) 
-
-##### 8 (1)
-
-1 [It of the Horrid Swarm](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIt%5D+%5Bof%5D+%5Bthe%5D+%5BHorrid%5D+%5BSwarm%5D) 
-
-22 Cards 
-
-##### Common (29)
-
-1 [Steadfast Cathar](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteadfast%5D+%5BCathar%5D) 1 [Sigardian Priest](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigardian%5D+%5BPriest%5D) 1 [Vessel of Ephemera](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVessel%5D+%5Bof%5D+%5BEphemera%5D) 1 [Ulvenwald Captive](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BCaptive%5D) 1 [Woodland Patrol](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BPatrol%5D) 2 [Ironclad Slayer](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronclad%5D+%5BSlayer%5D) 1 [Faithbearer Paladin](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithbearer%5D+%5BPaladin%5D) 1 [It of the Horrid Swarm](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIt%5D+%5Bof%5D+%5Bthe%5D+%5BHorrid%5D+%5BSwarm%5D) 1 [True-Faith Censer](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue-Faith%5D+%5BCenser%5D) 1 [Angelic Purge](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPurge%5D) 9 [Forest](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Plains](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (8)
-
-1 [Noose Constrictor](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D) 1 [Hermit of the Natterknolls](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermit%5D+%5Bof%5D+%5Bthe%5D+%5BNatterknolls%5D) 1 [Tangleclaw Werewolf](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangleclaw%5D+%5BWerewolf%5D) 1 [Nearheath Chaplain](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNearheath%5D+%5BChaplain%5D) 1 [Cryptolith Fragment](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptolith%5D+%5BFragment%5D) 1 [Bound by Moonsilver](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBound%5D+%5Bby%5D+%5BMoonsilver%5D) 2 [Faith Unbroken](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BUnbroken%5D) 
-
-##### Rare (3)
-
-1 [Bruna, the Fading Light](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBruna,%5D+%5Bthe%5D+%5BFading%5D+%5BLight%5D) 1 [Spirit of the Hunt](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Drogskol Cavalry](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrogskol%5D+%5BCavalry%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bruna%2C+the+Fading+Light)
-
-[Deal Another Hand](https://web.archive.org/web/20160826000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faith+Unbroken)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bound+by+Moonsilver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Bruna, the Fading Light";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Steadfast Cathar";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Noose Constrictor";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sigardian Priest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vessel of Ephemera";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ulvenwald Captive";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Woodland Patrol";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ironclad Slayer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Spirit of the Hunt";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Hermit of the Natterknolls";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Tangleclaw Werewolf";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nearheath Chaplain";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Faithbearer Paladin";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Drogskol Cavalry";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"It of the Horrid Swarm";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"True-Faith Censer";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Cryptolith Fragment";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Bound by Moonsilver";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Angelic Purge";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Faith Unbroken";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="gabys_green-white_humans">
+<h2>Gaby's Green-White Humans</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBruna,%5D+%5Bthe%5D+%5BFading%5D+%5BLight%5D">Bruna, the Fading Light</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteadfast%5D+%5BCathar%5D">Steadfast Cathar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D">Noose Constrictor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigardian%5D+%5BPriest%5D">Sigardian Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BCaptive%5D">Ulvenwald Captive</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BPatrol%5D">Woodland Patrol</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronclad%5D+%5BSlayer%5D">Ironclad Slayer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D">Spirit of the Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermit%5D+%5Bof%5D+%5Bthe%5D+%5BNatterknolls%5D">Hermit of the Natterknolls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangleclaw%5D+%5BWerewolf%5D">Tangleclaw Werewolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNearheath%5D+%5BChaplain%5D">Nearheath Chaplain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithbearer%5D+%5BPaladin%5D">Faithbearer Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrogskol%5D+%5BCavalry%5D">Drogskol Cavalry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIt%5D+%5Bof%5D+%5Bthe%5D+%5BHorrid%5D+%5BSwarm%5D">It of the Horrid Swarm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPurge%5D">Angelic Purge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue-Faith%5D+%5BCenser%5D">True-Faith Censer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptolith%5D+%5BFragment%5D">Cryptolith Fragment</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVessel%5D+%5Bof%5D+%5BEphemera%5D">Vessel of Ephemera</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBound%5D+%5Bby%5D+%5BMoonsilver%5D">Bound by Moonsilver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BUnbroken%5D">Faith Unbroken</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This looks good considering where I was at the end of pack one. I stayed pretty open and got rewarded with some premium white removal spells. This is not a very aggressive deck. It slows down the game with cards such as [Sigardian Priest](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigardian+Priest) and [Tangleclaw Werewolf](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangleclaw+Werewolf) until I can cast my beefy flyers like [Bruna, the Fading Light](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bruna%2C+the+Fading+Light) and [Drogskol Cavalry](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drogskol+Cavalry). I also have [Ulvenwald Captive](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulvenwald+Captive) and [Cryptolith Fragment](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptolith+Fragment) to ramp into my high-cost cards.
 

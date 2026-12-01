@@ -96,97 +96,54 @@ The first pick of pack 2 revealed which archetype Komuro was drafting when he ch
 
 He continued along the same path for the rest of the draft, picking cows, Hulks, and [Gelid Shackles](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelid+Shackles) to eventually create the following very aggressive build:
 
-#### Shu Komuro
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Phyrexian Ironfoot](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BIronfoot%5D) 2 [Ronom Unicorn](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonom%5D+%5BUnicorn%5D) 1 [Squall Drifter](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BDrifter%5D) 1 [Aurochs Herd](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurochs%5D+%5BHerd%5D) 1 [Boreal Centaur](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BCentaur%5D) 3 [Boreal Druid](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 2 [Bull Aurochs](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBull%5D+%5BAurochs%5D) 1 [Martyr of Spores](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BSpores%5D) 1 [Rimehorn Aurochs](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimehorn%5D+%5BAurochs%5D) 3 [Ronom Hulk](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonom%5D+%5BHulk%5D) 1 [Simian Brawler](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BBrawler%5D) 
-
-##### Instant (4)
-
-3 [Kjeldoran War Cry](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BWar%5D+%5BCry%5D) 1 [Swift Maneuver](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwift%5D+%5BManeuver%5D) 
-
-##### Enchantment (2)
-
-2 [Gelid Shackles](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGelid%5D+%5BShackles%5D) 
-
-##### Land (17)
-
-9 [Forest](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Snow-Covered Plains](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 1 [Arctic Flats](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BFlats%5D) 
-
-40 Cards 
-
-##### White (9)
-
-2 [Ronom Unicorn](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonom%5D+%5BUnicorn%5D) 1 [Squall Drifter](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BDrifter%5D) 2 [Gelid Shackles](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGelid%5D+%5BShackles%5D) 3 [Kjeldoran War Cry](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BWar%5D+%5BCry%5D) 1 [Swift Maneuver](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwift%5D+%5BManeuver%5D) 
-
-##### Green (13)
-
-1 [Aurochs Herd](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurochs%5D+%5BHerd%5D) 1 [Boreal Centaur](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BCentaur%5D) 3 [Boreal Druid](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 2 [Bull Aurochs](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBull%5D+%5BAurochs%5D) 1 [Martyr of Spores](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BSpores%5D) 1 [Rimehorn Aurochs](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimehorn%5D+%5BAurochs%5D) 3 [Ronom Hulk](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonom%5D+%5BHulk%5D) 1 [Simian Brawler](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BBrawler%5D) 
-
-##### Colorless (18)
-
-9 [Forest](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Snow-Covered Plains](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 1 [Arctic Flats](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BFlats%5D) 1 [Phyrexian Ironfoot](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BIronfoot%5D) 
-
-40 Cards 
-
-##### 1 (6)
-
-3 [Boreal Druid](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 1 [Martyr of Spores](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BSpores%5D) 2 [Gelid Shackles](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGelid%5D+%5BShackles%5D) 
-
-##### 2 (10)
-
-2 [Ronom Unicorn](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonom%5D+%5BUnicorn%5D) 1 [Squall Drifter](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BDrifter%5D) 1 [Boreal Centaur](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BCentaur%5D) 2 [Bull Aurochs](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBull%5D+%5BAurochs%5D) 3 [Kjeldoran War Cry](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BWar%5D+%5BCry%5D) 1 [Swift Maneuver](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwift%5D+%5BManeuver%5D) 
-
-##### 3 (1)
-
-1 [Phyrexian Ironfoot](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BIronfoot%5D) 
-
-##### 4 (1)
-
-1 [Simian Brawler](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BBrawler%5D) 
-
-##### 5 (4)
-
-1 [Rimehorn Aurochs](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimehorn%5D+%5BAurochs%5D) 3 [Ronom Hulk](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonom%5D+%5BHulk%5D) 
-
-##### 6 (1)
-
-1 [Aurochs Herd](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurochs%5D+%5BHerd%5D) 
-
-23 Cards 
-
-##### Common (37)
-
-9 [Forest](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Snow-Covered Plains](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 2 [Ronom Unicorn](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonom%5D+%5BUnicorn%5D) 1 [Squall Drifter](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BDrifter%5D) 1 [Aurochs Herd](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurochs%5D+%5BHerd%5D) 1 [Boreal Centaur](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BCentaur%5D) 3 [Boreal Druid](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 2 [Bull Aurochs](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBull%5D+%5BAurochs%5D) 1 [Martyr of Spores](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BSpores%5D) 3 [Ronom Hulk](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonom%5D+%5BHulk%5D) 1 [Simian Brawler](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BBrawler%5D) 2 [Gelid Shackles](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGelid%5D+%5BShackles%5D) 3 [Kjeldoran War Cry](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BWar%5D+%5BCry%5D) 1 [Swift Maneuver](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwift%5D+%5BManeuver%5D) 
-
-##### Uncommon (3)
-
-1 [Arctic Flats](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BFlats%5D) 1 [Phyrexian Ironfoot](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BIronfoot%5D) 1 [Rimehorn Aurochs](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimehorn%5D+%5BAurochs%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060903000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aurochs+Herd)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bull+Aurochs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gelid+Shackles)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rimehorn+Aurochs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squall+Drifter)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Arctic Flats";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Phyrexian Ironfoot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ronom Unicorn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Squall Drifter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Aurochs Herd";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Boreal Centaur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Bull Aurochs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Martyr of Spores";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rimehorn Aurochs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ronom Hulk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Simian Brawler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gelid Shackles";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Kjeldoran War Cry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Swift Maneuver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="shu_komuro">
+<h2>Shu Komuro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BIronfoot%5D">Phyrexian Ironfoot</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonom%5D+%5BUnicorn%5D">Ronom Unicorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BDrifter%5D">Squall Drifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurochs%5D+%5BHerd%5D">Aurochs Herd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BCentaur%5D">Boreal Centaur</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D">Boreal Druid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBull%5D+%5BAurochs%5D">Bull Aurochs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BSpores%5D">Martyr of Spores</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimehorn%5D+%5BAurochs%5D">Rimehorn Aurochs</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonom%5D+%5BHulk%5D">Ronom Hulk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BBrawler%5D">Simian Brawler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKjeldoran%5D+%5BWar%5D+%5BCry%5D">Kjeldoran War Cry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwift%5D+%5BManeuver%5D">Swift Maneuver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGelid%5D+%5BShackles%5D">Gelid Shackles</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D">Snow-Covered Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BFlats%5D">Arctic Flats</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

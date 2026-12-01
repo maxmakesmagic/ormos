@@ -122,97 +122,53 @@ Rebound has a little niche of coolness as well. Like flashback, it provides two 
 
 With all these instants and sorceries flying around, I looked for other creatures that enjoy spell flurries to fight alongside Nivmagus Elemental. [Kiln Fiend](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend) and fellow guild member [Wee Dragonauts](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wee+Dragonauts) will grow every time you cast a spell (even if it doesn't resolve). [Talrand, Sky Summoner](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talrand%2C+Sky+Summoner) will produce a 2/2 Drake token for each cast spell. [Surrakar Spellblade](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrakar+Spellblade) will accrue many charge counters, and with all the evasion-granting cards in the mix, it'll send waves of cards from your deck to your hand. The last addition to this deck was [Dizzy Spell](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dizzy+Spell), which can search for and feed an Elemental. With other important one-drops like [Gigadrowse](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse) and [Flame Slash](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Slash) to find, the spell was bumped to four copies.
 
-#### Spell Beats
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-4 [Kiln Fiend](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiln%5D+%5BFiend%5D) 4 [Surrakar Spellblade](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrakar%5D+%5BSpellblade%5D) 1 [Talrand, Sky Summoner](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand,%5D+%5BSky%5D+%5BSummoner%5D) 
-
-##### Sorcery (12)
-
-4 [Flame Slash](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 2 [Artful Dodge](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 4 [Distortion Strike](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistortion%5D+%5BStrike%5D) 2 [Vacuumelt](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVacuumelt%5D) 
-
-##### Instant (12)
-
-4 [Staggershock](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaggershock%5D) 4 [Gigadrowse](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGigadrowse%5D) 4 [Dizzy Spell](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDizzy%5D+%5BSpell%5D) 
-
-##### Land (23)
-
-4 [Cascade Bluffs](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D) 1 [Desolate Lighthouse](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolate%5D+%5BLighthouse%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 4 [Scalding Tarn](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Halimar Depths](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 5 [Island](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-56 Cards 
-
-##### Blue (21)
-
-4 [Surrakar Spellblade](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrakar%5D+%5BSpellblade%5D) 1 [Talrand, Sky Summoner](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand,%5D+%5BSky%5D+%5BSummoner%5D) 2 [Artful Dodge](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 4 [Distortion Strike](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistortion%5D+%5BStrike%5D) 4 [Gigadrowse](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGigadrowse%5D) 2 [Vacuumelt](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVacuumelt%5D) 4 [Dizzy Spell](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDizzy%5D+%5BSpell%5D) 
-
-##### Red (12)
-
-4 [Kiln Fiend](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiln%5D+%5BFiend%5D) 4 [Flame Slash](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 4 [Staggershock](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaggershock%5D) 
-
-##### Colorless (23)
-
-4 [Cascade Bluffs](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D) 1 [Desolate Lighthouse](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolate%5D+%5BLighthouse%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 4 [Scalding Tarn](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Halimar Depths](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 5 [Island](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-56 Cards 
-
-##### 1 (18)
-
-4 [Flame Slash](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 2 [Artful Dodge](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 4 [Distortion Strike](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistortion%5D+%5BStrike%5D) 4 [Gigadrowse](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGigadrowse%5D) 4 [Dizzy Spell](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDizzy%5D+%5BSpell%5D) 
-
-##### 2 (4)
-
-4 [Kiln Fiend](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiln%5D+%5BFiend%5D) 
-
-##### 3 (10)
-
-4 [Surrakar Spellblade](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrakar%5D+%5BSpellblade%5D) 4 [Staggershock](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaggershock%5D) 2 [Vacuumelt](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVacuumelt%5D) 
-
-##### 4 (1)
-
-1 [Talrand, Sky Summoner](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand,%5D+%5BSky%5D+%5BSummoner%5D) 
-
-33 Cards 
-
-##### Common (28)
-
-4 [Halimar Depths](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 5 [Island](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Kiln Fiend](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiln%5D+%5BFiend%5D) 4 [Flame Slash](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D) 2 [Artful Dodge](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 4 [Gigadrowse](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGigadrowse%5D) 4 [Dizzy Spell](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDizzy%5D+%5BSpell%5D) 
-
-##### Uncommon (10)
-
-4 [Staggershock](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaggershock%5D) 4 [Distortion Strike](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistortion%5D+%5BStrike%5D) 2 [Vacuumelt](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVacuumelt%5D) 
-
-##### Rare (14)
-
-4 [Cascade Bluffs](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D) 1 [Desolate Lighthouse](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolate%5D+%5BLighthouse%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 4 [Surrakar Spellblade](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrakar%5D+%5BSpellblade%5D) 1 [Talrand, Sky Summoner](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand,%5D+%5BSky%5D+%5BSummoner%5D) 
-
-##### Mythic (4)
-
-4 [Scalding Tarn](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 
-
-56 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cascade+Bluffs)
-
-[Deal Another Hand](https://web.archive.org/web/20120910000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Staggershock)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gigadrowse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Halimar+Depths)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dizzy+Spell)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talrand%2C+Sky+Summoner)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cascade Bluffs";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Desolate Lighthouse";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sulfur Falls";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Halimar Depths";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Kiln Fiend";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Surrakar Spellblade";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talrand, Sky Summoner";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Flame Slash";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Staggershock";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Artful Dodge";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Distortion Strike";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Gigadrowse";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Vacuumelt";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dizzy Spell";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="spell_beats">
+<h2>Spell Beats</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiln%5D+%5BFiend%5D">Kiln Fiend</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrakar%5D+%5BSpellblade%5D">Surrakar Spellblade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand,%5D+%5BSky%5D+%5BSummoner%5D">Talrand, Sky Summoner</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BSlash%5D">Flame Slash</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D">Artful Dodge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistortion%5D+%5BStrike%5D">Distortion Strike</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVacuumelt%5D">Vacuumelt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaggershock%5D">Staggershock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGigadrowse%5D">Gigadrowse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDizzy%5D+%5BSpell%5D">Dizzy Spell</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D">Cascade Bluffs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolate%5D+%5BLighthouse%5D">Desolate Lighthouse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D">Sulfur Falls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D">Halimar Depths</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -228,93 +184,48 @@ This led me to a challenge. Could I set up an infinite stream of spell copies to
 
 I shored up the level-up theme by adding [Enclave Cryptologist](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enclave+Cryptologist), a fine looter, and [Lighthouse Chronologist](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lighthouse+Chronologist), a nifty extra-turn enabler. [Venerated Teacher](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venerated+Teacher) can provide some education as well. And to really give the deck a mana boost, I added [Gauntlet of Power](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet+of+Power). With double blue mana, you can level up your creatures in no time or lay down crippling [Gigadrowse](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse)s.
 
-#### Eating Echoes
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Enclave Cryptologist](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnclave%5D+%5BCryptologist%5D) 4 [Echo Mage](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BMage%5D) 3 [Venerated Teacher](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerated%5D+%5BTeacher%5D) 3 [Lighthouse Chronologist](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLighthouse%5D+%5BChronologist%5D) 
-
-##### Instant (16)
-
-4 [Gigadrowse](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGigadrowse%5D) 4 [Into the Roil](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BRoil%5D) 4 [Blue Sun's Zenith](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BSun%5D+%5BZenith%5D) 4 [Reality Spasm](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSpasm%5D) 
-
-##### Artifact (4)
-
-4 [Gauntlet of Power](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 
-
-##### Land (22)
-
-4 [Halimar Depths](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 4 [Scalding Tarn](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 14 [Island](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-56 Cards 
-
-##### Blue (30)
-
-4 [Enclave Cryptologist](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnclave%5D+%5BCryptologist%5D) 4 [Echo Mage](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BMage%5D) 3 [Venerated Teacher](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerated%5D+%5BTeacher%5D) 3 [Lighthouse Chronologist](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLighthouse%5D+%5BChronologist%5D) 4 [Gigadrowse](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGigadrowse%5D) 4 [Into the Roil](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BRoil%5D) 4 [Blue Sun's Zenith](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BSun%5D+%5BZenith%5D) 4 [Reality Spasm](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSpasm%5D) 
-
-##### Colorless (26)
-
-4 [Halimar Depths](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 4 [Scalding Tarn](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 14 [Island](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Gauntlet of Power](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 
-
-56 Cards 
-
-##### 1 (8)
-
-4 [Enclave Cryptologist](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnclave%5D+%5BCryptologist%5D) 4 [Gigadrowse](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGigadrowse%5D) 
-
-##### 2 (11)
-
-3 [Lighthouse Chronologist](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLighthouse%5D+%5BChronologist%5D) 4 [Into the Roil](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BRoil%5D) 4 [Reality Spasm](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSpasm%5D) 
-
-##### 3 (11)
-
-4 [Echo Mage](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BMage%5D) 3 [Venerated Teacher](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerated%5D+%5BTeacher%5D) 4 [Blue Sun's Zenith](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BSun%5D+%5BZenith%5D) 
-
-##### 5 (4)
-
-4 [Gauntlet of Power](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 
-
-34 Cards 
-
-##### Common (29)
-
-4 [Halimar Depths](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 14 [Island](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Venerated Teacher](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerated%5D+%5BTeacher%5D) 4 [Gigadrowse](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGigadrowse%5D) 4 [Into the Roil](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BRoil%5D) 
-
-##### Uncommon (8)
-
-4 [Enclave Cryptologist](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnclave%5D+%5BCryptologist%5D) 4 [Reality Spasm](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSpasm%5D) 
-
-##### Rare (4)
-
-4 [Echo Mage](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BMage%5D) 
-
-##### Mythic (15)
-
-4 [Scalding Tarn](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 3 [Lighthouse Chronologist](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLighthouse%5D+%5BChronologist%5D) 4 [Blue Sun's Zenith](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BSun%5D+%5BZenith%5D) 4 [Gauntlet of Power](https://web.archive.org/web/20120910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 
-
-56 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Halimar+Depths)
-
-[Deal Another Hand](https://web.archive.org/web/20120910000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Into+the+Roil)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Venerated+Teacher)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Halimar+Depths)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Echo+Mage)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Halimar Depths";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Enclave Cryptologist";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Echo Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Venerated Teacher";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Lighthouse Chronologist";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Gigadrowse";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Into the Roil";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Blue Sun's Zenith";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gauntlet of Power";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Reality Spasm";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="eating_echoes">
+<h2>Eating Echoes</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnclave%5D+%5BCryptologist%5D">Enclave Cryptologist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BMage%5D">Echo Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerated%5D+%5BTeacher%5D">Venerated Teacher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLighthouse%5D+%5BChronologist%5D">Lighthouse Chronologist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGigadrowse%5D">Gigadrowse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BRoil%5D">Into the Roil</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlue%5D+%5BSun%5D+%5BZenith%5D">Blue Sun's Zenith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSpasm%5D">Reality Spasm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D">Gauntlet of Power</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D">Halimar Depths</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

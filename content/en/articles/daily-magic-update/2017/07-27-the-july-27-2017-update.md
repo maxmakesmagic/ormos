@@ -117,110 +117,70 @@ After yesterday's confrontation with Nicol Bolas, it seems the Gatewatch decided
 
 When you get to stick an [Archfiend of Ifnir](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archfiend+of+Ifnir) into your -1/-1 Counters deck during pack three, your draft is probably going pretty well. Splashing blue for [The Scarab God](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) is just the icing on the cake here, so it shouldn't be any surprise that Allen was able to snag second place in Toronto last weekend.
 
-#### Allen Sun's Hour of Devastation Draft
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Archfiend of Ifnir](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BIfnir%5D) 1 [Baleful Ammit](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BAmmit%5D) 1 [Doomed Dissenter](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BDissenter%5D) 1 [Colossapede](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColossapede%5D) 1 [The Scarab God](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BScarab%5D+%5BGod%5D) 2 [Carrion Screecher](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BScreecher%5D) 1 [Khenra Eternal](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhenra%5D+%5BEternal%5D) 1 [Lurching Rotbeast](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurching%5D+%5BRotbeast%5D) 1 [Merciless Eternal](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerciless%5D+%5BEternal%5D) 1 [Scrounger of Souls](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrounger%5D+%5Bof%5D+%5BSouls%5D) 1 [Wretched Camel](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BCamel%5D) 1 [Hollow One](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D) 1 [Oasis Ritualist](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOasis%5D+%5BRitualist%5D) 
-
-##### Sorcery (5)
-
-1 [Never // Return](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNever%5D+%5B&%5D+%5BReturn%5D) 1 [Lethal Sting](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BSting%5D) 1 [Razaketh's Rite](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazaketh%5D+%5BRite%5D) 1 [Beneath the Sands](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeneath%5D+%5Bthe%5D+%5BSands%5D) 1 [Overcome](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvercome%5D) 
-
-##### Instant (2)
-
-2 [Torment of Venom](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorment%5D+%5Bof%5D+%5BVenom%5D) 
-
-##### Artifact (2)
-
-1 [Manalith](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManalith%5D) 1 [Traveler's Amulet](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveler%5D+%5BAmulet%5D) 
-
-##### Enchantment (1)
-
-1 [Cartouche of Ambition](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BAmbition%5D) 
-
-##### Land (16)
-
-5 [Forest](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Desert of the Indomitable](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BIndomitable%5D) 1 [Survivors' Encampment](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurvivors%27%5D+%5BEncampment%5D) 
-
-40 Cards 
-
-##### Black (16)
-
-1 [Archfiend of Ifnir](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BIfnir%5D) 1 [Baleful Ammit](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BAmmit%5D) 1 [Doomed Dissenter](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BDissenter%5D) 2 [Carrion Screecher](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BScreecher%5D) 1 [Khenra Eternal](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhenra%5D+%5BEternal%5D) 1 [Lurching Rotbeast](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurching%5D+%5BRotbeast%5D) 1 [Merciless Eternal](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerciless%5D+%5BEternal%5D) 1 [Scrounger of Souls](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrounger%5D+%5Bof%5D+%5BSouls%5D) 1 [Wretched Camel](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BCamel%5D) 1 [Never // Return](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNever%5D+%5B&%5D+%5BReturn%5D) 1 [Lethal Sting](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BSting%5D) 1 [Razaketh's Rite](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazaketh%5D+%5BRite%5D) 2 [Torment of Venom](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorment%5D+%5Bof%5D+%5BVenom%5D) 1 [Cartouche of Ambition](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BAmbition%5D) 
-
-##### Green (4)
-
-1 [Colossapede](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColossapede%5D) 1 [Oasis Ritualist](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOasis%5D+%5BRitualist%5D) 1 [Beneath the Sands](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeneath%5D+%5Bthe%5D+%5BSands%5D) 1 [Overcome](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvercome%5D) 
-
-##### Multi colored (1)
-
-1 [The Scarab God](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BScarab%5D+%5BGod%5D) 
-
-##### Colorless (19)
-
-1 [Hollow One](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D) 1 [Manalith](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManalith%5D) 1 [Traveler's Amulet](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveler%5D+%5BAmulet%5D) 5 [Forest](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Desert of the Indomitable](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BIndomitable%5D) 1 [Survivors' Encampment](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurvivors%27%5D+%5BEncampment%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Traveler's Amulet](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveler%5D+%5BAmulet%5D) 
-
-##### 2 (3)
-
-1 [Doomed Dissenter](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BDissenter%5D) 1 [Khenra Eternal](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhenra%5D+%5BEternal%5D) 1 [Wretched Camel](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BCamel%5D) 
-
-##### 3 (7)
-
-1 [Baleful Ammit](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BAmmit%5D) 1 [Merciless Eternal](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerciless%5D+%5BEternal%5D) 1 [Never // Return](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNever%5D+%5B&%5D+%5BReturn%5D) 1 [Lethal Sting](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BSting%5D) 1 [Beneath the Sands](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeneath%5D+%5Bthe%5D+%5BSands%5D) 1 [Manalith](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManalith%5D) 1 [Cartouche of Ambition](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BAmbition%5D) 
-
-##### 4 (6)
-
-2 [Carrion Screecher](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BScreecher%5D) 1 [Lurching Rotbeast](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurching%5D+%5BRotbeast%5D) 1 [Oasis Ritualist](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOasis%5D+%5BRitualist%5D) 2 [Torment of Venom](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorment%5D+%5Bof%5D+%5BVenom%5D) 
-
-##### 5 (7)
-
-1 [Archfiend of Ifnir](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BIfnir%5D) 1 [Colossapede](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColossapede%5D) 1 [The Scarab God](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BScarab%5D+%5BGod%5D) 1 [Scrounger of Souls](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrounger%5D+%5Bof%5D+%5BSouls%5D) 1 [Hollow One](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D) 1 [Razaketh's Rite](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazaketh%5D+%5BRite%5D) 1 [Overcome](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvercome%5D) 
-
-24 Cards 
-
-##### Common (32)
-
-1 [Doomed Dissenter](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BDissenter%5D) 1 [Colossapede](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColossapede%5D) 2 [Carrion Screecher](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BScreecher%5D) 1 [Khenra Eternal](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhenra%5D+%5BEternal%5D) 1 [Lurching Rotbeast](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurching%5D+%5BRotbeast%5D) 1 [Scrounger of Souls](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrounger%5D+%5Bof%5D+%5BSouls%5D) 1 [Wretched Camel](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BCamel%5D) 1 [Oasis Ritualist](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOasis%5D+%5BRitualist%5D) 1 [Lethal Sting](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BSting%5D) 1 [Beneath the Sands](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeneath%5D+%5Bthe%5D+%5BSands%5D) 2 [Torment of Venom](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorment%5D+%5Bof%5D+%5BVenom%5D) 1 [Manalith](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManalith%5D) 1 [Traveler's Amulet](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveler%5D+%5BAmulet%5D) 1 [Cartouche of Ambition](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BAmbition%5D) 5 [Forest](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Desert of the Indomitable](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BIndomitable%5D) 1 [Survivors' Encampment](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurvivors%27%5D+%5BEncampment%5D) 
-
-##### Uncommon (4)
-
-1 [Baleful Ammit](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BAmmit%5D) 1 [Merciless Eternal](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerciless%5D+%5BEternal%5D) 1 [Razaketh's Rite](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazaketh%5D+%5BRite%5D) 1 [Overcome](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvercome%5D) 
-
-##### Rare (3)
-
-1 [Archfiend of Ifnir](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BIfnir%5D) 1 [Hollow One](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D) 1 [Never // Return](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNever%5D+%5B&%5D+%5BReturn%5D) 
-
-##### Mythic (1)
-
-1 [The Scarab God](https://web.archive.org/web/20170727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BScarab%5D+%5BGod%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Archfiend+of+Ifnir)
-
-[Deal Another Hand](https://web.archive.org/web/20170727000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oasis+Ritualist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beneath+the+Sands)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scrounger+of+Souls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lethal+Sting)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Archfiend of Ifnir";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Baleful Ammit";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Doomed Dissenter";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Colossapede";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"The Scarab God";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Carrion Screecher";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Khenra Eternal";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lurching Rotbeast";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Merciless Eternal";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Scrounger of Souls";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wretched Camel";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Hollow One";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Oasis Ritualist";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Never // Return";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Lethal Sting";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Razaketh's Rite";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Beneath the Sands";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Overcome";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Torment of Venom";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Manalith";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Traveler's Amulet";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Cartouche of Ambition";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Desert of the Indomitable";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Survivors' Encampment";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="allen_suns_hour_of_devastation_draft">
+<h2>Allen Sun's Hour of Devastation Draft</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BIfnir%5D">Archfiend of Ifnir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BAmmit%5D">Baleful Ammit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BDissenter%5D">Doomed Dissenter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColossapede%5D">Colossapede</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BScarab%5D+%5BGod%5D">The Scarab God</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BScreecher%5D">Carrion Screecher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhenra%5D+%5BEternal%5D">Khenra Eternal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurching%5D+%5BRotbeast%5D">Lurching Rotbeast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerciless%5D+%5BEternal%5D">Merciless Eternal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrounger%5D+%5Bof%5D+%5BSouls%5D">Scrounger of Souls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BCamel%5D">Wretched Camel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D">Hollow One</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOasis%5D+%5BRitualist%5D">Oasis Ritualist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNever%5D+%5B&amp;%5D+%5BReturn%5D">Never // Return</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BSting%5D">Lethal Sting</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazaketh%5D+%5BRite%5D">Razaketh's Rite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeneath%5D+%5Bthe%5D+%5BSands%5D">Beneath the Sands</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvercome%5D">Overcome</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorment%5D+%5Bof%5D+%5BVenom%5D">Torment of Venom</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManalith%5D">Manalith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveler%5D+%5BAmulet%5D">Traveler's Amulet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BAmbition%5D">Cartouche of Ambition</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BIndomitable%5D">Desert of the Indomitable</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurvivors%27%5D+%5BEncampment%5D">Survivors' Encampment</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

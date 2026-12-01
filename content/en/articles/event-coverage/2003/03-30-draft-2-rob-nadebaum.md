@@ -67,106 +67,64 @@ Going into the last pack Nadebaum was looking okay, but he could really do with 
 
 Overall Nadebaum believed that it was a weak card pool, at least that's what it looked like from his side of the draft. He had no real shot at red or black and as a result he ended up with a green white deck, that although lacking in fat, has a nice amount of tricks and evasion.
 
-#### Rob Nadebaum
-
-##### 
-
- ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-2 [Aven Soulgazer](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BSoulgazer%5D) 1 [Daru Healer](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BHealer%5D) 1 [Daunting Defender](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaunting%5D+%5BDefender%5D) 1 [Gustcloak Savior](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGustcloak%5D+%5BSavior%5D) 1 [Liege of the Axe](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiege%5D+%5Bof%5D+%5Bthe%5D+%5BAxe%5D) 2 [Wingbeat Warrior](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingbeat%5D+%5BWarrior%5D) 1 [Snarling Undorak](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnarling%5D+%5BUndorak%5D) 1 [Towering Baloth](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BBaloth%5D) 1 [Wirewood Herald](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 1 [Caller of the Claw](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 2 [Patron of the Wild](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D) 1 [Stonewood Invoker](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewood%5D+%5BInvoker%5D) 
-
-##### Sorcery (1)
-
-1 [Harsh Mercy](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BMercy%5D) 
-
-##### Instant (3)
-
-1 [Oblation](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblation%5D) 1 [Primal Boost](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBoost%5D) 1 [Tribal Unity](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BUnity%5D) 
-
-##### Enchantment (2)
-
-2 [Pacifism](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 
-
-##### Land (18)
-
-8 [Forest](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Plains](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Tranquil Thicket](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 
-
-##### Other (1)
-
-1 Korsan Vorine 
-
-40 Cards 
-
-##### White (12)
-
-1 [Harsh Mercy](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BMercy%5D) 1 [Oblation](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblation%5D) 2 [Pacifism](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 2 [Aven Soulgazer](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BSoulgazer%5D) 1 [Daru Healer](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BHealer%5D) 1 [Daunting Defender](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaunting%5D+%5BDefender%5D) 1 [Gustcloak Savior](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGustcloak%5D+%5BSavior%5D) 1 [Liege of the Axe](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiege%5D+%5Bof%5D+%5Bthe%5D+%5BAxe%5D) 2 [Wingbeat Warrior](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingbeat%5D+%5BWarrior%5D) 
-
-##### Green (9)
-
-1 [Primal Boost](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBoost%5D) 1 [Tribal Unity](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BUnity%5D) 1 [Snarling Undorak](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnarling%5D+%5BUndorak%5D) 1 [Towering Baloth](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BBaloth%5D) 1 [Wirewood Herald](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 1 [Caller of the Claw](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 2 [Patron of the Wild](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D) 1 [Stonewood Invoker](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewood%5D+%5BInvoker%5D) 
-
-##### Colorless (19)
-
-8 [Forest](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Plains](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Tranquil Thicket](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 1 Korsan Vorine 
-
-40 Cards 
-
-##### 1 (2)
-
-2 [Patron of the Wild](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D) 
-
-##### 2 (4)
-
-2 [Pacifism](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Wirewood Herald](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 1 [Stonewood Invoker](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewood%5D+%5BInvoker%5D) 
-
-##### 3 (8)
-
-1 [Harsh Mercy](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BMercy%5D) 1 [Oblation](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblation%5D) 1 [Primal Boost](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBoost%5D) 1 [Tribal Unity](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BUnity%5D) 1 [Daru Healer](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BHealer%5D) 2 [Wingbeat Warrior](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingbeat%5D+%5BWarrior%5D) 1 [Caller of the Claw](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 
-
-##### 4 (2)
-
-1 [Liege of the Axe](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiege%5D+%5Bof%5D+%5Bthe%5D+%5BAxe%5D) 1 [Snarling Undorak](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnarling%5D+%5BUndorak%5D) 
-
-##### 5 (4)
-
-2 [Aven Soulgazer](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BSoulgazer%5D) 1 [Daunting Defender](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaunting%5D+%5BDefender%5D) 1 [Gustcloak Savior](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGustcloak%5D+%5BSavior%5D) 
-
-##### 8 (1)
-
-1 [Towering Baloth](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BBaloth%5D) 
-
-21 Cards 
-
-##### Common (28)
-
-8 [Forest](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Plains](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Tranquil Thicket](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 1 [Daru Healer](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BHealer%5D) 1 [Daunting Defender](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaunting%5D+%5BDefender%5D) 2 [Wingbeat Warrior](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingbeat%5D+%5BWarrior%5D) 1 [Snarling Undorak](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnarling%5D+%5BUndorak%5D) 1 [Wirewood Herald](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 1 Korsan Vorine 2 [Patron of the Wild](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D) 1 [Stonewood Invoker](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewood%5D+%5BInvoker%5D) 
-
-##### Uncommon (8)
-
-2 [Pacifism](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Primal Boost](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBoost%5D) 1 [Tribal Unity](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BUnity%5D) 2 [Aven Soulgazer](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BSoulgazer%5D) 1 [Liege of the Axe](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiege%5D+%5Bof%5D+%5Bthe%5D+%5BAxe%5D) 1 [Towering Baloth](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BBaloth%5D) 
-
-##### Rare (4)
-
-1 [Harsh Mercy](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BMercy%5D) 1 [Oblation](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblation%5D) 1 [Gustcloak Savior](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGustcloak%5D+%5BSavior%5D) 1 [Caller of the Claw](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20030330000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aven+Soulgazer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harsh+Mercy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Patron+of+the+Wild)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aven+Soulgazer)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tranquil Thicket";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Harsh Mercy";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Oblation";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pacifism";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Primal Boost";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tribal Unity";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Aven Soulgazer";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Daru Healer";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Daunting Defender";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gustcloak Savior";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Liege of the Axe";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wingbeat Warrior";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Snarling Undorak";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Towering Baloth";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Wirewood Herald";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Caller of the Claw";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Patron of the Wild";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Stonewood Invoker";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="rob_nadebaum">
+<h2>Rob Nadebaum</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BSoulgazer%5D">Aven Soulgazer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BHealer%5D">Daru Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaunting%5D+%5BDefender%5D">Daunting Defender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGustcloak%5D+%5BSavior%5D">Gustcloak Savior</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiege%5D+%5Bof%5D+%5Bthe%5D+%5BAxe%5D">Liege of the Axe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingbeat%5D+%5BWarrior%5D">Wingbeat Warrior</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnarling%5D+%5BUndorak%5D">Snarling Undorak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BBaloth%5D">Towering Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D">Wirewood Herald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D">Caller of the Claw</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D">Patron of the Wild</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewood%5D+%5BInvoker%5D">Stonewood Invoker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BMercy%5D">Harsh Mercy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblation%5D">Oblation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BBoost%5D">Primal Boost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BUnity%5D">Tribal Unity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D">Pacifism</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D">Tranquil Thicket</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Korsan+Vorine">Korsan Vorine</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -70,112 +70,73 @@ The two different creatures with prowess are extremely efficient, working to whi
 
 There's not much more to say about this deck—it's a sublime design.
 
-#### Brad Nelson's RW Burn
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141029000000/http://magic.wizards.com/en/decklist/deck-list-6ead92e4bf562f42f05574d19221e889.txt?n=Brad%20Nelson%27s%20RW%20Burn)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sarkhan%252C%2Bthe%2BDragonspeaker) 
-
-##### Creature (11)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Monastery%2BSwiftspear) 4 [Goblin Rabblemaster](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Goblin%2BRabblemaster) 3 [Seeker of the Way](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seeker%2Bof%2Bthe%2BWay) 
-
-##### Sorcery (4)
-
-4 [Hordeling Outburst](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hordeling%2BOutburst) 
-
-##### Instant (16)
-
-4 [Magma Jet](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BJet) 4 [Lightning Strike](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike) 3 [Searing Blood](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 4 [Stoke the Flames](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stoke%2Bthe%2BFlames) 1 [Titan's Strength](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Titan%2527s%2BStrength) 
-
-##### Enchantment (4)
-
-4 [Chained to the Rocks](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks) 
-
-##### Land (23)
-
-1 [Wind-Scarred Crag](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wind-Scarred%2BCrag) 4 [Battlefield Forge](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Battlefield%2BForge) 4 [Temple of Triumph](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BTriumph) 11 [Mountain](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 3 [Plains](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Wind-Scarred Crag](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wind-Scarred%2BCrag) 3 [End Hostilities](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=End%2BHostilities) 3 [Elspeth, Sun's Champion](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion) 3 [Chandra, Pyromaster](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chandra%252C%2BPyromaster) 2 [Suspension Field](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Suspension%2BField) 1 [Hammer of Purphoros](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hammer%2Bof%2BPurphoros) 2 [Banishing Light](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 
-
-##### White (17)
-
-3 [Seeker of the Way](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seeker%2Bof%2Bthe%2BWay) 4 [Chained to the Rocks](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks) 3 [End Hostilities](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=End%2BHostilities) 3 [Elspeth, Sun's Champion](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion) 2 [Suspension Field](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Suspension%2BField) 2 [Banishing Light](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 
-
-##### Red (34)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Monastery%2BSwiftspear) 4 [Goblin Rabblemaster](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Goblin%2BRabblemaster) 4 [Hordeling Outburst](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hordeling%2BOutburst) 2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sarkhan%252C%2Bthe%2BDragonspeaker) 4 [Magma Jet](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BJet) 4 [Lightning Strike](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike) 3 [Searing Blood](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 4 [Stoke the Flames](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stoke%2Bthe%2BFlames) 1 [Titan's Strength](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Titan%2527s%2BStrength) 3 [Chandra, Pyromaster](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chandra%252C%2BPyromaster) 1 [Hammer of Purphoros](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hammer%2Bof%2BPurphoros) 
-
-##### Colorless (24)
-
-2 [Wind-Scarred Crag](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wind-Scarred%2BCrag) 4 [Battlefield Forge](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Battlefield%2BForge) 4 [Temple of Triumph](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BTriumph) 11 [Mountain](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 3 [Plains](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 
-
-75 Cards 
-
-##### 1 (9)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Monastery%2BSwiftspear) 4 [Chained to the Rocks](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks) 1 [Titan's Strength](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Titan%2527s%2BStrength) 
-
-##### 2 (16)
-
-3 [Seeker of the Way](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seeker%2Bof%2Bthe%2BWay) 4 [Magma Jet](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BJet) 4 [Lightning Strike](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike) 3 [Searing Blood](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 2 [Suspension Field](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Suspension%2BField) 
-
-##### 3 (11)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Goblin%2BRabblemaster) 4 [Hordeling Outburst](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hordeling%2BOutburst) 1 [Hammer of Purphoros](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hammer%2Bof%2BPurphoros) 2 [Banishing Light](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 
-
-##### 4 (7)
-
-4 [Stoke the Flames](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stoke%2Bthe%2BFlames) 3 [Chandra, Pyromaster](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chandra%252C%2BPyromaster) 
-
-##### 5 (5)
-
-2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sarkhan%252C%2Bthe%2BDragonspeaker) 3 [End Hostilities](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=End%2BHostilities) 
-
-##### 6 (3)
-
-3 [Elspeth, Sun's Champion](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion) 
-
-51 Cards 
-
-##### Common (21)
-
-4 [Lightning Strike](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike) 1 [Titan's Strength](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Titan%2527s%2BStrength) 2 [Wind-Scarred Crag](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wind-Scarred%2BCrag) 11 [Mountain](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 3 [Plains](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 
-
-##### Uncommon (26)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Monastery%2BSwiftspear) 4 [Hordeling Outburst](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hordeling%2BOutburst) 3 [Seeker of the Way](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seeker%2Bof%2Bthe%2BWay) 4 [Magma Jet](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BJet) 3 [Searing Blood](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 4 [Stoke the Flames](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stoke%2Bthe%2BFlames) 2 [Suspension Field](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Suspension%2BField) 2 [Banishing Light](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 
-
-##### Rare (20)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Goblin%2BRabblemaster) 4 [Chained to the Rocks](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks) 4 [Battlefield Forge](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Battlefield%2BForge) 4 [Temple of Triumph](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BTriumph) 3 [End Hostilities](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=End%2BHostilities) 1 [Hammer of Purphoros](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hammer%2Bof%2BPurphoros) 
-
-##### Mythic (8)
-
-2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sarkhan%252C%2Bthe%2BDragonspeaker) 3 [Elspeth, Sun's Champion](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion) 3 [Chandra, Pyromaster](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chandra%252C%2BPyromaster) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Monastery+Swiftspear) 
-
-[Deal Another Hand](https://web.archive.org/web/20141029000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chained+to+the+Rocks)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Searing+Blood)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stoke+the+Flames)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sarkhan%2C+the+Dragonspeaker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wind-Scarred+Crag)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
+<section class="archive-deck" data-deck id="brad_nelsons_rw_burn">
+<h2>Brad Nelson's RW Burn</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sarkhan%252C%2Bthe%2BDragonspeaker">Sarkhan, the Dragonspeaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Monastery%2BSwiftspear">Monastery Swiftspear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Goblin%2BRabblemaster">Goblin Rabblemaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Seeker%2Bof%2Bthe%2BWay">Seeker of the Way</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hordeling%2BOutburst">Hordeling Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Magma%2BJet">Magma Jet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lightning%2BStrike">Lightning Strike</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Searing%2BBlood">Searing Blood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stoke%2Bthe%2BFlames">Stoke the Flames</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Titan%2527s%2BStrength">Titan's Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Chained%2Bto%2Bthe%2BRocks">Chained to the Rocks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wind-Scarred%2BCrag">Wind-Scarred Crag</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Battlefield%2BForge">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BTriumph">Temple of Triumph</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wind-Scarred%2BCrag">Wind-Scarred Crag</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=End%2BHostilities">End Hostilities</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elspeth%252C%2BSun%2527s%2BChampion">Elspeth, Sun's Champion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Chandra%252C%2BPyromaster">Chandra, Pyromaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Suspension%2BField">Suspension Field</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hammer%2Bof%2BPurphoros">Hammer of Purphoros</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Banishing%2BLight">Banishing Light</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -99,123 +99,70 @@ Then an idea occurred to me. With the right setup, all of the other requirements
 
 First, the decklist, because you'll need to be able to follow along.
 
-#### Empty the Library
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140922000000/http://magic.wizards.com/en/decklist/deck-list-c7c7d5561db0b8eb84250623fedb805b.txt?n=Empty%20the%20Library)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Cephalid Illusionist](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cephalid%2BIllusionist) 1 [Eternal Witness](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eternal%2BWitness) 2 [Priest of Gix](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Priest%2Bof%2BGix) 1 [Blightsteel Colossus](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blightsteel%2BColossus) 1 [Empyrial Archangel](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Empyrial%2BArchangel) 4 [Narcomoeba](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Narcomoeba) 1 [Nomads en-Kor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nomads%2Ben-Kor) 
-
-##### Sorcery (4)
-
-4 [Dread Return](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dread%2BReturn) 
-
-##### Instant (13)
-
-4 [Brainstorm](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 4 [Impulse](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Impulse) 4 [Worldly Tutor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Worldly%2BTutor) 1 [Empty the Pits](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Empty%2Bthe%2BPits) 
-
-##### Artifact (4)
-
-4 [Shuko](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shuko) 
-
-##### Enchantment (1)
-
-1 [Bridge from Below](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bridge%2Bfrom%2BBelow) 
-
-##### Land (24)
-
-2 [Breeding Pool](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Breeding%2BPool) 2 [Overgrown Tomb](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 3 [Watery Grave](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Watery%2BGrave) 4 [Polluted Delta](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 4 [Sunken Ruins](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunken%2BRuins) 1 [Island](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 2 [Swamp](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 2 [Opulent Palace](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Opulent%2BPalace) 2 [Verdant Catacombs](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs) 2 [Misty Rainforest](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest) 
-
-60 Cards 
-
-##### White (1)
-
-1 [Nomads en-Kor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nomads%2Ben-Kor) 
-
-##### Blue (16)
-
-4 [Cephalid Illusionist](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cephalid%2BIllusionist) 4 [Brainstorm](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 4 [Impulse](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Impulse) 4 [Narcomoeba](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Narcomoeba) 
-
-##### Black (8)
-
-2 [Priest of Gix](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Priest%2Bof%2BGix) 4 [Dread Return](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dread%2BReturn) 1 [Bridge from Below](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bridge%2Bfrom%2BBelow) 1 [Empty the Pits](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Empty%2Bthe%2BPits) 
-
-##### Green (5)
-
-1 [Eternal Witness](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eternal%2BWitness) 4 [Worldly Tutor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Worldly%2BTutor) 
-
-##### Multi colored (1)
-
-1 [Empyrial Archangel](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Empyrial%2BArchangel) 
-
-##### Colorless (29)
-
-1 [Blightsteel Colossus](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blightsteel%2BColossus) 2 [Breeding Pool](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Breeding%2BPool) 2 [Overgrown Tomb](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 3 [Watery Grave](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Watery%2BGrave) 4 [Polluted Delta](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 4 [Sunken Ruins](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunken%2BRuins) 1 [Island](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 2 [Swamp](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 2 [Opulent Palace](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Opulent%2BPalace) 4 [Shuko](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shuko) 2 [Verdant Catacombs](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs) 2 [Misty Rainforest](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest) 
-
-60 Cards 
-
-##### 1 (13)
-
-4 [Brainstorm](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 4 [Worldly Tutor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Worldly%2BTutor) 4 [Shuko](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shuko) 1 [Nomads en-Kor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nomads%2Ben-Kor) 
-
-##### 2 (12)
-
-4 [Cephalid Illusionist](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cephalid%2BIllusionist) 4 [Impulse](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Impulse) 4 [Narcomoeba](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Narcomoeba) 
-
-##### 3 (4)
-
-1 [Eternal Witness](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eternal%2BWitness) 2 [Priest of Gix](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Priest%2Bof%2BGix) 1 [Bridge from Below](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bridge%2Bfrom%2BBelow) 
-
-##### 4 (5)
-
-4 [Dread Return](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dread%2BReturn) 1 [Empty the Pits](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Empty%2Bthe%2BPits) 
-
-##### 8 (1)
-
-1 [Empyrial Archangel](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Empyrial%2BArchangel) 
-
-##### 12 (1)
-
-1 [Blightsteel Colossus](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blightsteel%2BColossus) 
-
-36 Cards 
-
-##### Common (12)
-
-4 [Brainstorm](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 4 [Impulse](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Impulse) 1 [Island](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 2 [Swamp](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 1 [Nomads en-Kor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nomads%2Ben-Kor) 
-
-##### Uncommon (25)
-
-4 [Cephalid Illusionist](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cephalid%2BIllusionist) 1 [Eternal Witness](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eternal%2BWitness) 2 [Priest of Gix](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Priest%2Bof%2BGix) 4 [Dread Return](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dread%2BReturn) 4 [Worldly Tutor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Worldly%2BTutor) 2 [Opulent Palace](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Opulent%2BPalace) 4 [Narcomoeba](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Narcomoeba) 4 [Shuko](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shuko) 
-
-##### Rare (20)
-
-2 [Breeding Pool](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Breeding%2BPool) 2 [Overgrown Tomb](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 3 [Watery Grave](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Watery%2BGrave) 4 [Polluted Delta](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 4 [Sunken Ruins](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunken%2BRuins) 1 [Bridge from Below](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bridge%2Bfrom%2BBelow) 2 [Verdant Catacombs](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs) 2 [Misty Rainforest](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest) 
-
-##### Mythic (3)
-
-1 [Blightsteel Colossus](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blightsteel%2BColossus) 1 [Empyrial Archangel](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Empyrial%2BArchangel) 1 [Empty the Pits](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Empty%2Bthe%2BPits) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Illusionist) 
-
-[Deal Another Hand](https://web.archive.org/web/20140922000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blightsteel+Colossus)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Empty+the+Pits)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impulse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunken+Ruins)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shuko)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="empty_the_library">
+<h2>Empty the Library</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cephalid%2BIllusionist">Cephalid Illusionist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Eternal%2BWitness">Eternal Witness</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Priest%2Bof%2BGix">Priest of Gix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Blightsteel%2BColossus">Blightsteel Colossus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Empyrial%2BArchangel">Empyrial Archangel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Narcomoeba">Narcomoeba</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nomads%2Ben-Kor">Nomads en-Kor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dread%2BReturn">Dread Return</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brainstorm">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Impulse">Impulse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Worldly%2BTutor">Worldly Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Empty%2Bthe%2BPits">Empty the Pits</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Shuko">Shuko</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bridge%2Bfrom%2BBelow">Bridge from Below</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Breeding%2BPool">Breeding Pool</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Overgrown%2BTomb">Overgrown Tomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Watery%2BGrave">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Polluted%2BDelta">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sunken%2BRuins">Sunken Ruins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Opulent%2BPalace">Opulent Palace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Verdant%2BCatacombs">Verdant Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Misty%2BRainforest">Misty Rainforest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Now bear with me, because this is going to get a bit complex. As you mill your entire library, the four [Narcomoeba](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)s should be put onto the battlefield. If you drew one it's no big deal, as the combo can work with as few as two. In addition, at some point you'll hit the deck's one [Blightsteel Colossus](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus). Just shuffle it back in and check to see if there are any cards you need still in your library. If there are, keep going until you can avoid the Colossus long enough to get them. 
 
@@ -263,115 +210,65 @@ Now you have a way to get a million Zombies on the battlefield, but having them 
 
 I added one copy of [Cabal Therapy](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) as a sort of safety valve. If you draw Kozilek, you can start the combo, then sacrifice a Zombie to cast it from your graveyard and get rid of the Eldrazi. Even if you draw both you can do the same thing from your hand for one mana, making it more foolproof than adding a second Kozilek. A few cards to search your library for the necessary pieces rounds out the deck. 
 
-#### Sidisi, Butcher of Libraries
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140922000000/http://magic.wizards.com/en/decklist/deck-list-4cbba13dda126eee31f99668b84597a4.txt?n=Sidisi%2C%20Butcher%20of%20Libraries)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Sidisi, Brood Tyrant](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sidisi%252C%2BBrood%2BTyrant) 1 [Kozilek, Butcher of Truth](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kozilek%252C%2BButcher%2Bof%2BTruth) 4 [Aphetto Alchemist](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aphetto%2BAlchemist) 4 [Seeker of Skybreak](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seeker%2Bof%2BSkybreak) 1 [Anger](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anger) 
-
-##### Sorcery (6)
-
-4 [Fabricate](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fabricate) 1 [Cabal Therapy](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cabal%2BTherapy) 1 [Diabolic Tutor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Diabolic%2BTutor) 
-
-##### Instant (8)
-
-4 [Worldly Tutor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Worldly%2BTutor) 4 [Sultai Charm](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sultai%2BCharm) 
-
-##### Artifact (8)
-
-4 [Mesmeric Orb](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mesmeric%2BOrb) 4 [Basalt Monolith](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Basalt%2BMonolith) 
-
-##### Land (24)
-
-1 [Steam Vents](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steam%2BVents) 2 [Breeding Pool](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Breeding%2BPool) 2 [Watery Grave](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Watery%2BGrave) 2 [Overgrown Tomb](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 3 [Misty Rainforest](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest) 2 [Verdant Catacombs](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs) 3 [Polluted Delta](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 2 [Island](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 2 [Forest](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 1 [Swamp](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 3 [Opulent Palace](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Opulent%2BPalace) 1 [Stomping Ground](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround) 
-
-60 Cards 
-
-##### Blue (8)
-
-4 [Aphetto Alchemist](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aphetto%2BAlchemist) 4 [Fabricate](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fabricate) 
-
-##### Black (2)
-
-1 [Cabal Therapy](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cabal%2BTherapy) 1 [Diabolic Tutor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Diabolic%2BTutor) 
-
-##### Red (1)
-
-1 [Anger](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anger) 
-
-##### Green (8)
-
-4 [Seeker of Skybreak](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seeker%2Bof%2BSkybreak) 4 [Worldly Tutor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Worldly%2BTutor) 
-
-##### Multi colored (8)
-
-4 [Sidisi, Brood Tyrant](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sidisi%252C%2BBrood%2BTyrant) 4 [Sultai Charm](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sultai%2BCharm) 
-
-##### Colorless (33)
-
-4 [Mesmeric Orb](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mesmeric%2BOrb) 1 [Kozilek, Butcher of Truth](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kozilek%252C%2BButcher%2Bof%2BTruth) 4 [Basalt Monolith](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Basalt%2BMonolith) 1 [Steam Vents](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steam%2BVents) 2 [Breeding Pool](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Breeding%2BPool) 2 [Watery Grave](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Watery%2BGrave) 2 [Overgrown Tomb](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 3 [Misty Rainforest](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest) 2 [Verdant Catacombs](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs) 3 [Polluted Delta](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 2 [Island](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 2 [Forest](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 1 [Swamp](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 3 [Opulent Palace](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Opulent%2BPalace) 1 [Stomping Ground](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround) 
-
-60 Cards 
-
-##### 1 (5)
-
-4 [Worldly Tutor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Worldly%2BTutor) 1 [Cabal Therapy](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cabal%2BTherapy) 
-
-##### 2 (12)
-
-4 [Mesmeric Orb](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mesmeric%2BOrb) 4 [Aphetto Alchemist](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aphetto%2BAlchemist) 4 [Seeker of Skybreak](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seeker%2Bof%2BSkybreak) 
-
-##### 3 (12)
-
-4 [Basalt Monolith](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Basalt%2BMonolith) 4 [Fabricate](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fabricate) 4 [Sultai Charm](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sultai%2BCharm) 
-
-##### 4 (6)
-
-4 [Sidisi, Brood Tyrant](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sidisi%252C%2BBrood%2BTyrant) 1 [Anger](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anger) 1 [Diabolic Tutor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Diabolic%2BTutor) 
-
-##### 10 (1)
-
-1 [Kozilek, Butcher of Truth](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kozilek%252C%2BButcher%2Bof%2BTruth) 
-
-36 Cards 
-
-##### Common (9)
-
-4 [Seeker of Skybreak](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seeker%2Bof%2BSkybreak) 2 [Island](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 2 [Forest](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 1 [Swamp](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 
-
-##### Uncommon (26)
-
-4 [Basalt Monolith](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Basalt%2BMonolith) 4 [Aphetto Alchemist](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aphetto%2BAlchemist) 4 [Fabricate](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fabricate) 4 [Worldly Tutor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Worldly%2BTutor) 4 [Sultai Charm](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sultai%2BCharm) 1 [Anger](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anger) 1 [Cabal Therapy](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cabal%2BTherapy) 3 [Opulent Palace](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Opulent%2BPalace) 1 [Diabolic Tutor](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Diabolic%2BTutor) 
-
-##### Rare (20)
-
-4 [Mesmeric Orb](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mesmeric%2BOrb) 1 [Steam Vents](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steam%2BVents) 2 [Breeding Pool](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Breeding%2BPool) 2 [Watery Grave](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Watery%2BGrave) 2 [Overgrown Tomb](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overgrown%2BTomb) 3 [Misty Rainforest](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest) 2 [Verdant Catacombs](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs) 3 [Polluted Delta](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 1 [Stomping Ground](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround) 
-
-##### Mythic (5)
-
-4 [Sidisi, Brood Tyrant](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sidisi%252C%2BBrood%2BTyrant) 1 [Kozilek, Butcher of Truth](https://web.archive.org/web/20140922000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kozilek%252C%2BButcher%2Bof%2BTruth) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sidisi%2C+Brood+Tyrant) 
-
-[Deal Another Hand](https://web.archive.org/web/20140922000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aphetto+Alchemist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Therapy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mesmeric+Orb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kozilek%2C+Butcher+of+Truth)
+<section class="archive-deck" data-deck id="sidisi_butcher_of_libraries">
+<h2>Sidisi, Butcher of Libraries</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sidisi%252C%2BBrood%2BTyrant">Sidisi, Brood Tyrant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kozilek%252C%2BButcher%2Bof%2BTruth">Kozilek, Butcher of Truth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Aphetto%2BAlchemist">Aphetto Alchemist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Seeker%2Bof%2BSkybreak">Seeker of Skybreak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Anger">Anger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Fabricate">Fabricate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cabal%2BTherapy">Cabal Therapy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Diabolic%2BTutor">Diabolic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Worldly%2BTutor">Worldly Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sultai%2BCharm">Sultai Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mesmeric%2BOrb">Mesmeric Orb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Basalt%2BMonolith">Basalt Monolith</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Steam%2BVents">Steam Vents</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Breeding%2BPool">Breeding Pool</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Watery%2BGrave">Watery Grave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Overgrown%2BTomb">Overgrown Tomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Misty%2BRainforest">Misty Rainforest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Verdant%2BCatacombs">Verdant Catacombs</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Polluted%2BDelta">Polluted Delta</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Opulent%2BPalace">Opulent Palace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stomping%2BGround">Stomping Ground</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Second Chances
 

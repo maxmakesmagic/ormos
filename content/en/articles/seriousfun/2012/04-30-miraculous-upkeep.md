@@ -83,107 +83,56 @@ An Ally In Need
 
 It's no secret I'm a fan of creatures with the [Ally subtype](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;subtype=+[%1Aamp;quot;Ally%1Aamp;quot;]), so I keep an Ally deck on retainer at all time.
 
-#### Old Allies
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120430000000/http://magic.wizards.com/en/decklist/deck-list-a270127a55a6e16bb07237179aed49b9.txt?n=Old%20Allies)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Kazandu Blademaster](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster)4 [Oran-Rief Survivalist](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oran-Rief%2BSurvivalist)4 [Selesnya Guildmage](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selesnya%2BGuildmage)3 [Kabira Evangel](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kabira%2BEvangel)4 [Graypelt Hunter](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Graypelt%2BHunter)4 [Turntimber Ranger](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Turntimber%2BRanger)3 [Kazuul Warlord](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazuul%2BWarlord)
-
-##### Sorcery (3)
-
-3 [Gift of the Gargantuan](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gift%2Bof%2Bthe%2BGargantuan)
-
-##### Instant (8)
-
-4 [Ghostway](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghostway)4 [Join the Ranks](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Join%2Bthe%2BRanks)
-
-##### Artifact (2)
-
-2 [Eldrazi Monument](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eldrazi%2BMonument)
-
-##### Land (21)
-
-4 [Jungle Shrine](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jungle%2BShrine)2 [Mountain](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)6 [Plains](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)9 [Forest](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)
-
-60 Cards
-
-##### White (15)
-
-4 [Kazandu Blademaster](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster)3 [Kabira Evangel](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kabira%2BEvangel)4 [Ghostway](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghostway)4 [Join the Ranks](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Join%2Bthe%2BRanks)
-
-##### Red (3)
-
-3 [Kazuul Warlord](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazuul%2BWarlord)
-
-##### Green (15)
-
-4 [Oran-Rief Survivalist](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oran-Rief%2BSurvivalist)4 [Graypelt Hunter](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Graypelt%2BHunter)4 [Turntimber Ranger](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Turntimber%2BRanger)3 [Gift of the Gargantuan](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gift%2Bof%2Bthe%2BGargantuan)
-
-##### Multi colored (4)
-
-4 [Selesnya Guildmage](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selesnya%2BGuildmage)
-
-##### Colorless (23)
-
-4 [Jungle Shrine](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jungle%2BShrine)2 [Mountain](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)6 [Plains](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)9 [Forest](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)2 [Eldrazi Monument](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eldrazi%2BMonument)
-
-60 Cards
-
-##### 2 (12)
-
-4 [Kazandu Blademaster](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster)4 [Oran-Rief Survivalist](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oran-Rief%2BSurvivalist)4 [Selesnya Guildmage](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selesnya%2BGuildmage)
-
-##### 3 (10)
-
-3 [Kabira Evangel](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kabira%2BEvangel)4 [Ghostway](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghostway)3 [Gift of the Gargantuan](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gift%2Bof%2Bthe%2BGargantuan)
-
-##### 4 (8)
-
-4 [Graypelt Hunter](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Graypelt%2BHunter)4 [Join the Ranks](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Join%2Bthe%2BRanks)
-
-##### 5 (9)
-
-4 [Turntimber Ranger](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Turntimber%2BRanger)3 [Kazuul Warlord](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazuul%2BWarlord)2 [Eldrazi Monument](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eldrazi%2BMonument)
-
-39 Cards
-
-##### Common (32)
-
-2 [Mountain](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)6 [Plains](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)9 [Forest](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)4 [Oran-Rief Survivalist](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oran-Rief%2BSurvivalist)4 [Graypelt Hunter](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Graypelt%2BHunter)3 [Gift of the Gargantuan](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gift%2Bof%2Bthe%2BGargantuan)4 [Join the Ranks](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Join%2Bthe%2BRanks)
-
-##### Uncommon (12)
-
-4 [Jungle Shrine](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jungle%2BShrine)4 [Kazandu Blademaster](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster)4 [Selesnya Guildmage](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selesnya%2BGuildmage)
-
-##### Rare (14)
-
-3 [Kabira Evangel](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kabira%2BEvangel)4 [Turntimber Ranger](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Turntimber%2BRanger)3 [Kazuul Warlord](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazuul%2BWarlord)4 [Ghostway](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghostway)
-
-##### Mythic (2)
-
-2 [Eldrazi Monument](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eldrazi%2BMonument)
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jungle+Shrine)
-
-[Deal Another Hand](https://web.archive.org/web/20120430000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Join+the+Ranks)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jungle+Shrine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
+<section class="archive-deck" data-deck id="old_allies">
+<h2>Old Allies</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kazandu%2BBlademaster">Kazandu Blademaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Oran-Rief%2BSurvivalist">Oran-Rief Survivalist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Selesnya%2BGuildmage">Selesnya Guildmage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kabira%2BEvangel">Kabira Evangel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Graypelt%2BHunter">Graypelt Hunter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Turntimber%2BRanger">Turntimber Ranger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kazuul%2BWarlord">Kazuul Warlord</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gift%2Bof%2Bthe%2BGargantuan">Gift of the Gargantuan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ghostway">Ghostway</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Join%2Bthe%2BRanks">Join the Ranks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Eldrazi%2BMonument">Eldrazi Monument</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Jungle%2BShrine">Jungle Shrine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -226,99 +175,53 @@ We have just two colors of creatures, and more flickering effects to work with, 
 
 This is what I'm looking to create once I get my hands on more *Avacyn Restored*:
 
-#### Allies Restored
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120430000000/http://magic.wizards.com/en/decklist/deck-list-609f48316940b51caa4f7bb6b0e72ead.txt?n=Allies%20Restored)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (26)
-
-2 [Restoration Angel](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Restoration%2BAngel)4 [Hada Freeblade](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hada%2BFreeblade)4 [Kazandu Blademaster](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster)4 [Oran-Rief Survivalist](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oran-Rief%2BSurvivalist)3 [Ondu Cleric](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ondu%2BCleric)4 [Kabira Evangel](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kabira%2BEvangel)3 [Adaptive Automaton](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Adaptive%2BAutomaton)2 [Turntimber Ranger](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Turntimber%2BRanger)
-
-##### Instant (6)
-
-3 [Cloudshift](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudshift)3 [Ghostway](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghostway)
-
-##### Enchantment (5)
-
-2 [Cathars' Crusade](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cathars%2527%2BCrusade)3 [Aura Shards](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aura%2BShards)
-
-##### Land (23)
-
-4 [Sunpetal Grove](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunpetal%2BGrove)4 [Wooded Bastion](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wooded%2BBastion)4 [Brushland](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brushland)1 [Forest](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)10 [Plains](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)
-
-60 Cards
-
-##### White (25)
-
-2 [Restoration Angel](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Restoration%2BAngel)4 [Hada Freeblade](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hada%2BFreeblade)4 [Kazandu Blademaster](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster)3 [Ondu Cleric](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ondu%2BCleric)4 [Kabira Evangel](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kabira%2BEvangel)2 [Cathars' Crusade](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cathars%2527%2BCrusade)3 [Cloudshift](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudshift)3 [Ghostway](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghostway)
-
-##### Green (6)
-
-4 [Oran-Rief Survivalist](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oran-Rief%2BSurvivalist)2 [Turntimber Ranger](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Turntimber%2BRanger)
-
-##### Multi colored (3)
-
-3 [Aura Shards](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aura%2BShards)
-
-##### Colorless (26)
-
-4 [Sunpetal Grove](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunpetal%2BGrove)4 [Wooded Bastion](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wooded%2BBastion)4 [Brushland](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brushland)1 [Forest](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)10 [Plains](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)3 [Adaptive Automaton](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Adaptive%2BAutomaton)
-
-60 Cards
-
-##### 1 (7)
-
-4 [Hada Freeblade](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hada%2BFreeblade)3 [Cloudshift](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudshift)
-
-##### 2 (11)
-
-4 [Kazandu Blademaster](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster)4 [Oran-Rief Survivalist](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oran-Rief%2BSurvivalist)3 [Ondu Cleric](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ondu%2BCleric)
-
-##### 3 (13)
-
-4 [Kabira Evangel](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kabira%2BEvangel)3 [Adaptive Automaton](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Adaptive%2BAutomaton)3 [Ghostway](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghostway)3 [Aura Shards](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aura%2BShards)
-
-##### 4 (2)
-
-2 [Restoration Angel](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Restoration%2BAngel)
-
-##### 5 (4)
-
-2 [Turntimber Ranger](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Turntimber%2BRanger)2 [Cathars' Crusade](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cathars%2527%2BCrusade)
-
-37 Cards
-
-##### Common (21)
-
-1 [Forest](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)10 [Plains](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)4 [Oran-Rief Survivalist](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oran-Rief%2BSurvivalist)3 [Ondu Cleric](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ondu%2BCleric)3 [Cloudshift](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudshift)
-
-##### Uncommon (11)
-
-4 [Hada Freeblade](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hada%2BFreeblade)4 [Kazandu Blademaster](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BBlademaster)3 [Aura Shards](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aura%2BShards)
-
-##### Rare (28)
-
-4 [Sunpetal Grove](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunpetal%2BGrove)4 [Wooded Bastion](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wooded%2BBastion)4 [Brushland](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brushland)2 [Restoration Angel](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Restoration%2BAngel)4 [Kabira Evangel](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kabira%2BEvangel)3 [Adaptive Automaton](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Adaptive%2BAutomaton)2 [Turntimber Ranger](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Turntimber%2BRanger)2 [Cathars' Crusade](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cathars%2527%2BCrusade)3 [Ghostway](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ghostway)
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunpetal+Grove)
-
-[Deal Another Hand](https://web.archive.org/web/20120430000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Turntimber+Ranger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cathars%27+Crusade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunpetal+Grove)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Restoration+Angel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oran-Rief+Survivalist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunpetal+Grove)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="allies_restored">
+<h2>Allies Restored</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Restoration%2BAngel">Restoration Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hada%2BFreeblade">Hada Freeblade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kazandu%2BBlademaster">Kazandu Blademaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Oran-Rief%2BSurvivalist">Oran-Rief Survivalist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ondu%2BCleric">Ondu Cleric</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kabira%2BEvangel">Kabira Evangel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Adaptive%2BAutomaton">Adaptive Automaton</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Turntimber%2BRanger">Turntimber Ranger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cloudshift">Cloudshift</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ghostway">Ghostway</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cathars%2527%2BCrusade">Cathars' Crusade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Aura%2BShards">Aura Shards</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sunpetal%2BGrove">Sunpetal Grove</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wooded%2BBastion">Wooded Bastion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brushland">Brushland</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -334,87 +237,44 @@ There's another deck I keep around, but I play it far less than any deck should 
 
 It's a deck that makes players mill cards—put them from the top of the library into the graveyard—to kill them (when they no longer have any cards left to draw).
 
-#### The Old Mill
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120430000000/http://magic.wizards.com/en/decklist/deck-list-dfe9ec98216b99caa9a5b9c9bfced93d.txt?n=The%20Old%20Mill)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Dimir Infiltrator](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dimir%2BInfiltrator)4 [Drift of Phantasms](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drift%2Bof%2BPhantasms)4 [Wall of Frost](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BFrost)4 [Nemesis of Reason](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nemesis%2Bof%2BReason)
-
-##### Sorcery (18)
-
-4 [Ponder](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder)4 [Scarscale Ritual](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scarscale%2BRitual)4 [Glimpse the Unthinkable](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glimpse%2Bthe%2BUnthinkable)4 [Mind Funeral](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mind%2BFuneral)2 [Traumatize](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Traumatize)
-
-##### Land (26)
-
-14 [Island](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)4 [Drowned Catacomb](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drowned%2BCatacomb)4 [Watery Grave](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Watery%2BGrave)4 [Nephalia Drownyard](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nephalia%2BDrownyard)
-
-60 Cards
-
-##### Blue (14)
-
-4 [Drift of Phantasms](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drift%2Bof%2BPhantasms)4 [Wall of Frost](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BFrost)4 [Ponder](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder)2 [Traumatize](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Traumatize)
-
-##### Multi colored (20)
-
-4 [Dimir Infiltrator](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dimir%2BInfiltrator)4 [Nemesis of Reason](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nemesis%2Bof%2BReason)4 [Scarscale Ritual](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scarscale%2BRitual)4 [Glimpse the Unthinkable](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glimpse%2Bthe%2BUnthinkable)4 [Mind Funeral](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mind%2BFuneral)
-
-##### Colorless (26)
-
-14 [Island](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)4 [Drowned Catacomb](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drowned%2BCatacomb)4 [Watery Grave](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Watery%2BGrave)4 [Nephalia Drownyard](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nephalia%2BDrownyard)
-
-60 Cards
-
-##### 1 (4)
-
-4 [Ponder](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder)
-
-##### 2 (12)
-
-4 [Dimir Infiltrator](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dimir%2BInfiltrator)4 [Scarscale Ritual](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scarscale%2BRitual)4 [Glimpse the Unthinkable](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glimpse%2Bthe%2BUnthinkable)
-
-##### 3 (12)
-
-4 [Drift of Phantasms](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drift%2Bof%2BPhantasms)4 [Wall of Frost](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BFrost)4 [Mind Funeral](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mind%2BFuneral)
-
-##### 5 (6)
-
-4 [Nemesis of Reason](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nemesis%2Bof%2BReason)2 [Traumatize](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Traumatize)
-
-34 Cards
-
-##### Common (30)
-
-14 [Island](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)4 [Dimir Infiltrator](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dimir%2BInfiltrator)4 [Drift of Phantasms](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drift%2Bof%2BPhantasms)4 [Ponder](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder)4 [Scarscale Ritual](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scarscale%2BRitual)
-
-##### Uncommon (8)
-
-4 [Wall of Frost](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BFrost)4 [Mind Funeral](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mind%2BFuneral)
-
-##### Rare (22)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drowned%2BCatacomb)4 [Watery Grave](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Watery%2BGrave)4 [Nephalia Drownyard](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nephalia%2BDrownyard)4 [Nemesis of Reason](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nemesis%2Bof%2BReason)4 [Glimpse the Unthinkable](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glimpse%2Bthe%2BUnthinkable)2 [Traumatize](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Traumatize)
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20120430000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glimpse+the+Unthinkable)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nemesis+of+Reason)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glimpse+the+Unthinkable)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drift+of+Phantasms)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="the_old_mill">
+<h2>The Old Mill</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dimir%2BInfiltrator">Dimir Infiltrator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Drift%2Bof%2BPhantasms">Drift of Phantasms</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wall%2Bof%2BFrost">Wall of Frost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nemesis%2Bof%2BReason">Nemesis of Reason</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ponder">Ponder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Scarscale%2BRitual">Scarscale Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Glimpse%2Bthe%2BUnthinkable">Glimpse the Unthinkable</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mind%2BFuneral">Mind Funeral</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Traumatize">Traumatize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Drowned%2BCatacomb">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Watery%2BGrave">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nephalia%2BDrownyard">Nephalia Drownyard</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -448,95 +308,52 @@ A much less splashy card from *Avacyn Restored* is [Galvanic Alchemist](https://
 
 Does *that* grab your attention? It sure grabbed mine.
 
-#### Monsters and Milling
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120430000000/http://magic.wizards.com/en/decklist/deck-list-370104db52f1879e840d030205db0a31.txt?n=Monsters%20and%20Milling)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Galvanic Alchemist](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Galvanic%2BAlchemist)4 [Dimir Infiltrator](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dimir%2BInfiltrator)4 [Drift of Phantasms](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drift%2Bof%2BPhantasms)2 [Nemesis of Reason](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nemesis%2Bof%2BReason)4 [Geralf's Mindcrusher](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Geralf%2527s%2BMindcrusher)
-
-##### Sorcery (15)
-
-4 [Devastation Tide](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Devastation%2BTide)3 [Preordain](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain)4 [Glimpse the Unthinkable](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glimpse%2Bthe%2BUnthinkable)4 [Mind Funeral](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mind%2BFuneral)
-
-##### Instant (3)
-
-3 [Thought Scour](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thought%2BScour)
-
-##### Land (24)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drowned%2BCatacomb)4 [Sunken Ruins](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunken%2BRuins)4 [Watery Grave](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Watery%2BGrave)3 [Nephalia Drownyard](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nephalia%2BDrownyard)3 [Swamp](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)6 [Island](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)
-
-60 Cards
-
-##### Blue (22)
-
-4 [Galvanic Alchemist](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Galvanic%2BAlchemist)4 [Drift of Phantasms](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drift%2Bof%2BPhantasms)4 [Geralf's Mindcrusher](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Geralf%2527s%2BMindcrusher)4 [Devastation Tide](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Devastation%2BTide)3 [Preordain](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain)3 [Thought Scour](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thought%2BScour)
-
-##### Multi colored (14)
-
-4 [Dimir Infiltrator](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dimir%2BInfiltrator)2 [Nemesis of Reason](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nemesis%2Bof%2BReason)4 [Glimpse the Unthinkable](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glimpse%2Bthe%2BUnthinkable)4 [Mind Funeral](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mind%2BFuneral)
-
-##### Colorless (24)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drowned%2BCatacomb)4 [Sunken Ruins](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunken%2BRuins)4 [Watery Grave](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Watery%2BGrave)3 [Nephalia Drownyard](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nephalia%2BDrownyard)3 [Swamp](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)6 [Island](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)
-
-60 Cards
-
-##### 1 (6)
-
-3 [Preordain](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain)3 [Thought Scour](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thought%2BScour)
-
-##### 2 (8)
-
-4 [Dimir Infiltrator](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dimir%2BInfiltrator)4 [Glimpse the Unthinkable](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glimpse%2Bthe%2BUnthinkable)
-
-##### 3 (12)
-
-4 [Galvanic Alchemist](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Galvanic%2BAlchemist)4 [Drift of Phantasms](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drift%2Bof%2BPhantasms)4 [Mind Funeral](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mind%2BFuneral)
-
-##### 5 (6)
-
-2 [Nemesis of Reason](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nemesis%2Bof%2BReason)4 [Devastation Tide](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Devastation%2BTide)
-
-##### 6 (4)
-
-4 [Geralf's Mindcrusher](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Geralf%2527s%2BMindcrusher)
-
-36 Cards
-
-##### Common (27)
-
-3 [Swamp](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)6 [Island](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)4 [Galvanic Alchemist](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Galvanic%2BAlchemist)4 [Dimir Infiltrator](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dimir%2BInfiltrator)4 [Drift of Phantasms](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drift%2Bof%2BPhantasms)3 [Preordain](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain)3 [Thought Scour](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thought%2BScour)
-
-##### Uncommon (4)
-
-4 [Mind Funeral](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mind%2BFuneral)
-
-##### Rare (29)
-
-4 [Drowned Catacomb](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drowned%2BCatacomb)4 [Sunken Ruins](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunken%2BRuins)4 [Watery Grave](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Watery%2BGrave)3 [Nephalia Drownyard](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nephalia%2BDrownyard)2 [Nemesis of Reason](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nemesis%2Bof%2BReason)4 [Geralf's Mindcrusher](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Geralf%2527s%2BMindcrusher)4 [Devastation Tide](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Devastation%2BTide)4 [Glimpse the Unthinkable](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glimpse%2Bthe%2BUnthinkable)
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-
-[Deal Another Hand](https://web.archive.org/web/20120430000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nephalia+Drownyard)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nemesis+of+Reason)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nemesis+of+Reason)
+<section class="archive-deck" data-deck id="monsters_and_milling">
+<h2>Monsters and Milling</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Galvanic%2BAlchemist">Galvanic Alchemist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dimir%2BInfiltrator">Dimir Infiltrator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Drift%2Bof%2BPhantasms">Drift of Phantasms</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nemesis%2Bof%2BReason">Nemesis of Reason</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Geralf%2527s%2BMindcrusher">Geralf's Mindcrusher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Devastation%2BTide">Devastation Tide</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Preordain">Preordain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Glimpse%2Bthe%2BUnthinkable">Glimpse the Unthinkable</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mind%2BFuneral">Mind Funeral</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thought%2BScour">Thought Scour</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Drowned%2BCatacomb">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sunken%2BRuins">Sunken Ruins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Watery%2BGrave">Watery Grave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nephalia%2BDrownyard">Nephalia Drownyard</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

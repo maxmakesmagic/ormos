@@ -87,119 +87,79 @@ These decks can be played separately or even against each other, but they work b
 
 For Gideon and Chandra, I decided to focus on growing an army while encouraging aggressive teamwork. Here's what I came up with:
 
-#### Oath of Gideon and Chandra
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-1 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 1 [Chandra, Flamecaller](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 
-
-##### Creature (13)
-
-1 [Stone Haven Outfitter](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BHaven%5D+%5BOutfitter%5D) 1 [Munda's Vanguard](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMunda%5D+%5BVanguard%5D) 1 [Angelic Captain](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BCaptain%5D) 1 [Munda, Ambush Leader](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMunda,%5D+%5BAmbush%5D+%5BLeader%5D) 2 [Relief Captain](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelief%5D+%5BCaptain%5D) 2 [Stoneforge Acolyte](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BAcolyte%5D) 2 [Weapons Trainer](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeapons%5D+%5BTrainer%5D) 3 [Goblin Freerunner](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFreerunner%5D) 
-
-##### Sorcery (5)
-
-1 [Call the Gatewatch](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BGatewatch%5D) 1 [Shoulder to Shoulder](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShoulder%5D+%5Bto%5D+%5BShoulder%5D) 1 [Allied Reinforcements](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllied%5D+%5BReinforcements%5D) 2 [Devour in Flames](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevour%5D+%5Bin%5D+%5BFlames%5D) 
-
-##### Instant (9)
-
-1 [Gideon's Reproach](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BReproach%5D) 2 [Make a Stand](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMake%5D+%5Ba%5D+%5BStand%5D) 3 [Fall of the Titans](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bof%5D+%5Bthe%5D+%5BTitans%5D) 3 [Expedite](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedite%5D) 
-
-##### Artifact (2)
-
-1 [Stoneforge Masterwork](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMasterwork%5D) 1 [Captain's Claws](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BClaws%5D) 
-
-##### Enchantment (6)
-
-1 [Oath of Gideon](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BGideon%5D) 1 [Oath of Chandra](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BChandra%5D) 1 [Retreat to Emeria](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetreat%5D+%5Bto%5D+%5BEmeria%5D) 3 [Pyromancer's Assault](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyromancer%5D+%5BAssault%5D) 
-
-##### Land (23)
-
-1 [Needle Spires](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 1 [Ally Encampment](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlly%5D+%5BEncampment%5D) 10 [Plains](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 11 [Mountain](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### White (15)
-
-1 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 1 [Oath of Gideon](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BGideon%5D) 1 [Call the Gatewatch](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BGatewatch%5D) 1 [Stone Haven Outfitter](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BHaven%5D+%5BOutfitter%5D) 1 [Munda's Vanguard](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMunda%5D+%5BVanguard%5D) 1 [Retreat to Emeria](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetreat%5D+%5Bto%5D+%5BEmeria%5D) 1 [Gideon's Reproach](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BReproach%5D) 1 [Shoulder to Shoulder](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShoulder%5D+%5Bto%5D+%5BShoulder%5D) 1 [Allied Reinforcements](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllied%5D+%5BReinforcements%5D) 2 [Make a Stand](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMake%5D+%5Ba%5D+%5BStand%5D) 2 [Relief Captain](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelief%5D+%5BCaptain%5D) 2 [Stoneforge Acolyte](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BAcolyte%5D) 
-
-##### Red (16)
-
-1 [Chandra, Flamecaller](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 1 [Oath of Chandra](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BChandra%5D) 2 [Devour in Flames](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevour%5D+%5Bin%5D+%5BFlames%5D) 3 [Goblin Freerunner](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFreerunner%5D) 3 [Fall of the Titans](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bof%5D+%5Bthe%5D+%5BTitans%5D) 3 [Expedite](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedite%5D) 3 [Pyromancer's Assault](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyromancer%5D+%5BAssault%5D) 
-
-##### Multi colored (4)
-
-1 [Angelic Captain](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BCaptain%5D) 1 [Munda, Ambush Leader](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMunda,%5D+%5BAmbush%5D+%5BLeader%5D) 2 [Weapons Trainer](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeapons%5D+%5BTrainer%5D) 
-
-##### Colorless (25)
-
-1 [Stoneforge Masterwork](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMasterwork%5D) 1 [Captain's Claws](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BClaws%5D) 1 [Needle Spires](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 1 [Ally Encampment](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlly%5D+%5BEncampment%5D) 10 [Plains](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 11 [Mountain](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (9)
-
-1 [Stoneforge Masterwork](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMasterwork%5D) 2 [Stoneforge Acolyte](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BAcolyte%5D) 3 [Fall of the Titans](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bof%5D+%5Bthe%5D+%5BTitans%5D) 3 [Expedite](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedite%5D) 
-
-##### 2 (6)
-
-1 [Oath of Chandra](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BChandra%5D) 1 [Stone Haven Outfitter](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BHaven%5D+%5BOutfitter%5D) 1 [Captain's Claws](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BClaws%5D) 1 [Gideon's Reproach](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BReproach%5D) 2 [Weapons Trainer](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeapons%5D+%5BTrainer%5D) 
-
-##### 3 (7)
-
-1 [Oath of Gideon](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BGideon%5D) 1 [Call the Gatewatch](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BGatewatch%5D) 1 [Shoulder to Shoulder](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShoulder%5D+%5Bto%5D+%5BShoulder%5D) 2 [Make a Stand](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMake%5D+%5Ba%5D+%5BStand%5D) 2 [Devour in Flames](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevour%5D+%5Bin%5D+%5BFlames%5D) 
-
-##### 4 (12)
-
-1 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 1 [Munda, Ambush Leader](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMunda,%5D+%5BAmbush%5D+%5BLeader%5D) 1 [Retreat to Emeria](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetreat%5D+%5Bto%5D+%5BEmeria%5D) 1 [Allied Reinforcements](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllied%5D+%5BReinforcements%5D) 2 [Relief Captain](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelief%5D+%5BCaptain%5D) 3 [Goblin Freerunner](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFreerunner%5D) 3 [Pyromancer's Assault](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyromancer%5D+%5BAssault%5D) 
-
-##### 5 (2)
-
-1 [Munda's Vanguard](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMunda%5D+%5BVanguard%5D) 1 [Angelic Captain](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BCaptain%5D) 
-
-##### 6 (1)
-
-1 [Chandra, Flamecaller](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 
-
-37 Cards 
-
-##### Common (29)
-
-1 [Gideon's Reproach](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BReproach%5D) 1 [Shoulder to Shoulder](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShoulder%5D+%5Bto%5D+%5BShoulder%5D) 3 [Goblin Freerunner](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFreerunner%5D) 3 [Expedite](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedite%5D) 10 [Plains](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 11 [Mountain](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (15)
-
-1 [Retreat to Emeria](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetreat%5D+%5Bto%5D+%5BEmeria%5D) 1 [Allied Reinforcements](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllied%5D+%5BReinforcements%5D) 2 [Make a Stand](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMake%5D+%5Ba%5D+%5BStand%5D) 2 [Relief Captain](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelief%5D+%5BCaptain%5D) 2 [Stoneforge Acolyte](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BAcolyte%5D) 2 [Weapons Trainer](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeapons%5D+%5BTrainer%5D) 2 [Devour in Flames](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevour%5D+%5Bin%5D+%5BFlames%5D) 3 [Pyromancer's Assault](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyromancer%5D+%5BAssault%5D) 
-
-##### Rare (14)
-
-1 [Oath of Gideon](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BGideon%5D) 1 [Oath of Chandra](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BChandra%5D) 1 [Call the Gatewatch](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BGatewatch%5D) 1 [Stone Haven Outfitter](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BHaven%5D+%5BOutfitter%5D) 1 [Munda's Vanguard](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMunda%5D+%5BVanguard%5D) 1 [Stoneforge Masterwork](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMasterwork%5D) 1 [Captain's Claws](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BClaws%5D) 1 [Angelic Captain](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BCaptain%5D) 1 [Munda, Ambush Leader](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMunda,%5D+%5BAmbush%5D+%5BLeader%5D) 3 [Fall of the Titans](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bof%5D+%5Bthe%5D+%5BTitans%5D) 1 [Needle Spires](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 1 [Ally Encampment](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlly%5D+%5BEncampment%5D) 
-
-##### Mythic (2)
-
-1 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 1 [Chandra, Flamecaller](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gideon%2C+Ally+of+Zendikar)
-
-[Deal Another Hand](https://web.archive.org/web/20160121000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Weapons+Trainer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devour+in+Flames)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chandra%2C+Flamecaller)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Make+a+Stand)
+<section class="archive-deck" data-deck id="oath_of_gideon_and_chandra">
+<h2>Oath of Gideon and Chandra</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D">Gideon, Ally of Zendikar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D">Chandra, Flamecaller</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BHaven%5D+%5BOutfitter%5D">Stone Haven Outfitter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMunda%5D+%5BVanguard%5D">Munda's Vanguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BCaptain%5D">Angelic Captain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMunda,%5D+%5BAmbush%5D+%5BLeader%5D">Munda, Ambush Leader</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelief%5D+%5BCaptain%5D">Relief Captain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BAcolyte%5D">Stoneforge Acolyte</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeapons%5D+%5BTrainer%5D">Weapons Trainer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFreerunner%5D">Goblin Freerunner</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BGatewatch%5D">Call the Gatewatch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShoulder%5D+%5Bto%5D+%5BShoulder%5D">Shoulder to Shoulder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllied%5D+%5BReinforcements%5D">Allied Reinforcements</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevour%5D+%5Bin%5D+%5BFlames%5D">Devour in Flames</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5BReproach%5D">Gideon's Reproach</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMake%5D+%5Ba%5D+%5BStand%5D">Make a Stand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bof%5D+%5Bthe%5D+%5BTitans%5D">Fall of the Titans</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedite%5D">Expedite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMasterwork%5D">Stoneforge Masterwork</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BClaws%5D">Captain's Claws</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BGideon%5D">Oath of Gideon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BChandra%5D">Oath of Chandra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetreat%5D+%5Bto%5D+%5BEmeria%5D">Retreat to Emeria</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyromancer%5D+%5BAssault%5D">Pyromancer's Assault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D">Needle Spires</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlly%5D+%5BEncampment%5D">Ally Encampment</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The Gideon side of this deck showcases his army of Kor Allies and their weaponry. Most of Gideon's cards either make Soldiers or improve their ability to thrive in combat. I especially love the flavor behind the [Stoneforge Acolyte](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Acolyte) package—with a savvy cohort, he can craft a pair of [Captain's Claws](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain%27s+Claws), give them to his [Angelic Captain](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Captain), and then join the fight. I also love the interaction between [Oath of Gideon](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Gideon) and [Gideon, Ally of Zendikar](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar). If you play Gideon after he's already made his oath to protect Zendikar, you can have him go ultimate without losing all his loyalty. Oh, and the +1/+1 he gives your army sure does help those two Kor Ally tokens you added to the battlefield with [Oath of Gideon](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Gideon).
 
@@ -215,119 +175,80 @@ You should also include [Immolating Glare](https://web.archive.org/web/201601210
 
 Much like their personalities, the Jace and Nissa deck is less aggressive. The Jace side involves a lot of mucking about with leylines, while Nissa's half is about helping Zendikar to join the fight against the Eldrazi. Take a look:
 
-#### Oath of Jace and Nissa
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### Creature (6)
-
-1 [Jace, Vryn's Prodigy](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 1 [Cyclone Sire](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclone%5D+%5BSire%5D) 1 [Oran-Rief Hydra](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief%5D+%5BHydra%5D) 2 [Embodiment of Insight](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbodiment%5D+%5Bof%5D+%5BInsight%5D) 1 [Halimar Tidecaller](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BTidecaller%5D) 
-
-##### Sorcery (6)
-
-1 [Nissa's Renewal](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BRenewal%5D) 1 [Sylvan Scrying](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 2 [Nissa's Judgment](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BJudgment%5D) 2 [Clutch of Currents](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D) 
-
-##### Instant (11)
-
-1 [Lead by Example](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLead%5D+%5Bby%5D+%5BExample%5D) 1 [Sweep Away](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweep%5D+%5BAway%5D) 1 [Unity of Purpose](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnity%5D+%5Bof%5D+%5BPurpose%5D) 2 [Comparative Analysis](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComparative%5D+%5BAnalysis%5D) 2 [Elemental Uprising](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BUprising%5D) 2 [Dispel](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Natural Connection](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BConnection%5D) 
-
-##### Artifact (2)
-
-1 [Aligned Hedron Network](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAligned%5D+%5BHedron%5D+%5BNetwork%5D) 1 [Hedron Archive](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BArchive%5D) 
-
-##### Enchantment (10)
-
-1 [Oath of Jace](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BJace%5D) 1 [Oath of Nissa](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 1 [Zendikar Resurgent](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZendikar%5D+%5BResurgent%5D) 2 [Bonds of Mortality](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BMortality%5D) 1 [Containment Membrane](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContainment%5D+%5BMembrane%5D) 4 [Hedron Alignment](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BAlignment%5D) 
-
-##### Land (24)
-
-2 [Lumbering Falls](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 2 [Evolving Wilds](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 10 [Island](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Forest](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Blue (17)
-
-1 [Jace, Vryn's Prodigy](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 1 [Oath of Jace](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BJace%5D) 1 [Containment Membrane](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContainment%5D+%5BMembrane%5D) 1 [Cyclone Sire](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclone%5D+%5BSire%5D) 1 [Sweep Away](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweep%5D+%5BAway%5D) 1 [Unity of Purpose](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnity%5D+%5Bof%5D+%5BPurpose%5D) 2 [Comparative Analysis](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComparative%5D+%5BAnalysis%5D) 1 [Halimar Tidecaller](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BTidecaller%5D) 2 [Clutch of Currents](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D) 2 [Dispel](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 4 [Hedron Alignment](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BAlignment%5D) 
-
-##### Green (17)
-
-1 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 1 [Oath of Nissa](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 1 [Zendikar Resurgent](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZendikar%5D+%5BResurgent%5D) 2 [Bonds of Mortality](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BMortality%5D) 1 [Lead by Example](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLead%5D+%5Bby%5D+%5BExample%5D) 1 [Oran-Rief Hydra](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief%5D+%5BHydra%5D) 1 [Nissa's Renewal](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BRenewal%5D) 1 [Sylvan Scrying](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 2 [Nissa's Judgment](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BJudgment%5D) 2 [Elemental Uprising](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BUprising%5D) 2 [Embodiment of Insight](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbodiment%5D+%5Bof%5D+%5BInsight%5D) 2 [Natural Connection](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BConnection%5D) 
-
-##### Colorless (26)
-
-1 [Aligned Hedron Network](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAligned%5D+%5BHedron%5D+%5BNetwork%5D) 1 [Hedron Archive](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BArchive%5D) 2 [Lumbering Falls](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 2 [Evolving Wilds](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 10 [Island](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Forest](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-1 [Oath of Nissa](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 2 [Clutch of Currents](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D) 2 [Dispel](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 
-
-##### 2 (7)
-
-1 [Jace, Vryn's Prodigy](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 2 [Bonds of Mortality](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BMortality%5D) 1 [Lead by Example](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLead%5D+%5Bby%5D+%5BExample%5D) 1 [Sylvan Scrying](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 2 [Elemental Uprising](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BUprising%5D) 
-
-##### 3 (11)
-
-1 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 1 [Oath of Jace](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BJace%5D) 1 [Containment Membrane](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContainment%5D+%5BMembrane%5D) 1 [Sweep Away](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweep%5D+%5BAway%5D) 1 [Halimar Tidecaller](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BTidecaller%5D) 2 [Natural Connection](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BConnection%5D) 4 [Hedron Alignment](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BAlignment%5D) 
-
-##### 4 (5)
-
-1 [Unity of Purpose](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnity%5D+%5Bof%5D+%5BPurpose%5D) 1 [Aligned Hedron Network](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAligned%5D+%5BHedron%5D+%5BNetwork%5D) 1 [Hedron Archive](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BArchive%5D) 2 [Comparative Analysis](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComparative%5D+%5BAnalysis%5D) 
-
-##### 5 (5)
-
-1 [Cyclone Sire](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclone%5D+%5BSire%5D) 2 [Nissa's Judgment](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BJudgment%5D) 2 [Embodiment of Insight](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbodiment%5D+%5Bof%5D+%5BInsight%5D) 
-
-##### 6 (2)
-
-1 [Oran-Rief Hydra](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief%5D+%5BHydra%5D) 1 [Nissa's Renewal](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BRenewal%5D) 
-
-##### 7 (1)
-
-1 [Zendikar Resurgent](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZendikar%5D+%5BResurgent%5D) 
-
-36 Cards 
-
-##### Common (35)
-
-1 [Containment Membrane](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContainment%5D+%5BMembrane%5D) 1 [Lead by Example](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLead%5D+%5Bby%5D+%5BExample%5D) 1 [Sweep Away](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweep%5D+%5BAway%5D) 2 [Comparative Analysis](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComparative%5D+%5BAnalysis%5D) 2 [Elemental Uprising](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BUprising%5D) 2 [Clutch of Currents](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D) 2 [Dispel](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Natural Connection](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BConnection%5D) 2 [Evolving Wilds](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 10 [Island](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Forest](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Uncommon (11)
-
-2 [Bonds of Mortality](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BMortality%5D) 1 [Cyclone Sire](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclone%5D+%5BSire%5D) 1 [Unity of Purpose](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnity%5D+%5Bof%5D+%5BPurpose%5D) 1 [Sylvan Scrying](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D) 1 [Hedron Archive](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BArchive%5D) 2 [Nissa's Judgment](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BJudgment%5D) 2 [Embodiment of Insight](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbodiment%5D+%5Bof%5D+%5BInsight%5D) 1 [Halimar Tidecaller](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BTidecaller%5D) 
-
-##### Rare (12)
-
-1 [Oath of Jace](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BJace%5D) 1 [Oath of Nissa](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 1 [Zendikar Resurgent](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZendikar%5D+%5BResurgent%5D) 1 [Oran-Rief Hydra](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief%5D+%5BHydra%5D) 1 [Nissa's Renewal](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BRenewal%5D) 1 [Aligned Hedron Network](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAligned%5D+%5BHedron%5D+%5BNetwork%5D) 4 [Hedron Alignment](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BAlignment%5D) 2 [Lumbering Falls](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 
-
-##### Mythic (2)
-
-1 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 1 [Jace, Vryn's Prodigy](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Voice+of+Zendikar)
-
-[Deal Another Hand](https://web.archive.org/web/20160121000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dispel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hedron+Alignment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Scrying)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Containment+Membrane)
+<section class="archive-deck" data-deck id="oath_of_jace_and_nissa">
+<h2>Oath of Jace and Nissa</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D">Nissa, Voice of Zendikar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D">Jace, Vryn's Prodigy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclone%5D+%5BSire%5D">Cyclone Sire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief%5D+%5BHydra%5D">Oran-Rief Hydra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbodiment%5D+%5Bof%5D+%5BInsight%5D">Embodiment of Insight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BTidecaller%5D">Halimar Tidecaller</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BRenewal%5D">Nissa's Renewal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BScrying%5D">Sylvan Scrying</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BJudgment%5D">Nissa's Judgment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D">Clutch of Currents</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLead%5D+%5Bby%5D+%5BExample%5D">Lead by Example</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweep%5D+%5BAway%5D">Sweep Away</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnity%5D+%5Bof%5D+%5BPurpose%5D">Unity of Purpose</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComparative%5D+%5BAnalysis%5D">Comparative Analysis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BUprising%5D">Elemental Uprising</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BConnection%5D">Natural Connection</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAligned%5D+%5BHedron%5D+%5BNetwork%5D">Aligned Hedron Network</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BArchive%5D">Hedron Archive</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BJace%5D">Oath of Jace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D">Oath of Nissa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZendikar%5D+%5BResurgent%5D">Zendikar Resurgent</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BMortality%5D">Bonds of Mortality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContainment%5D+%5BMembrane%5D">Containment Membrane</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BAlignment%5D">Hedron Alignment</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D">Lumbering Falls</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There is no Jace planeswalker card in *Battle for Zendikar* or *Oath of the Gatewatch*, so feel free to add in the Jace of your choice. I chose to base the Jace parts of this deck around his quest to understand Zendikar's hedron network, because that meant getting to play with one of the coolest cards in the set: [Hedron Alignment](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Alignment). Getting all four into place is very difficult, and you might need your opponent to get unlucky off an ingest hit to get one into exile. If you can swing it, though, you'll be able to win the game no matter how big an Eldrazi you're facing down. I've also included Aligned Hedron Network—Jace and Nissa's epic project and the best card in either deck when facing down Ulamog and Kozilek.
 

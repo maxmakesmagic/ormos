@@ -93,111 +93,60 @@ Of course, before you can do all this, you need the creatures to get into their 
 
 [Hero's Downfall](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) is great for dispatching anything that gets past your counterspells, whether it be a creature or a Planeswalker. Finally, [Dispel](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) is your insurance. Leave one mana open when casting [Kheru Lich Lord](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kheru+Lich+Lord), and you should be able to stop most things that would counter or kill it.
 
-#### Lord of the Cloudscrapers
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150202000000/http://magic.wizards.com/en/decklist/deck-list-3183f007838ed9c3bfccee3adb4d972a.txt?n=Lord%20of%20the%20Cloudscrapers)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Kheru Lich Lord](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kheru]+[Lich]+[Lord]) 4 [Krosan Cloudscraper](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Cloudscraper]) 4 [It That Betrays](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[It]+[That]+[Betrays]) 
-
-##### Sorcery (4)
-
-4 [Buried Alive](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 
-
-##### Instant (16)
-
-4 [Hero's Downfall](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 2 [Voidslime](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidslime]) 4 [Dissolve](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 3 [Muddle the Mixture](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Muddle]+[the]+[Mixture]) 3 [Dispel](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 
-
-##### Enchantment (4)
-
-4 [Survival of the Fittest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Survival]+[of]+[the]+[Fittest]) 
-
-##### Land (24)
-
-4 [Opulent Palace](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Opulent]+[Palace]) 4 [Watery Grave](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Polluted Delta](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 2 [Breeding Pool](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 2 [Overgrown Tomb](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Verdant Catacombs](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Misty Rainforest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 2 [Island](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Swamp](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### Blue (10)
-
-4 [Dissolve](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 3 [Muddle the Mixture](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Muddle]+[the]+[Mixture]) 3 [Dispel](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 
-
-##### Black (8)
-
-4 [Buried Alive](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Hero's Downfall](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### Green (8)
-
-4 [Krosan Cloudscraper](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Cloudscraper]) 4 [Survival of the Fittest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Survival]+[of]+[the]+[Fittest]) 
-
-##### Multi colored (6)
-
-4 [Kheru Lich Lord](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kheru]+[Lich]+[Lord]) 2 [Voidslime](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidslime]) 
-
-##### Colorless (28)
-
-4 [It That Betrays](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[It]+[That]+[Betrays]) 4 [Opulent Palace](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Opulent]+[Palace]) 4 [Watery Grave](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Polluted Delta](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 2 [Breeding Pool](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 2 [Overgrown Tomb](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Verdant Catacombs](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Misty Rainforest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 2 [Island](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Swamp](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Dispel](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 
-
-##### 2 (7)
-
-4 [Survival of the Fittest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Survival]+[of]+[the]+[Fittest]) 3 [Muddle the Mixture](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Muddle]+[the]+[Mixture]) 
-
-##### 3 (14)
-
-4 [Buried Alive](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Hero's Downfall](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 2 [Voidslime](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidslime]) 4 [Dissolve](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 
-
-##### 6 (4)
-
-4 [Kheru Lich Lord](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kheru]+[Lich]+[Lord]) 
-
-##### 10 (4)
-
-4 [Krosan Cloudscraper](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Cloudscraper]) 
-
-##### 12 (4)
-
-4 [It That Betrays](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[It]+[That]+[Betrays]) 
-
-36 Cards 
-
-##### Common (14)
-
-4 [Krosan Cloudscraper](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Cloudscraper]) 2 [Island](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Swamp](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Muddle the Mixture](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Muddle]+[the]+[Mixture]) 3 [Dispel](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 
-
-##### Uncommon (12)
-
-4 [Buried Alive](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Opulent Palace](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Opulent]+[Palace]) 4 [Dissolve](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 
-
-##### Rare (34)
-
-4 [Kheru Lich Lord](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kheru]+[Lich]+[Lord]) 4 [It That Betrays](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[It]+[That]+[Betrays]) 4 [Survival of the Fittest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Survival]+[of]+[the]+[Fittest]) 4 [Hero's Downfall](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 2 [Voidslime](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidslime]) 4 [Watery Grave](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Polluted Delta](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 2 [Breeding Pool](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 2 [Overgrown Tomb](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Verdant Catacombs](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Misty Rainforest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kheru+Lich+Lord) 
-
-[Deal Another Hand](https://web.archive.org/web/20150202000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero%27s+Downfall)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opulent+Palace)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero%27s+Downfall)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Muddle+the+Mixture)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
+<section class="archive-deck" data-deck id="lord_of_the_cloudscrapers">
+<h2>Lord of the Cloudscrapers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kheru]+[Lich]+[Lord]">Kheru Lich Lord</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Cloudscraper]">Krosan Cloudscraper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[It]+[That]+[Betrays]">It That Betrays</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]">Buried Alive</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voidslime]">Voidslime</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]">Dissolve</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Muddle]+[the]+[Mixture]">Muddle the Mixture</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]">Dispel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Survival]+[of]+[the]+[Fittest]">Survival of the Fittest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Opulent]+[Palace]">Opulent Palace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]">Breeding Pool</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]">Misty Rainforest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 
@@ -227,103 +176,51 @@ Okay, so this combo is pretty complicated and requires a lot of pieces to get go
 
 [Mana Leak](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) is a cheap and easy way to counter spells early in the game. Although it can lose effectiveness later on, it's great at buying time to allow you to get your combo set up. [Condescend](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend) can require a larger mana investment depending on how much mana your opponent has left open, but it also allows you to scry 2, which is quite valuable in this deck. Finally, [Go for the Throat](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Go+for+the+Throat) is a cheap way to get rid of any creatures that fall through the cracks.
 
-#### Golden Harvest
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150202000000/http://magic.wizards.com/en/decklist/deck-list-2f44137d8850f387ab56e7ee4b9fec10.txt?n=Golden%20Harvest)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Tasigur, the Golden Fang](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tasigur,]+[the]+[Golden]+[Fang]) 
-
-##### Sorcery (8)
-
-4 [Selective Memory](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Selective]+[Memory]) 4 [Villainous Wealth](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Villainous]+[Wealth]) 
-
-##### Instant (24)
-
-4 [Early Harvest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Early]+[Harvest]) 4 [Fact or Fiction](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 4 [Impulse](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 4 [Mana Leak](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Condescend](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 4 [Go for the Throat](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 
-
-##### Land (24)
-
-4 [Verdant Catacombs](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Misty Rainforest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Polluted Delta](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Island](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Forest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Swamp](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### Blue (20)
-
-4 [Selective Memory](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Selective]+[Memory]) 4 [Fact or Fiction](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 4 [Impulse](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 4 [Mana Leak](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Condescend](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 
-
-##### Black (8)
-
-4 [Tasigur, the Golden Fang](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tasigur,]+[the]+[Golden]+[Fang]) 4 [Go for the Throat](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 
-
-##### Green (4)
-
-4 [Early Harvest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Early]+[Harvest]) 
-
-##### Multi colored (4)
-
-4 [Villainous Wealth](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Villainous]+[Wealth]) 
-
-##### Colorless (24)
-
-4 [Verdant Catacombs](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Misty Rainforest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Polluted Delta](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Island](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Forest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Swamp](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Condescend](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 
-
-##### 2 (12)
-
-4 [Impulse](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 4 [Mana Leak](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Go for the Throat](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 
-
-##### 3 (8)
-
-4 [Early Harvest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Early]+[Harvest]) 4 [Villainous Wealth](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Villainous]+[Wealth]) 
-
-##### 4 (8)
-
-4 [Selective Memory](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Selective]+[Memory]) 4 [Fact or Fiction](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 
-
-##### 6 (4)
-
-4 [Tasigur, the Golden Fang](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tasigur,]+[the]+[Golden]+[Fang]) 
-
-36 Cards 
-
-##### Common (24)
-
-4 [Impulse](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]) 4 [Mana Leak](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Condescend](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 4 [Island](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Forest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Swamp](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (8)
-
-4 [Fact or Fiction](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]) 4 [Go for the Throat](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]) 
-
-##### Rare (28)
-
-4 [Tasigur, the Golden Fang](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tasigur,]+[the]+[Golden]+[Fang]) 4 [Early Harvest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Early]+[Harvest]) 4 [Selective Memory](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Selective]+[Memory]) 4 [Villainous Wealth](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Villainous]+[Wealth]) 4 [Verdant Catacombs](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Misty Rainforest](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Polluted Delta](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tasigur%2C+the+Golden+Fang) 
-
-[Deal Another Hand](https://web.archive.org/web/20150202000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tasigur%2C+the+Golden+Fang)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Condescend)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misty+Rainforest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
+<section class="archive-deck" data-deck id="golden_harvest">
+<h2>Golden Harvest</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tasigur,]+[the]+[Golden]+[Fang]">Tasigur, the Golden Fang</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Selective]+[Memory]">Selective Memory</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Villainous]+[Wealth]">Villainous Wealth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Early]+[Harvest]">Early Harvest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fact]+[or]+[Fiction]">Fact or Fiction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impulse]">Impulse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]">Condescend</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Go]+[for]+[the]+[Throat]">Go for the Throat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 
